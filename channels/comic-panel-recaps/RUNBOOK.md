@@ -1,10 +1,10 @@
-# Comic-Panel Recaps Runbook (draft)
+# Comics Lane Truth Runbook (draft)
 
-**Status: planned.** Nothing is published until the owner has created the channel and the pass line below is written down. The first Shorts are a pilot, made by hand with the skills the studio already has.
+**Status: channel live** at [@comicslanetruth](https://www.youtube.com/@comicslanetruth) (`UC0sx8Nhw-RDfvFj2TK7yDmg`). The first Shorts are a pilot, made by hand with the skills the studio already has. Profile refresh follows the [Channel & Profile Setup Pipeline](../../pipelines/channel-setup-pipeline.md).
 
 ## 0. Before the first upload
 - **Page source (owner).** Confirm where page images come from and that a cropped panel is still sharp at 1080 px wide. Press reports say Marvel Unlimited's library import closes on 2026-12-21 and that its successor app does not allow screenshots. No page image goes in this repo.
-- **Channel (owner).** The owner creates the channel and decides its account. See [Channel & Account Groupings](../../docs/ACCOUNT_GROUPINGS.md).
+- **Channel profile.** Banner, avatar, bio and display-name changes go through the Channel & Profile Setup bot: owner review in chat, then YouTube Studio, then a live check of `youtube.com/@comicslanetruth`. See [Channel & Account Groupings](../../docs/ACCOUNT_GROUPINGS.md).
 - **Pass line, written before upload 1.** Suggested: after 14 Shorts, **go** if median day-7 views reach 3x the flagship's at the same age. **Stop** if they are below the flagship's, at any copyright strike, or at two blocked uploads. Otherwise make 10 more and read it again. The owner sets the final numbers.
 - **Log** in place (step 8).
 

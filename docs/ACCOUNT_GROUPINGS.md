@@ -25,13 +25,13 @@ Last updated: Dec 19, 2026.
 |---|---|---|---|
 | [History After Dark with Scarlett](../channels/history-after-dark/README.md) | @scarlettafterdk | Paused (conserving credits) | Kept on its own account, separate from the flagship hub |
 
-## Studio Account C (Pending — Isolated Google Account Recommended)
+## Studio Account C (Isolated Google Account Recommended)
 
 | Channel | Handle | Status | Notes |
 |---|---|---|---|
-| Pure Comic-Panel Recap Channel (planned) | TBD | Planned / pending new Google account creation | Dedicated full-bleed comic-panel recap Shorts channel, following the INFINITE VERSUS SHOWDOWN benchmark style in [the benchmark study](../handoffs/to-arbiter/2026-12-19-comic-shorts-benchmark-infinite-versus.md) |
+| [Comics Lane Truth](../channels/comic-panel-recaps/README.md) | [@comicslanetruth](https://www.youtube.com/@comicslanetruth) | Live | Real-comic-panel Shorts. Channel ID `UC0sx8Nhw-RDfvFj2TK7yDmg`. Format rules follow the INFINITE VERSUS SHOWDOWN benchmark style in [the benchmark study](../handoffs/to-arbiter/2026-12-19-comic-shorts-benchmark-infinite-versus.md) |
 
-**Account placement:** a **new dedicated Google account is recommended**. Do not place this channel on Studio Account A alongside flagship Multiverse What Ifs, so any copyright claim, strike or termination on comic-art content stays isolated from the flagship hub (blast-radius risk).
+**Account placement:** a **dedicated Google account is recommended**. Keep this channel off Studio Account A alongside flagship Multiverse What Ifs, so any copyright claim, strike or termination on comic-art content stays isolated from the flagship hub (blast-radius risk).
 
 ## Terminated Legacy Account: Blast-Radius Case Study
 

@@ -2,6 +2,10 @@
 
 Shared skills, workflows, and production-line tooling for Gabriel Jimenez's content studios (Multiverse, History, Comedy, Hollywood, Music, News) and channel brands.
 
+## Channel & Profile Setup
+
+Before a channel enters the production line, the **Channel & Profile Setup** bot runs the [7-stage Channel & Profile Setup Pipeline](pipelines/channel-setup-pipeline.md): concept brief, OneDrive and repo provisioning, banner and avatar QA, bio and schedule, owner review, YouTube Studio rollout, and handoff. It reports to Content Creation Lead, alongside the four production stations. Reusable checklist: [New Channel Launch Checklist](pipelines/new-channel-launch-checklist.md). Skill: [`studio-channel-profile-setup`](skills/channel-and-profile-setup/studio-channel-profile-setup).
+
 ## The 4-station production line
 
 Every video moves through four stations, orchestrated by the studio bot:
@@ -24,16 +28,22 @@ README.md
 skills/
   skills.json          catalog: every skills.sh source, URL, install command, license, notes
   install-skills.sh    prints the install commands (add --run to install)
+  channel-and-profile-setup/
   script-and-story/
   visuals-and-animation/
   audio-and-lip-sync/
   assembly-and-qa/
+pipelines/
+  README.md            pipeline index
+  channel-setup-pipeline.md
+  new-channel-launch-checklist.md
 channels/
   README.md            channel index + Style Guide / Runbook template
   multiverse-what-ifs/
   crossover-clash/
   multiverso-que-pasaria-si/
   nuvo-cuts/
+  comic-panel-recaps/  Comics Lane Truth (@comicslanetruth)
   miami-moms/
   history-after-dark/
   flipped-classics/
@@ -50,7 +60,8 @@ Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity,
 
 ## Studio docs
 - [Channel & Account Groupings](docs/ACCOUNT_GROUPINGS.md): which channels share a Google account (non-PII labels only), the terminated-account case study, and the Account Isolation Rule.
-- [Interim Architecture: Direct Path](docs/ARCHITECTURE.md): the locked Dec 19, 2026 setup. Content Creation Lead runs production, observability and this Markdown vault; Arbiter connects directly to `content-studio` (no Marketiz in the middle yet), runs the Mongo + Qdrant learning layer, and writes approved learnings back into the Markdown knowledge base.
+- [Interim Architecture: Direct Path](docs/ARCHITECTURE.md): the locked Dec 19, 2026 setup. Content Creation Lead runs production, observability and this Markdown vault; Arbiter connects directly to `content-studio` (no Marketiz in the middle yet), runs the Mongo + Qdrant learning layer, and writes approved learnings back into the Markdown knowledge base. The Channel & Profile Setup bot reports to Content Creation Lead.
+- [Channel & Profile Setup Pipeline](pipelines/channel-setup-pipeline.md): 7-stage runbook for spinning up or refreshing a YouTube channel, plus the [New Channel Launch Checklist](pipelines/new-channel-launch-checklist.md).
 - [Handoffs: Content Creation Lead ↔ Claude/Arbiter](handoffs/README.md): async two-way notes, benchmark studies and findings in `handoffs/to-arbiter/`; rule, Style Guide and skill updates come back as Pull Requests for Content Creation Lead to review.
 - [Observability dashboard](https://cuztomizer.github.io/content-studio/) (data feed: [`docs/data.json`](docs/data.json)).
 
@@ -113,19 +124,26 @@ Vendored skills are copied from their upstream GitHub repos. Each folder has a `
 | [short-drama-review](skills/assembly-and-qa/short-drama-review) | zenstory-ai/drama-skills | 5.3K | skills.sh (Chinese) |
 | character-animation-qa | openmontageinc/openmontage | 3.3K | skills.sh, reference only (AGPL-3.0, not copied) |
 
+### Channel & Profile Setup
+| Skill | Source | Type |
+|---|---|---|
+| [studio-channel-profile-setup](skills/channel-and-profile-setup/studio-channel-profile-setup) | custom | Custom studio skill |
+
 ### Gaps filled with custom studio skills
 - **Lip-sync for masked characters** (still Doom mask + eye glow) and phone-size mouth visibility: no skills.sh skill covers this.
 - **Audible-audio QA gate**: vendored mixing skills give loudness targets, but none is a pass/fail check that a final file actually has audible audio.
 - **Studio handoffs, approval and spacing rules**: specific to this production line.
+- **Channel & profile setup**: banner safe-zone QA, avatar circular-crop QA, owner review before YouTube Studio, and production handoff.
 
 ### Not included
 See `excluded` in [`skills/skills.json`](skills/skills.json): skills listed on skills.sh whose files are gone from GitHub (`hyperframes-audio`, `embedded-captions`, Runway `rw-generate-video`), duplicated vendor CLI wrappers, and the AGPL skill.
 
 ## How studios use this repo
-1. Open the channel folder under [`channels/`](channels/README.md) and read its README, Style Guide and Runbook.
-2. Run each station with its custom studio skill plus the vendored skills in that station folder.
-3. Run the audible-audio QA gate on the final export.
-4. Send the finished video, thumbnail and title to Gabriel for approval before publishing.
+1. To spin up or refresh a channel, run the [Channel & Profile Setup Pipeline](pipelines/channel-setup-pipeline.md) and tick the [launch checklist](pipelines/new-channel-launch-checklist.md).
+2. Open the channel folder under [`channels/`](channels/README.md) and read its README, Style Guide and Runbook.
+3. Run each station with its custom studio skill plus the vendored skills in that station folder.
+4. Run the audible-audio QA gate on the final export.
+5. Send the finished video, thumbnail and title to Gabriel for approval before publishing.
 
 ## Licenses
 Vendored skills keep their upstream license (MIT or Apache-2.0; see each `LICENSE.upstream.txt`). The Remotion skills repo declares no license, so only its SKILL.md/reference files are kept for internal reference.

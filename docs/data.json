@@ -104,6 +104,28 @@
    "note": "X: @Nuvocuts."
   },
   {
+   "slug": "comic-panel-recaps",
+   "name": "Comics Lane Truth",
+   "handle": "@comicslanetruth",
+   "id": "UC0sx8Nhw-RDfvFj2TK7yDmg",
+   "status": "Live",
+   "platform": "YouTube Shorts (real comic panels)",
+   "schedule": "Pilot: at most 1 Short/day; ≥8 h between Shorts",
+   "approval": "Mandatory: every Short goes to the owner for approval before publishing",
+   "subscribers": null,
+   "subscribers_text": null,
+   "total_views": null,
+   "video_count": null,
+   "joined": "Dec 19, 2026",
+   "url": "https://www.youtube.com/@comicslanetruth",
+   "tracked_videos": 0,
+   "sum_video_views": null,
+   "sum_likes": null,
+   "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/comic-panel-recaps/STYLE_GUIDE.md",
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/comic-panel-recaps/RUNBOOK.md",
+   "note": "Public About page does not yet show subscriber or view totals. No public uploads in the channel RSS feed as of Dec 19, 2026."
+  },
+  {
    "slug": "miami-moms",
    "name": "Miami Moms",
    "handle": null,
@@ -1320,6 +1342,15 @@
    "audits": {},
    "url": "https://github.com/cuztomizer/content-studio/tree/main/skills/visuals-and-animation/studio-character-consistency-and-thumbnails",
    "kind": "studio"
+  },
+  {
+   "name": "studio-channel-profile-setup",
+   "source": "content-studio (studio-built)",
+   "station": "channel-and-profile-setup",
+   "installs": null,
+   "audits": {},
+   "url": "https://github.com/cuztomizer/content-studio/tree/main/skills/channel-and-profile-setup/studio-channel-profile-setup",
+   "kind": "studio"
   }
  ],
  "routines": [
@@ -2457,6 +2488,11 @@
    "untold-files": {
     "has_data": false,
     "platform": "Instagram & X (Hollywood Studio)",
+    "summary": null
+   },
+   "comic-panel-recaps": {
+    "has_data": false,
+    "platform": "YouTube Shorts (real comic panels)",
     "summary": null
    }
   },

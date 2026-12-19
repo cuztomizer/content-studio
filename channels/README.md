@@ -15,15 +15,16 @@ Each channel (or studio brand) gets its own folder with the same three files:
 | [crossover-clash](crossover-clash/README.md) | Crossover Clash (@CrossoverClashes) | Active, posts need Gabriel's OK |
 | [multiverso-que-pasaria-si](multiverso-que-pasaria-si/README.md) | Multiverso ¿Qué Pasaría Si? (@MultiversoQuePasariaSi) | Active, Spanish dubs |
 | [nuvo-cuts](nuvo-cuts/README.md) | Nuvo Cuts (@Nuvocuts) | On hold |
+| [comic-panel-recaps](comic-panel-recaps/README.md) | Comics Lane Truth (@comicslanetruth) | Live: real-comic-panel Shorts |
 | [miami-moms](miami-moms/README.md) | Miami Moms (Sheyla's local parenting brand) | Active brand |
 | [history-after-dark](history-after-dark/README.md) | History After Dark with Scarlett (@scarlettafterdk) | Active |
 | [flipped-classics](flipped-classics/README.md) | Flipped Classics (@FlippedClassics) | Terminated on YouTube |
 | [untold-files](untold-files/README.md) | Untold Files (Instagram & X @getuntoldfiles) | Active brand, no YouTube yet |
-| [comic-panel-recaps](comic-panel-recaps/README.md) | Comic-panel recap channel (handle TBD) | Planned: draft Style Guide and Runbook only |
 
-Future studios (Comedy, News) get a new folder from the template below.
+Future studios (Comedy, News) get a new folder from the template below. New YouTube channels and profile refreshes follow the [Channel & Profile Setup Pipeline](../pipelines/channel-setup-pipeline.md).
 
 ## Rules that apply to every channel
+- Spin-up and profile refresh go through the Channel & Profile Setup bot and the [7-stage pipeline](../pipelines/channel-setup-pipeline.md). Banner, avatar and bio need explicit owner approval before YouTube Studio is touched.
 - Run the 4-station line: Script & Story -> (optional Comedy Studio punch-up) -> Visuals & Animation -> Audio & Lip-Sync -> Assembly & QA.
 - Every finished video passes the audible-audio QA gate (`skills/audio-and-lip-sync/studio-audible-audio-qa`).
 - Every finished video goes to Gabriel in chat (video, thumbnail, title) for approval before publishing. Never auto-publish.

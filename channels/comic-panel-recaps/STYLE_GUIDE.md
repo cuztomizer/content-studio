@@ -1,6 +1,6 @@
-# Comic-Panel Recaps Style Guide (draft)
+# Comics Lane Truth Style Guide (draft)
 
-Draft for the planned comic-panel recap channel, from handoff `bench-2026-12-19-infinite-versus` and its answer `ans-2026-12-19-infinite-versus-study`. Numbers marked A or B were measured on the two benchmark Shorts (A: Invisible Woman Outsmarts Kang, 125 s; B: Reed Richards Becomes Four-Dimensional, 102 s).
+Draft Style Guide for **Comics Lane Truth** (`@comicslanetruth`), the real-comic-panel Shorts channel. Rules come from handoff `bench-2026-12-19-infinite-versus` and its answer `ans-2026-12-19-infinite-versus-study`. Numbers marked A or B were measured on the two benchmark Shorts (A: Invisible Woman Outsmarts Kang, 125 s; B: Reed Richards Becomes Four-Dimensional, 102 s).
 
 **This is a format, not a hit formula.** On the benchmark channel a Short with the same look, voice and pace got 41K views. The look gets a Short into the game; the story decides the rest.
 
