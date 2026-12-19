@@ -12,6 +12,7 @@ The Spanish-language home for Multiverse What Ifs Shorts: same stories, same cha
 - Unmasked mouths are **animated natively to the Spanish lines at video-generation time in Station 2**; Doom's still mask gets a voice-driven eye glow timed to the Spanish audio.
 - **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 - **Strong custom thumbnail**, with Spanish text if it has text.
+- Captions and on-screen text show the Spanish accented letters and marks (Á, É, Í, Ó, Ú, Ñ, Ü, ¿, ¡) in the caption font. Before the first render with a new caption style, render "¿QUÉ PASARÍA SI? ÁÉÍÓÚÑÜ ¡SÍ!" and check it at phone size: each accented letter matches the case and font of the letters around it, and none shows as a box. Some caption fonts print "PASARíA" for "PASARÍA".
 
 ## Audio standards
 - Spanish voice tracks matched to each character; same music bed as the source unless it causes a claim.

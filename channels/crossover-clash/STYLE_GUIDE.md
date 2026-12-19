@@ -8,6 +8,13 @@ Marvel vs DC crossover battles that answer "Who wins?". Dramatic, fun, easy to f
 - For a closer fight, or to let the opponent (e.g. Darkseid) win, run the matchup **without the Infinity Stones**.
 - Lock the plot/outcome before production.
 
+## Hook and verdict
+Defaults from the Super Geek Verso study ([`ans-2026-12-19-super-geek-verso-study`](../../handoffs/from-arbiter/2026-12-19-super-geek-verso-study.md)), based on four benchmark Shorts. This channel is too small to test them, so keep them unless the owner says otherwise. One weak Short is no reason to drop them.
+- The first line starts by 0.3 s, with no title card or intro, and asks the matchup, naming both fighters ("Hulk or Doomsday: who wins?").
+- By about 4 s, cut to each fighter alone as its name is said. These two intro shots are the only exception to "Characters fighting are together in the same shots".
+- The last spoken line before the closer names the winner in plain words ("Hulk wins."), said by the voice that says the closer.
+- One winner, no split verdict ("X by story, Y by feats"). The Thanos rule still picks the winner: each Short runs one condition, with the Stones or without them, never both.
+
 ## Visual standards
 - Vertical 1080x1920, 30 fps.
 - Characters must look like the real character, including signature details (e.g. the "S" on Superman's chest). When Gabriel names a movie look (e.g. Magneto as in X-Men: Apocalypse), match it.
@@ -27,6 +34,7 @@ Marvel vs DC crossover battles that answer "Who wins?". Dramatic, fun, easy to f
 - Use custom thumbnails.
 - Get Gabriel's OK in chat before posting.
 - Post comments unpinned.
+- Check every power or feat the script states against its source (film, comic or series) before visuals start. The Thanos rule and the locked outcome are not facts to check.
 
 ## Don'ts
 - Don't let anyone beat Thanos while he has the Infinity Stones.
