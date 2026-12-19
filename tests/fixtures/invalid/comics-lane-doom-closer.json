@@ -1,0 +1,24 @@
+{
+  "channel_slug": "comics-lane-truth",
+  "episode_id": "bad-doom-closer",
+  "language": "en",
+  "format": "comic_recap",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "Kang lost the city."},
+    {"speaker": "Narrator", "text": "Subscribe... or face my displeasure."}
+  ],
+  "closer": {
+    "text": "Subscribe... or face my displeasure.",
+    "speaker": "Narrator"
+  },
+  "video": {
+    "caption_margins": {"left": 90, "right": 90},
+    "clips": []
+  },
+  "audio": {
+    "qa_report": {"passed": true, "integrated_lufs": -14.0, "true_peak_dbtp": -1.2}
+  }
+}

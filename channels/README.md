@@ -1,12 +1,13 @@
 # Channels
 
-Each channel (or studio brand) gets its own folder with the same three files:
+Each channel (or studio brand) gets its own folder with the same core files:
 
 | File | What it holds |
 |---|---|
 | `README.md` | Quick metadata card: handle, channel ID, status, schedule, closer, links to the Style Guide and Runbook |
 | `STYLE_GUIDE.md` | Channel feel and identity, tone boundaries, visual and audio standards, explicit Do's and Don'ts |
 | `RUNBOOK.md` | Step-by-step production from idea/script -> optional punch-up -> visuals & animation -> audio & lip-sync (with audible-audio QA) -> assembly & QA -> pre-publish approval -> publish & spacing |
+| `channel.json` | Machine-readable locked rules: slug, handle, language, status, closer, voices, video, audio, dub rules, approval. Used by [`scripts/preflight_check.py`](../scripts/preflight_check.py) |
 
 ## Current channels
 | Folder | Channel | Status |
@@ -14,6 +15,7 @@ Each channel (or studio brand) gets its own folder with the same three files:
 | [multiverse-what-ifs](multiverse-what-ifs/README.md) | Multiverse What Ifs (@MultiverseWhatIfs) | Active |
 | [crossover-clash](crossover-clash/README.md) | Crossover Clash (@CrossoverClashes) | Active, posts need Gabriel's OK |
 | [multiverso-que-pasaria-si](multiverso-que-pasaria-si/README.md) | Multiverso ¿Qué Pasaría Si? (@MultiversoQuePasariaSi) | Active, Spanish dubs |
+| [comics-lane-truth](comics-lane-truth/README.md) | Comics Lane Truth (@comicslanetruth) | Active, no CTA / no Doom closer |
 | [nuvo-cuts](nuvo-cuts/README.md) | Nuvo Cuts (@Nuvocuts) | On hold |
 | [miami-moms](miami-moms/README.md) | Miami Moms (Sheyla's local parenting brand) | Active brand |
 | [history-after-dark](history-after-dark/README.md) | History After Dark with Scarlett (@scarlettafterdk) | Active |
@@ -26,6 +28,7 @@ Future studios (Comedy, News) get a new folder from the template below.
 ## Rules that apply to every channel
 - Run the 4-station line: Script & Story -> (optional Comedy Studio punch-up) -> Visuals & Animation -> Audio & Lip-Sync -> Assembly & QA.
 - Every finished video passes the audible-audio QA gate (`skills/audio-and-lip-sync/studio-audible-audio-qa`).
+- Before approval, run `python3 scripts/preflight_check.py --channel <slug> --manifest <episode_manifest.json>` against that channel's `channel.json`.
 - Every finished video goes to Gabriel in chat (video, thumbnail, title) for approval before publishing. Never auto-publish.
 - Never delete a live video or comment unless Gabriel clearly says to.
 - Paid generation (e.g. Runway credits) only when Gabriel explicitly approves it for that job.

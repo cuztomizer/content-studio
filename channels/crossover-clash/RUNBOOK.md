@@ -22,6 +22,7 @@
 
 ## 5. Assembly & QA (Station 4)
 - Final 1080x1920 30 fps export; ffprobe check; contact sheet for on-model characters; lip-sync check; re-run audio QA.
+- Declare the winner in the episode manifest and run `python3 scripts/preflight_check.py --channel crossover-clash --manifest <episode_manifest.json>`.
 
 ## 6. Pre-publish approval (mandatory)
 - Send Gabriel in chat: video, thumbnail, title, description, comment draft, QA results. Wait for his OK.

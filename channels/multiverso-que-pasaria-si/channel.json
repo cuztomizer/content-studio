@@ -1,0 +1,60 @@
+{
+  "channel_slug": "multiverso-que-pasaria-si",
+  "channel_name": "Multiverso ¿Qué Pasaría Si?",
+  "handle": "@MultiversoQuePasariaSi",
+  "language": "es",
+  "status": "active",
+  "closer": {
+    "text": "Suscríbete... o enfrenta mi ira.",
+    "speaker_only": "Doctor Doom"
+  },
+  "allow_cta": true,
+  "forbidden_phrases": [
+    "Subscribe... or face my displeasure.",
+    "Subscribe to Crossover Clash... for the next clash."
+  ],
+  "voices": {
+    "require_distinct_character_voices": true,
+    "narrator_cannot_read_character_dialogue": true,
+    "narrator": {
+      "speaker": "Narrator",
+      "voice_id": "es-DO-EmilioNeural"
+    },
+    "speakers": {
+      "Narrator": "es-DO-EmilioNeural",
+      "Doctor Doom": "es-MX-JorgeNeural",
+      "Doombot": "es-MX-JorgeNeural",
+      "Thor": "es-ES-DarioNeural",
+      "Magneto": "es-ES-AlvaroNeural",
+      "Apocalypse": "es-US-AlonsoNeural",
+      "Hulk": "es-MX-LibertoNeural",
+      "Thanos": "es-ES-ArnauNeural"
+    },
+    "notes": "Spanish dubs keep Doctor Doom on a deep character voice distinct from the narrator. The narrator never reads character dialogue."
+  },
+  "video": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "widescreen_framing": "full_width_blurred_bg",
+    "caption_margins": {
+      "left": 90,
+      "right": 90
+    }
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "max_true_peak_dbtp": -1.0,
+    "music_source": "youtube_audio_library_only",
+    "require_audio_qa_pass": true
+  },
+  "dub_rules": {
+    "require_pinned_source_video": true,
+    "source_channel_slug": "multiverse-what-ifs",
+    "notes": "Every episode must pin the exact original published English source footage path."
+  },
+  "approval": {
+    "require_owner_prepublish_approval": true,
+    "min_hours_between_posts": 8,
+    "max_posts_per_day": 2
+  }
+}

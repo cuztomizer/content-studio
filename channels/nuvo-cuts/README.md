@@ -12,3 +12,4 @@
 
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)
 - Runbook: [RUNBOOK.md](RUNBOOK.md)
+- Machine config: [channel.json](channel.json)

@@ -28,11 +28,15 @@ skills/
   visuals-and-animation/
   audio-and-lip-sync/
   assembly-and-qa/
+scripts/
+  preflight_check.py   validates an episode manifest against a channel's channel.json
+tests/                 preflight unit tests and example valid/invalid manifests
 channels/
   README.md            channel index + Style Guide / Runbook template
   multiverse-what-ifs/
   crossover-clash/
   multiverso-que-pasaria-si/
+  comics-lane-truth/
   nuvo-cuts/
   miami-moms/
   history-after-dark/
@@ -46,7 +50,7 @@ docs/                  GitHub Pages observability dashboard + studio docs
   ARCHITECTURE.md
 ```
 
-Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity, tone, visual/audio standards, Do's and Don'ts) and `RUNBOOK.md` (step-by-step production through approval and publishing).
+Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity, tone, visual/audio standards, Do's and Don'ts) and `RUNBOOK.md` (step-by-step production through approval and publishing). Production channels also lock machine-readable rules in `channel.json` (closer, voices, video, audio, dub, approval).
 
 ## Studio docs
 - [Channel & Account Groupings](docs/ACCOUNT_GROUPINGS.md): which channels share a Google account (non-PII labels only), the terminated-account case study, and the Account Isolation Rule.
@@ -122,10 +126,11 @@ Vendored skills are copied from their upstream GitHub repos. Each folder has a `
 See `excluded` in [`skills/skills.json`](skills/skills.json): skills listed on skills.sh whose files are gone from GitHub (`hyperframes-audio`, `embedded-captions`, Runway `rw-generate-video`), duplicated vendor CLI wrappers, and the AGPL skill.
 
 ## How studios use this repo
-1. Open the channel folder under [`channels/`](channels/README.md) and read its README, Style Guide and Runbook.
+1. Open the channel folder under [`channels/`](channels/README.md) and read its README, Style Guide, Runbook, and [`channel.json`](channels/multiverse-what-ifs/channel.json).
 2. Run each station with its custom studio skill plus the vendored skills in that station folder.
 3. Run the audible-audio QA gate on the final export.
-4. Send the finished video, thumbnail and title to Gabriel for approval before publishing.
+4. Run the pre-flight validator: `python3 scripts/preflight_check.py --channel <slug> --manifest <episode_manifest.json>`.
+5. Send the finished video, thumbnail and title to Gabriel for approval before publishing.
 
 ## Licenses
 Vendored skills keep their upstream license (MIT or Apache-2.0; see each `LICENSE.upstream.txt`). The Remotion skills repo declares no license, so only its SKILL.md/reference files are kept for internal reference.

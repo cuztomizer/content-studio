@@ -1,0 +1,19 @@
+{
+  "channel_slug": "nuvo-cuts",
+  "episode_id": "bad-missing-audio-qa",
+  "language": "en",
+  "format": "story",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"},
+    {"speaker": "Kael", "role": "character", "voice_id": "en-US-AndrewNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Kael", "text": "If we turn back now, the city burns."}
+  ],
+  "video": {
+    "caption_margins": {"left": 90, "right": 90},
+    "clips": [
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_width_blurred_bg"}
+    ]
+  }
+}

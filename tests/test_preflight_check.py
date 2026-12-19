@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+"""Unit tests for scripts/preflight_check.py."""
+from __future__ import annotations
+
+import json
+import subprocess
+import sys
+import unittest
+from pathlib import Path
+
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+SCRIPT = REPO_ROOT / "scripts" / "preflight_check.py"
+CHANNELS_DIR = REPO_ROOT / "channels"
+VALID_DIR = REPO_ROOT / "tests" / "fixtures" / "valid"
+INVALID_DIR = REPO_ROOT / "tests" / "fixtures" / "invalid"
+
+sys.path.insert(0, str(REPO_ROOT / "scripts"))
+import preflight_check  # noqa: E402
+
+
+def run_cli(channel: str, manifest: Path) -> subprocess.CompletedProcess[str]:
+    return subprocess.run(
+        [sys.executable, str(SCRIPT), "--channel", channel, "--manifest", str(manifest)],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+
+
+def load_manifest(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+class ChannelConfigTests(unittest.TestCase):
+    def test_required_channel_configs_exist_and_lock_core_fields(self):
+        expected = {
+            "multiverse-what-ifs": {
+                "language": "en",
+                "status": "active",
+                "closer_text": "Subscribe... or face my displeasure.",
+                "speaker_only": "Doctor Doom",
+            },
+            "multiverso-que-pasaria-si": {
+                "language": "es",
+                "status": "active",
+                "closer_text": "Suscríbete... o enfrenta mi ira.",
+                "speaker_only": "Doctor Doom",
+            },
+            "crossover-clash": {
+                "language": "en",
+                "status": "active",
+                "closer_text": "Subscribe to Crossover Clash... for the next clash.",
+            },
+            "comics-lane-truth": {
+                "language": "en",
+                "status": "active",
+                "closer_text": None,
+            },
+            "nuvo-cuts": {
+                "language": "en",
+                "status": "on_hold",
+                "closer_text": None,
+            },
+        }
+        for slug, want in expected.items():
+            path = CHANNELS_DIR / slug / "channel.json"
+            self.assertTrue(path.exists(), f"missing {path}")
+            data = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(data["channel_slug"], slug)
+            self.assertEqual(data["language"], want["language"])
+            self.assertEqual(data["status"], want["status"])
+            self.assertIn(data["language"], {"en", "es"})
+            self.assertIn(data["status"], {"active", "on_hold"})
+            self.assertEqual(data["video"]["resolution"], "1080x1920")
+            self.assertEqual(data["video"]["fps"], 30)
+            self.assertEqual(data["video"]["widescreen_framing"], "full_width_blurred_bg")
+            self.assertEqual(data["video"]["caption_margins"], {"left": 90, "right": 90})
+            self.assertEqual(data["audio"]["target_lufs"], -14.0)
+            self.assertEqual(data["audio"]["max_true_peak_dbtp"], -1.0)
+            self.assertEqual(data["audio"]["music_source"], "youtube_audio_library_only")
+            self.assertTrue(data["audio"]["require_audio_qa_pass"])
+            self.assertTrue(data["voices"]["require_distinct_character_voices"])
+            self.assertTrue(data["voices"]["narrator_cannot_read_character_dialogue"])
+            self.assertTrue(data["approval"]["require_owner_prepublish_approval"])
+            self.assertEqual(data["approval"]["min_hours_between_posts"], 8)
+            self.assertEqual(data["approval"]["max_posts_per_day"], 2)
+            if want["closer_text"] is None:
+                self.assertIsNone(data["closer"])
+            else:
+                self.assertEqual(data["closer"]["text"], want["closer_text"])
+            if "speaker_only" in want:
+                self.assertEqual(data["closer"]["speaker_only"], want["speaker_only"])
+
+        clash = json.loads((CHANNELS_DIR / "crossover-clash" / "channel.json").read_text(encoding="utf-8"))
+        self.assertTrue(clash["closer"]["require_explicit_winner"])
+        comics = json.loads((CHANNELS_DIR / "comics-lane-truth" / "channel.json").read_text(encoding="utf-8"))
+        self.assertFalse(comics["allow_cta"])
+        self.assertEqual(
+            comics["forbidden_phrases"],
+            ["face my displeasure", "Subscribe... or face my displeasure", "enfrenta mi ira"],
+        )
+        dub = json.loads(
+            (CHANNELS_DIR / "multiverso-que-pasaria-si" / "channel.json").read_text(encoding="utf-8")
+        )
+        self.assertTrue(dub["dub_rules"]["require_pinned_source_video"])
+        self.assertEqual(dub["voices"]["narrator"]["voice_id"], "es-DO-EmilioNeural")
+        en = json.loads((CHANNELS_DIR / "multiverse-what-ifs" / "channel.json").read_text(encoding="utf-8"))
+        self.assertEqual(en["voices"]["narrator"]["voice_id"], "en-US-BrianMultilingualNeural")
+        self.assertNotEqual(
+            en["voices"]["speakers"]["Doctor Doom"],
+            en["voices"]["narrator"]["voice_id"],
+        )
+
+
+class PreflightPassTests(unittest.TestCase):
+    def test_valid_manifests_pass_for_every_configured_channel(self):
+        for slug in (
+            "multiverse-what-ifs",
+            "multiverso-que-pasaria-si",
+            "crossover-clash",
+            "comics-lane-truth",
+            "nuvo-cuts",
+        ):
+            manifest_path = VALID_DIR / f"{slug}.json"
+            result = run_cli(slug, manifest_path)
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            self.assertIn("PREFLIGHT PASS", result.stdout)
+            errors = preflight_check.run_checks(
+                slug,
+                load_manifest(manifest_path),
+                channels_dir=CHANNELS_DIR,
+                manifest_path=manifest_path,
+            )
+            self.assertEqual(errors, [])
+
+
+class PreflightFailTests(unittest.TestCase):
+    def assert_fails(self, channel: str, filename: str, needle: str) -> str:
+        manifest_path = INVALID_DIR / filename
+        result = run_cli(channel, manifest_path)
+        output = result.stdout + result.stderr
+        self.assertNotEqual(result.returncode, 0, output)
+        self.assertIn("PREFLIGHT FAIL", output)
+        self.assertIn(needle, output)
+        return output
+
+    def test_non_narrator_cannot_share_narrator_voice(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "shared-narrator-voice.json",
+            "shares the narrator voice_id",
+        )
+
+    def test_comics_lane_truth_rejects_doom_closer_phrase(self):
+        output = self.assert_fails(
+            "comics-lane-truth",
+            "comics-lane-doom-closer.json",
+            "face my displeasure",
+        )
+        self.assertIn("forbidden phrase", output)
+
+    def test_doom_closer_must_be_spoken_by_doctor_doom(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "doom-closer-wrong-speaker.json",
+            "must be spoken",
+        )
+
+    def test_crossover_clash_battle_requires_declared_winner(self):
+        self.assert_fails(
+            "crossover-clash",
+            "crossover-missing-winner.json",
+            "explicit declared winner",
+        )
+
+    def test_caption_margins_below_90_fail(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "tight-caption-margins.json",
+            "caption margins are too tight",
+        )
+
+    def test_widescreen_cropped_zoom_fails(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "widescreen-cropped-zoom.json",
+            "cropped zoom",
+        )
+
+    def test_dub_episode_requires_pinned_source_video(self):
+        self.assert_fails(
+            "multiverso-que-pasaria-si",
+            "dub-missing-source.json",
+            "pinned source video path",
+        )
+
+    def test_missing_audio_qa_report_fails(self):
+        self.assert_fails("nuvo-cuts", "audio-qa-missing.json", "audio QA report is missing")
+
+    def test_failed_audio_qa_report_fails(self):
+        self.assert_fails("nuvo-cuts", "audio-qa-failed.json", "AUDIO QA CHECK FAILED")
+
+
+class PreflightCliTests(unittest.TestCase):
+    def test_script_is_executable_and_stdlib_only(self):
+        self.assertTrue(SCRIPT.exists())
+        source = SCRIPT.read_text(encoding="utf-8")
+        self.assertTrue(source.startswith("#!/usr/bin/env python3"))
+        self.assertNotIn("import requests", source)
+        self.assertNotIn("import yaml", source)
+
+    def test_missing_manifest_exits_nonzero(self):
+        result = run_cli("multiverse-what-ifs", REPO_ROOT / "tests" / "fixtures" / "missing.json")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("File not found", result.stderr)
+
+
+if __name__ == "__main__":
+    unittest.main()
