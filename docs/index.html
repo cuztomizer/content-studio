@@ -98,8 +98,8 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 .ins b{text-align:right;font-variant-numeric:tabular-nums}
 .up{color:var(--good)}.down{color:var(--bad)}
 .empty{background:var(--panel);border:1px dashed var(--line);border-radius:14px;padding:26px;text-align:center;color:var(--muted);margin-top:12px}
-.demogrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
-.demo{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.demogrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:12px}
+.demo{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-width:0;overflow:hidden}
 .demo .hd{display:flex;justify-content:space-between;gap:8px;align-items:start}
 .demo h3{margin:0;font-size:1rem}
 .demo .handle{color:var(--muted);font-size:.82rem}
@@ -112,12 +112,47 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 .skel .rows{display:grid;gap:7px}
 .skel .rows i{display:block;height:9px;border-radius:6px;background:linear-gradient(90deg,var(--line),var(--panel2));opacity:.8}
 .demo .cv{position:relative;height:170px}
-.demo .pair{display:grid;grid-template-columns:1.2fr 1fr;gap:10px;margin-top:10px}
+.demo .pair{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:10px;margin-top:10px}
+.demo .pair>div{min-width:0}
 .demo .pair h5,.demo .countries h5{margin:0 0 6px;font-size:.76rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
 .demo .countries{margin-top:10px;font-size:.82rem}
 .demo.sel{border-color:var(--accent)}
 @media(max-width:1000px){.charts2,.charts3{grid-template-columns:1fr}.an-kpis{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.skel,.demo .pair{grid-template-columns:1fr}.cv.split{flex-direction:column}.cv.split canvas{max-width:100%}}
+.muted{color:var(--muted)}
+.sub2{color:var(--muted);font-size:.72rem;margin-top:2px;white-space:normal}
+#demoSummary{margin-bottom:12px}
+.demoSum .hd{display:flex;justify-content:space-between;gap:8px;align-items:start}
+.demoSum h3{margin:0;font-size:1.02rem}
+.sumgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:14px;margin-top:12px}
+.sumgrid>div{min-width:0}
+#demoSummary .tablewrap{max-width:100%}
+.sumgrid h5,.demo .pair h5,.ov h5{margin:0 0 6px;font-size:.76rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.sumgrid .cv{position:relative}
+.tallcv{height:230px}
+.agetab td,.agetab th{padding:7px 9px}
+.agetab td.heat{transition:background .2s}
+.wavg{margin-top:10px;font-size:.84rem;background:var(--panel2);border-radius:10px;padding:9px 12px}
+.sumtab td{white-space:normal}
+.demo .pair h5 .muted{text-transform:none;letter-spacing:0}
+.demo .nodata{min-height:150px;border:1px dashed var(--line);border-radius:10px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:6px;padding:12px;color:var(--muted);font-size:.82rem}
+.demo .nodata b{color:var(--text);font-size:.86rem}
+.demo .glegend{font-size:.78rem;color:var(--muted);text-align:center;margin-top:4px}
+.demo .glegend b{color:var(--text)}
+.crow{display:grid;grid-template-columns:110px 1fr 52px;gap:8px;align-items:center;margin:4px 0;font-size:.82rem}
+.crow i{display:block;height:8px;background:var(--panel2);border-radius:6px;overflow:hidden}
+.crow em{display:block;height:100%;border-radius:6px}
+.crow b{text-align:right;font-variant-numeric:tabular-nums}
+.ov{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.ovgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.ovgrid div{background:var(--panel2);border-radius:9px;padding:6px 8px;text-align:center}
+.ovgrid b{display:block;font-size:.98rem}
+.ovgrid span{color:var(--muted);font-size:.7rem}
+.ovlines{margin-top:8px;font-size:.78rem;color:var(--muted);display:grid;gap:3px}
+.ovlines b{color:var(--text);font-weight:600}
+.demo.sel{grid-column:1/-1}
+@media(max-width:1000px){.sumgrid{grid-template-columns:1fr}}
+@media(max-width:560px){.ovgrid{grid-template-columns:repeat(2,1fr)}.crow{grid-template-columns:90px 1fr 48px}}
 @media(max-width:1000px){.kpis{grid-template-columns:repeat(3,1fr)}.charts{grid-template-columns:1fr}}
 @media(max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}.arrow{display:none}}
 </style>
@@ -163,8 +198,9 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
     </div>
   </div>
 
-  <h2 id="demographics">Audience Demographics <small>Age Brackets &amp; Male/Female Split</small></h2>
+  <h2 id="demographics">Audience Demographics <small>Age Brackets, Gender Split &amp; Top Countries · YouTube Studio</small></h2>
   <div class="note" id="demoNote"></div>
+  <div id="demoSummary" hidden></div>
   <div class="demogrid" id="demoGrid"></div>
 
   <h2 id="videos">Video Performance <small id="videoCount"></small></h2>
@@ -448,21 +484,83 @@ function renderDemographics(){
   const A=AN(); if(!A) return;
   demoCharts.forEach(c=>c.destroy()); demoCharts=[];
   const T=themeCols();
+  const dmOf=slug=>((A.channels[slug]||{}).demographics)||{status:'pending_studio_pull'};
   const list = anSel==='all' ? D.channels : D.channels.filter(c=>c.slug===anSel);
-  const anyPending = list.some(c=>((A.channels[c.slug]||{}).demographics||{}).status==='pending_studio_pull');
+  const ytList = D.channels.filter(c=>dmOf(c.slug).status==='ready');
+  const anyPending = list.some(c=>dmOf(c.slug).status==='pending_studio_pull');
+  const pulledTxt = (ytList[0] && dmOf(ytList[0].slug).pulledAtText) || '';
   document.getElementById('demoNote').innerHTML = anyPending
     ? '<b>Pulling from YouTube Studio Analytics...</b> Age brackets, male/female split and top countries are only available to the channel owner in YouTube Studio, so they are not shown until the real numbers are pulled. No estimates or placeholder percentages are displayed.'
-    : 'Audience demographics are only available from YouTube Studio for YouTube channels.';
-  document.getElementById('demoGrid').innerHTML = list.map(c=>{
-    const dm=(A.channels[c.slug]||{}).demographics||{status:'pending_studio_pull'};
+    : '<b>Source:</b> YouTube Studio Analytics (channel owner)'+(pulledTxt?', pulled live '+esc(pulledTxt):'')+'. Percentages are shown exactly as reported by YouTube Studio. Where Studio says there is not enough demographic data, the dashboard says so instead of showing zeros.';
+
+  // ---- All Channels: cross-channel comparison ----
+  const sumBox=document.getElementById('demoSummary');
+  if(anSel==='all' && ytList.length){
+    const g=dm=>Array.isArray(dm.gender)?dm.gender:[];
+    const gPct=(dm,label)=>{const x=g(dm).find(y=>y.label===label); return x?x.pct:null;};
+    const topAge=dm=>{ if(!Array.isArray(dm.ageGroups)||!dm.ageGroups.length) return null; return dm.ageGroups.reduce((a,b)=>b.pct>a.pct?b:a); };
+    const topC=dm=>Array.isArray(dm.topCountries)&&dm.topCountries.length?dm.topCountries[0]:null;
+    // View-weighted gender average, weighted by each channel's Studio views for its reporting period.
+    let wm=0,wf=0,wv=0; const wparts=[];
+    ytList.forEach(c=>{const dm=dmOf(c.slug), v=dm.overview&&dm.overview.views, m=gPct(dm,'Male'), f=gPct(dm,'Female'); if(v&&m!==null&&f!==null){wm+=m*v; wf+=f*v; wv+=v; wparts.push(c.name);}});
+    const rows=ytList.map(c=>{
+      const dm=dmOf(c.slug), ta=topAge(dm), tc=topC(dm), o=dm.overview||{};
+      const gs=g(dm).map(x=>esc(x.label)+' '+pct(x.pct)).join(' · ')||'—';
+      return '<tr><td>'+esc(c.name)+'</td>'
+        +'<td>'+gs+(dm.genderPeriod?'<div class="sub2">'+esc(dm.genderPeriod)+'</div>':'')+'</td>'
+        +'<td>'+(ta?esc(ta.bracket)+' · '+pct(ta.pct):'<span class="muted">Not enough age data yet</span>')+'</td>'
+        +'<td>'+(tc?esc(tc.country)+' · '+pct(tc.pct):'—')+'</td>'
+        +'<td class="num">'+(o.monthlyAudience!==undefined?fmt(o.monthlyAudience):'—')+'</td>'
+        +'<td>'+esc(dm.period||'—')+'</td></tr>';
+    }).join('');
+    sumBox.hidden=false;
+    sumBox.innerHTML='<div class="card demoSum"><div class="hd"><h3>Cross-Channel Audience Comparison</h3><span class="badge b-active">YouTube Studio</span></div>'
+      +'<div class="sumgrid"><div><h5>Gender split by channel</h5><div class="cv tallcv"><canvas id="demoGenderAll"></canvas></div></div>'
+      +'<div><h5>Age brackets by channel <span class="muted">(% of viewers)</span></h5><div class="tablewrap"><table class="agetab" id="demoAgeAll"></table></div>'
+      +(wv?'<div class="wavg"><b>View-weighted gender average:</b> Male '+pct(wm/wv)+' · Female '+pct(wf/wv)+'<div class="sub2">Weighted by each channel\'s YouTube Studio views for its reporting period ('+esc(wparts.join(', '))+'). Reporting periods differ by channel, so treat this as a rough guide.</div></div>':'')
+      +'</div></div>'
+      +'<div class="tablewrap" style="margin-top:12px"><table class="sumtab"><thead><tr><th>Channel</th><th>Gender split</th><th>Top age bracket</th><th>Top country</th><th class="num">Monthly audience</th><th>Reporting period</th></tr></thead><tbody>'+rows+'</tbody></table></div>'
+      +'</div>';
+    if(typeof Chart!=='undefined'){
+      const labels=ytList.map(c=>wrapLabel(c.name,20));
+      const gl=['Male','Female','User-specified'], gc={'Male':'#22d3ee','Female':'#ec4899','User-specified':'#64748b'};
+      const ds=gl.filter(l=>ytList.some(c=>gPct(dmOf(c.slug),l)!==null)).map(l=>({label:l,data:ytList.map(c=>gPct(dmOf(c.slug),l)),backgroundColor:gc[l],borderRadius:3,stack:'g'}));
+      demoCharts.push(new Chart(document.getElementById('demoGenderAll'),{type:'bar',data:{labels,datasets:ds},options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:T.text,boxWidth:12,font:{size:11}}},tooltip:{callbacks:{title:items=>ytList[items[0].dataIndex].name,label:x=>x.dataset.label+': '+(x.raw===null?'not reported':pct(x.raw)),afterBody:items=>{const dm=dmOf(ytList[items[0].dataIndex].slug);return dm.genderPeriod?'Period: '+dm.genderPeriod:'';}}}},scales:{x:{stacked:true,beginAtZero:true,max:100,ticks:{color:T.text,callback:v=>v+'%'},grid:{color:T.line}},y:{stacked:true,ticks:{color:T.text,font:{size:11}},grid:{display:false}}}}}));
+    }
+    const brackets=['13-17','18-24','25-34','35-44','45-54','55-64','65+'];
+    const ageCh=ytList.filter(c=>Array.isArray(dmOf(c.slug).ageGroups));
+    const noAge=ytList.filter(c=>!Array.isArray(dmOf(c.slug).ageGroups));
+    document.getElementById('demoAgeAll').innerHTML='<thead><tr><th>Channel</th>'+brackets.map(b=>'<th class="num">'+b+'</th>').join('')+'</tr></thead><tbody>'
+      +ageCh.map(c=>{const dm=dmOf(c.slug); const m={}; dm.ageGroups.forEach(x=>m[x.bracket]=x.pct); const mx=Math.max(...dm.ageGroups.map(x=>x.pct));
+        return '<tr><td>'+esc(c.name)+'</td>'+brackets.map(b=>{const v=m[b]; if(v===undefined) return '<td class="num">—</td>'; const a=mx?0.08+0.62*v/mx:0.08; return '<td class="num heat" style="background:rgba(124,92,255,'+(v>0?a.toFixed(2):0)+')'+(v===mx&&v>0?';font-weight:800':'')+'">'+pct(v)+'</td>';}).join('')+'</tr>';}).join('')
+      +noAge.map(c=>'<tr><td>'+esc(c.name)+'</td><td colspan="7" class="muted">Not enough age data yet in YouTube Studio</td></tr>').join('')
+      +'</tbody>';
+  } else { sumBox.hidden=true; sumBox.innerHTML=''; }
+
+  // ---- Per-channel cards ----
+  const cards = anSel==='all' ? list : list;
+  document.getElementById('demoGrid').innerHTML = cards.map(c=>{
+    const dm=dmOf(c.slug);
     const head='<div class="hd"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||c.platform||'')+'</div></div>';
     const sel=(anSel!=='all'?' sel':'');
-    if(dm.status==='ready' && (Array.isArray(dm.ageGroups)||Array.isArray(dm.gender))){
+    if(dm.status==='ready'){
+      const hasAge=Array.isArray(dm.ageGroups)&&dm.ageGroups.length;
+      const ageHtml=hasAge
+        ? '<div class="cv"><canvas id="demoAge_'+esc(c.slug)+'"></canvas></div>'
+        : '<div class="nodata"><b>Not enough age data yet in YouTube Studio</b>'+(dm.ageNote?'<span>'+esc(dm.ageNote)+'</span>':'')+'</div>';
+      const genHtml=Array.isArray(dm.gender)&&dm.gender.length
+        ? '<div class="cv"><canvas id="demoGen_'+esc(c.slug)+'"></canvas></div><div class="glegend">'+dm.gender.map(x=>esc(x.label)+' <b>'+pct(x.pct)+'</b>').join(' · ')+'</div>'
+        : '<div class="nodata"><b>Gender data not available</b></div>';
+      const maxC=Array.isArray(dm.topCountries)&&dm.topCountries.length?Math.max(...dm.topCountries.map(x=>x.pct)):0;
+      const cHtml=Array.isArray(dm.topCountries)&&dm.topCountries.length
+        ? '<div class="countries"><h5>Top countries</h5>'+dm.topCountries.map(x=>'<div class="crow"><span>'+esc(x.country)+'</span><i><em style="width:'+(maxC?Math.max(2,100*x.pct/maxC):0).toFixed(1)+'%;background:'+chColor(c.slug)+'"></em></i><b>'+pct(x.pct)+'</b></div>').join('')+'</div>'
+        : '';
       return '<div class="demo'+sel+'" data-demo="'+esc(c.slug)+'">'+head+'<span class="badge b-active">From YouTube Studio</span></div>'
-        +'<div class="pair"><div><h5>Age brackets</h5><div class="cv"><canvas id="demoAge_'+esc(c.slug)+'"></canvas></div></div>'
-        +'<div><h5>Male / Female split</h5><div class="cv"><canvas id="demoGen_'+esc(c.slug)+'"></canvas></div></div></div>'
-        +(Array.isArray(dm.topCountries)&&dm.topCountries.length?'<div class="countries"><h5>Top countries</h5>'+dm.topCountries.map(x=>esc(x.country)+' '+pct(x.pct)).join(' · ')+'</div>':'')
-        +(dm.pulledAt?'<div class="meta">Pulled '+esc(dm.pulledAt)+'</div>':'')+'</div>';
+        +(dm.period?'<div class="meta">'+esc(dm.period)+'</div>':'')
+        +'<div class="pair"><div><h5>Age brackets</h5>'+ageHtml+'</div>'
+        +'<div><h5>Gender split'+(dm.genderPeriod && dm.genderPeriod!=='Last 28 days'?' <span class="muted">· '+esc(dm.genderPeriod)+'</span>':'')+'</h5>'+genHtml+'</div></div>'
+        +cHtml+overviewHtml(dm.overview)
+        +(dm.pulledAtText?'<div class="meta">Pulled '+esc(dm.pulledAtText)+'</div>':'')+'</div>';
     }
     if(dm.status==='not_youtube'){
       return '<div class="demo'+sel+'" data-demo="'+esc(c.slug)+'">'+head+'<span class="badge b-hold">Not available</span></div><div class="pending">No YouTube Studio audience data for this channel'+(c.status==='Terminated'?' (channel terminated).':'.')+'</div></div>';
@@ -472,14 +570,37 @@ function renderDemographics(){
       +'<div class="skel" aria-hidden="true"><div class="box"><h5>Age brackets</h5><div class="rows"><i style="width:70%"></i><i style="width:90%"></i><i style="width:55%"></i><i style="width:40%"></i><i style="width:25%"></i></div></div>'
       +'<div class="box"><h5>Male / Female</h5><div class="rows"><i style="width:80%"></i><i style="width:60%"></i></div></div></div></div>';
   }).join('');
-  // Draw real charts only when Studio data is present.
-  list.forEach(c=>{
-    const dm=(A.channels[c.slug]||{}).demographics||{};
+
+  cards.forEach(c=>{
+    const dm=dmOf(c.slug);
     if(dm.status!=='ready' || typeof Chart==='undefined') return;
     const ageEl=document.getElementById('demoAge_'+c.slug), genEl=document.getElementById('demoGen_'+c.slug);
-    if(ageEl && Array.isArray(dm.ageGroups)) demoCharts.push(new Chart(ageEl,{type:'bar',data:{labels:dm.ageGroups.map(x=>x.bracket),datasets:[{label:'% of viewers',data:dm.ageGroups.map(x=>x.pct),backgroundColor:chColor(c.slug),borderRadius:4}]},options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:x=>pct(x.raw)}}},scales:{x:{beginAtZero:true,ticks:{color:T.text,callback:v=>v+'%'},grid:{color:T.line}},y:{ticks:{color:T.text},grid:{display:false}}}}}));
-    if(genEl && Array.isArray(dm.gender)) demoCharts.push(new Chart(genEl,{type:'doughnut',data:{labels:dm.gender.map(x=>x.label),datasets:[{data:dm.gender.map(x=>x.pct),backgroundColor:['#22d3ee','#ec4899','#64748b','#f59e0b'],borderColor:T.panel,borderWidth:2}]},options:{responsive:true,maintainAspectRatio:false,cutout:'60%',plugins:{legend:{position:'bottom',labels:{color:T.text,boxWidth:12,font:{size:11}}},tooltip:{callbacks:{label:x=>x.label+': '+pct(x.raw)}}}}}));
+    if(ageEl && Array.isArray(dm.ageGroups)){
+      const mx=Math.max(...dm.ageGroups.map(x=>x.pct));
+      demoCharts.push(new Chart(ageEl,{type:'bar',data:{labels:dm.ageGroups.map(x=>x.bracket),datasets:[{label:'% of viewers',data:dm.ageGroups.map(x=>x.pct),backgroundColor:dm.ageGroups.map(x=>x.pct===mx&&mx>0?chColor(c.slug):chColor(c.slug)+'99'),borderRadius:4}]},options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:x=>pct(x.raw,1)+' of viewers'}}},scales:{x:{beginAtZero:true,suggestedMax:Math.min(100,Math.ceil((mx+10)/10)*10),ticks:{color:T.text,callback:v=>v+'%'},grid:{color:T.line}},y:{ticks:{color:T.text,font:{size:10}},grid:{display:false}}}}}));
+    }
+    if(genEl && Array.isArray(dm.gender)) demoCharts.push(new Chart(genEl,{type:'doughnut',data:{labels:dm.gender.map(x=>x.label),datasets:[{data:dm.gender.map(x=>x.pct),backgroundColor:dm.gender.map(x=>x.label==='Male'?'#22d3ee':x.label==='Female'?'#ec4899':'#64748b'),borderColor:T.panel,borderWidth:2}]},options:{responsive:true,maintainAspectRatio:false,cutout:'60%',plugins:{legend:{display:false},tooltip:{callbacks:{label:x=>x.label+': '+pct(x.raw)}}}}}));
   });
+}
+
+function overviewHtml(o){
+  if(!o) return '';
+  const items=[];
+  if(o.views!==undefined) items.push(['Views'+(o.viewsPeriod?' ('+o.viewsPeriod+')':''), fmt(o.views)]);
+  if(o.watchTimeHours!==undefined) items.push(['Watch time', Number(o.watchTimeHours).toFixed(1)+' h']);
+  if(o.subscribersGained!==undefined) items.push(['Subscribers gained', '+'+fmt(o.subscribersGained)+(o.subscribersTotal!==undefined?' ('+fmt(o.subscribersTotal)+' total)':'')]);
+  if(o.viewsLast48h!==undefined) items.push(['Views, last 48 h', fmt(o.viewsLast48h)]);
+  if(o.monthlyAudience!==undefined) items.push(['Monthly audience', fmt(o.monthlyAudience)]);
+  if(o.avgViewDuration!==undefined) items.push(['Avg view duration', o.avgViewDuration]);
+  let html='<div class="ov"><h5>YouTube Studio overview</h5><div class="ovgrid">'+items.map(([l,v])=>'<div><b>'+esc(v)+'</b><span>'+esc(l)+'</span></div>').join('')+'</div>';
+  const lines=[];
+  if(o.trafficSources) lines.push('<b>Traffic sources:</b> '+o.trafficSources.map(x=>esc(x.source)+' '+pct(x.pct,0)).join(' · '));
+  if(o.subscribedWatchTime) lines.push('<b>Watch time:</b> subscribed '+pct(o.subscribedWatchTime.subscribed)+' · not subscribed '+pct(o.subscribedWatchTime.notSubscribed));
+  if(o.watchBehavior){const w=o.watchBehavior; lines.push('<b>Watch behavior:</b> '+[['New',w.new],['Casual',w.casual],['Regular',w.regular]].filter(x=>x[1]!==undefined&&x[1]!==null).map(x=>x[0]+' '+pct(x[1])).join(' · '));}
+  if(o.viewerType) lines.push('<b>Viewers ('+esc(o.viewerType.period||'')+'):</b> new '+pct(o.viewerType.new)+' · returning '+pct(o.viewerType.returning));
+  if(o.devices) lines.push('<b>Devices:</b> '+o.devices.map(x=>esc(x.device)+' '+pct(x.pct)).join(' · '));
+  if(lines.length) html+='<div class="ovlines">'+lines.map(l=>'<div>'+l+'</div>').join('')+'</div>';
+  return html+'</div>';
 }
 </script>
 </body>

@@ -2033,11 +2033,112 @@
      "recent_vs_earlier_pct": -49.1
     },
     "demographics": {
-     "status": "pending_studio_pull",
-     "ageGroups": null,
-     "gender": null,
-     "topCountries": null,
-     "pulledAt": null
+     "status": "ready",
+     "period": "Last 28 days (Nov 20 – Dec 17, 2026)",
+     "ageStatus": "ready",
+     "ageGroups": [
+      {
+       "bracket": "13-17",
+       "pct": 20.0
+      },
+      {
+       "bracket": "18-24",
+       "pct": 14.1
+      },
+      {
+       "bracket": "25-34",
+       "pct": 29.2
+      },
+      {
+       "bracket": "35-44",
+       "pct": 25.6
+      },
+      {
+       "bracket": "45-54",
+       "pct": 9.4
+      },
+      {
+       "bracket": "55-64",
+       "pct": 1.0
+      },
+      {
+       "bracket": "65+",
+       "pct": 0.6
+      }
+     ],
+     "agePeriod": "Last 28 days",
+     "ageNote": null,
+     "gender": [
+      {
+       "label": "Male",
+       "pct": 78.8
+      },
+      {
+       "label": "Female",
+       "pct": 21.2
+      },
+      {
+       "label": "User-specified",
+       "pct": 0.0
+      }
+     ],
+     "genderPeriod": "Last 28 days",
+     "topCountries": [
+      {
+       "country": "United States",
+       "pct": 47.4
+      },
+      {
+       "country": "India",
+       "pct": 11.1
+      },
+      {
+       "country": "Philippines",
+       "pct": 5.7
+      },
+      {
+       "country": "Indonesia",
+       "pct": 3.1
+      },
+      {
+       "country": "United Kingdom",
+       "pct": 2.0
+      }
+     ],
+     "overview": {
+      "views": 13602,
+      "watchTimeHours": 53.6,
+      "subscribersGained": 56,
+      "subscribersTotal": 60,
+      "viewsLast48h": 3192,
+      "monthlyAudience": 6100,
+      "trafficSources": [
+       {
+        "source": "Suggested",
+        "pct": 58
+       },
+       {
+        "source": "Direct / unknown",
+        "pct": 16
+       },
+       {
+        "source": "Browse",
+        "pct": 16
+       }
+      ],
+      "subscribedWatchTime": {
+       "subscribed": 3.0,
+       "notSubscribed": 97.0
+      },
+      "watchBehavior": {
+       "new": 99.2,
+       "casual": 0.8,
+       "regular": 0.0
+      }
+     },
+     "pulledAt": "2026-12-18T23:05:00-05:00",
+     "pulledAtText": "Dec 18, 2026, ~11:05 PM ET",
+     "source": "YouTube Studio Analytics (channel owner), pulled live"
     }
    },
    "crossover-clash": {
@@ -2145,11 +2246,45 @@
      "recent_vs_earlier_pct": 353.5
     },
     "demographics": {
-     "status": "pending_studio_pull",
+     "status": "ready",
+     "period": "Last 28 days + Lifetime (Advanced mode)",
+     "ageStatus": "insufficient_data",
      "ageGroups": null,
-     "gender": null,
-     "topCountries": null,
-     "pulledAt": null
+     "agePeriod": null,
+     "ageNote": "YouTube Studio: \"Not enough demographic data to show this report\" (even on Lifetime).",
+     "gender": [
+      {
+       "label": "Male",
+       "pct": 60.4
+      },
+      {
+       "label": "Female",
+       "pct": 39.6
+      }
+     ],
+     "genderPeriod": "Lifetime (Advanced mode)",
+     "topCountries": [
+      {
+       "country": "United States",
+       "pct": 45.6
+      }
+     ],
+     "overview": {
+      "views": 204,
+      "viewsPeriod": "Last 28 days",
+      "watchTimeHours": 3.0,
+      "subscribersGained": 3,
+      "viewsLast48h": 56,
+      "monthlyAudience": 96,
+      "viewerType": {
+       "new": 84.3,
+       "returning": 15.7,
+       "period": "Lifetime"
+      }
+     },
+     "pulledAt": "2026-12-18T23:05:00-05:00",
+     "pulledAtText": "Dec 18, 2026, ~11:05 PM ET",
+     "source": "YouTube Studio Analytics (channel owner), pulled live"
     }
    },
    "multiverso-que-pasaria-si": {
@@ -2216,11 +2351,90 @@
      ]
     },
     "demographics": {
-     "status": "pending_studio_pull",
-     "ageGroups": null,
-     "gender": null,
-     "topCountries": null,
-     "pulledAt": null
+     "status": "ready",
+     "period": "Last 28 days (Nov 20 – Dec 17, 2026)",
+     "ageStatus": "ready",
+     "ageGroups": [
+      {
+       "bracket": "13-17",
+       "pct": 9.6
+      },
+      {
+       "bracket": "18-24",
+       "pct": 16.5
+      },
+      {
+       "bracket": "25-34",
+       "pct": 39.8
+      },
+      {
+       "bracket": "35-44",
+       "pct": 22.9
+      },
+      {
+       "bracket": "45-54",
+       "pct": 11.1
+      },
+      {
+       "bracket": "55-64",
+       "pct": 0.0
+      },
+      {
+       "bracket": "65+",
+       "pct": 0.0
+      }
+     ],
+     "agePeriod": "Last 28 days",
+     "ageNote": null,
+     "gender": [
+      {
+       "label": "Male",
+       "pct": 76.1
+      },
+      {
+       "label": "Female",
+       "pct": 23.9
+      },
+      {
+       "label": "User-specified",
+       "pct": 0.0
+      }
+     ],
+     "genderPeriod": "Last 28 days",
+     "topCountries": [
+      {
+       "country": "Mexico",
+       "pct": 44.4
+      },
+      {
+       "country": "United States",
+       "pct": 16.2
+      },
+      {
+       "country": "Argentina",
+       "pct": 6.0
+      },
+      {
+       "country": "Spain",
+       "pct": 3.6
+      },
+      {
+       "country": "Colombia",
+       "pct": 3.5
+      }
+     ],
+     "overview": {
+      "views": 795,
+      "watchTimeHours": 3.0,
+      "viewsLast48h": 1325,
+      "monthlyAudience": 427,
+      "watchBehavior": {
+       "new": 100.0
+      }
+     },
+     "pulledAt": "2026-12-18T23:05:00-05:00",
+     "pulledAtText": "Dec 18, 2026, ~11:05 PM ET",
+     "source": "YouTube Studio Analytics (channel owner), pulled live"
     }
    },
    "nuvo-cuts": {
@@ -2344,11 +2558,44 @@
      "recent_vs_earlier_pct": -84.9
     },
     "demographics": {
-     "status": "pending_studio_pull",
+     "status": "ready",
+     "period": "Last 28 days / Lifetime (Nov 19 – Dec 17, 2026)",
+     "ageStatus": "insufficient_data",
      "ageGroups": null,
-     "gender": null,
-     "topCountries": null,
-     "pulledAt": null
+     "agePeriod": null,
+     "ageNote": "YouTube Studio: \"Not enough demographic data to show this report\" (even on Lifetime).",
+     "gender": [
+      {
+       "label": "Male",
+       "pct": 37.7
+      },
+      {
+       "label": "Female",
+       "pct": 62.3
+      }
+     ],
+     "genderPeriod": "Lifetime (Advanced mode)",
+     "topCountries": [
+      {
+       "country": "United States",
+       "pct": 45.3
+      }
+     ],
+     "overview": {
+      "views": 580,
+      "watchTimeHours": 2.1,
+      "subscribersGained": 3,
+      "viewsLast48h": 4,
+      "monthlyAudience": 120,
+      "viewerType": {
+       "new": 73.3,
+       "returning": 26.7,
+       "period": "Lifetime"
+      }
+     },
+     "pulledAt": "2026-12-18T23:05:00-05:00",
+     "pulledAtText": "Dec 18, 2026, ~11:05 PM ET",
+     "source": "YouTube Studio Analytics (channel owner), pulled live"
     }
    },
    "miami-moms": {
@@ -2484,11 +2731,90 @@
      "recent_vs_earlier_pct": -59.9
     },
     "demographics": {
-     "status": "pending_studio_pull",
-     "ageGroups": null,
-     "gender": null,
-     "topCountries": null,
-     "pulledAt": null
+     "status": "ready",
+     "period": "Last 28 days / Lifetime (Nov 28 – Dec 17, 2026)",
+     "ageStatus": "ready",
+     "ageGroups": [
+      {
+       "bracket": "13-17",
+       "pct": 0.0
+      },
+      {
+       "bracket": "18-24",
+       "pct": 0.0
+      },
+      {
+       "bracket": "25-34",
+       "pct": 0.0
+      },
+      {
+       "bracket": "35-44",
+       "pct": 100.0
+      },
+      {
+       "bracket": "45-54",
+       "pct": 0.0
+      },
+      {
+       "bracket": "55-64",
+       "pct": 0.0
+      },
+      {
+       "bracket": "65+",
+       "pct": 0.0
+      }
+     ],
+     "agePeriod": "Last 28 days / Lifetime",
+     "ageNote": null,
+     "gender": [
+      {
+       "label": "Male",
+       "pct": 100.0
+      },
+      {
+       "label": "Female",
+       "pct": 0.0
+      },
+      {
+       "label": "User-specified",
+       "pct": 0.0
+      }
+     ],
+     "genderPeriod": "Last 28 days / Lifetime",
+     "topCountries": [
+      {
+       "country": "United States",
+       "pct": 42.2
+      }
+     ],
+     "overview": {
+      "views": 206,
+      "watchTimeHours": 1.9,
+      "subscribersGained": 3,
+      "avgViewDuration": "0:48",
+      "monthlyAudience": 35,
+      "devices": [
+       {
+        "device": "Mobile",
+        "pct": 77.5
+       },
+       {
+        "device": "Computer",
+        "pct": 20.8
+       },
+       {
+        "device": "TV",
+        "pct": 1.6
+       },
+       {
+        "device": "Tablet",
+        "pct": 0.1
+       }
+      ]
+     },
+     "pulledAt": "2026-12-18T23:05:00-05:00",
+     "pulledAtText": "Dec 18, 2026, ~11:05 PM ET",
+     "source": "YouTube Studio Analytics (channel owner), pulled live"
     }
    },
    "flipped-classics": {
@@ -2637,10 +2963,12 @@
   },
   "demographics_schema": {
    "status": "pending_studio_pull | ready | not_youtube (no YouTube channel, or channel terminated)",
+   "ageStatus": "ready | insufficient_data (Studio: not enough demographic data)",
    "ageGroups": "[{bracket, pct}] or null",
    "gender": "[{label, pct}] or null",
    "topCountries": "[{country, pct}] or null",
    "pulledAt": "ISO timestamp or null"
-  }
+  },
+  "studio_pulled_at_et": "2026-12-18T23:05:00-05:00"
  }
 }
