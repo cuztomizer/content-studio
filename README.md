@@ -38,9 +38,18 @@ channels/
   history-after-dark/
   flipped-classics/
   untold-files/
+docs/                  GitHub Pages observability dashboard + studio docs
+  index.html, data.json
+  ACCOUNT_GROUPINGS.md
+  ARCHITECTURE.md
 ```
 
 Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity, tone, visual/audio standards, Do's and Don'ts) and `RUNBOOK.md` (step-by-step production through approval and publishing).
+
+## Studio docs
+- [Channel & Account Groupings](docs/ACCOUNT_GROUPINGS.md): which channels share a Google account (non-PII labels only), the terminated-account case study, and the Account Isolation Rule.
+- [Interim Architecture: Direct Path](docs/ARCHITECTURE.md): the locked Dec 19, 2026 setup. Content Creation Lead runs production, observability and this Markdown vault; Arbiter connects directly to `content-studio` (no Marketiz in the middle yet), runs the Mongo + Qdrant learning layer, and writes approved learnings back into the Markdown knowledge base.
+- [Observability dashboard](https://cuztomizer.github.io/content-studio/) (data feed: [`docs/data.json`](docs/data.json)).
 
 ## Skills catalog
 
