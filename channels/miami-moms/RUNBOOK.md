@@ -9,6 +9,7 @@
 
 ## 3. Visuals (Station 2)
 - Carousel slides, blog images, and vertical short-form visuals. Keep text readable on phones.
+- If a presenter or character speaks on camera, animate mouth movement natively while generating the clip. **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 
 ## 4. Audio (Station 3)
 - For Reels/Shorts: voiceover or music; run audible-audio QA. Must PASS.

@@ -10,9 +10,10 @@ Status: **on hold**. Use this when Gabriel restarts the channel.
 
 ## 3. Visuals & animation (Station 2)
 - Original characters, consistent designs, smooth pacing.
+- Animate speaking characters' mouth movement **natively while generating each shot**. **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 
 ## 4. Audio & lip-sync (Station 3)
-- Voices, music, lip-sync; run audible-audio QA. Must PASS.
+- Voices, music, mix. Check the native mouth movement from Station 2; **no post-hoc lip sync** (bad shots go back to Station 2 to regenerate). Run audible-audio QA. Must PASS.
 
 ## 5. Assembly & QA (Station 4)
 - Final export, captions, QA checklist.

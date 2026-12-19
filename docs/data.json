@@ -1161,5 +1161,40 @@
    "when": "~9 PM ET (proposed)",
    "rule": "Approval required; time not confirmed by Gabriel"
   }
- ]
+ ],
+ "pipeline": [
+  {
+   "stage": "Station 1",
+   "name": "Script & Story",
+   "description": "Hooks, story and Shorts script. Optional Comedy Studio punch-up pass."
+  },
+  {
+   "stage": "Station 2",
+   "name": "Visuals & Animation",
+   "description": "Character-accurate stills and calm, anime-style animation. Native generation-time mouth movement for speaking characters. Custom thumbnail."
+  },
+  {
+   "stage": "Station 3",
+   "name": "Audio & Lip-Sync",
+   "description": "Voiceover, YouTube Audio Library music, mix, voice-driven eye glow for masked characters. No post-hoc lip sync. Mandatory audible-audio QA."
+  },
+  {
+   "stage": "Station 4",
+   "name": "Assembly & QA",
+   "description": "Edit, captions, render, character and sync checks."
+  },
+  {
+   "stage": "Gate",
+   "name": "Pre-Publish Approval",
+   "description": "Finished video, thumbnail and title go to Gabriel for review."
+  },
+  {
+   "stage": "Publish",
+   "name": "Publish Public",
+   "description": "Only after approval, respecting the 8-hour gap and max 2/day rule."
+  }
+ ],
+ "rules": {
+  "lip_sync": "No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing."
+ }
 }

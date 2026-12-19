@@ -10,6 +10,7 @@ A home for many different original AI-animated stories and original AI character
 
 ## Audio standards
 - Audible dialogue and music; mandatory audible-audio QA pass.
+- **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 
 ## Do's
 - Keep series continuity and character development across episodes.
@@ -18,3 +19,4 @@ A home for many different original AI-animated stories and original AI character
 ## Don'ts
 - Don't publish anything while the channel is on hold without Gabriel's explicit go.
 - Don't post Nuvo Cuts comments on Multiverse What Ifs videos (or the reverse).
+- Don't add or fix lip sync in post-processing on already-generated video; regenerate the shot in Station 2 instead.

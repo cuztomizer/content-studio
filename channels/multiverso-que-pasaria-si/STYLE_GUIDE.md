@@ -9,7 +9,8 @@ The Spanish-language home for Multiverse What Ifs Shorts: same stories, same cha
 
 ## Visual standards
 - Keep the approved Multiverse What Ifs picture: 1080x1920, 30 fps, on-model characters, calm anime motion.
-- Re-sync lip movement / Doom's eye glow to the **Spanish** audio.
+- Unmasked mouths are **animated natively to the Spanish lines at video-generation time in Station 2**; Doom's still mask gets a voice-driven eye glow timed to the Spanish audio.
+- **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 - **Strong custom thumbnail**, with Spanish text if it has text.
 
 ## Audio standards
@@ -20,9 +21,11 @@ The Spanish-language home for Multiverse What Ifs Shorts: same stories, same cha
 ## Do's
 - Start from an approved Multiverse What Ifs Short.
 - Keep character timing aligned with the Spanish lines.
+- Generate (or regenerate) speaking shots so the mouth movement matches the Spanish dialogue from the start.
 - Post comments unpinned.
 
 ## Don'ts
 - Don't publish without Gabriel's approval.
 - Don't leave English audio or captions in by mistake.
 - Don't chase phone verification or retry pins.
+- Don't reuse English-synced mouths and retrofit Spanish lip sync in post-processing; regenerate speaking shots with the Spanish lines instead.

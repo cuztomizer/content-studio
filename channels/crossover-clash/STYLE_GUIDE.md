@@ -18,6 +18,7 @@ Marvel vs DC crossover battles that answer "Who wins?". Dramatic, fun, easy to f
 ## Audio standards
 - Audible dialogue, music and effects; final mix around -14 LUFS.
 - **Lip-sync must be good**; Gabriel flagged weak lip-sync on the Superman Short.
+- **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 - Mandatory audible-audio QA pass.
 - End with **"Subscribe to Crossover Clash... for the next clash."**
 
@@ -32,3 +33,4 @@ Marvel vs DC crossover battles that answer "Who wins?". Dramatic, fun, easy to f
 - Don't chase phone verification or retry pins.
 - Don't publish without Gabriel's approval.
 - Don't post low-quality or off-model character videos.
+- Don't add or fix lip sync in post-processing on already-generated video; regenerate the shot in Station 2 instead.

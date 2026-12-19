@@ -169,14 +169,15 @@ function render(){
   document.querySelectorAll('#vtable th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k; if(sortKey===k) sortDir = sortDir==='asc'?'desc':'asc'; else {sortKey=k; sortDir = (k==='title'||k==='channel')?'asc':'desc';} renderVideos();});
   renderVideos();
 
-  const stages=[
-    ['Station 1','Script & Story','Hooks, story and Shorts script. Optional Comedy Studio punch-up pass.',''],
-    ['Station 2','Visuals & Animation','Character-accurate stills and calm, anime-style animation. Custom thumbnail.',''],
-    ['Station 3','Audio & Lip-Sync','Voiceover, YouTube Audio Library music, lip sync. Mandatory audible-audio QA.',''],
-    ['Station 4','Assembly & QA','Edit, captions, render, character and sync checks.',''],
-    ['Gate','Pre-Publish Approval','Finished video, thumbnail and title go to Gabriel for review.',  'gate'],
-    ['Publish','Publish Public','Only after approval, respecting the 8-hour gap and max 2/day rule.','pub'],
-  ];
+  const cls={'Gate':'gate','Publish':'pub'};
+  const stages=(D.pipeline&&D.pipeline.length?D.pipeline:[
+    {stage:'Station 1',name:'Script & Story',description:'Hooks, story and Shorts script. Optional Comedy Studio punch-up pass.'},
+    {stage:'Station 2',name:'Visuals & Animation',description:'Character-accurate stills and calm, anime-style animation. Native generation-time mouth movement for speaking characters. Custom thumbnail.'},
+    {stage:'Station 3',name:'Audio & Lip-Sync',description:'Voiceover, YouTube Audio Library music, mix, voice-driven eye glow for masked characters. No post-hoc lip sync. Mandatory audible-audio QA.'},
+    {stage:'Station 4',name:'Assembly & QA',description:'Edit, captions, render, character and sync checks.'},
+    {stage:'Gate',name:'Pre-Publish Approval',description:'Finished video, thumbnail and title go to Gabriel for review.'},
+    {stage:'Publish',name:'Publish Public',description:'Only after approval, respecting the 8-hour gap and max 2/day rule.'},
+  ]).map(s=>[s.stage,s.name,s.description,cls[s.stage]||'']);
   document.getElementById('pipe').innerHTML = stages.map((s,i)=>'<div class="stage '+s[3]+'"><div class="n">'+s[0]+'</div><h4>'+s[1]+'</h4><p>'+s[2]+'</p></div>'+(i<stages.length-1?'<div class="arrow">→</div>':'')).join('');
   document.getElementById('routines').innerHTML = D.routines.map(r=>'<div class="card"><h3 style="font-size:.95rem">'+esc(r.name)+'</h3><div class="meta"><b>When:</b> '+esc(r.when)+'</div><div class="meta">'+esc(r.rule)+'</div></div>').join('');
 

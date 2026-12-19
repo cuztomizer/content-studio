@@ -10,10 +10,12 @@ Every video moves through four stations, orchestrated by the studio bot:
 |---|---|---|---|---|
 | 1 | Script & Story | Script & Story | Format pick (recap/explanation, What If, sitcom, battle, dub, roundup), beat-by-beat script, hook, titles, thumbnail concept, description, comment draft | [`skills/script-and-story`](skills/script-and-story) |
 | – | Optional punch-up | Comedy Studio | Punchier lines and hooks | – |
-| 2 | Visuals & Animation | Visuals & Animation | On-model character stills and clips (1080x1920), calm motion, bridged cuts, custom vertical thumbnail | [`skills/visuals-and-animation`](skills/visuals-and-animation) |
-| 3 | Audio & Lip-Sync | Audio & Lip-Sync | Voices, lip-sync or masked-character eye glow, music mix, **mandatory audible-audio QA** | [`skills/audio-and-lip-sync`](skills/audio-and-lip-sync) |
+| 2 | Visuals & Animation | Visuals & Animation | On-model character stills and clips (1080x1920), calm motion, bridged cuts, custom vertical thumbnail, **native generation-time mouth movement for speaking characters** | [`skills/visuals-and-animation`](skills/visuals-and-animation) |
+| 3 | Audio & Lip-Sync | Audio & Lip-Sync | Voiceover/TTS, YouTube Audio Library music, SFX, -14 LUFS mix, voice-driven eye-glow timing for masked characters, **mandatory audible-audio QA**. No post-hoc lip sync | [`skills/audio-and-lip-sync`](skills/audio-and-lip-sync) |
 | 4 | Assembly & QA | Assembly & QA | Final 1080x1920 30 fps export, captions, full video + audio QA, metadata | [`skills/assembly-and-qa`](skills/assembly-and-qa) |
 | ✓ | Pre-publish approval | Gabriel | Finished video, thumbnail and title go to Gabriel in chat. Nothing publishes without his OK | – |
+
+**Lip-sync rule (permanent, Dec 18, 2026):** No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing. Masked characters (Doctor Doom, Doombots) keep a completely still metallic mask with voice-driven eye glow on the spoken words.
 
 ## Repository layout
 

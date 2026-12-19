@@ -25,6 +25,7 @@ Future studios (History, Comedy, Hollywood, Music, News) get a new folder from t
 - Every finished video goes to Gabriel in chat (video, thumbnail, title) for approval before publishing. Never auto-publish.
 - Never delete a live video or comment unless Gabriel clearly says to.
 - Paid generation (e.g. Runway credits) only when Gabriel explicitly approves it for that job.
+- **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.** Masked characters (Doctor Doom, Doombots) keep a still metallic mask with voice-driven eye glow.
 
 ---
 
@@ -65,11 +66,14 @@ Future studios (History, Comedy, Hollywood, Music, News) get a new folder from t
 ## Audio standards
 <voices, music source, loudness target, lip-sync rules>
 
+**No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
+
 ## Do's
 - ...
 
 ## Don'ts
 - ...
+- Don't add or fix lip sync in post-processing on already-generated video.
 ```
 
 ## Template: `channels/<channel-slug>/RUNBOOK.md`
@@ -79,8 +83,8 @@ Future studios (History, Comedy, Hollywood, Music, News) get a new folder from t
 
 1. Idea & script (Station 1: Script & Story)
 2. Optional punch-up (Comedy Studio)
-3. Visuals & animation (Station 2)
-4. Audio & lip-sync + audible-audio QA (Station 3)
+3. Visuals & animation (Station 2): animate speaking characters' mouth movement natively while generating each shot
+4. Audio & lip-sync + audible-audio QA (Station 3): voices, music, mix, masked-character eye-glow timing; no post-hoc lip sync
 5. Assembly & QA (Station 4)
 6. Pre-publish approval (Gabriel in chat: video, thumbnail, title)
 7. Publish & spacing rules

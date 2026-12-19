@@ -13,6 +13,7 @@ A warm, helpful local guide for Miami-area parents: what's happening this weeken
 
 ## Audio standards
 - For short-form video: clear voiceover or music, audible, with the audible-audio QA pass.
+- If a presenter or character speaks on camera: **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 
 ## Do's
 - Verify every event against its official source and link it.

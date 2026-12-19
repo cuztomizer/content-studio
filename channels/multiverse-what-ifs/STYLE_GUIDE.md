@@ -21,13 +21,14 @@ Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the
 - **No boot jets, no blood, no swearing.**
 - Motion is **anime-style: calm and smooth**, not drastic, especially in fights.
 - Pacing: about **7-11 cuts per 10 seconds**, voice lines start a few frames before the picture cut, mix pans and pull-outs. Zoom is not motion: every cut lands on a new keyframe or clip. Bridge scene changes so it never looks like a slideshow.
-- Unmasked characters: mouth/chin movement clearly visible at phone size and in sync.
+- Unmasked characters: mouth/chin movement clearly visible at phone size and in sync, **animated natively at video-generation time in Station 2**.
 - **Strong custom vertical thumbnail** for every Short.
 
 ## Audio standards
 - Clear, audible dialogue and music. Music **only from the YouTube Audio Library** (no Pixabay, no code-generated scores).
 - Final mix at **-14 LUFS**, true peak <= -1 dBTP, no static/hiss/crackle.
 - Mandatory audible-audio QA pass.
+- **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 - Every Short ends with Doom saying **"Subscribe... or face my displeasure."**
 
 ## Do's
@@ -39,6 +40,7 @@ Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the
 
 ## Don'ts
 - Don't publish a silent video or one with missing/bad lip-sync.
+- Don't add or fix lip sync in post-processing on already-generated video; regenerate the shot in Station 2 instead.
 - Don't add a moving jaw to Doom's mask.
 - Don't show Doom defeated at the end.
 - Don't make Thor heavy, give Apocalypse a second portal or have him run, or give anyone boot jets.

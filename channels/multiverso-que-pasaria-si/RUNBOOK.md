@@ -8,12 +8,14 @@
 - Check the Spanish jokes still land; adjust wording rather than translating literally.
 
 ## 3. Visuals (Station 2)
-- Reuse the source visuals. Replace any on-screen English text with Spanish.
+- Reuse source visuals only for shots without unmasked speaking. **Regenerate every shot where an unmasked character speaks, animating the mouth natively to the Spanish line at video-generation time.** **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
+- Replace any on-screen English text with Spanish.
 - Make the custom thumbnail.
 
 ## 4. Audio & lip-sync (Station 3)
 - Generate Spanish voices per character (see vendored `elevenlabs/dubbing` or TTS skills).
-- Re-sync unmasked mouths and Doom's eye glow to the Spanish lines.
+- Time Doom's voice-driven eye glow to the Spanish lines (mask stays still).
+- Check that unmasked mouths from Station 2 match the Spanish lines at phone size. **No post-hoc lip sync**; if a mouth doesn't match, send the shot back to Station 2 to regenerate.
 - Mix to about -14 LUFS; run audible-audio QA. Must PASS.
 
 ## 5. Assembly & QA (Station 4)
@@ -23,7 +25,7 @@
 - Send Gabriel in chat: video, thumbnail, Spanish title, description, comment draft, QA results. Wait for his OK.
 
 ## 7. Publish & spacing
-- Post only after approval; avoid posting right next to another Short on this channel.
+- Post only after approval; keep at least **8 hours** between any two Shorts on this channel.
 
 ## 8. After publishing
 - Post the Spanish comment unpinned.

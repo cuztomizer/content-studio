@@ -1,6 +1,6 @@
 ---
 name: studio-character-consistency-and-thumbnails
-description: Station 2 (Visuals & Animation) checklist for keeping every character on-model across shots, keeping characters who share a scene together in one frame, calm anime-style motion, and a strong custom vertical thumbnail. Use for every studio Short.
+description: Station 2 (Visuals & Animation) checklist for keeping every character on-model across shots, keeping characters who share a scene together in one frame, calm anime-style motion, native generation-time mouth movement for speaking characters, and a strong custom vertical thumbnail. Use for every studio Short.
 ---
 
 # Character Consistency & Thumbnails (Station 2: Visuals & Animation)
@@ -23,10 +23,19 @@ Custom studio skill. Pair with vendored `character-consistency`, `thumbnail-desi
 - Bridge scene changes with a match cut, continuing motion, or a short connecting shot so it never feels like a slideshow.
 - Vertical 1080x1920, 30 fps unless the channel says otherwise.
 
-## 3. Custom thumbnail (required for every Short)
+## 3. Generation-time mouth movement (permanent rule)
+- **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.** (Gabriel, Dec 18, 2026, after the Sinister video's post-hoc lip sync made the mouth look funky.)
+- Station 2 (Visuals & Animation) **owns** native mouth movement. Unmasked speaking characters get their mouth/chin movement **animated during visuals/video generation**, timed to the line they speak in the final language of the video (English, or Spanish for Multiverso dubs).
+- Generate each speaking shot with the speaker's line in mind (audio-driven generation, or a prompt that has the character speaking that line). Mouth or chin movement must be **clearly visible at phone size**, match the words, and be neither too subtle nor jittery.
+- Silent characters keep their mouths closed while others talk.
+- Never hand a shot to a post-processing lip-sync tool (e.g. the vendored `lipsync` API) to add or fix mouth movement afterwards. If a shot's mouth movement is wrong, **regenerate the shot** in Station 2.
+- **Masked characters (Doctor Doom, Doombots):** keep a **completely still metallic mask** (no moving jaw, no jaw plate, no mouth shapes, no cracks). Speech is shown with a **voice-driven eye glow** on the spoken words, timed by Station 3.
+- In the handoff, note per shot: speaker, masked vs unmasked, the line, and that native mouth movement was generated (or N/A).
+
+## 4. Custom thumbnail (required for every Short)
 - Vertical custom thumbnail, readable at phone size: 1-2 characters, clear faces/masks, high contrast, 2-4 words max.
 - Characters must be on-model. No spoiler of the twist.
 - Export and check it at small size before handoff.
 
-## 4. Handoff to Station 3
+## 5. Handoff to Station 3
 Pass the shot list with clip paths, the character registry, and the thumbnail. Flag masked vs unmasked speakers per shot.

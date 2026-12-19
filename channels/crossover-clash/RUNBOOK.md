@@ -11,11 +11,13 @@
 ## 3. Visuals & animation (Station 2)
 - Lock character designs; check signature details and any movie look Gabriel named.
 - Generate vertical shots with both fighters in frame; calm motion, bridged cuts.
+- Animate speaking unmasked characters' mouth movement **natively while generating each shot**. **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 - Make the custom thumbnail.
 - Runway or other paid generation only if Gabriel explicitly approves it for this video.
 
 ## 4. Audio & lip-sync (Station 3)
-- Voices, battle SFX, music. Lip-sync every speaking unmasked character; masked characters follow the still-mask rule.
+- Voices, battle SFX, music, -14 LUFS mix.
+- Check that every speaking unmasked character has native mouth movement from Station 2; masked characters follow the still-mask rule with voice-driven eye glow timed by Station 3. **No post-hoc lip sync**; bad shots go back to Station 2 to regenerate.
 - Run audible-audio QA. Must PASS.
 
 ## 5. Assembly & QA (Station 4)

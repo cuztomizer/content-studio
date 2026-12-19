@@ -16,11 +16,13 @@ Orchestrated by Multiverse Studio through the 4-station line. No History Studio 
 - If Gabriel asked to review stills, stop and show them before animating.
 - Generate 1080x1920 shots: calm anime motion, 7-11 cuts/10 s, new keyframe per cut, bridged scene changes, characters together in shared scenes.
 - Check character rules: still uncracked Doom mask, Apocalypse one portal and never runs, Magneto levitates, no boot jets or blood.
+- Animate unmasked speakers' mouth/chin movement **natively while generating each shot**, timed to their line. **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 - Make the custom vertical thumbnail.
 
 ## 4. Audio & lip-sync (Station 3)
 - Generate voices; mix YouTube Audio Library music to -14 LUFS.
-- Doom/Doombots: still mask + eye glow on words. Unmasked: visible mouth/chin sync.
+- Doom/Doombots: still mask + voice-driven eye glow on words (Station 3 sets the eye-glow timing).
+- Unmasked: confirm the native mouth/chin sync from Station 2 is visible at phone size. **No post-hoc lip sync**; if it's bad, send the shot back to Station 2 to regenerate.
 - Run `studio-audible-audio-qa` (`scripts/audio_qa.py`). Must PASS.
 
 ## 5. Assembly & QA (Station 4)
