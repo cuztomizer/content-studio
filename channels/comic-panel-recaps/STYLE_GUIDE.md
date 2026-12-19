@@ -40,6 +40,7 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 - One narrator, third person, past tense, **190-230 words per minute** (A 212, B 224).
 - **No silence of 0.3 s or more** (test the final mix at -30 dB).
 - **No music bed** by default (A and B have none). Sound effects on action lines only.
+- A music bed is allowed only as a logged test, and the track must come **only from the YouTube Audio Library** (no Pixabay, no code-generated scores), as on the other channels.
 - Check every proper name by ear before the render. The benchmark's mispronounced villain name drew dozens of mocking comments.
 - Final mix at **-14 LUFS**, true peak <= -1 dBTP. The benchmarks sit near -25 LUFS; do not copy that.
 - Mandatory audible-audio QA pass.
