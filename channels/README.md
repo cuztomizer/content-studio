@@ -19,6 +19,7 @@ Each channel (or studio brand) gets its own folder with the same three files:
 | [history-after-dark](history-after-dark/README.md) | History After Dark with Scarlett (@scarlettafterdk) | Active |
 | [flipped-classics](flipped-classics/README.md) | Flipped Classics (@FlippedClassics) | Terminated on YouTube |
 | [untold-files](untold-files/README.md) | Untold Files (Instagram & X @getuntoldfiles) | Active brand, no YouTube yet |
+| [comic-panel-recaps](comic-panel-recaps/README.md) | Comic-panel recap channel (handle TBD) | Planned: draft Style Guide and Runbook only |
 
 Future studios (Comedy, News) get a new folder from the template below.
 
