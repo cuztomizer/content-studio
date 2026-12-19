@@ -21,6 +21,7 @@ Marvel vs DC crossover battles that answer "Who wins?". Dramatic, fun, easy to f
 - **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 - Mandatory audible-audio QA pass.
 - End with **"Subscribe to Crossover Clash... for the next clash."**
+- Never use Doctor Doom's `"Subscribe... or face my displeasure."` (or the Spanish `"Suscríbete... o enfrenta mi ira."`). That slogan belongs only to Doom on Multiverse What Ifs / Multiverso.
 
 ## Do's
 - Make the winner and the reason clear.
@@ -34,3 +35,4 @@ Marvel vs DC crossover battles that answer "Who wins?". Dramatic, fun, easy to f
 - Don't publish without Gabriel's approval.
 - Don't post low-quality or off-model character videos.
 - Don't add or fix lip sync in post-processing on already-generated video; regenerate the shot in Station 2 instead.
+- Don't use Doctor Doom's Multiverse closer on this channel.

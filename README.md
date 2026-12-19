@@ -17,6 +17,8 @@ Every video moves through four stations, orchestrated by the studio bot:
 
 **Lip-sync rule (permanent, Dec 18, 2026):** No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing. Masked characters (Doctor Doom, Doombots) keep a completely still metallic mask with voice-driven eye glow on the spoken words.
 
+**Closer rule (Gabriel, Dec 19, 2026):** `"Subscribe... or face my displeasure."` is exclusively Doctor Doom's signature line. Only our Doctor Doom character may speak it, and only on Multiverse What Ifs (`@MultiverseWhatIfs`). The Spanish Doom delivery `"Suscríbete... o enfrenta mi ira."` is only for `@MultiversoQuePasariaSi`. Never use this slogan on Comics Lane Truth (`@comicslanetruth`), Crossover Clash, or any other channel. Comics Lane Truth Shorts end on the final story beat or twist with no CTA, so the Short loops naturally. Full closer table: [`channels/README.md`](channels/README.md).
+
 ## Repository layout
 
 ```
@@ -33,6 +35,7 @@ channels/
   multiverse-what-ifs/
   crossover-clash/
   multiverso-que-pasaria-si/
+  comic-panel-recaps/    Comics Lane Truth (@comicslanetruth)
   nuvo-cuts/
   miami-moms/
   history-after-dark/

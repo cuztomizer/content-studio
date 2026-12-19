@@ -29,7 +29,7 @@ Last updated: Dec 19, 2026.
 
 | Channel | Handle | Status | Notes |
 |---|---|---|---|
-| Pure Comic-Panel Recap Channel (planned) | TBD | Planned / pending new Google account creation | Dedicated full-bleed comic-panel recap Shorts channel, following the INFINITE VERSUS SHOWDOWN benchmark style in [the benchmark study](../handoffs/to-arbiter/2026-12-19-comic-shorts-benchmark-infinite-versus.md) |
+| [Comics Lane Truth](../channels/comic-panel-recaps/README.md) | [@comicslanetruth](https://www.youtube.com/@comicslanetruth) | Live | Real-comic-panel Shorts. Channel ID `UC0sx8Nhw-RDfvFj2TK7yDmg`. Format rules follow the INFINITE VERSUS SHOWDOWN benchmark style in [the benchmark study](../handoffs/to-arbiter/2026-12-19-comic-shorts-benchmark-infinite-versus.md). Shorts end on the final story beat or twist with no CTA and no Doom closer |
 
 **Account placement:** a **new dedicated Google account is recommended**. Do not place this channel on Studio Account A alongside flagship Multiverse What Ifs, so any copyright claim, strike or termination on comic-art content stays isolated from the flagship hub (blast-radius risk).
 

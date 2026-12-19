@@ -19,7 +19,7 @@ Each channel (or studio brand) gets its own folder with the same three files:
 | [history-after-dark](history-after-dark/README.md) | History After Dark with Scarlett (@scarlettafterdk) | Active |
 | [flipped-classics](flipped-classics/README.md) | Flipped Classics (@FlippedClassics) | Terminated on YouTube |
 | [untold-files](untold-files/README.md) | Untold Files (Instagram & X @getuntoldfiles) | Active brand, no YouTube yet |
-| [comic-panel-recaps](comic-panel-recaps/README.md) | Comic-panel recap channel (handle TBD) | Planned: draft Style Guide and Runbook only |
+| [comic-panel-recaps](comic-panel-recaps/README.md) | Comics Lane Truth (@comicslanetruth) | Live: real-comic-panel Shorts |
 
 Future studios (Comedy, News) get a new folder from the template below.
 
@@ -30,6 +30,25 @@ Future studios (Comedy, News) get a new folder from the template below.
 - Never delete a live video or comment unless Gabriel clearly says to.
 - Paid generation (e.g. Runway credits) only when Gabriel explicitly approves it for that job.
 - **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.** Masked characters (Doctor Doom, Doombots) keep a still metallic mask with voice-driven eye glow.
+
+## Channel closers (Gabriel, Dec 19, 2026)
+
+Use **only** the closer listed for that channel. Doctor Doom's signature line is channel-locked.
+
+**`"Subscribe... or face my displeasure."` is exclusively Doctor Doom's signature line.**
+- Only **our Doctor Doom character** may speak it. A generic narrator, host, or any other character never says it.
+- It belongs **only** on Multiverse What Ifs (`@MultiverseWhatIfs`).
+- The Spanish counterpart `"Suscríbete... o enfrenta mi ira."` belongs **only** on Multiverso ¿Qué Pasaría Si? (`@MultiversoQuePasariaSi`), and **only when Doom himself is delivering it**.
+- Never use this slogan on Comics Lane Truth (`@comicslanetruth`), Crossover Clash (`@CrossoverClashes`), or any other channel.
+
+| Channel | Handle | Closer | Who may speak it |
+|---|---|---|---|
+| Multiverse What Ifs | @MultiverseWhatIfs | `"Subscribe... or face my displeasure."` | **Doctor Doom only**, in character, as the last line |
+| Multiverso ¿Qué Pasaría Si? | @MultiversoQuePasariaSi | `"Suscríbete... o enfrenta mi ira."` | **Doctor Doom only**, in character, as the last line |
+| Crossover Clash | @CrossoverClashes | `"Subscribe to Crossover Clash... for the next clash."` | This channel's own closer. Never Doom's line |
+| Comics Lane Truth | @comicslanetruth | **None.** End on the final story beat or twist, with no CTA, so the Short loops | No closer speaker. Never Doom's line |
+| History After Dark with Scarlett | @scarlettafterdk | `"Follow me... every map has a secret."` plus the follow end card | Scarlett Vale. Never Doom's line |
+| Every other channel or brand | see that folder | That channel's Style Guide / README only | Never Doom's line |
 
 ---
 
@@ -46,7 +65,7 @@ Future studios (Comedy, News) get a new folder from the template below.
 | Status | Active / On hold |
 | Owner / studio | <studio bot> |
 | Schedule | <cadence and times, ET> |
-| Closer | "<exact subscribe line>" |
+| Closer | "<exact subscribe line, or none — follow the Channel closers table above>" |
 | Comments | pinned / unpinned, posted from <channel> |
 
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)

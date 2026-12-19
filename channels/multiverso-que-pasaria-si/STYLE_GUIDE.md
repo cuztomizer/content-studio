@@ -16,10 +16,17 @@ The Spanish-language home for Multiverse What Ifs Shorts: same stories, same cha
 ## Audio standards
 - Spanish voice tracks matched to each character; same music bed as the source unless it causes a claim.
 - Final mix around -14 LUFS; mandatory audible-audio QA pass.
-- Spanish version of the Doom closer, consistent from video to video.
+- Every Short ends with **Doctor Doom himself** saying **"Suscríbete... o enfrenta mi ira."** This is the Spanish form of Doom's signature closer, consistent from video to video.
+
+## Closer rule (Gabriel, Dec 19, 2026)
+- **"Suscríbete... o enfrenta mi ira."** is Doctor Doom's signature line in Spanish. Only **our Doctor Doom character** may speak it, and only when Doom himself is delivering it.
+- A generic narrator or any other character never says it.
+- This line belongs **only** on `@MultiversoQuePasariaSi` (English Doom closer only on `@MultiverseWhatIfs`).
+- Never reuse this slogan on Comics Lane Truth (`@comicslanetruth`), Crossover Clash, or any other channel.
 
 ## Do's
 - Start from an approved Multiverse What Ifs Short.
+- End every Short with Doctor Doom himself speaking **"Suscríbete... o enfrenta mi ira."**
 - Keep character timing aligned with the Spanish lines.
 - Generate (or regenerate) speaking shots so the mouth movement matches the Spanish dialogue from the start.
 - Post comments unpinned.
@@ -29,3 +36,5 @@ The Spanish-language home for Multiverse What Ifs Shorts: same stories, same cha
 - Don't leave English audio or captions in by mistake.
 - Don't chase phone verification or retry pins.
 - Don't reuse English-synced mouths and retrofit Spanish lip sync in post-processing; regenerate speaking shots with the Spanish lines instead.
+- Don't let a narrator or any character other than Doctor Doom speak **"Suscríbete... o enfrenta mi ira."**
+- Don't reuse Doom's closer on any other channel.
