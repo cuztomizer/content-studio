@@ -14,11 +14,24 @@ Last updated: Dec 19, 2026.
 | [Nuvo Cuts](../channels/nuvo-cuts/README.md) | @Nuvocuts | On hold | Clips and original story series |
 | [Untold Files](../channels/untold-files/README.md) | @getuntoldfiles (Instagram & X) | Active brand | Hollywood Studio; shares this account by choice; no YouTube channel yet |
 
+**Inactive / non-YouTube social accounts tied to Nuvo Cuts (Studio Account A):**
+
+- Nuvo Cuts Instagram (@nuvocuts) — **Banned**.
+- Nuvo Cuts TikTok — **Never finished**.
+
 ## Studio Account B: Isolated History Hub
 
 | Channel | Handle | Status | Notes |
 |---|---|---|---|
 | [History After Dark with Scarlett](../channels/history-after-dark/README.md) | @scarlettafterdk | Paused (conserving credits) | Kept on its own account, separate from the flagship hub |
+
+## Studio Account C (Pending — Isolated Google Account Recommended)
+
+| Channel | Handle | Status | Notes |
+|---|---|---|---|
+| Pure Comic-Panel Recap Channel (planned) | TBD | Planned / pending new Google account creation | Dedicated full-bleed comic-panel recap Shorts channel, following the INFINITE VERSUS SHOWDOWN benchmark style in [the benchmark study](../handoffs/to-arbiter/2026-12-19-comic-shorts-benchmark-infinite-versus.md) |
+
+**Account placement:** a **new dedicated Google account is recommended**. Do not place this channel on Studio Account A alongside flagship Multiverse What Ifs, so any copyright claim, strike or termination on comic-art content stays isolated from the flagship hub (blast-radius risk).
 
 ## Terminated Legacy Account: Blast-Radius Case Study
 
