@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Content Studio · Observability Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<style>
+:root{--bg:#0b0f17;--panel:#121826;--panel2:#182033;--text:#e6eaf2;--muted:#8b95a8;--line:#243049;--accent:#7c5cff;--accent2:#22d3ee;--good:#22c55e;--warn:#f59e0b;--bad:#ef4444;--hold:#64748b}
+[data-theme=light]{--bg:#f5f7fb;--panel:#ffffff;--panel2:#eef2f9;--text:#0f172a;--muted:#5b6678;--line:#dde3ee;--accent:#5b3df5}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.45}
+a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 85%,transparent);border-bottom:1px solid var(--line)}
+.bar{max-width:1280px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.2px}
+.logo span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{display:flex;gap:14px;flex-wrap:wrap;font-size:.9rem}
+nav a{color:var(--muted)}
+.spacer{flex:1}
+button,select,input{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font:inherit;font-size:.9rem}
+button{cursor:pointer}
+main{max-width:1280px;margin:auto;padding:20px}
+h2{font-size:1.15rem;margin:34px 0 12px;display:flex;align-items:center;gap:8px}
+h2 small{color:var(--muted);font-weight:400;font-size:.85rem}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi .l{color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+.kpi .v{font-size:1.7rem;font-weight:800;margin-top:4px}
+.kpi .s{color:var(--muted);font-size:.78rem;margin-top:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0;font-size:1.02rem}
+.card .handle{color:var(--muted);font-size:.85rem}
+.badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.03em}
+.b-active{background:rgba(34,197,94,.15);color:var(--good)}
+.b-hold{background:rgba(100,116,139,.2);color:var(--hold)}
+.b-onboard{background:rgba(245,158,11,.15);color:var(--warn)}
+.b-pass{background:rgba(34,197,94,.15);color:var(--good)}
+.b-warn{background:rgba(245,158,11,.15);color:var(--warn)}
+.b-fail{background:rgba(239,68,68,.15);color:var(--bad)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}
+.stats div{background:var(--panel2);border-radius:10px;padding:8px;text-align:center}
+.stats b{display:block;font-size:1.15rem}
+.stats span{color:var(--muted);font-size:.72rem}
+.meta{font-size:.82rem;color:var(--muted);margin:4px 0}
+.meta b{color:var(--text);font-weight:600}
+.links{display:flex;gap:10px;flex-wrap:wrap;font-size:.82rem;margin-top:8px}
+.charts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.chart{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;height:300px}
+.chart h4{margin:0 0 8px;font-size:.9rem;color:var(--muted)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.tablewrap{overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:.88rem}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{position:sticky;top:0;background:var(--panel2);cursor:pointer;user-select:none;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+th.num,td.num{text-align:right;font-variant-numeric:tabular-nums}
+td.t{white-space:normal;min-width:260px}
+tr:hover td{background:var(--panel2)}
+.pipe{display:flex;gap:8px;align-items:stretch;flex-wrap:wrap}
+.stage{flex:1 1 150px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;position:relative}
+.stage .n{font-size:.72rem;color:var(--accent2);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.stage h4{margin:4px 0 6px;font-size:.95rem}
+.stage p{margin:0;color:var(--muted);font-size:.8rem}
+.stage.gate{border-color:var(--warn)}
+.stage.pub{border-color:var(--good)}
+.arrow{align-self:center;color:var(--muted);font-size:1.3rem}
+.routines{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:12px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--panel2);border-radius:999px;padding:5px 12px;font-size:.82rem;cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);font-size:.8rem;border-top:1px solid var(--line)}
+@media(max-width:1000px){.kpis{grid-template-columns:repeat(3,1fr)}.charts{grid-template-columns:1fr}}
+@media(max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}.arrow{display:none}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <div class="logo"><span>Content Studio</span> · Observability</div>
+  <nav><a href="#channels">Channels</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#skills">Skills</a></nav>
+  <div class="spacer"></div>
+  <a href="https://github.com/cuztomizer/content-studio" target="_blank" rel="noopener">Repo ↗</a>
+  <button id="themeBtn" aria-label="Toggle theme">☀ Light</button>
+</div></header>
+<main>
+  <section class="kpis" id="kpis"></section>
+
+  <h2 id="channels">Channel Performance &amp; Observability</h2>
+  <div class="grid" id="channelCards"></div>
+  <div class="charts">
+    <div class="chart"><h4>Subscribers by channel</h4><canvas id="cSubs"></canvas></div>
+    <div class="chart"><h4>Channel total views (YouTube About)</h4><canvas id="cViews"></canvas></div>
+    <div class="chart"><h4>Public videos by channel</h4><canvas id="cVids"></canvas></div>
+  </div>
+
+  <h2 id="videos">Video Performance <small id="videoCount"></small></h2>
+  <div class="toolbar">
+    <input id="q" type="search" placeholder="Search titles…" style="min-width:220px">
+    <select id="chFilter"><option value="">All channels</option></select>
+    <select id="sortSel">
+      <option value="published:desc">Newest first</option>
+      <option value="views:desc">Most views</option>
+      <option value="likes:desc">Most likes</option>
+      <option value="comments:desc">Most comments</option>
+    </select>
+  </div>
+  <div class="tablewrap"><table id="vtable">
+    <thead><tr>
+      <th data-k="title">Title</th><th data-k="channel">Channel</th><th data-k="published">Published (ET)</th>
+      <th data-k="views" class="num">Views</th><th data-k="likes" class="num">Likes</th><th data-k="comments" class="num">Comments</th><th>Link</th>
+    </tr></thead><tbody></tbody>
+  </table></div>
+
+  <h2 id="pipeline">4-Station Production Line</h2>
+  <div class="pipe" id="pipe"></div>
+  <div class="routines" id="routines"></div>
+
+  <h2 id="skills">Skills Catalog <small id="skillCount"></small></h2>
+  <div class="chips" id="skillChips" style="margin-bottom:10px"></div>
+  <div class="tablewrap"><table id="stable">
+    <thead><tr><th>Skill</th><th>Source repo</th><th>Station</th><th>Installs</th><th>Security audits (skills.sh)</th><th>Link</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+</main>
+<footer id="foot"></footer>
+<script>
+const fmt = n => (n===null||n===undefined) ? '—' : Number(n).toLocaleString('en-US');
+const esc = s => String(s??'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const STATIONS = {'script-and-story':'1 · Script & Story','visuals-and-animation':'2 · Visuals & Animation','audio-and-lip-sync':'3 · Audio & Lip-Sync','assembly-and-qa':'4 · Assembly & QA'};
+const COLORS = ['#7c5cff','#22d3ee','#f59e0b','#64748b','#ec4899'];
+let D, charts=[], sortKey='published', sortDir='desc', skillStation='';
+
+const themeBtn = document.getElementById('themeBtn');
+function applyTheme(t){document.documentElement.dataset.theme=t;themeBtn.textContent = t==='dark'?'☀ Light':'🌙 Dark';try{localStorage.setItem('cs-theme',t)}catch(e){} drawCharts();}
+themeBtn.onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;render();
+  let t='dark';try{t=localStorage.getItem('cs-theme')||'dark'}catch(e){}
+  applyTheme(t);
+}).catch(e=>{document.getElementById('kpis').textContent='Could not load data.json';});
+
+function render(){
+  const k=D.kpis, q=D.approval_queue||[];
+  document.getElementById('kpis').innerHTML = [
+    ['Active Channels', k.active_channels, 'of '+D.channels.length+' tracked'],
+    ['Combined Subscribers', fmt(k.combined_subscribers), 'YouTube channels'],
+    ['Combined Views', fmt(k.combined_views), 'channel totals (About pages)'],
+    ['Live Videos Tracked', k.live_videos, 'public uploads'],
+    ['Approval Queue', q.length, q.map(x=>esc(x.title)+' · '+esc(x.file)).join('<br>')],
+    ['Last Refreshed', '<span style="font-size:1rem">'+esc(D.refreshed)+'</span>', 'live snapshot'],
+  ].map(([l,v,s])=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
+
+  document.getElementById('channelCards').innerHTML = D.channels.map(c=>{
+    const b = c.status==='Active'?'b-active':(c.status==='On hold'?'b-hold':'b-onboard');
+    return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||c.platform)+'</div></div><span class="badge '+b+'">'+esc(c.status)+'</span></div>'
+      +'<div class="stats"><div><b>'+fmt(c.subscribers)+'</b><span>Subscribers</span></div><div><b>'+fmt(c.total_views)+'</b><span>Total views</span></div><div><b>'+fmt(c.video_count)+'</b><span>Videos</span></div></div>'
+      +'<div class="meta"><b>Platform:</b> '+esc(c.platform)+(c.joined?' · <b>Joined:</b> '+esc(c.joined):'')+'</div>'
+      +'<div class="meta"><b>Schedule:</b> '+esc(c.schedule)+'</div>'
+      +'<div class="meta"><b>Approval:</b> '+esc(c.approval)+'</div>'
+      +(c.note?'<div class="meta">'+esc(c.note)+'</div>':'')
+      +'<div class="links">'+(c.url?'<a href="'+c.url+'" target="_blank" rel="noopener">YouTube ↗</a>':'')+'<a href="'+c.style_guide+'" target="_blank" rel="noopener">Style Guide</a><a href="'+c.runbook+'" target="_blank" rel="noopener">Runbook</a></div></div>';
+  }).join('');
+
+  const sel=document.getElementById('chFilter');
+  [...new Set(D.videos.map(v=>v.channel))].forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;sel.appendChild(o);});
+  ['q','chFilter'].forEach(id=>document.getElementById(id).addEventListener('input',renderVideos));
+  document.getElementById('sortSel').addEventListener('change',e=>{[sortKey,sortDir]=e.target.value.split(':');renderVideos();});
+  document.querySelectorAll('#vtable th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k; if(sortKey===k) sortDir = sortDir==='asc'?'desc':'asc'; else {sortKey=k; sortDir = (k==='title'||k==='channel')?'asc':'desc';} renderVideos();});
+  renderVideos();
+
+  const stages=[
+    ['Station 1','Script & Story','Hooks, story and Shorts script. Optional Comedy Studio punch-up pass.',''],
+    ['Station 2','Visuals & Animation','Character-accurate stills and calm, anime-style animation. Custom thumbnail.',''],
+    ['Station 3','Audio & Lip-Sync','Voiceover, YouTube Audio Library music, lip sync. Mandatory audible-audio QA.',''],
+    ['Station 4','Assembly & QA','Edit, captions, render, character and sync checks.',''],
+    ['Gate','Pre-Publish Approval','Finished video, thumbnail and title go to Gabriel for review.',  'gate'],
+    ['Publish','Publish Public','Only after approval, respecting the 8-hour gap and max 2/day rule.','pub'],
+  ];
+  document.getElementById('pipe').innerHTML = stages.map((s,i)=>'<div class="stage '+s[3]+'"><div class="n">'+s[0]+'</div><h4>'+s[1]+'</h4><p>'+s[2]+'</p></div>'+(i<stages.length-1?'<div class="arrow">→</div>':'')).join('');
+  document.getElementById('routines').innerHTML = D.routines.map(r=>'<div class="card"><h3 style="font-size:.95rem">'+esc(r.name)+'</h3><div class="meta"><b>When:</b> '+esc(r.when)+'</div><div class="meta">'+esc(r.rule)+'</div></div>').join('');
+
+  const chips=document.getElementById('skillChips');
+  chips.innerHTML = '<span class="chip on" data-s="">All</span>'+Object.entries(STATIONS).map(([k,v])=>'<span class="chip" data-s="'+k+'">'+v+'</span>').join('');
+  chips.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{skillStation=ch.dataset.s;chips.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===ch));renderSkills();});
+  renderSkills();
+  document.getElementById('foot').textContent = 'Source: '+D.source+' Metrics not publicly shown appear as —. Snapshot: '+D.refreshed+'.';
+}
+
+function renderVideos(){
+  const q=document.getElementById('q').value.trim().toLowerCase(), ch=document.getElementById('chFilter').value;
+  let rows=D.videos.filter(v=>(!ch||v.channel===ch)&&(!q||v.title.toLowerCase().includes(q)));
+  rows.sort((a,b)=>{let x=a[sortKey],y=b[sortKey];
+    if(sortKey==='published'){x=(a.published||'')+(a.published_time||'');y=(b.published||'')+(b.published_time||'');}
+    if(x===null||x===undefined) return 1; if(y===null||y===undefined) return -1;
+    const r = (typeof x==='number')? x-y : String(x).localeCompare(String(y));
+    return sortDir==='asc'? r : -r;});
+  document.querySelector('#vtable tbody').innerHTML = rows.map(v=>'<tr><td class="t">'+esc(v.title)+(v.type==='Video'?' <span class="badge b-hold">Video</span>':'')+'</td><td>'+esc(v.channel)+'</td><td>'+esc(v.published)+' '+esc(v.published_time||'')+'</td><td class="num">'+fmt(v.views)+'</td><td class="num">'+fmt(v.likes)+'</td><td class="num">'+fmt(v.comments)+'</td><td><a href="'+v.url+'" target="_blank" rel="noopener">Watch ↗</a></td></tr>').join('') || '<tr><td colspan="7">No videos match.</td></tr>';
+  document.getElementById('videoCount').textContent = rows.length+' of '+D.videos.length+' live videos';
+}
+
+function ab(label,val){ if(!val) return ''; const c=val==='Pass'?'b-pass':(val==='Warn'?'b-warn':'b-fail'); return '<span class="badge '+c+'" style="margin-right:4px">'+label+': '+val+'</span>'; }
+function renderSkills(){
+  const rows=D.skills.filter(s=>!skillStation||s.station===skillStation);
+  document.querySelector('#stable tbody').innerHTML = rows.map(s=>{
+    const a=s.audits||{}; const audits = s.kind==='studio' ? '<span class="badge b-hold">Studio-built</span>' : (ab('Trust Hub',a['Gen Agent Trust Hub'])+ab('Socket',a['Socket'])+ab('Snyk',a['Snyk']));
+    return '<tr><td>'+esc(s.name)+'</td><td>'+esc(s.source)+'</td><td>'+esc(STATIONS[s.station]||s.station)+'</td><td class="num">'+esc(s.installs||'—')+'</td><td>'+audits+'</td><td><a href="'+s.url+'" target="_blank" rel="noopener">Open ↗</a></td></tr>';}).join('');
+  document.getElementById('skillCount').textContent = rows.length+' skills';
+}
+
+function drawCharts(){
+  if(!D || typeof Chart==='undefined') return;
+  charts.forEach(c=>c.destroy()); charts=[];
+  const cs=getComputedStyle(document.documentElement), text=cs.getPropertyValue('--muted').trim(), line=cs.getPropertyValue('--line').trim();
+  const chans=D.channels.filter(c=>c.id);
+  const mk=(id,key)=>{const el=document.getElementById(id); charts.push(new Chart(el,{type:'bar',data:{labels:chans.map(c=>c.name),datasets:[{data:chans.map(c=>c[key]),backgroundColor:chans.map((_,i)=>COLORS[i]),borderRadius:6}]},options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:text},grid:{color:line}},y:{ticks:{color:text},grid:{display:false}}}}}));};
+  mk('cSubs','subscribers'); mk('cViews','total_views'); mk('cVids','video_count');
+}
+</script>
+</body>
+</html>

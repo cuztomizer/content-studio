@@ -1,0 +1,1165 @@
+{
+ "refreshed": "Dec 18, 2026 08:12 PM ET",
+ "refreshed_iso": "2026-12-18T20:12:31.018901-05:00",
+ "source": "Public YouTube channel About pages and public video metadata (yt-dlp + watch pages), pulled live.",
+ "kpis": {
+  "active_channels": 3,
+  "combined_subscribers": 73,
+  "combined_views": 15571,
+  "live_videos": 36
+ },
+ "approval_queue": [
+  {
+   "title": "Rune King Thor vs God Emperor Doom ⚡",
+   "channel": "Multiverse What Ifs",
+   "file": "final_v2.mp4",
+   "status": "Ready for review — not posted",
+   "note": "Awaiting Gabriel's approval before publishing."
+  }
+ ],
+ "channels": [
+  {
+   "slug": "multiverse-what-ifs",
+   "name": "Multiverse What Ifs",
+   "handle": "@MultiverseWhatIfs",
+   "id": "UCRbYHjbJT5u35Bpfda4BSUA",
+   "status": "Active",
+   "platform": "YouTube Shorts",
+   "schedule": "Twice daily, ~8 AM & 5 PM ET; max 2 Shorts/day; ≥8 h between Shorts",
+   "approval": "Mandatory: every Short goes to Gabriel for approval before publishing Public",
+   "subscribers": 61,
+   "subscribers_text": "61 subscribers",
+   "total_views": 13725,
+   "video_count": 19,
+   "joined": "Dec 5, 2026",
+   "url": "https://www.youtube.com/channel/UCRbYHjbJT5u35Bpfda4BSUA",
+   "tracked_videos": 19,
+   "sum_video_views": 14681,
+   "sum_likes": 647,
+   "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverse-what-ifs/STYLE_GUIDE.md",
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverse-what-ifs/RUNBOOK.md"
+  },
+  {
+   "slug": "crossover-clash",
+   "name": "Crossover Clash",
+   "handle": "@CrossoverClashes",
+   "id": "UCp8SHsP4AfOUDWulrz1nRyQ",
+   "status": "Active",
+   "platform": "YouTube Shorts",
+   "schedule": "Gabriel wants daily posting; autopilot time not confirmed",
+   "approval": "Mandatory: needs Gabriel's OK in chat before posting",
+   "subscribers": 3,
+   "subscribers_text": "3 subscribers",
+   "total_views": 208,
+   "video_count": 4,
+   "joined": "Dec 12, 2026",
+   "url": "https://www.youtube.com/channel/UCp8SHsP4AfOUDWulrz1nRyQ",
+   "tracked_videos": 4,
+   "sum_video_views": 231,
+   "sum_likes": 14,
+   "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/crossover-clash/STYLE_GUIDE.md",
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/crossover-clash/RUNBOOK.md"
+  },
+  {
+   "slug": "multiverso-que-pasaria-si",
+   "name": "Multiverso ¿Qué Pasaría Si?",
+   "handle": "@MultiversoQuePasariaSi",
+   "id": "UCXJit2g4C45BTTIlIadGiVQ",
+   "status": "Active",
+   "platform": "YouTube Shorts (Spanish dubs)",
+   "schedule": "Gabriel wants daily posting; autopilot time not confirmed",
+   "approval": "Mandatory: sent to Gabriel for approval before publishing",
+   "subscribers": 6,
+   "subscribers_text": "6 subscribers",
+   "total_views": 1058,
+   "video_count": 2,
+   "joined": "Dec 14, 2026",
+   "url": "https://www.youtube.com/channel/UCXJit2g4C45BTTIlIadGiVQ",
+   "tracked_videos": 2,
+   "sum_video_views": 1436,
+   "sum_likes": 78,
+   "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverso-que-pasaria-si/STYLE_GUIDE.md",
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverso-que-pasaria-si/RUNBOOK.md"
+  },
+  {
+   "slug": "nuvo-cuts",
+   "name": "Nuvo Cuts",
+   "handle": "@Nuvocuts",
+   "id": "UCftHhEWVfIMmV73M3w5LLbQ",
+   "status": "On hold",
+   "platform": "YouTube",
+   "schedule": "No schedule (on hold)",
+   "approval": "Mandatory when restarted",
+   "subscribers": 3,
+   "subscribers_text": "3 subscribers",
+   "total_views": 580,
+   "video_count": 11,
+   "joined": "Nov 19, 2026",
+   "url": "https://www.youtube.com/channel/UCftHhEWVfIMmV73M3w5LLbQ",
+   "tracked_videos": 11,
+   "sum_video_views": 580,
+   "sum_likes": 17,
+   "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/nuvo-cuts/STYLE_GUIDE.md",
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/nuvo-cuts/RUNBOOK.md"
+  },
+  {
+   "slug": "miami-moms",
+   "name": "Miami Moms",
+   "handle": null,
+   "id": null,
+   "status": "Onboarding",
+   "platform": "Instagram, blog, short-form",
+   "schedule": "Weekly Weekend Events roundup (planned day)",
+   "approval": "Mandatory: approval before anything is posted publicly",
+   "subscribers": null,
+   "total_views": null,
+   "video_count": null,
+   "tracked_videos": 0,
+   "sum_video_views": null,
+   "sum_likes": null,
+   "url": null,
+   "joined": null,
+   "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/miami-moms/STYLE_GUIDE.md",
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/miami-moms/RUNBOOK.md",
+   "note": "No YouTube channel; Instagram/blog metrics are not collected here."
+  }
+ ],
+ "videos": [
+  {
+   "id": "AYiLL7sJlVk",
+   "title": "God Emperor Doom vs Thanos & More 👑",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-18",
+   "published_time": "14:35",
+   "views": 638,
+   "likes": 43,
+   "comments": 2,
+   "duration": 48,
+   "url": "https://www.youtube.com/shorts/AYiLL7sJlVk"
+  },
+  {
+   "id": "rlXtd_5igxU",
+   "title": "Thanos vs Darkseid: Who Wins? 💥 #Shorts",
+   "channel": "Crossover Clash",
+   "channel_slug": "crossover-clash",
+   "type": "Short",
+   "published": "2026-12-18",
+   "published_time": "14:19",
+   "views": 21,
+   "likes": 0,
+   "comments": 1,
+   "duration": 34,
+   "url": "https://www.youtube.com/shorts/rlXtd_5igxU"
+  },
+  {
+   "id": "lzwO3avHadw",
+   "title": "The Doctor Saved 300 People. The Board Sent Him a Bill.",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Video",
+   "published": "2026-12-18",
+   "published_time": "10:30",
+   "views": 7,
+   "likes": 0,
+   "comments": 0,
+   "duration": 528,
+   "url": "https://www.youtube.com/watch?v=lzwO3avHadw"
+  },
+  {
+   "id": "0ORXEo84NmE",
+   "title": "Doom Ve Avengers: Doomsday 🍿",
+   "channel": "Multiverso ¿Qué Pasaría Si?",
+   "channel_slug": "multiverso-que-pasaria-si",
+   "type": "Short",
+   "published": "2026-12-17",
+   "published_time": "21:09",
+   "views": 1251,
+   "likes": 68,
+   "comments": 1,
+   "duration": 34,
+   "url": "https://www.youtube.com/shorts/0ORXEo84NmE"
+  },
+  {
+   "id": "VyQD1NWI8AY",
+   "title": "Doom Watches Avengers: Doomsday 🍿",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-17",
+   "published_time": "19:35",
+   "views": 961,
+   "likes": 46,
+   "comments": 1,
+   "duration": 34,
+   "url": "https://www.youtube.com/shorts/VyQD1NWI8AY"
+  },
+  {
+   "id": "j-EJjRBHHMs",
+   "title": "Doom vs the Elf: Round Two 🎄",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-17",
+   "published_time": "10:16",
+   "views": 917,
+   "likes": 33,
+   "comments": 1,
+   "duration": 31,
+   "url": "https://www.youtube.com/shorts/j-EJjRBHHMs"
+  },
+  {
+   "id": "LxgsTWnu-uk",
+   "title": "Doom vs el Elfo en el Estante 🎄 #Shorts",
+   "channel": "Multiverso ¿Qué Pasaría Si?",
+   "channel_slug": "multiverso-que-pasaria-si",
+   "type": "Short",
+   "published": "2026-12-16",
+   "published_time": "21:26",
+   "views": 185,
+   "likes": 10,
+   "comments": 1,
+   "duration": 43,
+   "url": "https://www.youtube.com/shorts/LxgsTWnu-uk"
+  },
+  {
+   "id": "0_Pkayt9W1o",
+   "title": "Doom vs the Elf on the Shelf 🎄 #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-16",
+   "published_time": "13:43",
+   "views": 41,
+   "likes": 7,
+   "comments": 1,
+   "duration": 43,
+   "url": "https://www.youtube.com/shorts/0_Pkayt9W1o"
+  },
+  {
+   "id": "F3ZU7bJy8SA",
+   "title": "Hulk vs Doomsday: Who Wins? 💥 #Shorts",
+   "channel": "Crossover Clash",
+   "channel_slug": "crossover-clash",
+   "type": "Short",
+   "published": "2026-12-16",
+   "published_time": "13:40",
+   "views": 167,
+   "likes": 13,
+   "comments": 1,
+   "duration": 45,
+   "url": "https://www.youtube.com/shorts/F3ZU7bJy8SA"
+  },
+  {
+   "id": "G8L7P8tcu34",
+   "title": "Thor Got Stuck in Doom's Ceiling 🔨",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-16",
+   "published_time": "13:01",
+   "views": 1227,
+   "likes": 69,
+   "comments": 3,
+   "duration": 35,
+   "url": "https://www.youtube.com/shorts/G8L7P8tcu34"
+  },
+  {
+   "id": "3ow8mBJZ9SU",
+   "title": "Aquaman vs Namor: Who Rules the Sea? 🔱 #Shorts",
+   "channel": "Crossover Clash",
+   "channel_slug": "crossover-clash",
+   "type": "Short",
+   "published": "2026-12-15",
+   "published_time": "17:30",
+   "views": 24,
+   "likes": 1,
+   "comments": 1,
+   "duration": 30,
+   "url": "https://www.youtube.com/shorts/3ow8mBJZ9SU"
+  },
+  {
+   "id": "CFq9aAe6YH8",
+   "title": "Thor Brought Doom a Goat 🐐 #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-15",
+   "published_time": "08:37",
+   "views": 194,
+   "likes": 7,
+   "comments": 3,
+   "duration": 37,
+   "url": "https://www.youtube.com/shorts/CFq9aAe6YH8"
+  },
+  {
+   "id": "tV4nGrZAunE",
+   "title": "Doctor Doom Became Thanos's HR Rep #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-14",
+   "published_time": "19:47",
+   "views": 565,
+   "likes": 34,
+   "comments": 1,
+   "duration": 42,
+   "url": "https://www.youtube.com/shorts/tV4nGrZAunE"
+  },
+  {
+   "id": "TB1JfvY0zw8",
+   "title": "Superman Tested His Disguise on Thor 🤓 #Shorts",
+   "channel": "Crossover Clash",
+   "channel_slug": "crossover-clash",
+   "type": "Short",
+   "published": "2026-12-13",
+   "published_time": "11:11",
+   "views": 19,
+   "likes": 0,
+   "comments": 1,
+   "duration": 33,
+   "url": "https://www.youtube.com/shorts/TB1JfvY0zw8"
+  },
+  {
+   "id": "hhQ29iErBw8",
+   "title": "Doctor Doom vs the Self-Checkout... Hulk Just Wanted a Banana 🍌 #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-13",
+   "published_time": "11:00",
+   "views": 53,
+   "likes": 6,
+   "comments": 1,
+   "duration": 38,
+   "url": "https://www.youtube.com/shorts/hhQ29iErBw8"
+  },
+  {
+   "id": "pAheIKyhLcY",
+   "title": "Doctor Doom Took Over the DMV... Then Took His Own Driving Test 🚗 #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-12",
+   "published_time": "19:19",
+   "views": 439,
+   "likes": 21,
+   "comments": 1,
+   "duration": 40,
+   "url": "https://www.youtube.com/shorts/pAheIKyhLcY"
+  },
+  {
+   "id": "4pQkJhFUY7g",
+   "title": "Doctor Doom vs the Scarlet Witch. Who Wins? #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-12",
+   "published_time": "15:49",
+   "views": 572,
+   "likes": 28,
+   "comments": 2,
+   "duration": 96,
+   "url": "https://www.youtube.com/shorts/4pQkJhFUY7g"
+  },
+  {
+   "id": "jqxwEusu4OY",
+   "title": "Thor Moved Back In With Doctor Doom... as His Generator ⚡ #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-11",
+   "published_time": "09:10",
+   "views": 1528,
+   "likes": 54,
+   "comments": 1,
+   "duration": 37,
+   "url": "https://www.youtube.com/shorts/jqxwEusu4OY"
+  },
+  {
+   "id": "QwBKpf8254M",
+   "title": "Doctor Doom Joined a Dating App and Bought It When She Unmatched Him 💚 #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-10",
+   "published_time": "12:06",
+   "views": 402,
+   "likes": 15,
+   "comments": 1,
+   "duration": 55,
+   "url": "https://www.youtube.com/shorts/QwBKpf8254M"
+  },
+  {
+   "id": "4Qa-MSRZpkA",
+   "title": "Doctor Doom Became a Mall Santa and Took Over the North Pole 🎅 #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-09",
+   "published_time": "14:36",
+   "views": 1253,
+   "likes": 64,
+   "comments": 4,
+   "duration": 39,
+   "url": "https://www.youtube.com/shorts/4Qa-MSRZpkA"
+  },
+  {
+   "id": "nLPOYHD0g78",
+   "title": "Thor Got Evicted by His Roommate, Doctor Doom 🏠 #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-08",
+   "published_time": "19:18",
+   "views": 1107,
+   "likes": 53,
+   "comments": 3,
+   "duration": 35,
+   "url": "https://www.youtube.com/shorts/nLPOYHD0g78"
+  },
+  {
+   "id": "340OoHzteFY",
+   "title": "Doctor Doom Got a Coffee Shop Job and Was Promoted on Day One ☕ #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-07",
+   "published_time": "23:12",
+   "views": 1151,
+   "likes": 67,
+   "comments": 0,
+   "duration": 39,
+   "url": "https://www.youtube.com/shorts/340OoHzteFY"
+  },
+  {
+   "id": "Ddh9TXTNwzU",
+   "title": "What If Thanos WITH THE GAUNTLET Challenged GOD EMPEROR Doom? 💀 #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-06",
+   "published_time": "19:00",
+   "views": 1506,
+   "likes": 50,
+   "comments": 1,
+   "duration": 26,
+   "url": "https://www.youtube.com/shorts/Ddh9TXTNwzU"
+  },
+  {
+   "id": "dMRJzTll7wQ",
+   "title": "What If ZOMBIE Scarlet Witch Fought GOD EMPEROR Doom? 🧟 #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-06",
+   "published_time": "09:16",
+   "views": 915,
+   "likes": 10,
+   "comments": 1,
+   "duration": 28,
+   "url": "https://www.youtube.com/shorts/dMRJzTll7wQ"
+  },
+  {
+   "id": "q8fMym5Fbhw",
+   "title": "What If Doctor Doom Got the Infinity GAUNTLET? Who wins? 💎",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-05",
+   "published_time": "22:34",
+   "views": 1205,
+   "likes": 40,
+   "comments": 1,
+   "duration": 29,
+   "url": "https://www.youtube.com/shorts/q8fMym5Fbhw"
+  },
+  {
+   "id": "4RNubemczgw",
+   "title": "Quantum Computer vs Your Bank's Encryption. Who wins? #shorts",
+   "channel": "Nuvo Cuts",
+   "channel_slug": "nuvo-cuts",
+   "type": "Short",
+   "published": "2026-12-05",
+   "published_time": "22:26",
+   "views": 11,
+   "likes": 0,
+   "comments": 1,
+   "duration": 50,
+   "url": "https://www.youtube.com/shorts/4RNubemczgw"
+  },
+  {
+   "id": "6dh_IazMWb4",
+   "title": "Truffle already knew the coffee order. Would you let it run your morning? #AI #Shorts",
+   "channel": "Nuvo Cuts",
+   "channel_slug": "nuvo-cuts",
+   "type": "Short",
+   "published": "2026-12-02",
+   "published_time": "11:22",
+   "views": 3,
+   "likes": 0,
+   "comments": 1,
+   "duration": 27,
+   "url": "https://www.youtube.com/shorts/6dh_IazMWb4"
+  },
+  {
+   "id": "fe1JEwnkUMA",
+   "title": "They Built His Replacement. Who wins? (Rook vs Vanta) #Shorts",
+   "channel": "Nuvo Cuts",
+   "channel_slug": "nuvo-cuts",
+   "type": "Short",
+   "published": "2026-12-02",
+   "published_time": "11:19",
+   "views": 4,
+   "likes": 0,
+   "comments": 1,
+   "duration": 41,
+   "url": "https://www.youtube.com/shorts/fe1JEwnkUMA"
+  },
+  {
+   "id": "1za2MLump4U",
+   "title": "He Came Back For All Of Them. (Night 2) #Shorts",
+   "channel": "Nuvo Cuts",
+   "channel_slug": "nuvo-cuts",
+   "type": "Short",
+   "published": "2026-12-01",
+   "published_time": "19:13",
+   "views": 10,
+   "likes": 0,
+   "comments": 1,
+   "duration": 61,
+   "url": "https://www.youtube.com/shorts/1za2MLump4U"
+  },
+  {
+   "id": "FmJK6LEpt08",
+   "title": "I Kneel to No God. (Doom vs Thor) #Shorts",
+   "channel": "Nuvo Cuts",
+   "channel_slug": "nuvo-cuts",
+   "type": "Short",
+   "published": "2026-11-30",
+   "published_time": "09:22",
+   "views": 45,
+   "likes": 3,
+   "comments": 0,
+   "duration": 38,
+   "url": "https://www.youtube.com/shorts/FmJK6LEpt08"
+  },
+  {
+   "id": "06RWU-LK8JQ",
+   "title": "Don't Blink. (Night 1) #Shorts",
+   "channel": "Nuvo Cuts",
+   "channel_slug": "nuvo-cuts",
+   "type": "Short",
+   "published": "2026-11-29",
+   "published_time": "08:57",
+   "views": 24,
+   "likes": 1,
+   "comments": 0,
+   "duration": 56,
+   "url": "https://www.youtube.com/shorts/06RWU-LK8JQ"
+  },
+  {
+   "id": "etfxOt-NEUQ",
+   "title": "He Saved the Father Who Hunted Him 💔 Titans of Ash & Frost FINALE #shorts",
+   "channel": "Nuvo Cuts",
+   "channel_slug": "nuvo-cuts",
+   "type": "Short",
+   "published": "2026-11-26",
+   "published_time": "22:50",
+   "views": 47,
+   "likes": 1,
+   "comments": 1,
+   "duration": 59,
+   "url": "https://www.youtube.com/shorts/etfxOt-NEUQ"
+  },
+  {
+   "id": "nc4pjHr-21E",
+   "title": "He Chose Neither... And Broke the Chain 💔 Titans of Ash & Frost Ep. 4 #shorts",
+   "channel": "Nuvo Cuts",
+   "channel_slug": "nuvo-cuts",
+   "type": "Short",
+   "published": "2026-11-25",
+   "published_time": "15:32",
+   "views": 53,
+   "likes": 2,
+   "comments": 1,
+   "duration": 56,
+   "url": "https://www.youtube.com/shorts/nc4pjHr-21E"
+  },
+  {
+   "id": "UAAHJgFTqqE",
+   "title": "The Monster Was His Father 💔 Titans of Ash & Frost Ep. 3 #shorts",
+   "channel": "Nuvo Cuts",
+   "channel_slug": "nuvo-cuts",
+   "type": "Short",
+   "published": "2026-11-23",
+   "published_time": "19:17",
+   "views": 180,
+   "likes": 2,
+   "comments": 0,
+   "duration": 58,
+   "url": "https://www.youtube.com/shorts/UAAHJgFTqqE"
+  },
+  {
+   "id": "C5unSO4krn4",
+   "title": "He Died So They Could Live 💔 Titans of Ash & Frost Ep. 2 #shorts",
+   "channel": "Nuvo Cuts",
+   "channel_slug": "nuvo-cuts",
+   "type": "Short",
+   "published": "2026-11-22",
+   "published_time": "15:26",
+   "views": 109,
+   "likes": 3,
+   "comments": 1,
+   "duration": 56,
+   "url": "https://www.youtube.com/shorts/C5unSO4krn4"
+  },
+  {
+   "id": "ne7q3PgWBQg",
+   "title": "Lava Titan vs Ice Titan Ep. 1 🔥🧊 Who Wins? #shorts",
+   "channel": "Nuvo Cuts",
+   "channel_slug": "nuvo-cuts",
+   "type": "Short",
+   "published": "2026-11-20",
+   "published_time": "11:43",
+   "views": 94,
+   "likes": 5,
+   "comments": 0,
+   "duration": 55,
+   "url": "https://www.youtube.com/shorts/ne7q3PgWBQg"
+  }
+ ],
+ "skills": [
+  {
+   "name": "short-form-video-script",
+   "source": "social-media-skills/skills",
+   "station": "script-and-story",
+   "installs": "5.4K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/social-media-skills/skills/short-form-video-script",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "hook-writer",
+   "source": "social-media-skills/skills",
+   "station": "script-and-story",
+   "installs": "4.5K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/social-media-skills/skills/hook-writer",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "storytelling-and-narrative",
+   "source": "social-media-skills/skills",
+   "station": "script-and-story",
+   "installs": "2.9K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/social-media-skills/skills/storytelling-and-narrative",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "youtube-shorts",
+   "source": "social-media-skills/skills",
+   "station": "script-and-story",
+   "installs": "3.7K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/social-media-skills/skills/youtube-shorts",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "scripting-and-storyboarding",
+   "source": "social-media-skills/skills",
+   "station": "script-and-story",
+   "installs": "3.0K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/social-media-skills/skills/scripting-and-storyboarding",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "copywriting-hooks",
+   "source": "samber/cc-skills",
+   "station": "script-and-story",
+   "installs": "7.3K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/samber/cc-skills/copywriting-hooks",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "short-drama-write",
+   "source": "zenstory-ai/drama-skills",
+   "station": "script-and-story",
+   "installs": "5.4K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/zenstory-ai/drama-skills/short-drama-write",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "sw-sitcom-comedy",
+   "source": "jtydhr88/screenwriting-skills",
+   "station": "script-and-story",
+   "installs": "736",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/jtydhr88/screenwriting-skills/sw-sitcom-comedy",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "thumbnail-design",
+   "source": "social-media-skills/skills",
+   "station": "visuals-and-animation",
+   "installs": "3.0K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/social-media-skills/skills/thumbnail-design",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "youtube-thumbnail",
+   "source": "charlie947/social-media-skills",
+   "station": "visuals-and-animation",
+   "installs": "3.0K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/charlie947/social-media-skills/youtube-thumbnail",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "higgsfield-youtube-thumbnail",
+   "source": "higgsfield-ai/skills",
+   "station": "visuals-and-animation",
+   "installs": "184.7K",
+   "audits": {
+    "Gen Agent Trust Hub": "Fail",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/higgsfield-ai/skills/higgsfield-youtube-thumbnail",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "character-consistency",
+   "source": "svenkatreddy/universal-video-skills",
+   "station": "visuals-and-animation",
+   "installs": "162",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/svenkatreddy/universal-video-skills/character-consistency",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "baoyu-comic",
+   "source": "jimliu/baoyu-skills",
+   "station": "visuals-and-animation",
+   "installs": "31.3K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/jimliu/baoyu-skills/baoyu-comic",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "animation-principles",
+   "source": "iart-ai/motion-design-skills",
+   "station": "visuals-and-animation",
+   "installs": "11.5K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/iart-ai/motion-design-skills/animation-principles",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "short-drama-storyboard",
+   "source": "zenstory-ai/drama-skills",
+   "station": "visuals-and-animation",
+   "installs": "5.9K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/zenstory-ai/drama-skills/short-drama-storyboard",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "text-to-speech",
+   "source": "elevenlabs/skills",
+   "station": "audio-and-lip-sync",
+   "installs": "31.1K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Warn"
+   },
+   "url": "https://www.skills.sh/elevenlabs/skills/text-to-speech",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "speech-to-text",
+   "source": "elevenlabs/skills",
+   "station": "audio-and-lip-sync",
+   "installs": "22.3K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Fail"
+   },
+   "url": "https://www.skills.sh/elevenlabs/skills/speech-to-text",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "dubbing",
+   "source": "elevenlabs/skills",
+   "station": "audio-and-lip-sync",
+   "installs": "13.0K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Fail"
+   },
+   "url": "https://www.skills.sh/elevenlabs/skills/dubbing",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "sound-effects",
+   "source": "elevenlabs/skills",
+   "station": "audio-and-lip-sync",
+   "installs": "24.4K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/elevenlabs/skills/sound-effects",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "ai-voiceover",
+   "source": "social-media-skills/skills",
+   "station": "audio-and-lip-sync",
+   "installs": "2.3K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/social-media-skills/skills/ai-voiceover",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "audio-mixing",
+   "source": "iamaanahmad/agents-video-editing-skills",
+   "station": "audio-and-lip-sync",
+   "installs": "435",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/iamaanahmad/agents-video-editing-skills/audio-mixing",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "audio-mixing-mastering",
+   "source": "calesthio/generative-media-skills",
+   "station": "audio-and-lip-sync",
+   "installs": "1.3K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/calesthio/generative-media-skills/audio-mixing-mastering",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "lipsync",
+   "source": "prime-skills/runcomfy-agent-skills",
+   "station": "audio-and-lip-sync",
+   "installs": "399.2K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/lipsync",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "media-use",
+   "source": "heygen-com/hyperframes",
+   "station": "audio-and-lip-sync",
+   "installs": "1.9M",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Fail"
+   },
+   "url": "https://www.skills.sh/heygen-com/hyperframes/media-use",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "hyperframes-audio",
+   "source": "heygen-com/hyperframes",
+   "station": "audio-and-lip-sync",
+   "installs": "664.6K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-audio",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "remotion-best-practices",
+   "source": "remotion-dev/skills",
+   "station": "assembly-and-qa",
+   "installs": "1.1M",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Fail"
+   },
+   "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "remotion-captions",
+   "source": "remotion-dev/skills",
+   "station": "assembly-and-qa",
+   "installs": "615.5K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Warn"
+   },
+   "url": "https://www.skills.sh/remotion-dev/skills/remotion-captions",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "remotion-render",
+   "source": "remotion-dev/skills",
+   "station": "assembly-and-qa",
+   "installs": "619.6K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Fail"
+   },
+   "url": "https://www.skills.sh/remotion-dev/skills/remotion-render",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "ffmpeg",
+   "source": "digitalsamba/agent-video-toolkit",
+   "station": "assembly-and-qa",
+   "installs": "23.0K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/digitalsamba/agent-video-toolkit/ffmpeg",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "ffmpeg-skill",
+   "source": "kajisho5/ffmpeg-skill",
+   "station": "assembly-and-qa",
+   "installs": "6.1K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Warn"
+   },
+   "url": "https://www.skills.sh/kajisho5/ffmpeg-skill/ffmpeg-skill",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "vertical-shorts",
+   "source": "iamaanahmad/agents-video-editing-skills",
+   "station": "assembly-and-qa",
+   "installs": "411",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/iamaanahmad/agents-video-editing-skills/vertical-shorts",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "youtube-publishing-and-metadata",
+   "source": "social-media-skills/skills",
+   "station": "assembly-and-qa",
+   "installs": "2.4K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/social-media-skills/skills/youtube-publishing-and-metadata",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "youtube-seo",
+   "source": "kostja94/marketing-skills",
+   "station": "assembly-and-qa",
+   "installs": "5.2K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/kostja94/marketing-skills/youtube-seo",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "short-drama-review",
+   "source": "zenstory-ai/drama-skills",
+   "station": "assembly-and-qa",
+   "installs": "5.3K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/zenstory-ai/drama-skills/short-drama-review",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "character-animation-qa",
+   "source": "openmontageinc/openmontage",
+   "station": "assembly-and-qa",
+   "installs": "3.3K",
+   "audits": {
+    "Gen Agent Trust Hub": "Pass",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/openmontageinc/openmontage/character-animation-qa",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "rw-generate-video",
+   "source": "runwayml/skills",
+   "station": "visuals-and-animation",
+   "installs": "591",
+   "audits": {
+    "Gen Agent Trust Hub": "Fail",
+    "Socket": "Pass",
+    "Snyk": "Pass"
+   },
+   "url": "https://www.skills.sh/runwayml/skills/rw-generate-video",
+   "kind": "skills.sh"
+  },
+  {
+   "name": "studio-final-assembly-qa",
+   "source": "content-studio (studio-built)",
+   "station": "assembly-and-qa",
+   "installs": null,
+   "audits": {},
+   "url": "https://github.com/cuztomizer/content-studio/tree/main/skills/assembly-and-qa/studio-final-assembly-qa",
+   "kind": "studio"
+  },
+  {
+   "name": "studio-audible-audio-qa",
+   "source": "content-studio (studio-built)",
+   "station": "audio-and-lip-sync",
+   "installs": null,
+   "audits": {},
+   "url": "https://github.com/cuztomizer/content-studio/tree/main/skills/audio-and-lip-sync/studio-audible-audio-qa",
+   "kind": "studio"
+  },
+  {
+   "name": "studio-masked-character-lipsync",
+   "source": "content-studio (studio-built)",
+   "station": "audio-and-lip-sync",
+   "installs": null,
+   "audits": {},
+   "url": "https://github.com/cuztomizer/content-studio/tree/main/skills/audio-and-lip-sync/studio-masked-character-lipsync",
+   "kind": "studio"
+  },
+  {
+   "name": "studio-shorts-script-brief",
+   "source": "content-studio (studio-built)",
+   "station": "script-and-story",
+   "installs": null,
+   "audits": {},
+   "url": "https://github.com/cuztomizer/content-studio/tree/main/skills/script-and-story/studio-shorts-script-brief",
+   "kind": "studio"
+  },
+  {
+   "name": "studio-character-consistency-and-thumbnails",
+   "source": "content-studio (studio-built)",
+   "station": "visuals-and-animation",
+   "installs": null,
+   "audits": {},
+   "url": "https://github.com/cuztomizer/content-studio/tree/main/skills/visuals-and-animation/studio-character-consistency-and-thumbnails",
+   "kind": "studio"
+  }
+ ],
+ "routines": [
+  {
+   "name": "Multiverse What Ifs daily Shorts",
+   "when": "8 AM & 5 PM ET",
+   "rule": "Max 2/day, ≥8 h gap; approval required"
+  },
+  {
+   "name": "Crossover Clash",
+   "when": "~12 PM ET (proposed)",
+   "rule": "Needs Gabriel's OK; time not confirmed by Gabriel"
+  },
+  {
+   "name": "Spanish dub (Multiverso ¿Qué Pasaría Si?)",
+   "when": "~9 PM ET (proposed)",
+   "rule": "Approval required; time not confirmed by Gabriel"
+  }
+ ]
+}
