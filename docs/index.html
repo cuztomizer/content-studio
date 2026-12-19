@@ -128,7 +128,7 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 const fmt = n => (n===null||n===undefined) ? '—' : Number(n).toLocaleString('en-US');
 const esc = s => String(s??'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const STATIONS = {'script-and-story':'1 · Script & Story','visuals-and-animation':'2 · Visuals & Animation','audio-and-lip-sync':'3 · Audio & Lip-Sync','assembly-and-qa':'4 · Assembly & QA'};
-const COLORS = ['#7c5cff','#22d3ee','#f59e0b','#64748b','#ec4899'];
+const COLORS = ['#7c5cff','#22d3ee','#f59e0b','#64748b','#ec4899','#10b981','#f43f5e','#a3e635'];
 let D, charts=[], sortKey='published', sortDir='desc', skillStation='';
 
 const themeBtn = document.getElementById('themeBtn');
@@ -152,7 +152,7 @@ function render(){
   ].map(([l,v,s])=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
 
   document.getElementById('channelCards').innerHTML = D.channels.map(c=>{
-    const b = c.status==='Active'?'b-active':(c.status==='On hold'?'b-hold':'b-onboard');
+    const b = c.status==='Active'?'b-active':((c.status==='On hold'||c.status==='Terminated')?'b-hold':'b-onboard');
     return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||c.platform)+'</div></div><span class="badge '+b+'">'+esc(c.status)+'</span></div>'
       +'<div class="stats"><div><b>'+fmt(c.subscribers)+'</b><span>Subscribers</span></div><div><b>'+fmt(c.total_views)+'</b><span>Total views</span></div><div><b>'+fmt(c.video_count)+'</b><span>Videos</span></div></div>'
       +'<div class="meta"><b>Platform:</b> '+esc(c.platform)+(c.joined?' · <b>Joined:</b> '+esc(c.joined):'')+'</div>'
@@ -214,7 +214,7 @@ function drawCharts(){
   charts.forEach(c=>c.destroy()); charts=[];
   const cs=getComputedStyle(document.documentElement), text=cs.getPropertyValue('--muted').trim(), line=cs.getPropertyValue('--line').trim();
   const chans=D.channels.filter(c=>c.id);
-  const mk=(id,key)=>{const el=document.getElementById(id); charts.push(new Chart(el,{type:'bar',data:{labels:chans.map(c=>c.name),datasets:[{data:chans.map(c=>c[key]),backgroundColor:chans.map((_,i)=>COLORS[i]),borderRadius:6}]},options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:text},grid:{color:line}},y:{ticks:{color:text},grid:{display:false}}}}}));};
+  const mk=(id,key)=>{const el=document.getElementById(id); charts.push(new Chart(el,{type:'bar',data:{labels:chans.map(c=>c.name),datasets:[{data:chans.map(c=>c[key]),backgroundColor:chans.map((_,i)=>COLORS[i%COLORS.length]),borderRadius:6}]},options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:text},grid:{color:line}},y:{ticks:{color:text},grid:{display:false}}}}}));};
   mk('cSubs','subscribers'); mk('cViews','total_views'); mk('cVids','video_count');
 }
 </script>

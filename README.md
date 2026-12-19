@@ -35,6 +35,9 @@ channels/
   multiverso-que-pasaria-si/
   nuvo-cuts/
   miami-moms/
+  history-after-dark/
+  flipped-classics/
+  untold-files/
 ```
 
 Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity, tone, visual/audio standards, Do's and Don'ts) and `RUNBOOK.md` (step-by-step production through approval and publishing).
