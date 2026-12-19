@@ -1,0 +1,32 @@
+# Crossover Clash Runbook
+
+## 1. Idea & script (Station 1: Script & Story)
+- Pick the Marvel vs DC matchup and decide the winner using the Thanos rule (with Stones = Thanos wins; without Stones = closer fight or opponent can win).
+- Script the battle beats, the turning point, the winner, and end with "Subscribe to Crossover Clash... for the next clash."
+- Draft short titles, thumbnail concept, description, comment.
+
+## 2. Optional punch-up (Comedy Studio)
+- Only for funny matchups; keep battle videos dramatic.
+
+## 3. Visuals & animation (Station 2)
+- Lock character designs; check signature details and any movie look Gabriel named.
+- Generate vertical shots with both fighters in frame; calm motion, bridged cuts.
+- Make the custom thumbnail.
+- Runway or other paid generation only if Gabriel explicitly approves it for this video.
+
+## 4. Audio & lip-sync (Station 3)
+- Voices, battle SFX, music. Lip-sync every speaking unmasked character; masked characters follow the still-mask rule.
+- Run audible-audio QA. Must PASS.
+
+## 5. Assembly & QA (Station 4)
+- Final 1080x1920 30 fps export; ffprobe check; contact sheet for on-model characters; lip-sync check; re-run audio QA.
+
+## 6. Pre-publish approval (mandatory)
+- Send Gabriel in chat: video, thumbnail, title, description, comment draft, QA results. Wait for his OK.
+
+## 7. Publish & spacing
+- Post only after approval. Avoid posting right next to another Short on the same channel.
+
+## 8. After publishing
+- Post the comment unpinned. Don't retry pins or pursue phone verification.
+- Never delete a live video or comment unless Gabriel clearly says to.

@@ -1,2 +1,114 @@
 # content-studio
-Shared skills, workflows, and production-line tooling for Gabriel Jimenez's content studios (Multiverse, History, Comedy, Hollywood, Music, News).
+
+Shared skills, workflows, and production-line tooling for Gabriel Jimenez's content studios (Multiverse, History, Comedy, Hollywood, Music, News) and channel brands.
+
+## The 4-station production line
+
+Every video moves through four stations, orchestrated by the studio bot:
+
+| # | Station | Bot | What it does | Folder |
+|---|---|---|---|---|
+| 1 | Script & Story | Script & Story | Format pick (recap/explanation, What If, sitcom, battle, dub, roundup), beat-by-beat script, hook, titles, thumbnail concept, description, comment draft | [`skills/script-and-story`](skills/script-and-story) |
+| – | Optional punch-up | Comedy Studio | Punchier lines and hooks | – |
+| 2 | Visuals & Animation | Visuals & Animation | On-model character stills and clips (1080x1920), calm motion, bridged cuts, custom vertical thumbnail | [`skills/visuals-and-animation`](skills/visuals-and-animation) |
+| 3 | Audio & Lip-Sync | Audio & Lip-Sync | Voices, lip-sync or masked-character eye glow, music mix, **mandatory audible-audio QA** | [`skills/audio-and-lip-sync`](skills/audio-and-lip-sync) |
+| 4 | Assembly & QA | Assembly & QA | Final 1080x1920 30 fps export, captions, full video + audio QA, metadata | [`skills/assembly-and-qa`](skills/assembly-and-qa) |
+| ✓ | Pre-publish approval | Gabriel | Finished video, thumbnail and title go to Gabriel in chat. Nothing publishes without his OK | – |
+
+## Repository layout
+
+```
+README.md
+skills/
+  skills.json          catalog: every skills.sh source, URL, install command, license, notes
+  install-skills.sh    prints the install commands (add --run to install)
+  script-and-story/
+  visuals-and-animation/
+  audio-and-lip-sync/
+  assembly-and-qa/
+channels/
+  README.md            channel index + Style Guide / Runbook template
+  multiverse-what-ifs/
+  crossover-clash/
+  multiverso-que-pasaria-si/
+  nuvo-cuts/
+  miami-moms/
+```
+
+Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity, tone, visual/audio standards, Do's and Don'ts) and `RUNBOOK.md` (step-by-step production through approval and publishing).
+
+## Skills catalog
+
+Vendored skills are copied from their upstream GitHub repos. Each folder has a `SOURCE.md` with the skills.sh URL, upstream commit, install command and license. Install counts are what skills.sh showed on Dec 18, 2026.
+
+### Station 1: Script & Story
+| Skill | Source | skills.sh installs | Type |
+|---|---|---|---|
+| [studio-shorts-script-brief](skills/script-and-story/studio-shorts-script-brief) | custom | – | Custom studio skill |
+| [short-form-video-script](skills/script-and-story/short-form-video-script) | social-media-skills/skills | 5.4K | skills.sh |
+| [hook-writer](skills/script-and-story/hook-writer) | social-media-skills/skills | 4.5K | skills.sh |
+| [storytelling-and-narrative](skills/script-and-story/storytelling-and-narrative) | social-media-skills/skills | 2.9K | skills.sh |
+| [youtube-shorts](skills/script-and-story/youtube-shorts) | social-media-skills/skills | 3.7K | skills.sh |
+| [scripting-and-storyboarding](skills/script-and-story/scripting-and-storyboarding) | social-media-skills/skills | 3.0K | skills.sh |
+| [copywriting-hooks](skills/script-and-story/copywriting-hooks) | samber/cc-skills | 7.3K | skills.sh |
+| [short-drama-write](skills/script-and-story/short-drama-write) | zenstory-ai/drama-skills | 5.4K | skills.sh (Chinese) |
+| [sw-sitcom-comedy](skills/script-and-story/sw-sitcom-comedy) | jtydhr88/screenwriting-skills | 736 | skills.sh (Chinese) |
+
+### Station 2: Visuals & Animation
+| Skill | Source | skills.sh installs | Type |
+|---|---|---|---|
+| [studio-character-consistency-and-thumbnails](skills/visuals-and-animation/studio-character-consistency-and-thumbnails) | custom | – | Custom studio skill |
+| [thumbnail-design](skills/visuals-and-animation/thumbnail-design) | social-media-skills/skills | 3.0K | skills.sh |
+| [youtube-thumbnail](skills/visuals-and-animation/youtube-thumbnail) | charlie947/social-media-skills | 3.0K | skills.sh |
+| [higgsfield-youtube-thumbnail](skills/visuals-and-animation/higgsfield-youtube-thumbnail) | higgsfield-ai/skills | 184.7K | skills.sh (vendor CLI) |
+| [character-consistency](skills/visuals-and-animation/character-consistency) | svenkatreddy/universal-video-skills | 162 | skills.sh |
+| [baoyu-comic](skills/visuals-and-animation/baoyu-comic) | jimliu/baoyu-skills | 31.3K | skills.sh |
+| [animation-principles](skills/visuals-and-animation/animation-principles) | iart-ai/motion-design-skills | 11.5K | skills.sh |
+| [short-drama-storyboard](skills/visuals-and-animation/short-drama-storyboard) | zenstory-ai/drama-skills | 5.9K | skills.sh (Chinese) |
+
+### Station 3: Audio & Lip-Sync
+| Skill | Source | skills.sh installs | Type |
+|---|---|---|---|
+| [studio-audible-audio-qa](skills/audio-and-lip-sync/studio-audible-audio-qa) | custom | – | Custom studio skill + `scripts/audio_qa.py` |
+| [studio-masked-character-lipsync](skills/audio-and-lip-sync/studio-masked-character-lipsync) | custom | – | Custom studio skill |
+| [text-to-speech](skills/audio-and-lip-sync/text-to-speech) | elevenlabs/skills | 31.1K | skills.sh (official) |
+| [speech-to-text](skills/audio-and-lip-sync/speech-to-text) | elevenlabs/skills | 22.3K | skills.sh (official) |
+| [dubbing](skills/audio-and-lip-sync/dubbing) | elevenlabs/skills | 13.0K | skills.sh (official) |
+| [sound-effects](skills/audio-and-lip-sync/sound-effects) | elevenlabs/skills | 24.4K | skills.sh (official) |
+| [ai-voiceover](skills/audio-and-lip-sync/ai-voiceover) | social-media-skills/skills | 2.3K | skills.sh |
+| [audio-mixing](skills/audio-and-lip-sync/audio-mixing) | iamaanahmad/agents-video-editing-skills | 435 | skills.sh |
+| [audio-mixing-mastering](skills/audio-and-lip-sync/audio-mixing-mastering) | calesthio/generative-media-skills | 1.3K | skills.sh |
+| [lipsync](skills/audio-and-lip-sync/lipsync) | prime-skills/runcomfy-agent-skills | 399.2K | skills.sh (vendor CLI) |
+| [media-use](skills/audio-and-lip-sync/media-use) | heygen-com/hyperframes | 1.9M | skills.sh (official) |
+
+### Station 4: Assembly & QA
+| Skill | Source | skills.sh installs | Type |
+|---|---|---|---|
+| [studio-final-assembly-qa](skills/assembly-and-qa/studio-final-assembly-qa) | custom | – | Custom studio skill |
+| [remotion-best-practices](skills/assembly-and-qa/remotion-best-practices) | remotion-dev/skills | 1.1M | skills.sh (official) |
+| [remotion-captions](skills/assembly-and-qa/remotion-captions) | remotion-dev/skills | 615.5K | skills.sh (official) |
+| [remotion-render](skills/assembly-and-qa/remotion-render) | remotion-dev/skills | 619.6K | skills.sh (official) |
+| [ffmpeg](skills/assembly-and-qa/ffmpeg) | digitalsamba/agent-video-toolkit | 23.0K | skills.sh |
+| [ffmpeg-skill](skills/assembly-and-qa/ffmpeg-skill) | kajisho5/ffmpeg-skill | 6.1K | skills.sh |
+| [vertical-shorts](skills/assembly-and-qa/vertical-shorts) | iamaanahmad/agents-video-editing-skills | 411 | skills.sh |
+| [youtube-publishing-and-metadata](skills/assembly-and-qa/youtube-publishing-and-metadata) | social-media-skills/skills | 2.4K | skills.sh |
+| [youtube-seo](skills/assembly-and-qa/youtube-seo) | kostja94/marketing-skills | 5.2K | skills.sh |
+| [short-drama-review](skills/assembly-and-qa/short-drama-review) | zenstory-ai/drama-skills | 5.3K | skills.sh (Chinese) |
+| character-animation-qa | openmontageinc/openmontage | 3.3K | skills.sh, reference only (AGPL-3.0, not copied) |
+
+### Gaps filled with custom studio skills
+- **Lip-sync for masked characters** (still Doom mask + eye glow) and phone-size mouth visibility: no skills.sh skill covers this.
+- **Audible-audio QA gate**: vendored mixing skills give loudness targets, but none is a pass/fail check that a final file actually has audible audio.
+- **Studio handoffs, approval and spacing rules**: specific to this production line.
+
+### Not included
+See `excluded` in [`skills/skills.json`](skills/skills.json): skills listed on skills.sh whose files are gone from GitHub (`hyperframes-audio`, `embedded-captions`, Runway `rw-generate-video`), duplicated vendor CLI wrappers, and the AGPL skill.
+
+## How studios use this repo
+1. Open the channel folder under [`channels/`](channels/README.md) and read its README, Style Guide and Runbook.
+2. Run each station with its custom studio skill plus the vendored skills in that station folder.
+3. Run the audible-audio QA gate on the final export.
+4. Send the finished video, thumbnail and title to Gabriel for approval before publishing.
+
+## Licenses
+Vendored skills keep their upstream license (MIT or Apache-2.0; see each `LICENSE.upstream.txt`). The Remotion skills repo declares no license, so only its SKILL.md/reference files are kept for internal reference.

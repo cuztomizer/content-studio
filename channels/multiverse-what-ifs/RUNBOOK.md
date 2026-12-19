@@ -1,0 +1,41 @@
+# Multiverse What Ifs Runbook
+
+Orchestrated by Multiverse Studio through the 4-station line. No History Studio check is needed.
+
+## 1. Idea & script (Station 1: Script & Story)
+- Choose the format: Marvel comics recap/explanation, a What If follow-up to a recap, or a funny Doom story.
+- Use `skills/script-and-story/studio-shorts-script-brief` plus the vendored scripting/hook skills.
+- Script: 0-3 s hook, beat table, Doom central with the last word, mark masked vs unmasked speakers, end with "Subscribe... or face my displeasure."
+- Draft 3 titles (short, thrilling, under 40 characters, spoiler-free), thumbnail concept, description, comment draft.
+
+## 2. Optional punch-up (Comedy Studio)
+- Send the script for punchier lines and hooks; keep Doom deadpan and oblivious.
+
+## 3. Visuals & animation (Station 2)
+- Lock approved character designs (Doom, lean Thor, Apocalypse sheet, Magneto...).
+- If Gabriel asked to review stills, stop and show them before animating.
+- Generate 1080x1920 shots: calm anime motion, 7-11 cuts/10 s, new keyframe per cut, bridged scene changes, characters together in shared scenes.
+- Check character rules: still uncracked Doom mask, Apocalypse one portal and never runs, Magneto levitates, no boot jets or blood.
+- Make the custom vertical thumbnail.
+
+## 4. Audio & lip-sync (Station 3)
+- Generate voices; mix YouTube Audio Library music to -14 LUFS.
+- Doom/Doombots: still mask + eye glow on words. Unmasked: visible mouth/chin sync.
+- Run `studio-audible-audio-qa` (`scripts/audio_qa.py`). Must PASS.
+
+## 5. Assembly & QA (Station 4)
+- Final 1080x1920 30 fps export, captions if used, closer last.
+- `studio-final-assembly-qa`: ffprobe checks, contact sheet, lip-sync check at phone size, re-run audible-audio QA on the final file.
+
+## 6. Pre-publish approval (mandatory)
+- Send Gabriel in chat: final video, custom thumbnail, title (+ alternates), description, comment draft, QA results incl. audio QA.
+- Wait for his explicit OK. Never auto-publish.
+
+## 7. Publish & spacing
+- Before publishing, check the channel: at least **8 hours** since the last Short (manual or scheduled) and fewer than 2 Shorts today. Otherwise hold until the next slot/day.
+- Publish Public only after approval.
+
+## 8. After publishing
+- Post the spoiler-free comment from the Multiverse What Ifs channel.
+- Log the result and performance learnings for the next Short.
+- Never delete a live video or comment unless Gabriel clearly says to.
