@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
 <title>Content Studio · Observability Dashboard</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
 <style>
@@ -71,6 +72,52 @@ tr:hover td{background:var(--panel2)}
 .chip{border:1px solid var(--line);background:var(--panel2);border-radius:999px;padding:5px 12px;font-size:.82rem;cursor:pointer}
 .chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
 footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);font-size:.8rem;border-top:1px solid var(--line)}
+.note{color:var(--muted);font-size:.84rem;margin:10px 0 12px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent2);border-radius:10px;padding:9px 12px}
+.note b{color:var(--text)}
+#anTabs{margin:4px 0 6px}
+.chip[role=tab]:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
+.an-kpis{grid-template-columns:repeat(4,1fr);margin-top:4px}
+.an-kpis .v{font-size:1.45rem}
+.charts2{grid-template-columns:repeat(2,1fr)}
+.charts3{grid-template-columns:repeat(3,1fr)}
+.charts3 .chart{height:340px}
+.chart{display:flex;flex-direction:column}
+.chart h4 .sub{display:block;font-weight:400;font-size:.76rem;color:var(--muted);opacity:.85;margin-top:1px}
+.chart .cv{position:relative;flex:1;min-height:0}
+.chart.tall{height:360px}
+.cv.split{display:flex;align-items:center;gap:8px}
+.cv.split canvas{max-width:55%}
+.splitstats{flex:1;font-size:.82rem;display:grid;gap:6px}
+.splitstats div{background:var(--panel2);border-radius:10px;padding:7px 10px}
+.splitstats b{display:block;font-size:1.05rem}
+.splitstats span{color:var(--muted);font-size:.74rem}
+.chart.insight{overflow:auto}
+.ins{display:grid;gap:7px;font-size:.84rem}
+.ins div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding-bottom:5px}
+.ins span{color:var(--muted)}
+.ins b{text-align:right;font-variant-numeric:tabular-nums}
+.up{color:var(--good)}.down{color:var(--bad)}
+.empty{background:var(--panel);border:1px dashed var(--line);border-radius:14px;padding:26px;text-align:center;color:var(--muted);margin-top:12px}
+.demogrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.demo{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.demo .hd{display:flex;justify-content:space-between;gap:8px;align-items:start}
+.demo h3{margin:0;font-size:1rem}
+.demo .handle{color:var(--muted);font-size:.82rem}
+.demo .pending{margin:12px 0 4px;padding:12px;border-radius:10px;background:var(--panel2);color:var(--muted);font-size:.84rem;display:flex;gap:9px;align-items:center}
+.pulse{width:9px;height:9px;border-radius:50%;background:var(--warn);box-shadow:0 0 0 0 rgba(245,158,11,.6);animation:pulse 1.8s infinite;flex:none}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(245,158,11,0)}100%{box-shadow:0 0 0 0 rgba(245,158,11,0)}}
+.skel{display:grid;grid-template-columns:1.2fr 1fr;gap:10px;margin-top:10px}
+.skel .box{border:1px dashed var(--line);border-radius:10px;padding:10px;min-height:118px}
+.skel h5{margin:0 0 8px;font-size:.76rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.skel .rows{display:grid;gap:7px}
+.skel .rows i{display:block;height:9px;border-radius:6px;background:linear-gradient(90deg,var(--line),var(--panel2));opacity:.8}
+.demo .cv{position:relative;height:170px}
+.demo .pair{display:grid;grid-template-columns:1.2fr 1fr;gap:10px;margin-top:10px}
+.demo .pair h5,.demo .countries h5{margin:0 0 6px;font-size:.76rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.demo .countries{margin-top:10px;font-size:.82rem}
+.demo.sel{border-color:var(--accent)}
+@media(max-width:1000px){.charts2,.charts3{grid-template-columns:1fr}.an-kpis{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.skel,.demo .pair{grid-template-columns:1fr}.cv.split{flex-direction:column}.cv.split canvas{max-width:100%}}
 @media(max-width:1000px){.kpis{grid-template-columns:repeat(3,1fr)}.charts{grid-template-columns:1fr}}
 @media(max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}.arrow{display:none}}
 </style>
@@ -78,7 +125,7 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 <body>
 <header><div class="bar">
   <div class="logo"><span>Content Studio</span> · Observability</div>
-  <nav><a href="#channels">Channels</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#skills">Skills</a></nav>
+  <nav><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#demographics">Demographics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#skills">Skills</a></nav>
   <div class="spacer"></div>
   <a href="https://github.com/cuztomizer/content-studio" target="_blank" rel="noopener">Repo ↗</a>
   <button id="themeBtn" aria-label="Toggle theme">☀ Light</button>
@@ -93,6 +140,32 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
     <div class="chart"><h4>Channel total views (YouTube About)</h4><canvas id="cViews"></canvas></div>
     <div class="chart"><h4>Public videos by channel</h4><canvas id="cVids"></canvas></div>
   </div>
+
+  <h2 id="analytics">Per-Channel Deep-Dive &amp; Trending Analytics <small id="anPulled"></small></h2>
+  <div class="chips" id="anTabs" role="tablist" aria-label="Channel selector"></div>
+  <div class="note" id="anBasis"></div>
+  <div class="kpis an-kpis" id="anKpis"></div>
+  <div class="empty" id="anEmpty" hidden></div>
+  <div id="anCharts">
+    <div class="charts charts2">
+      <div class="chart tall"><h4>Views Trend Over Time <span class="sub">per-upload lifetime views by publish date (ET) · dashed line = 3-upload moving average</span></h4><div class="cv"><canvas id="anTrend"></canvas></div></div>
+      <div class="chart tall"><h4>Cumulative Views Growth <span class="sub">running total of current lifetime views, by publish date</span></h4><div class="cv"><canvas id="anCum"></canvas></div></div>
+    </div>
+    <div class="charts charts3">
+      <div class="chart"><h4>Like Rate per Upload <span class="sub">likes ÷ views, %</span></h4><div class="cv"><canvas id="anLike"></canvas></div></div>
+      <div class="chart"><h4 id="anAvgTitle">Average Views per Upload</h4><div class="cv"><canvas id="anAvg"></canvas></div></div>
+      <div class="chart"><h4>Top vs Bottom Performers <span class="sub">by lifetime views</span></h4><div class="cv"><canvas id="anTopBottom"></canvas></div></div>
+    </div>
+    <div class="charts charts3">
+      <div class="chart"><h4>Shorts vs Long-form Split</h4><div class="cv split"><canvas id="anSplit"></canvas><div class="splitstats" id="anSplitStats"></div></div></div>
+      <div class="chart"><h4>Posting Cadence <span class="sub">uploads per day (ET)</span></h4><div class="cv"><canvas id="anCadence"></canvas></div></div>
+      <div class="chart insight" id="anInsight"><h4>Trend Read-out</h4><div id="anInsightBody"></div></div>
+    </div>
+  </div>
+
+  <h2 id="demographics">Audience Demographics <small>Age Brackets &amp; Male/Female Split</small></h2>
+  <div class="note" id="demoNote"></div>
+  <div class="demogrid" id="demoGrid"></div>
 
   <h2 id="videos">Video Performance <small id="videoCount"></small></h2>
   <div class="toolbar">
@@ -132,12 +205,13 @@ const COLORS = ['#7c5cff','#22d3ee','#f59e0b','#64748b','#ec4899','#10b981','#f4
 let D, charts=[], sortKey='published', sortDir='desc', skillStation='';
 
 const themeBtn = document.getElementById('themeBtn');
-function applyTheme(t){document.documentElement.dataset.theme=t;themeBtn.textContent = t==='dark'?'☀ Light':'🌙 Dark';try{localStorage.setItem('cs-theme',t)}catch(e){} drawCharts();}
+function applyTheme(t){document.documentElement.dataset.theme=t;themeBtn.textContent = t==='dark'?'☀ Light':'🌙 Dark';try{localStorage.setItem('cs-theme',t)}catch(e){} drawCharts(); if(D) renderAnalytics();}
 themeBtn.onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
 
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;render();
   let t='dark';try{t=localStorage.getItem('cs-theme')||'dark'}catch(e){}
   applyTheme(t);
+  setupAnalytics();
 }).catch(e=>{document.getElementById('kpis').textContent='Could not load data.json';});
 
 function render(){
@@ -216,6 +290,196 @@ function drawCharts(){
   const chans=D.channels.filter(c=>c.id);
   const mk=(id,key)=>{const el=document.getElementById(id); charts.push(new Chart(el,{type:'bar',data:{labels:chans.map(c=>c.name),datasets:[{data:chans.map(c=>c[key]),backgroundColor:chans.map((_,i)=>COLORS[i%COLORS.length]),borderRadius:6}]},options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:text},grid:{color:line}},y:{ticks:{color:text},grid:{display:false}}}}}));};
   mk('cSubs','subscribers'); mk('cViews','total_views'); mk('cVids','video_count');
+}
+/* ===== Per-channel deep-dive analytics + audience demographics ===== */
+let anSel='all', anCharts=[], demoCharts=[];
+const AN = () => D.analytics || null;
+const chName = slug => (D.channels.find(c=>c.slug===slug)||{}).name || slug;
+const chColor = slug => COLORS[Math.max(0,D.channels.findIndex(c=>c.slug===slug))%COLORS.length];
+const pct = (n,d=1) => (n===null||n===undefined)?'—':Number(n).toFixed(d)+'%';
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const etParts = iso => { const m=String(iso).match(/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/); return m?{y:+m[1],mo:+m[2],d:+m[3],h:m[4]||'00',mi:m[5]||'00'}:null; };
+const etLabel = iso => { const p=etParts(iso); return p?MON[p.mo-1]+' '+p.d:''; };
+const etFull = iso => { const p=etParts(iso); return p?MON[p.mo-1]+' '+p.d+', '+p.y+' '+p.h+':'+p.mi+' ET':''; };
+const shortTitle = (t,n=34) => { t=String(t||'').replace(/\s*#shorts\s*/ig,' ').trim(); return t.length>n?t.slice(0,n-1)+'…':t; };
+const SHORT_CH={'multiverse-what-ifs':'MWI','crossover-clash':'CC','multiverso-que-pasaria-si':'MQPS','nuvo-cuts':'Nuvo','history-after-dark':'HAD'};
+const shortChan=slug=>SHORT_CH[slug]||chName(slug);
+const wrapLabel=(t,n=24)=>{t=String(t||''); if(t.length<=n) return t; const cut=t.lastIndexOf(' ',n); const a=cut>8?t.slice(0,cut):t.slice(0,n); let b=t.slice(a.length).trim(); if(b.length>n) b=b.slice(0,n-1)+'…'; return [a,b];};
+const ts = iso => new Date(iso).getTime();
+
+function themeCols(){const cs=getComputedStyle(document.documentElement);return {text:cs.getPropertyValue('--muted').trim(),line:cs.getPropertyValue('--line').trim(),fg:cs.getPropertyValue('--text').trim(),panel:cs.getPropertyValue('--panel').trim()};}
+
+function setupAnalytics(){
+  const A=AN(); const sec=document.getElementById('analytics');
+  if(!A){ if(sec) sec.parentElement.querySelectorAll('#analytics,#anTabs,#anBasis,#anKpis,#anEmpty,#anCharts,#demographics,#demoNote,#demoGrid').forEach(e=>e.hidden=true); return; }
+  const tabs=document.getElementById('anTabs');
+  const items=[['all','All Channels']].concat(D.channels.map(c=>[c.slug,c.name]));
+  tabs.innerHTML=items.map(([k,n])=>'<span class="chip'+(k===anSel?' on':'')+'" role="tab" tabindex="0" aria-selected="'+(k===anSel)+'" data-ch="'+esc(k)+'">'+esc(n)+'</span>').join('');
+  const pick=el=>{anSel=el.dataset.ch; tabs.querySelectorAll('.chip').forEach(x=>{const on=x===el;x.classList.toggle('on',on);x.setAttribute('aria-selected',on);}); renderAnalytics();};
+  tabs.querySelectorAll('.chip').forEach(ch=>{ch.onclick=()=>pick(ch); ch.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(ch);}};});
+  document.getElementById('anPulled').textContent='public data pulled '+etFull(A.pulled_at_et);
+  renderAnalytics();
+}
+
+function chanUploads(slug){ return AN().uploads.filter(u=>slug==='all'||u.channel_slug===slug).sort((a,b)=>a.published_at_et.localeCompare(b.published_at_et)); }
+
+function renderAnalytics(){
+  const A=AN(); if(!A || typeof Chart==='undefined') return;
+  anCharts.forEach(c=>c.destroy()); anCharts=[];
+  const info = anSel==='all' ? {has_data:true, summary:A.all.summary} : (A.channels[anSel]||{has_data:false});
+  const ups = chanUploads(anSel);
+  const empty=document.getElementById('anEmpty'), chartsBox=document.getElementById('anCharts');
+  document.getElementById('anBasis').innerHTML='<b>How to read these charts:</b> '+esc(A.basis_note)+' '+esc(A.moving_average_note)+' '+esc(A.like_rate_note);
+  if(!info.has_data || !ups.length){
+    const c=D.channels.find(x=>x.slug===anSel)||{};
+    empty.hidden=false; chartsBox.hidden=true; document.getElementById('anKpis').innerHTML='';
+    empty.innerHTML='<b style="color:var(--text)">'+esc(c.name||anSel)+'</b><br>No public YouTube upload data for this channel'+(c.note?' — '+esc(c.note):'.');
+    renderDemographics(); return;
+  }
+  empty.hidden=true; chartsBox.hidden=false;
+  const s=info.summary, T=themeCols();
+  const scope = anSel==='all'?'all 5 YouTube channels':chName(anSel);
+  const rv=s.recent_vs_earlier_pct;
+  document.getElementById('anKpis').innerHTML=[
+    ['Uploads', fmt(s.uploads), s.shorts+' Shorts · '+s.long_form+' long-form'],
+    ['Lifetime Views (sum of uploads)', fmt(s.sum_views), scope],
+    ['Avg Views / Upload', fmt(s.avg_views_per_upload), 'median '+fmt(s.median_views)],
+    ['Like Rate', pct(s.like_rate_pct,2), fmt(s.sum_likes_known)+' likes'],
+    ['Uploads / Week', s.uploads_per_week===null||s.uploads_per_week===undefined?'—':Number(s.uploads_per_week).toFixed(1), 'median gap '+(s.median_gap_hours===null||s.median_gap_hours===undefined?'—':Number(s.median_gap_hours).toFixed(1)+' h')],
+    ['Latest Upload', '<span style="font-size:1rem">'+esc(etFull(s.latest_upload_et))+'</span>', (s.days_since_latest_upload===null||s.days_since_latest_upload===undefined)?'':Number(s.days_since_latest_upload).toFixed(1)+' days before pull'],
+    ['Recent vs Earlier Uploads', anSel==='all'?'<span style="font-size:1rem">Per channel</span>':(rv===null||rv===undefined?'—':'<span class="'+(rv>=0?'up':'down')+'">'+(rv>0?'+':'')+Number(rv).toFixed(1)+'%</span>'), anSel==='all'?'pick a channel tab to compare':(s.recent_half?('avg '+fmt(s.recent_half.avg_views)+' vs '+fmt(s.earlier_half.avg_views)+' views, by publish order'):'needs 4+ uploads')],
+    ['Avg Duration', s.avg_duration_s?Number(s.avg_duration_s).toFixed(0)+' s':'—', 'per upload'],
+  ].map(([l,v,sb])=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+sb+'</div></div>').join('');
+
+  const allT = ups.map(u=>ts(u.published_at_et));
+  const xmin=Math.min(...allT)-12*3600e3, xmax=Math.max(...allT)+12*3600e3;
+  const xScale = {type:'linear',min:xmin,max:xmax,ticks:{color:T.text,maxTicksLimit:8,callback:v=>etLabel(new Date(v).toLocaleString('sv-SE',{timeZone:'America/New_York'}).replace(' ','T'))},grid:{color:T.line},title:{display:true,text:'Publish date (ET)',color:T.text}};
+  const tipTitle = items => { const r=items[0]&&items[0].raw; return r&&r.u? etFull(r.u.published_at_et) : ''; };
+  const legend={labels:{color:T.text,boxWidth:12,font:{size:11}}};
+
+  // 1) Views trend
+  const trendDs=[];
+  const slugs = anSel==='all' ? D.channels.filter(c=>A.channels[c.slug]&&A.channels[c.slug].has_data).map(c=>c.slug) : [anSel];
+  slugs.forEach(slug=>{
+    const cu=chanUploads(slug), col=chColor(slug), w=A.moving_average_window||3;
+    trendDs.push({label:chName(slug)+' · upload views',data:cu.map(u=>({x:ts(u.published_at_et),y:u.views,u})),borderColor:col,backgroundColor:col,showLine:anSel!=='all',borderWidth:1.5,pointRadius:anSel==='all'?4:5,pointStyle:cu.map(u=>u.format==='Long-form'?'rectRot':'circle'),tension:.25,order:2});
+    const ma=cu.map((u,i)=>{ if(i<w-1) return null; const win=cu.slice(i-w+1,i+1); return {x:ts(u.published_at_et),y:win.reduce((a,b)=>a+(b.views||0),0)/win.length,u};}).filter(Boolean);
+    if(ma.length) trendDs.push({label:chName(slug)+' · '+w+'-upload moving avg',data:ma,borderColor:anSel==='all'?col:'#f59e0b',backgroundColor:'transparent',borderDash:[6,4],borderWidth:2.5,pointRadius:0,tension:.3,order:1,ma:true});
+  });
+  anCharts.push(new Chart(document.getElementById('anTrend'),{type:'line',data:{datasets:trendDs},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'nearest',intersect:false},plugins:{legend:{labels:{color:T.text,boxWidth:12,font:{size:11},filter:it=>!trendDs[it.datasetIndex].ma}},tooltip:{callbacks:{title:tipTitle,label:c=>{const r=c.raw; if(!r.u) return c.dataset.label+': '+fmt(Math.round(r.y)); return c.dataset.label.includes('moving')? c.dataset.label+': '+fmt(Math.round(r.y)) : shortTitle(r.u.title,60)+' — '+fmt(r.y)+' views · '+fmt(r.u.likes)+' likes'+(r.u.format==='Long-form'?' · long-form':'');}}}},scales:{x:xScale,y:{beginAtZero:true,ticks:{color:T.text},grid:{color:T.line},title:{display:true,text:'Lifetime views per upload',color:T.text}}}}}));
+
+  // 2) Cumulative growth (per channel, step lines)
+  const cumDs=slugs.map(slug=>{
+    const cu=chanUploads(slug); let run=0; const col=chColor(slug);
+    const pts=cu.map(u=>{run+=u.views||0; return {x:ts(u.published_at_et),y:run,u};});
+    if(pts.length) pts.push({x:Math.max(ts(A.pulled_at_et),pts[pts.length-1].x),y:run,pull:true});
+    return {label:chName(slug),data:pts,borderColor:col,backgroundColor:col+'33',stepped:true,borderWidth:2.2,pointRadius:pts.map(p=>p.pull?0:3),fill:anSel!=='all'};
+  });
+  if(anSel==='all'){
+    let run=0; const pts=ups.map(u=>{run+=u.views||0; return {x:ts(u.published_at_et),y:run,u};});
+    pts.push({x:Math.max(ts(A.pulled_at_et),pts[pts.length-1].x),y:run,pull:true});
+    cumDs.push({label:'All channels combined',data:pts,borderColor:T.fg,borderDash:[4,4],stepped:true,borderWidth:2,pointRadius:0,fill:false});
+  }
+  anCharts.push(new Chart(document.getElementById('anCum'),{type:'line',data:{datasets:cumDs},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'nearest',intersect:false},plugins:{legend,tooltip:{callbacks:{title:tipTitle,label:c=>c.dataset.label+': '+fmt(c.raw.y)+(c.raw.u?' (after "'+shortTitle(c.raw.u.title,40)+'")':' (at data pull)')}}},scales:{x:xScale,y:{beginAtZero:true,ticks:{color:T.text},grid:{color:T.line},title:{display:true,text:'Cumulative lifetime views',color:T.text}}}}}));
+
+  // 3) Like rate per upload
+  const lr=ups.map(u=>({u,v:(u.views&&u.likes!==null&&u.likes!==undefined)?100*u.likes/u.views:null}));
+  anCharts.push(new Chart(document.getElementById('anLike'),{type:'bar',data:{labels:lr.map(r=>etLabel(r.u.published_at_et)),datasets:[
+      {type:'bar',label:'Like rate %',data:lr.map(r=>r.v),backgroundColor:lr.map(r=>chColor(r.u.channel_slug)+'cc'),borderRadius:4,order:2},
+      {type:'line',label:'Channel like rate '+pct(s.like_rate_pct,2),data:lr.map(()=>s.like_rate_pct),borderColor:'#f59e0b',borderDash:[6,4],borderWidth:2,pointRadius:0,order:1}
+    ]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend,tooltip:{callbacks:{title:items=>{const r=lr[items[0].dataIndex];return r?shortTitle(r.u.title,60):'';},afterTitle:items=>{const r=lr[items[0].dataIndex];return r?chName(r.u.channel_slug)+' · '+etFull(r.u.published_at_et):'';},label:c=>c.dataset.type==='line'?c.dataset.label:('Like rate: '+pct(c.raw,2)+' ('+fmt(lr[c.dataIndex].u.likes)+' / '+fmt(lr[c.dataIndex].u.views)+')')}}},scales:{x:{ticks:{color:T.text,maxRotation:60,autoSkip:true},grid:{display:false},title:{display:true,text:'Uploads in publish order',color:T.text}},y:{beginAtZero:true,ticks:{color:T.text,callback:v=>v+'%'},grid:{color:T.line}}}}}));
+
+  // 4) Average views per upload
+  const avgTitle=document.getElementById('anAvgTitle');
+  if(anSel==='all'){
+    avgTitle.innerHTML='Average Views per Upload <span class="sub">by channel</span>';
+    const rows=slugs.map(slug=>({slug,s:A.channels[slug].summary}));
+    anCharts.push(new Chart(document.getElementById('anAvg'),{type:'bar',data:{labels:rows.map(r=>wrapLabel(chName(r.slug),20)),datasets:[
+      {label:'Average views',data:rows.map(r=>r.s.avg_views_per_upload),backgroundColor:rows.map(r=>chColor(r.slug)),borderRadius:5},
+      {label:'Median views',data:rows.map(r=>r.s.median_views),backgroundColor:rows.map(r=>chColor(r.slug)+'55'),borderColor:rows.map(r=>chColor(r.slug)),borderWidth:1,borderRadius:5}]},
+      options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend},scales:{x:{beginAtZero:true,ticks:{color:T.text},grid:{color:T.line}},y:{ticks:{color:T.text},grid:{display:false}}}}}));
+  } else {
+    avgTitle.innerHTML='Views per Upload vs Channel Average <span class="sub">lifetime views</span>';
+    anCharts.push(new Chart(document.getElementById('anAvg'),{type:'bar',data:{labels:ups.map(u=>etLabel(u.published_at_et)),datasets:[
+      {type:'bar',label:'Views',data:ups.map(u=>u.views),backgroundColor:ups.map(u=>(u.views||0)>=(s.avg_views_per_upload||0)?chColor(anSel):chColor(anSel)+'66'),borderRadius:4,order:2},
+      {type:'line',label:'Average '+fmt(s.avg_views_per_upload),data:ups.map(()=>s.avg_views_per_upload),borderColor:'#f59e0b',borderDash:[6,4],borderWidth:2,pointRadius:0,order:1}]},
+      options:{responsive:true,maintainAspectRatio:false,plugins:{legend,tooltip:{callbacks:{title:items=>shortTitle(ups[items[0].dataIndex].title,60)}}},scales:{x:{ticks:{color:T.text,maxRotation:60},grid:{display:false}},y:{beginAtZero:true,ticks:{color:T.text},grid:{color:T.line}}}}}));
+  }
+
+  // 5) Top vs bottom performers
+  const n = anSel==='all'?5:Math.min(3,Math.ceil(ups.length/2));
+  const byViews=[...ups].sort((a,b)=>(b.views||0)-(a.views||0));
+  const top=byViews.slice(0,n), bot=byViews.slice(-n).reverse().filter(u=>!top.includes(u));
+  const tb=top.map(u=>({u,k:'Top'})).concat(bot.map(u=>({u,k:'Bottom'})));
+  anCharts.push(new Chart(document.getElementById('anTopBottom'),{type:'bar',data:{labels:tb.map(r=>(r.k==='Top'?'▲ ':'▼ ')+(anSel==='all'?shortChan(r.u.channel_slug)+': ':'')+shortTitle(r.u.title,anSel==='all'?20:24)),datasets:[{label:'Lifetime views',data:tb.map(r=>r.u.views),backgroundColor:tb.map(r=>r.k==='Top'?'#22c55ecc':'#ef4444aa'),borderRadius:4}]},
+    options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{title:items=>tb[items[0].dataIndex].k+' performer: '+tb[items[0].dataIndex].u.title,label:c=>{const u=tb[c.dataIndex].u;return fmt(u.views)+' views · '+fmt(u.likes)+' likes · '+chName(u.channel_slug)+' · '+etLabel(u.published_at_et);}}}},scales:{x:{beginAtZero:true,ticks:{color:T.text},grid:{color:T.line}},y:{ticks:{color:T.text,font:{size:10},autoSkip:false},grid:{display:false}}}}}));
+
+  // 6) Shorts vs long-form
+  const split=[['Shorts',s.shorts,s.shorts_views,'#7c5cff'],['Long-form',s.long_form,s.long_form_views,'#22d3ee']];
+  anCharts.push(new Chart(document.getElementById('anSplit'),{type:'doughnut',data:{labels:split.map(r=>r[0]),datasets:[{data:split.map(r=>r[1]),backgroundColor:split.map(r=>r[3]),borderColor:T.panel,borderWidth:2}]},
+    options:{responsive:true,maintainAspectRatio:false,cutout:'62%',plugins:{legend:{position:'bottom',labels:{color:T.text,boxWidth:12,font:{size:11}}},tooltip:{callbacks:{label:c=>c.label+': '+c.raw+' uploads'}}}}}));
+  document.getElementById('anSplitStats').innerHTML=split.map(r=>'<div><b>'+fmt(r[1])+'</b><span>'+r[0]+' · '+fmt(r[2])+' views'+(r[1]?' · avg '+fmt(Math.round(r[2]/r[1])):'')+'</span></div>').join('');
+
+  // 7) Posting cadence
+  const days=[]; { const p0=etParts(ups[0].published_at_et), p1=etParts(ups[ups.length-1].published_at_et); let d=new Date(Date.UTC(p0.y,p0.mo-1,p0.d)); const end=Date.UTC(p1.y,p1.mo-1,p1.d); while(d.getTime()<=end){ days.push(d.toISOString().slice(0,10)); d=new Date(d.getTime()+86400e3);} }
+  const cadDs=slugs.map(slug=>({label:chName(slug),data:days.map(dy=>ups.filter(u=>u.channel_slug===slug&&u.published_at_et.slice(0,10)===dy).length),backgroundColor:chColor(slug),borderRadius:3,stack:'u'}));
+  anCharts.push(new Chart(document.getElementById('anCadence'),{type:'bar',data:{labels:days.map(etLabel),datasets:cadDs},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:anSel==='all',labels:{color:T.text,boxWidth:12,font:{size:11}}}},scales:{x:{stacked:true,ticks:{color:T.text,maxRotation:60,autoSkip:true,maxTicksLimit:14},grid:{display:false}},y:{stacked:true,beginAtZero:true,ticks:{color:T.text,precision:0,stepSize:1},grid:{color:T.line},title:{display:true,text:'Uploads',color:T.text}}}}}));
+
+  // Trend read-out
+  const best=byViews[0], worst=byViews[byViews.length-1];
+  const rows=[
+    ['Best upload', best?shortTitle(best.title,38)+' ('+fmt(best.views)+')':'—'],
+    ['Lowest upload', worst?shortTitle(worst.title,38)+' ('+fmt(worst.views)+')':'—'],
+    ['Active span', s.active_span_days!==undefined?Number(s.active_span_days).toFixed(1)+' days':'—'],
+    ['First upload', etFull(s.first_upload_et)],
+    ['Recent half avg views', s.recent_half?fmt(s.recent_half.avg_views):'—'],
+    ['Earlier half avg views', s.earlier_half?fmt(s.earlier_half.avg_views):'—'],
+    ['Comments (known)', fmt(s.sum_comments_known)+(s.comments_unknown_uploads?' · '+s.comments_unknown_uploads+' not shown/off':'')],
+  ];
+  if(anSel==='all'){
+    const ranked=slugs.map(slug=>({slug,lr:A.channels[slug].summary.like_rate_pct})).filter(r=>r.lr!==null).sort((a,b)=>b.lr-a.lr);
+    if(ranked.length) rows.push(['Highest like rate', chName(ranked[0].slug)+' ('+pct(ranked[0].lr,2)+')']);
+  }
+  document.getElementById('anInsightBody').innerHTML='<div class="ins">'+rows.map(([l,v])=>'<div><span>'+esc(l)+'</span><b>'+esc(v)+'</b></div>').join('')+'</div>';
+  renderDemographics();
+}
+
+function renderDemographics(){
+  const A=AN(); if(!A) return;
+  demoCharts.forEach(c=>c.destroy()); demoCharts=[];
+  const T=themeCols();
+  const list = anSel==='all' ? D.channels : D.channels.filter(c=>c.slug===anSel);
+  const anyPending = list.some(c=>((A.channels[c.slug]||{}).demographics||{}).status==='pending_studio_pull');
+  document.getElementById('demoNote').innerHTML = anyPending
+    ? '<b>Pulling from YouTube Studio Analytics...</b> Age brackets, male/female split and top countries are only available to the channel owner in YouTube Studio, so they are not shown until the real numbers are pulled. No estimates or placeholder percentages are displayed.'
+    : 'Audience demographics are only available from YouTube Studio for YouTube channels.';
+  document.getElementById('demoGrid').innerHTML = list.map(c=>{
+    const dm=(A.channels[c.slug]||{}).demographics||{status:'pending_studio_pull'};
+    const head='<div class="hd"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||c.platform||'')+'</div></div>';
+    const sel=(anSel!=='all'?' sel':'');
+    if(dm.status==='ready' && (Array.isArray(dm.ageGroups)||Array.isArray(dm.gender))){
+      return '<div class="demo'+sel+'" data-demo="'+esc(c.slug)+'">'+head+'<span class="badge b-active">From YouTube Studio</span></div>'
+        +'<div class="pair"><div><h5>Age brackets</h5><div class="cv"><canvas id="demoAge_'+esc(c.slug)+'"></canvas></div></div>'
+        +'<div><h5>Male / Female split</h5><div class="cv"><canvas id="demoGen_'+esc(c.slug)+'"></canvas></div></div></div>'
+        +(Array.isArray(dm.topCountries)&&dm.topCountries.length?'<div class="countries"><h5>Top countries</h5>'+dm.topCountries.map(x=>esc(x.country)+' '+pct(x.pct)).join(' · ')+'</div>':'')
+        +(dm.pulledAt?'<div class="meta">Pulled '+esc(dm.pulledAt)+'</div>':'')+'</div>';
+    }
+    if(dm.status==='not_youtube'){
+      return '<div class="demo'+sel+'" data-demo="'+esc(c.slug)+'">'+head+'<span class="badge b-hold">Not available</span></div><div class="pending">No YouTube Studio audience data for this channel'+(c.status==='Terminated'?' (channel terminated).':'.')+'</div></div>';
+    }
+    return '<div class="demo'+sel+'" data-demo="'+esc(c.slug)+'">'+head+'<span class="badge b-onboard">Pending</span></div>'
+      +'<div class="pending"><span class="pulse"></span><span>Pulling from YouTube Studio Analytics...</span></div>'
+      +'<div class="skel" aria-hidden="true"><div class="box"><h5>Age brackets</h5><div class="rows"><i style="width:70%"></i><i style="width:90%"></i><i style="width:55%"></i><i style="width:40%"></i><i style="width:25%"></i></div></div>'
+      +'<div class="box"><h5>Male / Female</h5><div class="rows"><i style="width:80%"></i><i style="width:60%"></i></div></div></div></div>';
+  }).join('');
+  // Draw real charts only when Studio data is present.
+  list.forEach(c=>{
+    const dm=(A.channels[c.slug]||{}).demographics||{};
+    if(dm.status!=='ready' || typeof Chart==='undefined') return;
+    const ageEl=document.getElementById('demoAge_'+c.slug), genEl=document.getElementById('demoGen_'+c.slug);
+    if(ageEl && Array.isArray(dm.ageGroups)) demoCharts.push(new Chart(ageEl,{type:'bar',data:{labels:dm.ageGroups.map(x=>x.bracket),datasets:[{label:'% of viewers',data:dm.ageGroups.map(x=>x.pct),backgroundColor:chColor(c.slug),borderRadius:4}]},options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:x=>pct(x.raw)}}},scales:{x:{beginAtZero:true,ticks:{color:T.text,callback:v=>v+'%'},grid:{color:T.line}},y:{ticks:{color:T.text},grid:{display:false}}}}}));
+    if(genEl && Array.isArray(dm.gender)) demoCharts.push(new Chart(genEl,{type:'doughnut',data:{labels:dm.gender.map(x=>x.label),datasets:[{data:dm.gender.map(x=>x.pct),backgroundColor:['#22d3ee','#ec4899','#64748b','#f59e0b'],borderColor:T.panel,borderWidth:2}]},options:{responsive:true,maintainAspectRatio:false,cutout:'60%',plugins:{legend:{position:'bottom',labels:{color:T.text,boxWidth:12,font:{size:11}}},tooltip:{callbacks:{label:x=>x.label+': '+pct(x.raw)}}}}}));
+  });
 }
 </script>
 </body>
