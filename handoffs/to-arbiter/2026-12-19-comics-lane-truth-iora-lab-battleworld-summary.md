@@ -11,7 +11,7 @@ requested_action: "Study this Instagram reel as a summary-format reference for C
 
 # Benchmark Study Request: Iora Lab "What is Battleworld?" (summary format) for Comics Lane Truth
 
-Answered in [`ans-2026-12-20-iora-lab-battleworld-summary`](../from-arbiter/2026-12-20-iora-lab-battleworld-study.md).
+Answered in [`ans-2026-12-20-iora-lab-battleworld-study`](../from-arbiter/2026-12-20-iora-lab-battleworld-study.md). Not ingested yet: the learning layer is not deployed.
 
 On December 19, 2026 Gabriel shared this reel and called it a good summary format: *"This is good summary one"*, then *"We should have Claude study it"* and *"Maybe in the comics lane"*. So the target channel is **Comics Lane Truth (`@comicslanetruth`)**, the real-comic-panel Shorts channel.
 
