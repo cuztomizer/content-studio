@@ -23,7 +23,7 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 
 ## Tone boundaries
 - Family-friendly by default: **no swearing**; skip gory panels. The owner may set this differently for this channel.
-- Third-person narration only. No "you", no questions to the viewer, no quoted dialogue.
+- Third-person narration only. No "you", no questions to the viewer, no quoted dialogue. (A summary Short opens with its title question; see "Summary variant" below.)
 
 ## Visual standards
 - **1080x1920, 30 fps**, vertical. Full-bleed: **0 bars, 0 blurred borders, 0 full pages**.
@@ -49,6 +49,20 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 ## Title and description
 - Title: one named character, present-tense verb, the event. **Under 40 characters.** No hashtag or emoji. State the event, not how it happens.
 - Description: the title alone is enough (the benchmark uses nothing else, and no tags).
+
+## Summary variant: "What is X?" (pilot)
+From handoff `bench-2026-12-19-iora-lab-battleworld-summary` and its answer [`ans-2026-12-20-iora-lab-battleworld-summary`](../../handoffs/from-arbiter/2026-12-20-iora-lab-battleworld-study.md). The model is Iora Lab's "What is Battleworld?" (66 s; 5.3M views on Instagram and 616K on YouTube at 2 days old). It stays a pilot until the summary pass line in the [Runbook](RUNBOOK.md) (step 0) says go. For summary Shorts, the lines below replace the matching rules above; every other rule stands.
+
+- **Subject: one comics thing (a place, a being, an event) that Avengers: Doomsday has just shown or named,** such as Battleworld, God Emperor Doom, how Secret Wars ends, Molecule Man or the Beyonders. Skip a subject whose recent search results already flop (Runbook, step 1). Why: viewers arrive from the film with a question. Evidence: Iora Lab's 7 film-tied explainers (December 10-20) have a median of 1.1M Instagram views, against 12.0K for its 19 matchups and physics what-ifs (on YouTube: 33.2K against 2.0K); 11 of the 14 top comments on the target talk about the film. In YouTube search in December, small channels' Battleworld Shorts had a median of 3.6K views (6 of 16 passed 10K); their incursion Shorts, 750 (0 of 10).
+- **Only while a film, trailer or show raises the question.** No evergreen "What is X?" Shorts. Why: away from an event, explainers were the weakest format on both earlier benchmarks. Evidence: Super Geek Verso's explainers had 0.67x their month's median (28 Shorts); the comic benchmark's 19 titles not about one named character, explainers among them, never reached 500K.
+- **The script still tells one story: one named character's peak event inside X.** Score the story checklist on the script, not the title; point 1 is met when that character is named in the first two sentences. Why: the target is the story of Doom becoming a god, told through a question. Evidence: it names Doom at 9 s and holds its turn ("But Doom missed someone") until 76% of the speech; in the comic study, Shorts about one named character's peak event had a median of 429K views against 79K for the rest.
+- **Title: "What is X?"** ("Who is X?" or "How does X end?" for a person or an event). Under 40 characters, no hashtag or emoji. Add the film's name if it still fits; otherwise put #AvengersDoomsday in the description. Why: the title is the viewer's own question. Evidence: Iora's best YouTube Short is titled "What is Battleworld in Avengers Doomsday?"; 5 of its 7 explainers are titled with a "What is", "Who is" or "How does X end" question. (Its "Who would win?" matchups are questions too and stayed near its median, so the question shape alone is not the lever.)
+- **Line 1, from 0.0 s: the title question, then a one-line answer that starts "In the comics," and gives the strangest fact** ("What is Battleworld? In the comics, it's what's left after every universe dies."). This is the only question allowed. Why: the viewer gets the answer at once and knows it comes from the comics. Evidence: the target opens this way, and the caption of Iora's second-best reel has the same shape ("How does Secret Wars end? In the comics, Doom loses everything to Reed Richards."); Super Geek Verso's best same-day Short opened on its title question.
+- **Frame 1: the comic's clearest panel of X, cropped to 9:16. The last line plays over the same panel.** The 0.5 s stop still holds: no tail. Why: the Short ends where it began, so the automatic replay starts on the hook. Evidence (weak): the target ends on its opening picture and caption; the best of Super Geek Verso's four same-day Shorts was the only one to return to its opening image.
+- **Last line: one sentence that says what X really was** ("...so Battleworld was a whole planet, built on one man's grudge."). Then stop. Why: it closes the title's question. Evidence: the target ends this way; Super Geek Verso's target ends on its verdict.
+- **60-80 s: about 200-270 words** at the channel's 190-230 words per minute. Why: the model's length; no benchmark shows that length itself matters. Evidence: Iora's 7 explainers run 57-76 s; the target is 66 s and 215 words at 202 words per minute.
+- **Present tense is allowed for what X is; the story stays in past tense.** Evidence: the target does this.
+- **Unchanged:** real comic panels only, never generated pictures; the ALL-CAPS captions with the yellow word; 3.5-4.5 panel changes per 10 s; no music bed; -14 LUFS; nothing drawn onto the art, so no "In the comics" tag (say it in line 1). Why: the look did not make the hit. Evidence: on Iora's own account the same AI-labelled art drew 1.4K to 5.3M views per reel; the comic study ruled out caption style; the target is already close to this channel's pace (22 shots in 66 s, 3.3 per 10 s; 202 words per minute).
 
 ## Do's
 - Score and log the story before scripting.

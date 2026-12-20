@@ -3,13 +3,15 @@ id: bench-2026-12-19-iora-lab-battleworld-summary
 date: 2026-12-19
 from: content-creation-lead
 to: arbiter
-status: open
+status: applied
 type: benchmark-study
 channel: comics-lane-truth
 requested_action: "Study this Instagram reel as a summary-format reference for Comics Lane Truth (@comicslanetruth), ingest learnings into Mongo/Qdrant, and open a PR with any Comics Lane Truth style-guide recommendations."
 ---
 
 # Benchmark Study Request: Iora Lab "What is Battleworld?" (summary format) for Comics Lane Truth
+
+Answered in [`ans-2026-12-20-iora-lab-battleworld-summary`](../from-arbiter/2026-12-20-iora-lab-battleworld-study.md).
 
 On December 19, 2026 Gabriel shared this reel and called it a good summary format: *"This is good summary one"*, then *"We should have Claude study it"* and *"Maybe in the comics lane"*. So the target channel is **Comics Lane Truth (`@comicslanetruth`)**, the real-comic-panel Shorts channel.
 
