@@ -11,9 +11,9 @@ One clip is the single strongest moment from one stream or new video of a stream
 - Captions keep words as spoken, swearing included, unless the brief says otherwise.
 
 ## Visual standards
-1080x1920, 30 fps, H.264 + AAC; all text Montserrat ExtraBold (free, SIL Open Font License). A black bar (y 0-420) holds the hook and take; the reframed clip fills y 420-1920. The bar keeps text off the face and clear of app buttons (top 150 px, bottom 380 px; [`vertical-shorts`](../../skills/assembly-and-qa/vertical-shorts/SKILL.md)). No source compares bars with full-bleed clips; log the layout.
+1080x1920, 30 fps, H.264 + AAC; all text Montserrat ExtraBold (free, SIL Open Font License). A black bar (y 0-420) holds the hook and take; the reframed clip fills y 420-1920. The bar keeps text off the face and clear of app buttons (top 150 px, bottom 380 px; [`vertical-shorts`](../../skills/assembly-and-qa/vertical-shorts/SKILL.md)). No source compares bars with full-bleed clips; log the layout. Station 2's pacing, character-lock and custom-thumbnail checks don't apply: nothing is generated.
 
-**Hook, frame one to the end.** 3-7 words, at most 36 characters, uppercase: the name fans search for, then what happens, present tense (KAI CENAT GETS GTA 6 EARLY). 64 px, white, centred, at most 2 lines and 840 px wide, top at y 170. Why: YouTube first checks whether viewers "choose to watch it, ignore it, or click 'not interested'" ([YouTube Help](https://support.google.com/youtube/answer/11914225)). No source tests hook wording.
+**Hook, frame one to the end.** 3-7 words, at most 36 characters, uppercase: the name fans search for, then what happens, present tense, e.g. KAI CENAT GETS GTA 6 EARLY (format example only; Kai Cenat had no confirmed campaign on Dec 20). 64 px, white, centred, at most 2 lines and 840 px wide, top at y 170. Why: YouTube first checks whether viewers "choose to watch it, ignore it, or click 'not interested'" ([YouTube Help](https://support.google.com/youtube/answer/11914225)). No source tests hook wording.
 
 **Take line: one-line setup or verdict.** 3-6 words, at most 30 characters, sentence case, 48 px, yellow #FFD400, top at y 340. Default: a verdict, from the peak to the end (at least 2 s); a setup, from frame one, only when the hook can't carry the context. Say what the picture doesn't: not "He screams" but "Worst timing all stream". Why: the October 2026 reach cut doesn't count "VO descriptions of what's happening on screen" as added value ([SEJ](https://www.searchenginejournal.com/youtube-original-shorts-reposted-clips-reach/591774/)); Instagram counts "unique text on the content itself that provides more context", not subtitles ([Instagram](https://creators.instagram.com/blog/rewarding-original-creators-on-instagram)). Untested for stream clips: insurance.
 
@@ -29,17 +29,17 @@ One clip is the single strongest moment from one stream or new video of a stream
 **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.** Nothing is generated in this lane.
 
 ## Title and description
-- Title: the streamer's name, then what happens; sentence case, under 50 characters, at most one emoji, at the end (Kai Cenat gets GTA 6 early 😭). Why: all 20 "kai cenat" Shorts results were under 35 days old, median 576,000 views (Arbiter research 2026-12-20). Title evidence is thin.
+- Title: the streamer's name, then what happens; sentence case, under 50 characters, at most one emoji, at the end, e.g. Kai Cenat gets GTA 6 early 😭 (format example only, as above). Why: all 20 "kai cenat" Shorts results were under 35 days old, median 576,000 views (Arbiter research 2026-12-20). Title evidence is thin.
 - Description: "From <Streamer>'s <platform> stream, <Mon D, YYYY>."; the brief's link or handle; 3-5 hashtags (streamer, game or event, the brief's). YouTube ignores all hashtags on a video with more than 60 ([YouTube Help](https://support.google.com/youtube/answer/6390658)). Same text on all three apps.
 
 ## Campaign briefs
 - A brief may require a handle tag, a link, hashtags, a length, a posting window, an audience-country share or disclosure. **The brief wins over this guide**, never over the studio rules in [channels/README.md](../README.md).
-- Disclosure: if a brief names a brand or asks, turn on each app's paid-promotion label (YouTube: "paid promotion" in video details, [YouTube Help](https://support.google.com/youtube/answer/154235)). The research didn't cover disclosure; if a brief is silent, Gabriel decides (Owner only; default: label brand campaigns).
+- Disclosure: if a brief names a brand or asks, turn on each app's paid-promotion label (YouTube: "paid promotion" in video details, [YouTube Help](https://support.google.com/youtube/answer/154235)). The research didn't cover disclosure; if a brief is silent, Gabriel decides (Owner only; default: label every campaign clip on all three apps, since each is paid for by the campaign).
 
 ## Do's
 - Post on every app the campaign counts: each post is paid on its own public count ([Content Rewards](https://contentrewards.com/articles/clipping-payouts-explained.md)).
 - Name the person in frame one and the title: people search names (576,000 median above).
-- Keep flops up; judge on day 30. One weak video "does not penalize a channel overall" ([YouTube Help](https://support.google.com/youtube/answer/16559651)).
+- Keep flops up; judge on day 30. "An individual video's underperformance does not penalize a channel overall", though long-term performance "can be affected" if a viewer "consistently stops watching videos" ([YouTube Help](https://support.google.com/youtube/answer/16559651)).
 
 ## Don'ts
 - **No AI likenesses of streamers** (generated faces, face swaps, voice clones): "Likeness claims can block a video from being viewed completely", and an AI label doesn't give permission ([YouTube Help](https://support.google.com/youtube/answer/17133929)).
