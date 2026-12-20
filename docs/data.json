@@ -1,10 +1,10 @@
 {
- "refreshed": "Dec 19, 2026 6:52 PM ET",
- "refreshed_iso": "2026-12-19T18:52:25.573736-05:00",
- "source": "Public YouTube channel About pages and public video metadata (yt-dlp + watch pages), pulled live.",
+ "refreshed": "Dec 19, 2026 7:51 PM ET",
+ "refreshed_iso": "2026-12-19T19:51:31.734354-05:00",
+ "source": "Public YouTube channel About pages, public RSS feeds, channel listings, and public watch-page metadata, pulled live.",
  "kpis": {
   "active_channels": 5,
-  "combined_subscribers": 81,
+  "combined_subscribers": 80,
   "combined_views": 17678,
   "live_videos": 48
  },
@@ -27,15 +27,15 @@
    "platform": "YouTube Shorts",
    "schedule": "Twice daily, 7 AM & 5 PM ET; max 2 Shorts/day; ≥8 h between Shorts",
    "approval": "Mandatory: every Short goes to Gabriel for approval before publishing Public",
-   "subscribers": 64,
-   "subscribers_text": "64 subscribers",
+   "subscribers": 63,
+   "subscribers_text": "63 subscribers",
    "total_views": 15158,
    "video_count": 21,
    "joined": "Dec 5, 2026",
    "url": "https://www.youtube.com/channel/UCRbYHjbJT5u35Bpfda4BSUA",
    "tracked_videos": 21,
-   "sum_video_views": 16270,
-   "sum_likes": 699,
+   "sum_video_views": 16291,
+   "sum_likes": 695,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverse-what-ifs/STYLE_GUIDE.md",
    "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverse-what-ifs/RUNBOOK.md"
   },
@@ -76,7 +76,7 @@
    "joined": "Dec 14, 2026",
    "url": "https://www.youtube.com/channel/UCXJit2g4C45BTTIlIadGiVQ",
    "tracked_videos": 4,
-   "sum_video_views": 2327,
+   "sum_video_views": 2675,
    "sum_likes": 127,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverso-que-pasaria-si/STYLE_GUIDE.md",
    "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverso-que-pasaria-si/RUNBOOK.md"
@@ -221,7 +221,7 @@
    "published": "2026-12-19",
    "published_time": "16:55",
    "views": 900,
-   "likes": 36,
+   "likes": 32,
    "comments": 0,
    "duration": 70,
    "url": "https://www.youtube.com/shorts/ciHaUrV5S-w"
@@ -248,7 +248,7 @@
    "type": "Short",
    "published": "2026-12-19",
    "published_time": "08:11",
-   "views": 174,
+   "views": 192,
    "likes": 6,
    "comments": 1,
    "duration": 30,
@@ -262,7 +262,7 @@
    "type": "Short",
    "published": "2026-12-18",
    "published_time": "23:46",
-   "views": 887,
+   "views": 1230,
    "likes": 49,
    "comments": 1,
    "duration": 46,
@@ -276,7 +276,7 @@
    "type": "Short",
    "published": "2026-12-18",
    "published_time": "14:35",
-   "views": 992,
+   "views": 991,
    "likes": 44,
    "comments": 2,
    "duration": 48,
@@ -304,7 +304,7 @@
    "type": "Video",
    "published": "2026-12-18",
    "published_time": "10:30",
-   "views": 32,
+   "views": 35,
    "likes": 1,
    "comments": 0,
    "duration": 528,
@@ -318,7 +318,7 @@
    "type": "Short",
    "published": "2026-12-17",
    "published_time": "21:09",
-   "views": 1255,
+   "views": 1260,
    "likes": 68,
    "comments": 1,
    "duration": 34,
@@ -402,7 +402,7 @@
    "type": "Short",
    "published": "2026-12-16",
    "published_time": "13:01",
-   "views": 1234,
+   "views": 1235,
    "likes": 69,
    "comments": 3,
    "duration": 35,
@@ -1453,7 +1453,7 @@
   "lip_sync": "No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing."
  },
  "analytics": {
-  "pulled_at_et": "2026-12-19T18:52:25-05:00",
+  "pulled_at_et": "2026-12-19T19:51:31-05:00",
   "source": "Public YouTube video metadata (lifetime views, likes, comments per upload) and public channel About pages.",
   "basis_note": "Views are each upload's lifetime views as of the pull time, plotted by the date the upload was published (ET). They are not daily views or impressions. Newer uploads have had less time to collect views.",
   "moving_average_window": 3,
@@ -1874,7 +1874,7 @@
     "title": "Thor Got Stuck in Doom's Ceiling 🔨",
     "format": "Short",
     "published_at_et": "2026-12-16T13:01:37-05:00",
-    "views": 1234,
+    "views": 1235,
     "likes": 69,
     "comments": 3,
     "duration_s": 35,
@@ -1946,7 +1946,7 @@
     "title": "Doom Ve Avengers: Doomsday 🍿",
     "format": "Short",
     "published_at_et": "2026-12-17T21:09:40-05:00",
-    "views": 1255,
+    "views": 1260,
     "likes": 68,
     "comments": 1,
     "duration_s": 34,
@@ -1958,7 +1958,7 @@
     "title": "The Doctor Saved 300 People. The Board Sent Him a Bill.",
     "format": "Long-form",
     "published_at_et": "2026-12-18T10:30:53-05:00",
-    "views": 32,
+    "views": 35,
     "likes": 1,
     "comments": 0,
     "duration_s": 528,
@@ -1982,7 +1982,7 @@
     "title": "God Emperor Doom vs Thanos & More 👑",
     "format": "Short",
     "published_at_et": "2026-12-18T14:35:23-05:00",
-    "views": 992,
+    "views": 991,
     "likes": 44,
     "comments": 2,
     "duration_s": 48,
@@ -1994,7 +1994,7 @@
     "title": "Doom vs el Beyonder: Secret Wars",
     "format": "Short",
     "published_at_et": "2026-12-18T23:46:58-05:00",
-    "views": 887,
+    "views": 1230,
     "likes": 49,
     "comments": 1,
     "duration_s": 46,
@@ -2006,7 +2006,7 @@
     "title": "Doctor Doom: The Rise Begins",
     "format": "Short",
     "published_at_et": "2026-12-19T08:11:40-05:00",
-    "views": 174,
+    "views": 192,
     "likes": 6,
     "comments": 1,
     "duration_s": 30,
@@ -2031,7 +2031,7 @@
     "format": "Short",
     "published_at_et": "2026-12-19T16:55:38-05:00",
     "views": 900,
-    "likes": 36,
+    "likes": 32,
     "comments": 0,
     "duration_s": 70,
     "url": "https://www.youtube.com/shorts/ciHaUrV5S-w"
@@ -2045,23 +2045,23 @@
      "uploads": 21,
      "shorts": 20,
      "long_form": 1,
-     "sum_views": 16270,
-     "avg_views_per_upload": 774.8,
+     "sum_views": 16291,
+     "avg_views_per_upload": 775.8,
      "median_views": 917,
-     "sum_likes_known": 699,
+     "sum_likes_known": 695,
      "likes_unknown_uploads": 0,
-     "like_rate_pct": 4.3,
+     "like_rate_pct": 4.27,
      "like_rate_basis_uploads": 21,
      "sum_comments_known": 29,
      "comments_unknown_uploads": 0,
-     "engagement_rate_pct": 4.47,
+     "engagement_rate_pct": 4.44,
      "avg_duration_s": 64.8,
-     "shorts_views": 16238,
-     "long_form_views": 32,
+     "shorts_views": 16256,
+     "long_form_views": 35,
      "first_upload_et": "2026-12-05T22:34:50-05:00",
      "latest_upload_et": "2026-12-19T16:55:38-05:00",
      "active_span_days": 13.8,
-     "uploads_per_week": 10.68,
+     "uploads_per_week": 10.65,
      "median_gap_hours": 16.6,
      "days_since_latest_upload": 0.1,
      "top_performers": [
@@ -2092,7 +2092,7 @@
       {
        "id": "G8L7P8tcu34",
        "title": "Thor Got Stuck in Doom's Ceiling 🔨",
-       "views": 1234,
+       "views": 1235,
        "likes": 69,
        "published_at_et": "2026-12-16T13:01:37-05:00",
        "channel_slug": "multiverse-what-ifs"
@@ -2110,7 +2110,7 @@
       {
        "id": "lzwO3avHadw",
        "title": "The Doctor Saved 300 People. The Board Sent Him a Bill.",
-       "views": 32,
+       "views": 35,
        "likes": 1,
        "published_at_et": "2026-12-18T10:30:53-05:00",
        "channel_slug": "multiverse-what-ifs"
@@ -2134,7 +2134,7 @@
       {
        "id": "hAXPR-GgDHE",
        "title": "Doctor Doom: The Rise Begins",
-       "views": 174,
+       "views": 192,
        "likes": 6,
        "published_at_et": "2026-12-19T08:11:40-05:00",
        "channel_slug": "multiverse-what-ifs"
@@ -2154,9 +2154,9 @@
      },
      "recent_half": {
       "uploads": 10,
-      "avg_views": 613.4
+      "avg_views": 615.5
      },
-     "recent_vs_earlier_pct": -39.2
+     "recent_vs_earlier_pct": -39.0
     }
    },
    "crossover-clash": {
@@ -2182,7 +2182,7 @@
      "first_upload_et": "2026-12-13T11:11:24-05:00",
      "latest_upload_et": "2026-12-18T14:19:00-05:00",
      "active_span_days": 5.1,
-     "uploads_per_week": 5.46,
+     "uploads_per_week": 5.49,
      "median_gap_hours": 48.6,
      "days_since_latest_upload": 1.2,
      "top_performers": [
@@ -2271,30 +2271,30 @@
      "uploads": 4,
      "shorts": 4,
      "long_form": 0,
-     "sum_views": 2327,
-     "avg_views_per_upload": 581.8,
-     "median_views": 536.0,
+     "sum_views": 2675,
+     "avg_views_per_upload": 668.8,
+     "median_views": 707.5,
      "sum_likes_known": 127,
      "likes_unknown_uploads": 0,
-     "like_rate_pct": 5.46,
+     "like_rate_pct": 4.75,
      "like_rate_basis_uploads": 4,
      "sum_comments_known": 3,
      "comments_unknown_uploads": 0,
-     "engagement_rate_pct": 5.59,
+     "engagement_rate_pct": 4.86,
      "avg_duration_s": 39.5,
-     "shorts_views": 2327,
+     "shorts_views": 2675,
      "long_form_views": 0,
      "first_upload_et": "2026-12-16T21:26:52-05:00",
      "latest_upload_et": "2026-12-19T15:30:22-05:00",
      "active_span_days": 2.8,
-     "uploads_per_week": 10.17,
+     "uploads_per_week": 10.0,
      "median_gap_hours": 23.7,
-     "days_since_latest_upload": 0.1,
+     "days_since_latest_upload": 0.2,
      "top_performers": [
       {
        "id": "0ORXEo84NmE",
        "title": "Doom Ve Avengers: Doomsday 🍿",
-       "views": 1255,
+       "views": 1260,
        "likes": 68,
        "published_at_et": "2026-12-17T21:09:40-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
@@ -2302,7 +2302,7 @@
       {
        "id": "eLfI0Lh2VZI",
        "title": "Doom vs el Beyonder: Secret Wars",
-       "views": 887,
+       "views": 1230,
        "likes": 49,
        "published_at_et": "2026-12-18T23:46:58-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
@@ -2344,7 +2344,7 @@
       {
        "id": "eLfI0Lh2VZI",
        "title": "Doom vs el Beyonder: Secret Wars",
-       "views": 887,
+       "views": 1230,
        "likes": 49,
        "published_at_et": "2026-12-18T23:46:58-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
@@ -2352,12 +2352,21 @@
       {
        "id": "0ORXEo84NmE",
        "title": "Doom Ve Avengers: Doomsday 🍿",
-       "views": 1255,
+       "views": 1260,
        "likes": 68,
        "published_at_et": "2026-12-17T21:09:40-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
       }
-     ]
+     ],
+     "earlier_half": {
+      "uploads": 2,
+      "avg_views": 722.5
+     },
+     "recent_half": {
+      "uploads": 2,
+      "avg_views": 615.0
+     },
+     "recent_vs_earlier_pct": -14.9
     }
    },
    "nuvo-cuts": {
@@ -2383,7 +2392,7 @@
      "first_upload_et": "2026-11-20T11:43:29-05:00",
      "latest_upload_et": "2026-12-05T22:26:27-05:00",
      "active_span_days": 15.4,
-     "uploads_per_week": 4.98,
+     "uploads_per_week": 5.0,
      "median_gap_hours": 32.6,
      "days_since_latest_upload": 13.9,
      "top_performers": [
@@ -2509,9 +2518,9 @@
      "first_upload_et": "2026-11-28T17:51:07-05:00",
      "latest_upload_et": "2026-12-06T09:01:02-05:00",
      "active_span_days": 7.6,
-     "uploads_per_week": 7.34,
+     "uploads_per_week": 7.37,
      "median_gap_hours": 29.7,
-     "days_since_latest_upload": 13.4,
+     "days_since_latest_upload": 13.5,
      "top_performers": [
       {
        "id": "jBHAQ9L9OW0",
@@ -2602,7 +2611,7 @@
      },
      "recent_half": {
       "uploads": 4,
-      "avg_views": 15
+      "avg_views": 15.0
      },
      "recent_vs_earlier_pct": -60.3
     }
@@ -2628,23 +2637,23 @@
     "uploads": 48,
     "shorts": 47,
     "long_form": 1,
-    "sum_views": 19683,
-    "avg_views_per_upload": 410.1,
-    "median_views": 103.0,
-    "sum_likes_known": 877,
+    "sum_views": 20052,
+    "avg_views_per_upload": 417.8,
+    "median_views": 103,
+    "sum_likes_known": 873,
     "likes_unknown_uploads": 0,
-    "like_rate_pct": 4.46,
+    "like_rate_pct": 4.35,
     "like_rate_basis_uploads": 48,
     "sum_comments_known": 51,
     "comments_unknown_uploads": 0,
-    "engagement_rate_pct": 4.71,
+    "engagement_rate_pct": 4.61,
     "avg_duration_s": 55.5,
-    "shorts_views": 19651,
-    "long_form_views": 32,
+    "shorts_views": 20017,
+    "long_form_views": 35,
     "first_upload_et": "2026-11-20T11:43:29-05:00",
     "latest_upload_et": "2026-12-19T16:55:38-05:00",
     "active_span_days": 29.2,
-    "uploads_per_week": 11.5,
+    "uploads_per_week": 11.51,
     "median_gap_hours": 11.1,
     "days_since_latest_upload": 0.1,
     "top_performers": [
@@ -2667,7 +2676,7 @@
      {
       "id": "0ORXEo84NmE",
       "title": "Doom Ve Avengers: Doomsday 🍿",
-      "views": 1255,
+      "views": 1260,
       "likes": 68,
       "published_at_et": "2026-12-17T21:09:40-05:00",
       "channel_slug": "multiverso-que-pasaria-si"
@@ -2683,7 +2692,7 @@
      {
       "id": "G8L7P8tcu34",
       "title": "Thor Got Stuck in Doom's Ceiling 🔨",
-      "views": 1234,
+      "views": 1235,
       "likes": 69,
       "published_at_et": "2026-12-16T13:01:37-05:00",
       "channel_slug": "multiverse-what-ifs"
@@ -2737,14 +2746,14 @@
     },
     "recent_half": {
      "uploads": 24,
-     "avg_views": 541.7
+     "avg_views": 557.1
     },
-    "recent_vs_earlier_pct": 94.6
+    "recent_vs_earlier_pct": 100.1
    }
   }
  },
  "production_competition": {
-  "as_of_et": "2026-12-19T18:52:25-05:00",
+  "as_of_et": "2026-12-19T19:51:31-05:00",
   "description": "Head-to-head 2-vs-2 production eval: shared 4-station production line vs self-contained per-channel bots. Judged on output quality, redo rate, and YouTube views.",
   "four_station_production_line": {
    "channels": [
@@ -2753,10 +2762,10 @@
    ],
    "per_channel": {
     "multiverse-what-ifs": {
-     "subscribers": 64,
+     "subscribers": 63,
      "channel_views": 15158,
      "public_uploads": 21,
-     "sum_likes": 699
+     "sum_likes": 695
     },
     "multiverso-que-pasaria-si": {
      "subscribers": 8,
@@ -2765,13 +2774,13 @@
      "sum_likes": 127
     }
    },
-   "subscribers": 72,
+   "subscribers": 71,
    "channel_views": 16619,
-   "sum_video_views": 18597,
+   "sum_video_views": 18966,
    "public_uploads": 25,
-   "uploads_last_7_days": 16,
+   "uploads_last_7_days": 15,
    "uploads_today": 3,
-   "sum_likes": 826,
+   "sum_likes": 822,
    "first_pass_qa_pass_rate": null,
    "redo_count": null
   },
@@ -2781,17 +2790,17 @@
     "crossover-clash"
    ],
    "per_channel": {
-    "crossover-clash": {
-     "subscribers": 3,
-     "channel_views": 267,
-     "public_uploads": 4,
-     "sum_likes": 15
-    },
     "comics-lane-truth": {
      "subscribers": null,
      "channel_views": 0,
      "public_uploads": 0,
      "sum_likes": 0
+    },
+    "crossover-clash": {
+     "subscribers": 3,
+     "channel_views": 267,
+     "public_uploads": 4,
+     "sum_likes": 15
     }
    },
    "subscribers": 3,

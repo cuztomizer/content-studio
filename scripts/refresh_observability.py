@@ -1,0 +1,1107 @@
+#!/usr/bin/env python3
+"""Refresh docs/data.json from public YouTube pages, feeds, and watch pages.
+
+Uses only the Python standard library. No API keys or other secrets.
+Existing metadata that is not scraped from YouTube is preserved.
+A failed fetch for one channel or video keeps the last known values.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from statistics import median
+from typing import Any
+from zoneinfo import ZoneInfo
+
+ET_TZ = ZoneInfo("America/New_York")
+ROOT = Path(__file__).resolve().parents[1]
+DATA_PATH = ROOT / "docs" / "data.json"
+
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/131.0.0.0 Safari/537.36"
+)
+INNERTUBE_CONTEXT = {
+    "client": {
+        "clientName": "WEB",
+        "clientVersion": "2.20241219.01.00",
+        "hl": "en",
+        "gl": "US",
+    }
+}
+REQUEST_TIMEOUT = 30
+RETRY_COUNT = 3
+RETRY_SLEEP = 1.5
+ATOM_NS = {
+    "atom": "http://www.w3.org/2005/Atom",
+    "yt": "http://www.youtube.com/xml/schemas/2015",
+    "media": "http://search.yahoo.com/mrss/",
+}
+
+SOURCE_TEXT = (
+    "Public YouTube channel About pages, public RSS feeds, channel listings, "
+    "and public watch-page metadata, pulled live."
+)
+
+
+class FetchError(Exception):
+    """Raised when a public YouTube fetch fails after retries."""
+
+
+def log(message: str) -> None:
+    print(message, file=sys.stderr)
+
+
+def now_et() -> datetime:
+    return datetime.now(ET_TZ)
+
+
+def format_refreshed(dt: datetime) -> str:
+    hour = dt.strftime("%I").lstrip("0") or "0"
+    return f"{dt.strftime('%b')} {dt.day}, {dt.strftime('%Y')} {hour}:{dt.strftime('%M %p')} ET"
+
+
+def parse_count(text: Any) -> int | None:
+    if text is None:
+        return None
+    if isinstance(text, (int, float)):
+        return int(text)
+    raw = str(text).strip()
+    if not raw:
+        return None
+    lowered = raw.lower().replace(",", "").replace("\xa0", " ")
+    if "no " in lowered and "subscriber" in lowered:
+        return 0
+    match = re.search(r"([0-9]*\.?[0-9]+)\s*([kmb])?", lowered)
+    if not match:
+        digits = re.sub(r"[^0-9]", "", raw)
+        return int(digits) if digits else None
+    value = float(match.group(1))
+    suffix = match.group(2)
+    multiplier = {None: 1, "k": 1_000, "m": 1_000_000, "b": 1_000_000_000}[suffix]
+    # Compact labels such as 1.2K are approximate; callers should prefer exact sources.
+    return int(round(value * multiplier))
+
+
+def parse_exact_count(text: Any) -> int | None:
+    """Parse a count that is expected to be exact, not a compact 1.2K label."""
+    if text is None:
+        return None
+    raw = str(text)
+    if re.search(r"[0-9]\s*[kmb]\b", raw, re.I) and "," not in raw:
+        return None
+    return parse_count(raw)
+
+
+def subscribers_text_for(count: int | None, previous: str | None = None) -> str | None:
+    if count is None:
+        return previous or "Subscriber count not shown publicly"
+    if count == 1:
+        return "1 subscriber"
+    return f"{count} subscribers"
+
+
+def extract_json_after(html: str, marker: str) -> Any | None:
+    start = html.find(marker)
+    if start < 0:
+        return None
+    start = html.find("{", start)
+    if start < 0:
+        return None
+    depth = 0
+    in_str = False
+    escape = False
+    for index in range(start, len(html)):
+        char = html[index]
+        if in_str:
+            if escape:
+                escape = False
+            elif char == "\\":
+                escape = True
+            elif char == '"':
+                in_str = False
+            continue
+        if char == '"':
+            in_str = True
+        elif char == "{":
+            depth += 1
+        elif char == "}":
+            depth -= 1
+            if depth == 0:
+                try:
+                    return json.loads(html[start : index + 1])
+                except json.JSONDecodeError:
+                    return None
+    return None
+
+
+def walk(obj: Any):
+    if isinstance(obj, dict):
+        yield obj
+        for value in obj.values():
+            yield from walk(value)
+    elif isinstance(obj, list):
+        for value in obj:
+            yield from walk(value)
+
+
+def find_first(obj: Any, key: str) -> Any | None:
+    for node in walk(obj):
+        if key in node:
+            return node[key]
+    return None
+
+
+def find_all_nodes(obj: Any, key: str) -> list[dict]:
+    return [node for node in walk(obj) if key in node]
+
+
+def http_request(
+    url: str,
+    *,
+    data: bytes | None = None,
+    headers: dict[str, str] | None = None,
+    retries: int = RETRY_COUNT,
+) -> bytes:
+    req_headers = {
+        "User-Agent": USER_AGENT,
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    }
+    if headers:
+        req_headers.update(headers)
+    last_error: Exception | None = None
+    for attempt in range(1, retries + 1):
+        request = urllib.request.Request(url, data=data, headers=req_headers)
+        try:
+            with urllib.request.urlopen(request, timeout=REQUEST_TIMEOUT) as response:
+                final_url = response.geturl()
+                body = response.read()
+            if "consent.youtube.com" in final_url or b"consent.youtube.com" in body[:2000]:
+                req_headers["Cookie"] = "CONSENT=YES+; SOCS=CAI"
+                last_error = FetchError(f"consent wall for {url}")
+                time.sleep(RETRY_SLEEP * attempt)
+                continue
+            return body
+        except (urllib.error.URLError, TimeoutError, FetchError) as exc:
+            last_error = exc
+            if attempt < retries:
+                time.sleep(RETRY_SLEEP * attempt)
+    raise FetchError(f"{url}: {last_error}")
+
+
+def fetch_text(url: str) -> str:
+    return http_request(url).decode("utf-8", "replace")
+
+
+def innertube(endpoint: str, payload: dict[str, Any]) -> dict[str, Any]:
+    body = json.dumps(payload).encode("utf-8")
+    raw = http_request(
+        f"https://www.youtube.com/youtubei/v1/{endpoint}?prettyPrint=false",
+        data=body,
+        headers={"Content-Type": "application/json"},
+    )
+    return json.loads(raw.decode("utf-8"))
+
+
+def parse_about_page(html: str) -> dict[str, Any]:
+    result: dict[str, Any] = {
+        "terminated": "This account has been terminated" in html,
+        "no_content": "doesn't have any content" in html or "doesn’t have any content" in html,
+    }
+    data = extract_json_after(html, "ytInitialData")
+    about = find_first(data, "aboutChannelViewModel") if data else None
+    if isinstance(about, dict):
+        sub_text = about.get("subscriberCountText")
+        view_text = about.get("viewCountText")
+        joined = about.get("joinedDateText")
+        if isinstance(joined, dict):
+            joined = joined.get("content")
+        if isinstance(sub_text, str) and sub_text.strip():
+            result["subscribers_text"] = sub_text.strip()
+            result["subscribers"] = parse_count(sub_text)
+        if isinstance(view_text, str) and view_text.strip():
+            result["total_views"] = parse_exact_count(view_text) or parse_count(view_text)
+        if isinstance(joined, str) and joined.startswith("Joined "):
+            result["joined"] = joined.replace("Joined ", "", 1).strip()
+        video_text = about.get("videoCountText")
+        if isinstance(video_text, str):
+            result["video_count"] = parse_count(video_text)
+    labels = re.findall(r'accessibilityLabel":"([^"]*subscriber[^"]*)"', html)
+    if labels:
+        label = labels[0]
+        sub_match = re.search(r"([0-9.,]+)\s+subscribers?", label, re.I)
+        vid_match = re.search(r"([0-9.,]+)\s+videos?", label, re.I)
+        if sub_match and "subscribers" not in result:
+            result["subscribers"] = parse_count(sub_match.group(1))
+            result["subscribers_text"] = subscribers_text_for(result["subscribers"])
+        if vid_match and result.get("video_count") is None:
+            result["video_count"] = parse_count(vid_match.group(1))
+    if "viewCountText" not in (about or {}) and result.get("total_views") is None:
+        view_match = re.search(r'"viewCountText":"([^"]+)"', html)
+        if view_match:
+            result["total_views"] = parse_exact_count(view_match.group(1)) or parse_count(
+                view_match.group(1)
+            )
+    joined_match = re.search(r"Joined ([A-Z][a-z]{2} \d{1,2}, \d{4})", html)
+    if joined_match and not result.get("joined"):
+        result["joined"] = joined_match.group(1)
+    if result.get("subscribers") is None and "subscriberCountText" not in (about or {}):
+        # Hidden subscriber counts stay null rather than becoming zero.
+        if "subscribers" not in result:
+            result["subscribers_hidden"] = True
+    return result
+
+
+def parse_rss(xml_text: str) -> list[dict[str, Any]]:
+    root = ET.fromstring(xml_text)
+    videos = []
+    for entry in root.findall("atom:entry", ATOM_NS):
+        video_id = (entry.findtext("yt:videoId", default="", namespaces=ATOM_NS) or "").strip()
+        if not video_id:
+            continue
+        title = (entry.findtext("atom:title", default="", namespaces=ATOM_NS) or "").strip()
+        published = (entry.findtext("atom:published", default="", namespaces=ATOM_NS) or "").strip()
+        link_el = entry.find("atom:link", ATOM_NS)
+        href = link_el.get("href") if link_el is not None else ""
+        stats = entry.find("media:group/media:community/media:statistics", ATOM_NS)
+        stars = entry.find("media:group/media:community/media:starRating", ATOM_NS)
+        views = parse_count(stats.get("views")) if stats is not None else None
+        likes = parse_count(stars.get("count")) if stars is not None else None
+        videos.append(
+            {
+                "id": video_id,
+                "title": title,
+                "published_utc": published,
+                "url": href,
+                "views": views,
+                "likes": likes,
+                "type": "Short" if "/shorts/" in (href or "") else "Video",
+            }
+        )
+    return videos
+
+
+def parse_duration_badge(text: str | None) -> int | None:
+    if not text:
+        return None
+    parts = text.strip().split(":")
+    if not all(part.isdigit() for part in parts):
+        return None
+    seconds = 0
+    for part in parts:
+        seconds = seconds * 60 + int(part)
+    return seconds
+
+
+def parse_channel_listings(html: str) -> dict[str, dict[str, Any]]:
+    data = extract_json_after(html, "ytInitialData")
+    found: dict[str, dict[str, Any]] = {}
+    if not data:
+        return found
+    for node in find_all_nodes(data, "shortsLockupViewModel"):
+        model = node.get("shortsLockupViewModel") or {}
+        video_id = None
+        reel = (
+            ((model.get("onTap") or {}).get("innertubeCommand") or {}).get("reelWatchEndpoint")
+            or {}
+        )
+        video_id = reel.get("videoId")
+        entity = str(model.get("entityId") or "")
+        if not video_id and entity.startswith("shorts-shelf-item-"):
+            video_id = entity.replace("shorts-shelf-item-", "", 1)
+        if not video_id:
+            continue
+        access = model.get("accessibilityText") or ""
+        views = None
+        view_match = re.search(r"([0-9,]+)\s+views", access, re.I)
+        if view_match:
+            views = parse_exact_count(view_match.group(1) + " views")
+        title = None
+        overlay = model.get("overlayMetadata") or {}
+        primary = overlay.get("primaryText") or {}
+        if isinstance(primary, dict):
+            title = primary.get("content")
+        found[video_id] = {
+            "id": video_id,
+            "title": title,
+            "views": views,
+            "type": "Short",
+            "url": f"https://www.youtube.com/shorts/{video_id}",
+        }
+    for node in find_all_nodes(data, "lockupViewModel"):
+        model = node.get("lockupViewModel") or {}
+        video_id = None
+        content_id = model.get("contentId")
+        if isinstance(content_id, str) and len(content_id) == 11:
+            video_id = content_id
+        if not video_id:
+            continue
+        title = None
+        metadata = ((model.get("metadata") or {}).get("lockupMetadataViewModel") or {})
+        title_obj = metadata.get("title") or {}
+        if isinstance(title_obj, dict):
+            title = title_obj.get("content")
+        duration = None
+        overlays = ((model.get("contentImage") or {}).get("thumbnailViewModel") or {}).get(
+            "overlays"
+        ) or []
+        for overlay in overlays:
+            badges = ((overlay.get("thumbnailBottomOverlayViewModel") or {}).get("badges")) or []
+            for badge in badges:
+                text = ((badge.get("thumbnailBadgeViewModel") or {}).get("text"))
+                duration = parse_duration_badge(text) or duration
+        found[video_id] = {
+            "id": video_id,
+            "title": title,
+            "duration": duration,
+            "type": "Video",
+            "url": f"https://www.youtube.com/watch?v={video_id}",
+        }
+    return found
+
+
+def parse_watch_page(html: str) -> dict[str, Any]:
+    result: dict[str, Any] = {}
+    data = extract_json_after(html, "ytInitialData")
+    if data:
+        for node in find_all_nodes(data, "factoidRenderer"):
+            fact = node.get("factoidRenderer") or {}
+            label = ((fact.get("label") or {}).get("simpleText") or "").strip().lower()
+            access = fact.get("accessibilityText") or ""
+            value = ((fact.get("value") or {}).get("simpleText") or "")
+            if label == "likes":
+                count = parse_exact_count(access) or parse_exact_count(value)
+                if count is not None:
+                    result["likes"] = count
+            elif label == "views":
+                count = parse_exact_count(access) or parse_exact_count(str(value) + " views")
+                if count is not None:
+                    result["views"] = count
+        date_text = find_first(data, "dateText")
+        if isinstance(date_text, dict):
+            date_text = date_text.get("simpleText")
+        if isinstance(date_text, str):
+            result["published_date_text"] = date_text
+        title_runs = None
+        video_primary = find_first(data, "videoPrimaryInfoRenderer")
+        if isinstance(video_primary, dict):
+            title_obj = video_primary.get("title") or {}
+            runs = title_obj.get("runs") if isinstance(title_obj, dict) else None
+            if runs:
+                title_runs = "".join(run.get("text", "") for run in runs)
+        if title_runs:
+            result["title"] = title_runs
+    view_match = re.search(r'"viewCount":"(\d+)"', html)
+    if view_match and "views" not in result:
+        result["views"] = int(view_match.group(1))
+    return result
+
+
+def fetch_comment_count(video_id: str) -> int | None:
+    nxt = innertube("next", {"context": INNERTUBE_CONTEXT, "videoId": video_id})
+    tokens: list[str] = []
+    for node in find_all_nodes(nxt, "continuationItemRenderer"):
+        renderer = node.get("continuationItemRenderer") or {}
+        endpoint = renderer.get("continuationEndpoint") or {}
+        api = ((endpoint.get("commandMetadata") or {}).get("webCommandMetadata") or {}).get("apiUrl")
+        token = (endpoint.get("continuationCommand") or {}).get("token")
+        if token and api and api.endswith("/next"):
+            tokens.append(token)
+    for token in tokens:
+        try:
+            resp = innertube("next", {"context": INNERTUBE_CONTEXT, "continuation": token})
+        except FetchError:
+            continue
+        headers = find_all_nodes(resp, "commentsHeaderRenderer")
+        for header_node in headers:
+            header = header_node.get("commentsHeaderRenderer") or {}
+            count_text = header.get("countText") or {}
+            runs = count_text.get("runs") if isinstance(count_text, dict) else None
+            if not runs:
+                continue
+            text = "".join(run.get("text", "") for run in runs)
+            count = parse_count(text)
+            if count is not None:
+                return count
+    return None
+
+
+def to_et(dt: datetime) -> datetime:
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(ET_TZ)
+
+
+def parse_published_utc(value: str | None) -> datetime | None:
+    if not value:
+        return None
+    try:
+        return datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+
+
+def published_fields_from_utc(value: str | None) -> tuple[str | None, str | None, str | None]:
+    parsed = parse_published_utc(value)
+    if not parsed:
+        return None, None, None
+    local = to_et(parsed)
+    iso = local.replace(microsecond=0).isoformat()
+    return local.strftime("%Y-%m-%d"), local.strftime("%H:%M"), iso
+
+
+def round1(value: float | None) -> float | None:
+    if value is None:
+        return None
+    return round(float(value) + 1e-12, 1)
+
+
+def pct(numerator: float, denominator: float, digits: int = 2) -> float | None:
+    if not denominator:
+        return None
+    value = 100.0 * numerator / denominator
+    return round(value + 1e-12, digits)
+
+
+def median_or_none(values: list[float]) -> float | None:
+    if not values:
+        return None
+    value = float(median(values))
+    if value == int(value):
+        return int(value) if value == int(value) else value
+    return round1(value)
+
+
+def performer_row(upload: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "id": upload["id"],
+        "title": upload["title"],
+        "views": upload.get("views"),
+        "likes": upload.get("likes"),
+        "published_at_et": upload.get("published_at_et"),
+        "channel_slug": upload.get("channel_slug"),
+    }
+
+
+def summarize_uploads(uploads: list[dict[str, Any]], pulled_at: datetime) -> dict[str, Any] | None:
+    if not uploads:
+        return None
+    ordered = sorted(uploads, key=lambda item: item.get("published_at_et") or "")
+    views = [int(item.get("views") or 0) for item in ordered]
+    likes_known = [item.get("likes") for item in ordered if item.get("likes") is not None]
+    comments_known = [item.get("comments") for item in ordered if item.get("comments") is not None]
+    durations = [item.get("duration_s") for item in ordered if item.get("duration_s") is not None]
+    shorts = [item for item in ordered if item.get("format") == "Short"]
+    long_form = [item for item in ordered if item.get("format") != "Short"]
+    first = ordered[0].get("published_at_et")
+    latest = ordered[-1].get("published_at_et")
+    first_dt = datetime.fromisoformat(first) if first else None
+    latest_dt = datetime.fromisoformat(latest) if latest else None
+    span_days = None
+    uploads_per_week = None
+    days_since = None
+    if first_dt and latest_dt:
+        span_days = round1((latest_dt - first_dt).total_seconds() / 86400)
+        if span_days and span_days > 0:
+            uploads_per_week = round(len(ordered) / span_days * 7 + 1e-12, 2)
+        elif len(ordered) == 1:
+            uploads_per_week = None
+    if latest_dt:
+        days_since = round1((pulled_at - latest_dt).total_seconds() / 86400)
+    gaps = []
+    for prev, curr in zip(ordered, ordered[1:]):
+        try:
+            a = datetime.fromisoformat(prev["published_at_et"])
+            b = datetime.fromisoformat(curr["published_at_et"])
+            gaps.append((b - a).total_seconds() / 3600)
+        except (KeyError, TypeError, ValueError):
+            continue
+    sum_views = sum(views)
+    sum_likes = sum(int(v) for v in likes_known)
+    sum_comments = sum(int(v) for v in comments_known)
+    like_rate = pct(sum_likes, sum_views, 2) if sum_views else None
+    engagement = pct(sum_likes + sum_comments, sum_views, 2) if sum_views else None
+    by_views = sorted(ordered, key=lambda item: int(item.get("views") or 0), reverse=True)
+    top_n = min(5, len(ordered))
+    summary: dict[str, Any] = {
+        "uploads": len(ordered),
+        "shorts": len(shorts),
+        "long_form": len(long_form),
+        "sum_views": sum_views,
+        "avg_views_per_upload": round1(sum_views / len(ordered)),
+        "median_views": median_or_none(views),
+        "sum_likes_known": sum_likes,
+        "likes_unknown_uploads": len(ordered) - len(likes_known),
+        "like_rate_pct": like_rate,
+        "like_rate_basis_uploads": len(likes_known),
+        "sum_comments_known": sum_comments,
+        "comments_unknown_uploads": len(ordered) - len(comments_known),
+        "engagement_rate_pct": engagement,
+        "avg_duration_s": round1(sum(durations) / len(durations)) if durations else None,
+        "shorts_views": sum(int(item.get("views") or 0) for item in shorts),
+        "long_form_views": sum(int(item.get("views") or 0) for item in long_form),
+        "first_upload_et": first,
+        "latest_upload_et": latest,
+        "active_span_days": span_days,
+        "uploads_per_week": uploads_per_week,
+        "median_gap_hours": round1(median(gaps)) if gaps else None,
+        "days_since_latest_upload": days_since,
+        "top_performers": [performer_row(item) for item in by_views[:top_n]],
+        "bottom_performers": [performer_row(item) for item in list(reversed(by_views[-top_n:]))],
+    }
+    if len(ordered) >= 4:
+        half = len(ordered) // 2
+        earlier = ordered[:half]
+        recent = ordered[-half:]
+        earlier_avg = round1(sum(int(item.get("views") or 0) for item in earlier) / len(earlier))
+        recent_avg = round1(sum(int(item.get("views") or 0) for item in recent) / len(recent))
+        summary["earlier_half"] = {"uploads": len(earlier), "avg_views": earlier_avg}
+        summary["recent_half"] = {"uploads": len(recent), "avg_views": recent_avg}
+        if earlier_avg:
+            summary["recent_vs_earlier_pct"] = round1(100.0 * (recent_avg - earlier_avg) / earlier_avg)
+        else:
+            summary["recent_vs_earlier_pct"] = None
+    return summary
+
+
+def video_sort_key(video: dict[str, Any]) -> tuple:
+    return (video.get("published") or "", video.get("published_time") or "", video.get("id") or "")
+
+
+def refresh_channel(channel: dict[str, Any]) -> dict[str, Any]:
+    """Return scraped public metrics for one channel. Missing keys mean keep last known."""
+    channel_id = channel.get("id")
+    scraped: dict[str, Any] = {"ok": False, "videos": {}, "listing_ids": []}
+    if not channel_id:
+        return scraped
+
+    about_ok = False
+    try:
+        about_html = fetch_text(f"https://www.youtube.com/channel/{channel_id}/about")
+        about = parse_about_page(about_html)
+        about_ok = True
+        scraped.update({k: v for k, v in about.items() if v is not None or k in {"terminated", "no_content"}})
+        if about.get("terminated"):
+            scraped["ok"] = True
+            scraped["terminated"] = True
+            return scraped
+    except (FetchError, ET.ParseError, json.JSONDecodeError) as exc:
+        log(f"  about page failed for {channel.get('slug')}: {exc}")
+
+    rss_videos: list[dict[str, Any]] = []
+    try:
+        rss_xml = fetch_text(f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}")
+        rss_videos = parse_rss(rss_xml)
+        for item in rss_videos:
+            scraped["videos"][item["id"]] = item
+    except (FetchError, ET.ParseError) as exc:
+        log(f"  RSS failed for {channel.get('slug')}: {exc}")
+
+    listing_ids: list[str] = []
+    listing_ok = False
+    for path in ("/shorts", "/videos"):
+        try:
+            html = fetch_text(f"https://www.youtube.com/channel/{channel_id}{path}")
+            listing = parse_channel_listings(html)
+            listing_ok = True
+            for video_id, item in listing.items():
+                listing_ids.append(video_id)
+                current = scraped["videos"].setdefault(video_id, {"id": video_id})
+                for key, value in item.items():
+                    if value is not None and current.get(key) in (None, ""):
+                        current[key] = value
+                    elif key in {"views", "duration", "title", "type", "url"} and value is not None:
+                        if key == "views" and current.get("views") is None:
+                            current["views"] = value
+                        elif key != "views":
+                            current[key] = current.get(key) or value
+        except FetchError as exc:
+            log(f"  listing {path} failed for {channel.get('slug')}: {exc}")
+
+    scraped["listing_ids"] = list(dict.fromkeys(listing_ids))
+    if listing_ok and scraped["listing_ids"]:
+        scraped["video_count"] = len(scraped["listing_ids"])
+    elif rss_videos and scraped.get("video_count") is None:
+        scraped["video_count"] = max(len(rss_videos), channel.get("video_count") or 0)
+
+    scraped["ok"] = about_ok or bool(rss_videos) or listing_ok
+    if scraped.get("no_content") and not scraped["videos"] and not scraped["listing_ids"]:
+        scraped["video_count"] = 0
+        scraped.setdefault("total_views", 0)
+    return scraped
+
+
+def refresh_video(video_id: str, known: dict[str, Any]) -> dict[str, Any]:
+    updated = dict(known)
+    watch_urls = [
+        f"https://www.youtube.com/watch?v={video_id}",
+        known.get("url") or f"https://www.youtube.com/shorts/{video_id}",
+    ]
+    parsed: dict[str, Any] = {}
+    last_error = None
+    for url in dict.fromkeys(watch_urls):
+        try:
+            html = fetch_text(url)
+            parsed = parse_watch_page(html)
+            if parsed.get("views") is not None or parsed.get("likes") is not None:
+                break
+        except FetchError as exc:
+            last_error = exc
+    if not parsed and last_error:
+        log(f"    watch page failed for {video_id}: {last_error}")
+    for key in ("title", "views", "likes"):
+        if parsed.get(key) is not None:
+            updated[key] = parsed[key]
+    try:
+        comments = fetch_comment_count(video_id)
+        if comments is not None:
+            updated["comments"] = comments
+    except (FetchError, json.JSONDecodeError, KeyError) as exc:
+        log(f"    comments failed for {video_id}: {exc}")
+    return updated
+
+
+def merge_video_record(
+    existing: dict[str, Any] | None,
+    scraped: dict[str, Any],
+    channel: dict[str, Any],
+) -> dict[str, Any]:
+    video = dict(existing or {})
+    video_id = scraped.get("id") or video.get("id")
+    video["id"] = video_id
+    video["channel"] = channel.get("name")
+    video["channel_slug"] = channel.get("slug")
+    if scraped.get("title"):
+        video["title"] = scraped["title"]
+    video.setdefault("title", scraped.get("title") or video_id)
+    video_type = scraped.get("type") or video.get("type") or "Short"
+    if scraped.get("url") and "/watch?v=" in scraped.get("url", "") and "/shorts/" not in scraped.get("url", ""):
+        video_type = "Video"
+    if scraped.get("type") == "Short" or "/shorts/" in str(scraped.get("url") or video.get("url") or ""):
+        if video_type != "Video" or scraped.get("type") == "Short":
+            video_type = scraped.get("type") or video.get("type") or "Short"
+    video["type"] = video_type
+    if video_type == "Short":
+        video["url"] = f"https://www.youtube.com/shorts/{video_id}"
+    else:
+        video["url"] = f"https://www.youtube.com/watch?v={video_id}"
+    published, published_time, published_iso = published_fields_from_utc(scraped.get("published_utc"))
+    if published:
+        video["published"] = published
+    if published_time:
+        video["published_time"] = published_time
+    if published_iso:
+        video["published_at_et"] = published_iso
+    for key in ("views", "likes", "comments"):
+        if scraped.get(key) is not None:
+            video[key] = scraped[key]
+        elif existing and existing.get(key) is not None:
+            video[key] = existing[key]
+    # Keep a previously measured duration when we already have one. Thumbnail
+    # badges are rounded to the nearest second and can drift by a second.
+    if existing and existing.get("duration") is not None:
+        video["duration"] = existing["duration"]
+    elif scraped.get("duration") is not None:
+        video["duration"] = scraped["duration"]
+    video.setdefault("views", existing.get("views") if existing else None)
+    video.setdefault("likes", existing.get("likes") if existing else None)
+    video.setdefault("comments", existing.get("comments") if existing else None)
+    video.setdefault("duration", existing.get("duration") if existing else None)
+    return video
+
+
+def rebuild_analytics_upload(video: dict[str, Any], previous: dict[str, Any] | None) -> dict[str, Any]:
+    published_at = video.get("published_at_et") or (previous or {}).get("published_at_et")
+    if not published_at and video.get("published"):
+        time_part = video.get("published_time") or "00:00"
+        published_at = f"{video['published']}T{time_part}:00-05:00"
+        try:
+            published_at = datetime.fromisoformat(
+                f"{video['published']}T{time_part}:00"
+            ).replace(tzinfo=ET_TZ).isoformat()
+        except ValueError:
+            pass
+    return {
+        "id": video["id"],
+        "channel_slug": video.get("channel_slug"),
+        "title": video.get("title"),
+        "format": "Long-form" if video.get("type") == "Video" else "Short",
+        "published_at_et": published_at,
+        "views": video.get("views"),
+        "likes": video.get("likes"),
+        "comments": video.get("comments"),
+        "duration_s": video.get("duration"),
+        "url": video.get("url"),
+    }
+
+
+def update_production_competition(
+    data: dict[str, Any],
+    channels_by_slug: dict[str, dict[str, Any]],
+    videos: list[dict[str, Any]],
+    pulled_at: datetime,
+) -> None:
+    competition = data.get("production_competition")
+    if not isinstance(competition, dict):
+        return
+    today = pulled_at.date()
+
+    def side_stats(slugs: list[str]) -> dict[str, Any]:
+        per_channel = {}
+        subscribers = 0
+        channel_views = 0
+        sum_video_views = 0
+        public_uploads = 0
+        sum_likes = 0
+        uploads_last_7 = 0
+        uploads_today = 0
+        for slug in slugs:
+            channel = channels_by_slug.get(slug) or {}
+            channel_videos = [video for video in videos if video.get("channel_slug") == slug]
+            sub = channel.get("subscribers")
+            views = channel.get("total_views")
+            likes = sum(int(video.get("likes") or 0) for video in channel_videos)
+            per_channel[slug] = {
+                "subscribers": sub,
+                "channel_views": views,
+                "public_uploads": channel.get("video_count")
+                if channel.get("video_count") is not None
+                else len(channel_videos),
+                "sum_likes": likes,
+            }
+            if isinstance(sub, int):
+                subscribers += sub
+            if isinstance(views, int):
+                channel_views += views
+            sum_video_views += sum(int(video.get("views") or 0) for video in channel_videos)
+            public_uploads += int(per_channel[slug]["public_uploads"] or 0)
+            sum_likes += likes
+            for video in channel_videos:
+                published = video.get("published")
+                published_at = video.get("published_at_et")
+                dt = None
+                if published_at:
+                    try:
+                        dt = datetime.fromisoformat(published_at)
+                    except ValueError:
+                        dt = None
+                if dt is None and published:
+                    try:
+                        dt = datetime.fromisoformat(published).replace(tzinfo=ET_TZ)
+                    except ValueError:
+                        dt = None
+                if dt is None:
+                    continue
+                local = to_et(dt)
+                if local.date() == today:
+                    uploads_today += 1
+                if local.date() >= (today - timedelta(days=6)):
+                    uploads_last_7 += 1
+        previous = {}
+        return {
+            "per_channel": per_channel,
+            "subscribers": subscribers,
+            "channel_views": channel_views,
+            "sum_video_views": sum_video_views,
+            "public_uploads": public_uploads,
+            "uploads_last_7_days": uploads_last_7,
+            "uploads_today": uploads_today,
+            "sum_likes": sum_likes,
+        }
+
+    for side_key in ("four_station_production_line", "self_contained_bots"):
+        side = competition.get(side_key)
+        if not isinstance(side, dict):
+            continue
+        slugs = list(side.get("channels") or [])
+        stats = side_stats(slugs)
+        side["per_channel"] = stats["per_channel"]
+        for field in (
+            "subscribers",
+            "channel_views",
+            "sum_video_views",
+            "public_uploads",
+            "uploads_last_7_days",
+            "uploads_today",
+            "sum_likes",
+        ):
+            side[field] = stats[field]
+        side.setdefault("first_pass_qa_pass_rate", None)
+        side.setdefault("redo_count", None)
+    competition["as_of_et"] = pulled_at.replace(microsecond=0).isoformat()
+
+
+def load_data() -> dict[str, Any]:
+    with DATA_PATH.open(encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def write_data(data: dict[str, Any]) -> None:
+    tmp_path = DATA_PATH.with_suffix(".json.tmp")
+    with tmp_path.open("w", encoding="utf-8") as handle:
+        json.dump(data, handle, indent=1, ensure_ascii=False)
+        handle.write("\n")
+    tmp_path.replace(DATA_PATH)
+
+
+def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
+    pulled_at = now_et()
+    existing_videos = {video["id"]: video for video in data.get("videos") or [] if video.get("id")}
+    previous_uploads = {
+        upload["id"]: upload
+        for upload in ((data.get("analytics") or {}).get("uploads") or [])
+        if upload.get("id")
+    }
+    channels_ok = 0
+    videos_ok = 0
+    refreshed_videos: dict[str, dict[str, Any]] = dict(existing_videos)
+
+    for channel in data.get("channels") or []:
+        slug = channel.get("slug")
+        if not channel.get("id"):
+            log(f"Skipping {slug}: no YouTube channel id")
+            continue
+        log(f"Refreshing {slug} ({channel.get('id')})")
+        try:
+            scraped = refresh_channel(channel)
+        except Exception as exc:  # noqa: BLE001 - per-channel isolation is required
+            log(f"  channel refresh crashed for {slug}: {exc}")
+            continue
+        if scraped.get("terminated"):
+            log(f"  {slug} is terminated; keeping last known public metrics")
+            channels_ok += 1
+            continue
+        if not scraped.get("ok"):
+            log(f"  {slug}: all public fetches failed; keeping last known values")
+            continue
+        channels_ok += 1
+
+        if scraped.get("subscribers") is not None:
+            channel["subscribers"] = scraped["subscribers"]
+            channel["subscribers_text"] = scraped.get("subscribers_text") or subscribers_text_for(
+                scraped["subscribers"], channel.get("subscribers_text")
+            )
+        elif scraped.get("subscribers_hidden") and channel.get("subscribers") is None:
+            channel["subscribers_text"] = (
+                channel.get("subscribers_text") or "Subscriber count not shown publicly"
+            )
+        if scraped.get("total_views") is not None:
+            channel["total_views"] = scraped["total_views"]
+        if scraped.get("video_count") is not None:
+            channel["video_count"] = scraped["video_count"]
+        if scraped.get("joined"):
+            channel["joined"] = scraped["joined"]
+
+        discovered_ids = list(
+            dict.fromkeys(
+                list(scraped.get("listing_ids") or [])
+                + list((scraped.get("videos") or {}).keys())
+                + [
+                    video_id
+                    for video_id, video in existing_videos.items()
+                    if video.get("channel_slug") == slug
+                ]
+            )
+        )
+        for video_id in discovered_ids:
+            scraped_video = dict((scraped.get("videos") or {}).get(video_id) or {"id": video_id})
+            existing = refreshed_videos.get(video_id) or existing_videos.get(video_id)
+            merged = merge_video_record(existing, scraped_video, channel)
+            try:
+                detailed = refresh_video(video_id, merged)
+                videos_ok += 1
+            except Exception as exc:  # noqa: BLE001
+                log(f"    video refresh crashed for {video_id}: {exc}")
+                detailed = merged
+            # Restore last known numeric fields if the live fetch produced nothing.
+            if existing:
+                for key in ("views", "likes", "comments", "duration", "published", "published_time"):
+                    if detailed.get(key) is None and existing.get(key) is not None:
+                        detailed[key] = existing[key]
+            if previous_uploads.get(video_id) and not detailed.get("published_at_et"):
+                detailed["published_at_et"] = previous_uploads[video_id].get("published_at_et")
+            refreshed_videos[video_id] = detailed
+
+        channel_videos = [
+            video for video in refreshed_videos.values() if video.get("channel_slug") == slug
+        ]
+        channel["tracked_videos"] = len(channel_videos)
+        if channel_videos:
+            channel["sum_video_views"] = sum(int(video.get("views") or 0) for video in channel_videos)
+            channel["sum_likes"] = sum(int(video.get("likes") or 0) for video in channel_videos)
+            if channel.get("video_count") is None:
+                channel["video_count"] = len(channel_videos)
+        elif scraped.get("no_content"):
+            channel["tracked_videos"] = 0
+            channel["sum_video_views"] = 0
+            channel["sum_likes"] = 0
+            channel["video_count"] = 0
+
+    videos = sorted(refreshed_videos.values(), key=video_sort_key, reverse=True)
+    # Drop helper field used only while merging.
+    public_videos = []
+    for video in videos:
+        public = {
+            "id": video["id"],
+            "title": video.get("title"),
+            "channel": video.get("channel"),
+            "channel_slug": video.get("channel_slug"),
+            "type": video.get("type") or "Short",
+            "published": video.get("published"),
+            "published_time": video.get("published_time"),
+            "views": video.get("views"),
+            "likes": video.get("likes"),
+            "comments": video.get("comments"),
+            "duration": video.get("duration"),
+            "url": video.get("url"),
+        }
+        public_videos.append(public)
+    data["videos"] = public_videos
+
+    analytics = data.setdefault("analytics", {})
+    uploads = []
+    for video in sorted(public_videos, key=lambda item: (item.get("published") or "", item.get("published_time") or "")):
+        helper = refreshed_videos[video["id"]]
+        uploads.append(rebuild_analytics_upload(helper, previous_uploads.get(video["id"])))
+    analytics["uploads"] = uploads
+    analytics["pulled_at_et"] = pulled_at.replace(microsecond=0).isoformat()
+    analytics["source"] = (
+        "Public YouTube video metadata (lifetime views, likes, comments per upload) "
+        "and public channel About pages."
+    )
+
+    channels_by_slug = {channel["slug"]: channel for channel in data.get("channels") or []}
+    analytics_channels = analytics.setdefault("channels", {})
+    for channel in data.get("channels") or []:
+        slug = channel["slug"]
+        channel_uploads = [upload for upload in uploads if upload.get("channel_slug") == slug]
+        previous_meta = analytics_channels.get(slug) or {}
+        if channel_uploads:
+            analytics_channels[slug] = {
+                "has_data": True,
+                "platform": previous_meta.get("platform") or "YouTube",
+                "summary": summarize_uploads(channel_uploads, pulled_at),
+            }
+        else:
+            analytics_channels[slug] = {
+                "has_data": False,
+                "platform": previous_meta.get("platform") or channel.get("platform"),
+                "summary": None,
+            }
+    analytics["all"] = {"summary": summarize_uploads(uploads, pulled_at)}
+
+    youtube_channels = [channel for channel in data.get("channels") or [] if channel.get("id")]
+    data["kpis"] = {
+        "active_channels": sum(
+            1
+            for channel in youtube_channels
+            if channel.get("status") == "Active"
+        ),
+        "combined_subscribers": sum(
+            int(channel["subscribers"])
+            for channel in youtube_channels
+            if isinstance(channel.get("subscribers"), int)
+        ),
+        "combined_views": sum(
+            int(channel["total_views"])
+            for channel in youtube_channels
+            if isinstance(channel.get("total_views"), int)
+        ),
+        "live_videos": len(public_videos),
+    }
+    update_production_competition(data, channels_by_slug, refreshed_videos.values(), pulled_at)
+
+    data["refreshed"] = format_refreshed(pulled_at)
+    data["refreshed_iso"] = pulled_at.isoformat()
+    data["source"] = SOURCE_TEXT
+    return data, channels_ok, videos_ok
+
+
+def validate(original: dict[str, Any], updated: dict[str, Any]) -> None:
+    required = [
+        "refreshed",
+        "refreshed_iso",
+        "source",
+        "kpis",
+        "approval_queue",
+        "channels",
+        "videos",
+        "skills",
+        "routines",
+        "pipeline",
+        "rules",
+        "analytics",
+        "production_competition",
+    ]
+    missing = [key for key in required if key not in updated]
+    if missing:
+        raise RuntimeError(f"refreshed data.json is missing keys: {missing}")
+    if updated["skills"] != original["skills"]:
+        raise RuntimeError("skills metadata was modified")
+    if updated["routines"] != original["routines"]:
+        raise RuntimeError("routines metadata was modified")
+    if updated["pipeline"] != original["pipeline"]:
+        raise RuntimeError("pipeline metadata was modified")
+    if updated["approval_queue"] != original["approval_queue"]:
+        raise RuntimeError("approval_queue was modified")
+    if updated["rules"] != original["rules"]:
+        raise RuntimeError("rules metadata was modified")
+    original_slugs = [channel["slug"] for channel in original["channels"]]
+    updated_slugs = [channel["slug"] for channel in updated["channels"]]
+    if original_slugs != updated_slugs:
+        raise RuntimeError("channel order or grouping changed")
+    for before, after in zip(original["channels"], updated["channels"]):
+        for key in ("slug", "name", "handle", "id", "status", "platform", "schedule", "approval", "style_guide", "runbook"):
+            if before.get(key) != after.get(key):
+                raise RuntimeError(f"channel metadata changed for {before.get('slug')}: {key}")
+    competition = updated["production_competition"]
+    original_comp = original["production_competition"]
+    for side in ("four_station_production_line", "self_contained_bots"):
+        if competition[side]["channels"] != original_comp[side]["channels"]:
+            raise RuntimeError(f"production competition grouping changed for {side}")
+        if competition[side].get("first_pass_qa_pass_rate") != original_comp[side].get(
+            "first_pass_qa_pass_rate"
+        ):
+            raise RuntimeError("QA pass rate should stay as stored")
+        if competition[side].get("redo_count") != original_comp[side].get("redo_count"):
+            raise RuntimeError("redo count should stay as stored")
+
+
+def main() -> int:
+    if not DATA_PATH.exists():
+        log(f"Missing {DATA_PATH}")
+        return 1
+    original = load_data()
+    snapshot = json.loads(json.dumps(original))
+    try:
+        updated, channels_ok, videos_ok = refresh(original)
+        validate(snapshot, updated)
+    except Exception as exc:  # noqa: BLE001
+        log(f"Refresh failed: {exc}")
+        return 1
+    if channels_ok == 0 and videos_ok == 0:
+        log("No public YouTube fetches succeeded; leaving docs/data.json unchanged")
+        return 1
+    write_data(updated)
+    log(
+        f"Wrote {DATA_PATH} "
+        f"(channels refreshed: {channels_ok}, videos refreshed: {videos_ok}, "
+        f"subscribers: {updated['kpis']['combined_subscribers']}, "
+        f"views: {updated['kpis']['combined_views']}, "
+        f"videos: {updated['kpis']['live_videos']})"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
