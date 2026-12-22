@@ -21,6 +21,12 @@ Every video moves through four stations, orchestrated by the studio bot:
 
 ```
 README.md
+personas/              versioned per-bot persona files, loaded at execution time
+  README.md            runtime injection workflow, catalog, and lane boundaries
+scripts/
+  load_persona.py      fetch a persona by slug (`--list` / `--slug <slug>`)
+tests/
+  test_load_persona.py loader and persona-catalog checks
 skills/
   skills.json          catalog: every skills.sh source, URL, install command, license, notes
   install-skills.sh    prints the install commands (add --run to install)
@@ -121,11 +127,15 @@ Vendored skills are copied from their upstream GitHub repos. Each folder has a `
 ### Not included
 See `excluded` in [`skills/skills.json`](skills/skills.json): skills listed on skills.sh whose files are gone from GitHub (`hyperframes-audio`, `embedded-captions`, Runway `rw-generate-video`), duplicated vendor CLI wrappers, and the AGPL skill.
 
+## Personas
+Every production-lane bot and each channel bot has a dedicated persona in [`personas/`](personas/README.md). At execution time the bot loads `personas/<slug>.md` with [`scripts/load_persona.py`](scripts/load_persona.py) and injects that text before doing any work. Station 1, the Upstream Comic Lore & Story Architect, researches real Marvel comics first and then feeds both the What-If channels and Comics Lane Truth.
+
 ## How studios use this repo
-1. Open the channel folder under [`channels/`](channels/README.md) and read its README, Style Guide and Runbook.
-2. Run each station with its custom studio skill plus the vendored skills in that station folder.
-3. Run the audible-audio QA gate on the final export.
-4. Send the finished video, thumbnail and title to Gabriel for approval before publishing.
+1. Load the bot persona from [`personas/`](personas/README.md) (`python3 scripts/load_persona.py --slug <slug>`) and inject it before any work.
+2. Open the channel folder under [`channels/`](channels/README.md) and read its README, Style Guide and Runbook.
+3. Run each station with its custom studio skill plus the vendored skills in that station folder.
+4. Run the audible-audio QA gate on the final export.
+5. Send the finished video, thumbnail and title to Gabriel for approval before publishing.
 
 ## Licenses
 Vendored skills keep their upstream license (MIT or Apache-2.0; see each `LICENSE.upstream.txt`). The Remotion skills repo declares no license, so only its SKILL.md/reference files are kept for internal reference.
