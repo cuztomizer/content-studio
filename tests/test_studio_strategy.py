@@ -86,6 +86,10 @@ class StudioStrategyLockTests(unittest.TestCase):
             closer_blob = json.dumps(data["closer"])
             for phrase in dropped:
                 self.assertNotIn(phrase, closer_blob)
+            self.assertEqual(data["approval"]["max_shorts_per_day"], 2)
+            self.assertEqual(data["approval"]["min_hours_between_shorts"], 8)
+            self.assertEqual(data["approval"]["target_longform_per_day"], 1)
+            self.assertNotIn("max_posts_per_day", data["approval"])
 
 
 if __name__ == "__main__":

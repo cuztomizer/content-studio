@@ -83,10 +83,10 @@ class ChannelConfigTests(unittest.TestCase):
             self.assertTrue(data["voices"]["require_distinct_character_voices"])
             self.assertTrue(data["voices"]["narrator_cannot_read_character_dialogue"])
             self.assertTrue(data["approval"]["require_owner_prepublish_approval"])
-            self.assertEqual(data["approval"]["min_hours_between_posts"], 8)
-            self.assertEqual(data["approval"]["max_posts_per_day"], 2)
             if want.get("closer_text", "story") is None:
                 self.assertIsNone(data["closer"])
+                self.assertEqual(data["approval"]["min_hours_between_posts"], 8)
+                self.assertEqual(data["approval"]["max_posts_per_day"], 2)
             else:
                 self.assertEqual(data["closer"]["type"], want["closer_type"])
                 self.assertTrue(data["closer"]["required"])
@@ -96,6 +96,11 @@ class ChannelConfigTests(unittest.TestCase):
                 self.assertEqual(data["cadence"]["short_slots_et"], ["07:00", "17:00"])
                 self.assertEqual(data["cadence"]["min_hours_between_shorts"], 8)
                 self.assertEqual(data["cadence"]["long_form_per_day_min"], 1)
+                self.assertEqual(data["approval"]["max_shorts_per_day"], 2)
+                self.assertEqual(data["approval"]["min_hours_between_shorts"], 8)
+                self.assertEqual(data["approval"]["target_longform_per_day"], 1)
+                self.assertNotIn("max_posts_per_day", data["approval"])
+                self.assertNotIn("min_hours_between_posts", data["approval"])
                 self.assertEqual(data["long_form"]["resolution"], "1920x1080")
                 self.assertEqual(data["long_form"]["fps"], 30)
                 self.assertFalse(data["long_form"]["burned_in_captions"])
@@ -201,6 +206,33 @@ class PreflightFailTests(unittest.TestCase):
             "multiverse-what-ifs",
             "doom-closer-wrong-speaker.json",
             "must be spoken",
+        )
+
+    def test_narrator_spoken_closer_fails_even_if_declared_speaker_is_doom(self):
+        output = self.assert_fails(
+            "multiverse-what-ifs",
+            "narrator-closer-claimed-doom.json",
+            "must be spoken",
+        )
+        self.assertIn("Narrator", output)
+
+    def test_shorts_daily_cap_does_not_block_long_form(self):
+        long_form_path = VALID_DIR / "multiverse-what-ifs-long-form.json"
+        manifest = load_manifest(long_form_path)
+        manifest["shorts_posted_today"] = 2
+        errors = preflight_check.run_checks(
+            "multiverse-what-ifs",
+            manifest,
+            channels_dir=CHANNELS_DIR,
+            manifest_path=long_form_path,
+        )
+        self.assertEqual(errors, [])
+
+    def test_shorts_daily_cap_blocks_a_third_short(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "shorts-daily-cap.json",
+            "Shorts daily cap",
         )
 
     def test_crossover_clash_battle_requires_declared_winner(self):

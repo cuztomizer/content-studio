@@ -41,9 +41,9 @@ Public-safe only: no emails, vault IDs, passwords, tokens or bot UUIDs on this c
 
 ## Stage 4 — Channel Copy, Bio & Schedule Spec
 - [ ] 2-sentence channel bio drafted
-- [ ] Closer tagline drafted (or "none")
+- [ ] Story-specific closer drafted (or "none"); active YouTube channels use zero Subscribe CTA
 - [ ] Default hashtags listed
-- [ ] Cadence set (standard: twice daily 7:00 AM ET / 5:00 PM ET, ≥8-hour spacing)
+- [ ] Cadence set (standard: twice daily Shorts 7:00 AM ET / 5:00 PM ET with ≥8-hour spacing between Shorts, plus at least 1 long-form video per day)
 - [ ] Pre-publish review gate in chat written into the channel card
 
 ## Stage 5 — Owner Review Gate

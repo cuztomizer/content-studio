@@ -85,7 +85,9 @@
   },
   "approval": {
     "require_owner_prepublish_approval": true,
-    "min_hours_between_posts": 8,
-    "max_posts_per_day": 2
+    "max_shorts_per_day": 2,
+    "min_hours_between_shorts": 8,
+    "target_longform_per_day": 1,
+    "longform_per_day_ramp": [1, 2]
   }
 }

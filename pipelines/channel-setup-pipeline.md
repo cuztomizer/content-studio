@@ -107,11 +107,12 @@ Save QA notes with the files: dimensions, file size, safe-zone crop pass/fail, a
 Draft, do not publish:
 
 1. **Bio:** exactly **2 sentences**. Sentence 1 = what the channel is. Sentence 2 = what the viewer gets.
-2. **Closer tagline:** one short line the channel can reuse (or "none" if the Style Guide forbids a closer).
+2. **Closer:** a story-specific closer that explains the stakes or pumps the next part (or "none" if the Style Guide forbids a closer). Active YouTube channels use zero Subscribe CTA.
 3. **Default hashtags:** a short list for descriptions.
 4. **Posting cadence (studio standard unless the owner sets otherwise):**
-   - Twice daily: **7:00 AM ET** and **5:00 PM ET**
-   - At least **8 hours** between any two posts on the same channel
+   - Twice daily Shorts: **7:00 AM ET** and **5:00 PM ET**
+   - At least **8 hours** between any two Shorts on the same channel
+   - At least **1 long-form video per day**, ramping to **1–2/day**, on every active YouTube channel
    - **Pre-publish review gate in chat:** every finished video, thumbnail and title goes to the owner before it is published. Never auto-publish.
 
 Write the copy into the channel `README.md` card and keep the draft in the OneDrive channel folder.

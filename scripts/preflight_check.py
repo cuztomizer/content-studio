@@ -362,10 +362,6 @@ def check_voices(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]
     return errors
 
 
-def doom_closer_in(text: str) -> bool:
-    return any(contains_phrase(text, marker) for marker in DOOM_CLOSER_MARKERS)
-
-
 def dropped_subscribe_closer_in(text: str) -> bool:
     return any(contains_phrase(text, marker) for marker in DROPPED_SUBSCRIBE_CLOSERS)
 
@@ -373,11 +369,6 @@ def dropped_subscribe_closer_in(text: str) -> bool:
 def subscribe_cta_in(text: str) -> bool:
     lowered = normalize(text)
     return any(marker in lowered for marker in SUBSCRIBE_CTA_MARKERS)
-
-
-def channel_allows_doom_closer(channel: dict[str, Any]) -> bool:
-    # Dec 22, 2026: spoken Subscribe CTAs, including the old Doom Subscribe closer, are dropped.
-    return False
 
 
 def manifest_closer_text(manifest: dict[str, Any]) -> str:
@@ -394,6 +385,32 @@ def manifest_closer_speaker(manifest: dict[str, Any]) -> str:
     if isinstance(closer, dict):
         return str(closer.get("speaker") or closer.get("speaker_only") or "").strip()
     return str(manifest.get("closer_speaker") or "").strip()
+
+
+def spoken_script_lines(manifest: dict[str, Any]) -> list[dict[str, Any]]:
+    lines: list[dict[str, Any]] = []
+    for key in ("dialogue", "lines", "script"):
+        raw = manifest.get(key)
+        if isinstance(raw, list):
+            for item in raw:
+                if isinstance(item, dict):
+                    lines.append(item)
+                elif isinstance(item, str):
+                    lines.append({"text": item})
+    return lines
+
+
+def final_spoken_line(manifest: dict[str, Any]) -> dict[str, Any] | None:
+    lines = spoken_script_lines(manifest)
+    return lines[-1] if lines else None
+
+
+def speakers_match(left: Any, right: Any) -> bool:
+    if not left or not right:
+        return False
+    if speaker_key(left) == speaker_key(right):
+        return True
+    return is_doctor_doom(left) and is_doctor_doom(right)
 
 
 def check_closer_and_phrases(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
@@ -462,12 +479,27 @@ def check_closer_and_phrases(channel: dict[str, Any], manifest: dict[str, Any]) 
                 )
             speaker_only = closer_cfg.get("speaker_only")
             require_doom = bool(closer_cfg.get("require_doom_last_word"))
+            final_line = final_spoken_line(manifest)
+            actual_speaker = str((final_line or {}).get("speaker") or "").strip()
+            actual_text = str((final_line or {}).get("text") or "")
+            if closer_text and final_line and not contains_phrase(actual_text, closer_text):
+                errors.append(
+                    "CLOSER CHECK FAILED: the final spoken dialogue line must be the "
+                    f"story-specific closer {closer_text!r}."
+                )
+            if closer_speaker and actual_speaker and not speakers_match(closer_speaker, actual_speaker):
+                errors.append(
+                    "CLOSER CHECK FAILED: declared closer speaker "
+                    f"{closer_speaker!r} does not match the final dialogue speaker {actual_speaker!r}."
+                )
             if (speaker_only or require_doom) and closer_text:
                 expected = speaker_only or "Doctor Doom"
-                if not (
-                    speaker_key(closer_speaker) == speaker_key(expected)
-                    or (is_doctor_doom(expected) and is_doctor_doom(closer_speaker))
-                ):
+                if not speakers_match(actual_speaker, expected):
+                    errors.append(
+                        "CLOSER CHECK FAILED: story-specific closer must be spoken by "
+                        f"{expected!r}, not {actual_speaker!r}."
+                    )
+                if closer_speaker and not speakers_match(closer_speaker, expected):
                     errors.append(
                         "CLOSER CHECK FAILED: story-specific closer must be spoken by "
                         f"{expected!r}, not {closer_speaker!r}."
@@ -1031,6 +1063,79 @@ def check_audio(channel: dict[str, Any], manifest: dict[str, Any], manifest_path
     return errors
 
 
+def shorts_daily_cap(channel: dict[str, Any]) -> int | None:
+    approval = channel.get("approval") or {}
+    cadence = channel.get("cadence") or {}
+    for value in (
+        approval.get("max_shorts_per_day"),
+        cadence.get("shorts_per_day"),
+        approval.get("max_posts_per_day"),
+    ):
+        if value is not None:
+            try:
+                return int(value)
+            except (TypeError, ValueError):
+                return None
+    return None
+
+
+def shorts_min_gap_hours(channel: dict[str, Any]) -> float | None:
+    approval = channel.get("approval") or {}
+    cadence = channel.get("cadence") or {}
+    for value in (
+        approval.get("min_hours_between_shorts"),
+        cadence.get("min_hours_between_shorts"),
+        approval.get("min_hours_between_posts"),
+    ):
+        if value is not None:
+            try:
+                return float(value)
+            except (TypeError, ValueError):
+                return None
+    return None
+
+
+def check_cadence(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    errors: list[str] = []
+    approval = channel.get("approval") or {}
+    if is_long_form(manifest):
+        target = approval.get("target_longform_per_day")
+        cadence = channel.get("cadence") or {}
+        if target is None:
+            target = cadence.get("long_form_per_day_min")
+        posted = manifest.get("longform_posted_today")
+        try:
+            if target is not None and posted is not None and int(posted) < 0:
+                errors.append("CADENCE CHECK FAILED: longform_posted_today cannot be negative.")
+        except (TypeError, ValueError):
+            errors.append("CADENCE CHECK FAILED: longform_posted_today must be an integer.")
+        return errors
+
+    cap = shorts_daily_cap(channel)
+    posted = manifest.get("shorts_posted_today", manifest.get("posts_today"))
+    try:
+        if cap is not None and posted is not None and int(posted) >= cap:
+            errors.append(
+                "CADENCE CHECK FAILED: Shorts daily cap is "
+                f"{cap}; this channel already has {posted} Shorts today. "
+                "Long-form videos do not count against the Shorts cap."
+            )
+    except (TypeError, ValueError):
+        errors.append("CADENCE CHECK FAILED: shorts_posted_today must be an integer.")
+
+    gap = shorts_min_gap_hours(channel)
+    hours_since = manifest.get("hours_since_last_short", manifest.get("hours_since_last_post"))
+    try:
+        if gap is not None and hours_since is not None and float(hours_since) < gap:
+            errors.append(
+                "CADENCE CHECK FAILED: Shorts need at least "
+                f"{gap:g} hours between posts; only {hours_since} hours have passed."
+            )
+    except (TypeError, ValueError):
+        errors.append("CADENCE CHECK FAILED: hours_since_last_short must be numeric.")
+    return errors
+
+
 def check_identity(channel: dict[str, Any], manifest: dict[str, Any], channel_slug: str) -> list[str]:
     errors: list[str] = []
     manifest_slug = manifest.get("channel_slug") or manifest.get("channel")
@@ -1058,6 +1163,7 @@ def run_checks(
     errors: list[str] = []
     errors.extend(check_identity(channel, manifest, canonical_channel_slug(channel_slug)))
     errors.extend(check_voices(channel, manifest))
+    errors.extend(check_cadence(channel, manifest))
     errors.extend(check_closer_and_phrases(channel, manifest))
     errors.extend(check_winner(channel, manifest))
     errors.extend(check_video(channel, manifest))

@@ -71,7 +71,7 @@ Spoken Subscribe CTAs are **dropped** on every active YouTube channel. Every Sho
 | Status | Active / On hold |
 | Owner / studio | <studio bot> |
 | Schedule | <cadence and times, ET> |
-| Closer | "<exact subscribe line, or none — follow the Channel closers table above>" |
+| Closer | "<story-specific closer, or none — follow the Channel closers table above>" |
 | Comments | pinned / unpinned, posted from <channel> |
 
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)

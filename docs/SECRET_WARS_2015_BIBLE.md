@@ -236,7 +236,7 @@ These beats are canon, and they sit **after** *Secret Wars* #9. Comics Lane Trut
 
 **Tags:** `comics-lane-truth` `@theissue_one` `pure-canon` `zero-cta`
 
-Channel lock: 100% real comic panels from `marvelcomicsapp.com`, cold-open climax, `@theissue_one` style, YouTube Audio Library orchestral bed, zero SFX, zero hypotheticals, zero CTA, zero Doom closer, hard-cut loop ending.
+Channel lock: 100% real comic panels from `marvelcomicsapp.com`, cold-open climax, `@theissue_one` style, YouTube Audio Library orchestral bed, zero SFX, zero hypotheticals, zero Subscribe CTA, zero Doom closer. End with a tight, story-specific closer that explains the stakes or teases the exact next part.
 
 ### Parts already on the Dec 22–27 slate
 
@@ -246,7 +246,7 @@ The observability slate puts *Secret Wars* (2015) #1 and #2 on December 22, then
 
 - **Canon only.** Maximus unmasked. Thor Corps rebellion. Black Panther as King of the Dead.
 - Cold-open candidate: Panther calling the Deadlands army, or Thors turning on Doom's troops.
-- End on the last story beat. No CTA.
+- End with a tight, story-specific closer that explains the stakes or teases the exact next part. Zero Subscribe CTA. Zero Doctor Doom closer.
 
 ### Part 8 — *Secret Wars* #8, "Under Siege"
 
@@ -257,7 +257,7 @@ The observability slate puts *Secret Wars* (2015) #1 and #2 on December 22, then
 ### Part 9 — *Secret Wars* #9, "Beyond"
 
 - **Canon only.** Molecule Man gives Reed the power. Franklin / Reed / Owen rebuild the Multiverse. Sue, Valeria, and the Future Foundation join the voyage. Miles's hamburger debt is paid. Doom's face is healed.
-- End on Doom unmasked, or on the family looking at the new Multiverse. No CTA.
+- End on Doom unmasked, or on the family looking at the new Multiverse, with a tight, story-specific closer that explains the stakes. Zero Subscribe CTA. Zero Doctor Doom closer.
 
 ### Standing Comics Lane Truth rules for this bible
 

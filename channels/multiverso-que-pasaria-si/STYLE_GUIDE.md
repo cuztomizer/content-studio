@@ -28,16 +28,16 @@ The Spanish-language home for Multiverse What Ifs Shorts: same stories, same cha
 - Never reuse a Subscribe CTA on Comics Lane Truth (`@comicslanetruth`), Crossover Clash, or any other channel.
 
 ## Do's
-- Start from an approved Multiverse What Ifs Short.
+- Start from an approved Multiverse What Ifs Short or long-form video.
 - End every Short with Doom's Spanish story-specific final cold word. Zero Subscribe CTA.
-- Keep character timing aligned with the Spanish lines.
-- Generate (or regenerate) speaking shots so the mouth movement matches the Spanish dialogue from the start.
+- Keep Spanish VO timed to the approved English picture. Do not rebuild shots.
+- Swap only Spanish audio, captions, and thumbnail.
 - Post comments unpinned.
 
 ## Don'ts
 - Don't publish without Gabriel's approval.
 - Don't leave English audio or captions in by mistake.
 - Don't chase phone verification or retry pins.
-- Don't reuse English-synced mouths and retrofit Spanish lip sync in post-processing; regenerate speaking shots with the Spanish lines instead.
+- Don't re-render, regenerate, or rebuild the English picture for the Spanish mirror.
 - Don't add a Subscribe CTA, including `"Suscríbete... o enfrenta mi ira."`
 - Don't generate a second picture track.
