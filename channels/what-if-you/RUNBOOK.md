@@ -118,7 +118,7 @@ Each line is a working title: put "What If" in front, except in family L.
 4. Re-check 5 random claims against `facts.tsv`. Run [`studio-final-assembly-qa`](../../skills/assembly-and-qa/studio-final-assembly-qa/SKILL.md) without its closer and lip-sync checks.
 
 ## 7. Teaser Short (Station 4)
-1. 45-60 s, 1080x1920: render the cold open, premise and first peak again from the video's Remotion project as a vertical composition (diagrams and the counter laid out for 9:16; stills cropped around "you", or full-width over a blurred copy as in [`vertical-shorts`](../../skills/assembly-and-qa/vertical-shorts/SKILL.md)); no new image or video generations; burned-in captions ([`remotion-captions`](../../skills/assembly-and-qa/remotion-captions/SKILL.md)).
+1. 45-60 s, 1080x1920: render the cold open, premise and first peak again from the video's Remotion project as a vertical composition (diagrams and the counter laid out for 9:16; stills cropped subject-centered around "you" to fill the whole frame: **100% full-bleed 9:16**, never a blurred copy, blurred bars or letterbox bars); no new image or video generations; burned-in captions ([`remotion-captions`](../../skills/assembly-and-qa/remotion-captions/SKILL.md)).
 2. Last 5 s: one spoken line pointing to the full video. YouTube treats a Short's last 5 s as the call-to-action window; the long video's first 5-10 s must deliver the promise ([YouTube blog](https://blog.youtube/creator-and-artist-stories/youtube-related-videos-traffic-guide/)). No source measures how many viewers the link moves.
 3. Set its Related Video to the long video; post only once the long video is public.
 
@@ -129,7 +129,7 @@ Until advanced features are on (README item 5), make one pair and skip the test.
 3. Start Test & Compare with all 3: it picks by watch time, on desktop only, within 2 weeks, and not for Shorts ([YouTube Help](https://support.google.com/youtube/answer/13861714)). Log the winning pair, with no percentages.
 
 ## 9. Approval in chat (Owner only)
-Gabriel approves every video and teaser; never auto-publish. Two days before the slot, in the 7:30 a.m. or 4:30 p.m. approval window (one message for every lane), send the video, the pairs, the description, the 3 claims you trust least with their sources, the audio QA result and the teaser. Without his "ok", the slot moves.
+Gabriel approves every video and teaser; never auto-publish. Two days before the slot, in the 7:00 a.m. or 5:00 p.m. approval window (one message for every lane), send the video, the pairs, the description, the 3 claims you trust least with their sources, the audio QA result and the teaser. Without his "ok", the slot moves.
 
 ## 10. Publish
 1. Long video Mon, Wed and Fri at 12:00 p.m.; teaser at 6:00 p.m.; 8+ hours between Shorts ([spacing rule](../../docs/ARCHITECTURE.md)).

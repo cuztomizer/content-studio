@@ -108,9 +108,9 @@ It must PASS (studio rule); if not, fix and rerun. Listen to the start, middle a
 
 ## 7. Approval in chat, in batches
 **Owner only:** Gabriel approves every clip; never auto-publish.
-- Windows: 7:30 a.m. and 4:30 p.m. for every lane, plus 10:30 p.m. for clips if Gabriel adds it (README item 5). Each window's numbered message bundles everything ready; for clips: (1) this slot's clip, with video, title, description, hook, take, moment time and age, campaign rate, cap, budget left and audio QA result (thumbnail: frame one); (2) a backup clip, if ready; (3) in the morning window, campaigns to join. Gabriel replies by number ("1 ok", "join 3") or "no".
+- Windows: 7:00 a.m. and 5:00 p.m. for every lane, plus 10:30 p.m. for clips if Gabriel adds it (README item 5). Each window's numbered message bundles everything ready; for clips: (1) this slot's clip, with video, title, description, hook, take, moment time and age, campaign rate, cap, budget left and audio QA result (thumbnail: frame one); (2) a backup clip, if ready; (3) in the morning window, campaigns to join. Gabriel replies by number ("1 ok", "join 3") or "no".
 - Use moments from the 6 hours before the window; finish 15 minutes ahead. After a "no" to item 1, item 2 can take the slot. Moments after the last window go in the next morning's window.
-- **What the gate costs:** a clip takes about 20 minutes, then waits up to 6 hours. The two shared windows cover moments from 1:30-7:30 a.m. and 10:30 a.m.-4:30 p.m., 12 of 24 hours; 10:30 p.m. adds 4:30-10:30 p.m. Moments over 6 hours old at their window or approval still post if the campaign is open, logged "late". If over a third are late in week 1, propose the 10:30 p.m. window (Owner only).
+- **What the gate costs:** a clip takes about 20 minutes, then waits up to 6 hours. The two shared windows cover moments from 1:00-7:00 a.m. and 11:00 a.m.-5:00 p.m., 12 of 24 hours; 10:30 p.m. adds 5:00-10:30 p.m. Moments over 6 hours old at their window or approval still post if the campaign is open, logged "late". If over a third are late in week 1, propose the 10:30 p.m. window (Owner only).
 - Why speed: across 50,000 news videos, half of first-day views arrived within about 7 hours ([arXiv](https://arxiv.org/abs/2507.21187)). No source measures how fast a stream moment goes stale.
 
 ## 8. Post, then submit (Station 4)

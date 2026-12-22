@@ -7,7 +7,7 @@
 | Platform(s) | YouTube Shorts, mirrored to TikTok and Instagram |
 | Status | Planned: draft Style Guide and Runbook only |
 | Owner / studio | Content Creation Lead, through the 4-station line |
-| Schedule | 2 a day, each within about 6 hours of the moment (about 60 in 30 days), posted after the 7:30 a.m. and 4:30 p.m. ET approval windows (10:30 p.m. optional) |
+| Schedule | 2 a day, each within about 6 hours of the moment (about 60 in 30 days), posted after the 7:00 a.m. and 5:00 p.m. ET approval windows (10:30 p.m. optional) |
 | Income | Paid clipping campaigns per 1,000 views (e.g. Whop's Content Rewards); no YouTube ads expected |
 | Closer | None; no end card |
 | Comments | None unless a brief asks |
@@ -34,6 +34,6 @@
 2. **TikTok and Instagram accounts.** Default: the same handle, public.
 3. **A clipper account and payout details.** Default: Content Rewards (Whop) only, all three apps connected; standard payout (up to 5 business days), not instant (it has a fee). Gabriel keeps the account: he submits the links Grok sends after each post and shares the campaign list (it needs sign-in), link statuses and tracked views (Runbook steps 1 and 9). Grok's access is optional, his call.
 4. **Joining each campaign** (12% need an application). Default: the top two from Runbook step 1.
-5. **Approval windows.** Default: the studio's 7:30 a.m. and 4:30 p.m. ET windows, one message for every lane; a clips-only 10:30 p.m. window is optional ([what the gate costs](RUNBOOK.md#7-approval-in-chat-in-batches)).
+5. **Approval windows.** Default: the studio's 7:00 a.m. and 5:00 p.m. ET windows, one message for every lane; a clips-only 10:30 p.m. window is optional ([what the gate costs](RUNBOOK.md#7-approval-in-chat-in-batches)).
 6. **Speech-to-text spend** (ElevenLabs Scribe; the research didn't price it). Default: new stream hours, audio only; if declined, the free local Whisper in `remotion-captions`.
 7. **A voice line.** Default: none; a test needs a paid plan (handoff default: ElevenLabs Creator).
