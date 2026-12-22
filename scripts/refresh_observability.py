@@ -192,6 +192,12 @@ def http_request(
                 time.sleep(RETRY_SLEEP * attempt)
                 continue
             return body
+        except urllib.error.HTTPError as exc:
+            last_error = exc
+            # 403/404 are not transient; retrying them only slows the job down.
+            if exc.code in {403, 404} or attempt >= retries:
+                break
+            time.sleep(RETRY_SLEEP * attempt)
         except (urllib.error.URLError, TimeoutError, FetchError) as exc:
             last_error = exc
             if attempt < retries:
@@ -896,7 +902,21 @@ def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
                 channel.get("subscribers_text") or "Subscriber count not shown publicly"
             )
         if scraped.get("total_views") is not None:
-            channel["total_views"] = scraped["total_views"]
+            previous_views = channel.get("total_views")
+            scraped_views = scraped["total_views"]
+            # About-page totals are cumulative. A sudden drop is treated as a bad
+            # public fetch, so keep the last known total instead of writing it.
+            if (
+                isinstance(previous_views, int)
+                and isinstance(scraped_views, int)
+                and scraped_views < previous_views
+            ):
+                log(
+                    f"  {slug}: ignoring lower About-page views "
+                    f"{scraped_views} < last known {previous_views}"
+                )
+            else:
+                channel["total_views"] = scraped_views
         if scraped.get("video_count") is not None:
             channel["video_count"] = scraped["video_count"]
         if scraped.get("joined"):
@@ -1021,6 +1041,14 @@ def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
     }
     update_production_competition(data, channels_by_slug, refreshed_videos.values(), pulled_at)
 
+    goals = data.get("goals")
+    if isinstance(goals, dict) and "current_public_shorts_views_all_channels" in goals:
+        goals["current_public_shorts_views_all_channels"] = sum(
+            int(video.get("views") or 0)
+            for video in public_videos
+            if video.get("type") == "Short"
+        )
+
     data["refreshed"] = format_refreshed(pulled_at)
     data["refreshed_iso"] = pulled_at.isoformat()
     data["source"] = SOURCE_TEXT
@@ -1056,6 +1084,21 @@ def validate(original: dict[str, Any], updated: dict[str, Any]) -> None:
         raise RuntimeError("approval_queue was modified")
     if updated["rules"] != original["rules"]:
         raise RuntimeError("rules metadata was modified")
+    if original.get("weekly_schedule") != updated.get("weekly_schedule"):
+        raise RuntimeError("weekly_schedule metadata was modified")
+    original_goals = original.get("goals")
+    updated_goals = updated.get("goals")
+    if isinstance(original_goals, dict):
+        if not isinstance(updated_goals, dict):
+            raise RuntimeError("goals metadata was dropped")
+        for key, value in original_goals.items():
+            if key == "current_public_shorts_views_all_channels":
+                continue
+            if updated_goals.get(key) != value:
+                raise RuntimeError(f"goals metadata changed: {key}")
+    for key in original:
+        if key not in updated:
+            raise RuntimeError(f"top-level key was dropped: {key}")
     original_slugs = [channel["slug"] for channel in original["channels"]]
     updated_slugs = [channel["slug"] for channel in updated["channels"]]
     if original_slugs != updated_slugs:
