@@ -21,6 +21,7 @@
 
 ## 5. Assembly & QA (Station 4)
 - Final 1080x1920 30 fps export; check Spanish audio, captions and on-screen text; Doom's Spanish closer last, spoken by Doctor Doom; re-run audio QA.
+- Pin the original published English source footage path and run `python3 scripts/preflight_check.py --channel multiverso-que-pasaria-si --manifest <episode_manifest.json>`.
 
 ## 6. Pre-publish approval (mandatory)
 - Send Gabriel in chat: video, thumbnail, Spanish title, description, comment draft, QA results. Wait for his OK.

@@ -15,4 +15,5 @@
 
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)
 - Runbook: [RUNBOOK.md](RUNBOOK.md)
+- Machine config: [channel.json](channel.json)
 - Earlier best practices: [cuztomizer/nuvo-cuts -> multiverse-what-ifs/best-practices](https://github.com/cuztomizer/nuvo-cuts/tree/main/multiverse-what-ifs/best-practices)
