@@ -14,4 +14,5 @@
 
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)
 - Runbook: [RUNBOOK.md](RUNBOOK.md)
+- Canon bible: [Secret Wars (2015) Master Bible](../../docs/SECRET_WARS_2015_BIBLE.md)
 - Machine config: [channel.json](channel.json)
