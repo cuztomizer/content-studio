@@ -1477,6 +1477,15 @@
    "audits": {},
    "url": "https://github.com/cuztomizer/content-studio/tree/main/skills/visuals-and-animation/studio-character-consistency-and-thumbnails",
    "kind": "studio"
+  },
+  {
+   "name": "studio-channel-profile-setup",
+   "source": "content-studio (studio-built)",
+   "station": "channel-and-profile-setup",
+   "installs": null,
+   "audits": {},
+   "url": "https://github.com/cuztomizer/content-studio/tree/main/skills/channel-and-profile-setup/studio-channel-profile-setup",
+   "kind": "studio"
   }
  ],
  "routines": [

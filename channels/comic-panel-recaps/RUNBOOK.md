@@ -1,10 +1,11 @@
 # Comics Lane Truth Runbook (draft)
 
-**Status: channel live** at [@comicslanetruth](https://www.youtube.com/@comicslanetruth) (`UC0sx8Nhw-RDfvFj2TK7yDmg`). The first Shorts are a pilot, made by hand with the skills the studio already has.
+**Status: channel live** at [@comicslanetruth](https://www.youtube.com/@comicslanetruth) (`UC0sx8Nhw-RDfvFj2TK7yDmg`). The first Shorts are a pilot, made by hand with the skills the studio already has. Profile refresh follows the [Channel & Profile Setup Pipeline](../../pipelines/channel-setup-pipeline.md).
 
 ## 0. Before the first upload
 - **Page source (owner).** Confirm where page images come from and that a cropped panel is still sharp at 1080 px wide. Press reports say Marvel Unlimited's library import closes on 2026-12-21 and that its successor app does not allow screenshots. No page image goes in this repo.
 - **Channel.** Comics Lane Truth is live at `@comicslanetruth`. Account placement: [Channel & Account Groupings](../../docs/ACCOUNT_GROUPINGS.md).
+- **Channel profile.** Banner, avatar, bio and display-name changes go through the Channel & Profile Setup bot: owner review in chat, then YouTube Studio, then a live check of `youtube.com/@comicslanetruth`.
 - **Pass line, written before upload 1.** Suggested: after 14 Shorts, **go** if median day-7 views reach 3x the flagship's at the same age. **Stop** if they are below the flagship's, at any copyright strike, or at two blocked uploads. Otherwise make 10 more and read it again. The owner sets the final numbers.
 - **Log** in place (step 8).
 
@@ -41,7 +42,7 @@
 - Wait for an explicit OK. Never auto-publish.
 
 ## 7. Publish & spacing
-- At most **1 Short a day** during the pilot; at least **8 hours** since the last Short on the channel.
+- Twice daily: **7:00 AM ET** and **5:00 PM ET**; at most **2 Shorts a day**; at least **8 hours** since the last Short on the channel.
 - Check on the first upload whether YouTube added dubbed audio tracks. YouTube can refuse to dub speech that is too fast.
 
 ## 8. After publishing: log every Short
