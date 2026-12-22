@@ -15,6 +15,7 @@
 
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)
 - Runbook: [RUNBOOK.md](RUNBOOK.md)
+- Canon bible: [Secret Wars (2015) Master Bible](../../docs/SECRET_WARS_2015_BIBLE.md)
 - Channel setup: [Channel & Profile Setup Pipeline](../../pipelines/channel-setup-pipeline.md)
 - Machine config: [channel.json](channel.json)
 - Where the format rules come from: handoff `bench-2026-12-19-infinite-versus` and its answer [`ans-2026-12-19-infinite-versus-study`](../../handoffs/from-arbiter/2026-12-19-infinite-versus-study.md)
