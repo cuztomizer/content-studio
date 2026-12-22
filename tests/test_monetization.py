@@ -275,12 +275,29 @@ class MonetizationMathTests(unittest.TestCase):
         self.assertEqual(updated["skills"], snapshot["skills"])
         self.assertEqual(updated["routines"], snapshot["routines"])
         self.assertEqual(updated["pipeline"], snapshot["pipeline"])
+        snapshot_channels = {row["slug"]: row for row in snapshot["channels"]}
+
+        def expected_uploads(slug):
+            # The refresh never lets a partial listing drop a channel's count
+            # below its last known count or its tracked uploads. Both come from
+            # the live data.json, which grows with every upload, so the expected
+            # counts are read from the same snapshot, not written as constants.
+            tracked = len(videos_by_channel.get(slug) or [])
+            previous = snapshot_channels.get(slug, {}).get("video_count")
+            return max(previous, tracked) if isinstance(previous, int) else tracked
+
         flagship = next(row for row in updated["channels"] if row["slug"] == "multiverse-what-ifs")
-        self.assertEqual(flagship["tracked_videos"], 24)
-        self.assertEqual(flagship["video_count"], 24)
+        self.assertEqual(flagship["tracked_videos"], len(videos_by_channel["multiverse-what-ifs"]))
+        self.assertEqual(flagship["video_count"], expected_uploads("multiverse-what-ifs"))
         competition = updated["production_competition"]["four_station_production_line"]
-        self.assertEqual(competition["per_channel"]["multiverse-what-ifs"]["public_uploads"], 24)
-        self.assertEqual(competition["public_uploads"], 29)
+        self.assertEqual(
+            competition["per_channel"]["multiverse-what-ifs"]["public_uploads"],
+            expected_uploads("multiverse-what-ifs"),
+        )
+        self.assertEqual(
+            competition["public_uploads"],
+            sum(expected_uploads(slug) for slug in competition["per_channel"]),
+        )
         youtube_slugs = [row["slug"] for row in updated["channels"] if row.get("id")]
         board = updated["monetization"]
         self.assertEqual([row["slug"] for row in board["channels"]], youtube_slugs)
