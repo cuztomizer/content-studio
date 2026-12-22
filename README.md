@@ -17,7 +17,7 @@ Every video moves through four stations, orchestrated by the studio bot:
 
 **Lip-sync rule (permanent, Dec 18, 2026):** No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing. Masked characters (Doctor Doom, Doombots) keep a completely still metallic mask with voice-driven eye glow on the spoken words.
 
-**Closer rule (Gabriel, Dec 19, 2026):** `"Subscribe... or face my displeasure."` is exclusively Doctor Doom's signature line. Only our Doctor Doom character may speak it, and only on Multiverse What Ifs (`@MultiverseWhatIfs`). The Spanish Doom delivery `"Suscríbete... o enfrenta mi ira."` is only for `@MultiversoQuePasariaSi`. Never use this slogan on Comics Lane Truth (`@comicslanetruth`), Crossover Clash, or any other channel. Comics Lane Truth Shorts end on the final story beat or twist with no CTA, so the Short loops naturally. Full closer table: [`channels/README.md`](channels/README.md).
+**Closer rule (Gabriel, Dec 19, 2026):** `"Subscribe... or face my displeasure."` is exclusively Doctor Doom's signature line. Only our Doctor Doom character may speak it, and only on Multiverse What Ifs (`@MultiverseWhatIfs`). The Spanish Doom delivery `"Suscríbete... o enfrenta mi ira."` is only for `@MultiversoQuePasariaSi`. Every Multiverse What Ifs Short ends with Doctor Doom himself speaking this closer, including narration-only masters. A narrator never delivers it. Never use this slogan on Comics Lane Truth (`@comicslanetruth`), Crossover Clash, or any other channel. Comics Lane Truth Shorts end on the final story beat or twist with no CTA, so the Short loops naturally. Full closer table: [`channels/README.md`](channels/README.md).
 
 ## Repository layout
 
@@ -27,8 +27,10 @@ personas/              versioned per-bot persona files, loaded at execution time
   README.md            runtime injection workflow, catalog, and lane boundaries
 scripts/
   load_persona.py      fetch a persona by slug (`--list` / `--slug <slug>`)
+  preflight_check.py   validates an episode manifest against a channel's channel.json
 tests/
   test_load_persona.py loader and persona-catalog checks
+  test_preflight_check.py  preflight unit tests and example valid/invalid manifests
 skills/
   skills.json          catalog: every skills.sh source, URL, install command, license, notes
   install-skills.sh    prints the install commands (add --run to install)
@@ -59,7 +61,7 @@ scripts/
   refresh-observability.yml  refreshes docs/data.json every 30 minutes
 ```
 
-Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity, tone, visual/audio standards, Do's and Don'ts) and `RUNBOOK.md` (step-by-step production through approval and publishing).
+Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity, tone, visual/audio standards, Do's and Don'ts) and `RUNBOOK.md` (step-by-step production through approval and publishing). Production channels also lock machine-readable rules in `channel.json` (closer, voices, video, audio, dub, approval).
 
 ## Studio docs
 - [Channel & Account Groupings](docs/ACCOUNT_GROUPINGS.md): which channels share a Google account (non-PII labels only), the terminated-account case study, and the Account Isolation Rule.
@@ -139,10 +141,11 @@ Every production-lane bot and each channel bot has a dedicated persona in [`pers
 
 ## How studios use this repo
 1. Load the bot persona from [`personas/`](personas/README.md) (`python3 scripts/load_persona.py --slug <slug>`) and inject it before any work.
-2. Open the channel folder under [`channels/`](channels/README.md) and read its README, Style Guide and Runbook.
+2. Open the channel folder under [`channels/`](channels/README.md) and read its README, Style Guide, Runbook, and [`channel.json`](channels/multiverse-what-ifs/channel.json).
 3. Run each station with its custom studio skill plus the vendored skills in that station folder.
 4. Run the audible-audio QA gate on the final export.
-5. Send the finished video, thumbnail and title to Gabriel for approval before publishing.
+5. Run the pre-flight validator: `python3 scripts/preflight_check.py --channel <slug> --manifest <episode_manifest.json>`.
+6. Send the finished video, thumbnail and title to Gabriel for approval before publishing.
 
 ## Licenses
 Vendored skills keep their upstream license (MIT or Apache-2.0; see each `LICENSE.upstream.txt`). The Remotion skills repo declares no license, so only its SKILL.md/reference files are kept for internal reference.

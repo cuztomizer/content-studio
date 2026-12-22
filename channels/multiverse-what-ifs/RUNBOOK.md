@@ -28,6 +28,7 @@ Orchestrated by Multiverse Studio through the 4-station line. No History Studio 
 ## 5. Assembly & QA (Station 4)
 - Final 1080x1920 30 fps export, captions if used, Doom's closer last, spoken by Doctor Doom.
 - `studio-final-assembly-qa`: ffprobe checks, contact sheet, lip-sync check at phone size, re-run audible-audio QA on the final file.
+- Run `python3 scripts/preflight_check.py --channel multiverse-what-ifs --manifest <episode_manifest.json>` against [channel.json](channel.json).
 
 ## 6. Pre-publish approval (mandatory)
 - Send Gabriel in chat: final video, custom thumbnail, title (+ alternates), description, comment draft, QA results incl. audio QA.

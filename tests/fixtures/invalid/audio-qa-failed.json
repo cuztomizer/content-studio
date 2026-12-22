@@ -1,0 +1,27 @@
+{
+  "channel_slug": "nuvo-cuts",
+  "episode_id": "bad-failed-audio-qa",
+  "language": "en",
+  "format": "story",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"},
+    {"speaker": "Kael", "role": "character", "voice_id": "en-US-AndrewNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Kael", "text": "If we turn back now, the city burns."}
+  ],
+  "video": {
+    "caption_margins": {"left": 90, "right": 90},
+    "clips": [
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_bleed_9x16_subject_centered"}
+    ]
+  },
+  "audio": {
+    "qa_report": {
+      "passed": false,
+      "status": "fail",
+      "integrated_lufs": -22.0,
+      "true_peak_dbtp": -0.2
+    }
+  }
+}
