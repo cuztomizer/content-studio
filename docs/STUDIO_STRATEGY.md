@@ -20,7 +20,7 @@ Locked studio-wide cadence on **every** active YouTube channel above:
 - **At least 1 long-form video per day**, ramping to **1–2 long-form videos per day**.
 - **2 daily Shorts**, in the **7:00 AM ET** and **5:00 PM ET** slots, with an **8-hour minimum gap**.
 
-Goal: build watch hours toward YouTube's **8,000 watch-hour** monetization threshold. On **February 1, 2027**, the Partner Program entry path moves from 4,000 to **8,000 watch hours** or **20 million Shorts views**.
+Goal: Per channel, 1,000 subscribers plus: 4,000 public long-form hours (12 months) or 10M Shorts views (90 days); from Feb 1, 2027, 8,000 hours (365 days) or 20M (90 days). Daily long-form is the studio path for those watch hours.
 
 YouTube stays the **#1 priority** across the 7 horizontal sectors:
 

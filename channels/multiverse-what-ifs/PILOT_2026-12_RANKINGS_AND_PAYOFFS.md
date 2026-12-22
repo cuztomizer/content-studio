@@ -50,7 +50,7 @@ Why 1-3: Super Geek Verso's 150,406-view Short said its first word at 0.28 s, ti
 
 ## What-If vs Doctor Doom (hybrid format)
 
-- **Length** 45-90 s, fast-paced, enough to finish the fight.
+- **Length** up to 60 s when the Short uses MCU clips, because a claimed Short over one minute can be blocked worldwide. Fast-paced, enough to finish the fight.
 - **Picture:** official MCU movie clips blended with real comic panels (Secret Wars 1984 / 2015 and Battleworld panels for Secret Wars matchups). Every shot is **100% full-bleed 9:16, subject-centered**, with zero blurred or letterbox bars.
 - **Premise:** one evil variant or Doomsday twist faces Doctor Doom, framed as a What If. Doom stays central and gets the win or the last word.
 - **Story:** cold-open hook on the clash; stakes said aloud; the variant's strongest move; Doom's counter and the turn; the named outcome.

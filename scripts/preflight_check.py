@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -439,7 +440,7 @@ def check_closer_and_phrases(channel: dict[str, Any], manifest: dict[str, Any]) 
 
     allow_cta = channel.get("allow_cta", True)
     if allow_cta is False:
-        cta_markers = SUBSCRIBE_CTA_MARKERS + ("follow me",)
+        cta_markers = SUBSCRIBE_CTA_MARKERS + ("follow me", "follow for")
         for text in texts:
             lowered = normalize(text)
             if any(marker in lowered for marker in cta_markers):
@@ -454,7 +455,14 @@ def check_closer_and_phrases(channel: dict[str, Any], manifest: dict[str, Any]) 
     story_specific = isinstance(closer_cfg, dict) and (
         closer_cfg.get("type") == "story_specific" or closer_cfg.get("required") is True
     )
+    if story_specific and is_long_form(manifest):
+        story_specific = False
     if story_specific:
+        spoken_lines = spoken_script_lines(manifest)
+        if not spoken_lines:
+            errors.append(
+                "CLOSER CHECK FAILED: Shorts need spoken dialogue; a closer-only manifest is not enough."
+            )
         if not closer_text:
             errors.append(
                 "CLOSER CHECK FAILED: episode is missing the required story-specific closer."
@@ -466,9 +474,7 @@ def check_closer_and_phrases(channel: dict[str, Any], manifest: dict[str, Any]) 
                     f"not {closer_text!r}."
                 )
             found = False
-            for line in dialogue:
-                if line.get("scan_only"):
-                    continue
+            for line in spoken_script_lines(manifest):
                 if contains_phrase(str(line.get("text") or ""), closer_text):
                     found = True
                     break
@@ -792,17 +798,20 @@ def check_household_hook(channel: dict[str, Any], manifest: dict[str, Any]) -> l
         if str(name).strip()
     ]
     hook = manifest.get("hook") if isinstance(manifest.get("hook"), dict) else {}
-    candidates = [
-        str(hook.get("first_2_seconds") or ""),
-        str(hook.get("household_mcu_name") or ""),
-        str(manifest.get("hook_line") or ""),
-        str(manifest.get("opening_line") or ""),
-    ]
-    dialogue = [line for line in iter_dialogue(manifest) if not line.get("scan_only")]
-    if dialogue:
-        candidates.append(str(dialogue[0].get("text") or ""))
-    haystack = normalize(" ".join(candidates))
-    if any(name and name in haystack for name in names):
+    spoken = spoken_script_lines(manifest)
+    first_line = str((spoken[0].get("text") if spoken else "") or "")
+    opening = " ".join(
+        part
+        for part in (
+            str(hook.get("first_2_seconds") or ""),
+            str(manifest.get("hook_line") or ""),
+            str(manifest.get("opening_line") or ""),
+            first_line,
+        )
+        if part
+    )
+    haystack = normalize(opening)
+    if any(name and re.search(rf"(?<!\w){re.escape(name)}(?!\w)", haystack) for name in names):
         return []
     return [
         "HOOK CHECK FAILED: Multiverse What Ifs Shorts must open in the first 2 seconds "

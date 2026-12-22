@@ -365,6 +365,25 @@ class PreflightFailTests(unittest.TestCase):
             "Canon vs. Twist",
         )
 
+    def test_comics_closer_only_manifest_fails(self):
+        self.assert_fails(
+            "comic-panel-recaps",
+            "comics-closer-only.json",
+            "spoken dialogue",
+        )
+
+    def test_household_hook_field_alone_is_not_proof(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "hook-field-only.json",
+            "MCU household name",
+        )
+
+    def test_long_form_is_exempt_from_shorts_doom_last_word(self):
+        manifest_path = VALID_DIR / "multiverse-what-ifs-long-form-narrator-end.json"
+        result = run_cli("multiverse-what-ifs", manifest_path)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
     def test_forty_character_title_is_allowed(self):
         manifest_path = VALID_DIR / "multiverse-what-ifs.json"
         manifest = load_manifest(manifest_path)
