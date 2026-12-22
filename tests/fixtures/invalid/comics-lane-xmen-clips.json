@@ -1,0 +1,39 @@
+{
+  "channel_slug": "comic-panel-recaps",
+  "episode_id": "bad-xmen-clips-on-canon-lane",
+  "language": "en",
+  "format": "comic_recap",
+  "title": "Legion Quest Opens",
+  "thumbnail": {
+    "desktop_safe_center_zone": true,
+    "top_margin_pct": 18,
+    "bottom_margin_pct": 18
+  },
+  "comic_source": "https://www.marvelcomicsapp.com",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "Legion shattered the dream and Apocalypse rose."},
+    {"speaker": "Narrator", "text": "The Age of Apocalypse began because Xavier fell."}
+  ],
+  "closer": {
+    "text": "The Age of Apocalypse began because Xavier fell.",
+    "speaker": "Narrator"
+  },
+  "video": {
+    "caption_margins": {"left": 90, "right": 90},
+    "clips": [
+      {
+        "id": "xmen-01",
+        "source_aspect": "9:16",
+        "framing": "comic_panel",
+        "clip_source": "X-Men: The Animated Series",
+        "face_safe": true
+      }
+    ]
+  },
+  "audio": {
+    "qa_report": {"passed": true, "integrated_lufs": -14.0, "true_peak_dbtp": -1.2}
+  }
+}

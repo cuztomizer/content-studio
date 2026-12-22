@@ -10,10 +10,10 @@
   ],
   "dialogue": [
     {"speaker": "Narrator", "text": "¿Y si el Doctor Doom dirigiera el DMV?"},
-    {"speaker": "Doctor Doom", "text": "Suscríbete... o enfrenta mi ira."}
+    {"speaker": "Doctor Doom", "text": "Doom gana. La sala ahora le pertenece."}
   ],
   "closer": {
-    "text": "Suscríbete... o enfrenta mi ira.",
+    "text": "Doom gana. La sala ahora le pertenece.",
     "speaker": "Doctor Doom"
   },
   "video": {

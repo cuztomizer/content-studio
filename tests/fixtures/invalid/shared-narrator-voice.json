@@ -9,11 +9,15 @@
   ],
   "dialogue": [
     {"speaker": "Narrator", "text": "What if Doctor Doom ran the DMV?"},
-    {"speaker": "Doctor Doom", "text": "Subscribe... or face my displeasure."}
+    {"speaker": "Doctor Doom", "text": "Doom wins. The room belongs to him now."}
   ],
   "closer": {
-    "text": "Subscribe... or face my displeasure.",
+    "text": "Doom wins. The room belongs to him now.",
     "speaker": "Doctor Doom"
+  },
+  "hook": {
+    "first_2_seconds": "What if Doctor Doom ran the DMV?",
+    "household_mcu_name": "Doctor Doom"
   },
   "video": {
     "caption_margins": {"left": 90, "right": 90},

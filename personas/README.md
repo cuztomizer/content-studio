@@ -25,15 +25,15 @@ Each persona file starts with YAML frontmatter (`slug`, `title`, `version`, `lan
 
 | Slug | File | Bot | Lane | Version |
 |---|---|---|---|---|
-| `script-and-story` | [script-and-story.md](script-and-story.md) | Upstream Comic Lore & Story Architect | Production, Station 1 | 1.0.0 |
-| `visuals-and-animation` | [visuals-and-animation.md](visuals-and-animation.md) | Visuals & Animation | Production, Station 2 | 1.0.0 |
-| `audio-and-lipsync` | [audio-and-lipsync.md](audio-and-lipsync.md) | Audio & Voice | Production, Station 3 | 1.0.0 |
-| `assembly-and-qa` | [assembly-and-qa.md](assembly-and-qa.md) | Assembly & QA | Production, Station 4 | 1.0.0 |
-| `multiverse-what-ifs` | [multiverse-what-ifs.md](multiverse-what-ifs.md) | Multiverse What Ifs channel bot | Channel | 1.0.0 |
-| `comics-lane-truth` | [comics-lane-truth.md](comics-lane-truth.md) | Comics Lane Truth channel bot | Channel | 1.0.0 |
-| `multiverso-que-pasaria-si` | [multiverso-que-pasaria-si.md](multiverso-que-pasaria-si.md) | Multiverso ¿Qué Pasaría Si? channel bot | Channel | 1.0.0 |
-| `crossover-clash` | [crossover-clash.md](crossover-clash.md) | Crossover Clash channel bot | Channel | 1.0.0 |
-| `pr-reviewer` | [pr-reviewer.md](pr-reviewer.md) | Independent PR Reviewer | Review | 1.0.0 |
+| `script-and-story` | [script-and-story.md](script-and-story.md) | Upstream Comic Lore & Story Architect | Production, Station 1 | 1.3.0 |
+| `visuals-and-animation` | [visuals-and-animation.md](visuals-and-animation.md) | Visuals & Animation | Production, Station 2 | 1.3.0 |
+| `audio-and-lipsync` | [audio-and-lipsync.md](audio-and-lipsync.md) | Audio & Voice | Production, Station 3 | 1.3.0 |
+| `assembly-and-qa` | [assembly-and-qa.md](assembly-and-qa.md) | Assembly & QA | Production, Station 4 | 1.3.0 |
+| `multiverse-what-ifs` | [multiverse-what-ifs.md](multiverse-what-ifs.md) | Multiverse What Ifs channel bot | Channel | 1.3.0 |
+| `comics-lane-truth` | [comics-lane-truth.md](comics-lane-truth.md) | Comics Lane Truth channel bot | Channel | 1.3.0 |
+| `multiverso-que-pasaria-si` | [multiverso-que-pasaria-si.md](multiverso-que-pasaria-si.md) | Multiverso ¿Qué Pasaría Si? channel bot | Channel | 1.3.0 |
+| `crossover-clash` | [crossover-clash.md](crossover-clash.md) | Crossover Clash channel bot | Channel | 1.3.0 |
+| `pr-reviewer` | [pr-reviewer.md](pr-reviewer.md) | Independent PR Reviewer | Review | 1.3.0 |
 
 ## Lane boundaries
 
@@ -44,7 +44,7 @@ Each persona file starts with YAML frontmatter (`slug`, `title`, `version`, `lan
 | Audio & Voice | Locked TTS voices, YouTube Audio Library music, -14 LUFS mix, Doom eye-glow timing | ElevenLabs, `es-CU-ManuelNeural`, Pixabay/code scores, post-hoc lip sync |
 | Assembly & QA | 1080x1920 30 fps export, captions, preflight, audio QA, contact sheet, thumbnail check | Send a failing export for approval, auto-publish |
 | Multiverse What Ifs | Fast What-If / vs-Doom Shorts from MCU clips + comic panels | Pure-canon recap endings, Comics Lane Truth style, posting without owner approval |
-| Comics Lane Truth | Strict pure-canon comic facts and lore explainers | What-Ifs, MCU clip hybrids, Doom closer, CTA endings |
+| Comics Lane Truth | Strict pure-canon comic facts and lore explainers; upstream face-safe panel capture | What-Ifs, MCU clip hybrids, Doom closer, CTA endings |
 | Multiverso ¿Qué Pasaría Si? | Strict Spanish mirror of Multiverse What Ifs | New picture, later serial parts before Part 1, English leftover audio/captions |
 | Crossover Clash | Self-contained cross-universe battle Shorts with a spoken winner | Doom closer, Thanos-with-Stones losses, posting without owner approval |
 | PR Reviewer | Independent CI, privacy, and locked-rule review of pull requests | Authoring feature PRs, merging, reviewing its own work |
@@ -56,7 +56,7 @@ Station 1 (`script-and-story`) is the **Upstream Comic Lore & Story Architect**.
 That research then splits by channel lane:
 
 - **What-If channels** — Multiverse What Ifs and Multiverso ¿Qué Pasaría Si? take the same canon brief, then build a fast "What If [variant/twist] vs Doctor Doom" story. The architect still cites the real issues that the twist departs from, so the What-If stays grounded. Multiverso reuses the approved English picture and swaps Spanish audio and captions only.
-- **Strict-canon channel** — Comics Lane Truth takes the same architect brief and stays inside published continuity. Scripts explain what actually happened in the comics, issue by issue, with real scanned panels. No What-If framing, no Doom closer, no invented outcomes.
+- **Strict-canon channel** — Comics Lane Truth takes the same architect brief and stays inside published continuity. Scripts explain what actually happened in the comics, issue by issue, with real scanned panels from `marvelcomicsapp.com`. No What-If framing, no Doom closer, no invented outcomes. This lane builds the full-issue walkthrough first so Multiverse What Ifs can reuse the face-safe panels.
 
 Crossover Clash also starts from Station 1, but its matchups are self-contained cross-universe battles with a clear spoken winner. The architect still checks named feats against source material before the fight is locked.
 
@@ -64,4 +64,5 @@ Crossover Clash also starts from Station 1, but its matchups are self-contained 
 
 - Top-level production line: [README.md](../README.md)
 - Channel index: [channels/README.md](../channels/README.md)
+- Studio strategy lock: [docs/STUDIO_STRATEGY.md](../docs/STUDIO_STRATEGY.md)
 - Loader: [`scripts/load_persona.py`](../scripts/load_persona.py)

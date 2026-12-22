@@ -13,7 +13,7 @@ Last updated: Dec 19, 2026.
 | [Crossover Clash](../channels/crossover-clash/README.md) | @CrossoverClashes | Active | Crossover battles; posts need Gabriel's OK |
 | [Nuvo Cuts](../channels/nuvo-cuts/README.md) | @Nuvocuts | On hold | Clips and original story series |
 | [Untold Files](../channels/untold-files/README.md) | @getuntoldfiles (Instagram & X) | Active brand | Hollywood Studio; shares this account by choice; no YouTube channel yet |
-| [Comics Lane Truth](../channels/comic-panel-recaps/README.md) | [@comicslanetruth](https://www.youtube.com/@comicslanetruth) | Live | Real-comic-panel Shorts. Channel ID `UC0sx8Nhw-RDfvFj2TK7yDmg`. Format rules follow the INFINITE VERSUS SHOWDOWN benchmark style in [the benchmark study](../handoffs/to-arbiter/2026-12-19-comic-shorts-benchmark-infinite-versus.md). Shorts end on the final story beat or twist with no CTA and no Doom closer |
+| [Comics Lane Truth](../channels/comic-panel-recaps/README.md) | [@comicslanetruth](https://www.youtube.com/@comicslanetruth) | Live | Real-comic-panel Shorts and daily long-form. Channel ID `UC0sx8Nhw-RDfvFj2TK7yDmg`. Upstream source of the comic-panel reuse flywheel. Shorts end with a story-specific closer, no Subscribe CTA, and no Doom closer |
 
 **Inactive / non-YouTube social accounts tied to Nuvo Cuts (Studio Account A):**
 

@@ -3,16 +3,20 @@
   "episode_id": "bad-closer-speaker",
   "language": "en",
   "format": "story",
+  "hook": {
+    "first_2_seconds": "What if Doctor Doom ran the DMV?",
+    "household_mcu_name": "Doctor Doom"
+  },
   "speakers": [
     {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"},
     {"speaker": "Doctor Doom", "role": "character", "voice_id": "en-US-ChristopherNeural"}
   ],
   "dialogue": [
     {"speaker": "Narrator", "text": "What if Doctor Doom ran the DMV?"},
-    {"speaker": "Narrator", "text": "Subscribe... or face my displeasure."}
+    {"speaker": "Narrator", "text": "Doom wins. The room belongs to him now."}
   ],
   "closer": {
-    "text": "Subscribe... or face my displeasure.",
+    "text": "Doom wins. The room belongs to him now.",
     "speaker": "Narrator"
   },
   "video": {

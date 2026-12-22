@@ -22,7 +22,7 @@ Runs through the 4-station production line, adapted for History After Dark. A fu
 - **Animate Scarlett's mouth natively while generating each speaking shot**, with her saying the exact line. **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 - Make up to 3 takes per host shot and keep the best: says the line exactly, mouth in sync, on-model face and outfit.
 - Check look rules: no walking, no blazer, at most one or two leans, side/3/4 framing, nothing explicit, no real-person likeness, no burned-in AI text.
-- Make the custom vertical thumbnail inside the centre 1080x1350 safe zone.
+- Make the custom vertical thumbnail with every title word, badge, key number, and Scarlett's face inside the desktop-safe center vertical zone, at least **18%** margin from the top and bottom of the 9:16 frame.
 
 ## 5. Audio & lip-sync (Station 3)
 - Voice: Scarlett's voice timbre for on-camera lines and narration. Voice matching is audio-only and leaves the picture untouched.

@@ -1,0 +1,37 @@
+{
+  "channel_slug": "multiverse-what-ifs",
+  "episode_id": "bad-hook-field-only",
+  "language": "en",
+  "format": "story",
+  "title": "A Quiet Hallway",
+  "thumbnail": {
+    "desktop_safe_center_zone": true,
+    "top_margin_pct": 18,
+    "bottom_margin_pct": 18
+  },
+  "hook": {
+    "first_2_seconds": "A quiet hallway waits.",
+    "household_mcu_name": "Doctor Doom"
+  },
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"},
+    {"speaker": "Doctor Doom", "role": "character", "voice_id": "en-US-ChristopherNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "A quiet hallway waits."},
+    {"speaker": "Doctor Doom", "text": "Doom wins. The room belongs to him now."}
+  ],
+  "closer": {
+    "text": "Doom wins. The room belongs to him now.",
+    "speaker": "Doctor Doom"
+  },
+  "video": {
+    "caption_margins": {"left": 90, "right": 90},
+    "clips": [
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_bleed_9x16_subject_centered"}
+    ]
+  },
+  "audio": {
+    "qa_report": {"passed": true, "integrated_lufs": -14.0, "true_peak_dbtp": -1.2}
+  }
+}

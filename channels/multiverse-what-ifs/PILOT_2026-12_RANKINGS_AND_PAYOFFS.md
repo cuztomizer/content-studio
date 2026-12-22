@@ -39,7 +39,7 @@ Plots are studied and locked with Gabriel **before** production starts: the upst
 ## Rules for What-If vs Doctor Doom Shorts
 
 1. **Hook by 2 s, first word by 0.3 s:** open on the strangest moment of the matchup, naming the variant and Doctor Doom.
-2. **Name the film within 5 s.** Titles under 40 characters, never giving away No. 1, the answer or the ending; if "Doomsday" won't fit, put #AvengersDoomsday in the description.
+2. **Name the film within 5 s.** Titles <= 40 characters, never giving away No. 1, the answer or the ending; if "Doomsday" won't fit, put #AvengersDoomsday in the description.
 3. **Named verdict last,** then Doom's closer, said by Doom, never the narrator; stop within 1 s.
 
 Why 1-3: Super Geek Verso's 150,406-view Short said its first word at 0.28 s, tied it to "the new Avengers film" at 4.2 s without naming it (a same-day sibling named it at 3.6 s), and named its winner at 60% and last ([PR #6](https://github.com/cuztomizer/content-studio/pull/6)); a comic hit opened on its result ([comic answer](../../handoffs/from-arbiter/2026-12-19-infinite-versus-study.md)).
@@ -50,11 +50,11 @@ Why 1-3: Super Geek Verso's 150,406-view Short said its first word at 0.28 s, ti
 
 ## What-If vs Doctor Doom (hybrid format)
 
-- **Length** 45-90 s, fast-paced, enough to finish the fight.
+- **Length** up to 60 s when the Short uses MCU clips, because a claimed Short over one minute can be blocked worldwide. Fast-paced, enough to finish the fight.
 - **Picture:** official MCU movie clips blended with real comic panels (Secret Wars 1984 / 2015 and Battleworld panels for Secret Wars matchups). Every shot is **100% full-bleed 9:16, subject-centered**, with zero blurred or letterbox bars.
 - **Premise:** one evil variant or Doomsday twist faces Doctor Doom, framed as a What If. Doom stays central and gets the win or the last word.
 - **Story:** cold-open hook on the clash; stakes said aloud; the variant's strongest move; Doom's counter and the turn; the named outcome.
-- **Titles:** "What If [Evil Variant / Doomsday Twist] vs Doctor Doom?" or "[Variant] vs Doom on Battleworld?!", under 40 characters, spoiler-free.
+- **Titles:** "What If [Evil Variant / Doomsday Twist] vs Doctor Doom?" or "[Variant] vs Doom on Battleworld?!", <= 40 characters, spoiler-free.
 
 **Proven examples:** "Red Hulk vs Doom on Battleworld" (18.5K views) and "Superior Iron Man vs Doom" (8.8K views).
 
@@ -65,7 +65,7 @@ Why 1-3: Super Geek Verso's 150,406-view Short said its first word at 0.28 s, ti
 | 15-40 s | The variant's strongest move | "His armor rewrites everything it touches." |
 | 40-60 s | Doom's counter and the turn | "Doom was waiting for exactly that." |
 | 60-66 s | Named outcome | "Doom wins. Battleworld keeps its god." |
-| 66-70 s | Doom's closer, spoken by Doom | "Subscribe... or face my displeasure." |
+| 66-70 s | Doom's story-specific closer, spoken by Doom | "Doom wins. Battleworld keeps its god." |
 
 ## Doomsday spoiler thumbnails
 
@@ -115,13 +115,13 @@ Why: the comic hits changed panel every 2.1-2.8 s, always moving, and pace and p
 
 ## Doom and the last word
 
-The Style Guide and the [channel persona](../../personas/multiverse-what-ifs.md) hold: **Doctor Doom is the central character and comes out on top or gets the last word.** Every Short ends with **Doctor Doom himself** saying `"Subscribe... or face my displeasure."`, never the narrator.
+The Style Guide and the [channel persona](../../personas/multiverse-what-ifs.md) hold: **Doctor Doom is the central character and comes out on top or gets the last word.** Every Short ends with a story-specific closer spoken by **Doctor Doom himself**, never the narrator, and never a Subscribe CTA.
 
 [PR #4](https://github.com/cuztomizer/content-studio/pull/4) (merged) makes the closer Doom's alone, on this channel alone.
 
 ## Multiverso dubs
 
-Dub only flagship Shorts whose 48-hour views beat the latest flagship median (917 on December 19). Why: Multiverso's dubs beat their originals in both pairs (1,262 against 1,020; 185 against 37), but two pairs prove little. Narrator-only shots dub without regenerating. Regenerate every shot where an unmasked character speaks, time Doom's eye glow to his Spanish closer, and replace on-screen English text ([Multiverso Runbook](../multiverso-que-pasaria-si/RUNBOOK.md)).
+Dub only flagship Shorts whose 48-hour views beat the latest flagship median (917 on December 19). Why: Multiverso's dubs beat their originals in both pairs (1,262 against 1,020; 185 against 37), but two pairs prove little. Multiverso strictly mirrors the finished English video: swap Spanish VO, captions, and thumbnail only. Zero duplicate video generation ([Multiverso Runbook](../multiverso-que-pasaria-si/RUNBOOK.md)).
 
 ## TikTok
 

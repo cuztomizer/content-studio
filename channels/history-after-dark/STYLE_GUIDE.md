@@ -47,7 +47,7 @@ Hooks: myth-bust or news hooks. Avoid question hooks (a question-hook test lost 
 
 ## Visual standards
 - **1080x1920 vertical.**
-- **Strong custom vertical thumbnail** for every Short. Thumbnail safe zone: desktop Shorts thumbnails crop to about the centre 2:3, so all text, the key number and Scarlett's face sit inside the centre 1080x1350 (y = 285 to 1635). Keep crop checks for the 2:3 and 4:5 crops. A hybrid poster (host + text) is the default; keep a text-only alternate.
+- **Strong custom vertical thumbnail** for every Short. Keep every title word, badge, key number, and Scarlett's face inside the desktop-safe center vertical zone, with at least **18%** margin from both the top and bottom edges of the 9:16 frame, so desktop YouTube's Shorts shelf crop never slices off thumbnail text. Keep crop checks for the 2:3 and 4:5 crops. A hybrid poster (host + text) is the default; keep a text-only alternate.
 - **Bold word-synced captions**: Poppins ExtraBold, white, with gold keywords (the myth word, numbers, place names, "NOT"), short chunks of up to 3 words, in the mobile-safe zone. Small place tags at the top.
 
 ## Audio standards

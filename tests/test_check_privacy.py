@@ -1,3 +1,4 @@
+import json
 import subprocess
 import sys
 import tempfile
@@ -233,6 +234,61 @@ class CheckPrivacyTests(unittest.TestCase):
             self.assertTrue(findings, token)
             self.assertEqual(findings[0].kind, "api_key_or_token")
             self.assertNotIn(token, findings[0].render())
+
+    def test_channel_level_watch_hours_in_data_json_are_allowed(self):
+        payload = {
+            "videos": [{"id": "vid1", "views": 80}],
+            "monetization": {
+                "channels": [
+                    {
+                        "slug": "multiverse-what-ifs",
+                        "watch_hours": {
+                            "hours": 14.2,
+                            "display": "14.2h",
+                            "basis": "youtube_analytics_365d_long_form",
+                            "source": "YouTube Analytics API",
+                        },
+                    }
+                ]
+            },
+            "revenue": {
+                "channels": [
+                    {
+                        "slug": "multiverse-what-ifs",
+                        "actual_youtube_studio": {"revenue_usd": None, "shorts_rpm_usd": None},
+                    }
+                ]
+            },
+        }
+        findings = check_privacy.scan_text("docs/data.json", json.dumps(payload))
+        self.assertEqual(findings, [])
+
+    def test_per_video_watch_time_in_data_json_is_rejected(self):
+        payload = {
+            "videos": [{"id": "vid1", "estimatedMinutesWatched": 852}],
+            "monetization": {"channels": []},
+            "revenue": {"channels": []},
+        }
+        findings = check_privacy.scan_text("docs/data.json", json.dumps(payload))
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].kind, "studio_metric")
+
+    def test_actual_studio_revenue_in_data_json_is_rejected(self):
+        payload = {
+            "videos": [],
+            "monetization": {"channels": []},
+            "revenue": {
+                "channels": [
+                    {
+                        "slug": "multiverse-what-ifs",
+                        "actual_youtube_studio": {"revenue_usd": float("12" + ".34")},
+                    }
+                ]
+            },
+        }
+        findings = check_privacy.scan_text("docs/data.json", json.dumps(payload))
+        kinds = {finding.kind for finding in findings}
+        self.assertIn("revenue_or_earnings", kinds)
 
     def test_diff_scan_catches_leak_and_rejects_invalid_base(self):
         with tempfile.TemporaryDirectory() as tmp:

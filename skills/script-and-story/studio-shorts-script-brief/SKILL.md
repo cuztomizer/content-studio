@@ -25,17 +25,20 @@ Deliver `script.md` with:
 - **Escalation and turn:** the story changes direction at least once.
 - **Payoff / last word:** follow the channel's rule for who wins or gets the last word.
 - **Closer:** follow the channel closer table in `channels/README.md`.
-  - If the channel has a subscribe line, use that channel's exact line, word for word.
-  - **`"Subscribe... or face my displeasure."` is exclusively Doctor Doom's signature line.** Only our Doctor Doom character may speak it, and only on Multiverse What Ifs. Never assign it to a narrator or another character.
-  - Spanish dubs on `@MultiversoQuePasariaSi` use `"Suscríbete... o enfrenta mi ira."` only when Doom himself delivers it.
-  - Never copy Doom's closer onto Comics Lane Truth (`@comicslanetruth`), Crossover Clash, or any other channel.
-  - Comics Lane Truth Shorts end on the final story beat or twist with **no CTA and no Doom closer**, so the Short loops naturally.
+  - Spoken Subscribe CTAs are dropped on Multiverse What Ifs, Multiverso, Comics Lane Truth, and Crossover Clash.
+  - Every Short ends with a tight, story-specific closer that explains the stakes and either lands the mic-drop or pumps the exact next part.
+  - Multiverse What Ifs / Multiverso: Doctor Doom gets the win or the final cold word. Never `"Subscribe... or face my displeasure."` or `"Suscríbete... o enfrenta mi ira."`
+  - Comics Lane Truth: story-specific closer, no Subscribe CTA, no Doom closer.
+  - Crossover Clash: story-specific closer that names the winner. Never `"Subscribe to Crossover Clash... for the next clash."`
+  - Multiverse What Ifs Shorts open with an MCU household name in the first 2 seconds.
+  - Long-form scripts map every chapter: land the beat, explain why it matters, pump curiosity into the next chapter.
+  - If the Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
 - Mark every speaking character as **masked** or **unmasked** so Station 3 knows whether to use lip-sync or the masked-character treatment.
 
 Checks: no swearing where the channel forbids it; titles, description and comment tease the story and never reveal the twist or ending.
 
 ## 4. Package
-- **Titles:** 3 options, short, enticing, thrilling; follow the channel's length limit.
+- **Titles:** 3 options, short, punchy, thrilling, **<= 40 characters**, fully readable without truncating.
 - **Thumbnail concept:** main character(s), expression, 2-4 words of text, composition.
 - **Description:** 1-2 sentences plus hashtags.
 - **Comment draft:** spoiler-free question to viewers; say whether it is pinned or unpinned per channel.

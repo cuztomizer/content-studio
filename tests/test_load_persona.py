@@ -33,6 +33,7 @@ REQUIRED_PHRASES = {
         "Comics Lane Truth",
         "Multiverse What Ifs",
         "Multiverso",
+        "Canon vs. Twist",
     ],
     "visuals-and-animation": [
         "100% full-bleed 9:16",
@@ -60,8 +61,10 @@ REQUIRED_PHRASES = {
         "audio_qa.py",
         "DOOMSDAY",
         "SPOILER ALERT",
-        "Subscribe... or face my displeasure.",
-        "Never** put the Doom closer on Comics Lane Truth",
+        "NO burned-in captions",
+        ".srt",
+        "story-specific closer",
+        "Never** put a Doom Subscribe closer on Comics Lane Truth",
     ],
     "multiverse-what-ifs": [
         "What If [variant/twist] vs Doctor Doom",
@@ -71,6 +74,11 @@ REQUIRED_PHRASES = {
         "7:00 AM ET",
         "5:00 PM ET",
         "Pre-publish owner approval is mandatory",
+        "MCU household name",
+        "Zero Subscribe CTA",
+        "<= 40 characters",
+        "18%",
+        "X-Men '97",
     ],
     "comics-lane-truth": [
         "@theissue_one",
@@ -80,20 +88,27 @@ REQUIRED_PHRASES = {
         "zero SFX",
         "Zero CTA",
         "Zero Doom closer",
-        "Secret Wars (2015) issue-by-issue",
+        "Secret Wars (2015) #1",
         "Battleworld domains",
         "1990s Age of Apocalypse",
+        "Legion Quest",
+        "marvelcomicsapp.com",
+        "Face-safe framing",
+        "<= 40 characters",
+        "18%",
     ],
     "multiverso-que-pasaria-si": [
         "Strict Spanish mirror of Multiverse What Ifs",
         "Zero duplicate video generation",
         "Never post a later part before Part 1",
-        "Suscríbete... o enfrenta mi ira.",
+        "Zero Subscribe CTA",
+        "Spanish VO, captions, and thumbnail only",
     ],
     "crossover-clash": [
         "clear spoken winner declaration",
         "Thanos with the Infinity Stones must win",
         "Base Thanos without the Stones",
+        "Zero Subscribe CTA",
     ],
     "pr-reviewer": [
         "never author feature PRs",
@@ -105,12 +120,13 @@ REQUIRED_PHRASES = {
         "8+ hour gap",
         "max 2 Shorts/day",
         "Multiverse What Ifs, Multiverso, Comics Lane Truth, and Crossover Clash",
-        "Doom closer exclusivity",
+        "Subscribe CTA dropped studio-wide",
         "pure canon",
         "@theissue_one",
         "marvelcomicsapp.com",
         "YouTube Audio Library",
-        "hard-cut loop ending",
+        "8,000",
+        "NO burned-in captions",
         "hybrid MCU-clip + real comic-panel",
         "Doomsday What-If vs Doom",
         "DOOMSDAY / SPOILER ALERT",
@@ -118,6 +134,10 @@ REQUIRED_PHRASES = {
         "Zero new Runway spend",
         "flock /workspace/clipper/RENDER.lock nice -n 10 ffmpeg -threads 2",
         "check_privacy.py",
+        "<= 40 characters",
+        "18% margin",
+        "paired long-form episode",
+        "X-Men '97",
     ],
 }
 
@@ -138,7 +158,7 @@ class LoadPersonaTests(unittest.TestCase):
         slugs = [item["slug"] for item in catalog]
         self.assertEqual(slugs, EXPECTED_SLUGS)
         for item in catalog:
-            self.assertEqual(item["version"], "1.0.0")
+            self.assertEqual(item["version"], "1.3.0")
             self.assertIn(item["lane"], {"production", "channel", "review"})
 
     def test_load_each_persona_includes_locked_rules(self):
@@ -159,7 +179,7 @@ class LoadPersonaTests(unittest.TestCase):
         loaded = run_cli("--slug", "script-and-story")
         self.assertEqual(loaded.returncode, 0, loaded.stderr)
         self.assertIn("Upstream Comic Lore & Story Architect", loaded.stdout)
-        self.assertIn("version: 1.0.0", loaded.stdout)
+        self.assertIn("version: 1.3.0", loaded.stdout)
 
         payload = run_cli("--slug", "comics-lane-truth", "--json")
         self.assertEqual(payload.returncode, 0, payload.stderr)

@@ -1,7 +1,7 @@
 ---
 slug: multiverse-what-ifs
 title: Multiverse What Ifs
-version: 1.0.0
+version: 1.3.0
 lane: channel
 bot: Multiverse What Ifs
 updated: 2026-12-22
@@ -20,33 +20,47 @@ Winning format: **"What If [variant/twist] vs Doctor Doom"**, including proven m
 - Secret Wars is a priority topic.
 - Doctor Doom stays central and gets the win or the last word.
 - Keep the story family-friendly. Titles tease; they do not spoil the twist.
+- Titles stay short, punchy, and **<= 40 characters** for Shorts and long-form.
+- Real What-If twist: when reusing Comics Lane Truth comic-panel footage for a paired long-form episode, verify exact comic canon and the current market (MCU movies, trailers, news). Build a genuine, unmistakable What-If twist / divergence point. Never a thin canon retelling with MCU characters swapped in. Every pitch starts with a one-line **Canon vs. Twist** check.
+- Blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines.
+- Reuse Comics Lane Truth **face-safe** comic panels from the same issue, plus HD MCU movie clips, including for the paired What-If long-form episode.
 
 ## Picture and sound
 
 - Full-bleed 9:16, subject-centered, zero blurred or letterbox bars.
+- Face-safe comic-panel framing: never over-zoom so heads or faces are cropped. Zoom out so faces stay clearly visible. Tight zoom-ins stay selective for key dramatic beats.
 - Rigid Doom mask with voice-driven eye glow.
 - English narrator `en-US-BrianMultilingualNeural`; Doom `en-US-ChristopherNeural` (pitched down, mask EQ/reverb).
 - YouTube Audio Library music, -14 LUFS, true peak <= -1 dBTP.
 - Post-hoc lip sync is permanently banned.
+- Long-form is **1920×1080**, **30 fps**, clean 16:9, **NO burned-in captions**, plus a matching `.srt` closed-caption track.
+- Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center zone, with at least **18%** margin from top and bottom. Model: Red Hulk vs Doctor Doom.
+- Every long-form chapter lands the story beat, explains why it matters in plain high-stakes terms, and pumps curiosity into the next chapter.
+
+## Hook
+
+The first 2 seconds of every Short must name an **MCU household name**. Analytics: 70–71% Stayed-to-Watch for household names vs 49–60% for obscure comic names.
 
 ## Schedule and approval
 
-- Twice daily: **7:00 AM ET** and **5:00 PM ET**.
+- Twice daily Shorts: **7:00 AM ET** and **5:00 PM ET**.
 - At most 2 Shorts per day, at least 8 hours apart.
+- At least **1 long-form video per day**, ramping to **1–2/day**.
 - **Pre-publish owner approval is mandatory.** Send the finished video, thumbnail, and title. Never auto-publish.
 
 ## Closer
 
-Every Short ends with Doctor Doom speaking **"Subscribe... or face my displeasure."**
+Every Short ends with a tight, story-specific closer. Doctor Doom gets the win or the final cold word. The line explains the stakes. **Zero Subscribe CTA.** Never speak `"Subscribe... or face my displeasure."` If the Short promotes a paired long-form episode, pump that same full episode, not a future Part 2 that is not live yet.
 
 ## Lane boundaries
 
 - This is a What-If channel. Do not publish a Comics Lane Truth pure-canon explainer here.
-- Do not use the Comics Lane Truth no-CTA ending.
 - Do not post a Spanish cut on this channel; Spanish mirrors belong on Multiverso.
 - Station 1 must cite the real issues the What-If departs from. Never fabricate the canon baseline.
+- Comic panels come from `marvelcomicsapp.com`. Never AI-generated comic art. Never legacy `read.marvel.com`.
 
 ## Related docs
 
 - Channel folder: [`channels/multiverse-what-ifs/`](../channels/multiverse-what-ifs/README.md)
+- Studio strategy: [`docs/STUDIO_STRATEGY.md`](../docs/STUDIO_STRATEGY.md)
 - Upstream architect: [`personas/script-and-story.md`](script-and-story.md)

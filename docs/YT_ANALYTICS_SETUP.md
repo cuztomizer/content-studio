@@ -2,6 +2,8 @@
 
 The observability refresh can fill rolling 365-day **long-form** watch hours from the YouTube Analytics API. The GitHub Actions job does this with no daily AI token cost. Public scrapes still run when Analytics secrets are missing.
 
+Gabriel approved publishing those **channel-level** watch-hour totals in public `docs/data.json` and on the observability dashboard. Per-video watch time, revenue, and earnings stay out of this repo.
+
 Shorts never count. The refresh queries `estimatedMinutesWatched` with a long-form content-type filter and converts minutes to hours.
 
 ## One-time Google Cloud setup

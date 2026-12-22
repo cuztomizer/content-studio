@@ -3,7 +3,7 @@
 **Status: channel live** at [@comicslanetruth](https://www.youtube.com/@comicslanetruth) (`UC0sx8Nhw-RDfvFj2TK7yDmg`). The first Shorts are a pilot, made by hand with the skills the studio already has. Profile refresh follows the [Channel & Profile Setup Pipeline](../../pipelines/channel-setup-pipeline.md).
 
 ## 0. Before the first upload
-- **Page source (owner).** Confirm where page images come from and that a cropped panel is still sharp at 1080 px wide. Marvel Unlimited's library import closes on 2026-12-21. Its successor app (run by WEBTOON) blocked screenshots at launch; one report (Comics Beat, 2026-11-20) says an update two days later restored screenshots and screen recording. Nobody has re-tested today's app. No page image goes in this repo.
+- **Page source (locked Dec 22, 2026).** Capture untouched real comic panels from Marvel Comics powered by WEBTOON at `https://www.marvelcomicsapp.com`. Never AI-generated comic art. Never legacy `read.marvel.com`. No page image goes in this repo. Face-safe crops only: never crop heads or faces.
 - **Channel.** Comics Lane Truth is live at `@comicslanetruth`. Account placement: [Channel & Account Groupings](../../docs/ACCOUNT_GROUPINGS.md).
 - **Channel profile.** Banner, avatar, bio and display-name changes go through the Channel & Profile Setup bot: owner review in chat, then YouTube Studio, then a live check of `youtube.com/@comicslanetruth`.
 - **Pass line, written before upload 1.** Suggested: after 14 Shorts, **go** if median day-7 views reach 3x the flagship's at the same age. **Stop** if they are below the flagship's, at any copyright strike, or at two blocked uploads. Otherwise make 10 more and read it again. The owner sets the final numbers.
@@ -18,6 +18,7 @@
 
 ## 1. Pick and score the story (Station 1: Script & Story)
 - One complete, self-contained story, usually one issue. Log series and issue.
+- Slate: start with *Secret Wars (2015) #1*, then the rest of *Secret Wars (2015)*, Battleworld domains, then 1990s *Age of Apocalypse* starting with *Legion Quest* and Professor X. This channel builds the walkthrough first so Multiverse What Ifs can reuse the face-safe panels.
 - Score it on the six-point checklist in the [Style Guide](STYLE_GUIDE.md). Points 1 and 2 are required. Log the full score and one line of proof per point.
 - During the summary pilot, a full story's title character appears in Avengers: Doomsday (step 0), confirmed from a published plot summary or review (log the link).
 - **Summary Short:** pick X from what Avengers: Doomsday has just shown or named, confirmed from a published plot summary or review (log the link). First open YouTube's Shorts search for "what is X" (or "who is X" for a person), signed out, look at the first 20 Shorts, and keep those whose titles ask about X. Open each one from a channel under 10K subscribers that was uploaded in the last 7 days (any age within that) and note its views. If there are at least 4 such Shorts and half or more sit under 1,000 views, pick another X; with fewer than 4, keep X. Why: in December, small channels' incursion Shorts had a median of 750 views (10 Shorts, 5 under 1,000, none at 10K), against 3.6K for their Battleworld Shorts (16, 4 under 1,000). Then log X, the film tie and the story inside X (series, issue), and score the checklist on that story before scripting (Style Guide, Summary variant); check point 1 again on the finished script in step 2.
@@ -25,9 +26,10 @@
 ## 2. Script (Station 1)
 - About **375-600 words** for 100-160 s. One narrator, third person, past tense. No "you", no questions to the viewer, no quoted dialogue.
 - Default outline (a starting point, not a gate): the story's strangest fact first, with the character's name; rewind on "because"; the threat; the rule; the stakes said aloud; two or three try-and-fail steps; the big move; a twist or bigger threat in the last 15-25 s; stop.
-- Checked: the main answer comes after **70%** of the runtime; the Short ends on the final story beat or twist; **no call to action and no Doom closer**.
+- Checked: the main answer comes after **70%** of the runtime; the Short ends on a story-specific closer that explains the stakes or pumps the next part; **no Subscribe CTA and no Doom closer**.
+- Long-form scripts map every chapter: land the canon beat, explain why it matters in plain high-stakes terms, pump curiosity into the next chapter.
 - Write one line per panel: about 8 words, with the page and panel it sits on.
-- Draft 3 titles (one named character, present-tense verb, the event; under 40 characters), a thumbnail concept and a description.
+- Draft 3 titles (one named character, present-tense verb, the event; <= 40 characters), a thumbnail concept and a description.
 - **Summary Short:** about **200-270 words** for 60-80 s; if the two disagree, the time wins. Default outline (a starting point, not a gate): the title question and a one-line "In the comics," answer with the strangest fact; how X came to be, naming the one character; up to three concrete examples, one line and one panel each; what the character wants; the turn after 70% of the runtime; one line that says what X really was; stop. Present tense is allowed for what X is. Titles: "What is X?" (Style Guide, Summary variant).
 
 ## 3. Narration (Station 3: Audio), before the panels are timed
@@ -43,9 +45,10 @@
 - **Summary Short:** frame 1 and the panel under the last line are the same panel: the comic's clearest image of X, cropped to 9:16.
 
 ## 5. Assembly & QA (Station 4)
-- Final 1080x1920, 30 fps. Captions from the word timings.
-- QA against the Style Guide: 0 bars, 0 blurred borders, 0 full pages, 0 static panels; no caption gap over 0.5 s; first word within 0.1 s; ends within 0.5 s of the last story word; **no CTA and no Doom closer**.
-- `studio-final-assembly-qa`: confirm the Short ends on the final story beat or twist with no CTA. Skip lip-sync checks. Re-run audible-audio QA on the final file.
+- Shorts: final 1080x1920, 30 fps. Captions from the word timings.
+- Long-form: final 1920×1080, 30 fps, clean 16:9, **NO burned-in captions**, matching `.srt` upload.
+- QA against the Style Guide: 0 bars, 0 blurred borders, 0 full pages, 0 static panels; face-safe crops; no caption gap over 0.5 s; first word within 0.1 s; ends within 0.5 s of the last story word; **no Subscribe CTA and no Doom closer**.
+- `studio-final-assembly-qa`: confirm the Short ends on the story-specific closer with no Subscribe CTA. Skip lip-sync checks. Re-run audible-audio QA on the final file.
 - Run `python3 scripts/preflight_check.py --channel comic-panel-recaps --manifest <episode_manifest.json>` against [channel.json](channel.json).
 
 ## 6. Pre-publish approval (mandatory)
@@ -53,13 +56,14 @@
 - Wait for an explicit OK. Never auto-publish.
 
 ## 7. Publish & spacing
-- Twice daily: **7:00 AM ET** and **5:00 PM ET**; at most **2 Shorts a day**; at least **8 hours** since the last Short on the channel.
+- Shorts twice daily: **7:00 AM ET** and **5:00 PM ET**; at most **2 Shorts a day**; at least **8 hours** since the last Short on the channel.
+- Long-form: at least **1 per day**, ramping to **1–2/day**.
 - Check on the first upload whether YouTube added dubbed audio tracks. YouTube can refuse to dub speech that is too fast.
 
 ## 8. After publishing: log every Short
 - Before upload: story source (series, issue), subject, checklist score with proof, opening type (strangest panel first, or story order), test arm (summary or full story) and, for both kinds, the film tie (with its link); for a summary, X; length, words per minute.
 - After: views at day 1, 7 and 28; any claim, block or strike.
-- Studio-only numbers ("viewed vs swiped away", average percentage viewed, subscribers gained, views by audio language) go in the private store, never in this repo.
+- Studio-only numbers ("viewed vs swiped away", average percentage viewed, subscribers gained, views by audio language) go in the private store, never in this repo. Channel-level watch-hour totals may be published on the observability dashboard.
 - **Any copyright strike: stop and tell the owner. Any blocked upload: log it; no re-upload.**
 - Never delete a live video or comment unless the owner clearly says to.
 

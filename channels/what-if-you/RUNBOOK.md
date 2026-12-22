@@ -139,6 +139,6 @@ Gabriel approves every video and teaser; never auto-publish. Two days before the
 ## 11. Log and report
 - Public views, likes and comments at 48 hours, 7 days and 30 days, in a log table in the README (one row per video, from the daily pull); subscribers weekly. `docs/data.json` lists the channel like the others.
 - `work/`: family, length, words, pace, pictures, motion seconds, tries, voice minutes, minutes per step, ending, winning pair.
-- Studio-only numbers (watch hours, retention, click-through, countries, revenue) go to Gabriel in chat and the private store; here, only "400-hour line: met" or "not met".
+- Channel-level watch-hour totals may appear on the observability dashboard via `docs/data.json`. Retention, click-through, countries, revenue, and per-video watch time stay with Gabriel in chat and the private store.
 - Days 14 and 30, counted from the first upload (day 0): report in `handoffs/to-arbiter/` per the [handoff](../../handoffs/from-arbiter/2026-12-20-youtube-views-income-research.md); day 30: judge the README's lines; day 44: confirm any stop.
 - Never delete a live video (studio rule).

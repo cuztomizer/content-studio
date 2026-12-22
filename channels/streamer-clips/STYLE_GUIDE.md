@@ -29,7 +29,7 @@ One clip is the single strongest moment from one stream or new video of a stream
 **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.** Nothing is generated in this lane.
 
 ## Title and description
-- Title: the streamer's name, then what happens; sentence case, under 50 characters, at most one emoji, at the end, e.g. Kai Cenat gets GTA 6 early 😭 (format example only, as above). Why: all 20 "kai cenat" Shorts results were under 35 days old, median 576,000 views (Arbiter research 2026-12-20). Title evidence is thin.
+- Title: the streamer's name, then what happens; sentence case, **<= 40 characters** (40 chars max), at most one emoji, at the end, e.g. Kai Cenat gets GTA 6 early 😭 (format example only, as above). Studio-wide lock: short, punchy titles that stay fully readable without truncating.
 - Description: "From <Streamer>'s <platform> stream, <Mon D, YYYY>."; the brief's link or handle; 3-5 hashtags (streamer, game or event, the brief's). YouTube ignores all hashtags on a video with more than 60 ([YouTube Help](https://support.google.com/youtube/answer/6390658)). Same text on all three apps.
 
 ## Campaign briefs
