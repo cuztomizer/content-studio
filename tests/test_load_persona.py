@@ -1,0 +1,185 @@
+import json
+import re
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+SCRIPT = REPO_ROOT / "scripts" / "load_persona.py"
+sys.path.insert(0, str(REPO_ROOT / "scripts"))
+
+import load_persona
+
+
+EXPECTED_SLUGS = [
+    "assembly-and-qa",
+    "audio-and-lipsync",
+    "comics-lane-truth",
+    "crossover-clash",
+    "multiverse-what-ifs",
+    "multiverso-que-pasaria-si",
+    "script-and-story",
+    "visuals-and-animation",
+]
+
+REQUIRED_PHRASES = {
+    "script-and-story": [
+        "Upstream Comic Lore & Story Architect",
+        "Never fabricate comic facts",
+        "Comics Lane Truth",
+        "Multiverse What Ifs",
+        "Multiverso",
+    ],
+    "visuals-and-animation": [
+        "100% full-bleed 9:16",
+        "Zero blurred bars",
+        "official 1080p HD MCU clips",
+        "real scanned Marvel comic panels",
+        "voice-driven eye glow",
+        "Post-hoc lip sync is permanently banned",
+        "Zero new paid Runway spend",
+    ],
+    "audio-and-lipsync": [
+        "en-US-BrianMultilingualNeural",
+        "en-US-ChristopherNeural",
+        "es-US-AlonsoNeural",
+        "Never use ElevenLabs",
+        "es-CU-ManuelNeural",
+        "YouTube Audio Library",
+        "-14 LUFS",
+        "Zero SFX clutter",
+    ],
+    "assembly-and-qa": [
+        "1080x1920, 30 fps",
+        "MarginL=90",
+        "MarginR=90",
+        "audio_qa.py",
+        "DOOMSDAY",
+        "SPOILER ALERT",
+        "Subscribe... or face my displeasure.",
+        "Never** put the Doom closer on Comics Lane Truth",
+    ],
+    "multiverse-what-ifs": [
+        "What If [variant/twist] vs Doctor Doom",
+        "Red Hulk",
+        "Superior Iron Man",
+        "Secret Wars",
+        "7:00 AM ET",
+        "5:00 PM ET",
+        "Pre-publish owner approval is mandatory",
+    ],
+    "comics-lane-truth": [
+        "@theissue_one",
+        "Cold-open climax hook",
+        "2.5D parallax",
+        "Single-word pop captions",
+        "zero SFX",
+        "Zero CTA",
+        "Zero Doom closer",
+        "Secret Wars (2015) issue-by-issue",
+        "Battleworld domains",
+        "1990s Age of Apocalypse",
+    ],
+    "multiverso-que-pasaria-si": [
+        "Strict Spanish mirror of Multiverse What Ifs",
+        "Zero duplicate video generation",
+        "Never post a later part before Part 1",
+        "Suscríbete... o enfrenta mi ira.",
+    ],
+    "crossover-clash": [
+        "clear spoken winner declaration",
+        "Thanos with the Infinity Stones must win",
+        "Base Thanos without the Stones",
+    ],
+}
+
+
+def run_cli(*args: str) -> subprocess.CompletedProcess[str]:
+    return subprocess.run(
+        [sys.executable, str(SCRIPT), *args],
+        check=False,
+        capture_output=True,
+        text=True,
+        cwd=REPO_ROOT,
+    )
+
+
+class LoadPersonaTests(unittest.TestCase):
+    def test_list_personas_returns_all_locked_slugs(self):
+        catalog = load_persona.list_personas(REPO_ROOT)
+        slugs = [item["slug"] for item in catalog]
+        self.assertEqual(slugs, EXPECTED_SLUGS)
+        for item in catalog:
+            self.assertEqual(item["version"], "1.0.0")
+            self.assertIn(item["lane"], {"production", "channel"})
+
+    def test_load_each_persona_includes_locked_rules(self):
+        for slug, phrases in REQUIRED_PHRASES.items():
+            persona = load_persona.load_persona(slug, REPO_ROOT)
+            self.assertEqual(persona["slug"], slug)
+            self.assertTrue(persona["body"].strip())
+            haystack = persona["text"]
+            for phrase in phrases:
+                self.assertIn(phrase, haystack, f"{slug} missing {phrase!r}")
+
+    def test_cli_list_and_slug(self):
+        listed = run_cli("--list")
+        self.assertEqual(listed.returncode, 0, listed.stderr)
+        for slug in EXPECTED_SLUGS:
+            self.assertIn(slug, listed.stdout)
+
+        loaded = run_cli("--slug", "script-and-story")
+        self.assertEqual(loaded.returncode, 0, loaded.stderr)
+        self.assertIn("Upstream Comic Lore & Story Architect", loaded.stdout)
+        self.assertIn("version: 1.0.0", loaded.stdout)
+
+        payload = run_cli("--slug", "comics-lane-truth", "--json")
+        self.assertEqual(payload.returncode, 0, payload.stderr)
+        data = json.loads(payload.stdout)
+        self.assertEqual(data["slug"], "comics-lane-truth")
+        self.assertEqual(data["lane"], "channel")
+        self.assertIn("Zero Doom closer", data["body"])
+
+    def test_unknown_slug_and_path_traversal_are_rejected(self):
+        missing = run_cli("--slug", "not-a-real-bot")
+        self.assertEqual(missing.returncode, load_persona.EXIT_NOT_FOUND)
+
+        traversal = run_cli("--slug", "../README")
+        self.assertEqual(traversal.returncode, load_persona.EXIT_INVALID)
+
+        with self.assertRaises(load_persona.PersonaInvalidError):
+            load_persona.load_persona("audio_and_lipsync", REPO_ROOT)
+
+    def test_invalid_frontmatter_fails_closed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            personas = root / "personas"
+            personas.mkdir()
+            (personas / "broken-bot.md").write_text("# no frontmatter\n", encoding="utf-8")
+            with self.assertRaises(load_persona.PersonaInvalidError):
+                load_persona.list_personas(root)
+
+    def test_persona_files_stay_public_safe(self):
+        email_re = re.compile(r"\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b", re.IGNORECASE)
+        uuid_re = re.compile(
+            r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b",
+            re.IGNORECASE,
+        )
+        secret_re = re.compile(
+            r"(api[_-]?key|secret[_-]?key|password\s*[:=]|bearer\s+[a-z0-9]|BEGIN (RSA |OPENSSH )?PRIVATE)",
+            re.IGNORECASE,
+        )
+        for path in list((REPO_ROOT / "personas").glob("*.md")) + [
+            REPO_ROOT / "scripts" / "load_persona.py"
+        ]:
+            text = path.read_text(encoding="utf-8")
+            self.assertIsNone(email_re.search(text), f"{path.name} contains an email address")
+            self.assertIsNone(uuid_re.search(text), f"{path.name} contains a UUID-like identifier")
+            self.assertIsNone(secret_re.search(text), f"{path.name} contains a secret-like token")
+
+
+if __name__ == "__main__":
+    unittest.main()

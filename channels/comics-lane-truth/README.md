@@ -14,7 +14,7 @@
 
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)
 - Runbook: [RUNBOOK.md](RUNBOOK.md)
-- Earlier planned-channel draft: [comic-panel-recaps](../comic-panel-recaps/README.md)
+- Live Style Guide and Runbook: [comic-panel-recaps](../comic-panel-recaps/README.md)
 - Account placement: [Channel & Account Groupings](../../docs/ACCOUNT_GROUPINGS.md)
 
 Never use Doctor Doom's `"Subscribe... or face my displeasure."` or the Spanish `"Suscríbete... o enfrenta mi ira."` on this channel.

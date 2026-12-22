@@ -1,20 +1,27 @@
 {
- "refreshed": "Dec 18, 2026 10:53 PM ET",
- "refreshed_iso": "2026-12-18T22:53:53.933737-05:00",
+ "refreshed": "Dec 21, 2026 11:58 PM ET",
+ "refreshed_iso": "2026-12-21T23:58:00-05:00",
  "source": "Public YouTube channel About pages and public video metadata (yt-dlp + watch pages), pulled live.",
  "kpis": {
-  "active_channels": 4,
-  "combined_subscribers": 76,
-  "combined_views": 15777,
-  "live_videos": 44
+  "active_channels": 5,
+  "combined_subscribers": 112,
+  "combined_views": 47326,
+  "live_videos": 53
  },
  "approval_queue": [
   {
-   "title": "Rune King Thor vs God Emperor Doom ⚡",
+   "title": "Doctor Doom Hosts an Open House?!",
    "channel": "Multiverse What Ifs",
    "file": "final_v2.mp4",
    "status": "Ready for review — not posted",
-   "note": "Awaiting Gabriel's approval before publishing."
+   "note": "Candidate for Tue Dec 22 7:00 AM ET slot; awaiting Gabriel's approval before publishing."
+  },
+  {
+   "title": "Secret Wars (2015) Issue #1 — Part 1",
+   "channel": "Comics Lane Truth",
+   "file": "(in production)",
+   "status": "Building — @theissue_one comic-panel style",
+   "note": "First Short of the Secret Wars Deep Dive slate; goes to Gabriel for approval before publishing Public."
   }
  ],
  "channels": [
@@ -25,19 +32,20 @@
    "id": "UCRbYHjbJT5u35Bpfda4BSUA",
    "status": "Active",
    "platform": "YouTube Shorts",
-   "schedule": "Twice daily, ~8 AM & 5 PM ET; max 2 Shorts/day; ≥8 h between Shorts",
+   "schedule": "Twice daily 7:00 AM & 5:00 PM ET; max 2 Shorts/day; ≥8 h gap. Week of Tue Dec 22 – Sun Dec 27: 2 Shorts/day on Avengers: Doomsday & Secret Wars What-Ifs",
    "approval": "Mandatory: every Short goes to Gabriel for approval before publishing Public",
-   "subscribers": 61,
-   "subscribers_text": "61 subscribers",
-   "total_views": 13725,
-   "video_count": 19,
+   "subscribers": 90,
+   "subscribers_text": "90 subscribers",
+   "total_views": 40187,
+   "video_count": 24,
    "joined": "Dec 5, 2026",
    "url": "https://www.youtube.com/channel/UCRbYHjbJT5u35Bpfda4BSUA",
-   "tracked_videos": 19,
-   "sum_video_views": 14681,
-   "sum_likes": 647,
+   "tracked_videos": 24,
+   "sum_video_views": 48979,
+   "sum_likes": 1280,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverse-what-ifs/STYLE_GUIDE.md",
-   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverse-what-ifs/RUNBOOK.md"
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverse-what-ifs/RUNBOOK.md",
+   "note": "Leaning further into hybrid MCU movie clips + real comic panels, blended with storyline. OneDrive MCU Clip Vault seeded: 13 official HD trailers/clips across 10 character folders (Content Studio/MCU Clip Vault). Adapting proven viral story concepts (e.g. Ghost Rider / Doctor Doom) into original Shorts and 8–9 min long-form videos. Avengers: Doomsday spoiler Shorts carry a DOOMSDAY SPOILER ALERT thumbnail badge."
   },
   {
    "slug": "crossover-clash",
@@ -46,17 +54,17 @@
    "id": "UCp8SHsP4AfOUDWulrz1nRyQ",
    "status": "Active",
    "platform": "YouTube Shorts",
-   "schedule": "Gabriel wants daily posting; autopilot time not confirmed",
+   "schedule": "Twice daily, 7 AM & 5 PM ET; ≥8 h gap; pre-publish approval in chat",
    "approval": "Mandatory: needs Gabriel's OK in chat before posting",
    "subscribers": 3,
    "subscribers_text": "3 subscribers",
-   "total_views": 208,
-   "video_count": 4,
+   "total_views": 367,
+   "video_count": 5,
    "joined": "Dec 12, 2026",
    "url": "https://www.youtube.com/channel/UCp8SHsP4AfOUDWulrz1nRyQ",
-   "tracked_videos": 4,
-   "sum_video_views": 231,
-   "sum_likes": 14,
+   "tracked_videos": 5,
+   "sum_video_views": 405,
+   "sum_likes": 19,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/crossover-clash/STYLE_GUIDE.md",
    "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/crossover-clash/RUNBOOK.md"
   },
@@ -67,19 +75,42 @@
    "id": "UCXJit2g4C45BTTIlIadGiVQ",
    "status": "Active",
    "platform": "YouTube Shorts (Spanish dubs)",
-   "schedule": "Gabriel wants daily posting; autopilot time not confirmed",
+   "schedule": "Twice daily 7:00 AM & 5:00 PM ET; ≥8 h gap; pre-publish approval in chat. Week of Tue Dec 22 – Sun Dec 27: strict Spanish mirrors of every Multiverse What Ifs Short",
    "approval": "Mandatory: sent to Gabriel for approval before publishing",
-   "subscribers": 6,
-   "subscribers_text": "6 subscribers",
-   "total_views": 1058,
-   "video_count": 2,
+   "subscribers": 13,
+   "subscribers_text": "13 subscribers",
+   "total_views": 5970,
+   "video_count": 5,
    "joined": "Dec 14, 2026",
    "url": "https://www.youtube.com/channel/UCXJit2g4C45BTTIlIadGiVQ",
-   "tracked_videos": 2,
-   "sum_video_views": 1436,
-   "sum_likes": 78,
+   "tracked_videos": 5,
+   "sum_video_views": 6061,
+   "sum_likes": 248,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverso-que-pasaria-si/STYLE_GUIDE.md",
-   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverso-que-pasaria-si/RUNBOOK.md"
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverso-que-pasaria-si/RUNBOOK.md",
+   "note": "Strict mirror of Multiverse What Ifs: identical video and visuals, only the Spanish audio track and captions are swapped. Serials always start from Part 1."
+  },
+  {
+   "slug": "comics-lane-truth",
+   "name": "Comics Lane Truth",
+   "handle": "@comicslanetruth",
+   "id": "UC0sx8Nhw-RDfvFj2TK7yDmg",
+   "status": "Active",
+   "platform": "YouTube Shorts (real comic panels)",
+   "schedule": "Twice daily 7:00 AM & 5:00 PM ET; ≥8 h gap; pre-publish approval in chat. Week of Tue Dec 22 – Sun Dec 27: Secret Wars Deep Dive slate",
+   "approval": "Mandatory: every Short goes to Gabriel for approval before publishing Public",
+   "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/comic-panel-recaps/STYLE_GUIDE.md",
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/comic-panel-recaps/RUNBOOK.md",
+   "subscribers": null,
+   "subscribers_text": "Subscriber count not shown publicly",
+   "total_views": 0,
+   "video_count": 0,
+   "joined": "Dec 19, 2026",
+   "url": "https://www.youtube.com/channel/UC0sx8Nhw-RDfvFj2TK7yDmg",
+   "tracked_videos": 0,
+   "sum_video_views": 0,
+   "sum_likes": 0,
+   "note": "Created Dec 19, 2026. No public uploads yet. Style locked 100% to the @theissue_one pure comic-panel format: cold-open climax hook, tight full-bleed 9:16 panel crops with continuous zooms/pans and 2.5D parallax, 2–4 s hard cuts, centered bold single-word pop captions, dramatic VO + sweeping orchestral bed with no SFX, instant hard-cut loop ending with no CTA. Secret Wars Deep Dive slate: Secret Wars (2015) issue-by-issue #1–#9, Battleworld overview + ~41 domains, and 1984 vs 2015 Secret Wars comparisons. Part 1 (Secret Wars 2015 Issue #1) is building now, targeting Tue Dec 22 7:00 AM ET; planned for review before going Public."
   },
   {
    "slug": "nuvo-cuts",
@@ -92,12 +123,12 @@
    "approval": "Mandatory when restarted",
    "subscribers": 3,
    "subscribers_text": "3 subscribers",
-   "total_views": 580,
+   "total_views": 584,
    "video_count": 11,
    "joined": "Nov 19, 2026",
    "url": "https://www.youtube.com/channel/UCftHhEWVfIMmV73M3w5LLbQ",
    "tracked_videos": 11,
-   "sum_video_views": 580,
+   "sum_video_views": 584,
    "sum_likes": 17,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/nuvo-cuts/STYLE_GUIDE.md",
    "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/nuvo-cuts/RUNBOOK.md",
@@ -135,13 +166,13 @@
    "approval": "Mandatory: every Short goes to Gabriel for approval before publishing",
    "subscribers": 3,
    "subscribers_text": "3 subscribers",
-   "total_views": 206,
+   "total_views": 218,
    "video_count": 8,
    "joined": "Nov 28, 2026",
    "url": "https://www.youtube.com/channel/UCOeJJOUjCIfP3jWyQg1xHig",
    "tracked_videos": 8,
-   "sum_video_views": 206,
-   "sum_likes": 17,
+   "sum_video_views": 218,
+   "sum_likes": 19,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/history-after-dark/STYLE_GUIDE.md",
    "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/history-after-dark/RUNBOOK.md",
    "note": "Socials: Instagram & X @scarlettafterdk, TikTok @scarlettvale439. Planned siblings: Dumbest Day in History (@historysdumbestday), Unsolved History (@unsolvedhistory)."
@@ -191,6 +222,132 @@
  ],
  "videos": [
   {
+   "id": "5bUdCvK4R2w",
+   "title": "Doom vs the Beyonder: Secret Wars",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-21",
+   "published_time": "07:00",
+   "views": 1850,
+   "likes": 32,
+   "comments": 0,
+   "duration": 59,
+   "url": "https://www.youtube.com/shorts/5bUdCvK4R2w"
+  },
+  {
+   "id": "gal9mz0FYYo",
+   "title": "Rune King Thor vs Doom?! #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-20",
+   "published_time": "17:00",
+   "views": 3818,
+   "likes": 119,
+   "comments": 3,
+   "duration": 61,
+   "url": "https://www.youtube.com/shorts/gal9mz0FYYo"
+  },
+  {
+   "id": "5M6tQriS3LQ",
+   "title": "Spider-Man vs Batman: Who Wins? 💥",
+   "channel": "Crossover Clash",
+   "channel_slug": "crossover-clash",
+   "type": "Short",
+   "published": "2026-12-20",
+   "published_time": "08:28",
+   "views": 92,
+   "likes": 3,
+   "comments": 1,
+   "duration": 45,
+   "url": "https://www.youtube.com/shorts/5M6tQriS3LQ"
+  },
+  {
+   "id": "n15KaDiZT8M",
+   "title": "¿Red Hulk vs Doom en Battleworld? 🔥",
+   "channel": "Multiverso ¿Qué Pasaría Si?",
+   "channel_slug": "multiverso-que-pasaria-si",
+   "type": "Short",
+   "published": "2026-12-20",
+   "published_time": "08:25",
+   "views": 2040,
+   "likes": 67,
+   "comments": 1,
+   "duration": 66,
+   "url": "https://www.youtube.com/shorts/n15KaDiZT8M"
+  },
+  {
+   "id": "b_y4Vr-v3ek",
+   "title": "Red Hulk vs Doom on Battleworld?! #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-20",
+   "published_time": "07:00",
+   "views": 18581,
+   "likes": 315,
+   "comments": 0,
+   "duration": 66,
+   "url": "https://www.youtube.com/shorts/b_y4Vr-v3ek"
+  },
+  {
+   "id": "ciHaUrV5S-w",
+   "title": "Superior Iron Man vs Doom?! #Shorts",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-19",
+   "published_time": "16:55",
+   "views": 8796,
+   "likes": 145,
+   "comments": 2,
+   "duration": 70,
+   "url": "https://www.youtube.com/shorts/ciHaUrV5S-w"
+  },
+  {
+   "id": "5pZ3k595zVM",
+   "title": "¿Y si Doom vive con Thor? ⚡",
+   "channel": "Multiverso ¿Qué Pasaría Si?",
+   "channel_slug": "multiverso-que-pasaria-si",
+   "type": "Short",
+   "published": "2026-12-19",
+   "published_time": "15:30",
+   "views": 1022,
+   "likes": 50,
+   "comments": 1,
+   "duration": 35,
+   "url": "https://www.youtube.com/shorts/5pZ3k595zVM"
+  },
+  {
+   "id": "hAXPR-GgDHE",
+   "title": "Doctor Doom: The Rise Begins",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-19",
+   "published_time": "08:11",
+   "views": 446,
+   "likes": 11,
+   "comments": 1,
+   "duration": 30,
+   "url": "https://www.youtube.com/shorts/hAXPR-GgDHE"
+  },
+  {
+   "id": "eLfI0Lh2VZI",
+   "title": "Doom vs el Beyonder: Secret Wars",
+   "channel": "Multiverso ¿Qué Pasaría Si?",
+   "channel_slug": "multiverso-que-pasaria-si",
+   "type": "Short",
+   "published": "2026-12-18",
+   "published_time": "23:46",
+   "views": 1506,
+   "likes": 52,
+   "comments": 1,
+   "duration": 46,
+   "url": "https://www.youtube.com/shorts/eLfI0Lh2VZI"
+  },
+  {
    "id": "AYiLL7sJlVk",
    "title": "God Emperor Doom vs Thanos & More 👑",
    "channel": "Multiverse What Ifs",
@@ -198,8 +355,8 @@
    "type": "Short",
    "published": "2026-12-18",
    "published_time": "14:35",
-   "views": 638,
-   "likes": 43,
+   "views": 1099,
+   "likes": 44,
    "comments": 2,
    "duration": 48,
    "url": "https://www.youtube.com/shorts/AYiLL7sJlVk"
@@ -212,8 +369,8 @@
    "type": "Short",
    "published": "2026-12-18",
    "published_time": "14:19",
-   "views": 21,
-   "likes": 0,
+   "views": 90,
+   "likes": 1,
    "comments": 1,
    "duration": 34,
    "url": "https://www.youtube.com/shorts/rlXtd_5igxU"
@@ -226,8 +383,8 @@
    "type": "Video",
    "published": "2026-12-18",
    "published_time": "10:30",
-   "views": 7,
-   "likes": 0,
+   "views": 80,
+   "likes": 1,
    "comments": 0,
    "duration": 528,
    "url": "https://www.youtube.com/watch?v=lzwO3avHadw"
@@ -240,8 +397,8 @@
    "type": "Short",
    "published": "2026-12-17",
    "published_time": "21:09",
-   "views": 1251,
-   "likes": 68,
+   "views": 1307,
+   "likes": 69,
    "comments": 1,
    "duration": 34,
    "url": "https://www.youtube.com/shorts/0ORXEo84NmE"
@@ -254,7 +411,7 @@
    "type": "Short",
    "published": "2026-12-17",
    "published_time": "19:35",
-   "views": 961,
+   "views": 1041,
    "likes": 46,
    "comments": 1,
    "duration": 34,
@@ -268,8 +425,8 @@
    "type": "Short",
    "published": "2026-12-17",
    "published_time": "10:16",
-   "views": 917,
-   "likes": 33,
+   "views": 1008,
+   "likes": 40,
    "comments": 1,
    "duration": 31,
    "url": "https://www.youtube.com/shorts/j-EJjRBHHMs"
@@ -282,7 +439,7 @@
    "type": "Short",
    "published": "2026-12-16",
    "published_time": "21:26",
-   "views": 185,
+   "views": 186,
    "likes": 10,
    "comments": 1,
    "duration": 43,
@@ -296,7 +453,7 @@
    "type": "Short",
    "published": "2026-12-16",
    "published_time": "13:43",
-   "views": 41,
+   "views": 46,
    "likes": 7,
    "comments": 1,
    "duration": 43,
@@ -310,8 +467,8 @@
    "type": "Short",
    "published": "2026-12-16",
    "published_time": "13:40",
-   "views": 167,
-   "likes": 13,
+   "views": 176,
+   "likes": 14,
    "comments": 1,
    "duration": 45,
    "url": "https://www.youtube.com/shorts/F3ZU7bJy8SA"
@@ -324,7 +481,7 @@
    "type": "Short",
    "published": "2026-12-16",
    "published_time": "13:01",
-   "views": 1227,
+   "views": 1255,
    "likes": 69,
    "comments": 3,
    "duration": 35,
@@ -338,7 +495,7 @@
    "type": "Short",
    "published": "2026-12-15",
    "published_time": "17:30",
-   "views": 24,
+   "views": 28,
    "likes": 1,
    "comments": 1,
    "duration": 30,
@@ -352,8 +509,8 @@
    "type": "Short",
    "published": "2026-12-15",
    "published_time": "08:37",
-   "views": 194,
-   "likes": 7,
+   "views": 201,
+   "likes": 6,
    "comments": 3,
    "duration": 37,
    "url": "https://www.youtube.com/shorts/CFq9aAe6YH8"
@@ -366,7 +523,7 @@
    "type": "Short",
    "published": "2026-12-14",
    "published_time": "19:47",
-   "views": 565,
+   "views": 570,
    "likes": 34,
    "comments": 1,
    "duration": 42,
@@ -394,7 +551,7 @@
    "type": "Short",
    "published": "2026-12-13",
    "published_time": "11:00",
-   "views": 53,
+   "views": 62,
    "likes": 6,
    "comments": 1,
    "duration": 38,
@@ -408,7 +565,7 @@
    "type": "Short",
    "published": "2026-12-12",
    "published_time": "19:19",
-   "views": 439,
+   "views": 443,
    "likes": 21,
    "comments": 1,
    "duration": 40,
@@ -422,7 +579,7 @@
    "type": "Short",
    "published": "2026-12-12",
    "published_time": "15:49",
-   "views": 572,
+   "views": 575,
    "likes": 28,
    "comments": 2,
    "duration": 96,
@@ -436,8 +593,8 @@
    "type": "Short",
    "published": "2026-12-11",
    "published_time": "09:10",
-   "views": 1528,
-   "likes": 54,
+   "views": 1533,
+   "likes": 55,
    "comments": 1,
    "duration": 37,
    "url": "https://www.youtube.com/shorts/jqxwEusu4OY"
@@ -450,7 +607,7 @@
    "type": "Short",
    "published": "2026-12-10",
    "published_time": "12:06",
-   "views": 402,
+   "views": 406,
    "likes": 15,
    "comments": 1,
    "duration": 55,
@@ -464,7 +621,7 @@
    "type": "Short",
    "published": "2026-12-09",
    "published_time": "14:36",
-   "views": 1253,
+   "views": 1259,
    "likes": 64,
    "comments": 4,
    "duration": 39,
@@ -478,7 +635,7 @@
    "type": "Short",
    "published": "2026-12-08",
    "published_time": "19:18",
-   "views": 1107,
+   "views": 1110,
    "likes": 53,
    "comments": 3,
    "duration": 35,
@@ -492,8 +649,8 @@
    "type": "Short",
    "published": "2026-12-07",
    "published_time": "23:12",
-   "views": 1151,
-   "likes": 67,
+   "views": 1157,
+   "likes": 68,
    "comments": 0,
    "duration": 39,
    "url": "https://www.youtube.com/shorts/340OoHzteFY"
@@ -506,7 +663,7 @@
    "type": "Short",
    "published": "2026-12-06",
    "published_time": "19:00",
-   "views": 1506,
+   "views": 1509,
    "likes": 50,
    "comments": 1,
    "duration": 26,
@@ -520,11 +677,25 @@
    "type": "Short",
    "published": "2026-12-06",
    "published_time": "09:16",
-   "views": 915,
+   "views": 919,
    "likes": 10,
    "comments": 1,
    "duration": 28,
    "url": "https://www.youtube.com/shorts/dMRJzTll7wQ"
+  },
+  {
+   "id": "JCEVauI-jC8",
+   "title": "2,000 Years of Unbreakable Codes. Will They All End?",
+   "channel": "History After Dark with Scarlett",
+   "channel_slug": "history-after-dark",
+   "type": "Short",
+   "published": "2026-12-06",
+   "published_time": "09:01",
+   "views": 5,
+   "likes": 1,
+   "comments": 1,
+   "duration": 59,
+   "url": "https://www.youtube.com/shorts/JCEVauI-jC8"
   },
   {
    "id": "q8fMym5Fbhw",
@@ -534,8 +705,8 @@
    "type": "Short",
    "published": "2026-12-05",
    "published_time": "22:34",
-   "views": 1205,
-   "likes": 40,
+   "views": 1215,
+   "likes": 41,
    "comments": 1,
    "duration": 29,
    "url": "https://www.youtube.com/shorts/q8fMym5Fbhw"
@@ -553,6 +724,48 @@
    "comments": 1,
    "duration": 50,
    "url": "https://www.youtube.com/shorts/4RNubemczgw"
+  },
+  {
+   "id": "HAyftFIdJ8g",
+   "title": "Rome Didn't Fall in 476. The East Lasted Until 1453",
+   "channel": "History After Dark with Scarlett",
+   "channel_slug": "history-after-dark",
+   "type": "Short",
+   "published": "2026-12-05",
+   "published_time": "19:56",
+   "views": 20,
+   "likes": 1,
+   "comments": 1,
+   "duration": 52,
+   "url": "https://www.youtube.com/shorts/HAyftFIdJ8g"
+  },
+  {
+   "id": "LCNdJ0pIF4U",
+   "title": "Why Do 95% of Egyptians Live on Less Than 5% of the Land?",
+   "channel": "History After Dark with Scarlett",
+   "channel_slug": "history-after-dark",
+   "type": "Short",
+   "published": "2026-12-05",
+   "published_time": "16:10",
+   "views": 17,
+   "likes": 1,
+   "comments": 1,
+   "duration": 57,
+   "url": "https://www.youtube.com/shorts/LCNdJ0pIF4U"
+  },
+  {
+   "id": "fKUaV9pl7NI",
+   "title": "Unsolved: Who Set Up 2Pac? #Shorts | History After Dark with Scarlett",
+   "channel": "History After Dark with Scarlett",
+   "channel_slug": "history-after-dark",
+   "type": "Short",
+   "published": "2026-12-03",
+   "published_time": "08:37",
+   "views": 23,
+   "likes": 2,
+   "comments": 1,
+   "duration": 66,
+   "url": "https://www.youtube.com/shorts/fKUaV9pl7NI"
   },
   {
    "id": "6dh_IazMWb4",
@@ -583,6 +796,20 @@
    "url": "https://www.youtube.com/shorts/fe1JEwnkUMA"
   },
   {
+   "id": "h8lVc9yaj7E",
+   "title": "Cleopatra: Closer to the Moon Landing Than the Pyramids 🌙 | History After Dark with Scarlett #Shorts",
+   "channel": "History After Dark with Scarlett",
+   "channel_slug": "history-after-dark",
+   "type": "Short",
+   "published": "2026-12-01",
+   "published_time": "21:10",
+   "views": 29,
+   "likes": 4,
+   "comments": 1,
+   "duration": 48,
+   "url": "https://www.youtube.com/shorts/h8lVc9yaj7E"
+  },
+  {
    "id": "1za2MLump4U",
    "title": "He Came Back For All Of Them. (Night 2) #Shorts",
    "channel": "Nuvo Cuts",
@@ -595,6 +822,20 @@
    "comments": 1,
    "duration": 61,
    "url": "https://www.youtube.com/shorts/1za2MLump4U"
+  },
+  {
+   "id": "e8GnK1_utu4",
+   "title": "Was the Holy Grail Ever Hidden in Petra? 🏺 | History After Dark with Scarlett #Shorts",
+   "channel": "History After Dark with Scarlett",
+   "channel_slug": "history-after-dark",
+   "type": "Short",
+   "published": "2026-12-01",
+   "published_time": "08:09",
+   "views": 18,
+   "likes": 2,
+   "comments": 1,
+   "duration": 54,
+   "url": "https://www.youtube.com/shorts/e8GnK1_utu4"
   },
   {
    "id": "FmJK6LEpt08",
@@ -611,6 +852,20 @@
    "url": "https://www.youtube.com/shorts/FmJK6LEpt08"
   },
   {
+   "id": "-Z_rwoN2NMc",
+   "title": "Petra's Treasury Never Held Any Treasure 🏜️ | History After Dark with Scarlett #Shorts",
+   "channel": "History After Dark with Scarlett",
+   "channel_slug": "history-after-dark",
+   "type": "Short",
+   "published": "2026-11-29",
+   "published_time": "23:32",
+   "views": 35,
+   "likes": 3,
+   "comments": 1,
+   "duration": 54,
+   "url": "https://www.youtube.com/shorts/-Z_rwoN2NMc"
+  },
+  {
    "id": "06RWU-LK8JQ",
    "title": "Don't Blink. (Night 1) #Shorts",
    "channel": "Nuvo Cuts",
@@ -623,6 +878,20 @@
    "comments": 0,
    "duration": 56,
    "url": "https://www.youtube.com/shorts/06RWU-LK8JQ"
+  },
+  {
+   "id": "jBHAQ9L9OW0",
+   "title": "Pompeii Was NOT Destroyed by Lava 🌋 | History After Dark with Scarlett #Shorts",
+   "channel": "History After Dark with Scarlett",
+   "channel_slug": "history-after-dark",
+   "type": "Short",
+   "published": "2026-11-28",
+   "published_time": "17:51",
+   "views": 71,
+   "likes": 5,
+   "comments": 1,
+   "duration": 58,
+   "url": "https://www.youtube.com/shorts/jBHAQ9L9OW0"
   },
   {
    "id": "etfxOt-NEUQ",
@@ -674,7 +943,7 @@
    "type": "Short",
    "published": "2026-11-22",
    "published_time": "15:26",
-   "views": 109,
+   "views": 111,
    "likes": 3,
    "comments": 1,
    "duration": 56,
@@ -688,123 +957,11 @@
    "type": "Short",
    "published": "2026-11-20",
    "published_time": "11:43",
-   "views": 94,
+   "views": 96,
    "likes": 5,
    "comments": 0,
    "duration": 55,
    "url": "https://www.youtube.com/shorts/ne7q3PgWBQg"
-  },
-  {
-   "id": "JCEVauI-jC8",
-   "title": "2,000 Years of Unbreakable Codes. Will They All End?",
-   "channel": "History After Dark with Scarlett",
-   "channel_slug": "history-after-dark",
-   "type": "Short",
-   "published": "2026-12-06",
-   "published_time": "09:01",
-   "views": 5,
-   "likes": 1,
-   "comments": null,
-   "duration": 59,
-   "url": "https://www.youtube.com/shorts/JCEVauI-jC8"
-  },
-  {
-   "id": "HAyftFIdJ8g",
-   "title": "Rome Didn't Fall in 476. The East Lasted Until 1453",
-   "channel": "History After Dark with Scarlett",
-   "channel_slug": "history-after-dark",
-   "type": "Short",
-   "published": "2026-12-05",
-   "published_time": "19:56",
-   "views": 18,
-   "likes": 1,
-   "comments": null,
-   "duration": 52,
-   "url": "https://www.youtube.com/shorts/HAyftFIdJ8g"
-  },
-  {
-   "id": "LCNdJ0pIF4U",
-   "title": "Why Do 95% of Egyptians Live on Less Than 5% of the Land?",
-   "channel": "History After Dark with Scarlett",
-   "channel_slug": "history-after-dark",
-   "type": "Short",
-   "published": "2026-12-05",
-   "published_time": "16:10",
-   "views": 16,
-   "likes": 1,
-   "comments": null,
-   "duration": 57,
-   "url": "https://www.youtube.com/shorts/LCNdJ0pIF4U"
-  },
-  {
-   "id": "fKUaV9pl7NI",
-   "title": "Unsolved: Who Set Up 2Pac? #Shorts | History After Dark with Scarlett",
-   "channel": "History After Dark with Scarlett",
-   "channel_slug": "history-after-dark",
-   "type": "Short",
-   "published": "2026-12-03",
-   "published_time": "08:37",
-   "views": 20,
-   "likes": 1,
-   "comments": null,
-   "duration": 66,
-   "url": "https://www.youtube.com/shorts/fKUaV9pl7NI"
-  },
-  {
-   "id": "h8lVc9yaj7E",
-   "title": "Cleopatra: Closer to the Moon Landing Than the Pyramids 🌙 | History After Dark with Scarlett #Shorts",
-   "channel": "History After Dark with Scarlett",
-   "channel_slug": "history-after-dark",
-   "type": "Short",
-   "published": "2026-12-01",
-   "published_time": "21:10",
-   "views": 27,
-   "likes": 3,
-   "comments": null,
-   "duration": 48,
-   "url": "https://www.youtube.com/shorts/h8lVc9yaj7E"
-  },
-  {
-   "id": "e8GnK1_utu4",
-   "title": "Was the Holy Grail Ever Hidden in Petra? 🏺 | History After Dark with Scarlett #Shorts",
-   "channel": "History After Dark with Scarlett",
-   "channel_slug": "history-after-dark",
-   "type": "Short",
-   "published": "2026-12-01",
-   "published_time": "08:09",
-   "views": 16,
-   "likes": 2,
-   "comments": null,
-   "duration": 54,
-   "url": "https://www.youtube.com/shorts/e8GnK1_utu4"
-  },
-  {
-   "id": "-Z_rwoN2NMc",
-   "title": "Petra's Treasury Never Held Any Treasure 🏜️ | History After Dark with Scarlett #Shorts",
-   "channel": "History After Dark with Scarlett",
-   "channel_slug": "history-after-dark",
-   "type": "Short",
-   "published": "2026-11-29",
-   "published_time": "23:32",
-   "views": 35,
-   "likes": 3,
-   "comments": null,
-   "duration": 54,
-   "url": "https://www.youtube.com/shorts/-Z_rwoN2NMc"
-  },
-  {
-   "id": "jBHAQ9L9OW0",
-   "title": "Pompeii Was NOT Destroyed by Lava 🌋 | History After Dark with Scarlett #Shorts",
-   "channel": "History After Dark with Scarlett",
-   "channel_slug": "history-after-dark",
-   "type": "Short",
-   "published": "2026-11-28",
-   "published_time": "17:51",
-   "views": 69,
-   "likes": 5,
-   "comments": null,
-   "duration": 58,
-   "url": "https://www.youtube.com/shorts/jBHAQ9L9OW0"
   }
  ],
  "skills": [
@@ -1324,19 +1481,39 @@
  ],
  "routines": [
   {
-   "name": "Multiverse What Ifs daily Shorts",
-   "when": "8 AM & 5 PM ET",
-   "rule": "Max 2/day, ≥8 h gap; approval required"
+   "name": "Monetization target",
+   "when": "90-day push ahead of Feb 1, 2027",
+   "rule": "20M Shorts views in 90 days (YouTube threshold moves to 20M on Feb 1) + 4,000 long-form watch hours via 8–9 min videos and compilations."
+  },
+  {
+   "name": "Multiverse What Ifs Shorts",
+   "when": "7:00 AM & 5:00 PM ET daily",
+   "rule": "Max 2/day, ≥8 h gap; approval required. Hybrid MCU movie clips + real comic panels."
+  },
+  {
+   "name": "Multiverso ¿Qué Pasaría Si? (Spanish mirror)",
+   "when": "7:00 AM & 5:00 PM ET daily",
+   "rule": "Strict mirror of each Multiverse What Ifs Short (same visuals, Spanish audio + captions); serials start at Part 1; approval required."
+  },
+  {
+   "name": "Comics Lane Truth Shorts",
+   "when": "7:00 AM & 5:00 PM ET daily",
+   "rule": "Max 2/day, ≥8 h gap; approval required. 100% @theissue_one comic-panel style; Secret Wars Deep Dive slate; ends with no CTA."
+  },
+  {
+   "name": "Week plan — Tue Dec 22",
+   "when": "7:00 AM & 5:00 PM ET",
+   "rule": "MWI 7 AM: Doctor Doom Hosts an Open House?! (pending approval) · 5 PM: Doomsday What-If matchup. Spanish 7 AM: Superior Iron Man vs Doom?! mirror · 5 PM: Rune King Thor vs Doom?! mirror. CLT 7 AM: Secret Wars (2015) #1 · 5 PM: Secret Wars (2015) #2."
+  },
+  {
+   "name": "Week plan — Wed Dec 23 – Sun Dec 27",
+   "when": "7:00 AM & 5:00 PM ET",
+   "rule": "MWI: 2/day on Avengers: Doomsday & Secret Wars What-Ifs (spoiler Shorts get the DOOMSDAY SPOILER ALERT badge). Spanish: mirrors of each MWI Short. CLT 7 AM: Secret Wars (2015) #3–#7 in order · 5 PM: Battleworld domains + 1984 vs 2015 comparisons."
   },
   {
    "name": "Crossover Clash",
-   "when": "~12 PM ET (proposed)",
-   "rule": "Needs Gabriel's OK; time not confirmed by Gabriel"
-  },
-  {
-   "name": "Spanish dub (Multiverso ¿Qué Pasaría Si?)",
-   "when": "~9 PM ET (proposed)",
-   "rule": "Approval required; time not confirmed by Gabriel"
+   "when": "Twice daily, 7 AM & 5 PM ET",
+   "rule": "Needs Gabriel's OK in chat before posting."
   }
  ],
  "pipeline": [
@@ -1375,7 +1552,7 @@
   "lip_sync": "No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing."
  },
  "analytics": {
-  "pulled_at_et": "2026-12-18T22:55:29-05:00",
+  "pulled_at_et": "2026-12-21T23:58:00-05:00",
   "source": "Public YouTube video metadata (lifetime views, likes, comments per upload) and public channel About pages.",
   "basis_note": "Views are each upload's lifetime views as of the pull time, plotted by the date the upload was published (ET). They are not daily views or impressions. Newer uploads have had less time to collect views.",
   "moving_average_window": 3,
@@ -1388,9 +1565,9 @@
     "title": "Lava Titan vs Ice Titan Ep. 1 🔥🧊 Who Wins? #shorts",
     "format": "Short",
     "published_at_et": "2026-11-20T11:43:29-05:00",
-    "views": 94,
+    "views": 96,
     "likes": 5,
-    "comments": null,
+    "comments": 0,
     "duration_s": 55,
     "url": "https://www.youtube.com/shorts/ne7q3PgWBQg"
    },
@@ -1400,7 +1577,7 @@
     "title": "He Died So They Could Live 💔 Titans of Ash & Frost Ep. 2 #shorts",
     "format": "Short",
     "published_at_et": "2026-11-22T15:26:13-05:00",
-    "views": 109,
+    "views": 111,
     "likes": 3,
     "comments": 1,
     "duration_s": 56,
@@ -1414,7 +1591,7 @@
     "published_at_et": "2026-11-23T19:17:19-05:00",
     "views": 180,
     "likes": 2,
-    "comments": null,
+    "comments": 0,
     "duration_s": 58,
     "url": "https://www.youtube.com/shorts/UAAHJgFTqqE"
    },
@@ -1448,7 +1625,7 @@
     "title": "Pompeii Was NOT Destroyed by Lava 🌋 | History After Dark with Scarlett #Shorts",
     "format": "Short",
     "published_at_et": "2026-11-28T17:51:07-05:00",
-    "views": 69,
+    "views": 71,
     "likes": 5,
     "comments": 1,
     "duration_s": 58,
@@ -1462,7 +1639,7 @@
     "published_at_et": "2026-11-29T08:57:20-05:00",
     "views": 24,
     "likes": 1,
-    "comments": null,
+    "comments": 0,
     "duration_s": 56,
     "url": "https://www.youtube.com/shorts/06RWU-LK8JQ"
    },
@@ -1486,7 +1663,7 @@
     "published_at_et": "2026-11-30T09:22:32-05:00",
     "views": 45,
     "likes": 3,
-    "comments": null,
+    "comments": 0,
     "duration_s": 38,
     "url": "https://www.youtube.com/shorts/FmJK6LEpt08"
    },
@@ -1496,7 +1673,7 @@
     "title": "Was the Holy Grail Ever Hidden in Petra? 🏺 | History After Dark with Scarlett #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-01T08:09:02-05:00",
-    "views": 16,
+    "views": 18,
     "likes": 2,
     "comments": 1,
     "duration_s": 54,
@@ -1520,8 +1697,8 @@
     "title": "Cleopatra: Closer to the Moon Landing Than the Pyramids 🌙 | History After Dark with Scarlett #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-01T21:10:38-05:00",
-    "views": 27,
-    "likes": 3,
+    "views": 29,
+    "likes": 4,
     "comments": 1,
     "duration_s": 48,
     "url": "https://www.youtube.com/shorts/h8lVc9yaj7E"
@@ -1556,8 +1733,8 @@
     "title": "Unsolved: Who Set Up 2Pac? #Shorts | History After Dark with Scarlett",
     "format": "Short",
     "published_at_et": "2026-12-03T08:37:04-05:00",
-    "views": 20,
-    "likes": 1,
+    "views": 23,
+    "likes": 2,
     "comments": 1,
     "duration_s": 66,
     "url": "https://www.youtube.com/shorts/fKUaV9pl7NI"
@@ -1568,7 +1745,7 @@
     "title": "Why Do 95% of Egyptians Live on Less Than 5% of the Land?",
     "format": "Short",
     "published_at_et": "2026-12-05T16:10:59-05:00",
-    "views": 16,
+    "views": 17,
     "likes": 1,
     "comments": 1,
     "duration_s": 57,
@@ -1580,7 +1757,7 @@
     "title": "Rome Didn't Fall in 476. The East Lasted Until 1453",
     "format": "Short",
     "published_at_et": "2026-12-05T19:56:47-05:00",
-    "views": 18,
+    "views": 20,
     "likes": 1,
     "comments": 1,
     "duration_s": 52,
@@ -1604,8 +1781,8 @@
     "title": "What If Doctor Doom Got the Infinity GAUNTLET? Who wins? 💎",
     "format": "Short",
     "published_at_et": "2026-12-05T22:34:50-05:00",
-    "views": 1205,
-    "likes": 40,
+    "views": 1215,
+    "likes": 41,
     "comments": 1,
     "duration_s": 29,
     "url": "https://www.youtube.com/shorts/q8fMym5Fbhw"
@@ -1628,9 +1805,9 @@
     "title": "What If ZOMBIE Scarlet Witch Fought GOD EMPEROR Doom? 🧟 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-06T09:16:27-05:00",
-    "views": 915,
+    "views": 919,
     "likes": 10,
-    "comments": null,
+    "comments": 1,
     "duration_s": 28,
     "url": "https://www.youtube.com/shorts/dMRJzTll7wQ"
    },
@@ -1640,7 +1817,7 @@
     "title": "What If Thanos WITH THE GAUNTLET Challenged GOD EMPEROR Doom? 💀 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-06T19:00:18-05:00",
-    "views": 1506,
+    "views": 1509,
     "likes": 50,
     "comments": 1,
     "duration_s": 26,
@@ -1652,9 +1829,9 @@
     "title": "Doctor Doom Got a Coffee Shop Job and Was Promoted on Day One ☕ #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-07T23:12:43-05:00",
-    "views": 1151,
-    "likes": 67,
-    "comments": null,
+    "views": 1157,
+    "likes": 68,
+    "comments": 0,
     "duration_s": 39,
     "url": "https://www.youtube.com/shorts/340OoHzteFY"
    },
@@ -1664,7 +1841,7 @@
     "title": "Thor Got Evicted by His Roommate, Doctor Doom 🏠 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-08T19:18:33-05:00",
-    "views": 1107,
+    "views": 1110,
     "likes": 53,
     "comments": 3,
     "duration_s": 35,
@@ -1676,7 +1853,7 @@
     "title": "Doctor Doom Became a Mall Santa and Took Over the North Pole 🎅 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-09T14:36:33-05:00",
-    "views": 1253,
+    "views": 1259,
     "likes": 64,
     "comments": 4,
     "duration_s": 39,
@@ -1688,7 +1865,7 @@
     "title": "Doctor Doom Joined a Dating App and Bought It When She Unmatched Him 💚 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-10T12:06:59-05:00",
-    "views": 402,
+    "views": 406,
     "likes": 15,
     "comments": 1,
     "duration_s": 55,
@@ -1700,8 +1877,8 @@
     "title": "Thor Moved Back In With Doctor Doom... as His Generator ⚡ #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-11T09:10:34-05:00",
-    "views": 1528,
-    "likes": 54,
+    "views": 1533,
+    "likes": 55,
     "comments": 1,
     "duration_s": 37,
     "url": "https://www.youtube.com/shorts/jqxwEusu4OY"
@@ -1712,7 +1889,7 @@
     "title": "Doctor Doom vs the Scarlet Witch. Who Wins? #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-12T15:49:23-05:00",
-    "views": 572,
+    "views": 575,
     "likes": 28,
     "comments": 2,
     "duration_s": 96,
@@ -1724,7 +1901,7 @@
     "title": "Doctor Doom Took Over the DMV... Then Took His Own Driving Test 🚗 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-12T19:19:28-05:00",
-    "views": 439,
+    "views": 443,
     "likes": 21,
     "comments": 1,
     "duration_s": 40,
@@ -1736,7 +1913,7 @@
     "title": "Doctor Doom vs the Self-Checkout... Hulk Just Wanted a Banana 🍌 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-13T11:00:13-05:00",
-    "views": 53,
+    "views": 62,
     "likes": 6,
     "comments": 1,
     "duration_s": 38,
@@ -1760,7 +1937,7 @@
     "title": "Doctor Doom Became Thanos's HR Rep #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-14T19:47:02-05:00",
-    "views": 565,
+    "views": 570,
     "likes": 34,
     "comments": 1,
     "duration_s": 42,
@@ -1772,8 +1949,8 @@
     "title": "Thor Brought Doom a Goat 🐐 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-15T08:37:05-05:00",
-    "views": 194,
-    "likes": 7,
+    "views": 201,
+    "likes": 6,
     "comments": 3,
     "duration_s": 37,
     "url": "https://www.youtube.com/shorts/CFq9aAe6YH8"
@@ -1784,7 +1961,7 @@
     "title": "Aquaman vs Namor: Who Rules the Sea? 🔱 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-15T17:30:00-05:00",
-    "views": 24,
+    "views": 28,
     "likes": 1,
     "comments": 1,
     "duration_s": 30,
@@ -1796,7 +1973,7 @@
     "title": "Thor Got Stuck in Doom's Ceiling 🔨",
     "format": "Short",
     "published_at_et": "2026-12-16T13:01:37-05:00",
-    "views": 1227,
+    "views": 1255,
     "likes": 69,
     "comments": 3,
     "duration_s": 35,
@@ -1808,8 +1985,8 @@
     "title": "Hulk vs Doomsday: Who Wins? 💥 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-16T13:40:49-05:00",
-    "views": 167,
-    "likes": 13,
+    "views": 176,
+    "likes": 14,
     "comments": 1,
     "duration_s": 45,
     "url": "https://www.youtube.com/shorts/F3ZU7bJy8SA"
@@ -1820,7 +1997,7 @@
     "title": "Doom vs the Elf on the Shelf 🎄 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-16T13:43:39-05:00",
-    "views": 41,
+    "views": 46,
     "likes": 7,
     "comments": 1,
     "duration_s": 43,
@@ -1832,7 +2009,7 @@
     "title": "Doom vs el Elfo en el Estante 🎄 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-16T21:26:52-05:00",
-    "views": 185,
+    "views": 186,
     "likes": 10,
     "comments": 1,
     "duration_s": 43,
@@ -1844,8 +2021,8 @@
     "title": "Doom vs the Elf: Round Two 🎄",
     "format": "Short",
     "published_at_et": "2026-12-17T10:16:04-05:00",
-    "views": 917,
-    "likes": 33,
+    "views": 1008,
+    "likes": 40,
     "comments": 1,
     "duration_s": 31,
     "url": "https://www.youtube.com/shorts/j-EJjRBHHMs"
@@ -1856,7 +2033,7 @@
     "title": "Doom Watches Avengers: Doomsday 🍿",
     "format": "Short",
     "published_at_et": "2026-12-17T19:35:15-05:00",
-    "views": 963,
+    "views": 1041,
     "likes": 46,
     "comments": 1,
     "duration_s": 34,
@@ -1868,8 +2045,8 @@
     "title": "Doom Ve Avengers: Doomsday 🍿",
     "format": "Short",
     "published_at_et": "2026-12-17T21:09:40-05:00",
-    "views": 1251,
-    "likes": 68,
+    "views": 1307,
+    "likes": 69,
     "comments": 1,
     "duration_s": 34,
     "url": "https://www.youtube.com/shorts/0ORXEo84NmE"
@@ -1880,9 +2057,9 @@
     "title": "The Doctor Saved 300 People. The Board Sent Him a Bill.",
     "format": "Long-form",
     "published_at_et": "2026-12-18T10:30:53-05:00",
-    "views": 10,
-    "likes": 0,
-    "comments": null,
+    "views": 80,
+    "likes": 1,
+    "comments": 0,
     "duration_s": 528,
     "url": "https://www.youtube.com/watch?v=lzwO3avHadw"
    },
@@ -1892,8 +2069,8 @@
     "title": "Thanos vs Darkseid: Who Wins? 💥 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-18T14:19:00-05:00",
-    "views": 28,
-    "likes": 0,
+    "views": 90,
+    "likes": 1,
     "comments": 1,
     "duration_s": 34,
     "url": "https://www.youtube.com/shorts/rlXtd_5igxU"
@@ -1904,11 +2081,119 @@
     "title": "God Emperor Doom vs Thanos & More 👑",
     "format": "Short",
     "published_at_et": "2026-12-18T14:35:23-05:00",
-    "views": 935,
+    "views": 1099,
     "likes": 44,
-    "comments": null,
+    "comments": 2,
     "duration_s": 48,
     "url": "https://www.youtube.com/shorts/AYiLL7sJlVk"
+   },
+   {
+    "id": "eLfI0Lh2VZI",
+    "channel_slug": "multiverso-que-pasaria-si",
+    "title": "Doom vs el Beyonder: Secret Wars",
+    "format": "Short",
+    "published_at_et": "2026-12-18T23:46:58-05:00",
+    "views": 1506,
+    "likes": 52,
+    "comments": 1,
+    "duration_s": 46,
+    "url": "https://www.youtube.com/shorts/eLfI0Lh2VZI"
+   },
+   {
+    "id": "hAXPR-GgDHE",
+    "channel_slug": "multiverse-what-ifs",
+    "title": "Doctor Doom: The Rise Begins",
+    "format": "Short",
+    "published_at_et": "2026-12-19T08:11:40-05:00",
+    "views": 446,
+    "likes": 11,
+    "comments": 1,
+    "duration_s": 30,
+    "url": "https://www.youtube.com/shorts/hAXPR-GgDHE"
+   },
+   {
+    "id": "5pZ3k595zVM",
+    "channel_slug": "multiverso-que-pasaria-si",
+    "title": "¿Y si Doom vive con Thor? ⚡",
+    "format": "Short",
+    "published_at_et": "2026-12-19T15:30:22-05:00",
+    "views": 1022,
+    "likes": 50,
+    "comments": 1,
+    "duration_s": 35,
+    "url": "https://www.youtube.com/shorts/5pZ3k595zVM"
+   },
+   {
+    "id": "ciHaUrV5S-w",
+    "channel_slug": "multiverse-what-ifs",
+    "title": "Superior Iron Man vs Doom?! #Shorts",
+    "format": "Short",
+    "published_at_et": "2026-12-19T16:55:38-05:00",
+    "views": 8796,
+    "likes": 145,
+    "comments": 2,
+    "duration_s": 70,
+    "url": "https://www.youtube.com/shorts/ciHaUrV5S-w"
+   },
+   {
+    "id": "b_y4Vr-v3ek",
+    "channel_slug": "multiverse-what-ifs",
+    "title": "Red Hulk vs Doom on Battleworld?! #Shorts",
+    "format": "Short",
+    "published_at_et": "2026-12-20T07:00:16-05:00",
+    "views": 18581,
+    "likes": 315,
+    "comments": 0,
+    "duration_s": 66,
+    "url": "https://www.youtube.com/shorts/b_y4Vr-v3ek"
+   },
+   {
+    "id": "n15KaDiZT8M",
+    "channel_slug": "multiverso-que-pasaria-si",
+    "title": "¿Red Hulk vs Doom en Battleworld? 🔥",
+    "format": "Short",
+    "published_at_et": "2026-12-20T08:25:08-05:00",
+    "views": 2040,
+    "likes": 67,
+    "comments": 1,
+    "duration_s": 66,
+    "url": "https://www.youtube.com/shorts/n15KaDiZT8M"
+   },
+   {
+    "id": "5M6tQriS3LQ",
+    "channel_slug": "crossover-clash",
+    "title": "Spider-Man vs Batman: Who Wins? 💥",
+    "format": "Short",
+    "published_at_et": "2026-12-20T08:28:34-05:00",
+    "views": 92,
+    "likes": 3,
+    "comments": 1,
+    "duration_s": 45,
+    "url": "https://www.youtube.com/shorts/5M6tQriS3LQ"
+   },
+   {
+    "id": "gal9mz0FYYo",
+    "channel_slug": "multiverse-what-ifs",
+    "title": "Rune King Thor vs Doom?! #Shorts",
+    "format": "Short",
+    "published_at_et": "2026-12-20T17:00:20-05:00",
+    "views": 3818,
+    "likes": 119,
+    "comments": 3,
+    "duration_s": 61,
+    "url": "https://www.youtube.com/shorts/gal9mz0FYYo"
+   },
+   {
+    "id": "5bUdCvK4R2w",
+    "channel_slug": "multiverse-what-ifs",
+    "title": "Doom vs the Beyonder: Secret Wars",
+    "format": "Short",
+    "published_at_et": "2026-12-21T07:00:09-05:00",
+    "views": 1850,
+    "likes": 32,
+    "comments": 0,
+    "duration_s": 59,
+    "url": "https://www.youtube.com/shorts/5bUdCvK4R2w"
    }
   ],
   "channels": {
@@ -1916,83 +2201,75 @@
     "has_data": true,
     "platform": "YouTube",
     "summary": {
-     "uploads": 19,
-     "shorts": 18,
+     "uploads": 24,
+     "shorts": 23,
      "long_form": 1,
-     "sum_views": 14983,
-     "avg_views_per_upload": 788.6,
-     "median_views": 917,
-     "sum_likes_known": 648,
+     "sum_views": 48979,
+     "avg_views_per_upload": 2040.8,
+     "median_views": 1070.0,
+     "sum_likes_known": 1280,
      "likes_unknown_uploads": 0,
-     "like_rate_pct": 4.32,
-     "like_rate_basis_uploads": 19,
-     "sum_comments_known": 25,
-     "comments_unknown_uploads": 4,
-     "engagement_rate_pct": 4.49,
-     "avg_duration_s": 66.3,
-     "shorts_views": 14973,
-     "long_form_views": 10,
+     "like_rate_pct": 2.61,
+     "like_rate_basis_uploads": 24,
+     "sum_comments_known": 34,
+     "comments_unknown_uploads": 0,
+     "engagement_rate_pct": 2.68,
+     "avg_duration_s": 64.4,
+     "shorts_views": 48899,
+     "long_form_views": 80,
      "first_upload_et": "2026-12-05T22:34:50-05:00",
-     "latest_upload_et": "2026-12-18T14:35:23-05:00",
-     "active_span_days": 12.7,
-     "uploads_per_week": 10.5,
-     "median_gap_hours": 17.5,
-     "days_since_latest_upload": 0.3,
+     "latest_upload_et": "2026-12-21T07:00:09-05:00",
+     "active_span_days": 15.4,
+     "uploads_per_week": 10.94,
+     "median_gap_hours": 14.9,
+     "days_since_latest_upload": 0.7,
      "top_performers": [
+      {
+       "id": "b_y4Vr-v3ek",
+       "title": "Red Hulk vs Doom on Battleworld?! #Shorts",
+       "views": 18581,
+       "likes": 315,
+       "published_at_et": "2026-12-20T07:00:16-05:00",
+       "channel_slug": "multiverse-what-ifs"
+      },
+      {
+       "id": "ciHaUrV5S-w",
+       "title": "Superior Iron Man vs Doom?! #Shorts",
+       "views": 8796,
+       "likes": 145,
+       "published_at_et": "2026-12-19T16:55:38-05:00",
+       "channel_slug": "multiverse-what-ifs"
+      },
+      {
+       "id": "gal9mz0FYYo",
+       "title": "Rune King Thor vs Doom?! #Shorts",
+       "views": 3818,
+       "likes": 119,
+       "published_at_et": "2026-12-20T17:00:20-05:00",
+       "channel_slug": "multiverse-what-ifs"
+      },
+      {
+       "id": "5bUdCvK4R2w",
+       "title": "Doom vs the Beyonder: Secret Wars",
+       "views": 1850,
+       "likes": 32,
+       "published_at_et": "2026-12-21T07:00:09-05:00",
+       "channel_slug": "multiverse-what-ifs"
+      },
       {
        "id": "jqxwEusu4OY",
        "title": "Thor Moved Back In With Doctor Doom... as His Generator ⚡ #Shorts",
-       "views": 1528,
-       "likes": 54,
+       "views": 1533,
+       "likes": 55,
        "published_at_et": "2026-12-11T09:10:34-05:00",
-       "channel_slug": "multiverse-what-ifs"
-      },
-      {
-       "id": "Ddh9TXTNwzU",
-       "title": "What If Thanos WITH THE GAUNTLET Challenged GOD EMPEROR Doom? 💀 #Shorts",
-       "views": 1506,
-       "likes": 50,
-       "published_at_et": "2026-12-06T19:00:18-05:00",
-       "channel_slug": "multiverse-what-ifs"
-      },
-      {
-       "id": "4Qa-MSRZpkA",
-       "title": "Doctor Doom Became a Mall Santa and Took Over the North Pole 🎅 #Shorts",
-       "views": 1253,
-       "likes": 64,
-       "published_at_et": "2026-12-09T14:36:33-05:00",
-       "channel_slug": "multiverse-what-ifs"
-      },
-      {
-       "id": "G8L7P8tcu34",
-       "title": "Thor Got Stuck in Doom's Ceiling 🔨",
-       "views": 1227,
-       "likes": 69,
-       "published_at_et": "2026-12-16T13:01:37-05:00",
-       "channel_slug": "multiverse-what-ifs"
-      },
-      {
-       "id": "q8fMym5Fbhw",
-       "title": "What If Doctor Doom Got the Infinity GAUNTLET? Who wins? 💎",
-       "views": 1205,
-       "likes": 40,
-       "published_at_et": "2026-12-05T22:34:50-05:00",
        "channel_slug": "multiverse-what-ifs"
       }
      ],
      "bottom_performers": [
       {
-       "id": "lzwO3avHadw",
-       "title": "The Doctor Saved 300 People. The Board Sent Him a Bill.",
-       "views": 10,
-       "likes": 0,
-       "published_at_et": "2026-12-18T10:30:53-05:00",
-       "channel_slug": "multiverse-what-ifs"
-      },
-      {
        "id": "0_Pkayt9W1o",
        "title": "Doom vs the Elf on the Shelf 🎄 #Shorts",
-       "views": 41,
+       "views": 46,
        "likes": 7,
        "published_at_et": "2026-12-16T13:43:39-05:00",
        "channel_slug": "multiverse-what-ifs"
@@ -2000,86 +2277,86 @@
       {
        "id": "hhQ29iErBw8",
        "title": "Doctor Doom vs the Self-Checkout... Hulk Just Wanted a Banana 🍌 #Shorts",
-       "views": 53,
+       "views": 62,
        "likes": 6,
        "published_at_et": "2026-12-13T11:00:13-05:00",
        "channel_slug": "multiverse-what-ifs"
       },
       {
-       "id": "CFq9aAe6YH8",
-       "title": "Thor Brought Doom a Goat 🐐 #Shorts",
-       "views": 194,
-       "likes": 7,
-       "published_at_et": "2026-12-15T08:37:05-05:00",
-       "channel_slug": "multiverse-what-ifs"
-      },
-      {
-       "id": "QwBKpf8254M",
-       "title": "Doctor Doom Joined a Dating App and Bought It When She Unmatched Him 💚 #Shorts",
-       "views": 402,
-       "likes": 15,
-       "published_at_et": "2026-12-10T12:06:59-05:00",
+       "id": "lzwO3avHadw",
+       "title": "The Doctor Saved 300 People. The Board Sent Him a Bill.",
+       "views": 80,
+       "likes": 1,
+       "published_at_et": "2026-12-18T10:30:53-05:00",
        "channel_slug": "multiverse-what-ifs"
       }
      ],
      "earlier_half": {
-      "uploads": 9,
-      "avg_views": 1071
+      "uploads": 12,
+      "avg_views": 896.5
      },
      "recent_half": {
-      "uploads": 9,
-      "avg_views": 545
+      "uploads": 12,
+      "avg_views": 3185.1
      },
-     "recent_vs_earlier_pct": -49.1
+     "recent_vs_earlier_pct": 255.3
     }
    },
    "crossover-clash": {
     "has_data": true,
     "platform": "YouTube",
     "summary": {
-     "uploads": 4,
-     "shorts": 4,
+     "uploads": 5,
+     "shorts": 5,
      "long_form": 0,
-     "sum_views": 238,
-     "avg_views_per_upload": 59.5,
-     "median_views": 26.0,
-     "sum_likes_known": 14,
+     "sum_views": 405,
+     "avg_views_per_upload": 81.0,
+     "median_views": 90,
+     "sum_likes_known": 19,
      "likes_unknown_uploads": 0,
-     "like_rate_pct": 5.88,
-     "like_rate_basis_uploads": 4,
-     "sum_comments_known": 4,
+     "like_rate_pct": 4.69,
+     "like_rate_basis_uploads": 5,
+     "sum_comments_known": 5,
      "comments_unknown_uploads": 0,
-     "engagement_rate_pct": 7.56,
-     "avg_duration_s": 35.5,
-     "shorts_views": 238,
+     "engagement_rate_pct": 5.93,
+     "avg_duration_s": 37.4,
+     "shorts_views": 405,
      "long_form_views": 0,
      "first_upload_et": "2026-12-13T11:11:24-05:00",
-     "latest_upload_et": "2026-12-18T14:19:00-05:00",
-     "active_span_days": 5.1,
-     "uploads_per_week": 5.46,
-     "median_gap_hours": 48.6,
-     "days_since_latest_upload": 0.4,
+     "latest_upload_et": "2026-12-20T08:28:34-05:00",
+     "active_span_days": 6.9,
+     "uploads_per_week": 5.08,
+     "median_gap_hours": 45.4,
+     "days_since_latest_upload": 1.6,
      "top_performers": [
       {
        "id": "F3ZU7bJy8SA",
        "title": "Hulk vs Doomsday: Who Wins? 💥 #Shorts",
-       "views": 167,
-       "likes": 13,
+       "views": 176,
+       "likes": 14,
        "published_at_et": "2026-12-16T13:40:49-05:00",
+       "channel_slug": "crossover-clash"
+      },
+      {
+       "id": "5M6tQriS3LQ",
+       "title": "Spider-Man vs Batman: Who Wins? 💥",
+       "views": 92,
+       "likes": 3,
+       "published_at_et": "2026-12-20T08:28:34-05:00",
        "channel_slug": "crossover-clash"
       },
       {
        "id": "rlXtd_5igxU",
        "title": "Thanos vs Darkseid: Who Wins? 💥 #Shorts",
-       "views": 28,
-       "likes": 0,
+       "views": 90,
+       "likes": 1,
        "published_at_et": "2026-12-18T14:19:00-05:00",
        "channel_slug": "crossover-clash"
       },
       {
        "id": "3ow8mBJZ9SU",
        "title": "Aquaman vs Namor: Who Rules the Sea? 🔱 #Shorts",
-       "views": 24,
+       "views": 28,
        "likes": 1,
        "published_at_et": "2026-12-15T17:30:00-05:00",
        "channel_slug": "crossover-clash"
@@ -2105,7 +2382,7 @@
       {
        "id": "3ow8mBJZ9SU",
        "title": "Aquaman vs Namor: Who Rules the Sea? 🔱 #Shorts",
-       "views": 24,
+       "views": 28,
        "likes": 1,
        "published_at_et": "2026-12-15T17:30:00-05:00",
        "channel_slug": "crossover-clash"
@@ -2113,70 +2390,86 @@
       {
        "id": "rlXtd_5igxU",
        "title": "Thanos vs Darkseid: Who Wins? 💥 #Shorts",
-       "views": 28,
-       "likes": 0,
+       "views": 90,
+       "likes": 1,
        "published_at_et": "2026-12-18T14:19:00-05:00",
-       "channel_slug": "crossover-clash"
-      },
-      {
-       "id": "F3ZU7bJy8SA",
-       "title": "Hulk vs Doomsday: Who Wins? 💥 #Shorts",
-       "views": 167,
-       "likes": 13,
-       "published_at_et": "2026-12-16T13:40:49-05:00",
        "channel_slug": "crossover-clash"
       }
      ],
      "earlier_half": {
       "uploads": 2,
-      "avg_views": 21.5
+      "avg_views": 23.5
      },
      "recent_half": {
       "uploads": 2,
-      "avg_views": 97.5
+      "avg_views": 91.0
      },
-     "recent_vs_earlier_pct": 353.5
+     "recent_vs_earlier_pct": 287.2
     }
    },
    "multiverso-que-pasaria-si": {
     "has_data": true,
     "platform": "YouTube",
     "summary": {
-     "uploads": 2,
-     "shorts": 2,
+     "uploads": 5,
+     "shorts": 5,
      "long_form": 0,
-     "sum_views": 1436,
-     "avg_views_per_upload": 718,
-     "median_views": 718.0,
-     "sum_likes_known": 78,
+     "sum_views": 6061,
+     "avg_views_per_upload": 1212.2,
+     "median_views": 1307,
+     "sum_likes_known": 248,
      "likes_unknown_uploads": 0,
-     "like_rate_pct": 5.43,
-     "like_rate_basis_uploads": 2,
-     "sum_comments_known": 2,
+     "like_rate_pct": 4.09,
+     "like_rate_basis_uploads": 5,
+     "sum_comments_known": 5,
      "comments_unknown_uploads": 0,
-     "engagement_rate_pct": 5.57,
-     "avg_duration_s": 38.5,
-     "shorts_views": 1436,
+     "engagement_rate_pct": 4.17,
+     "avg_duration_s": 44.8,
+     "shorts_views": 6061,
      "long_form_views": 0,
      "first_upload_et": "2026-12-16T21:26:52-05:00",
-     "latest_upload_et": "2026-12-17T21:09:40-05:00",
-     "active_span_days": 1.0,
-     "uploads_per_week": 14.17,
-     "median_gap_hours": 23.7,
-     "days_since_latest_upload": 1.1,
+     "latest_upload_et": "2026-12-20T08:25:08-05:00",
+     "active_span_days": 3.5,
+     "uploads_per_week": 10.12,
+     "median_gap_hours": 20.3,
+     "days_since_latest_upload": 1.6,
      "top_performers": [
+      {
+       "id": "n15KaDiZT8M",
+       "title": "¿Red Hulk vs Doom en Battleworld? 🔥",
+       "views": 2040,
+       "likes": 67,
+       "published_at_et": "2026-12-20T08:25:08-05:00",
+       "channel_slug": "multiverso-que-pasaria-si"
+      },
+      {
+       "id": "eLfI0Lh2VZI",
+       "title": "Doom vs el Beyonder: Secret Wars",
+       "views": 1506,
+       "likes": 52,
+       "published_at_et": "2026-12-18T23:46:58-05:00",
+       "channel_slug": "multiverso-que-pasaria-si"
+      },
       {
        "id": "0ORXEo84NmE",
        "title": "Doom Ve Avengers: Doomsday 🍿",
-       "views": 1251,
-       "likes": 68,
+       "views": 1307,
+       "likes": 69,
        "published_at_et": "2026-12-17T21:09:40-05:00",
+       "channel_slug": "multiverso-que-pasaria-si"
+      },
+      {
+       "id": "5pZ3k595zVM",
+       "title": "¿Y si Doom vive con Thor? ⚡",
+       "views": 1022,
+       "likes": 50,
+       "published_at_et": "2026-12-19T15:30:22-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
       },
       {
        "id": "LxgsTWnu-uk",
        "title": "Doom vs el Elfo en el Estante 🎄 #Shorts",
-       "views": 185,
+       "views": 186,
        "likes": 10,
        "published_at_et": "2026-12-16T21:26:52-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
@@ -2186,16 +2479,24 @@
       {
        "id": "LxgsTWnu-uk",
        "title": "Doom vs el Elfo en el Estante 🎄 #Shorts",
-       "views": 185,
+       "views": 186,
        "likes": 10,
        "published_at_et": "2026-12-16T21:26:52-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
       },
       {
+       "id": "5pZ3k595zVM",
+       "title": "¿Y si Doom vive con Thor? ⚡",
+       "views": 1022,
+       "likes": 50,
+       "published_at_et": "2026-12-19T15:30:22-05:00",
+       "channel_slug": "multiverso-que-pasaria-si"
+      },
+      {
        "id": "0ORXEo84NmE",
        "title": "Doom Ve Avengers: Doomsday 🍿",
-       "views": 1251,
-       "likes": 68,
+       "views": 1307,
+       "likes": 69,
        "published_at_et": "2026-12-17T21:09:40-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
       }
@@ -2209,25 +2510,25 @@
      "uploads": 11,
      "shorts": 11,
      "long_form": 0,
-     "sum_views": 580,
-     "avg_views_per_upload": 52.7,
+     "sum_views": 584,
+     "avg_views_per_upload": 53.1,
      "median_views": 45,
      "sum_likes_known": 17,
      "likes_unknown_uploads": 0,
-     "like_rate_pct": 2.93,
+     "like_rate_pct": 2.91,
      "like_rate_basis_uploads": 11,
      "sum_comments_known": 7,
-     "comments_unknown_uploads": 4,
-     "engagement_rate_pct": 4.14,
+     "comments_unknown_uploads": 0,
+     "engagement_rate_pct": 4.11,
      "avg_duration_s": 50.6,
-     "shorts_views": 580,
+     "shorts_views": 584,
      "long_form_views": 0,
      "first_upload_et": "2026-11-20T11:43:29-05:00",
      "latest_upload_et": "2026-12-05T22:26:27-05:00",
      "active_span_days": 15.4,
      "uploads_per_week": 4.98,
      "median_gap_hours": 32.6,
-     "days_since_latest_upload": 13.0,
+     "days_since_latest_upload": 16.1,
      "top_performers": [
       {
        "id": "UAAHJgFTqqE",
@@ -2240,7 +2541,7 @@
       {
        "id": "C5unSO4krn4",
        "title": "He Died So They Could Live 💔 Titans of Ash & Frost Ep. 2 #shorts",
-       "views": 109,
+       "views": 111,
        "likes": 3,
        "published_at_et": "2026-11-22T15:26:13-05:00",
        "channel_slug": "nuvo-cuts"
@@ -2248,7 +2549,7 @@
       {
        "id": "ne7q3PgWBQg",
        "title": "Lava Titan vs Ice Titan Ep. 1 🔥🧊 Who Wins? #shorts",
-       "views": 94,
+       "views": 96,
        "likes": 5,
        "published_at_et": "2026-11-20T11:43:29-05:00",
        "channel_slug": "nuvo-cuts"
@@ -2294,33 +2595,17 @@
        "likes": 0,
        "published_at_et": "2026-12-01T19:13:10-05:00",
        "channel_slug": "nuvo-cuts"
-      },
-      {
-       "id": "4RNubemczgw",
-       "title": "Quantum Computer vs Your Bank's Encryption. Who wins? #shorts",
-       "views": 11,
-       "likes": 0,
-       "published_at_et": "2026-12-05T22:26:27-05:00",
-       "channel_slug": "nuvo-cuts"
-      },
-      {
-       "id": "06RWU-LK8JQ",
-       "title": "Don't Blink. (Night 1) #Shorts",
-       "views": 24,
-       "likes": 1,
-       "published_at_et": "2026-11-29T08:57:20-05:00",
-       "channel_slug": "nuvo-cuts"
       }
      ],
      "earlier_half": {
       "uploads": 5,
-      "avg_views": 96.6
+      "avg_views": 97.4
      },
      "recent_half": {
       "uploads": 5,
       "avg_views": 14.6
      },
-     "recent_vs_earlier_pct": -84.9
+     "recent_vs_earlier_pct": -85.0
     }
    },
    "miami-moms": {
@@ -2335,30 +2620,30 @@
      "uploads": 8,
      "shorts": 8,
      "long_form": 0,
-     "sum_views": 206,
-     "avg_views_per_upload": 25.8,
-     "median_views": 19.0,
-     "sum_likes_known": 17,
+     "sum_views": 218,
+     "avg_views_per_upload": 27.2,
+     "median_views": 21.5,
+     "sum_likes_known": 19,
      "likes_unknown_uploads": 0,
-     "like_rate_pct": 8.25,
+     "like_rate_pct": 8.72,
      "like_rate_basis_uploads": 8,
      "sum_comments_known": 8,
      "comments_unknown_uploads": 0,
-     "engagement_rate_pct": 12.14,
-     "avg_duration_s": 56,
-     "shorts_views": 206,
+     "engagement_rate_pct": 12.39,
+     "avg_duration_s": 56.0,
+     "shorts_views": 218,
      "long_form_views": 0,
      "first_upload_et": "2026-11-28T17:51:07-05:00",
      "latest_upload_et": "2026-12-06T09:01:02-05:00",
      "active_span_days": 7.6,
      "uploads_per_week": 7.34,
      "median_gap_hours": 29.7,
-     "days_since_latest_upload": 12.6,
+     "days_since_latest_upload": 15.6,
      "top_performers": [
       {
        "id": "jBHAQ9L9OW0",
        "title": "Pompeii Was NOT Destroyed by Lava 🌋 | History After Dark with Scarlett #Shorts",
-       "views": 69,
+       "views": 71,
        "likes": 5,
        "published_at_et": "2026-11-28T17:51:07-05:00",
        "channel_slug": "history-after-dark"
@@ -2374,23 +2659,23 @@
       {
        "id": "h8lVc9yaj7E",
        "title": "Cleopatra: Closer to the Moon Landing Than the Pyramids 🌙 | History After Dark with Scarlett #Shorts",
-       "views": 27,
-       "likes": 3,
+       "views": 29,
+       "likes": 4,
        "published_at_et": "2026-12-01T21:10:38-05:00",
        "channel_slug": "history-after-dark"
       },
       {
        "id": "fKUaV9pl7NI",
        "title": "Unsolved: Who Set Up 2Pac? #Shorts | History After Dark with Scarlett",
-       "views": 20,
-       "likes": 1,
+       "views": 23,
+       "likes": 2,
        "published_at_et": "2026-12-03T08:37:04-05:00",
        "channel_slug": "history-after-dark"
       },
       {
        "id": "HAyftFIdJ8g",
        "title": "Rome Didn't Fall in 476. The East Lasted Until 1453",
-       "views": 18,
+       "views": 20,
        "likes": 1,
        "published_at_et": "2026-12-05T19:56:47-05:00",
        "channel_slug": "history-after-dark"
@@ -2406,47 +2691,31 @@
        "channel_slug": "history-after-dark"
       },
       {
-       "id": "e8GnK1_utu4",
-       "title": "Was the Holy Grail Ever Hidden in Petra? 🏺 | History After Dark with Scarlett #Shorts",
-       "views": 16,
-       "likes": 2,
-       "published_at_et": "2026-12-01T08:09:02-05:00",
-       "channel_slug": "history-after-dark"
-      },
-      {
        "id": "LCNdJ0pIF4U",
        "title": "Why Do 95% of Egyptians Live on Less Than 5% of the Land?",
-       "views": 16,
+       "views": 17,
        "likes": 1,
        "published_at_et": "2026-12-05T16:10:59-05:00",
        "channel_slug": "history-after-dark"
       },
       {
-       "id": "HAyftFIdJ8g",
-       "title": "Rome Didn't Fall in 476. The East Lasted Until 1453",
+       "id": "e8GnK1_utu4",
+       "title": "Was the Holy Grail Ever Hidden in Petra? 🏺 | History After Dark with Scarlett #Shorts",
        "views": 18,
-       "likes": 1,
-       "published_at_et": "2026-12-05T19:56:47-05:00",
-       "channel_slug": "history-after-dark"
-      },
-      {
-       "id": "fKUaV9pl7NI",
-       "title": "Unsolved: Who Set Up 2Pac? #Shorts | History After Dark with Scarlett",
-       "views": 20,
-       "likes": 1,
-       "published_at_et": "2026-12-03T08:37:04-05:00",
+       "likes": 2,
+       "published_at_et": "2026-12-01T08:09:02-05:00",
        "channel_slug": "history-after-dark"
       }
      ],
      "earlier_half": {
       "uploads": 4,
-      "avg_views": 36.8
+      "avg_views": 38.2
      },
      "recent_half": {
       "uploads": 4,
-      "avg_views": 14.8
+      "avg_views": 16.2
      },
-     "recent_vs_earlier_pct": -59.9
+     "recent_vs_earlier_pct": -57.5
     }
    },
    "flipped-classics": {
@@ -2458,71 +2727,76 @@
     "has_data": false,
     "platform": "Instagram & X (Hollywood Studio)",
     "summary": null
+   },
+   "comics-lane-truth": {
+    "has_data": false,
+    "platform": "YouTube Shorts (real comic panels)",
+    "summary": null
    }
   },
   "all": {
    "summary": {
-    "uploads": 44,
-    "shorts": 43,
+    "uploads": 53,
+    "shorts": 52,
     "long_form": 1,
-    "sum_views": 17443,
-    "avg_views_per_upload": 396.4,
-    "median_views": 81.5,
-    "sum_likes_known": 774,
+    "sum_views": 56247,
+    "avg_views_per_upload": 1061.3,
+    "median_views": 180,
+    "sum_likes_known": 1583,
     "likes_unknown_uploads": 0,
-    "like_rate_pct": 4.44,
-    "like_rate_basis_uploads": 44,
-    "sum_comments_known": 46,
-    "comments_unknown_uploads": 8,
-    "engagement_rate_pct": 4.7,
-    "avg_duration_s": 56.5,
-    "shorts_views": 17433,
-    "long_form_views": 10,
+    "like_rate_pct": 2.81,
+    "like_rate_basis_uploads": 53,
+    "sum_comments_known": 59,
+    "comments_unknown_uploads": 0,
+    "engagement_rate_pct": 2.92,
+    "avg_duration_s": 55.9,
+    "shorts_views": 56167,
+    "long_form_views": 80,
     "first_upload_et": "2026-11-20T11:43:29-05:00",
-    "latest_upload_et": "2026-12-18T14:35:23-05:00",
-    "active_span_days": 28.1,
-    "uploads_per_week": 10.95,
-    "median_gap_hours": 12.8,
-    "days_since_latest_upload": 0.3,
+    "latest_upload_et": "2026-12-21T07:00:09-05:00",
+    "active_span_days": 30.8,
+    "uploads_per_week": 12.04,
+    "median_gap_hours": 10.8,
+    "days_since_latest_upload": 0.7,
     "top_performers": [
      {
-      "id": "jqxwEusu4OY",
-      "title": "Thor Moved Back In With Doctor Doom... as His Generator ⚡ #Shorts",
-      "views": 1528,
-      "likes": 54,
-      "published_at_et": "2026-12-11T09:10:34-05:00",
+      "id": "b_y4Vr-v3ek",
+      "title": "Red Hulk vs Doom on Battleworld?! #Shorts",
+      "views": 18581,
+      "likes": 315,
+      "published_at_et": "2026-12-20T07:00:16-05:00",
       "channel_slug": "multiverse-what-ifs"
      },
      {
-      "id": "Ddh9TXTNwzU",
-      "title": "What If Thanos WITH THE GAUNTLET Challenged GOD EMPEROR Doom? 💀 #Shorts",
-      "views": 1506,
-      "likes": 50,
-      "published_at_et": "2026-12-06T19:00:18-05:00",
+      "id": "ciHaUrV5S-w",
+      "title": "Superior Iron Man vs Doom?! #Shorts",
+      "views": 8796,
+      "likes": 145,
+      "published_at_et": "2026-12-19T16:55:38-05:00",
       "channel_slug": "multiverse-what-ifs"
      },
      {
-      "id": "4Qa-MSRZpkA",
-      "title": "Doctor Doom Became a Mall Santa and Took Over the North Pole 🎅 #Shorts",
-      "views": 1253,
-      "likes": 64,
-      "published_at_et": "2026-12-09T14:36:33-05:00",
+      "id": "gal9mz0FYYo",
+      "title": "Rune King Thor vs Doom?! #Shorts",
+      "views": 3818,
+      "likes": 119,
+      "published_at_et": "2026-12-20T17:00:20-05:00",
       "channel_slug": "multiverse-what-ifs"
      },
      {
-      "id": "0ORXEo84NmE",
-      "title": "Doom Ve Avengers: Doomsday 🍿",
-      "views": 1251,
-      "likes": 68,
-      "published_at_et": "2026-12-17T21:09:40-05:00",
+      "id": "n15KaDiZT8M",
+      "title": "¿Red Hulk vs Doom en Battleworld? 🔥",
+      "views": 2040,
+      "likes": 67,
+      "published_at_et": "2026-12-20T08:25:08-05:00",
       "channel_slug": "multiverso-que-pasaria-si"
      },
      {
-      "id": "G8L7P8tcu34",
-      "title": "Thor Got Stuck in Doom's Ceiling 🔨",
-      "views": 1227,
-      "likes": 69,
-      "published_at_et": "2026-12-16T13:01:37-05:00",
+      "id": "5bUdCvK4R2w",
+      "title": "Doom vs the Beyonder: Secret Wars",
+      "views": 1850,
+      "likes": 32,
+      "published_at_et": "2026-12-21T07:00:09-05:00",
       "channel_slug": "multiverse-what-ifs"
      }
     ],
@@ -2550,34 +2824,119 @@
       "likes": 1,
       "published_at_et": "2026-12-06T09:01:02-05:00",
       "channel_slug": "history-after-dark"
-     },
-     {
-      "id": "1za2MLump4U",
-      "title": "He Came Back For All Of Them. (Night 2) #Shorts",
-      "views": 10,
-      "likes": 0,
-      "published_at_et": "2026-12-01T19:13:10-05:00",
-      "channel_slug": "nuvo-cuts"
-     },
-     {
-      "id": "lzwO3avHadw",
-      "title": "The Doctor Saved 300 People. The Board Sent Him a Bill.",
-      "views": 10,
-      "likes": 0,
-      "published_at_et": "2026-12-18T10:30:53-05:00",
-      "channel_slug": "multiverse-what-ifs"
      }
     ],
     "earlier_half": {
-     "uploads": 22,
-     "avg_views": 200.5
+     "uploads": 26,
+     "avg_views": 322.2
     },
     "recent_half": {
-     "uploads": 22,
-     "avg_views": 592.3
+     "uploads": 26,
+     "avg_views": 1782.2
     },
-    "recent_vs_earlier_pct": 195.4
+    "recent_vs_earlier_pct": 453.1
    }
   }
+ },
+ "production_competition": {
+  "as_of_et": "2026-12-21T23:58:00-05:00",
+  "description": "Head-to-head 2-vs-2 production eval: shared 4-station production line vs self-contained per-channel bots. Judged on output quality, redo rate, and YouTube views.",
+  "four_station_production_line": {
+   "channels": [
+    "multiverse-what-ifs",
+    "multiverso-que-pasaria-si"
+   ],
+   "per_channel": {
+    "multiverse-what-ifs": {
+     "subscribers": 90,
+     "channel_views": 40187,
+     "public_uploads": 24,
+     "sum_likes": 1280
+    },
+    "multiverso-que-pasaria-si": {
+     "subscribers": 13,
+     "channel_views": 5970,
+     "public_uploads": 5,
+     "sum_likes": 248
+    }
+   },
+   "subscribers": 103,
+   "channel_views": 46157,
+   "sum_video_views": 55040,
+   "public_uploads": 29,
+   "uploads_last_7_days": 17,
+   "uploads_today": 1,
+   "sum_likes": 1528,
+   "first_pass_qa_pass_rate": null,
+   "redo_count": null
+  },
+  "self_contained_bots": {
+   "channels": [
+    "comics-lane-truth",
+    "crossover-clash"
+   ],
+   "per_channel": {
+    "comics-lane-truth": {
+     "subscribers": null,
+     "channel_views": 0,
+     "public_uploads": 0,
+     "sum_likes": 0
+    },
+    "crossover-clash": {
+     "subscribers": 3,
+     "channel_views": 367,
+     "public_uploads": 5,
+     "sum_likes": 19
+    }
+   },
+   "subscribers": 3,
+   "channel_views": 367,
+   "sum_video_views": 405,
+   "public_uploads": 5,
+   "uploads_last_7_days": 4,
+   "uploads_today": 0,
+   "sum_likes": 19,
+   "first_pass_qa_pass_rate": null,
+   "redo_count": null
+  },
+  "qa_note": "First-pass QA pass rate and redo count are not recorded in any studio log yet, so they are left null rather than estimated."
+ },
+ "goals": {
+  "monetization_target": "20M Shorts views in 90 days (ahead of Feb 1, 2027, when the Shorts threshold rises to 20M) plus 4,000 long-form watch hours",
+  "shorts_views_target": 20000000,
+  "window_days": 90,
+  "long_form_watch_hours_target": 4000,
+  "current_public_shorts_views_all_channels": 56167,
+  "note": "Current figure is the sum of lifetime public views on tracked Shorts across all studio YouTube channels, not a rolling 90-day Shorts-feed count."
+ },
+ "weekly_schedule": {
+  "range": "Tue Dec 22 – Sun Dec 27, 2026",
+  "slots": "7:00 AM ET & 5:00 PM ET",
+  "channels": [
+   "Multiverse What Ifs",
+   "Comics Lane Truth",
+   "Multiverso ¿Qué Pasaría Si?"
+  ],
+  "rules": "Max 2 Shorts/day per channel, ≥8 h gap, Gabriel approves every Short before it goes Public.",
+  "tue_dec_22": {
+   "multiverse_what_ifs": [
+    "7:00 AM: Doctor Doom Hosts an Open House?! (ready for review)",
+    "5:00 PM: Avengers: Doomsday What-If matchup (MCU clips + comic panels)"
+   ],
+   "multiverso_que_pasaria_si": [
+    "7:00 AM: Spanish mirror of Superior Iron Man vs Doom?!",
+    "5:00 PM: Spanish mirror of Rune King Thor vs Doom?!"
+   ],
+   "comics_lane_truth": [
+    "7:00 AM: Secret Wars (2015) Issue #1 (Part 1, building now)",
+    "5:00 PM: Secret Wars (2015) Issue #2"
+   ]
+  },
+  "wed_dec_23_to_sun_dec_27": {
+   "multiverse_what_ifs": "2/day on Avengers: Doomsday & Secret Wars What-Ifs; hybrid MCU movie clips + real comic panels",
+   "multiverso_que_pasaria_si": "2/day strict Spanish mirrors of each Multiverse What Ifs Short",
+   "comics_lane_truth": "7:00 AM: Secret Wars (2015) #3–#7 in order; 5:00 PM: Battleworld domains + 1984 vs 2015 Secret Wars; Sunday: stitch Parts 1–5 into a long-form compilation for watch hours"
+  },
+  "status": "Proposed plan pending Gabriel's lock-in."
  }
 }
