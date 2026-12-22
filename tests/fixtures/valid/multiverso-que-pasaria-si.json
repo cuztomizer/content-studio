@@ -1,0 +1,40 @@
+{
+  "channel_slug": "multiverso-que-pasaria-si",
+  "episode_id": "doom-dmv-es-example",
+  "language": "es",
+  "format": "dub",
+  "is_dub": true,
+  "pinned_source_video": "published/multiverse-what-ifs/doom-dmv-example/final.mp4",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "es-DO-EmilioNeural"},
+    {"speaker": "Doctor Doom", "role": "character", "voice_id": "es-MX-JorgeNeural"},
+    {"speaker": "Thor", "role": "character", "voice_id": "es-ES-DarioNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "¿Y si el Doctor Doom dirigiera el DMV?"},
+    {"speaker": "Doctor Doom", "text": "Toma un número. Doom no espera."},
+    {"speaker": "Thor", "text": "Solo quería una licencia."},
+    {"speaker": "Doctor Doom", "text": "Suscríbete... o enfrenta mi ira."}
+  ],
+  "closer": {
+    "text": "Suscríbete... o enfrenta mi ira.",
+    "speaker": "Doctor Doom"
+  },
+  "video": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "caption_margins": {"left": 90, "right": 90},
+    "widescreen_framing": "full_bleed_9x16_subject_centered",
+    "clips": [
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_bleed_9x16_subject_centered"}
+    ]
+  },
+  "audio": {
+    "music_source": "youtube_audio_library",
+    "qa_report": {
+      "passed": true,
+      "integrated_lufs": -14.0,
+      "true_peak_dbtp": -1.4
+    }
+  }
+}

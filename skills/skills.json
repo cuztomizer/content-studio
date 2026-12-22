@@ -967,6 +967,12 @@
   ],
   "custom_studio_skills": [
     {
+      "station": "channel-and-profile-setup",
+      "skill": "studio-channel-profile-setup",
+      "local_path": "skills/channel-and-profile-setup/studio-channel-profile-setup",
+      "custom": true
+    },
+    {
       "station": "script-and-story",
       "skill": "studio-shorts-script-brief",
       "local_path": "skills/script-and-story/studio-shorts-script-brief",

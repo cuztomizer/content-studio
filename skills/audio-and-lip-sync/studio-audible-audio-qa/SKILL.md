@@ -20,9 +20,10 @@ Exit code 0 = PASS, 1 = FAIL. It checks:
 5. No silent stretch longer than 2.5 s, and audio is not silent for >90% of the runtime.
 
 ## Also check by hand
-- Listen to the start, middle, and end (including the closer line). Voices are intelligible over music.
+- Listen to the start, middle, and end (including the closer line when the channel has one). Voices are intelligible over music.
 - Music is from the channel's allowed library only (Multiverse: YouTube Audio Library only; no Pixabay, no code-generated scores).
 - No static, hiss or crackle, especially under the closer.
+- On Multiverse What Ifs / Multiverso, confirm Doctor Doom himself speaks the signature closer. On Comics Lane Truth, confirm the Short ends on the last story beat with no CTA and no Doom closer.
 
 ## Rule
 A video that fails this check is **never** sent for approval or published. Fix the audio, re-export, and run it again. Attach `audio_qa.json` to the QA report.

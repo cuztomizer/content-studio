@@ -1,10 +1,11 @@
-# Comic-Panel Recaps Runbook (draft)
+# Comics Lane Truth Runbook (draft)
 
-**Status: planned.** Nothing is published until the owner has created the channel and the pass line below is written down. The first Shorts are a pilot, made by hand with the skills the studio already has.
+**Status: channel live** at [@comicslanetruth](https://www.youtube.com/@comicslanetruth) (`UC0sx8Nhw-RDfvFj2TK7yDmg`). The first Shorts are a pilot, made by hand with the skills the studio already has. Profile refresh follows the [Channel & Profile Setup Pipeline](../../pipelines/channel-setup-pipeline.md).
 
 ## 0. Before the first upload
 - **Page source (owner).** Confirm where page images come from and that a cropped panel is still sharp at 1080 px wide. Press reports say Marvel Unlimited's library import closes on 2026-12-21 and that its successor app does not allow screenshots. No page image goes in this repo.
-- **Channel (owner).** The owner creates the channel and decides its account. See [Channel & Account Groupings](../../docs/ACCOUNT_GROUPINGS.md).
+- **Channel.** Comics Lane Truth is live at `@comicslanetruth`. Account placement: [Channel & Account Groupings](../../docs/ACCOUNT_GROUPINGS.md).
+- **Channel profile.** Banner, avatar, bio and display-name changes go through the Channel & Profile Setup bot: owner review in chat, then YouTube Studio, then a live check of `youtube.com/@comicslanetruth`.
 - **Pass line, written before upload 1.** Suggested: after 14 Shorts, **go** if median day-7 views reach 3x the flagship's at the same age. **Stop** if they are below the flagship's, at any copyright strike, or at two blocked uploads. Otherwise make 10 more and read it again. The owner sets the final numbers.
 - **Log** in place (step 8).
 
@@ -15,7 +16,7 @@
 ## 2. Script (Station 1)
 - About **375-600 words** for 100-160 s. One narrator, third person, past tense. No "you", no questions to the viewer, no quoted dialogue.
 - Default outline (a starting point, not a gate): the story's strangest fact first, with the character's name; rewind on "because"; the threat; the rule; the stakes said aloud; two or three try-and-fail steps; the big move; a twist or bigger threat in the last 15-25 s; stop.
-- Checked: the main answer comes after **70%** of the runtime; no call to action.
+- Checked: the main answer comes after **70%** of the runtime; the Short ends on the final story beat or twist; **no call to action and no Doom closer**.
 - Write one line per panel: about 8 words, with the page and panel it sits on.
 - Draft 3 titles (one named character, present-tense verb, the event; under 40 characters), a thumbnail concept and a description.
 
@@ -32,15 +33,16 @@
 
 ## 5. Assembly & QA (Station 4)
 - Final 1080x1920, 30 fps. Captions from the word timings.
-- QA against the Style Guide: 0 bars, 0 blurred borders, 0 full pages, 0 static panels; no caption gap over 0.5 s; first word within 0.1 s; ends within 0.5 s of the last story word; no closer.
-- `studio-final-assembly-qa`, skipping its closer and lip-sync checks. Re-run audible-audio QA on the final file.
+- QA against the Style Guide: 0 bars, 0 blurred borders, 0 full pages, 0 static panels; no caption gap over 0.5 s; first word within 0.1 s; ends within 0.5 s of the last story word; **no CTA and no Doom closer**.
+- `studio-final-assembly-qa`: confirm the Short ends on the final story beat or twist with no CTA. Skip lip-sync checks. Re-run audible-audio QA on the final file.
+- Run `python3 scripts/preflight_check.py --channel comic-panel-recaps --manifest <episode_manifest.json>` against [channel.json](channel.json).
 
 ## 6. Pre-publish approval (mandatory)
 - Send the owner in chat: final video, custom thumbnail, title (+ alternates), description, QA results.
 - Wait for an explicit OK. Never auto-publish.
 
 ## 7. Publish & spacing
-- At most **1 Short a day** during the pilot; at least **8 hours** since the last Short on the channel.
+- Twice daily: **7:00 AM ET** and **5:00 PM ET**; at most **2 Shorts a day**; at least **8 hours** since the last Short on the channel.
 - Check on the first upload whether YouTube added dubbed audio tracks. YouTube can refuse to dub speech that is too fast.
 
 ## 8. After publishing: log every Short

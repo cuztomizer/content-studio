@@ -1,0 +1,32 @@
+{
+  "channel_slug": "multiverse-what-ifs",
+  "episode_id": "ciHaUrV5S-w",
+  "language": "en",
+  "format": "recap",
+  "narration_only": true,
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "Doctor Doom watched the council argue, then the chamber went silent."},
+    {"speaker": "Narrator", "text": "The vote ended before anyone noticed Doom had already left."}
+  ],
+  "closer": null,
+  "video": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "caption_margins": {"left": 90, "right": 90},
+    "widescreen_framing": "full_bleed_9x16_subject_centered",
+    "clips": [
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_bleed_9x16_subject_centered"}
+    ]
+  },
+  "audio": {
+    "music_source": "youtube_audio_library",
+    "qa_report": {
+      "passed": true,
+      "integrated_lufs": -14.0,
+      "true_peak_dbtp": -1.2
+    }
+  }
+}

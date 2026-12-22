@@ -1,0 +1,27 @@
+{
+  "channel_slug": "multiverse-what-ifs",
+  "episode_id": "bad-blurred-bars",
+  "language": "en",
+  "format": "story",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"},
+    {"speaker": "Doctor Doom", "role": "character", "voice_id": "en-US-ChristopherNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Doctor Doom", "text": "Subscribe... or face my displeasure."}
+  ],
+  "closer": {
+    "text": "Subscribe... or face my displeasure.",
+    "speaker": "Doctor Doom"
+  },
+  "video": {
+    "caption_margins": {"left": 90, "right": 90},
+    "widescreen_framing": "full_width_blurred_bg",
+    "clips": [
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_width_blurred_bg"}
+    ]
+  },
+  "audio": {
+    "qa_report": {"passed": true, "integrated_lufs": -14.0, "true_peak_dbtp": -1.2}
+  }
+}

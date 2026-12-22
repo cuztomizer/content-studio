@@ -3,6 +3,7 @@
 ## 1. Source & script (Station 1: Script & Story)
 - Pick a Multiverse What Ifs Short that Gabriel approved/published.
 - Translate and adapt the dialogue into natural Spanish; adapt title, description and comment into Spanish.
+- End with **Doctor Doom himself** saying `"Suscríbete... o enfrenta mi ira."` Never assign that line to a narrator or another character. Never copy Doom's closer onto another channel.
 
 ## 2. Optional punch-up
 - Check the Spanish jokes still land; adjust wording rather than translating literally.
@@ -19,7 +20,8 @@
 - Mix to about -14 LUFS; run audible-audio QA. Must PASS.
 
 ## 5. Assembly & QA (Station 4)
-- Final 1080x1920 30 fps export; check Spanish audio, captions and on-screen text; re-run audio QA.
+- Final 1080x1920 30 fps export; check Spanish audio, captions and on-screen text; Doom's Spanish closer last, spoken by Doctor Doom; re-run audio QA.
+- Pin the original published English source footage path and run `python3 scripts/preflight_check.py --channel multiverso-que-pasaria-si --manifest <episode_manifest.json>`.
 
 ## 6. Pre-publish approval (mandatory)
 - Send Gabriel in chat: video, thumbnail, Spanish title, description, comment draft, QA results. Wait for his OK.
