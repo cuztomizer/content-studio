@@ -63,7 +63,7 @@
 ## 8. After publishing: log every Short
 - Before upload: story source (series, issue), subject, checklist score with proof, opening type (strangest panel first, or story order), test arm (summary or full story) and, for both kinds, the film tie (with its link); for a summary, X; length, words per minute.
 - After: views at day 1, 7 and 28; any claim, block or strike.
-- Studio-only numbers ("viewed vs swiped away", average percentage viewed, subscribers gained, views by audio language) go in the private store, never in this repo.
+- Studio-only numbers ("viewed vs swiped away", average percentage viewed, subscribers gained, views by audio language) go in the private store, never in this repo. Channel-level watch-hour totals may be published on the observability dashboard.
 - **Any copyright strike: stop and tell the owner. Any blocked upload: log it; no re-upload.**
 - Never delete a live video or comment unless the owner clearly says to.
 

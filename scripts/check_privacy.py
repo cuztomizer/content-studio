@@ -7,6 +7,12 @@ The scanner looks for:
 - vault IDs
 - API keys and tokens
 - bot UUIDs
+- actual YouTube Studio revenue or earnings
+- per-video watch time and other Studio-only metrics in docs/data.json
+
+Channel-level YouTube Analytics watch-hour totals in docs/data.json are
+explicitly allowed. Secrets, tokens, emails, PII, revenue, and earnings stay
+blocked.
 
 Usage:
   python3 scripts/check_privacy.py
@@ -17,6 +23,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import subprocess
 import sys
@@ -102,6 +109,31 @@ QUERY_SECRET_RE = re.compile(
     r"(?i)(?:api[_-]?key|access[_-]?token)=([A-Za-z0-9_-]{16,})"
 )
 BEARER_RE = re.compile(r"(?i)\bBearer\s+([A-Za-z0-9._\-+/=]{20,})")
+ACTUAL_REVENUE_RE = re.compile(
+    r'(?i)"(?:revenue_usd|estimatedRevenue|estimated_revenue|earnings_usd|earnings)"\s*:\s*'
+    r'(?!null\b)(-?\d+(?:\.\d+)?)'
+)
+DATA_JSON_PATH = "docs/data.json"
+PER_VIDEO_STUDIO_KEYS = (
+    "estimatedMinutesWatched",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "watch_time",
+    "watchTime",
+    "watch_hours",
+    "impressions",
+    "click_through_rate",
+    "ctr",
+)
+ACTUAL_STUDIO_MONEY_KEYS = (
+    "revenue_usd",
+    "shorts_rpm_usd",
+    "shorts_cpm_usd",
+    "long_form_rpm_usd",
+    "long_form_cpm_usd",
+    "estimatedRevenue",
+    "earnings_usd",
+)
 
 PLACEHOLDER_VALUES = {
     "your-api-key",
@@ -321,6 +353,87 @@ def scan_text(path: str, text: str) -> list[Finding]:
                     Finding(path, line_no, "bot_uuid", f"uuid-like identifier {redact(value)}")
                 )
 
+        revenue_match = ACTUAL_REVENUE_RE.search(line)
+        if revenue_match:
+            findings.append(
+                Finding(
+                    path,
+                    line_no,
+                    "revenue_or_earnings",
+                    f"actual revenue or earnings {redact(revenue_match.group(1))}",
+                )
+            )
+
+    findings.extend(scan_data_json(path, text))
+    return findings
+
+
+def scan_data_json(path: str, text: str) -> list[Finding]:
+    """Allow channel-level watch-hour totals; block other Studio-only metrics."""
+    normalized = path.replace("\\", "/")
+    if normalized != DATA_JSON_PATH:
+        return []
+    stripped = text.lstrip()
+    if not stripped.startswith("{"):
+        return []
+    try:
+        data = json.loads(text)
+    except json.JSONDecodeError:
+        return []
+    if not isinstance(data, dict):
+        return []
+
+    findings: list[Finding] = []
+    for video in data.get("videos") or []:
+        if not isinstance(video, dict):
+            continue
+        video_id = video.get("id") or "unknown"
+        for key in PER_VIDEO_STUDIO_KEYS:
+            if key in video and video.get(key) not in (None, ""):
+                findings.append(
+                    Finding(
+                        DATA_JSON_PATH,
+                        1,
+                        "studio_metric",
+                        f"per-video {key} is not allowed for {video_id}",
+                    )
+                )
+
+    monetization = data.get("monetization") or {}
+    for row in monetization.get("channels") or []:
+        if not isinstance(row, dict):
+            continue
+        watch_hours = row.get("watch_hours")
+        if watch_hours is None:
+            continue
+        if not isinstance(watch_hours, dict):
+            findings.append(
+                Finding(
+                    DATA_JSON_PATH,
+                    1,
+                    "studio_metric",
+                    f"watch_hours for {row.get('slug') or 'unknown'} must be a channel-level object",
+                )
+            )
+
+    revenue = data.get("revenue") or {}
+    for row in revenue.get("channels") or []:
+        if not isinstance(row, dict):
+            continue
+        actual = row.get("actual_youtube_studio") or {}
+        if not isinstance(actual, dict):
+            continue
+        slug = row.get("slug") or "unknown"
+        for key in ACTUAL_STUDIO_MONEY_KEYS:
+            if actual.get(key) is not None:
+                findings.append(
+                    Finding(
+                        DATA_JSON_PATH,
+                        1,
+                        "revenue_or_earnings",
+                        f"actual YouTube Studio {key} must stay null for {slug}",
+                    )
+                )
     return findings
 
 
@@ -402,7 +515,11 @@ def scan_diff(root: Path, base_ref: str) -> list[Finding]:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Scan tracked files and optional PR diffs for private emails, vault IDs, tokens, and bot UUIDs."
+        description=(
+            "Scan tracked files and optional PR diffs for private emails, vault IDs, "
+            "tokens, bot UUIDs, revenue, and earnings. Channel-level watch-hour "
+            "totals in docs/data.json are allowed."
+        )
     )
     parser.add_argument(
         "--diff",
