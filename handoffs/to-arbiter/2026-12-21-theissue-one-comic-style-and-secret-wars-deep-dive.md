@@ -13,7 +13,7 @@ channel: comics-lane-truth, multiverse-what-ifs
 **Requested by:** Gabriel Jimenez (Dec 21, 2026)
 **Decision:** Gabriel wants **Comics Lane Truth** (`@comicslanetruth`) to **100% adopt `@theissue_one`'s pure comic-panel style** and build a full serialized **Secret Wars Deep Dive** slate.
 
-## Full Catalog: All 18 Unique Reference Videos Gabriel Sent (Dec 20–21, 2026)
+## Full Catalog: All 20 Unique Reference Videos Gabriel Sent (Dec 20–21, 2026)
 
 Public metadata fetched without logging in (yt-dlp `--no-cookies`), snapshot taken late on Dec 21, 2026 (ET). Counts move over time. "Lane" is the best-fit channel: **CLT** = Comics Lane Truth (100% pure comic-panel canon style), **MWI** = Multiverse What Ifs (What-If / Doomsday framing, hybrid MCU movie clips + real comic panels).
 
@@ -50,6 +50,18 @@ Public metadata fetched without logging in (yt-dlp `--no-cookies`), snapshot tak
 
 **Top overall performer:** `TllWM_A6Q3E` Deleted POST CREDIT SCENE (4.76M views, 88.6K likes) — a 31-second Doomsday post-credit hook.
 
+### C. YouTube — sent late Mon Dec 21, 2026 (2 unique: 1 long-form + 1 Short)
+
+| # | Creator | Title | Views | Likes | Comments | Length | Uploaded | URL | Best-fit lane |
+|---|---|---|---|---|---|---|---|---|---|
+| 19 | CapeConix (@CapeConix) | The Only Creature Doctor Doom Is Afraid Of (And It’s Already In The MCU) — Ghost Rider / Zarathos vs Doctor Doom (Champions #16, Doomed 2099, One World Under Doom #9, Mephisto & Cynthia von Doom, MCU / Avengers: Doomsday ties) | 624,141 | 3,106 | 160 | 8:57 (537s) | 2026-12-03 | https://youtu.be/2fBQYW6nw88 | MWI — 8–9 min long-form deep dive + Short adaptation; CLT — canon lore |
+| 20 | Melody Wave (@멜로디웨이브) | Superior Iron Man vs. Doctor Doom | 171,646 | 2,692 | 29 | 25s | 2026-12-20 | https://youtube.com/shorts/oSF431zh2XY | MWI — Superior Iron Man vs Doom matchup (tight sub-30s cut) |
+
+**Notes on #19–#20:**
+- **#19 CapeConix** is long-form (8:57), not a Short. It bridges pure comic canon (Ghost Rider / Zarathos, Champions #16, Doomed 2099, One World Under Doom #9, Mephisto & Cynthia von Doom) into MCU / Avengers: Doomsday speculation, and passed 624K views within ~18 days of upload. It is the clearest blueprint so far for 8–9 minute deep dives that stack long-form watch hours.
+- **#20 Melody Wave** is a 25-second Superior Iron Man vs Doctor Doom matchup that reached ~172K views within about a day of upload, which shows tight sub-30s matchup cuts are performing right now.
+- A fresh public metadata check late on Dec 21 (yt-dlp no-cookies) showed #19 at 624,196 views / 3,107 likes and #20 at 171,646 views / 2,694 likes; the table keeps the counts recorded when Gabriel sent them.
+
 *(Paired with earlier study `2026-12-20-thelorehorse-secret-wars-study` — https://www.instagram.com/reel/DhHcINlA-4B/, 57,051 likes.)*
 
 ## Gabriel's Direction from the Dec 21, 2026 Call
@@ -58,6 +70,13 @@ Public metadata fetched without logging in (yt-dlp `--no-cookies`), snapshot tak
 - **Comics Lane Truth:** needs to **start releasing right away**, using the **100% comic-panel style** of @theissue_one (Gabriel: "a lot of the last ones I sent you, I think they're 100% comic style, that I think we should 100% adopt").
 - Gabriel asked that every reference video he sent be logged so Claude/Arbiter and the studio can research how they performed and why.
 - Gabriel's Secret Wars Deep Dive idea for Comics Lane Truth (issue-by-issue, Battleworld domains, 1984 vs 2015) is detailed below.
+
+### Late Dec 21, 2026 Directives
+
+- **Reference videos are not just study samples.** Gabriel said the viral references he sends are proven story concepts to adapt into our own original Shorts and 8–9 minute long-form videos. Many creators are copying the same stories from one another because they are getting views and the format is working. Example: build our own original version of the CapeConix Ghost Rider / Doctor Doom story (#19).
+- **Monetization target:** 20M Shorts views in 90 days (ahead of YouTube's February 1 threshold change), **plus** stacking 4,000 long-form watch hours through 8–9 minute deep dives and serialized compilations.
+- **Movie clips + comics + storyline is the winning combination.** Gabriel asked how to get more movie clips, because movie clips blended with comic panels and a strong storyline is working very well.
+- **Priority operational unlock:** build an **indexed MCU movie-clip vault in OneDrive**, sourced only from official studio trailers, TV spots, and official Movieclips uploads, tagged by character, action, emotion, and use case, so Multiverse What Ifs can consistently blend crisp HD movie clips with real comic panels.
 
 ## Observed `@theissue_one` Craft Playbook (From Video Analysis of `DgbCR6DRsrP`)
 
@@ -78,6 +97,9 @@ Public metadata fetched without logging in (yt-dlp `--no-cookies`), snapshot tak
 
 ## Action Requested from Claude / Arbiter
 
-1. Ingest **all 18 reference videos** above (14 Instagram Reels from Dec 21 + 4 YouTube Shorts from Dec 20) into the learning layer alongside the `@thelorehorse` study, and analyze why the top performers won: `TllWM_A6Q3E` (4.76M views), `DhM4q9Rger1` (30K likes), `NcZjRR1Tjhc` (1.70M views), `L8IKtc8a4M8` (1.62M views), and `DgbCR6DRsrP` (20.9K likes, 5x–15x the other original Issue One Reels).
+1. Ingest **all 20 reference videos** above (14 Instagram Reels from Dec 21 + 4 YouTube Shorts from Dec 20 + the CapeConix long-form video and Melody Wave Short from late Dec 21) into the learning layer alongside the `@thelorehorse` study, and analyze why the top performers won: `TllWM_A6Q3E` (4.76M views), `DhM4q9Rger1` (30K likes), `NcZjRR1Tjhc` (1.70M views), `L8IKtc8a4M8` (1.62M views), and `DgbCR6DRsrP` (20.9K likes, 5x–15x the other original Issue One Reels).
 2. Open a Pull Request updating the **Comics Lane Truth** Style Guide, Runbook, and production recipes to lock in the `@theissue_one` format (cold-open climax, tight 9:16 crops, 2.5D parallax/zooms, centered single-word pop captions, zero-SFX orchestral bed, hard-cut loop ending) and add the Issue-by-Issue / Battleworld Domains / 1984-vs-2015 series templates.
 3. Study the four Doomsday YouTube Shorts and the Battleworld/Doomsday Reels for **Multiverse What Ifs** hook and topic patterns that pair MCU movie clips with real comic panels, and propose What-If angles without changing the well-running 4-station pipeline's core mechanics.
+4. Treat the reference videos as **proven story concepts to adapt**, not only as style samples: propose original Shorts and 8–9 minute long-form adaptations of the top performers (starting with our own original Ghost Rider / Doctor Doom story based on #19), with the MCU movie clips and comic panels each adaptation needs.
+5. Break down the structure and pacing of #19 (CapeConix, 8:57) as a template for 8–9 minute long-form deep dives that build toward 4,000 long-form watch hours, and of #20 (25s Superior Iron Man vs Doom) for tight sub-30s matchup Shorts.
+6. Support the **indexed MCU movie-clip vault in OneDrive** (Content Studio/MCU Clip Vault, character subfolders, manifest.json tagged by character, action, emotion, and use case) as the priority operational unlock for blending HD MCU clips with real comic panels on Multiverse What Ifs.
