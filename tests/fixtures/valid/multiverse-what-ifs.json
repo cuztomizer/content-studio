@@ -4,6 +4,10 @@
   "language": "en",
   "format": "story",
   "is_dub": false,
+  "hook": {
+    "first_2_seconds": "What if Doctor Doom ran the DMV?",
+    "household_mcu_name": "Doctor Doom"
+  },
   "speakers": [
     {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"},
     {"speaker": "Doctor Doom", "role": "character", "voice_id": "en-US-ChristopherNeural"},
@@ -13,10 +17,10 @@
     {"speaker": "Narrator", "text": "What if Doctor Doom ran the DMV?"},
     {"speaker": "Doctor Doom", "text": "Take a number. Doom does not wait."},
     {"speaker": "Thor", "text": "I only wanted a license."},
-    {"speaker": "Doctor Doom", "text": "Subscribe... or face my displeasure."}
+    {"speaker": "Doctor Doom", "text": "Doom wins. The room belongs to him now."}
   ],
   "closer": {
-    "text": "Subscribe... or face my displeasure.",
+    "text": "Doom wins. The room belongs to him now.",
     "speaker": "Doctor Doom"
   },
   "video": {

@@ -1,7 +1,7 @@
 ---
 slug: audio-and-lipsync
 title: Audio & Voice
-version: 1.0.0
+version: 1.1.0
 lane: production
 bot: Audio & Voice
 updated: 2026-12-22
@@ -31,10 +31,10 @@ The station folder in this repo is `skills/audio-and-lip-sync/`. This persona sl
 
 ## Channel audio rules
 
-- **Multiverse What Ifs:** English voices as locked above. Doom closer spoken by Doom.
-- **Multiverso ¿Qué Pasaría Si?:** Spanish voices only. Same picture as the English source. Doom closer in Spanish, spoken by Doom.
-- **Comics Lane Truth:** dramatic narrator + sweeping orchestral music. **Zero SFX clutter.** No Doom closer.
-- **Crossover Clash:** distinct fighter voices, clear spoken winner, channel closer (never Doom's line).
+- **Multiverse What Ifs:** English voices as locked above. Story-specific closer; Doom gets the final cold word. Zero Subscribe CTA.
+- **Multiverso ¿Qué Pasaría Si?:** Spanish voices only. Same picture as the English source. Spanish story-specific closer, spoken by Doom. Zero Subscribe CTA.
+- **Comics Lane Truth:** dramatic narrator + sweeping orchestral music. **Zero SFX clutter.** No Doom closer. Story-specific closer, zero Subscribe CTA.
+- **Crossover Clash:** distinct fighter voices, clear spoken winner, story-specific closer (never Doom's line, never a Subscribe CTA).
 
 ## Masked characters and lip sync
 
@@ -47,7 +47,7 @@ The station folder in this repo is `skills/audio-and-lip-sync/`. This persona sl
 Before handoff, confirm:
 
 - Each line is on the locked voice for that speaker
-- Doom lines, including the closer where the channel requires it, are on the Doom voice
+- Doom lines, including the story-specific last word where the channel requires it, are on the Doom voice
 - Comics Lane Truth has no Doom closer and no SFX clutter
 - Spanish mirrors have no leftover English speech
 

@@ -5,16 +5,42 @@
   "language": "es",
   "status": "active",
   "closer": {
-    "text": "Suscríbete... o enfrenta mi ira.",
+    "type": "story_specific",
+    "required": true,
+    "subscribe_cta": false,
     "speaker_only": "Doctor Doom",
-    "notes": "Every Multiverso Short ends with Doctor Doom himself speaking this closer, including narration-only masters. A narrator never delivers it.",
-    "required": true
+    "require_doom_last_word": true,
+    "notes": "Spanish mirror of the English story-specific closer. Doctor Doom gets the win or the final cold word. Explain the stakes. Never a Subscribe CTA."
   },
-  "allow_cta": true,
+  "allow_cta": false,
   "forbidden_phrases": [
     "Subscribe... or face my displeasure.",
-    "Subscribe to Crossover Clash... for the next clash."
+    "Suscríbete... o enfrenta mi ira.",
+    "Subscribe to Crossover Clash... for the next clash.",
+    "face my displeasure",
+    "enfrenta mi ira"
   ],
+  "cadence": {
+    "shorts_per_day": 2,
+    "short_slots_et": ["07:00", "17:00"],
+    "min_hours_between_shorts": 8,
+    "long_form_per_day_min": 1,
+    "long_form_per_day_ramp": [1, 2]
+  },
+  "long_form": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "aspect": "16:9",
+    "burned_in_captions": false,
+    "require_srt": true,
+    "chapter_micro_payoffs": true
+  },
+  "comic_source": {
+    "required_host": "marvelcomicsapp.com",
+    "forbidden_hosts": ["read.marvel.com"],
+    "allow_ai_generated_comic_art": false
+  },
+  "face_safe_comic_panels": true,
   "voices": {
     "require_distinct_character_voices": true,
     "narrator_cannot_read_character_dialogue": true,
@@ -52,7 +78,10 @@
   "dub_rules": {
     "require_pinned_source_video": true,
     "source_channel_slug": "multiverse-what-ifs",
-    "notes": "Every episode must pin the exact original published English source footage path."
+    "reuse_english_picture": true,
+    "swap_only": ["spanish_vo", "captions", "thumbnail"],
+    "zero_duplicate_video_generation": true,
+    "notes": "Strictly mirror the finished Multiverse What Ifs English video. Swap only Spanish VO, captions, and thumbnail. Zero duplicate video generation. Pin the exact original published English source footage path."
   },
   "approval": {
     "require_owner_prepublish_approval": true,

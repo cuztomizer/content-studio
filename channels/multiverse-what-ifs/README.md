@@ -4,12 +4,12 @@
 |---|---|
 | Handle | [@MultiverseWhatIfs](https://www.youtube.com/channel/UCRbYHjbJT5u35Bpfda4BSUA) |
 | Channel ID | `UCRbYHjbJT5u35Bpfda4BSUA` |
-| Platform | YouTube Shorts |
+| Platform | YouTube Shorts and long-form |
 | Status | Active |
 | Studio | Multiverse Studio (orchestrates Script & Story, Visuals & Animation, Audio & Lip-Sync, Assembly & QA; Comedy Studio for punch-ups) |
-| Schedule | Twice daily, about 8 AM and 5 PM ET; max 2 Shorts/day; at least 8 hours between Shorts |
-| Publishing | Never auto-publish. Every Short goes to Gabriel in chat for approval first |
-| Closer | "Subscribe... or face my displeasure." Spoken **only by Doctor Doom**, in character. Never a narrator or another character. This line is exclusive to this channel (Spanish Doom delivery of `"Suscríbete... o enfrenta mi ira."` on @MultiversoQuePasariaSi only). Never reuse it on Comics Lane Truth, Crossover Clash, or any other channel |
+| Schedule | 2 Shorts/day at 7:00 AM ET and 5:00 PM ET; at least 8 hours between Shorts; at least 1 long-form/day, ramping to 1–2/day |
+| Publishing | Never auto-publish. Every video goes to Gabriel in chat for approval first |
+| Closer | Story-specific last line. Doctor Doom gets the win or the final cold word. Zero Subscribe CTA. Never use `"Subscribe... or face my displeasure."` |
 | Comments | Posted from the Multiverse What Ifs channel, never Nuvo Cuts. Thumbnails matter more than pinned comments |
 | Content mix | Straight Marvel comics recaps/explanations first, then What If scenarios built on them, plus funny Doom stories |
 

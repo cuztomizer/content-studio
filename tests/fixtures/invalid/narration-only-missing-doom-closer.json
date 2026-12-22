@@ -8,7 +8,7 @@
     {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"}
   ],
   "dialogue": [
-    {"speaker": "Narrator", "text": "Doctor Doom watched the council argue, then the chamber went silent."},
+    {"speaker": "Narrator", "text": "What if Doctor Doom watched the council argue, then the chamber went silent?"},
     {"speaker": "Narrator", "text": "The vote ended before anyone noticed Doom had already left."}
   ],
   "closer": null,

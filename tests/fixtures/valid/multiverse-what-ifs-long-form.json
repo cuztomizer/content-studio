@@ -1,0 +1,56 @@
+{
+  "channel_slug": "multiverse-what-ifs",
+  "episode_id": "secret-wars-1-what-if-long-form",
+  "language": "en",
+  "format": "long_form",
+  "is_long_form": true,
+  "comic_source": "https://www.marvelcomicsapp.com",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"},
+    {"speaker": "Doctor Doom", "role": "character", "voice_id": "en-US-ChristopherNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "What if Doctor Doom seized the last two Earths before the incursion ended?"},
+    {"speaker": "Doctor Doom", "text": "Doom wins. The Multiverse keeps one ruler."}
+  ],
+  "closer": {
+    "text": "Doom wins. The Multiverse keeps one ruler.",
+    "speaker": "Doctor Doom"
+  },
+  "chapters": [
+    {
+      "story_beat": "The last incursion begins as Earth-616 and Earth-1610 collide.",
+      "explanation": "If both Earths touch, both universes die, so every hero is racing an eight-hour clock.",
+      "curiosity_forward": "Doom is already moving while the heroes are still arguing."
+    },
+    {
+      "story_beat": "Doctor Doom takes the final word after the collision.",
+      "explanation": "Whoever holds the last Earth decides what survives.",
+      "curiosity_forward": "The next chapter shows what Doom does with a broken Multiverse."
+    }
+  ],
+  "srt": "published/multiverse-what-ifs/secret-wars-1-what-if-long-form/captions.srt",
+  "video": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "aspect": "16:9",
+    "burned_in_captions": false,
+    "clips": [
+      {
+        "id": "panel-01",
+        "source_aspect": "16:9",
+        "framing": "clean_widescreen",
+        "comic_source": "https://www.marvelcomicsapp.com",
+        "face_safe": true
+      }
+    ]
+  },
+  "audio": {
+    "music_source": "youtube_audio_library",
+    "qa_report": {
+      "passed": true,
+      "integrated_lufs": -14.0,
+      "true_peak_dbtp": -1.2
+    }
+  }
+}

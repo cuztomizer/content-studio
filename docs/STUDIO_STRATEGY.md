@@ -1,0 +1,80 @@
+# Studio Strategy Lock (December 22, 2026)
+
+Gabriel locked the studio-wide cadence, monetization target, comic-panel reuse flywheel, long-form retention structure, Shorts closer, and visual-framing rules on **December 22, 2026**. These rules apply to every active YouTube channel and override older closer or cadence notes in channel docs.
+
+This file is public-safe. It names channels, handles, and production rules only.
+
+## Active YouTube channels
+
+| Channel | Handle | Role in the flywheel |
+|---|---|---|
+| Comics Lane Truth | `@comicslanetruth` | Upstream straight-canon full-issue comic walkthroughs. Captures untouched real comic panels. |
+| Multiverse What Ifs | `@MultiverseWhatIfs` | Downstream What-If long-form and Shorts. Reuses Comics Lane Truth face-safe panels plus HD MCU clips. |
+| Multiverso ¿Qué Pasaría Si? | `@MultiversoQuePasariaSi` | Strict Spanish mirror of the finished Multiverse What Ifs English video. |
+| Crossover Clash | `@CrossoverClashes` | Cross-universe battle Shorts and long-form, on the same daily cadence. |
+
+## 1. Daily long-form cadence and monetization target
+
+Locked studio-wide cadence on **every** active YouTube channel above:
+
+- **At least 1 long-form video per day**, ramping to **1–2 long-form videos per day**.
+- **2 daily Shorts**, in the **7:00 AM ET** and **5:00 PM ET** slots, with an **8-hour minimum gap**.
+
+Goal: build watch hours toward YouTube's **8,000 watch-hour** monetization threshold. On **February 1, 2027**, the Partner Program entry path moves from 4,000 to **8,000 watch hours** or **20 million Shorts views**.
+
+YouTube stays the **#1 priority** across the 7 horizontal sectors:
+
+1. Comics
+2. Gaming
+3. Quick Comedy / Funnies
+4. Politics
+5. Famous People / Streamer & Celebrity Clips
+6. History
+7. Finance
+
+## 2. Upstream-to-downstream comic-panel reuse flywheel
+
+1. **Comics Lane Truth builds the straight-canon full-issue comic walkthrough first.** Start with *Secret Wars (2015) #1*, then the rest of *Secret Wars (2015)*, then Battleworld domains, then the 1990s *Age of Apocalypse* series starting with *Legion Quest* and Professor X.
+2. Capture **untouched real comic panels** from Marvel Comics powered by WEBTOON at [https://www.marvelcomicsapp.com](https://www.marvelcomicsapp.com). Never use AI-generated comic art. Never use legacy `read.marvel.com`.
+3. **Multiverse What Ifs reuses those captured face-safe comic panels** plus HD MCU movie clips to produce a paired What-If long-form episode off the same issue.
+4. **Multiverso ¿Qué Pasaría Si? strictly mirrors the finished Multiverse What Ifs English video.** Swap only Spanish VO, captions, and thumbnail. **Zero duplicate video generation.**
+
+## 3. Standing chapter-by-chapter long-form retention structure
+
+Every chapter in a long-form narration, not just the ending, weaves micro-payoffs:
+
+1. Land the story / canon beat.
+2. Spell out why it matters in plain, high-stakes terms, with no unexplained comic jargon (**explanation of the explanation**).
+3. Pump curiosity forward into the next chapter.
+
+This structure exists to maximize Average View Duration and watch hours.
+
+Long-form **16:9** videos (**1920×1080**, **30 fps**) stay clean widescreen with **NO burned-in captions**. Always generate and upload a matching **`.srt` closed-caption track**.
+
+## 4. Shorts retention, story-specific closer, dropped Subscribe CTA, and visual framing
+
+The spoken Subscribe CTA is **dropped on every active YouTube channel**:
+
+- Drop `"Subscribe... or face my displeasure."` on Multiverse What Ifs.
+- Drop `"Suscríbete... o enfrenta mi ira."` on Multiverso ¿Qué Pasaría Si?
+- Drop `"Subscribe to Crossover Clash... for the next clash."` on Crossover Clash.
+- Comics Lane Truth already ended with no Subscribe CTA; that stays locked.
+
+Every Short ends with a **tight, story-specific closer line** that:
+
+- explains the stakes (**explanation of the explanation**), and
+- either lands that episode's final mic-drop beat (**Doctor Doom gets the win / final cold word** on Multiverse What Ifs) or pumps up the **exact next part** in the story.
+
+Zero Subscribe CTA, so viewers do not swipe away.
+
+**Face-safe comic-panel framing:** never over-zoom into comic panels so tightly that characters' heads or faces get cropped off. Zoom out slightly so faces stay clearly visible and viewers feel they are walking through the real comic. Keep tight zoom-ins selective for key dramatic beats.
+
+**First-2-second MCU household-name hook** on Multiverse What Ifs Shorts. Analytics: **70–71% Stayed-to-Watch** for household names vs **49–60%** for obscure comic names.
+
+## Related docs
+
+- Channel index and closer table: [`channels/README.md`](../channels/README.md)
+- Channel configs: each active channel's `channel.json`
+- Personas: [`personas/README.md`](../personas/README.md)
+- Secret Wars canon: [`docs/SECRET_WARS_2015_BIBLE.md`](SECRET_WARS_2015_BIBLE.md)
+- Preflight validator: [`scripts/preflight_check.py`](../scripts/preflight_check.py)

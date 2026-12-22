@@ -11,10 +11,10 @@
   ],
   "dialogue": [
     {"speaker": "Narrator", "text": "Thanos versus Darkseid. Who wins?"},
-    {"speaker": "Narrator", "text": "Subscribe to Crossover Clash... for the next clash."}
+    {"speaker": "Narrator", "text": "The fight ends with one fighter still standing."}
   ],
   "closer": {
-    "text": "Subscribe to Crossover Clash... for the next clash.",
+    "text": "The fight ends with one fighter still standing.",
     "speaker": "Narrator"
   },
   "video": {

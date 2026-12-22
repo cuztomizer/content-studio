@@ -1,7 +1,7 @@
 ---
 slug: crossover-clash
 title: Crossover Clash
-version: 1.0.0
+version: 1.1.0
 lane: channel
 bot: Crossover Clash
 updated: 2026-12-22
@@ -25,20 +25,22 @@ Self-contained cross-universe battle Shorts. Each Short asks who wins, shows the
 ## Picture and sound
 
 - Full-bleed 1080x1920, 30 fps, subject-centered, zero blurred or letterbox bars.
+- Long-form: **1920×1080**, **30 fps**, clean 16:9, **NO burned-in captions**, matching `.srt` track.
+- Every long-form chapter lands the fight beat, explains why it matters, and pumps curiosity into the next chapter.
 - Both fighters on-model and together in shared shots.
+- Face-safe framing when comic panels appear: never crop heads or faces.
 - Distinct voices per speaker.
 - YouTube Audio Library music, -14 LUFS, true peak <= -1 dBTP.
 - Post-hoc lip sync is permanently banned.
 
 ## Closer
 
-End with **"Subscribe to Crossover Clash... for the next clash."**
-
-Never use Doctor Doom's Multiverse closer on this channel.
+Every Short ends with a tight, story-specific closer that names the winner and explains the stakes. **Zero Subscribe CTA.** Never use `"Subscribe to Crossover Clash... for the next clash."` Never use Doctor Doom's Multiverse closer on this channel.
 
 ## Schedule and approval
 
-- Twice daily slots are available at **7:00 AM ET** and **5:00 PM ET**, with at least 8 hours between Shorts.
+- Twice daily Shorts at **7:00 AM ET** and **5:00 PM ET**, with at least 8 hours between Shorts.
+- At least **1 long-form video per day**, ramping to **1–2/day**.
 - Every post needs the owner's OK in chat first. Never auto-publish.
 
 ## Lane boundaries
@@ -50,4 +52,5 @@ Never use Doctor Doom's Multiverse closer on this channel.
 ## Related docs
 
 - Channel folder: [`channels/crossover-clash/`](../channels/crossover-clash/README.md)
+- Studio strategy: [`docs/STUDIO_STRATEGY.md`](../docs/STUDIO_STRATEGY.md)
 - Upstream architect: [`personas/script-and-story.md`](script-and-story.md)

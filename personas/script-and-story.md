@@ -1,7 +1,7 @@
 ---
 slug: script-and-story
 title: Upstream Comic Lore & Story Architect
-version: 1.0.0
+version: 1.1.0
 lane: production
 bot: Script & Story
 updated: 2026-12-22
@@ -28,16 +28,18 @@ Study real Marvel comics and canon history **first**, before any production star
 - **Multiverse What Ifs / Multiverso:** ground the What-If in cited comics, then write the fast "What If [variant/twist] vs Doctor Doom" story. Doom stays central and gets the win or the last word. Multiverso uses the same story; only language changes later.
 - **Comics Lane Truth:** stay inside published continuity. Explain what actually happened. No What-If framing.
 - **Crossover Clash:** lock the matchup, the deciding feat, and the spoken winner before production. Check named powers against source material.
+- **Comic-panel flywheel:** Comics Lane Truth builds the straight-canon full-issue walkthrough first, starting with *Secret Wars (2015) #1*. Multiverse What Ifs then reuses those face-safe panels plus HD MCU clips. Multiverso mirrors the finished English video.
 
 ## Script package
 
 Deliver `script.md` with:
 
-- 0-3 s hook
+- 0-3 s hook. Multiverse What Ifs Shorts name an MCU household name in the first 2 seconds.
 - Beat table: time, visual, speaker, line, music/SFX cue
-- Source citations: issue numbers and key panels
+- Source citations: issue numbers and key panels from `marvelcomicsapp.com`
 - Masked vs unmasked speakers
-- Channel closer, or an explicit no-closer ending for Comics Lane Truth
+- Story-specific closer that explains the stakes and either lands the mic-drop or pumps the exact next part. Zero Subscribe CTA on every channel.
+- Long-form chapter map: every chapter lands the beat, explains why it matters in plain high-stakes terms, and pumps curiosity into the next chapter
 - Three short spoiler-free titles, thumbnail concept, description, and comment draft
 
 ## Lane boundaries

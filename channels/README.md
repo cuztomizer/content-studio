@@ -34,25 +34,27 @@ Future studios (Comedy, News) get a new folder from the template below. New YouT
 - Paid generation (e.g. Runway credits) only when Gabriel explicitly approves it for that job.
 - **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.** Masked characters (Doctor Doom, Doombots) keep a still metallic mask with voice-driven eye glow.
 
-## Channel closers (Gabriel, Dec 19, 2026)
+## Daily cadence (Gabriel, Dec 22, 2026)
 
-Use **only** the closer listed for that channel. Doctor Doom's signature line is channel-locked.
+Every active YouTube channel — Comics Lane Truth, Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, and Crossover Clash — ships:
 
-**`"Subscribe... or face my displeasure."` is exclusively Doctor Doom's signature line.**
-- Only **our Doctor Doom character** may speak it. A generic narrator, host, or any other character never says it.
-- It belongs **only** on Multiverse What Ifs (`@MultiverseWhatIfs`).
-- The Spanish counterpart `"Suscríbete... o enfrenta mi ira."` belongs **only** on Multiverso ¿Qué Pasaría Si? (`@MultiversoQuePasariaSi`), and **only when Doom himself is delivering it**.
-- Every Multiverse What Ifs / Multiverso Short ends with Doctor Doom himself speaking this closer, including narration-only masters. A narrator never delivers it.
-- Never use this slogan on Comics Lane Truth (`@comicslanetruth`), Crossover Clash (`@CrossoverClashes`), or any other channel.
+- at least **1 long-form video per day**, ramping to **1–2/day**
+- **2 daily Shorts** at **7:00 AM ET** and **5:00 PM ET**, with an **8-hour minimum gap**
+
+Long-form 16:9 videos are **1920×1080**, **30 fps**, clean widescreen, **NO burned-in captions**, with a matching `.srt` track. Full lock: [`docs/STUDIO_STRATEGY.md`](../docs/STUDIO_STRATEGY.md).
+
+## Channel closers (Gabriel, Dec 22, 2026)
+
+Spoken Subscribe CTAs are **dropped** on every active YouTube channel. Every Short ends with a tight, story-specific closer that explains the stakes and either lands the mic-drop or pumps the exact next part.
 
 | Channel | Handle | Closer | Who may speak it |
 |---|---|---|---|
-| Multiverse What Ifs | @MultiverseWhatIfs | `"Subscribe... or face my displeasure."` | **Doctor Doom only**, in character, as the last line |
-| Multiverso ¿Qué Pasaría Si? | @MultiversoQuePasariaSi | `"Suscríbete... o enfrenta mi ira."` | **Doctor Doom only**, in character, as the last line |
-| Crossover Clash | @CrossoverClashes | `"Subscribe to Crossover Clash... for the next clash."` | This channel's own closer. Never Doom's line |
-| Comics Lane Truth | @comicslanetruth | **None.** End on the final story beat or twist, with no CTA, so the Short loops | No closer speaker. Never Doom's line |
+| Multiverse What Ifs | @MultiverseWhatIfs | Story-specific last line. Doom gets the win or the final cold word. Zero Subscribe CTA | **Doctor Doom** for the final cold word |
+| Multiverso ¿Qué Pasaría Si? | @MultiversoQuePasariaSi | Spanish story-specific last line. Zero Subscribe CTA | **Doctor Doom** for the final cold word |
+| Crossover Clash | @CrossoverClashes | Story-specific closer that names the winner. Zero Subscribe CTA | This channel's narrator or declared winner voice. Never Doom's Multiverse line |
+| Comics Lane Truth | @comicslanetruth | Story-specific closer that explains the stakes or pumps the next part. Zero Subscribe CTA | Narrator. Never Doom's line |
 | History After Dark with Scarlett | @scarlettafterdk | `"Follow me... every map has a secret."` plus the follow end card | Scarlett Vale. Never Doom's line |
-| Every other channel or brand | see that folder | That channel's Style Guide / README only | Never Doom's line |
+| Every other channel or brand | see that folder | That channel's Style Guide / README only | Never a dropped Subscribe CTA from the four active YouTube channels |
 
 ---
 

@@ -2,7 +2,7 @@
 
 ## 1. Idea & script (Station 1: Script & Story)
 - Pick the Marvel vs DC matchup and decide the winner using the Thanos rule (with Stones = Thanos wins; without Stones = closer fight or opponent can win).
-- Script the battle beats, the turning point, the winner, and end with "Subscribe to Crossover Clash... for the next clash." Never use Doctor Doom's `"Subscribe... or face my displeasure."`
+- Script the battle beats, the turning point, the winner, and end with a story-specific closer that names the winner and explains the stakes. Zero Subscribe CTA. Never use Doctor Doom's Multiverse line.
 - Draft short titles, thumbnail concept, description, comment.
 - Hook and verdict (Style Guide): the first line starts by 0.3 s and asks the matchup, naming both fighters; cut to each fighter alone as it is named, by about 4 s. The last spoken line before the closer names the one winner in plain words.
 - List every power or feat the script states, with its source (film, comic or series), and check each one. On the benchmark, a disputed point or fact drew the top comment on its two best Shorts of the day. The Thanos rule and the locked outcome are not facts to check.
@@ -23,14 +23,14 @@
 - Run audible-audio QA. Must PASS.
 
 ## 5. Assembly & QA (Station 4)
-- Final 1080x1920 30 fps export; ffprobe check; contact sheet for on-model characters; lip-sync check; re-run audio QA.
+- Shorts: final 1080x1920 30 fps export. Long-form: 1920×1080 30 fps, no burned-in captions, matching `.srt`. ffprobe check; contact sheet for on-model characters; lip-sync check; re-run audio QA.
 - Declare the winner in the episode manifest and run `python3 scripts/preflight_check.py --channel crossover-clash --manifest <episode_manifest.json>`.
 
 ## 6. Pre-publish approval (mandatory)
 - Send Gabriel in chat: video, thumbnail, title, description, comment draft, QA results. Wait for his OK.
 
 ## 7. Publish & spacing
-- Post only after approval. Avoid posting right next to another Short on the same channel.
+- Post only after approval. Shorts slots: **7:00 AM ET** and **5:00 PM ET**, at least **8 hours** apart. Long-form: at least **1 per day**, ramping to **1–2/day**.
 
 ## 8. After publishing
 - Post the comment unpinned. Don't retry pins or pursue phone verification.

@@ -5,16 +5,80 @@
   "language": "en",
   "status": "active",
   "closer": {
-    "text": "Subscribe... or face my displeasure.",
+    "type": "story_specific",
+    "required": true,
+    "subscribe_cta": false,
     "speaker_only": "Doctor Doom",
-    "notes": "Every Multiverse What Ifs Short ends with Doctor Doom himself speaking this closer, including narration-only masters. A narrator never delivers it.",
-    "required": true
+    "require_doom_last_word": true,
+    "notes": "Every Short ends with a tight story-specific closer. Doctor Doom gets the win or the final cold word. Explain the stakes. Never a Subscribe CTA."
   },
-  "allow_cta": true,
+  "allow_cta": false,
   "forbidden_phrases": [
+    "Subscribe... or face my displeasure.",
     "Suscríbete... o enfrenta mi ira.",
-    "Subscribe to Crossover Clash... for the next clash."
+    "Subscribe to Crossover Clash... for the next clash.",
+    "face my displeasure",
+    "enfrenta mi ira"
   ],
+  "hook": {
+    "first_2_seconds_household_mcu_name": true,
+    "household_mcu_names": [
+      "Doctor Doom",
+      "Doom",
+      "Iron Man",
+      "Captain America",
+      "Thor",
+      "Hulk",
+      "Spider-Man",
+      "Black Widow",
+      "Hawkeye",
+      "Black Panther",
+      "Doctor Strange",
+      "Scarlet Witch",
+      "Vision",
+      "Thanos",
+      "Loki",
+      "Magneto",
+      "Wolverine",
+      "Deadpool",
+      "Captain Marvel",
+      "Ant-Man",
+      "Guardians of the Galaxy",
+      "Star-Lord",
+      "Groot",
+      "Rocket",
+      "Winter Soldier",
+      "Bucky",
+      "Falcon",
+      "War Machine",
+      "Nick Fury",
+      "Red Hulk",
+      "Shang-Chi"
+    ],
+    "notes": "First 2 seconds of every Multiverse What Ifs Short must name an MCU household name. Analytics: 70-71% Stayed-to-Watch for household names vs 49-60% for obscure comic names."
+  },
+  "cadence": {
+    "shorts_per_day": 2,
+    "short_slots_et": ["07:00", "17:00"],
+    "min_hours_between_shorts": 8,
+    "long_form_per_day_min": 1,
+    "long_form_per_day_ramp": [1, 2]
+  },
+  "long_form": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "aspect": "16:9",
+    "burned_in_captions": false,
+    "require_srt": true,
+    "chapter_micro_payoffs": true
+  },
+  "comic_source": {
+    "required_host": "marvelcomicsapp.com",
+    "forbidden_hosts": ["read.marvel.com"],
+    "allow_ai_generated_comic_art": false,
+    "reuse_face_safe_panels_from": "comic-panel-recaps"
+  },
+  "face_safe_comic_panels": true,
   "voices": {
     "require_distinct_character_voices": true,
     "narrator_cannot_read_character_dialogue": true,

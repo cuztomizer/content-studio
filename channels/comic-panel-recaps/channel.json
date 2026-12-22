@@ -7,12 +7,47 @@
   ],
   "language": "en",
   "status": "active",
-  "closer": null,
+  "closer": {
+    "type": "story_specific",
+    "required": true,
+    "subscribe_cta": false,
+    "notes": "Every Short ends with a tight story-specific closer that explains the stakes and either lands the final story beat or pumps the exact next part. Never a Subscribe CTA. Never a Doctor Doom closer."
+  },
   "allow_cta": false,
   "forbidden_phrases": [
     "face my displeasure",
     "Subscribe... or face my displeasure",
-    "enfrenta mi ira"
+    "enfrenta mi ira",
+    "Suscríbete... o enfrenta mi ira.",
+    "Subscribe to Crossover Clash... for the next clash."
+  ],
+  "cadence": {
+    "shorts_per_day": 2,
+    "short_slots_et": ["07:00", "17:00"],
+    "min_hours_between_shorts": 8,
+    "long_form_per_day_min": 1,
+    "long_form_per_day_ramp": [1, 2]
+  },
+  "long_form": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "aspect": "16:9",
+    "burned_in_captions": false,
+    "require_srt": true,
+    "chapter_micro_payoffs": true
+  },
+  "comic_source": {
+    "required_host": "marvelcomicsapp.com",
+    "forbidden_hosts": ["read.marvel.com"],
+    "allow_ai_generated_comic_art": false,
+    "capture_untouched_real_panels": true
+  },
+  "face_safe_comic_panels": true,
+  "slate": [
+    "Secret Wars (2015) #1",
+    "Secret Wars (2015) remaining issues",
+    "Battleworld domains",
+    "Age of Apocalypse starting with Legion Quest and Professor X"
   ],
   "voices": {
     "require_distinct_character_voices": true,

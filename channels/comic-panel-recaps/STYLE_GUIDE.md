@@ -7,10 +7,10 @@ Draft Style Guide for **Comics Lane Truth** (`@comicslanetruth`), the real-comic
 ## Feel and identity
 One complete comic-book story per Short, told fast by one narrator over the comic's own panels. No host, no recurring character of ours, no closer line. The story is the star.
 
-## Ending (Gabriel, Dec 19, 2026)
-- Every Short ends cleanly on the **final story beat or twist**.
-- **No CTA and no Doom closer**, so the Short loops naturally.
-- Never use `"Subscribe... or face my displeasure."` or `"Suscríbete... o enfrenta mi ira."` That slogan is exclusively Doctor Doom's line on Multiverse What Ifs / Multiverso, spoken only by Doom himself.
+## Ending (Gabriel, Dec 22, 2026)
+- Every Short ends with a tight, **story-specific closer** that explains the stakes and either lands the final story beat or pumps the exact next part.
+- **No Subscribe CTA and no Doom closer.**
+- Never use `"Subscribe... or face my displeasure."` or `"Suscríbete... o enfrenta mi ira."`
 
 ## Story choice
 - One complete, self-contained story per Short, usually one issue. Log series and issue.
@@ -31,7 +31,10 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 - Third-person narration only. No "you", no questions to the viewer, no quoted dialogue. (A summary Short opens with its title question; see "Summary variant" below.)
 
 ## Visual standards
-- **1080x1920, 30 fps**, vertical. Full-bleed: **0 bars, 0 blurred borders, 0 full pages**.
+- Shorts: **1080x1920, 30 fps**, vertical. Full-bleed: **0 bars, 0 blurred borders, 0 full pages**.
+- Long-form: **1920×1080, 30 fps**, clean 16:9, **NO burned-in captions**, matching `.srt` closed-caption track.
+- Capture untouched real comic panels from `https://www.marvelcomicsapp.com`. Never AI-generated comic art. Never legacy `read.marvel.com`.
+- Face-safe framing: never over-zoom so heads or faces are cropped. Zoom out so faces stay clearly visible. Tight zoom-ins stay selective for key dramatic beats.
 - One cropped panel at a time. The comic's own lettering stays: balloons, caption boxes, sound effects. Nothing is drawn onto the art. No watermark or logo.
 - **3.5-4.5 panel changes per 10 s** (A: 45 panels in 125 s; B: 46 in 102 s). No panel held longer than about 4 s.
 - Every panel moves. Pan across it; zoom rarely (A zooms on 8 of 45 panels, B on 1 of 46). Hard cuts by default.
@@ -50,7 +53,7 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 - Final mix at **-14 LUFS**, true peak <= -1 dBTP. The benchmarks sit near -25 LUFS; do not copy that.
 - Mandatory audible-audio QA pass.
 - **No post-hoc lip sync** (studio rule; nothing here has a mouth to sync).
-- Stop within **0.5 s** of the last story word. No call to action, outro, end card, or Doom closer. The Short ends on the final story beat or twist so it can loop.
+- Stop within **0.5 s** of the last story word. No Subscribe CTA, outro, end card, or Doom closer. The Short ends on the story-specific closer.
 
 ## Title and description
 - Title: one named character, present-tense verb, the event. **Under 40 characters.** No hashtag or emoji. State the event, not how it happens.
@@ -80,7 +83,9 @@ From handoff `bench-2026-12-19-iora-lab-battleworld-summary` and its answer [`an
 ## Don'ts
 - Don't add bars, blur fills, full pages, title cards, logos or watermarks.
 - Don't add sound effects, and don't use music from outside the YouTube Audio Library.
-- Don't add a CTA, outro, closer line, or Doctor Doom's `"Subscribe... or face my displeasure."`
+- Don't add a Subscribe CTA, outro, or Doctor Doom closer.
+- Don't over-zoom comic panels so heads or faces are cropped.
+- Don't use AI-generated comic art or legacy `read.marvel.com`.
 - Don't put page images in this repo.
 - Don't judge the format, or any rule here, on one Short.
 - Don't add or fix lip sync in post-processing on already-generated video (studio rule).

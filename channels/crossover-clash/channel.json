@@ -5,17 +5,37 @@
   "language": "en",
   "status": "active",
   "closer": {
-    "text": "Subscribe to Crossover Clash... for the next clash.",
-    "require_explicit_winner": true
+    "type": "story_specific",
+    "required": true,
+    "subscribe_cta": false,
+    "require_explicit_winner": true,
+    "notes": "Every Short ends with a tight story-specific closer that explains the stakes and names the winner. Never a Subscribe CTA. Never Doctor Doom's Multiverse line."
   },
   "require_explicit_winner": true,
-  "allow_cta": true,
+  "allow_cta": false,
   "forbidden_phrases": [
     "face my displeasure",
     "Subscribe... or face my displeasure",
     "enfrenta mi ira",
-    "Suscríbete... o enfrenta mi ira."
+    "Suscríbete... o enfrenta mi ira.",
+    "Subscribe to Crossover Clash... for the next clash."
   ],
+  "cadence": {
+    "shorts_per_day": 2,
+    "short_slots_et": ["07:00", "17:00"],
+    "min_hours_between_shorts": 8,
+    "long_form_per_day_min": 1,
+    "long_form_per_day_ramp": [1, 2]
+  },
+  "long_form": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "aspect": "16:9",
+    "burned_in_captions": false,
+    "require_srt": true,
+    "chapter_micro_payoffs": true
+  },
+  "face_safe_comic_panels": true,
   "voices": {
     "require_distinct_character_voices": true,
     "narrator_cannot_read_character_dialogue": true,

@@ -38,24 +38,24 @@ class ChannelConfigTests(unittest.TestCase):
             "multiverse-what-ifs": {
                 "language": "en",
                 "status": "active",
-                "closer_text": "Subscribe... or face my displeasure.",
+                "closer_type": "story_specific",
                 "speaker_only": "Doctor Doom",
             },
             "multiverso-que-pasaria-si": {
                 "language": "es",
                 "status": "active",
-                "closer_text": "Suscríbete... o enfrenta mi ira.",
+                "closer_type": "story_specific",
                 "speaker_only": "Doctor Doom",
             },
             "crossover-clash": {
                 "language": "en",
                 "status": "active",
-                "closer_text": "Subscribe to Crossover Clash... for the next clash.",
+                "closer_type": "story_specific",
             },
             "comic-panel-recaps": {
                 "language": "en",
                 "status": "active",
-                "closer_text": None,
+                "closer_type": "story_specific",
             },
             "nuvo-cuts": {
                 "language": "en",
@@ -85,10 +85,22 @@ class ChannelConfigTests(unittest.TestCase):
             self.assertTrue(data["approval"]["require_owner_prepublish_approval"])
             self.assertEqual(data["approval"]["min_hours_between_posts"], 8)
             self.assertEqual(data["approval"]["max_posts_per_day"], 2)
-            if want["closer_text"] is None:
+            if want.get("closer_text", "story") is None:
                 self.assertIsNone(data["closer"])
             else:
-                self.assertEqual(data["closer"]["text"], want["closer_text"])
+                self.assertEqual(data["closer"]["type"], want["closer_type"])
+                self.assertTrue(data["closer"]["required"])
+                self.assertFalse(data["closer"]["subscribe_cta"])
+                self.assertFalse(data["allow_cta"])
+                self.assertEqual(data["cadence"]["shorts_per_day"], 2)
+                self.assertEqual(data["cadence"]["short_slots_et"], ["07:00", "17:00"])
+                self.assertEqual(data["cadence"]["min_hours_between_shorts"], 8)
+                self.assertEqual(data["cadence"]["long_form_per_day_min"], 1)
+                self.assertEqual(data["long_form"]["resolution"], "1920x1080")
+                self.assertEqual(data["long_form"]["fps"], 30)
+                self.assertFalse(data["long_form"]["burned_in_captions"])
+                self.assertTrue(data["long_form"]["require_srt"])
+                self.assertTrue(data["face_safe_comic_panels"])
             if "speaker_only" in want:
                 self.assertEqual(data["closer"]["speaker_only"], want["speaker_only"])
 
@@ -96,14 +108,16 @@ class ChannelConfigTests(unittest.TestCase):
         self.assertTrue(clash["closer"]["require_explicit_winner"])
         comics = json.loads((CHANNELS_DIR / "comic-panel-recaps" / "channel.json").read_text(encoding="utf-8"))
         self.assertFalse(comics["allow_cta"])
-        self.assertEqual(
-            comics["forbidden_phrases"],
-            ["face my displeasure", "Subscribe... or face my displeasure", "enfrenta mi ira"],
-        )
+        self.assertIn("Subscribe... or face my displeasure", comics["forbidden_phrases"])
+        self.assertEqual(comics["comic_source"]["required_host"], "marvelcomicsapp.com")
+        self.assertFalse(comics["comic_source"]["allow_ai_generated_comic_art"])
         self.assertFalse((CHANNELS_DIR / "comics-lane-truth").exists())
         doom = json.loads((CHANNELS_DIR / "multiverse-what-ifs" / "channel.json").read_text(encoding="utf-8"))
         self.assertNotIn("required_when_speaker_present", doom["closer"])
         self.assertTrue(doom["closer"]["required"])
+        self.assertTrue(doom["closer"]["require_doom_last_word"])
+        self.assertTrue(doom["hook"]["first_2_seconds_household_mcu_name"])
+        self.assertNotIn("Subscribe... or face my displeasure.", json.dumps(doom["closer"]))
         dub = json.loads(
             (CHANNELS_DIR / "multiverso-que-pasaria-si" / "channel.json").read_text(encoding="utf-8")
         )
@@ -138,6 +152,10 @@ class PreflightPassTests(unittest.TestCase):
             )
             self.assertEqual(errors, [])
 
+        long_form_path = VALID_DIR / "multiverse-what-ifs-long-form.json"
+        long_form = run_cli("multiverse-what-ifs", long_form_path)
+        self.assertEqual(long_form.returncode, 0, long_form.stdout + long_form.stderr)
+
     def test_comics_lane_truth_alias_loads_canonical_config(self):
         manifest_path = VALID_DIR / "comic-panel-recaps.json"
         result = run_cli("comics-lane-truth", manifest_path)
@@ -170,6 +188,14 @@ class PreflightFailTests(unittest.TestCase):
         )
         self.assertIn("forbidden phrase", output)
 
+    def test_subscribe_cta_is_rejected_studio_wide(self):
+        output = self.assert_fails(
+            "multiverse-what-ifs",
+            "subscribe-cta.json",
+            "Subscribe CTA",
+        )
+        self.assertIn("face my displeasure", output)
+
     def test_doom_closer_must_be_spoken_by_doctor_doom(self):
         self.assert_fails(
             "multiverse-what-ifs",
@@ -198,18 +224,53 @@ class PreflightFailTests(unittest.TestCase):
             "full-bleed 9:16 subject-centered",
         )
 
-    def test_narration_only_master_still_requires_doom_closer(self):
+    def test_narration_only_master_still_requires_story_closer(self):
         self.assert_fails(
             "multiverse-what-ifs",
             "narration-only-missing-doom-closer.json",
-            "missing the required closer",
+            "missing the required story-specific closer",
         )
 
-    def test_narration_only_master_rejects_narrator_speaking_doom_closer(self):
+    def test_missing_story_closer_fails(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "missing-story-closer.json",
+            "missing the required story-specific closer",
+        )
+
+    def test_narration_only_master_rejects_narrator_speaking_doom_last_word(self):
         self.assert_fails(
             "multiverse-what-ifs",
             "narration-only-doom-closer.json",
             "must be spoken",
+        )
+
+    def test_long_form_rejects_burned_in_captions(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "long-form-burned-in-captions.json",
+            "NO burned-in captions",
+        )
+
+    def test_long_form_requires_srt_track(self):
+        self.assert_fails(
+            "comic-panel-recaps",
+            "long-form-missing-srt.json",
+            "matching .srt",
+        )
+
+    def test_overzoom_face_crop_fails(self):
+        self.assert_fails(
+            "comic-panel-recaps",
+            "overzoom-face-crop.json",
+            "faces stay clearly visible",
+        )
+
+    def test_multiverse_shorts_require_household_hook(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "obscure-hook.json",
+            "MCU household name",
         )
 
     def test_dub_episode_requires_pinned_source_video(self):

@@ -3,21 +3,31 @@
   "episode_id": "kang-invisible-woman-example",
   "language": "en",
   "format": "comic_recap",
+  "comic_source": "https://www.marvelcomicsapp.com",
   "speakers": [
     {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"}
   ],
   "dialogue": [
     {"speaker": "Narrator", "text": "Invisible Woman outsmarted Kang when the city ran out of time."},
-    {"speaker": "Narrator", "text": "She turned his own clock against him and the battle ended."}
+    {"speaker": "Narrator", "text": "She turned his own clock against him, and Kang lost the city because the countdown was already hers."}
   ],
-  "closer": null,
+  "closer": {
+    "text": "She turned his own clock against him, and Kang lost the city because the countdown was already hers.",
+    "speaker": "Narrator"
+  },
   "video": {
     "resolution": "1080x1920",
     "fps": 30,
     "caption_margins": {"left": 90, "right": 90},
     "widescreen_framing": "full_bleed_9x16_subject_centered",
     "clips": [
-      {"id": "panel-01", "source_aspect": "9:16", "framing": "comic_panel"}
+      {
+        "id": "panel-01",
+        "source_aspect": "9:16",
+        "framing": "comic_panel",
+        "comic_source": "https://www.marvelcomicsapp.com",
+        "face_safe": true
+      }
     ]
   },
   "audio": {

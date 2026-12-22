@@ -21,7 +21,9 @@ Every video moves through four stations, orchestrated by the studio bot:
 
 **Lip-sync rule (permanent, Dec 18, 2026):** No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing. Masked characters (Doctor Doom, Doombots) keep a completely still metallic mask with voice-driven eye glow on the spoken words.
 
-**Closer rule (Gabriel, Dec 19, 2026):** `"Subscribe... or face my displeasure."` is exclusively Doctor Doom's signature line. Only our Doctor Doom character may speak it, and only on Multiverse What Ifs (`@MultiverseWhatIfs`). The Spanish Doom delivery `"Suscríbete... o enfrenta mi ira."` is only for `@MultiversoQuePasariaSi`. Every Multiverse What Ifs Short ends with Doctor Doom himself speaking this closer, including narration-only masters. A narrator never delivers it. Never use this slogan on Comics Lane Truth (`@comicslanetruth`), Crossover Clash, or any other channel. Comics Lane Truth Shorts end on the final story beat or twist with no CTA, so the Short loops naturally. Full closer table: [`channels/README.md`](channels/README.md).
+**Studio strategy lock (Gabriel, Dec 22, 2026):** Every active YouTube channel ships at least **1 long-form video per day** (ramping to 1–2/day) plus **2 daily Shorts** at **7:00 AM ET** and **5:00 PM ET**, with an 8-hour minimum gap. The goal is watch hours toward YouTube's **8,000** watch-hour threshold (Feb 1, 2027: 8,000 hours / 20M Shorts views). Comics Lane Truth builds the straight-canon full-issue walkthrough first from `marvelcomicsapp.com` panels; Multiverse What Ifs reuses those face-safe panels plus HD MCU clips; Multiverso mirrors the finished English video with Spanish VO, captions, and thumbnail only.
+
+**Closer rule (Gabriel, Dec 22, 2026):** Spoken Subscribe CTAs are dropped on Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, Comics Lane Truth, and Crossover Clash. Every Short ends with a tight, story-specific closer that explains the stakes and either lands the mic-drop (Doctor Doom gets the win / final cold word on Multiverse What Ifs) or pumps the exact next part. Full closer table: [`channels/README.md`](channels/README.md). Locked strategy: [`docs/STUDIO_STRATEGY.md`](docs/STUDIO_STRATEGY.md).
 
 ## Repository layout
 
@@ -85,11 +87,12 @@ Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity,
 
 ## Studio docs
 - [Channel & Account Groupings](docs/ACCOUNT_GROUPINGS.md): which channels share a Google account (non-PII labels only), the terminated-account case study, and the Account Isolation Rule.
+- [Studio Strategy Lock (Dec 22, 2026)](docs/STUDIO_STRATEGY.md): daily long-form cadence, 8,000 watch-hour target, comic-panel reuse flywheel, chapter retention, story-specific Shorts closers, and dropped Subscribe CTAs.
 - [Secret Wars (2015) Master Bible](docs/SECRET_WARS_2015_BIBLE.md): verified Hickman/Ribić canon for Comics Lane Truth, plus a separate *Avengers: Doomsday* comparison lane for Multiverse What Ifs.
 - [Interim Architecture: Direct Path](docs/ARCHITECTURE.md): the locked Dec 19, 2026 setup. Content Creation Lead runs production, observability and this Markdown vault; Arbiter connects directly to `content-studio` (no Marketiz in the middle yet), runs the Mongo + Qdrant learning layer, and writes approved learnings back into the Markdown knowledge base. The Channel & Profile Setup bot reports to Content Creation Lead.
 - [Channel & Profile Setup Pipeline](pipelines/channel-setup-pipeline.md): 7-stage runbook for spinning up or refreshing a YouTube channel, plus the [New Channel Launch Checklist](pipelines/new-channel-launch-checklist.md).
 - [Handoffs: Content Creation Lead ↔ Claude/Arbiter](handoffs/README.md): async two-way notes, benchmark studies and findings in `handoffs/to-arbiter/`; rule, Style Guide and skill updates come back as Pull Requests for Content Creation Lead to review.
-- [Observability dashboard](https://cuztomizer.github.io/content-studio/) (data feed: [`docs/data.json`](docs/data.json)). GitHub Actions refreshes that feed every 30 minutes from public YouTube pages, with no API keys. You can also run **Refresh observability dashboard** from the Actions tab. The dashboard scores each YouTube channel separately against the 1,000-subscriber, 20M rolling 90-day Shorts views, and 4,000h / 8,000h watch-hour monetization goals.
+- [Observability dashboard](https://cuztomizer.github.io/content-studio/) (data feed: [`docs/data.json`](docs/data.json)). GitHub Actions refreshes that feed every 30 minutes from public YouTube pages, with no API keys. You can also run **Refresh observability dashboard** from the Actions tab. The dashboard scores each YouTube channel separately against the 1,000-subscriber, 20M rolling 90-day Shorts views, and 4,000h / 8,000h watch-hour monetization goals. Daily long-form is the studio path for those watch hours.
 
 ## Skills catalog
 

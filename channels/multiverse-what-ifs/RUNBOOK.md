@@ -5,7 +5,8 @@ Orchestrated by Multiverse Studio through the 4-station line. No History Studio 
 ## 1. Idea & script (Station 1: Script & Story)
 - Choose the format: Marvel comics recap/explanation, a What If follow-up to a recap, or a funny Doom story.
 - Use `skills/script-and-story/studio-shorts-script-brief` plus the vendored scripting/hook skills.
-- Script: 0-3 s hook, beat table, Doom central with the last word, mark masked vs unmasked speakers, end with **Doctor Doom himself** saying `"Subscribe... or face my displeasure."` Never assign that line to a narrator or another character. Never copy it onto another channel.
+- Script: first-2-second MCU household-name hook, beat table, Doom central with the last word, mark masked vs unmasked speakers, end with a story-specific closer. Doctor Doom gets the win or the final cold word. Zero Subscribe CTA. Never copy a dropped Subscribe line onto another channel.
+- Long-form scripts map every chapter: land the beat, explain why it matters, pump curiosity into the next chapter.
 - Draft 3 titles (short, thrilling, under 40 characters, spoiler-free), thumbnail concept, description, comment draft.
 
 ## 2. Optional punch-up (Comedy Studio)
@@ -26,7 +27,8 @@ Orchestrated by Multiverse Studio through the 4-station line. No History Studio 
 - Run `studio-audible-audio-qa` (`scripts/audio_qa.py`). Must PASS.
 
 ## 5. Assembly & QA (Station 4)
-- Final 1080x1920 30 fps export, captions if used, Doom's closer last, spoken by Doctor Doom.
+- Shorts: final 1080x1920 30 fps export, captions if used, story-specific closer last, spoken by Doctor Doom.
+- Long-form: final 1920×1080 30 fps clean widescreen, **NO burned-in captions**, matching `.srt` upload.
 - `studio-final-assembly-qa`: ffprobe checks, contact sheet, lip-sync check at phone size, re-run audible-audio QA on the final file.
 - Run `python3 scripts/preflight_check.py --channel multiverse-what-ifs --manifest <episode_manifest.json>` against [channel.json](channel.json).
 
@@ -35,7 +37,8 @@ Orchestrated by Multiverse Studio through the 4-station line. No History Studio 
 - Wait for his explicit OK. Never auto-publish.
 
 ## 7. Publish & spacing
-- Before publishing, check the channel: at least **8 hours** since the last Short (manual or scheduled) and fewer than 2 Shorts today. Otherwise hold until the next slot/day.
+- Shorts slots: **7:00 AM ET** and **5:00 PM ET**. Before publishing a Short, check at least **8 hours** since the last Short and fewer than 2 Shorts today.
+- Long-form: at least **1 per day**, ramping to **1–2/day**.
 - Publish Public only after approval.
 
 ## 8. After publishing

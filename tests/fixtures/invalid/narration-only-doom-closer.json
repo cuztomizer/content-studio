@@ -8,11 +8,11 @@
     {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"}
   ],
   "dialogue": [
-    {"speaker": "Narrator", "text": "Doctor Doom watched the council argue."},
-    {"speaker": "Narrator", "text": "Subscribe... or face my displeasure."}
+    {"speaker": "Narrator", "text": "What if Doctor Doom watched the council argue?"},
+    {"speaker": "Narrator", "text": "Doom wins. The chamber belongs to him now."}
   ],
   "closer": {
-    "text": "Subscribe... or face my displeasure.",
+    "text": "Doom wins. The chamber belongs to him now.",
     "speaker": "Narrator"
   },
   "video": {

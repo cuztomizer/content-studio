@@ -65,7 +65,7 @@ Why 1-3: Super Geek Verso's 150,406-view Short said its first word at 0.28 s, ti
 | 15-40 s | The variant's strongest move | "His armor rewrites everything it touches." |
 | 40-60 s | Doom's counter and the turn | "Doom was waiting for exactly that." |
 | 60-66 s | Named outcome | "Doom wins. Battleworld keeps its god." |
-| 66-70 s | Doom's closer, spoken by Doom | "Subscribe... or face my displeasure." |
+| 66-70 s | Doom's story-specific closer, spoken by Doom | "Doom wins. Battleworld keeps its god." |
 
 ## Doomsday spoiler thumbnails
 
@@ -115,13 +115,13 @@ Why: the comic hits changed panel every 2.1-2.8 s, always moving, and pace and p
 
 ## Doom and the last word
 
-The Style Guide and the [channel persona](../../personas/multiverse-what-ifs.md) hold: **Doctor Doom is the central character and comes out on top or gets the last word.** Every Short ends with **Doctor Doom himself** saying `"Subscribe... or face my displeasure."`, never the narrator.
+The Style Guide and the [channel persona](../../personas/multiverse-what-ifs.md) hold: **Doctor Doom is the central character and comes out on top or gets the last word.** Every Short ends with a story-specific closer spoken by **Doctor Doom himself**, never the narrator, and never a Subscribe CTA.
 
 [PR #4](https://github.com/cuztomizer/content-studio/pull/4) (merged) makes the closer Doom's alone, on this channel alone.
 
 ## Multiverso dubs
 
-Dub only flagship Shorts whose 48-hour views beat the latest flagship median (917 on December 19). Why: Multiverso's dubs beat their originals in both pairs (1,262 against 1,020; 185 against 37), but two pairs prove little. Narrator-only shots dub without regenerating. Regenerate every shot where an unmasked character speaks, time Doom's eye glow to his Spanish closer, and replace on-screen English text ([Multiverso Runbook](../multiverso-que-pasaria-si/RUNBOOK.md)).
+Dub only flagship Shorts whose 48-hour views beat the latest flagship median (917 on December 19). Why: Multiverso's dubs beat their originals in both pairs (1,262 against 1,020; 185 against 37), but two pairs prove little. Multiverso strictly mirrors the finished English video: swap Spanish VO, captions, and thumbnail only. Zero duplicate video generation ([Multiverso Runbook](../multiverso-que-pasaria-si/RUNBOOK.md)).
 
 ## TikTok
 

@@ -27,8 +27,10 @@ Defaults from the Super Geek Verso study ([`ans-2026-12-19-super-geek-verso-stud
 - **Lip-sync must be good**; Gabriel flagged weak lip-sync on the Superman Short.
 - **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 - Mandatory audible-audio QA pass.
-- End with **"Subscribe to Crossover Clash... for the next clash."**
-- Never use Doctor Doom's `"Subscribe... or face my displeasure."` (or the Spanish `"Suscríbete... o enfrenta mi ira."`). That slogan belongs only to Doom on Multiverse What Ifs / Multiverso.
+- End with a tight, story-specific closer that names the winner and explains the stakes. Zero Subscribe CTA.
+- Never use `"Subscribe to Crossover Clash... for the next clash."`
+- Never use Doctor Doom's Multiverse line.
+- Long-form is **1920×1080**, **30 fps**, clean 16:9, **NO burned-in captions**, matching `.srt` track. Every chapter lands the fight beat, explains why it matters, and pumps curiosity forward.
 
 ## Do's
 - Make the winner and the reason clear.
@@ -44,3 +46,4 @@ Defaults from the Super Geek Verso study ([`ans-2026-12-19-super-geek-verso-stud
 - Don't post low-quality or off-model character videos.
 - Don't add or fix lip sync in post-processing on already-generated video; regenerate the shot in Station 2 instead.
 - Don't use Doctor Doom's Multiverse closer on this channel.
+- Don't add a Subscribe CTA.

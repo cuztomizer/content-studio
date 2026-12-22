@@ -12,9 +12,9 @@ This file is public-safe. It holds story facts, issue citations, and channel-lan
 
 | Lane | Channel | What this file authorizes |
 |---|---|---|
-| **Comics Lane Truth** | `@comicslanetruth` | Pure 2015 comic canon. Full #1–#9 roadmap. After the Dec 22–27 run, Parts 8–9 remain; Part 7 closes Sun Dec 27 morning. `@theissue_one` comic-panel style. Zero hypotheticals. Zero CTA. Zero Doom closer. |
-| **Multiverse What Ifs** | `@MultiverseWhatIfs` | What-If adaptations grounded in the cited comic beats, plus verified *Doomsday* movie hooks. Hybrid MCU / cinematic clips + real comic panels. Adaptation briefs in this file carry no Subscribe CTA copy. Finished Shorts still follow the locked channel Style Guide. |
-| **Multiverso ¿Qué Pasaría Si?** | `@MultiversoQuePasariaSi` | Spanish mirror of an approved Multiverse What Ifs Short. Same picture. Spanish audio and captions only. |
+| **Comics Lane Truth** | `@comicslanetruth` | Pure 2015 comic canon. Start the full-issue walkthrough with *Secret Wars (2015) #1*, then the rest of the run. `@theissue_one` comic-panel style. Capture untouched real panels from `marvelcomicsapp.com`. Zero hypotheticals. Zero CTA. Zero Doom closer. |
+| **Multiverse What Ifs** | `@MultiverseWhatIfs` | What-If adaptations grounded in the cited comic beats, plus verified *Doomsday* movie hooks. Reuse Comics Lane Truth face-safe panels plus HD MCU clips, including a paired What-If long-form off the same issue. Adaptation briefs in this file carry no Subscribe CTA copy. Finished videos follow the locked channel Style Guide. |
+| **Multiverso ¿Qué Pasaría Si?** | `@MultiversoQuePasariaSi` | Strict Spanish mirror of the finished Multiverse What Ifs English video. Swap only Spanish VO, captions, and thumbnail. Zero duplicate video generation. |
 
 **Hard split:** Comics Lane Truth tells what the 2015 comic actually shows. Multiverse What Ifs may twist an outcome, and may pair a comic beat with a verified *Doomsday* hook. A What-If may not invent a fake published event and present it as canon. A movie beat may not be narrated on Comics Lane Truth as if it happened in *Secret Wars* (2015).
 
@@ -261,10 +261,11 @@ The observability slate puts *Secret Wars* (2015) #1 and #2 on December 22, then
 
 ### Standing Comics Lane Truth rules for this bible
 
-- Real scanned panels only, sourced from `marvelcomicsapp.com`. No MCU clips. No generated faces.
+- Real scanned panels only, sourced from `marvelcomicsapp.com`. No MCU clips. No generated faces. Never legacy `read.marvel.com`. Never AI-generated comic art.
+- Face-safe framing: never over-zoom so heads or faces are cropped.
 - Sweeping orchestral music from the YouTube Audio Library only. Zero SFX.
 - No "What If." No *Doomsday* plot as if it were Hickman canon.
-- No subscribe line. No Doctor Doom closer.
+- Story-specific closer that explains the stakes or pumps the next part. No subscribe line. No Doctor Doom closer.
 - If a fact is not in the cited issue or a cited prelude issue, leave it out.
 
 ---
@@ -275,7 +276,7 @@ The observability slate puts *Secret Wars* (2015) #1 and #2 on December 22, then
 
 These are **adaptation premises**, not published events. Each one starts from a cited comic beat. Doom stays central. Titles tease. They do not spoil the twist.
 
-Adaptation briefs here carry **no Subscribe CTA copy**. Finished Multiverse What Ifs Shorts still follow the locked Style Guide closer, spoken only by Doctor Doom. Multiverso mirrors the approved English picture with Spanish audio.
+Adaptation briefs here carry **no Subscribe CTA copy**. Finished Multiverse What Ifs videos end with a story-specific closer; Doctor Doom gets the win or the final cold word. Multiverso mirrors the finished English video with Spanish VO, captions, and thumbnail only.
 
 Picture: hybrid official MCU / cinematic clips + real comic panels. Doomsday-spoiler Shorts use the two-line `DOOMSDAY / SPOILER ALERT` thumbnail badge.
 

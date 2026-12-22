@@ -14,11 +14,10 @@
     {"speaker": "Narrator", "text": "Thanos versus Darkseid. Who wins?"},
     {"speaker": "Thanos", "text": "I am inevitable."},
     {"speaker": "Darkseid", "text": "I am the end."},
-    {"speaker": "Narrator", "text": "Thanos wins because he still holds the Infinity Stones."},
-    {"speaker": "Narrator", "text": "Subscribe to Crossover Clash... for the next clash."}
+    {"speaker": "Narrator", "text": "Thanos wins because he still holds the Infinity Stones."}
   ],
   "closer": {
-    "text": "Subscribe to Crossover Clash... for the next clash.",
+    "text": "Thanos wins because he still holds the Infinity Stones.",
     "speaker": "Narrator"
   },
   "video": {
