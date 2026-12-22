@@ -1,0 +1,35 @@
+name: Refresh observability dashboard
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-observability
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Refresh docs/data.json from public YouTube pages
+        run: python3 scripts/refresh_observability.py
+
+      - name: Commit and push when metrics changed
+        run: |
+          if git diff --quiet -- docs/data.json; then
+            echo "docs/data.json is unchanged; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data.json
+          git commit -m "Refresh observability data.json [skip ci]"
+          git push
