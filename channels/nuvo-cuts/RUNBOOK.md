@@ -17,6 +17,7 @@ Status: **on hold**. Use this when Gabriel restarts the channel.
 
 ## 5. Assembly & QA (Station 4)
 - Final export, captions, QA checklist.
+- Run `python3 scripts/preflight_check.py --channel nuvo-cuts --manifest <episode_manifest.json>` against [channel.json](channel.json).
 
 ## 6. Pre-publish approval (mandatory)
 - Send Gabriel in chat: video, thumbnail, title. Wait for his OK.

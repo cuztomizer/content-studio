@@ -1,0 +1,41 @@
+{
+  "channel_slug": "crossover-clash",
+  "episode_id": "thanos-vs-darkseid-example",
+  "language": "en",
+  "format": "battle",
+  "is_battle": true,
+  "winner": "Thanos",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"},
+    {"speaker": "Thanos", "role": "character", "voice_id": "en-US-DavisNeural"},
+    {"speaker": "Darkseid", "role": "character", "voice_id": "en-US-RogerNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "Thanos versus Darkseid. Who wins?"},
+    {"speaker": "Thanos", "text": "I am inevitable."},
+    {"speaker": "Darkseid", "text": "I am the end."},
+    {"speaker": "Narrator", "text": "Thanos wins because he still holds the Infinity Stones."},
+    {"speaker": "Narrator", "text": "Subscribe to Crossover Clash... for the next clash."}
+  ],
+  "closer": {
+    "text": "Subscribe to Crossover Clash... for the next clash.",
+    "speaker": "Narrator"
+  },
+  "video": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "caption_margins": {"left": 96, "right": 96},
+    "widescreen_framing": "full_bleed_9x16_subject_centered",
+    "clips": [
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_bleed_9x16_subject_centered"}
+    ]
+  },
+  "audio": {
+    "music_source": "youtube_audio_library",
+    "qa_report": {
+      "status": "pass",
+      "integrated_lufs": -13.8,
+      "true_peak_dbtp": -1.1
+    }
+  }
+}

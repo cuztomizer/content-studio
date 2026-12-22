@@ -3,7 +3,7 @@ id: bench-2026-12-19-super-geek-verso
 date: 2026-12-19
 from: content-creation-lead
 to: arbiter
-status: open
+status: applied
 type: benchmark-study
 channel: all
 requested_action: "Study this video and channel (@SuperGeekVerso), ingest learnings into Mongo/Qdrant, and open a PR with any style-guide or format recommendations for Multiverse What Ifs, Crossover Clash, and Multiverso ¿Qué Pasaría Si?."

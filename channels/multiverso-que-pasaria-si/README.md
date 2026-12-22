@@ -9,7 +9,9 @@
 | Focus | Spanish dubs of Multiverse What Ifs Shorts |
 | Schedule | Gabriel wants daily posting across the 3 channels; no confirmed autopilot time |
 | Publishing | Send to Gabriel in chat for approval before publishing |
+| Closer | "Suscríbete... o enfrenta mi ira." Spoken **only by Doctor Doom**, in character. Never a narrator or another character. Never reuse this slogan on Comics Lane Truth, Crossover Clash, or any other channel |
 | Comments | Post unpinned. Don't chase phone verification or retry pins |
 
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)
 - Runbook: [RUNBOOK.md](RUNBOOK.md)
+- Machine config: [channel.json](channel.json)
