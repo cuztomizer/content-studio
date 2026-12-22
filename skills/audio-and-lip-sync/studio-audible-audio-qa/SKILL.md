@@ -18,9 +18,9 @@ Exit code 0 = PASS, 1 = FAIL. It checks:
 3. Integrated loudness is within +/-1 LU of the channel target (default -14 LUFS).
 4. True peak is at or below -1 dBTP.
 5. Inside the audio track, no silent stretch is longer than 2.5 s, and silent stretches add up to no more than 90% of the file's length. This check only sees audio samples that exist, so check 6 covers time with no samples at all.
-6. The audio covers the picture: it starts no more than 0.5 s after the video, and its decoded samples are no more than 0.5 s shorter than the video stream (fails with `AUDIO STARTS LATE` or `AUDIO SHORTER THAN PICTURE`). This catches a mix shorter than the picture, a late start, and a file cut off part way. Audio more than 0.5 s longer than the picture passes, with a note under `warnings`. A file with no picture (a mix on its own) skips this check.
+6. The audio covers the picture (fails with `AUDIO STARTS LATE` or `AUDIO SHORTER THAN PICTURE`): it starts no more than 0.5 s after the video, and the decoded samples inside the picture's time span (first frame to last) add up to no more than 0.5 s less than the picture. Samples before the first frame or after the last do not count, so audio that runs past the end cannot hide a gap. This catches a short mix, audio offset from the picture, a gap in the middle, and a file cut off part way. Audio more than 0.5 s longer than the picture passes, with a note under `warnings`. The picture's length comes from the video stream, else from the file (MKV, WebM), else from the frame times (a file written to a pipe); if none gives it, the check fails with `COULD NOT READ THE PICTURE LENGTH`. A file with no picture (a mix on its own) skips this check.
 
-If ffprobe cannot read the file, the report is still written, with `passed: false` and an `error` field, so an older PASS report is not left behind.
+The `--json` report is overwritten with `passed: false` before the first check, so a run that stops part way (for example with ffmpeg missing) never leaves an older PASS behind. If ffprobe cannot read the file, the report also has an `error` field.
 
 ## Also check by hand
 - Listen to the start, middle, and end (including the closer line when the channel has one). Voices are intelligible over music.

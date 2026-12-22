@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Audible-audio QA gate for studio videos.
 
-Fails (exit 1) when a video has no audio stream, has audio that starts late,
-ends early or is cut off before the picture ends, is silent or near-silent,
-has long silent stretches, or misses the loudness / true-peak targets.
-Uses only ffprobe + ffmpeg (astats, ebur128, silencedetect).
+Fails (exit 1) when a video has no audio stream, leaves more than 0.5 s of
+the picture with no audio under it (audio that starts late, ends early, has
+gaps or is cut off), is silent or near-silent, has long silent stretches, or
+misses the loudness / true-peak targets.
+Uses only ffprobe + ffmpeg (atrim, astats, ebur128, silencedetect).
 
 Usage:
   python3 audio_qa.py final.mp4 [--target-lufs -14] [--tolerance 1.0]
@@ -22,8 +23,8 @@ def run(cmd):
 
 def probe(path):
     p = run(["ffprobe", "-v", "error", "-show_entries",
-             "stream=codec_type,codec_name,channels,sample_rate,start_time,duration"
-             ":stream_disposition=attached_pic:format=duration",
+             "stream=index,codec_type,codec_name,channels,sample_rate,start_time,duration"
+             ":stream_disposition=attached_pic:format=start_time,duration",
              "-of", "json", path])
     if p.returncode != 0:
         raise RuntimeError(f"ffprobe failed: {p.stderr.strip()}")
@@ -37,12 +38,41 @@ def seconds(value):
         return None
 
 
-def decoded_audio_seconds(path, sample_rate):
-    """Length of the first audio stream as decoded, from its sample count."""
+def picture_span(path, video, fmt):
+    """(start, end) of the picture in seconds on the file's own clock, or None."""
+    start, length = seconds(video.get("start_time")), seconds(video.get("duration"))
+    if start is not None and length:
+        return start, start + length
+    file_length = seconds(fmt.get("duration"))
+    if start is not None and file_length:
+        # MKV and WebM give no stream duration. No stream ends after the file
+        # does, so the file's end is the latest the picture can end.
+        file_start = seconds(fmt.get("start_time"))
+        return start, (start if file_start is None else file_start) + file_length
+    # A file written to a pipe can give no duration at all: use the frame times.
+    p = run(["ffprobe", "-v", "error", "-select_streams", str(video.get("index", "v:0")),
+             "-show_entries", "packet=pts_time,duration_time", "-of", "csv=p=0", path])
+    frames = []
+    for line in p.stdout.splitlines():
+        pts, _, frame_length = line.partition(",")
+        if seconds(pts) is not None:
+            frames.append((seconds(pts), seconds(frame_length) or 0.0))
+    if not frames:
+        return None
+    first = start if start is not None else min(t for t, _ in frames)
+    return first, max(t + d for t, d in frames)
+
+
+def audio_seconds_between(path, sample_rate, start, end):
+    """Seconds of the first audio stream whose samples fall from start to end.
+
+    -copyts keeps the file's own clock, so the times from ffprobe line up, and
+    atrim drops every sample outside the picture before astats counts them.
+    """
     if not sample_rate:
         raise RuntimeError("ffprobe gave no sample rate for the audio stream")
-    p = run(["ffmpeg", "-hide_banner", "-nostats", "-i", path, "-map", "0:a:0",
-             "-af", "astats", "-f", "null", "-"])
+    p = run(["ffmpeg", "-hide_banner", "-nostats", "-copyts", "-i", path, "-map", "0:a:0",
+             "-af", f"atrim=start={start:.6f}:end={end:.6f},astats", "-f", "null", "-"])
     counts = re.findall(r"Number of samples:\s*(\d+)", p.stderr)
     if p.returncode != 0 or not counts:
         last = p.stderr.strip().splitlines()[-1:] or ["no output"]
@@ -50,24 +80,34 @@ def decoded_audio_seconds(path, sample_rate):
     return int(counts[-1]) / sample_rate
 
 
-def check_coverage(report, path, audio, video, format_duration):
+def check_coverage(report, path, audio, video, fmt):
     """Fail when part of the picture has no audio samples under it.
 
     The silence checks only see samples that exist, so a track that starts
-    late, ends early or is cut off mid-file looks clean to them.
+    late, ends early, has gaps or is cut off mid-file looks clean to them.
+    Only samples inside the picture's time span count, so audio that plays
+    before or after the picture cannot make up for a gap within it.
     """
-    picture = seconds(video.get("duration")) or format_duration
     a_start, v_start = seconds(audio.get("start_time")), seconds(video.get("start_time"))
     lead = None if a_start is None or v_start is None else a_start - v_start
-    report["video_duration_s"] = round(picture, 3)
     report["audio_start_offset_s"] = None if lead is None else round(lead, 3)
+    span = picture_span(path, video, fmt)
+    if not span or span[1] <= span[0]:
+        report["video_duration_s"] = None
+        report["checks"]["audio_covers_picture"] = False
+        report["failures"].append(
+            "COULD NOT READ THE PICTURE LENGTH: ffprobe gave no duration or frame times "
+            "for the video stream.")
+        return
+    picture = span[1] - span[0]
+    report["video_duration_s"] = round(picture, 3)
     try:
-        heard = decoded_audio_seconds(path, seconds(audio.get("sample_rate")))
+        heard = audio_seconds_between(path, seconds(audio.get("sample_rate")), *span)
     except RuntimeError as e:
         report["checks"]["audio_covers_picture"] = False
         report["failures"].append(f"COULD NOT COUNT AUDIO SAMPLES: {e}")
         return
-    report["audio_decoded_s"] = round(heard, 3)
+    report["audio_under_picture_s"] = round(heard, 3)
     covered = True
     if lead is not None and lead > MAX_AUDIO_GAP_S:
         covered = False
@@ -77,12 +117,14 @@ def check_coverage(report, path, audio, video, format_duration):
     if picture - heard > MAX_AUDIO_GAP_S:
         covered = False
         report["failures"].append(
-            f"AUDIO SHORTER THAN PICTURE: {heard:.2f} s of audio for {picture:.2f} s of picture "
-            f"(max {MAX_AUDIO_GAP_S} s short). The mix is short or has gaps, or the file is cut off.")
-    elif heard - picture > MAX_AUDIO_GAP_S:
+            f"AUDIO SHORTER THAN PICTURE: {heard:.2f} s of audio under {picture:.2f} s of picture "
+            f"(max {MAX_AUDIO_GAP_S} s short). The mix is short or has gaps, it is offset from "
+            "the picture, or the file is cut off.")
+    audio_length = seconds(audio.get("duration"))
+    if audio_length and audio_length - picture > MAX_AUDIO_GAP_S:
         report["warnings"].append(
-            f"AUDIO LONGER THAN PICTURE: {heard:.2f} s of audio for {picture:.2f} s of picture. "
-            "Not a failure; check the picture is not cut short.")
+            f"AUDIO LONGER THAN PICTURE: {audio_length:.2f} s of audio for {picture:.2f} s of "
+            "picture. Not a failure on its own; check the picture is not cut short.")
     report["checks"]["audio_covers_picture"] = covered
 
 
@@ -99,6 +141,11 @@ def main():
     a = ap.parse_args()
 
     report = {"file": a.video, "checks": {}, "failures": [], "warnings": []}
+    if a.json:
+        # Replace any older report first, so a run that stops part way (for
+        # example with ffmpeg missing) leaves a FAIL, not a stale PASS.
+        with open(a.json, "w") as fh:
+            json.dump(dict(report, passed=False, error="audio QA did not finish"), fh, indent=2)
     try:
         info = probe(a.video)
     except (OSError, RuntimeError, ValueError) as e:
@@ -117,7 +164,7 @@ def main():
 
     # Audio covers the picture (skipped for audio-only files such as a mix)
     if video:
-        check_coverage(report, a.video, audio[0], video[0], duration)
+        check_coverage(report, a.video, audio[0], video[0], info.get("format", {}))
 
     # Loudness + true peak (EBU R128)
     p = run(["ffmpeg", "-hide_banner", "-nostats", "-i", a.video, "-map", "0:a:0",
