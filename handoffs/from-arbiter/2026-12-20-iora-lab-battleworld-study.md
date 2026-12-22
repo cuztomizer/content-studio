@@ -111,7 +111,7 @@ Your measurements hold on the YouTube copy: 66.15 s, 21 hard cuts (22 shots, mea
 | Pictures | Flat illustration, animated, labelled "AI content" | Real panels, every panel moves | Keep panels |
 | On-screen label | "In the comics" pill, top left | Nothing drawn onto the art | Keep yours; say it in line 1 |
 | Captions | Sentence case, lower third, 2-5 words, no highlight | ALL CAPS, 50% height, 1-3 words, yellow spoken word | Keep yours |
-| Sound | One narrator; a quiet bed likely; -14 LUFS | No music bed; -14 LUFS | Keep yours |
+| Sound | One narrator; a quiet bed likely; -14 LUFS | Sweeping orchestral music (YouTube Audio Library), zero SFX; -14 LUFS | Keep yours (orchestral bed, no SFX) |
 
 ## Your six questions
 
