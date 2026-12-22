@@ -61,6 +61,135 @@ REQUIRED_DAILY_PACE = SHORTS_VIEWS_TARGET / ROLLING_WINDOW_DAYS
 YPP_THRESHOLD_AT = datetime(2027, 2, 1, tzinfo=ET_TZ)
 WATCH_HOURS_UNAVAILABLE = "N/A — public API"
 JOINED_DATE_FORMATS = ("%b %d, %Y", "%B %d, %Y")
+LONG_FORM_8MIN_SECONDS = 8 * 60
+SHORTS_CREATOR_SHARE = 0.45
+PRE_MONETIZATION = "Pre-monetization"
+MONETIZED = "Monetized"
+ACTUAL_STUDIO_UNAVAILABLE = "null / Pre-monetization"
+
+# Industry benchmarks only. These are not this studio's YouTube Studio numbers.
+# Long-form RPM P25–P75 and advertiser CPM come from AIR Media-Tech's 2026
+# 300-channel Studio sample (updated Jul 1, 2026). Shorts RPM uses AIR's
+# $0.07–$0.20 cluster for most niches, with published niche adjustments where
+# the studio's own sector notes already cite them. Shorts CPM is implied from
+# Shorts RPM and YouTube's 45% Shorts creator share.
+SECTOR_BENCHMARKS: tuple[dict[str, Any], ...] = (
+    {
+        "id": "comics",
+        "name": "Comics",
+        "air_niche": "Entertainment",
+        "shorts_rpm_usd": {"low": 0.07, "high": 0.20},
+        "long_form_rpm_usd": {"low": 0.88, "high": 5.02},
+        "long_form_cpm_usd": {"low": 6.50, "high": 8.00},
+        "long_form_studio_cpm_usd": 3.98,
+        "notes": (
+            "Mapped to AIR Entertainment. Studio comics notes already use the "
+            "$0.07–$0.20 Shorts RPM band and about $0.90–$5 long-form RPM."
+        ),
+    },
+    {
+        "id": "gaming",
+        "name": "Gaming",
+        "air_niche": "Gaming",
+        "shorts_rpm_usd": {"low": 0.06, "high": 0.29},
+        "long_form_rpm_usd": {"low": 0.70, "high": 3.62},
+        "long_form_cpm_usd": {"low": 6.50, "high": 8.00},
+        "long_form_studio_cpm_usd": 4.05,
+        "notes": (
+            "AIR Gaming long-form RPM median $2.05. Shorts RPM uses the published "
+            "3–14% of long-form band. Made-for-kids gaming pays far less."
+        ),
+    },
+    {
+        "id": "quick-comedy",
+        "name": "Quick Comedy",
+        "air_niche": "Entertainment",
+        "shorts_rpm_usd": {"low": 0.07, "high": 0.20},
+        "long_form_rpm_usd": {"low": 0.88, "high": 5.02},
+        "long_form_cpm_usd": {"low": 6.50, "high": 8.00},
+        "long_form_studio_cpm_usd": 3.98,
+        "notes": (
+            "Mapped to AIR Entertainment, median long-form RPM $2.43. Comedy "
+            "Shorts remain a discovery format; long-form carries the pay."
+        ),
+    },
+    {
+        "id": "politics",
+        "name": "Politics",
+        "air_niche": "News & Politics",
+        "shorts_rpm_usd": {"low": 0.08, "high": 0.36},
+        "long_form_rpm_usd": {"low": 1.79, "high": 3.62},
+        "long_form_cpm_usd": {"low": 7.00, "high": 9.00},
+        "long_form_studio_cpm_usd": 4.51,
+        "notes": (
+            "AIR News & Politics sample is small (under 10 channels). Sensitive "
+            "events and reused-clip reviews can limit ads even inside this band."
+        ),
+    },
+    {
+        "id": "celebrity-clips",
+        "name": "Celebrity/Streamer Clips",
+        "air_niche": "Entertainment",
+        "shorts_rpm_usd": {"low": 0.07, "high": 0.20},
+        "long_form_rpm_usd": {"low": 0.88, "high": 5.02},
+        "long_form_cpm_usd": {"low": 6.50, "high": 8.00},
+        "long_form_studio_cpm_usd": 3.98,
+        "notes": (
+            "YouTube ad share applies only after original commentary. Unedited "
+            "clips are often ineligible, and paid clipping campaigns are a "
+            "separate income path from these ad RPM ranges."
+        ),
+    },
+    {
+        "id": "history",
+        "name": "History",
+        "air_niche": "Education & Science",
+        "shorts_rpm_usd": {"low": 0.07, "high": 0.20},
+        "long_form_rpm_usd": {"low": 2.31, "high": 19.50},
+        "long_form_cpm_usd": {"low": 9.50, "high": 12.00},
+        "long_form_studio_cpm_usd": 5.91,
+        "notes": (
+            "No history-only Studio RPM is public. AIR Education & Science is "
+            "the closest measured band (median $10.22). Graphic war footage can "
+            "drop a video into limited ads."
+        ),
+    },
+    {
+        "id": "finance",
+        "name": "Finance",
+        "air_niche": "Business & Finance",
+        "shorts_rpm_usd": {"low": 0.06, "high": 0.28},
+        "long_form_rpm_usd": {"low": 0.73, "high": 5.17},
+        "long_form_cpm_usd": {"low": 7.50, "high": 9.50},
+        "long_form_studio_cpm_usd": 4.84,
+        "notes": (
+            "AIR Business & Finance sample is small; median Studio RPM is $2.01. "
+            "Advertiser-facing US personal-finance quotes often run much higher "
+            "and are not used here. Some brand-story formats sit closer to Education."
+        ),
+    },
+)
+
+CHANNEL_SECTORS = {
+    "multiverse-what-ifs": "comics",
+    "crossover-clash": "comics",
+    "multiverso-que-pasaria-si": "comics",
+    "comics-lane-truth": "comics",
+    "nuvo-cuts": "celebrity-clips",
+    "history-after-dark": "history",
+    "flipped-classics": "other",
+}
+
+OTHER_SECTOR = {
+    "id": "other",
+    "name": "Other",
+    "air_niche": "Music",
+    "shorts_rpm_usd": {"low": 0.07, "high": 0.20},
+    "long_form_rpm_usd": {"low": 1.35, "high": 4.16},
+    "long_form_cpm_usd": {"low": 6.50, "high": 8.00},
+    "long_form_studio_cpm_usd": 4.05,
+    "notes": "Fallback for YouTube channels outside the 7 studio sectors, including terminated music channels.",
+}
 
 
 class FetchError(Exception):
@@ -1133,6 +1262,301 @@ def compute_monetization(
     }
 
 
+def money(value: float | None, digits: int = 4) -> float | None:
+    if value is None:
+        return None
+    return round(float(value) + 1e-12, digits)
+
+
+def implied_shorts_cpm(rpm_range: dict[str, float]) -> dict[str, float]:
+    share = SHORTS_CREATOR_SHARE or 1.0
+    return {
+        "low": money(rpm_range["low"] / share, 2) or 0.0,
+        "high": money(rpm_range["high"] / share, 2) or 0.0,
+    }
+
+
+def sector_by_id(sector_id: str) -> dict[str, Any]:
+    for sector in SECTOR_BENCHMARKS:
+        if sector["id"] == sector_id:
+            return dict(sector)
+    return dict(OTHER_SECTOR)
+
+
+def channel_sector_id(channel: dict[str, Any]) -> str:
+    return CHANNEL_SECTORS.get(channel.get("slug") or "", "other")
+
+
+def revenue_range(views: int | None, rpm_range: dict[str, float]) -> dict[str, float | None]:
+    if views is None:
+        return {"low": None, "high": None}
+    views_value = max(0, int(views))
+    return {
+        "low": money(views_value * float(rpm_range["low"]) / 1000.0),
+        "high": money(views_value * float(rpm_range["high"]) / 1000.0),
+    }
+
+
+def add_revenue_ranges(
+    left: dict[str, float | None],
+    right: dict[str, float | None],
+) -> dict[str, float | None]:
+    if left.get("low") is None or right.get("low") is None:
+        return {"low": None, "high": None}
+    return {
+        "low": money(float(left["low"]) + float(right["low"])),
+        "high": money(float(left["high"] or 0) + float(right["high"] or 0)),
+    }
+
+
+def split_public_views(videos: list[dict[str, Any]]) -> dict[str, Any]:
+    shorts_views = 0
+    long_form_views = 0
+    long_form_8plus_views = 0
+    long_form_under_8_views = 0
+    long_form_unknown_duration_views = 0
+    shorts_uploads = 0
+    long_form_uploads = 0
+    long_form_8plus_uploads = 0
+    for video in videos:
+        views = int(video.get("views") or 0)
+        if is_long_form_video(video):
+            long_form_uploads += 1
+            long_form_views += views
+            duration = video.get("duration")
+            if duration is None:
+                long_form_unknown_duration_views += views
+            elif int(duration) >= LONG_FORM_8MIN_SECONDS:
+                long_form_8plus_uploads += 1
+                long_form_8plus_views += views
+            else:
+                long_form_under_8_views += views
+        else:
+            shorts_uploads += 1
+            shorts_views += views
+    payable_long_form_views = long_form_8plus_views + long_form_unknown_duration_views
+    return {
+        "shorts_views": shorts_views,
+        "long_form_views": long_form_views,
+        "long_form_8plus_views": long_form_8plus_views,
+        "long_form_under_8_views": long_form_under_8_views,
+        "long_form_unknown_duration_views": long_form_unknown_duration_views,
+        "payable_long_form_views": payable_long_form_views,
+        "shorts_uploads": shorts_uploads,
+        "long_form_uploads": long_form_uploads,
+        "long_form_8plus_uploads": long_form_8plus_uploads,
+    }
+
+
+def actual_studio_slot(channel: dict[str, Any]) -> dict[str, Any]:
+    terminated = channel.get("status") == "Terminated"
+    display = "Terminated — no Studio data" if terminated else ACTUAL_STUDIO_UNAVAILABLE
+    return {
+        "label": "Actual YouTube Studio",
+        "revenue_usd": None,
+        "shorts_rpm_usd": None,
+        "shorts_cpm_usd": None,
+        "long_form_rpm_usd": None,
+        "long_form_cpm_usd": None,
+        "display": display,
+        "note": (
+            "YouTube Studio revenue, RPM and CPM are not public and are not "
+            "collected by this dashboard. Values stay null until a channel is "
+            "in the YouTube Partner Program and Studio numbers are entered from "
+            "a private source. Nothing here is estimated into the Actual column."
+        ),
+    }
+
+
+def monetization_status_for(channel: dict[str, Any]) -> str:
+    # Public metrics cannot prove YPP membership. Until Studio revenue exists,
+    # every channel stays Pre-monetization rather than being inferred as paid.
+    _ = channel
+    return PRE_MONETIZATION
+
+
+def benchmark_slot(sector: dict[str, Any]) -> dict[str, Any]:
+    shorts_rpm = dict(sector["shorts_rpm_usd"])
+    long_form_rpm = dict(sector["long_form_rpm_usd"])
+    long_form_cpm = dict(sector["long_form_cpm_usd"])
+    return {
+        "label": "Industry benchmark / projected",
+        "market": "US",
+        "shorts_rpm_usd": shorts_rpm,
+        "shorts_cpm_usd": implied_shorts_cpm(shorts_rpm),
+        "shorts_cpm_basis": (
+            "Implied from the Shorts RPM range and YouTube's 45% Shorts creator "
+            "share. Shorts ads run in a pooled feed, so this is not a per-video "
+            "Studio CPM."
+        ),
+        "long_form_rpm_usd": long_form_rpm,
+        "long_form_cpm_usd": long_form_cpm,
+        "long_form_studio_cpm_usd": sector.get("long_form_studio_cpm_usd"),
+        "long_form_length_note": "Long-form ranges assume 8+ minute videos, where mid-roll ads can run.",
+        "air_niche": sector.get("air_niche"),
+        "source": (
+            "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; "
+            "industry benchmarks, not this channel's Studio data."
+        ),
+    }
+
+
+def compute_channel_revenue(
+    channel: dict[str, Any],
+    videos: list[dict[str, Any]],
+) -> dict[str, Any]:
+    channel_videos = [video for video in videos if video.get("channel_slug") == channel.get("slug")]
+    sector_id = channel_sector_id(channel)
+    sector = sector_by_id(sector_id)
+    views = split_public_views(channel_videos)
+    benchmark = benchmark_slot(sector)
+    shorts_projected = revenue_range(views["shorts_views"], sector["shorts_rpm_usd"])
+    long_form_projected = revenue_range(views["payable_long_form_views"], sector["long_form_rpm_usd"])
+    total_projected = add_revenue_ranges(shorts_projected, long_form_projected)
+    status = monetization_status_for(channel)
+    return {
+        "slug": channel.get("slug"),
+        "name": channel.get("name"),
+        "handle": channel.get("handle"),
+        "status": channel.get("status"),
+        "url": channel.get("url"),
+        "sector": sector_id,
+        "sector_name": sector["name"],
+        "monetization_status": status,
+        "shorts_views": views["shorts_views"],
+        "long_form_views": views["long_form_views"],
+        "long_form_8plus_views": views["long_form_8plus_views"],
+        "long_form_under_8_views": views["long_form_under_8_views"],
+        "payable_long_form_views": views["payable_long_form_views"],
+        "shorts_uploads": views["shorts_uploads"],
+        "long_form_uploads": views["long_form_uploads"],
+        "long_form_8plus_uploads": views["long_form_8plus_uploads"],
+        "benchmark": benchmark,
+        "projected_revenue_usd": {
+            "label": "Benchmark / projected estimate at current public views",
+            "shorts": shorts_projected,
+            "long_form": long_form_projected,
+            "total": total_projected,
+            "note": (
+                "Public lifetime views times the sector benchmark RPM range. "
+                "This is not earned revenue. Public view counts also overstate "
+                "paid engaged views, and pre-monetization channels earn $0 from "
+                "YouTube ads until YPP is unlocked."
+            ),
+        },
+        "actual_youtube_studio": actual_studio_slot(channel),
+        "audience_note": (
+            "US benchmark ranges. Spanish-language or worldwide audiences often earn less."
+            if channel.get("slug") == "multiverso-que-pasaria-si"
+            else "US benchmark ranges for a typical audience in this sector."
+        ),
+    }
+
+
+def compute_sector_benchmarks(channels: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    youtube_channels = [channel for channel in channels if channel.get("id")]
+    rows = []
+    for sector in SECTOR_BENCHMARKS:
+        mapped = [
+            channel.get("name")
+            for channel in youtube_channels
+            if channel_sector_id(channel) == sector["id"]
+        ]
+        shorts_rpm = dict(sector["shorts_rpm_usd"])
+        rows.append(
+            {
+                "id": sector["id"],
+                "name": sector["name"],
+                "air_niche": sector["air_niche"],
+                "studio_channels": mapped,
+                "shorts_rpm_usd": shorts_rpm,
+                "shorts_cpm_usd": implied_shorts_cpm(shorts_rpm),
+                "long_form_rpm_usd": dict(sector["long_form_rpm_usd"]),
+                "long_form_cpm_usd": dict(sector["long_form_cpm_usd"]),
+                "long_form_studio_cpm_usd": sector["long_form_studio_cpm_usd"],
+                "notes": sector["notes"],
+                "label": "Industry benchmark",
+            }
+        )
+    return rows
+
+
+def compute_revenue(
+    channels: list[dict[str, Any]],
+    videos: list[dict[str, Any]],
+    as_of: datetime,
+) -> dict[str, Any]:
+    youtube_channels = [channel for channel in channels if channel.get("id")]
+    rows = [compute_channel_revenue(channel, videos) for channel in youtube_channels]
+    projected_low = 0.0
+    projected_high = 0.0
+    have_projection = False
+    for row in rows:
+        total = (row.get("projected_revenue_usd") or {}).get("total") or {}
+        if total.get("low") is None or total.get("high") is None:
+            continue
+        projected_low += float(total["low"])
+        projected_high += float(total["high"])
+        have_projection = True
+    return {
+        "as_of_et": to_et(as_of).replace(microsecond=0).isoformat(),
+        "currency": "USD",
+        "market": "US",
+        "basis_note": (
+            "Each YouTube channel is tracked separately. Benchmark RPM and CPM "
+            "are industry ranges for a US audience. Projected revenue multiplies "
+            "current public views by those ranges. Actual YouTube Studio revenue, "
+            "RPM and CPM stay null / Pre-monetization until a channel unlocks YPP."
+        ),
+        "benchmark_note": (
+            "Benchmark / projected figures are labeled industry estimates. They "
+            "are not YouTube Studio payouts and they are not a forecast that "
+            "these channels will earn that amount."
+        ),
+        "actual_note": (
+            "Actual YouTube Studio data is not available from public pages. "
+            "Every Actual field is null, and every channel is marked "
+            "Pre-monetization, so no Studio revenue is fabricated."
+        ),
+        "public_views_note": (
+            "Public view counts include plays that never become paid engaged "
+            "views. Judge real money in YouTube Studio after monetization."
+        ),
+        "shorts_creator_share": SHORTS_CREATOR_SHARE,
+        "long_form_midroll_seconds": LONG_FORM_8MIN_SECONDS,
+        "sources": [
+            {
+                "name": "AIR Media-Tech, How Much Does YouTube Really Pay in 2026?",
+                "url": "https://air.io/en/air-data-findings/how-much-does-youtube-really-pay-in-2026-real-rpm-data-from-300-channels",
+                "used_for": "Long-form RPM P25-P75, advertiser CPM, and Studio CPM by niche",
+            },
+            {
+                "name": "AIR Media-Tech, YouTube Shorts RPM vs Long-Form (2026)",
+                "url": "https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026",
+                "used_for": "Shorts RPM cluster of $0.07-$0.20 and US Shorts RPM context",
+            },
+        ],
+        "summary": {
+            "youtube_channels": len(rows),
+            "pre_monetization_channels": sum(
+                1 for row in rows if row.get("monetization_status") == PRE_MONETIZATION
+            ),
+            "monetized_channels": sum(
+                1 for row in rows if row.get("monetization_status") == MONETIZED
+            ),
+            "actual_studio_revenue_usd": None,
+            "actual_studio_display": ACTUAL_STUDIO_UNAVAILABLE,
+            "projected_revenue_usd": {
+                "low": money(projected_low) if have_projection else None,
+                "high": money(projected_high) if have_projection else None,
+                "label": "Benchmark / projected estimate at current public views",
+            },
+        },
+        "channels": rows,
+        "sectors": compute_sector_benchmarks(channels),
+    }
+
+
 def load_data() -> dict[str, Any]:
     with DATA_PATH.open(encoding="utf-8") as handle:
         return json.load(handle)
@@ -1348,6 +1772,11 @@ def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
         public_videos,
         pulled_at,
     )
+    data["revenue"] = compute_revenue(
+        data.get("channels") or [],
+        public_videos,
+        pulled_at,
+    )
 
     data["refreshed"] = format_refreshed(pulled_at)
     data["refreshed_iso"] = pulled_at.isoformat()
@@ -1371,6 +1800,7 @@ def validate(original: dict[str, Any], updated: dict[str, Any]) -> None:
         "analytics",
         "production_competition",
         "monetization",
+        "revenue",
     ]
     missing = [key for key in required if key not in updated]
     if missing:
@@ -1431,6 +1861,20 @@ def validate(original: dict[str, Any], updated: dict[str, Any]) -> None:
     scored_slugs = [row.get("slug") for row in monetization["channels"]]
     if scored_slugs != youtube_slugs:
         raise RuntimeError("monetization scoreboard must track every YouTube channel separately")
+    revenue = updated.get("revenue")
+    if not isinstance(revenue, dict) or not isinstance(revenue.get("channels"), list):
+        raise RuntimeError("revenue tracker was not recomputed")
+    revenue_slugs = [row.get("slug") for row in revenue["channels"]]
+    if revenue_slugs != youtube_slugs:
+        raise RuntimeError("revenue tracker must track every YouTube channel separately")
+    if not isinstance(revenue.get("sectors"), list) or len(revenue["sectors"]) != 7:
+        raise RuntimeError("revenue tracker must include the 7 studio sector benchmarks")
+    for row in revenue["channels"]:
+        actual = row.get("actual_youtube_studio") or {}
+        if actual.get("revenue_usd") is not None or actual.get("shorts_rpm_usd") is not None:
+            raise RuntimeError("actual YouTube Studio revenue must stay null until Studio data exists")
+        if row.get("monetization_status") != PRE_MONETIZATION:
+            raise RuntimeError("channels without Studio revenue must stay Pre-monetization")
 
 
 def main() -> int:
