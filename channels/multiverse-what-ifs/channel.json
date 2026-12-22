@@ -79,6 +79,18 @@
     "reuse_face_safe_panels_from": "comic-panel-recaps"
   },
   "face_safe_comic_panels": true,
+  "packaging": {
+    "max_title_chars": 40,
+    "short_punchy_titles": true,
+    "shorts_thumbnail_desktop_safe_margin_pct": 18,
+    "paired_shorts_pump_same_episode": true,
+    "notes": "Short punchy titles under 40 characters. Shorts thumbnails keep title words, badges, and key faces inside the desktop-safe center zone with at least 18% margin from top and bottom. Paired Shorts pump their own full long-form episode."
+  },
+  "clip_sources": {
+    "allow_xmen_tas_92": true,
+    "allow_xmen_97": true,
+    "prefer_for": ["Sinister Origin Story Series", "X-Men", "Age of Apocalypse"]
+  },
   "voices": {
     "require_distinct_character_voices": true,
     "narrator_cannot_read_character_dialogue": true,

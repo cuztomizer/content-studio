@@ -1,7 +1,7 @@
 ---
 slug: assembly-and-qa
 title: Assembly & QA
-version: 1.1.0
+version: 1.2.0
 lane: production
 bot: Assembly & QA
 updated: 2026-12-22
@@ -26,7 +26,8 @@ A Short is not ready for approval until every gate below passes:
 2. **`audio_qa.py`** on the final file. Must PASS (`-14 LUFS`, true peak `<= -1 dBTP`, audible audio).
 3. **Speaker verification:** each line is on the correct locked voice; Doom lines are on the Doom voice.
 4. **Frame-by-frame contact sheet:** full-bleed 9:16, subject-centered, no blurred or letterbox bars, on-model characters, still Doom mask with eye glow on spoken words.
-5. **Custom 1080x1920 thumbnail verification:** readable at phone size, on-model, spoiler-safe unless the channel requires a spoiler badge.
+5. **Custom 1080x1920 thumbnail verification:** readable at phone size, on-model, spoiler-safe unless the channel requires a spoiler badge. Confirm desktop-safe center-zone placement: at least **18%** margin from top and bottom so the desktop Shorts shelf crop cannot slice off title text.
+6. **Title check:** Shorts and long-form titles stay short, punchy, and **under 40 characters**.
 
 ## Doomsday spoiler thumbnails
 
@@ -41,6 +42,7 @@ SPOILER ALERT
 
 - Spoken Subscribe CTAs are dropped on every active YouTube channel.
 - Every Short ends with a tight, story-specific closer that explains the stakes and either lands the mic-drop or pumps the exact next part.
+- If the Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
 - Multiverse What Ifs / Multiverso: Doctor Doom gets the win or the final cold word. Never `"Subscribe... or face my displeasure."` or `"Suscríbete... o enfrenta mi ira."`
 - Comics Lane Truth ends with a story-specific closer, zero CTA, and zero Doom closer.
 - Crossover Clash names the winner in a story-specific closer. Never `"Subscribe to Crossover Clash... for the next clash."` Never Doom's line.

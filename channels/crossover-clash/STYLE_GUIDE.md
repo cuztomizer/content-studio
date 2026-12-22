@@ -21,6 +21,10 @@ Defaults from the Super Geek Verso study ([`ans-2026-12-19-super-geek-verso-stud
 - Characters fighting are together in the same shots.
 - Calm, readable motion; bridge cuts between shots.
 - **Strong custom thumbnail** for every Short.
+- Titles stay short, punchy, and **under 40 characters** for Shorts and long-form.
+- Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame.
+- If a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
+- Blend X-Men '92 / X-Men '97 clips where they fit.
 
 ## Audio standards
 - Audible dialogue, music and effects; final mix around -14 LUFS.

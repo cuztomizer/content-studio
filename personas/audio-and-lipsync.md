@@ -1,7 +1,7 @@
 ---
 slug: audio-and-lipsync
 title: Audio & Voice
-version: 1.1.0
+version: 1.2.0
 lane: production
 bot: Audio & Voice
 updated: 2026-12-22
@@ -56,6 +56,7 @@ Before handoff, confirm:
 - Do not change picture, crop, or regenerate shots except to send a bad mouth back to Station 2.
 - Do not assemble the final captioned export.
 - Do not publish.
+- Spoken closers stay story-specific. If a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
 
 ## Related docs
 

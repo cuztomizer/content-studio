@@ -1,7 +1,7 @@
 ---
 slug: crossover-clash
 title: Crossover Clash
-version: 1.1.0
+version: 1.2.0
 lane: channel
 bot: Crossover Clash
 updated: 2026-12-22
@@ -35,7 +35,9 @@ Self-contained cross-universe battle Shorts. Each Short asks who wins, shows the
 
 ## Closer
 
-Every Short ends with a tight, story-specific closer that names the winner and explains the stakes. **Zero Subscribe CTA.** Never use `"Subscribe to Crossover Clash... for the next clash."` Never use Doctor Doom's Multiverse closer on this channel.
+Every Short ends with a tight, story-specific closer that names the winner and explains the stakes. **Zero Subscribe CTA.** Never use `"Subscribe to Crossover Clash... for the next clash."` Never use Doctor Doom's Multiverse closer on this channel. If the Short promotes a paired long-form episode, pump that same full episode, not a future Part 2 that is not live yet.
+
+Titles stay short, punchy, and **under 40 characters**. Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center zone, with at least **18%** margin from top and bottom. Blend X-Men '92 / X-Men '97 clips where they fit.
 
 ## Schedule and approval
 

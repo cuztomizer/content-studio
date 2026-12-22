@@ -43,9 +43,16 @@ Every active YouTube channel — Comics Lane Truth, Multiverse What Ifs, Multive
 
 Long-form 16:9 videos are **1920×1080**, **30 fps**, clean widescreen, **NO burned-in captions**, with a matching `.srt` track. Full lock: [`docs/STUDIO_STRATEGY.md`](../docs/STUDIO_STRATEGY.md).
 
+## Packaging lock (Gabriel, Dec 22, 2026)
+
+- Titles on every channel, Shorts and long-form: short, punchy, under **40 characters**, fully readable without truncating.
+- Shorts thumbnails: every title word, badge, and key face stays inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame.
+- Paired Shorts pump their own full long-form episode. Do not tease a future Part 2 that is not live yet.
+- Hybrid channels blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines. Comics Lane Truth stays 100% real comic panels.
+
 ## Channel closers (Gabriel, Dec 22, 2026)
 
-Spoken Subscribe CTAs are **dropped** on every active YouTube channel. Every Short ends with a tight, story-specific closer that explains the stakes and either lands the mic-drop or pumps the exact next part.
+Spoken Subscribe CTAs are **dropped** on every active YouTube channel. Every Short ends with a tight, story-specific closer that explains the stakes and either lands the mic-drop or pumps the exact next part. If the Short promotes a paired long-form episode, that closer pumps the same full episode, not a future Part 2 that is not live yet.
 
 | Channel | Handle | Closer | Who may speak it |
 |---|---|---|---|

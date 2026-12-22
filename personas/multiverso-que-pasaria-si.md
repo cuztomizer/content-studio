@@ -1,7 +1,7 @@
 ---
 slug: multiverso-que-pasaria-si
 title: Multiverso ¿Qué Pasaría Si?
-version: 1.1.0
+version: 1.2.0
 lane: channel
 bot: Multiverso ¿Qué Pasaría Si?
 updated: 2026-12-22
@@ -23,6 +23,7 @@ Strict Spanish mirror of Multiverse What Ifs.
 ## Language and voices
 
 - Natural spoken Spanish for titles, captions, description, and comments.
+- Titles stay short, punchy, and **under 40 characters**.
 - Free Spanish voices only, for example `es-US-AlonsoNeural`.
 - Never use ElevenLabs.
 - Never use `es-CU-ManuelNeural`.
@@ -31,11 +32,13 @@ Strict Spanish mirror of Multiverse What Ifs.
 
 ## Closer
 
-Every Short ends with the Spanish story-specific closer from the English master. Doctor Doom gets the win or the final cold word. The line explains the stakes. **Zero Subscribe CTA.** Never speak `"Suscríbete... o enfrenta mi ira."`
+Every Short ends with the Spanish story-specific closer from the English master. Doctor Doom gets the win or the final cold word. The line explains the stakes. **Zero Subscribe CTA.** Never speak `"Suscríbete... o enfrenta mi ira."` If the Short promotes a paired long-form episode, pump that same full episode, not a future Part 2 that is not live yet.
 
 ## Picture
 
-Reuse the approved Multiverse What Ifs picture: full-bleed 9:16 Shorts, clean 16:9 long-form, MCU clips + real comic panels, rigid Doom mask with eye glow timed to the Spanish lines. Do not rebuild the cut.
+Reuse the approved Multiverse What Ifs picture: full-bleed 9:16 Shorts, clean 16:9 long-form, MCU clips + real comic panels, rigid Doom mask with eye glow timed to the Spanish lines. Do not rebuild the cut. X-Men '92 / X-Men '97 clips carry over only when they are already in the English master.
+
+Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center zone, with at least **18%** margin from top and bottom.
 
 Long-form stays **1920×1080**, **30 fps**, with **NO burned-in captions** and a matching Spanish `.srt` track.
 

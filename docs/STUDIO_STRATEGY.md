@@ -71,6 +71,15 @@ Zero Subscribe CTA, so viewers do not swipe away.
 
 **First-2-second MCU household-name hook** on Multiverse What Ifs Shorts. Analytics: **70–71% Stayed-to-Watch** for household names vs **49–60%** for obscure comic names.
 
+## 5. Titles, desktop-safe Shorts thumbnails, paired-episode pumps, and X-Men animated clips
+
+Locked the same day, December 22, 2026:
+
+1. **Short, punchy titles** on every channel, for both Shorts and long-form. Keep YouTube titles short, punchy, and concise so they stay fully readable without truncating. Avoid long wordy titles. Studio lock: **under 40 characters**.
+2. **Desktop-safe Shorts thumbnails** on every channel. Keep every title word, badge, and key face inside the desktop-safe center vertical zone, with at least **18% margin from both the top and bottom edges** of the 9:16 frame, so desktop YouTube's Shorts shelf crop never slices off thumbnail text. Model: Red Hulk vs Doctor Doom's centered layout.
+3. **Paired Shorts pump their own full episode.** When a Short promotes a paired long-form episode, such as the Part 1 Short for *Secret Wars* #1, its closing line must pump that same Part 1 / full long-form episode. Do not tease a future Part 2 that is not live yet.
+4. **X-Men: The Animated Series ('92) and X-Men '97 clips** belong in studio videos where they fit, especially the Sinister Origin Story Series and X-Men / Age of Apocalypse storylines. Comics Lane Truth stays 100% real comic panels; hybrid channels blend those animated clips where they fit.
+
 ## Related docs
 
 - Channel index and closer table: [`channels/README.md`](../channels/README.md)

@@ -50,7 +50,10 @@ Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the
 - End every Short with Doom's story-specific final cold word. Zero Subscribe CTA.
 - Keep Doom's lines short, flat and certain.
 - Use approved character designs and reuse the same references across shots.
-- Keep titles short, enticing and thrilling, **under 40 characters**, spoiler-free.
+- Keep titles short, punchy, enticing and thrilling, **under 40 characters**, spoiler-free, fully readable without truncating. Same rule for long-form.
+- Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame. Model: Red Hulk vs Doctor Doom.
+- If a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
+- Blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines.
 - Make a strong custom thumbnail.
 
 ## Don'ts

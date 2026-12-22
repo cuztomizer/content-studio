@@ -27,6 +27,12 @@
     },
     "notes": "Original characters keep distinct voices. The narrator never reads character dialogue. Doctor Doom's Multiverse closer is forbidden on this channel."
   },
+  "packaging": {
+    "max_title_chars": 40,
+    "short_punchy_titles": true,
+    "shorts_thumbnail_desktop_safe_margin_pct": 18,
+    "paired_shorts_pump_same_episode": true
+  },
   "video": {
     "resolution": "1080x1920",
     "fps": 30,

@@ -1136,6 +1136,168 @@ def check_cadence(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str
     return errors
 
 
+def thumbnail_block(manifest: dict[str, Any]) -> dict[str, Any]:
+    thumbnail = manifest.get("thumbnail")
+    if isinstance(thumbnail, dict):
+        return thumbnail
+    video = manifest.get("video") if isinstance(manifest.get("video"), dict) else {}
+    nested = video.get("thumbnail")
+    return nested if isinstance(nested, dict) else {}
+
+
+def paired_longform(manifest: dict[str, Any]) -> dict[str, Any]:
+    for key in ("paired_longform", "paired_episode", "promotes_longform"):
+        value = manifest.get(key)
+        if isinstance(value, dict):
+            return value
+        if value is True:
+            return {"paired": True}
+    return {}
+
+
+def later_part_tease(text: str, current_part: int | None) -> bool:
+    lowered = normalize(text)
+    if current_part is None:
+        return "part 2" in lowered or "parte 2" in lowered
+    next_part = current_part + 1
+    needles = (
+        f"part {next_part}",
+        f"parte {next_part}",
+        f"part{next_part}",
+    )
+    return any(needle in lowered for needle in needles)
+
+
+def check_packaging(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    packaging = channel.get("packaging") or {}
+    if not packaging:
+        return []
+    errors: list[str] = []
+    max_title = packaging.get("max_title_chars")
+    title = str(manifest.get("title") or "").strip()
+    if max_title is not None:
+        if not title:
+            errors.append(
+                "TITLE CHECK FAILED: title is missing; keep titles short, punchy, "
+                f"and under {int(max_title)} characters."
+            )
+        elif len(title) > int(max_title):
+            errors.append(
+                "TITLE CHECK FAILED: title is too long to stay fully readable "
+                f"({len(title)} chars; max {int(max_title)})."
+            )
+
+    if not is_long_form(manifest):
+        margin = packaging.get("shorts_thumbnail_desktop_safe_margin_pct")
+        if margin is not None:
+            thumb = thumbnail_block(manifest)
+            if not thumb:
+                errors.append(
+                    "THUMBNAIL CHECK FAILED: Shorts thumbnail is missing desktop-safe "
+                    f"center-zone metadata; keep at least {int(margin)}% margin from top and bottom."
+                )
+            else:
+                try:
+                    top = float(thumb.get("top_margin_pct"))
+                    bottom = float(thumb.get("bottom_margin_pct"))
+                except (TypeError, ValueError):
+                    errors.append(
+                        "THUMBNAIL CHECK FAILED: desktop-safe thumbnail margins must be numeric "
+                        f"and at least {int(margin)}% from top and bottom."
+                    )
+                else:
+                    if top < float(margin) or bottom < float(margin):
+                        errors.append(
+                            "THUMBNAIL CHECK FAILED: Shorts thumbnail text, badge, or key face "
+                            f"sits outside the desktop-safe center zone (top={top}, bottom={bottom}; "
+                            f"minimum {int(margin)}% from both edges)."
+                        )
+                if thumb.get("desktop_safe_center_zone") is False:
+                    errors.append(
+                        "THUMBNAIL CHECK FAILED: Shorts thumbnail is not marked desktop-safe; "
+                        "desktop YouTube's Shorts shelf crop must not slice off title text."
+                    )
+
+    if packaging.get("paired_shorts_pump_same_episode") and not is_long_form(manifest):
+        paired = paired_longform(manifest)
+        if paired:
+            closer_text = manifest_closer_text(manifest)
+            part_raw = paired.get("part") or paired.get("episode_part")
+            try:
+                current_part = int(part_raw) if part_raw is not None else None
+            except (TypeError, ValueError):
+                current_part = None
+            if later_part_tease(closer_text, current_part):
+                errors.append(
+                    "CLOSER CHECK FAILED: a paired Short must pump its own full long-form "
+                    "episode, not tease a future part that is not live yet."
+                )
+            episode_label = str(
+                paired.get("episode") or paired.get("title") or paired.get("label") or ""
+            ).strip()
+            pumps_same = False
+            lowered = normalize(closer_text)
+            if current_part is not None and (
+                f"part {current_part}" in lowered or f"parte {current_part}" in lowered
+            ):
+                pumps_same = True
+            if episode_label and normalize(episode_label) in lowered:
+                pumps_same = True
+            if "full episode" in lowered or "episodio completo" in lowered:
+                pumps_same = True
+            if paired.get("pump_phrase") and normalize(paired.get("pump_phrase")) in lowered:
+                pumps_same = True
+            if not pumps_same:
+                errors.append(
+                    "CLOSER CHECK FAILED: paired Short closer must pump the same Part / "
+                    "full long-form episode."
+                )
+    return errors
+
+
+def clip_source_blob(manifest: dict[str, Any]) -> str:
+    blobs = [
+        str(manifest.get("clip_source") or ""),
+        str(manifest.get("footage_source") or ""),
+    ]
+    for clip in iter_clips(manifest):
+        blobs.append(str(clip.get("clip_source") or clip.get("source") or clip.get("footage_source") or ""))
+        blobs.append(str(clip.get("series") or ""))
+    return normalize(" ".join(blobs))
+
+
+def check_clip_sources(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    source_cfg = channel.get("clip_sources") or {}
+    if not source_cfg:
+        return []
+    haystack = clip_source_blob(manifest)
+    if not haystack:
+        return []
+    errors: list[str] = []
+    xmen_markers = (
+        "x-men: the animated series",
+        "x-men the animated series",
+        "x-men tas",
+        "xmen tas",
+        "x-men '92",
+        "x-men 92",
+        "xmen 92",
+        "x-men '97",
+        "x-men 97",
+        "xmen 97",
+        "x-men97",
+    )
+    uses_xmen = any(marker in haystack for marker in xmen_markers)
+    if uses_xmen and not (
+        source_cfg.get("allow_xmen_tas_92") or source_cfg.get("allow_xmen_97")
+    ):
+        errors.append(
+            "CLIP SOURCE CHECK FAILED: X-Men '92 / X-Men '97 animated clips are not "
+            f"allowed on {channel.get('channel_slug')}."
+        )
+    return errors
+
+
 def check_identity(channel: dict[str, Any], manifest: dict[str, Any], channel_slug: str) -> list[str]:
     errors: list[str] = []
     manifest_slug = manifest.get("channel_slug") or manifest.get("channel")
@@ -1171,6 +1333,8 @@ def run_checks(
     errors.extend(check_face_safe_framing(channel, manifest))
     errors.extend(check_household_hook(channel, manifest))
     errors.extend(check_comic_source(channel, manifest))
+    errors.extend(check_packaging(channel, manifest))
+    errors.extend(check_clip_sources(channel, manifest))
     errors.extend(check_dub(channel, manifest))
     errors.extend(check_audio(channel, manifest, manifest_path))
     # Deduplicate while preserving order.

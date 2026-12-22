@@ -106,6 +106,9 @@ class ChannelConfigTests(unittest.TestCase):
                 self.assertFalse(data["long_form"]["burned_in_captions"])
                 self.assertTrue(data["long_form"]["require_srt"])
                 self.assertTrue(data["face_safe_comic_panels"])
+                self.assertEqual(data["packaging"]["max_title_chars"], 40)
+                self.assertEqual(data["packaging"]["shorts_thumbnail_desktop_safe_margin_pct"], 18)
+                self.assertTrue(data["packaging"]["paired_shorts_pump_same_episode"])
             if "speaker_only" in want:
                 self.assertEqual(data["closer"]["speaker_only"], want["speaker_only"])
 
@@ -122,6 +125,10 @@ class ChannelConfigTests(unittest.TestCase):
         self.assertTrue(doom["closer"]["required"])
         self.assertTrue(doom["closer"]["require_doom_last_word"])
         self.assertTrue(doom["hook"]["first_2_seconds_household_mcu_name"])
+        self.assertTrue(doom["clip_sources"]["allow_xmen_tas_92"])
+        self.assertTrue(doom["clip_sources"]["allow_xmen_97"])
+        self.assertFalse(comics["clip_sources"]["allow_xmen_tas_92"])
+        self.assertFalse(comics["clip_sources"]["allow_xmen_97"])
         self.assertNotIn("Subscribe... or face my displeasure.", json.dumps(doom["closer"]))
         dub = json.loads(
             (CHANNELS_DIR / "multiverso-que-pasaria-si" / "channel.json").read_text(encoding="utf-8")
@@ -160,6 +167,10 @@ class PreflightPassTests(unittest.TestCase):
         long_form_path = VALID_DIR / "multiverse-what-ifs-long-form.json"
         long_form = run_cli("multiverse-what-ifs", long_form_path)
         self.assertEqual(long_form.returncode, 0, long_form.stdout + long_form.stderr)
+
+        paired_path = VALID_DIR / "multiverse-what-ifs-paired-short.json"
+        paired = run_cli("multiverse-what-ifs", paired_path)
+        self.assertEqual(paired.returncode, 0, paired.stdout + paired.stderr)
 
     def test_comics_lane_truth_alias_loads_canonical_config(self):
         manifest_path = VALID_DIR / "comic-panel-recaps.json"
@@ -303,6 +314,34 @@ class PreflightFailTests(unittest.TestCase):
             "multiverse-what-ifs",
             "obscure-hook.json",
             "MCU household name",
+        )
+
+    def test_titles_must_stay_short_and_punchy(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "title-too-long.json",
+            "title is too long",
+        )
+
+    def test_shorts_thumbnails_must_be_desktop_safe(self):
+        self.assert_fails(
+            "crossover-clash",
+            "thumbnail-unsafe-margins.json",
+            "desktop-safe center zone",
+        )
+
+    def test_paired_shorts_cannot_tease_unreleased_part_2(self):
+        self.assert_fails(
+            "comic-panel-recaps",
+            "paired-short-teases-part-2.json",
+            "future part that is not live yet",
+        )
+
+    def test_comics_lane_truth_rejects_xmen_animated_clips(self):
+        self.assert_fails(
+            "comic-panel-recaps",
+            "comics-lane-xmen-clips.json",
+            "X-Men '92 / X-Men '97",
         )
 
     def test_dub_episode_requires_pinned_source_video(self):

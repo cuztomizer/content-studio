@@ -1,7 +1,7 @@
 ---
 slug: multiverse-what-ifs
 title: Multiverse What Ifs
-version: 1.1.0
+version: 1.2.0
 lane: channel
 bot: Multiverse What Ifs
 updated: 2026-12-22
@@ -20,6 +20,8 @@ Winning format: **"What If [variant/twist] vs Doctor Doom"**, including proven m
 - Secret Wars is a priority topic.
 - Doctor Doom stays central and gets the win or the last word.
 - Keep the story family-friendly. Titles tease; they do not spoil the twist.
+- Titles stay short, punchy, and **under 40 characters** for Shorts and long-form.
+- Blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines.
 - Reuse Comics Lane Truth **face-safe** comic panels from the same issue, plus HD MCU movie clips, including for the paired What-If long-form episode.
 
 ## Picture and sound
@@ -31,6 +33,7 @@ Winning format: **"What If [variant/twist] vs Doctor Doom"**, including proven m
 - YouTube Audio Library music, -14 LUFS, true peak <= -1 dBTP.
 - Post-hoc lip sync is permanently banned.
 - Long-form is **1920×1080**, **30 fps**, clean 16:9, **NO burned-in captions**, plus a matching `.srt` closed-caption track.
+- Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center zone, with at least **18%** margin from top and bottom. Model: Red Hulk vs Doctor Doom.
 - Every long-form chapter lands the story beat, explains why it matters in plain high-stakes terms, and pumps curiosity into the next chapter.
 
 ## Hook
@@ -46,7 +49,7 @@ The first 2 seconds of every Short must name an **MCU household name**. Analytic
 
 ## Closer
 
-Every Short ends with a tight, story-specific closer. Doctor Doom gets the win or the final cold word. The line explains the stakes. **Zero Subscribe CTA.** Never speak `"Subscribe... or face my displeasure."`
+Every Short ends with a tight, story-specific closer. Doctor Doom gets the win or the final cold word. The line explains the stakes. **Zero Subscribe CTA.** Never speak `"Subscribe... or face my displeasure."` If the Short promotes a paired long-form episode, pump that same full episode, not a future Part 2 that is not live yet.
 
 ## Lane boundaries
 

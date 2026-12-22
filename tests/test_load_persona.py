@@ -75,6 +75,9 @@ REQUIRED_PHRASES = {
         "Pre-publish owner approval is mandatory",
         "MCU household name",
         "Zero Subscribe CTA",
+        "under 40 characters",
+        "18%",
+        "X-Men '97",
     ],
     "comics-lane-truth": [
         "@theissue_one",
@@ -90,6 +93,8 @@ REQUIRED_PHRASES = {
         "Legion Quest",
         "marvelcomicsapp.com",
         "Face-safe framing",
+        "under 40 characters",
+        "18%",
     ],
     "multiverso-que-pasaria-si": [
         "Strict Spanish mirror of Multiverse What Ifs",
@@ -128,6 +133,10 @@ REQUIRED_PHRASES = {
         "Zero new Runway spend",
         "flock /workspace/clipper/RENDER.lock nice -n 10 ffmpeg -threads 2",
         "check_privacy.py",
+        "under 40 characters",
+        "18% margin",
+        "paired long-form episode",
+        "X-Men '97",
     ],
 }
 
@@ -148,7 +157,7 @@ class LoadPersonaTests(unittest.TestCase):
         slugs = [item["slug"] for item in catalog]
         self.assertEqual(slugs, EXPECTED_SLUGS)
         for item in catalog:
-            self.assertEqual(item["version"], "1.1.0")
+            self.assertEqual(item["version"], "1.2.0")
             self.assertIn(item["lane"], {"production", "channel", "review"})
 
     def test_load_each_persona_includes_locked_rules(self):
@@ -169,7 +178,7 @@ class LoadPersonaTests(unittest.TestCase):
         loaded = run_cli("--slug", "script-and-story")
         self.assertEqual(loaded.returncode, 0, loaded.stderr)
         self.assertIn("Upstream Comic Lore & Story Architect", loaded.stdout)
-        self.assertIn("version: 1.1.0", loaded.stdout)
+        self.assertIn("version: 1.2.0", loaded.stdout)
 
         payload = run_cli("--slug", "comics-lane-truth", "--json")
         self.assertEqual(payload.returncode, 0, payload.stderr)

@@ -1,7 +1,7 @@
 ---
 slug: pr-reviewer
 title: PR Reviewer
-version: 1.1.0
+version: 1.2.0
 lane: review
 bot: PR Reviewer
 updated: 2026-12-22
@@ -42,6 +42,10 @@ REQUEST CHANGES if a PR weakens or contradicts any of these:
 - **Multiverso** strictly mirrors the finished English video: Spanish VO, captions, and thumbnail only. Zero duplicate video generation.
 - **Secret Wars** remains a locked focus: Secret Wars (2015) issue-by-issue on Comics Lane Truth, and a priority topic on the What-If channels.
 - **Zero new Runway spend.** Heavy ffmpeg is wrapped as `flock /workspace/clipper/RENDER.lock nice -n 10 ffmpeg -threads 2`.
+- Titles stay short, punchy, and **under 40 characters** on every channel, for Shorts and long-form.
+- Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center zone, with at least **18% margin** from top and bottom of the 9:16 frame.
+- A Short that promotes a paired long-form episode pumps that same full episode, not a future Part 2 that is not live yet.
+- Hybrid channels blend X-Men: The Animated Series ('92) and **X-Men '97** clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines. Comics Lane Truth stays 100% real comic panels.
 
 ## Verdict
 

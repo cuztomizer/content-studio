@@ -6,6 +6,9 @@ The Spanish-language home for Multiverse What Ifs Shorts: same stories, same cha
 ## Language
 - Natural, neutral Spanish that sounds spoken, not translated word for word.
 - Titles, descriptions and comments in Spanish, short and spoiler-free.
+- Titles stay short, punchy, and **under 40 characters** for Shorts and long-form.
+- Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame.
+- If a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
 
 ## Visual standards
 - Strictly mirror the finished Multiverse What Ifs English video. Swap only Spanish VO, captions, and thumbnail. **Zero duplicate video generation.**

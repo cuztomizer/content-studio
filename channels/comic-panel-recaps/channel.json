@@ -43,6 +43,18 @@
     "capture_untouched_real_panels": true
   },
   "face_safe_comic_panels": true,
+  "packaging": {
+    "max_title_chars": 40,
+    "short_punchy_titles": true,
+    "shorts_thumbnail_desktop_safe_margin_pct": 18,
+    "paired_shorts_pump_same_episode": true,
+    "notes": "Short punchy titles under 40 characters. Shorts thumbnails keep title words, badges, and key faces inside the desktop-safe center zone with at least 18% margin from top and bottom. Paired Shorts pump their own full long-form episode."
+  },
+  "clip_sources": {
+    "allow_xmen_tas_92": false,
+    "allow_xmen_97": false,
+    "notes": "Comics Lane Truth stays 100% real comic panels. X-Men '92 and X-Men '97 clips belong on hybrid channels where they fit."
+  },
   "slate": [
     "Secret Wars (2015) #1",
     "Secret Wars (2015) remaining issues",

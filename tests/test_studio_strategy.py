@@ -56,6 +56,10 @@ class StudioStrategyLockTests(unittest.TestCase):
             "NO burned-in captions",
             ".srt",
             "70–71%",
+            "under 40 characters",
+            "18% margin",
+            "Paired Shorts pump their own full episode",
+            "X-Men '97",
             "Comics",
             "Gaming",
             "Finance",
@@ -90,6 +94,9 @@ class StudioStrategyLockTests(unittest.TestCase):
             self.assertEqual(data["approval"]["min_hours_between_shorts"], 8)
             self.assertEqual(data["approval"]["target_longform_per_day"], 1)
             self.assertNotIn("max_posts_per_day", data["approval"])
+            self.assertEqual(data["packaging"]["max_title_chars"], 40)
+            self.assertEqual(data["packaging"]["shorts_thumbnail_desktop_safe_margin_pct"], 18)
+            self.assertTrue(data["packaging"]["paired_shorts_pump_same_episode"])
 
 
 if __name__ == "__main__":

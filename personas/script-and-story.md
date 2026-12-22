@@ -1,7 +1,7 @@
 ---
 slug: script-and-story
 title: Upstream Comic Lore & Story Architect
-version: 1.1.0
+version: 1.2.0
 lane: production
 bot: Script & Story
 updated: 2026-12-22
@@ -39,8 +39,9 @@ Deliver `script.md` with:
 - Source citations: issue numbers and key panels from `marvelcomicsapp.com`
 - Masked vs unmasked speakers
 - Story-specific closer that explains the stakes and either lands the mic-drop or pumps the exact next part. Zero Subscribe CTA on every channel.
+- If the Short promotes a paired long-form episode, the closer pumps that same Part / full episode. Do not tease a future Part 2 that is not live yet.
 - Long-form chapter map: every chapter lands the beat, explains why it matters in plain high-stakes terms, and pumps curiosity into the next chapter
-- Three short spoiler-free titles, thumbnail concept, description, and comment draft
+- Three short, punchy, spoiler-free titles **under 40 characters**, thumbnail concept, description, and comment draft
 
 ## Lane boundaries
 

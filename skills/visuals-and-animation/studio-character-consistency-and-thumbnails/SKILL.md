@@ -37,8 +37,10 @@ Custom studio skill. Pair with vendored `character-consistency`, `thumbnail-desi
 
 ## 4. Custom thumbnail (required for every Short)
 - Vertical custom thumbnail, readable at phone size: 1-2 characters, clear faces/masks, high contrast, 2-4 words max.
+- Desktop-safe Shorts thumbnails: keep every title word, badge, and key face inside the center vertical zone, with at least **18%** margin from both the top and bottom of the 9:16 frame. Model: Red Hulk vs Doctor Doom's centered layout.
 - Characters must be on-model. No spoiler of the twist.
 - Export and check it at small size before handoff.
+- Blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines. Comics Lane Truth stays 100% real comic panels.
 
 ## 5. Handoff to Station 3
 Pass the shot list with clip paths, the character registry, and the thumbnail. Flag masked vs unmasked speakers per shot.

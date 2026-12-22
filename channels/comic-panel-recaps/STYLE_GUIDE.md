@@ -56,7 +56,9 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 - Stop within **0.5 s** of the last story word. No Subscribe CTA, outro, end card, or Doom closer. The Short ends on the story-specific closer.
 
 ## Title and description
-- Title: one named character, present-tense verb, the event. **Under 40 characters.** No hashtag or emoji. State the event, not how it happens.
+- Title: one named character, present-tense verb, the event. **Under 40 characters**, short and punchy, fully readable without truncating. Same rule for long-form. No hashtag or emoji. State the event, not how it happens.
+- Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame.
+- If a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
 - Description: the title alone is enough (the benchmark uses nothing else, and no tags).
 
 ## Summary variant: "What is X?" (pilot)
