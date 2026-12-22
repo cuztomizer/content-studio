@@ -22,7 +22,7 @@
 
 ## 3. Narration (Station 3: Audio), before the panels are timed
 - One narrator at **190-230 words per minute**. Make a pronunciation list for every proper name and check each one by ear.
-- No silence of 0.3 s or more. No music bed, except as a logged test with a YouTube Audio Library track only. Sound effects on action lines only.
+- No silence of 0.3 s or more. Dramatic narration over a **sweeping orchestral music bed** from the **YouTube Audio Library only** (no Pixabay, no code-generated scores). **Zero SFX**: no explosions, lasers, footsteps or other sound-effect clutter.
 - Mix to **-14 LUFS**, true peak <= -1 dBTP. Run `studio-audible-audio-qa`; it must PASS. Its script only fails gaps over 2.5 s, so also test the final mix for silence of 0.3 s at -30 dB.
 - Save word timings for the captions.
 
