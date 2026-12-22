@@ -20,6 +20,10 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Refresh docs/data.json from public YouTube pages
+        env:
+          YT_OAUTH_CLIENT_ID: ${{ secrets.YT_OAUTH_CLIENT_ID }}
+          YT_OAUTH_CLIENT_SECRET: ${{ secrets.YT_OAUTH_CLIENT_SECRET }}
+          YT_ANALYTICS_REFRESH_TOKENS_JSON: ${{ secrets.YT_ANALYTICS_REFRESH_TOKENS_JSON }}
         run: python3 scripts/refresh_observability.py
 
       - name: Commit and push when metrics changed
