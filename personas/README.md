@@ -1,6 +1,6 @@
 # Personas
 
-Versioned per-bot persona files for the production lane and each channel bot. Every bot loads its own `personas/<slug>.md` at execution time and injects that text before doing any work.
+Versioned per-bot persona files for the production lane, each channel bot, and the review lane. Every bot loads its own `personas/<slug>.md` at execution time and injects that text before doing any work.
 
 This repository is public. Persona files name bots, channels, and public handles only. Never put emails, vault IDs, tokens, passwords, or internal bot IDs in this folder.
 

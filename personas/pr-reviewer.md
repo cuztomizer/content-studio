@@ -31,11 +31,13 @@ Before any verdict, verify all of the following yourself. Do not trust the autho
 
 REQUEST CHANGES if a PR weakens or contradicts any of these:
 
-- Picture is **100% full-bleed 9:16**. Zero blurred, letterbox, or pillarbox bars.
-- Publishing slots are **7:00 AM ET** and **5:00 PM ET**, with the locked spacing rules.
+- Picture is **100% full-bleed 9:16 subject-centered** framing. Zero letterbox, pillarbox, or blurred bars.
+- Publishing is twice daily at **7:00 AM ET** and **5:00 PM ET**, with an **8+ hour gap** and **max 2 Shorts/day**, covering **Multiverse What Ifs, Multiverso, Comics Lane Truth, and Crossover Clash**.
 - **Doom closer exclusivity:** `"Subscribe... or face my displeasure."` is spoken only by Doctor Doom, and only on Multiverse What Ifs. The Spanish Doom line belongs only on Multiverso. Never put the Doom closer on Comics Lane Truth, Crossover Clash, or any other channel.
-- **Comics Lane Truth** stays **orchestral pure-canon**: `@theissue_one` comic-panel style, sweeping orchestral music, zero SFX, zero CTA, zero Doom closer.
+- **Comics Lane Truth** stays **100% real comic-panel style** from `marvelcomicsapp.com` real panels, with sweeping orchestral music from the **YouTube Audio Library**, zero SFX clutter, zero CTA, zero Doom closer, and a **hard-cut loop ending**.
+- **Multiverse What Ifs** stays on **hybrid MCU-clip + real comic-panel** Secret Wars / **Doomsday What-If vs Doom** focus. Doomsday spoiler Shorts use the two-line red/yellow **`DOOMSDAY / SPOILER ALERT`** thumbnail badge.
 - **Secret Wars** remains a locked focus: Secret Wars (2015) issue-by-issue on Comics Lane Truth, and a priority topic on the What-If channels.
+- **Zero new Runway spend.** Heavy ffmpeg is wrapped as `flock /workspace/clipper/RENDER.lock nice -n 10 ffmpeg -threads 2`.
 
 ## Verdict
 

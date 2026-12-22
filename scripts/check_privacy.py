@@ -80,13 +80,22 @@ TOKEN_PATTERNS: tuple[tuple[re.Pattern[str], str], ...] = (
     (re.compile(r"\bgithub_pat_[A-Za-z0-9_]{20,}\b"), "github_pat"),
     (re.compile(r"\bAKIA[0-9A-Z]{16}\b"), "aws_access_key"),
     (re.compile(r"\bsk-(?:live|proj|ant)-[A-Za-z0-9_-]{16,}\b"), "api_key"),
+    (re.compile(r"\bsk-[A-Za-z0-9_-]{16,}\b"), "api_key"),
+    (re.compile(r"\bsk_[A-Za-z0-9]{16,}\b"), "stripe_or_runway_secret"),
+    (re.compile(r"\bkey_[A-Za-z0-9]{16,}\b"), "runway_key"),
+    (re.compile(r"\bops_[A-Za-z0-9_-]{16,}\b"), "onepassword_service_account"),
     (re.compile(r"\bxox[baprs]-[A-Za-z0-9-]{10,}\b"), "slack_token"),
     (re.compile(r"\bAIza[0-9A-Za-z_-]{30,}\b"), "google_api_key"),
 )
 ASSIGNED_SECRET_RE = re.compile(
     r"""(?ix)
-    \b(?:api[_-]?key|secret[_-]?key|access[_-]?token|auth[_-]?token|client[_-]?secret)
-    \b\s*[:=]\s*['"]([^'"]+)['"]
+    \b(?:password|passwd|api[_-]?key|secret[_-]?key|access[_-]?token|auth[_-]?token|client[_-]?secret)
+    \b\s*[:=]\s*
+    (?:
+        ['"]([^'"]+)['"]
+        |
+        ([^\s#'"&,)}\]]+)
+    )
     """
 )
 QUERY_SECRET_RE = re.compile(
@@ -99,6 +108,7 @@ PLACEHOLDER_VALUES = {
     "your_api_key",
     "your_api_key_here",
     "<your_api_key_here>",
+    "<value>",
     "changeme",
     "placeholder",
     "example",
@@ -106,6 +116,8 @@ PLACEHOLDER_VALUES = {
     "redacted",
     "xxx",
     "xxxx",
+    "...",
+    "…",
 }
 
 # Upstream public documentation artifacts already present on main.
@@ -176,15 +188,20 @@ def is_studio_owned(path: str) -> bool:
 
 
 def is_placeholder(value: str) -> bool:
-    stripped = value.strip().strip("<>")
+    raw = value.strip().rstrip(",;")
+    if raw.startswith("<") and raw.endswith(">"):
+        return True
+    stripped = raw.strip("<>")
     lowered = stripped.lower()
-    if lowered in PLACEHOLDER_VALUES:
+    if lowered in PLACEHOLDER_VALUES or raw.lower() in PLACEHOLDER_VALUES:
         return True
     if stripped.startswith("$") or stripped.startswith("process.env") or stripped.startswith("os.getenv"):
         return True
+    if stripped.startswith("os.environ") or "getenv(" in stripped:
+        return True
     if re.fullmatch(r"[A-Z][A-Z0-9_]{2,}", stripped):
         return True
-    if "your" in lowered and "key" in lowered:
+    if "your" in lowered and ("key" in lowered or "password" in lowered or "token" in lowered):
         return True
     return False
 
@@ -245,14 +262,28 @@ def scan_text(path: str, text: str) -> list[Finding]:
 
         assigned = ASSIGNED_SECRET_RE.search(line)
         if assigned:
-            value = assigned.group(1)
+            quoted = assigned.group(1)
+            value = (quoted or assigned.group(2) or "").rstrip(",;")
+            key_name = assigned.group(0).split("=", 1)[0].split(":", 1)[0].strip().lower()
+            min_length = 4 if "pass" in key_name else 8
+            identifier_reference = (
+                quoted is None
+                and "pass" not in key_name
+                and bool(re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", value or ""))
+                and bool(re.search(r"[a-z]", value or ""))
+                and bool(re.search(r"[A-Z]", value or ""))
+                and not re.search(r"\d", value or "")
+            )
             if (
-                not is_placeholder(value)
+                value
+                and not identifier_reference
+                and not is_placeholder(value)
                 and value not in ALLOWLISTED_PUBLIC_VALUES
-                and len(value) >= 12
+                and len(value) >= min_length
             ):
+                kind = "password" if "pass" in key_name else "api_key_or_token"
                 findings.append(
-                    Finding(path, line_no, "api_key_or_token", f"assigned secret {redact(value)}")
+                    Finding(path, line_no, kind, f"assigned secret {redact(value)}")
                 )
 
         query_secret = QUERY_SECRET_RE.search(line)
@@ -324,7 +355,7 @@ def scan_diff(root: Path, base_ref: str) -> list[Finding]:
         capture_output=True,
         text=True,
     )
-    if result.returncode not in (0, 1):
+    if result.returncode != 0:
         raise RuntimeError(result.stderr.strip() or f"git diff failed against {base_ref}")
 
     findings: list[Finding] = []
