@@ -29,7 +29,7 @@ Defaults from the Super Geek Verso study ([`ans-2026-12-19-super-geek-verso-stud
 ## Audio standards
 - Audible dialogue, music and effects; final mix around -14 LUFS.
 - **Lip-sync must be good**; Gabriel flagged weak lip-sync on the Superman Short.
-- **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
+- **No post-hoc lip sync — mouth movement is animated natively at video-generation time, never retrofitted in post-processing.**
 - Mandatory audible-audio QA pass.
 - End with a tight, story-specific closer that names the winner and explains the stakes. Zero Subscribe CTA.
 - Never use `"Subscribe to Crossover Clash... for the next clash."`
@@ -48,6 +48,6 @@ Defaults from the Super Geek Verso study ([`ans-2026-12-19-super-geek-verso-stud
 - Don't chase phone verification or retry pins.
 - Don't publish without Gabriel's approval.
 - Don't post low-quality or off-model character videos.
-- Don't add or fix lip sync in post-processing on already-generated video; regenerate the shot in Station 2 instead.
+- Don't add or fix lip sync in post-processing on already-generated video; regenerate the shot instead.
 - Don't use Doctor Doom's Multiverse closer on this channel.
 - Don't add a Subscribe CTA.

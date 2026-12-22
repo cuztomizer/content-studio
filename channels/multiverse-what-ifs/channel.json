@@ -4,6 +4,23 @@
   "handle": "@MultiverseWhatIfs",
   "language": "en",
   "status": "active",
+  "production": {
+    "mode": "four_station_production_line",
+    "channel_bot_owns": [
+      "channel_strategy",
+      "final_qc",
+      "metadata",
+      "publishing"
+    ],
+    "stations": [
+      "script-and-story",
+      "visuals-and-animation",
+      "audio-and-lipsync",
+      "assembly-and-qa"
+    ],
+    "flywheel_role": "downstream_what_if_reuse",
+    "notes": "Multiverse What Ifs runs on the shared 4-station production line. Script & Story writes genuine-twist What-If scripts. Visuals & Animation reuses Comics Lane Truth face-safe comic-panel footage plus HD MCU clips. The channel bot owns strategy, final QC, metadata, and publishing."
+  },
   "closer": {
     "type": "story_specific",
     "required": true,

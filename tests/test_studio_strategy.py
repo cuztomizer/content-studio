@@ -65,6 +65,9 @@ class StudioStrategyLockTests(unittest.TestCase):
             "Comics",
             "Gaming",
             "Finance",
+            "Shared 4-station production line",
+            "Self-contained channel bot",
+            "once** for the whole flywheel",
         ):
             self.assertIn(phrase, text)
 

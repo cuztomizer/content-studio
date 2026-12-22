@@ -1,7 +1,7 @@
 ---
 slug: pr-reviewer
 title: PR Reviewer
-version: 1.3.0
+version: 1.4.0
 lane: review
 bot: PR Reviewer
 updated: 2026-12-22
@@ -46,6 +46,7 @@ REQUEST CHANGES if a PR weakens or contradicts any of these:
 - Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center zone, with at least **18% margin** from top and bottom of the 9:16 frame.
 - A Short that promotes a paired long-form episode pumps that same full episode, not a future Part 2 that is not live yet.
 - Hybrid channels blend X-Men: The Animated Series ('92) and **X-Men '97** clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines. Comics Lane Truth stays 100% real comic panels.
+- **Production assignment:** Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, and Comics Lane Truth run on the shared **4-station production line**. Comics Lane Truth keeps its strict lane rules. Crossover Clash stays the **self-contained** channel. Script & Story writes Comics Lane Truth canon scripts and Multiverse What Ifs What-If scripts. Visuals & Animation captures comic-panel footage once for the flywheel.
 
 ## Verdict
 

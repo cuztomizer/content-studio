@@ -7,6 +7,23 @@
   ],
   "language": "en",
   "status": "active",
+  "production": {
+    "mode": "four_station_production_line",
+    "channel_bot_owns": [
+      "channel_strategy",
+      "final_qc",
+      "metadata",
+      "publishing"
+    ],
+    "stations": [
+      "script-and-story",
+      "visuals-and-animation",
+      "audio-and-lipsync",
+      "assembly-and-qa"
+    ],
+    "flywheel_role": "upstream_canon_panels",
+    "notes": "Comics Lane Truth runs on the shared 4-station production line with Multiverse What Ifs and Multiverso ¿Qué Pasaría Si?. Script & Story writes straight-canon full-issue walkthroughs and Shorts scripts. Visuals & Animation captures real comic-panel footage once for the flywheel. The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing. Strict lane rules stay locked: straight comic canon only, real marvelcomicsapp.com panels, face-safe framing, desktop-safe Shorts thumbnails, titles <= 40 characters, story-specific closer, zero Doctor Doom closer, zero Subscribe CTA, daily long-form full-issue walkthroughs plus daily Shorts."
+  },
   "closer": {
     "type": "story_specific",
     "required": true,

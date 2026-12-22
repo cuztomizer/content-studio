@@ -114,7 +114,11 @@ class ChannelConfigTests(unittest.TestCase):
 
         clash = json.loads((CHANNELS_DIR / "crossover-clash" / "channel.json").read_text(encoding="utf-8"))
         self.assertTrue(clash["closer"]["require_explicit_winner"])
+        self.assertEqual(clash["production"]["mode"], "self_contained")
         comics = json.loads((CHANNELS_DIR / "comic-panel-recaps" / "channel.json").read_text(encoding="utf-8"))
+        self.assertEqual(comics["production"]["mode"], "four_station_production_line")
+        self.assertIn("final_qc", comics["production"]["channel_bot_owns"])
+        self.assertIn("publishing", comics["production"]["channel_bot_owns"])
         self.assertFalse(comics["allow_cta"])
         self.assertIn("Subscribe... or face my displeasure", comics["forbidden_phrases"])
         self.assertEqual(comics["comic_source"]["required_host"], "marvelcomicsapp.com")

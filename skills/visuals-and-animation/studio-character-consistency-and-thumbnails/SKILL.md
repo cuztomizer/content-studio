@@ -25,6 +25,7 @@ Custom studio skill. Pair with vendored `character-consistency`, `thumbnail-desi
 - Long-form: 1920×1080, 30 fps, clean 16:9 widescreen.
 - Face-safe comic-panel framing: never over-zoom so heads or faces are cropped. Zoom out so faces stay clearly visible. Tight zoom-ins stay selective for key dramatic beats.
 - Comic panels come from `marvelcomicsapp.com`. Never AI-generated comic art. Never legacy `read.marvel.com`.
+- Capture and render real comic-panel footage **once** for the flywheel: Comics Lane Truth canon first, then reuse those face-safe panels on Multiverse What Ifs. Multiverso mirrors the finished English picture. Zero duplicate video generation.
 
 ## 3. Generation-time mouth movement (permanent rule)
 - **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.** (Gabriel, Dec 18, 2026, after the Sinister video's post-hoc lip sync made the mouth look funky.)

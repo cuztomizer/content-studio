@@ -13,10 +13,10 @@ Each channel (or studio brand) gets its own folder with the same core files:
 | Folder | Channel | Status |
 |---|---|---|
 | [multiverse-what-ifs](multiverse-what-ifs/README.md) | Multiverse What Ifs (@MultiverseWhatIfs) | Active |
-| [crossover-clash](crossover-clash/README.md) | Crossover Clash (@CrossoverClashes) | Active, posts need Gabriel's OK |
-| [multiverso-que-pasaria-si](multiverso-que-pasaria-si/README.md) | Multiverso ¿Qué Pasaría Si? (@MultiversoQuePasariaSi) | Active, Spanish dubs |
+| [crossover-clash](crossover-clash/README.md) | Crossover Clash (@CrossoverClashes) | Active, self-contained channel bot; posts need Gabriel's OK |
+| [multiverso-que-pasaria-si](multiverso-que-pasaria-si/README.md) | Multiverso ¿Qué Pasaría Si? (@MultiversoQuePasariaSi) | Active, Spanish dubs on the 4-station line |
 | [nuvo-cuts](nuvo-cuts/README.md) | Nuvo Cuts (@Nuvocuts) | On hold |
-| [comic-panel-recaps](comic-panel-recaps/README.md) | Comics Lane Truth (@comicslanetruth) | Live: real-comic-panel Shorts |
+| [comic-panel-recaps](comic-panel-recaps/README.md) | Comics Lane Truth (@comicslanetruth) | Live: real-comic-panel Shorts on the 4-station line |
 | [miami-moms](miami-moms/README.md) | Miami Moms (Sheyla's local parenting brand) | Active brand |
 | [history-after-dark](history-after-dark/README.md) | History After Dark with Scarlett (@scarlettafterdk) | Active |
 | [flipped-classics](flipped-classics/README.md) | Flipped Classics (@FlippedClassics) | Terminated on YouTube |
@@ -26,7 +26,8 @@ Future studios (Comedy, News) get a new folder from the template below. New YouT
 
 ## Rules that apply to every channel
 - Spin-up and profile refresh go through the Channel & Profile Setup bot and the [7-stage pipeline](../pipelines/channel-setup-pipeline.md). Banner, avatar and bio need explicit owner approval before YouTube Studio is touched.
-- Run the 4-station line: Script & Story -> (optional Comedy Studio punch-up) -> Visuals & Animation -> Audio & Lip-Sync -> Assembly & QA.
+- Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, and Comics Lane Truth run the shared 4-station line: Script & Story -> (optional Comedy Studio punch-up) -> Visuals & Animation -> Audio & Lip-Sync -> Assembly & QA. Those channel bots own strategy, final QC, metadata, and publishing.
+- Crossover Clash stays self-contained. Its channel bot owns the full production path.
 - Every finished video passes the audible-audio QA gate (`skills/audio-and-lip-sync/studio-audible-audio-qa`).
 - Before approval, run `python3 scripts/preflight_check.py --channel <slug> --manifest <episode_manifest.json>` against that channel's `channel.json`.
 - Every finished video goes to Gabriel in chat (video, thumbnail, title) for approval before publishing. Never auto-publish.

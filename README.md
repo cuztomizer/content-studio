@@ -8,20 +8,22 @@ Before a channel enters the production line, the **Channel & Profile Setup** bot
 
 ## The 4-station production line
 
-Every video moves through four stations, orchestrated by the studio bot:
+The shared 4-station production line covers **Multiverse What Ifs**, **Multiverso ¿Qué Pasaría Si?**, and **Comics Lane Truth**. **Crossover Clash** stays self-contained: its channel bot owns that channel's full production path.
+
+On the 4-station line, every video moves through four stations, orchestrated by the studio bot:
 
 | # | Station | Bot | What it does | Folder |
 |---|---|---|---|---|
-| 1 | Script & Story | Script & Story | Format pick (recap/explanation, What If, sitcom, battle, dub, roundup), beat-by-beat script, hook, titles, thumbnail concept, description, comment draft | [`skills/script-and-story`](skills/script-and-story) |
+| 1 | Script & Story | Script & Story | Comics Lane Truth straight-canon full-issue walkthroughs and Shorts scripts; Multiverse What Ifs genuine-twist What-If scripts; format pick, beat-by-beat script, hook, titles, thumbnail concept, description, comment draft | [`skills/script-and-story`](skills/script-and-story) |
 | – | Optional punch-up | Comedy Studio | Punchier lines and hooks | – |
-| 2 | Visuals & Animation | Visuals & Animation | On-model character stills and clips (1080x1920), calm motion, bridged cuts, custom vertical thumbnail, **native generation-time mouth movement for speaking characters** | [`skills/visuals-and-animation`](skills/visuals-and-animation) |
+| 2 | Visuals & Animation | Visuals & Animation | Capture and render real comic-panel footage once for the flywheel (Comics Lane Truth canon first, then reused by Multiverse What Ifs and mirrored in Spanish by Multiverso with zero duplicate video generation). On-model character stills and clips (1080x1920), calm motion, bridged cuts, custom vertical thumbnail, **native generation-time mouth movement for speaking characters** | [`skills/visuals-and-animation`](skills/visuals-and-animation) |
 | 3 | Audio & Lip-Sync | Audio & Lip-Sync | Voiceover/TTS, YouTube Audio Library music, SFX, -14 LUFS mix, voice-driven eye-glow timing for masked characters, **mandatory audible-audio QA**. No post-hoc lip sync | [`skills/audio-and-lip-sync`](skills/audio-and-lip-sync) |
-| 4 | Assembly & QA | Assembly & QA | Final 1080x1920 30 fps export, captions, full video + audio QA, metadata | [`skills/assembly-and-qa`](skills/assembly-and-qa) |
+| 4 | Assembly & QA | Assembly & QA | Final 1080x1920 30 fps export, captions, full video + audio QA | [`skills/assembly-and-qa`](skills/assembly-and-qa) |
 | ✓ | Pre-publish approval | Gabriel | Finished video, thumbnail and title go to Gabriel in chat. Nothing publishes without his OK | – |
 
 **Lip-sync rule (permanent, Dec 18, 2026):** No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing. Masked characters (Doctor Doom, Doombots) keep a completely still metallic mask with voice-driven eye glow on the spoken words.
 
-**Studio strategy lock (Gabriel, Dec 22, 2026):** Every active YouTube channel ships at least **1 long-form video per day** (ramping to 1–2/day) plus **2 daily Shorts** at **7:00 AM ET** and **5:00 PM ET**, with an 8-hour minimum gap. The goal, per channel, is 1,000 subscribers plus: 4,000 public long-form hours (12 months) or 10M Shorts views (90 days); from Feb 1, 2027, 8,000 hours (365 days) or 20M (90 days). Comics Lane Truth builds the straight-canon full-issue walkthrough first from `marvelcomicsapp.com` panels; Multiverse What Ifs reuses those face-safe panels plus HD MCU clips; Multiverso mirrors the finished English video with Spanish VO, captions, and thumbnail only.
+**Studio strategy lock (Gabriel, Dec 22, 2026):** Every active YouTube channel ships at least **1 long-form video per day** (ramping to 1–2/day) plus **2 daily Shorts** at **7:00 AM ET** and **5:00 PM ET**, with an 8-hour minimum gap. The goal, per channel, is 1,000 subscribers plus: 4,000 public long-form hours (12 months) or 10M Shorts views (90 days); from Feb 1, 2027, 8,000 hours (365 days) or 20M (90 days). Comics Lane Truth builds the straight-canon full-issue walkthrough first from `marvelcomicsapp.com` panels; Multiverse What Ifs reuses those face-safe panels plus HD MCU clips; Multiverso mirrors the finished English video with Spanish VO, captions, and thumbnail only. Comics Lane Truth, Multiverse What Ifs, and Multiverso run on the shared 4-station line. Channel bots on that line own strategy, final QC, metadata, and publishing.
 
 **What-If twist lock (Gabriel, Dec 22, 2026):** When Multiverse What Ifs or Multiverso reuses Comics Lane Truth comic-panel footage for a paired long-form episode, Script & Story verifies exact comic canon and the current market (MCU movies, trailers, news) and builds a genuine What-If twist. Every What-If pitch starts with a one-line **Canon vs. Twist** check. Never a thin canon retelling with MCU characters swapped in.
 
@@ -173,7 +175,7 @@ Vendored skills are copied from their upstream GitHub repos. Each folder has a `
 See `excluded` in [`skills/skills.json`](skills/skills.json): skills listed on skills.sh whose files are gone from GitHub (`hyperframes-audio`, `embedded-captions`, Runway `rw-generate-video`), duplicated vendor CLI wrappers, and the AGPL skill.
 
 ## Personas
-Every production-lane bot, each channel bot, and the independent PR Reviewer has a dedicated persona in [`personas/`](personas/README.md). At execution time the bot loads `personas/<slug>.md` with [`scripts/load_persona.py`](scripts/load_persona.py) and injects that text before doing any work. Station 1, the Upstream Comic Lore & Story Architect, researches real Marvel comics first and then feeds both the What-If channels and Comics Lane Truth. The PR Reviewer never authors feature PRs; it independently checks CI, the privacy gate, and Gabriel's locked studio rules before returning APPROVE or REQUEST CHANGES.
+Every production-lane bot, each channel bot, and the independent PR Reviewer has a dedicated persona in [`personas/`](personas/README.md). At execution time the bot loads `personas/<slug>.md` with [`scripts/load_persona.py`](scripts/load_persona.py) and injects that text before doing any work. Station 1, the Upstream Comic Lore & Story Architect, researches real Marvel comics first, writes Comics Lane Truth's straight-canon full-issue walkthroughs and Shorts scripts, and writes Multiverse What Ifs' genuine-twist What-If scripts. Station 2 captures the real comic-panel footage once for the flywheel. The PR Reviewer never authors feature PRs; it independently checks CI, the privacy gate, and Gabriel's locked studio rules before returning APPROVE or REQUEST CHANGES.
 
 GitHub Actions CI (`.github/workflows/ci.yml`) runs on pull requests targeting `main` and on pushes to `main`. It executes `pytest` across the repo, validates every tracked `.json` file, and runs [`scripts/check_privacy.py`](scripts/check_privacy.py).
 

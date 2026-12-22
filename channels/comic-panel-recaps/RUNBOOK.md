@@ -1,6 +1,6 @@
 # Comics Lane Truth Runbook (draft)
 
-**Status: channel live** at [@comicslanetruth](https://www.youtube.com/@comicslanetruth) (`UC0sx8Nhw-RDfvFj2TK7yDmg`). The first Shorts are a pilot, made by hand with the skills the studio already has. Profile refresh follows the [Channel & Profile Setup Pipeline](../../pipelines/channel-setup-pipeline.md).
+**Status: channel live** at [@comicslanetruth](https://www.youtube.com/@comicslanetruth) (`UC0sx8Nhw-RDfvFj2TK7yDmg`). Comics Lane Truth now runs on the shared **4-station production line** with Multiverse What Ifs and Multiverso ¿Qué Pasaría Si?. Script & Story writes the straight-canon full-issue walkthroughs and Shorts scripts. Visuals & Animation captures the real comic-panel footage once for the flywheel. The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing. Profile refresh follows the [Channel & Profile Setup Pipeline](../../pipelines/channel-setup-pipeline.md).
 
 ## 0. Before the first upload
 - **Page source (locked Dec 22, 2026).** Capture untouched real comic panels from Marvel Comics powered by WEBTOON at `https://www.marvelcomicsapp.com`. Never AI-generated comic art. Never legacy `read.marvel.com`. No page image goes in this repo. Face-safe crops only: never crop heads or faces.
@@ -39,6 +39,7 @@
 - Save word timings for the captions.
 
 ## 4. Panels (Station 2: Visuals)
+- Visuals & Animation captures and renders the real comic-panel footage once for the whole flywheel. Comics Lane Truth canon comes first; Multiverse What Ifs reuses those face-safe panels; Multiverso mirrors the finished English What-If picture with zero duplicate video generation.
 - One cropped panel per line of narration. Pick the 9:16 window and the move (pan; zoom rarely) for each.
 - Nothing is generated or animated, so there is no lip sync on this channel. **No post-hoc lip sync** (studio rule).
 - Make a labelled contact sheet for review, and the custom vertical thumbnail.
@@ -51,7 +52,9 @@
 - `studio-final-assembly-qa`: confirm the Short ends on the story-specific closer with no Subscribe CTA. Skip lip-sync checks. Re-run audible-audio QA on the final file.
 - Run `python3 scripts/preflight_check.py --channel comic-panel-recaps --manifest <episode_manifest.json>` against [channel.json](channel.json).
 
-## 6. Pre-publish approval (mandatory)
+## 6. Channel bot final QC, metadata, and pre-publish approval
+- The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing.
+- Confirm titles stay short, punchy, and **<= 40 characters**. Confirm Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center zone with at least **18%** margin from top and bottom.
 - Send the owner in chat: final video, custom thumbnail, title (+ alternates), description, QA results.
 - Wait for an explicit OK. Never auto-publish.
 

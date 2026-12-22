@@ -20,7 +20,7 @@ YouTube Studio ──► Content Creation Lead ──► docs/data.json (GitHub 
 
 ### Content Creation Lead: runs the shop
 - **Channel & Profile Setup:** owns channel spin-up and profile refresh through the **Channel & Profile Setup** bot. That bot reports to Content Creation Lead, alongside the four production stations. Runbook: [`pipelines/channel-setup-pipeline.md`](../pipelines/channel-setup-pipeline.md). Checklist: [`pipelines/new-channel-launch-checklist.md`](../pipelines/new-channel-launch-checklist.md).
-- **Production:** owns the 4-station production line, orchestrated by Multiverse Studio: Script & Story (optional Comedy Studio punch-up), Visuals & Animation, Audio & Lip-Sync, Assembly & QA.
+- **Production:** owns the shared 4-station production line for Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, and Comics Lane Truth, orchestrated by Multiverse Studio: Script & Story (optional Comedy Studio punch-up), Visuals & Animation, Audio & Lip-Sync, Assembly & QA. Channel bots on that line own strategy, final QC, metadata, and publishing. Crossover Clash stays a self-contained channel bot.
 - **Observability:** owns YouTube Studio analytics and the dashboard, published as [`docs/data.json`](data.json) on GitHub Pages at https://cuztomizer.github.io/content-studio/. Channel-level YouTube Analytics watch-hour totals may be published there. Revenue, earnings, retention, and other Studio-only metrics stay out of this public repo.
 - **Knowledge base:** owns this git-backed Markdown vault: skills catalog, channel Style Guides and Runbooks, pipelines, and persona knowledge.
 
@@ -29,7 +29,7 @@ YouTube Studio ──► Content Creation Lead ──► docs/data.json (GitHub 
 - Sits **alongside** the 4 production stations: Script & Story, Visuals & Animation, Audio & Lip-Sync, Assembly & QA. It is not a fifth production station and it does not make videos.
 - Runs the 7-stage pipeline whenever a YouTube channel is spun up or its banner, profile picture, bio or schedule is refreshed.
 - Stops at the owner review gate. Nothing is uploaded to YouTube Studio until the owner explicitly approves the banner, profile picture and bio in chat.
-- After live verification, hands the channel URL, handle, Style Guide and branding kit to Content Creation Lead and the 4-station line, and registers the channel in [`docs/data.json`](data.json).
+- After live verification, hands the channel URL, handle, Style Guide and branding kit to Content Creation Lead and the assigned production path (shared 4-station line, or Crossover Clash's self-contained bot), and registers the channel in [`docs/data.json`](data.json).
 - Public-safe only: refer to accounts by Studio Account label. Never write emails, vault IDs, passwords, tokens or bot UUIDs into this repo. Channel-level watch-hour totals on the observability dashboard are allowed.
 
 ### Arbiter: learning layer, direct connection

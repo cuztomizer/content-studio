@@ -6,12 +6,12 @@ This file is public-safe. It names channels, handles, and production rules only.
 
 ## Active YouTube channels
 
-| Channel | Handle | Role in the flywheel |
-|---|---|---|
-| Comics Lane Truth | `@comicslanetruth` | Upstream straight-canon full-issue comic walkthroughs. Captures untouched real comic panels. |
-| Multiverse What Ifs | `@MultiverseWhatIfs` | Downstream What-If long-form and Shorts. Reuses Comics Lane Truth face-safe panels plus HD MCU clips. |
-| Multiverso ¿Qué Pasaría Si? | `@MultiversoQuePasariaSi` | Strict Spanish mirror of the finished Multiverse What Ifs English video. |
-| Crossover Clash | `@CrossoverClashes` | Cross-universe battle Shorts and long-form, on the same daily cadence. |
+| Channel | Handle | Production | Role in the flywheel |
+|---|---|---|---|
+| Comics Lane Truth | `@comicslanetruth` | Shared 4-station production line | Upstream straight-canon full-issue comic walkthroughs. Visuals & Animation captures untouched real comic panels once for the flywheel. The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing. |
+| Multiverse What Ifs | `@MultiverseWhatIfs` | Shared 4-station production line | Downstream What-If long-form and Shorts. Reuses Comics Lane Truth face-safe panels plus HD MCU clips. |
+| Multiverso ¿Qué Pasaría Si? | `@MultiversoQuePasariaSi` | Shared 4-station production line | Strict Spanish mirror of the finished Multiverse What Ifs English video. Zero duplicate video generation. |
+| Crossover Clash | `@CrossoverClashes` | Self-contained channel bot | Cross-universe battle Shorts and long-form, on the same daily cadence. |
 
 ## 1. Daily long-form cadence and monetization target
 
@@ -34,10 +34,13 @@ YouTube stays the **#1 priority** across the 7 horizontal sectors:
 
 ## 2. Upstream-to-downstream comic-panel reuse flywheel
 
-1. **Comics Lane Truth builds the straight-canon full-issue comic walkthrough first.** Start with *Secret Wars (2015) #1*, then the rest of *Secret Wars (2015)*, then Battleworld domains, then the 1990s *Age of Apocalypse* series starting with *Legion Quest* and Professor X.
-2. Capture **untouched real comic panels** from Marvel Comics powered by WEBTOON at [https://www.marvelcomicsapp.com](https://www.marvelcomicsapp.com). Never use AI-generated comic art. Never use legacy `read.marvel.com`.
+Comics Lane Truth, Multiverse What Ifs, and Multiverso ¿Qué Pasaría Si? share the 4-station production line. Crossover Clash stays self-contained.
+
+1. **Script & Story writes Comics Lane Truth's straight-canon full-issue walkthroughs and Shorts scripts**, then writes Multiverse What Ifs' genuine-twist What-If scripts. Start Comics Lane Truth with *Secret Wars (2015) #1*, then the rest of *Secret Wars (2015)*, then Battleworld domains, then the 1990s *Age of Apocalypse* series starting with *Legion Quest* and Professor X.
+2. **Visuals & Animation captures and renders the real comic-panel footage once** for the whole flywheel. Capture **untouched real comic panels** from Marvel Comics powered by WEBTOON at [https://www.marvelcomicsapp.com](https://www.marvelcomicsapp.com). Never use AI-generated comic art. Never use legacy `read.marvel.com`. Comics Lane Truth canon comes first.
 3. **Multiverse What Ifs reuses those captured face-safe comic panels** plus HD MCU movie clips to produce a paired What-If long-form episode off the same issue.
 4. **Multiverso ¿Qué Pasaría Si? strictly mirrors the finished Multiverse What Ifs English video.** Swap only Spanish VO, captions, and thumbnail. **Zero duplicate video generation.**
+5. **The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing** for that channel.
 
 ## 3. Standing chapter-by-chapter long-form retention structure
 

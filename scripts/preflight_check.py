@@ -89,6 +89,12 @@ CHANNEL_ALIASES = {
     "comicslanetruth": "comic-panel-recaps",
 }
 FULL_BLEED_FRAMING = "full_bleed_9x16_subject_centered"
+LOCKED_PRODUCTION_MODES = {
+    "comic-panel-recaps": "four_station_production_line",
+    "multiverse-what-ifs": "four_station_production_line",
+    "multiverso-que-pasaria-si": "four_station_production_line",
+    "crossover-clash": "self_contained",
+}
 
 
 class PreflightError(Exception):
@@ -1386,6 +1392,31 @@ def check_what_if_twist(channel: dict[str, Any], manifest: dict[str, Any]) -> li
     return []
 
 
+def check_production(channel: dict[str, Any], manifest: dict[str, Any], channel_slug: str) -> list[str]:
+    errors: list[str] = []
+    production = channel.get("production") or {}
+    mode = production.get("mode") if isinstance(production, dict) else None
+    expected = LOCKED_PRODUCTION_MODES.get(canonical_channel_slug(channel_slug))
+    if expected:
+        if mode != expected:
+            errors.append(
+                f"PRODUCTION CHECK FAILED: {channel_slug} must use production.mode {expected!r}, "
+                f"got {mode!r}."
+            )
+        owns = production.get("channel_bot_owns") if isinstance(production, dict) else None
+        if not isinstance(owns, list) or "publishing" not in owns:
+            errors.append(
+                "PRODUCTION CHECK FAILED: channel bot must own publishing in channel.json production.channel_bot_owns."
+            )
+    manifest_mode = manifest.get("production_mode") or (manifest.get("production") or {}).get("mode")
+    if manifest_mode and mode and manifest_mode != mode:
+        errors.append(
+            f"PRODUCTION CHECK FAILED: manifest production_mode {manifest_mode!r} "
+            f"does not match channel production.mode {mode!r}."
+        )
+    return errors
+
+
 def check_identity(channel: dict[str, Any], manifest: dict[str, Any], channel_slug: str) -> list[str]:
     errors: list[str] = []
     manifest_slug = manifest.get("channel_slug") or manifest.get("channel")
@@ -1412,6 +1443,7 @@ def run_checks(
     channel = load_channel(channel_slug, channels_dir)
     errors: list[str] = []
     errors.extend(check_identity(channel, manifest, canonical_channel_slug(channel_slug)))
+    errors.extend(check_production(channel, manifest, canonical_channel_slug(channel_slug)))
     errors.extend(check_voices(channel, manifest))
     errors.extend(check_cadence(channel, manifest))
     errors.extend(check_closer_and_phrases(channel, manifest))

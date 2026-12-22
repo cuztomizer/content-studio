@@ -34,6 +34,8 @@ REQUIRED_PHRASES = {
         "Multiverse What Ifs",
         "Multiverso",
         "Canon vs. Twist",
+        "straight-canon full-issue walkthroughs",
+        "genuine-twist What-If scripts",
     ],
     "visuals-and-animation": [
         "100% full-bleed 9:16",
@@ -43,6 +45,8 @@ REQUIRED_PHRASES = {
         "voice-driven eye glow",
         "Post-hoc lip sync is permanently banned",
         "Zero new paid Runway spend",
+        "**once** for the whole flywheel",
+        "Zero duplicate video generation",
     ],
     "audio-and-lipsync": [
         "en-US-BrianMultilingualNeural",
@@ -79,6 +83,7 @@ REQUIRED_PHRASES = {
         "<= 40 characters",
         "18%",
         "X-Men '97",
+        "4-station production line",
     ],
     "comics-lane-truth": [
         "@theissue_one",
@@ -96,6 +101,8 @@ REQUIRED_PHRASES = {
         "Face-safe framing",
         "<= 40 characters",
         "18%",
+        "4-station production line",
+        "channel strategy, final QC, metadata, and publishing",
     ],
     "multiverso-que-pasaria-si": [
         "Strict Spanish mirror of Multiverse What Ifs",
@@ -103,12 +110,15 @@ REQUIRED_PHRASES = {
         "Never post a later part before Part 1",
         "Zero Subscribe CTA",
         "Spanish VO, captions, and thumbnail only",
+        "4-station production line",
     ],
     "crossover-clash": [
         "clear spoken winner declaration",
         "Thanos with the Infinity Stones must win",
         "Base Thanos without the Stones",
         "Zero Subscribe CTA",
+        "self-contained",
+        "not on the shared 4-station production line",
     ],
     "pr-reviewer": [
         "never author feature PRs",
@@ -138,6 +148,8 @@ REQUIRED_PHRASES = {
         "18% margin",
         "paired long-form episode",
         "X-Men '97",
+        "4-station production line",
+        "self-contained",
     ],
 }
 
@@ -158,7 +170,7 @@ class LoadPersonaTests(unittest.TestCase):
         slugs = [item["slug"] for item in catalog]
         self.assertEqual(slugs, EXPECTED_SLUGS)
         for item in catalog:
-            self.assertEqual(item["version"], "1.3.0")
+            self.assertEqual(item["version"], "1.4.0")
             self.assertIn(item["lane"], {"production", "channel", "review"})
 
     def test_load_each_persona_includes_locked_rules(self):
@@ -179,7 +191,7 @@ class LoadPersonaTests(unittest.TestCase):
         loaded = run_cli("--slug", "script-and-story")
         self.assertEqual(loaded.returncode, 0, loaded.stderr)
         self.assertIn("Upstream Comic Lore & Story Architect", loaded.stdout)
-        self.assertIn("version: 1.3.0", loaded.stdout)
+        self.assertIn("version: 1.4.0", loaded.stdout)
 
         payload = run_cli("--slug", "comics-lane-truth", "--json")
         self.assertEqual(payload.returncode, 0, payload.stderr)
