@@ -1,0 +1,34 @@
+{
+  "channel_slug": "comic-panel-recaps",
+  "episode_id": "bad-long-form-missing-srt",
+  "language": "en",
+  "format": "long_form",
+  "is_long_form": true,
+  "comic_source": "https://www.marvelcomicsapp.com",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "Secret Wars opened with the last two Earths colliding."},
+    {"speaker": "Narrator", "text": "The Multiverse died because nobody stopped the incursion in time."}
+  ],
+  "closer": {
+    "text": "The Multiverse died because nobody stopped the incursion in time.",
+    "speaker": "Narrator"
+  },
+  "chapters": [
+    {
+      "story_beat": "The final incursion begins.",
+      "explanation": "If the Earths touch, both universes are destroyed.",
+      "curiosity_forward": "The next chapter shows who survives the collision."
+    }
+  ],
+  "video": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "burned_in_captions": false
+  },
+  "audio": {
+    "qa_report": {"passed": true, "integrated_lufs": -14.0, "true_peak_dbtp": -1.2}
+  }
+}

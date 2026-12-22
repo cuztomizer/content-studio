@@ -276,11 +276,11 @@ class MonetizationMathTests(unittest.TestCase):
         self.assertEqual(updated["routines"], snapshot["routines"])
         self.assertEqual(updated["pipeline"], snapshot["pipeline"])
         flagship = next(row for row in updated["channels"] if row["slug"] == "multiverse-what-ifs")
-        self.assertEqual(flagship["tracked_videos"], 24)
-        self.assertEqual(flagship["video_count"], 24)
+        self.assertEqual(flagship["tracked_videos"], 26)
+        self.assertEqual(flagship["video_count"], 26)
         competition = updated["production_competition"]["four_station_production_line"]
-        self.assertEqual(competition["per_channel"]["multiverse-what-ifs"]["public_uploads"], 24)
-        self.assertEqual(competition["public_uploads"], 29)
+        self.assertEqual(competition["per_channel"]["multiverse-what-ifs"]["public_uploads"], 26)
+        self.assertEqual(competition["public_uploads"], 32)
         youtube_slugs = [row["slug"] for row in updated["channels"] if row.get("id")]
         board = updated["monetization"]
         self.assertEqual([row["slug"] for row in board["channels"]], youtube_slugs)

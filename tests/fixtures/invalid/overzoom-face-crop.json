@@ -1,0 +1,33 @@
+{
+  "channel_slug": "comic-panel-recaps",
+  "episode_id": "bad-overzoom-face-crop",
+  "language": "en",
+  "format": "comic_recap",
+  "comic_source": "https://www.marvelcomicsapp.com",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "Invisible Woman outsmarted Kang when the city ran out of time."},
+    {"speaker": "Narrator", "text": "Kang lost the city because she turned his clock against him."}
+  ],
+  "closer": {
+    "text": "Kang lost the city because she turned his clock against him.",
+    "speaker": "Narrator"
+  },
+  "video": {
+    "caption_margins": {"left": 90, "right": 90},
+    "clips": [
+      {
+        "id": "panel-01",
+        "source_aspect": "9:16",
+        "framing": "overzoom",
+        "faces_cropped": true,
+        "comic_source": "https://www.marvelcomicsapp.com"
+      }
+    ]
+  },
+  "audio": {
+    "qa_report": {"passed": true, "integrated_lufs": -14.0, "true_peak_dbtp": -1.2}
+  }
+}

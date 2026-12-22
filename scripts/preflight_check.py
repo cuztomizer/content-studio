@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -25,6 +26,43 @@ DOOM_CLOSER_MARKERS = (
     "enfrenta mi ira",
     "suscríbete... o enfrenta mi ira",
     "suscribete... o enfrenta mi ira",
+)
+DROPPED_SUBSCRIBE_CLOSERS = DOOM_CLOSER_MARKERS + (
+    "subscribe to crossover clash",
+    "subscribe to crossover clash... for the next clash",
+)
+SUBSCRIBE_CTA_MARKERS = (
+    "subscribe",
+    "suscríbete",
+    "suscribete",
+    "like and subscribe",
+)
+OVERZOOM_FRAMING = {
+    "overzoom",
+    "over_zoom",
+    "over-zoomed",
+    "overly_tight",
+    "tight_face_crop",
+    "face_crop",
+    "head_crop",
+    "cropped_zoom",
+    "crop_zoom",
+}
+LONG_FORM_FORMATS = {"long_form", "long-form", "longform", "widescreen"}
+HOUSEHOLD_MCU_FALLBACK = (
+    "doctor doom",
+    "doom",
+    "iron man",
+    "captain america",
+    "thor",
+    "hulk",
+    "spider-man",
+    "spiderman",
+    "black panther",
+    "doctor strange",
+    "thanos",
+    "loki",
+    "magneto",
 )
 FORBIDDEN_FRAMING = {
     "full_width_blurred_bg",
@@ -325,17 +363,55 @@ def check_voices(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]
     return errors
 
 
-def doom_closer_in(text: str) -> bool:
-    return any(contains_phrase(text, marker) for marker in DOOM_CLOSER_MARKERS)
+def dropped_subscribe_closer_in(text: str) -> bool:
+    return any(contains_phrase(text, marker) for marker in DROPPED_SUBSCRIBE_CLOSERS)
 
 
-def channel_allows_doom_closer(channel: dict[str, Any]) -> bool:
-    closer = channel.get("closer")
-    if not isinstance(closer, dict):
+def subscribe_cta_in(text: str) -> bool:
+    lowered = normalize(text)
+    return any(marker in lowered for marker in SUBSCRIBE_CTA_MARKERS)
+
+
+def manifest_closer_text(manifest: dict[str, Any]) -> str:
+    closer = manifest.get("closer")
+    if isinstance(closer, dict):
+        return str(closer.get("text") or "").strip()
+    if isinstance(closer, str):
+        return closer.strip()
+    return ""
+
+
+def manifest_closer_speaker(manifest: dict[str, Any]) -> str:
+    closer = manifest.get("closer")
+    if isinstance(closer, dict):
+        return str(closer.get("speaker") or closer.get("speaker_only") or "").strip()
+    return str(manifest.get("closer_speaker") or "").strip()
+
+
+def spoken_script_lines(manifest: dict[str, Any]) -> list[dict[str, Any]]:
+    lines: list[dict[str, Any]] = []
+    for key in ("dialogue", "lines", "script"):
+        raw = manifest.get(key)
+        if isinstance(raw, list):
+            for item in raw:
+                if isinstance(item, dict):
+                    lines.append(item)
+                elif isinstance(item, str):
+                    lines.append({"text": item})
+    return lines
+
+
+def final_spoken_line(manifest: dict[str, Any]) -> dict[str, Any] | None:
+    lines = spoken_script_lines(manifest)
+    return lines[-1] if lines else None
+
+
+def speakers_match(left: Any, right: Any) -> bool:
+    if not left or not right:
         return False
-    text = str(closer.get("text") or "")
-    speaker_only = closer.get("speaker_only")
-    return bool(speaker_only) and doom_closer_in(text)
+    if speaker_key(left) == speaker_key(right):
+        return True
+    return is_doctor_doom(left) and is_doctor_doom(right)
 
 
 def check_closer_and_phrases(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
@@ -354,26 +430,17 @@ def check_closer_and_phrases(channel: dict[str, Any], manifest: dict[str, Any]) 
                 )
                 break
 
+    for text in texts:
+        if dropped_subscribe_closer_in(text):
+            errors.append(
+                "CLOSER CHECK FAILED: spoken Subscribe CTA closers are dropped studio-wide, "
+                f"but text still contains {text!r}."
+            )
+            break
+
     allow_cta = channel.get("allow_cta", True)
     if allow_cta is False:
-        cta_markers = (
-            "subscribe",
-            "suscríbete",
-            "suscribete",
-            "follow me",
-            "like and subscribe",
-        )
-        closer = manifest.get("closer")
-        closer_text = ""
-        if isinstance(closer, dict):
-            closer_text = str(closer.get("text") or "")
-        elif isinstance(closer, str):
-            closer_text = closer
-        if closer_text.strip():
-            errors.append(
-                "CLOSER CHECK FAILED: this channel forbids a CTA/closer, "
-                f"but the manifest declares {closer_text!r}."
-            )
+        cta_markers = SUBSCRIBE_CTA_MARKERS + ("follow me", "follow for")
         for text in texts:
             lowered = normalize(text)
             if any(marker in lowered for marker in cta_markers):
@@ -383,28 +450,66 @@ def check_closer_and_phrases(channel: dict[str, Any], manifest: dict[str, Any]) 
                 )
                 break
 
-    for line in dialogue:
-        text = str(line.get("text") or "")
-        if not text or not doom_closer_in(text):
-            continue
-        speaker = line.get("speaker")
-        if line.get("scan_only") and not speaker:
-            if not channel_allows_doom_closer(channel):
+    closer_text = manifest_closer_text(manifest)
+    closer_speaker = manifest_closer_speaker(manifest)
+    story_specific = isinstance(closer_cfg, dict) and (
+        closer_cfg.get("type") == "story_specific" or closer_cfg.get("required") is True
+    )
+    if story_specific and is_long_form(manifest):
+        story_specific = False
+    if story_specific:
+        spoken_lines = spoken_script_lines(manifest)
+        if not spoken_lines:
+            errors.append(
+                "CLOSER CHECK FAILED: Shorts need spoken dialogue; a closer-only manifest is not enough."
+            )
+        if not closer_text:
+            errors.append(
+                "CLOSER CHECK FAILED: episode is missing the required story-specific closer."
+            )
+        else:
+            if subscribe_cta_in(closer_text) or dropped_subscribe_closer_in(closer_text):
                 errors.append(
-                    "CLOSER CHECK FAILED: Doctor Doom's signature closer appears on a channel "
-                    "that is not allowed to use it."
+                    "CLOSER CHECK FAILED: closer must be a story-specific line with zero Subscribe CTA, "
+                    f"not {closer_text!r}."
                 )
-            continue
-        if not channel_allows_doom_closer(channel):
-            errors.append(
-                "CLOSER CHECK FAILED: Doctor Doom's signature closer is not allowed on "
-                f"{channel.get('channel_slug')}."
-            )
-        if not is_doctor_doom(speaker):
-            errors.append(
-                "CLOSER CHECK FAILED: Doctor Doom's closer must be spoken by "
-                f"'Doctor Doom', not {speaker!r}."
-            )
+            found = False
+            for line in spoken_script_lines(manifest):
+                if contains_phrase(str(line.get("text") or ""), closer_text):
+                    found = True
+                    break
+            if not found:
+                errors.append(
+                    "CLOSER CHECK FAILED: story-specific closer "
+                    f"{closer_text!r} is missing from the spoken dialogue."
+                )
+            speaker_only = closer_cfg.get("speaker_only")
+            require_doom = bool(closer_cfg.get("require_doom_last_word"))
+            final_line = final_spoken_line(manifest)
+            actual_speaker = str((final_line or {}).get("speaker") or "").strip()
+            actual_text = str((final_line or {}).get("text") or "")
+            if closer_text and final_line and not contains_phrase(actual_text, closer_text):
+                errors.append(
+                    "CLOSER CHECK FAILED: the final spoken dialogue line must be the "
+                    f"story-specific closer {closer_text!r}."
+                )
+            if closer_speaker and actual_speaker and not speakers_match(closer_speaker, actual_speaker):
+                errors.append(
+                    "CLOSER CHECK FAILED: declared closer speaker "
+                    f"{closer_speaker!r} does not match the final dialogue speaker {actual_speaker!r}."
+                )
+            if (speaker_only or require_doom) and closer_text:
+                expected = speaker_only or "Doctor Doom"
+                if not speakers_match(actual_speaker, expected):
+                    errors.append(
+                        "CLOSER CHECK FAILED: story-specific closer must be spoken by "
+                        f"{expected!r}, not {actual_speaker!r}."
+                    )
+                if closer_speaker and not speakers_match(closer_speaker, expected):
+                    errors.append(
+                        "CLOSER CHECK FAILED: story-specific closer must be spoken by "
+                        f"{expected!r}, not {closer_speaker!r}."
+                    )
 
     if isinstance(closer_cfg, dict) and closer_cfg.get("text"):
         required = str(closer_cfg["text"])
@@ -532,7 +637,235 @@ def framing_value(clip: dict[str, Any]) -> str:
     )
 
 
+def is_long_form(manifest: dict[str, Any]) -> bool:
+    if manifest.get("is_long_form") is True:
+        return True
+    fmt = normalize(manifest.get("format") or manifest.get("episode_type") or "")
+    if fmt in LONG_FORM_FORMATS:
+        return True
+    video = manifest.get("video") if isinstance(manifest.get("video"), dict) else {}
+    resolution = str(video.get("resolution") or manifest.get("resolution") or "").replace(" ", "")
+    return resolution in {"1920x1080", "1920×1080"}
+
+
+def srt_path(manifest: dict[str, Any]) -> str:
+    video = manifest.get("video") if isinstance(manifest.get("video"), dict) else {}
+    captions = manifest.get("captions") if isinstance(manifest.get("captions"), dict) else {}
+    for value in (
+        manifest.get("srt"),
+        manifest.get("srt_path"),
+        manifest.get("caption_track"),
+        video.get("srt"),
+        video.get("srt_path"),
+        captions.get("srt"),
+        captions.get("path"),
+    ):
+        if isinstance(value, str) and value.strip():
+            return value.strip()
+    return ""
+
+
+def burned_in_captions(manifest: dict[str, Any]) -> bool:
+    video = manifest.get("video") if isinstance(manifest.get("video"), dict) else {}
+    captions = manifest.get("captions")
+    if manifest.get("burned_in_captions") is True or video.get("burned_in_captions") is True:
+        return True
+    if isinstance(captions, dict) and captions.get("burned_in") is True:
+        return True
+    return False
+
+
+def iter_chapters(manifest: dict[str, Any]) -> list[dict[str, Any]]:
+    chapters = manifest.get("chapters") or []
+    if not isinstance(chapters, list):
+        return []
+    return [chapter for chapter in chapters if isinstance(chapter, dict)]
+
+
+def chapter_field(chapter: dict[str, Any], *keys: str) -> str:
+    for key in keys:
+        value = chapter.get(key)
+        if isinstance(value, str) and value.strip():
+            return value.strip()
+    return ""
+
+
+def check_long_form(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    if not is_long_form(manifest):
+        return []
+    errors: list[str] = []
+    long_form_cfg = channel.get("long_form") or {}
+    video = manifest.get("video") if isinstance(manifest.get("video"), dict) else {}
+    required_resolution = str(long_form_cfg.get("resolution") or "1920x1080")
+    required_fps = int(long_form_cfg.get("fps") or 30)
+    resolution = str(video.get("resolution") or manifest.get("resolution") or "").replace(" ", "")
+    fps = video.get("fps") or manifest.get("fps")
+    if resolution and resolution not in {required_resolution, required_resolution.replace("x", "×")}:
+        errors.append(
+            "LONG-FORM CHECK FAILED: long-form resolution must be "
+            f"{required_resolution}, not {resolution}."
+        )
+    if not resolution:
+        errors.append(
+            f"LONG-FORM CHECK FAILED: long-form resolution must be {required_resolution}."
+        )
+    try:
+        if fps is not None and int(fps) != required_fps:
+            errors.append(
+                f"LONG-FORM CHECK FAILED: long-form fps must be {required_fps}, not {fps}."
+            )
+    except (TypeError, ValueError):
+        errors.append("LONG-FORM CHECK FAILED: long-form fps must be an integer.")
+    if fps is None:
+        errors.append(f"LONG-FORM CHECK FAILED: long-form fps must be {required_fps}.")
+    if burned_in_captions(manifest) or long_form_cfg.get("burned_in_captions") is True:
+        errors.append(
+            "LONG-FORM CHECK FAILED: long-form 16:9 videos stay clean widescreen with "
+            "NO burned-in captions."
+        )
+    if long_form_cfg.get("require_srt", True):
+        path = srt_path(manifest)
+        if not path or not path.lower().endswith(".srt"):
+            errors.append(
+                "LONG-FORM CHECK FAILED: long-form videos must upload a matching .srt "
+                "closed-caption track."
+            )
+    if long_form_cfg.get("chapter_micro_payoffs", True):
+        chapters = iter_chapters(manifest)
+        if not chapters:
+            errors.append(
+                "LONG-FORM CHECK FAILED: long-form narration must declare chapter-by-chapter "
+                "micro-payoffs."
+            )
+        for index, chapter in enumerate(chapters, start=1):
+            beat = chapter_field(chapter, "story_beat", "canon_beat", "beat")
+            explanation = chapter_field(
+                chapter, "explanation", "why_it_matters", "explanation_of_the_explanation"
+            )
+            curiosity = chapter_field(
+                chapter, "curiosity_forward", "next_chapter_hook", "curiosity_pump"
+            )
+            missing = []
+            if not beat:
+                missing.append("story/canon beat")
+            if not explanation:
+                missing.append("plain-stakes explanation")
+            if not curiosity:
+                missing.append("curiosity pump into the next chapter")
+            if missing:
+                errors.append(
+                    "LONG-FORM CHECK FAILED: chapter "
+                    f"{index} is missing {', '.join(missing)}."
+                )
+    return errors
+
+
+def check_face_safe_framing(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    if not channel.get("face_safe_comic_panels"):
+        return []
+    errors: list[str] = []
+    video = manifest.get("video") if isinstance(manifest.get("video"), dict) else {}
+    if video.get("faces_cropped") or video.get("heads_cropped") or manifest.get("faces_cropped"):
+        errors.append(
+            "FRAMING CHECK FAILED: face-safe comic-panel framing forbids cropping heads or faces."
+        )
+    for clip in iter_clips(manifest):
+        clip_id = clip.get("id") or clip.get("name") or "unnamed clip"
+        framing = framing_value(clip)
+        if (
+            clip.get("faces_cropped")
+            or clip.get("heads_cropped")
+            or clip.get("face_safe") is False
+            or framing in OVERZOOM_FRAMING
+        ):
+            errors.append(
+                "FRAMING CHECK FAILED: comic-panel clip "
+                f"{clip_id!r} over-zooms so heads or faces are cropped. "
+                "Zoom out so faces stay clearly visible."
+            )
+    return errors
+
+
+def check_household_hook(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    hook_cfg = channel.get("hook") or {}
+    if not hook_cfg.get("first_2_seconds_household_mcu_name"):
+        return []
+    if is_long_form(manifest):
+        return []
+    names = [
+        normalize(name)
+        for name in (hook_cfg.get("household_mcu_names") or HOUSEHOLD_MCU_FALLBACK)
+        if str(name).strip()
+    ]
+    hook = manifest.get("hook") if isinstance(manifest.get("hook"), dict) else {}
+    spoken = spoken_script_lines(manifest)
+    first_line = str((spoken[0].get("text") if spoken else "") or "")
+    opening = " ".join(
+        part
+        for part in (
+            str(hook.get("first_2_seconds") or ""),
+            str(manifest.get("hook_line") or ""),
+            str(manifest.get("opening_line") or ""),
+            first_line,
+        )
+        if part
+    )
+    haystack = normalize(opening)
+    if any(name and re.search(rf"(?<!\w){re.escape(name)}(?!\w)", haystack) for name in names):
+        return []
+    return [
+        "HOOK CHECK FAILED: Multiverse What Ifs Shorts must open in the first 2 seconds "
+        "with an MCU household name."
+    ]
+
+
+def check_comic_source(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    source_cfg = channel.get("comic_source") or {}
+    if not source_cfg:
+        return []
+    errors: list[str] = []
+    required_host = normalize(source_cfg.get("required_host") or "")
+    forbidden_hosts = [normalize(host) for host in (source_cfg.get("forbidden_hosts") or [])]
+    blobs = [
+        str(manifest.get("comic_source") or ""),
+        str(manifest.get("panel_source") or ""),
+        str((manifest.get("video") or {}).get("comic_source") or "")
+        if isinstance(manifest.get("video"), dict)
+        else "",
+    ]
+    for clip in iter_clips(manifest):
+        blobs.append(str(clip.get("comic_source") or clip.get("source") or clip.get("panel_source") or ""))
+        if clip.get("ai_generated_comic_art") is True or clip.get("ai_generated") is True:
+            errors.append(
+                "COMIC SOURCE CHECK FAILED: AI-generated comic art is forbidden. "
+                "Use untouched real panels from marvelcomicsapp.com."
+            )
+    haystack = normalize(" ".join(blobs))
+    if haystack:
+        for host in forbidden_hosts:
+            if host and host in haystack:
+                errors.append(
+                    f"COMIC SOURCE CHECK FAILED: legacy comic host {host!r} is forbidden. "
+                    "Use marvelcomicsapp.com."
+                )
+        if required_host and required_host not in haystack and any(
+            token in haystack for token in ("marvel", "comic", "webtoon", "read.")
+        ):
+            errors.append(
+                "COMIC SOURCE CHECK FAILED: comic panels must come from "
+                f"{source_cfg.get('required_host')}."
+            )
+    if manifest.get("ai_generated_comic_art") is True:
+        errors.append(
+            "COMIC SOURCE CHECK FAILED: AI-generated comic art is forbidden. "
+            "Use untouched real panels from marvelcomicsapp.com."
+        )
+    return errors
+
+
 def check_video(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    if is_long_form(manifest):
+        return []
     errors: list[str] = []
     video_cfg = channel.get("video") or {}
     required_margins = video_cfg.get("caption_margins") or {"left": 90, "right": 90}
@@ -739,6 +1072,320 @@ def check_audio(channel: dict[str, Any], manifest: dict[str, Any], manifest_path
     return errors
 
 
+def shorts_daily_cap(channel: dict[str, Any]) -> int | None:
+    approval = channel.get("approval") or {}
+    cadence = channel.get("cadence") or {}
+    for value in (
+        approval.get("max_shorts_per_day"),
+        cadence.get("shorts_per_day"),
+        approval.get("max_posts_per_day"),
+    ):
+        if value is not None:
+            try:
+                return int(value)
+            except (TypeError, ValueError):
+                return None
+    return None
+
+
+def shorts_min_gap_hours(channel: dict[str, Any]) -> float | None:
+    approval = channel.get("approval") or {}
+    cadence = channel.get("cadence") or {}
+    for value in (
+        approval.get("min_hours_between_shorts"),
+        cadence.get("min_hours_between_shorts"),
+        approval.get("min_hours_between_posts"),
+    ):
+        if value is not None:
+            try:
+                return float(value)
+            except (TypeError, ValueError):
+                return None
+    return None
+
+
+def check_cadence(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    errors: list[str] = []
+    approval = channel.get("approval") or {}
+    if is_long_form(manifest):
+        target = approval.get("target_longform_per_day")
+        cadence = channel.get("cadence") or {}
+        if target is None:
+            target = cadence.get("long_form_per_day_min")
+        posted = manifest.get("longform_posted_today")
+        try:
+            if target is not None and posted is not None and int(posted) < 0:
+                errors.append("CADENCE CHECK FAILED: longform_posted_today cannot be negative.")
+        except (TypeError, ValueError):
+            errors.append("CADENCE CHECK FAILED: longform_posted_today must be an integer.")
+        return errors
+
+    cap = shorts_daily_cap(channel)
+    posted = manifest.get("shorts_posted_today", manifest.get("posts_today"))
+    try:
+        if cap is not None and posted is not None and int(posted) >= cap:
+            errors.append(
+                "CADENCE CHECK FAILED: Shorts daily cap is "
+                f"{cap}; this channel already has {posted} Shorts today. "
+                "Long-form videos do not count against the Shorts cap."
+            )
+    except (TypeError, ValueError):
+        errors.append("CADENCE CHECK FAILED: shorts_posted_today must be an integer.")
+
+    gap = shorts_min_gap_hours(channel)
+    hours_since = manifest.get("hours_since_last_short", manifest.get("hours_since_last_post"))
+    try:
+        if gap is not None and hours_since is not None and float(hours_since) < gap:
+            errors.append(
+                "CADENCE CHECK FAILED: Shorts need at least "
+                f"{gap:g} hours between posts; only {hours_since} hours have passed."
+            )
+    except (TypeError, ValueError):
+        errors.append("CADENCE CHECK FAILED: hours_since_last_short must be numeric.")
+    return errors
+
+
+def thumbnail_block(manifest: dict[str, Any]) -> dict[str, Any]:
+    thumbnail = manifest.get("thumbnail")
+    if isinstance(thumbnail, dict):
+        return thumbnail
+    video = manifest.get("video") if isinstance(manifest.get("video"), dict) else {}
+    nested = video.get("thumbnail")
+    return nested if isinstance(nested, dict) else {}
+
+
+def paired_longform(manifest: dict[str, Any]) -> dict[str, Any]:
+    for key in ("paired_longform", "paired_episode", "promotes_longform"):
+        value = manifest.get(key)
+        if isinstance(value, dict):
+            return value
+        if value is True:
+            return {"paired": True}
+    return {}
+
+
+def fold_apostrophes(text: str) -> str:
+    return (
+        str(text or "")
+        .replace("\u2018", "'")
+        .replace("\u2019", "'")
+        .replace("\u02bc", "'")
+        .replace("`", "'")
+    )
+
+
+def later_part_tease(text: str, current_part: int | None) -> bool:
+    lowered = normalize(fold_apostrophes(text))
+    generic = (
+        "next part",
+        "siguiente parte",
+        "part 2",
+        "parte 2",
+    )
+    if any(needle in lowered for needle in generic):
+        if current_part is None or current_part < 2:
+            return True
+    if current_part is None:
+        return "part 2" in lowered or "parte 2" in lowered
+    next_part = current_part + 1
+    needles = (
+        f"part {next_part}",
+        f"parte {next_part}",
+        f"part{next_part}",
+    )
+    return any(needle in lowered for needle in needles)
+
+
+def spoken_and_script_texts(manifest: dict[str, Any]) -> list[str]:
+    texts = collect_texts(manifest)
+    for key in ("script", "script_text", "narration"):
+        value = manifest.get(key)
+        if isinstance(value, str) and value.strip():
+            texts.append(value)
+        elif isinstance(value, list):
+            for item in value:
+                if isinstance(item, str) and item.strip():
+                    texts.append(item)
+                elif isinstance(item, dict) and item.get("text"):
+                    texts.append(str(item.get("text")))
+    return texts
+
+
+def check_packaging(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    packaging = channel.get("packaging") or {}
+    if not packaging:
+        return []
+    errors: list[str] = []
+    max_title = packaging.get("max_title_chars")
+    title = str(manifest.get("title") or "").strip()
+    if max_title is not None:
+        if not title:
+            errors.append(
+                "TITLE CHECK FAILED: title is missing; keep titles short, punchy, "
+                f"and <= {int(max_title)} characters."
+            )
+        elif len(title) > int(max_title):
+            errors.append(
+                "TITLE CHECK FAILED: title is too long to stay fully readable "
+                f"({len(title)} chars; <= {int(max_title)} / {int(max_title)} chars max)."
+            )
+
+    if not is_long_form(manifest):
+        margin = packaging.get("shorts_thumbnail_desktop_safe_margin_pct")
+        if margin is not None:
+            thumb = thumbnail_block(manifest)
+            if not thumb:
+                errors.append(
+                    "THUMBNAIL CHECK FAILED: Shorts thumbnail is missing desktop-safe "
+                    f"center-zone metadata; keep at least {int(margin)}% margin from top and bottom."
+                )
+            else:
+                try:
+                    top = float(thumb.get("top_margin_pct"))
+                    bottom = float(thumb.get("bottom_margin_pct"))
+                except (TypeError, ValueError):
+                    errors.append(
+                        "THUMBNAIL CHECK FAILED: desktop-safe thumbnail margins must be numeric "
+                        f"and at least {int(margin)}% from top and bottom."
+                    )
+                else:
+                    if top < float(margin) or bottom < float(margin):
+                        errors.append(
+                            "THUMBNAIL CHECK FAILED: Shorts thumbnail text, badge, or key face "
+                            f"sits outside the desktop-safe center zone (top={top}, bottom={bottom}; "
+                            f"minimum {int(margin)}% from both edges)."
+                        )
+                if thumb.get("desktop_safe_center_zone") is False:
+                    errors.append(
+                        "THUMBNAIL CHECK FAILED: Shorts thumbnail is not marked desktop-safe; "
+                        "desktop YouTube's Shorts shelf crop must not slice off title text."
+                    )
+
+    if packaging.get("paired_shorts_pump_same_episode") and not is_long_form(manifest):
+        paired = paired_longform(manifest)
+        if paired:
+            closer_text = manifest_closer_text(manifest)
+            part_raw = paired.get("part") or paired.get("episode_part")
+            try:
+                current_part = int(part_raw) if part_raw is not None else None
+            except (TypeError, ValueError):
+                current_part = None
+            full_episode_live = paired.get("full_episode_live")
+            scan_texts = [closer_text, *spoken_and_script_texts(manifest)]
+            if any(later_part_tease(text, current_part) for text in scan_texts if text):
+                errors.append(
+                    "CLOSER CHECK FAILED: a paired Short must pump its own full long-form "
+                    "episode, not tease a future part that is not live yet."
+                )
+            if full_episode_live is False and any(
+                later_part_tease(text, current_part) for text in scan_texts if text
+            ):
+                errors.append(
+                    "CLOSER CHECK FAILED: full_episode_live is false, so the Short cannot "
+                    "tease a later part that is not live yet."
+                )
+            episode_label = str(
+                paired.get("episode") or paired.get("title") or paired.get("label") or ""
+            ).strip()
+            pumps_same = False
+            lowered = normalize(closer_text)
+            if current_part is not None and (
+                f"part {current_part}" in lowered or f"parte {current_part}" in lowered
+            ):
+                pumps_same = True
+            if episode_label and normalize(episode_label) in lowered:
+                pumps_same = True
+            if "full episode" in lowered or "episodio completo" in lowered:
+                pumps_same = True
+            if paired.get("pump_phrase") and normalize(paired.get("pump_phrase")) in lowered:
+                pumps_same = True
+            if not pumps_same:
+                errors.append(
+                    "CLOSER CHECK FAILED: paired Short closer must pump the same Part / "
+                    "full long-form episode."
+                )
+    return errors
+
+
+def clip_source_blob(manifest: dict[str, Any]) -> str:
+    blobs = [
+        str(manifest.get("clip_source") or ""),
+        str(manifest.get("footage_source") or ""),
+    ]
+    for clip in iter_clips(manifest):
+        blobs.append(str(clip.get("clip_source") or clip.get("source") or clip.get("footage_source") or ""))
+        blobs.append(str(clip.get("series") or ""))
+    return normalize(" ".join(blobs))
+
+
+def check_clip_sources(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    source_cfg = channel.get("clip_sources") or {}
+    if not source_cfg:
+        return []
+    haystack = normalize(fold_apostrophes(clip_source_blob(manifest)))
+    if not haystack:
+        return []
+    errors: list[str] = []
+    xmen_markers = (
+        "x-men: the animated series",
+        "x-men the animated series",
+        "x-men animated series",
+        "x-men: tas",
+        "x-men tas",
+        "xmen tas",
+        "x-men '92",
+        "x-men 92",
+        "xmen 92",
+        "x-men '97",
+        "x-men 97",
+        "xmen 97",
+        "x-men97",
+    )
+    uses_xmen = any(marker in haystack for marker in xmen_markers)
+    if uses_xmen and not (
+        source_cfg.get("allow_xmen_tas_92") or source_cfg.get("allow_xmen_97")
+    ):
+        errors.append(
+            "CLIP SOURCE CHECK FAILED: X-Men '92 / X-Men '97 animated clips are not "
+            f"allowed on {channel.get('channel_slug')}."
+        )
+    return errors
+
+
+def check_what_if_twist(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    rules = channel.get("what_if_rules") or {}
+    if not rules.get("require_canon_vs_twist"):
+        return []
+    fmt = normalize(manifest.get("format") or "")
+    needs_check = (
+        manifest.get("is_what_if") is True
+        or "what if" in fmt
+        or "what-if" in fmt
+        or fmt in {"what_if", "whatif"}
+        or bool(paired_longform(manifest))
+        or is_long_form(manifest)
+    )
+    if not needs_check:
+        return []
+    pitch = manifest.get("canon_vs_twist") or manifest.get("canon_vs_twist_check")
+    if isinstance(pitch, dict):
+        pitch = pitch.get("line") or pitch.get("text")
+    text = str(pitch or "").strip()
+    if not text:
+        return [
+            "WHAT-IF CHECK FAILED: What-If pitch is missing the one-line "
+            "Canon vs. Twist check."
+        ]
+    if rules.get("require_market_check") and not (
+        manifest.get("market_check") or manifest.get("market_checked") is True
+    ):
+        return [
+            "WHAT-IF CHECK FAILED: What-If pitch is missing the current-market check "
+            "(MCU movies, trailers, current news)."
+        ]
+    return []
+
+
 def check_identity(channel: dict[str, Any], manifest: dict[str, Any], channel_slug: str) -> list[str]:
     errors: list[str] = []
     manifest_slug = manifest.get("channel_slug") or manifest.get("channel")
@@ -766,9 +1413,17 @@ def run_checks(
     errors: list[str] = []
     errors.extend(check_identity(channel, manifest, canonical_channel_slug(channel_slug)))
     errors.extend(check_voices(channel, manifest))
+    errors.extend(check_cadence(channel, manifest))
     errors.extend(check_closer_and_phrases(channel, manifest))
     errors.extend(check_winner(channel, manifest))
     errors.extend(check_video(channel, manifest))
+    errors.extend(check_long_form(channel, manifest))
+    errors.extend(check_face_safe_framing(channel, manifest))
+    errors.extend(check_household_hook(channel, manifest))
+    errors.extend(check_comic_source(channel, manifest))
+    errors.extend(check_packaging(channel, manifest))
+    errors.extend(check_clip_sources(channel, manifest))
+    errors.extend(check_what_if_twist(channel, manifest))
     errors.extend(check_dub(channel, manifest))
     errors.extend(check_audio(channel, manifest, manifest_path))
     # Deduplicate while preserving order.

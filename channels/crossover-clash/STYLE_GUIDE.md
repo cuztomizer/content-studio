@@ -21,14 +21,20 @@ Defaults from the Super Geek Verso study ([`ans-2026-12-19-super-geek-verso-stud
 - Characters fighting are together in the same shots.
 - Calm, readable motion; bridge cuts between shots.
 - **Strong custom thumbnail** for every Short.
+- Titles stay short, punchy, and **<= 40 characters** for Shorts and long-form.
+- Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame.
+- If a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
+- Blend X-Men '92 / X-Men '97 clips where they fit.
 
 ## Audio standards
 - Audible dialogue, music and effects; final mix around -14 LUFS.
 - **Lip-sync must be good**; Gabriel flagged weak lip-sync on the Superman Short.
 - **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 - Mandatory audible-audio QA pass.
-- End with **"Subscribe to Crossover Clash... for the next clash."**
-- Never use Doctor Doom's `"Subscribe... or face my displeasure."` (or the Spanish `"Suscríbete... o enfrenta mi ira."`). That slogan belongs only to Doom on Multiverse What Ifs / Multiverso.
+- End with a tight, story-specific closer that names the winner and explains the stakes. Zero Subscribe CTA.
+- Never use `"Subscribe to Crossover Clash... for the next clash."`
+- Never use Doctor Doom's Multiverse line.
+- Long-form is **1920×1080**, **30 fps**, clean 16:9, **NO burned-in captions**, matching `.srt` track. Every chapter lands the fight beat, explains why it matters, and pumps curiosity forward.
 
 ## Do's
 - Make the winner and the reason clear.
@@ -44,3 +50,4 @@ Defaults from the Super Geek Verso study ([`ans-2026-12-19-super-geek-verso-stud
 - Don't post low-quality or off-model character videos.
 - Don't add or fix lip sync in post-processing on already-generated video; regenerate the shot in Station 2 instead.
 - Don't use Doctor Doom's Multiverse closer on this channel.
+- Don't add a Subscribe CTA.

@@ -14,6 +14,7 @@
     "text": "Subscribe... or face my displeasure.",
     "speaker": "Narrator"
   },
+  "comic_source": "https://www.marvelcomicsapp.com",
   "video": {
     "caption_margins": {"left": 90, "right": 90},
     "clips": []

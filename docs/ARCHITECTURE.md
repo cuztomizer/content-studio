@@ -46,9 +46,11 @@ YouTube Studio ──► Content Creation Lead ──► docs/data.json (GitHub 
 ## Future phase
 Once Marketiz is deployed in production, it plugs into the same Arbiter + Mongo/Qdrant learning layer without re-architecting this repo. `content-studio` keeps the same metrics feed and Markdown knowledge base.
 
-## Publishing rules (unchanged)
-- **Human-in-the-loop pre-publish approval:** every finished Short (video, thumbnail, title) goes to Gabriel in chat for review and approval before it is published Public. Never auto-publish.
-- **Spacing:** keep at least **8 hours** between any two Shorts on the same channel, counting manual, approved and scheduled posts.
-- **Daily cap:** at most **2 Shorts per day** on Multiverse What Ifs.
+## Publishing rules (Dec 22, 2026)
+- **Human-in-the-loop pre-publish approval:** every finished video (video, thumbnail, title) goes to Gabriel in chat for review and approval before it is published Public. Never auto-publish.
+- **Shorts spacing:** keep at least **8 hours** between any two Shorts on the same channel, counting manual, approved and scheduled posts. Slots are **7:00 AM ET** and **5:00 PM ET**.
+- **Daily Shorts cap:** at most **2 Shorts per day** on each active YouTube channel.
+- **Daily long-form:** at least **1 long-form video per day**, ramping to **1–2/day**, on Comics Lane Truth, Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, and Crossover Clash. Per channel, the monetization goal is 1,000 subscribers plus: 4,000 public long-form hours (12 months) or 10M Shorts views (90 days); from Feb 1, 2027, 8,000 hours (365 days) or 20M (90 days).
+- Full lock: [STUDIO_STRATEGY.md](STUDIO_STRATEGY.md).
 
 See also: [ACCOUNT_GROUPINGS.md](ACCOUNT_GROUPINGS.md).
