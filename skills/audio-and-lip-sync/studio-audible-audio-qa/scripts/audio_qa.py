@@ -5,7 +5,7 @@ Fails (exit 1) when a video has no audio stream, leaves more than 0.5 s of
 the picture with no audio under it (audio that starts late, ends early, has
 gaps or is cut off), is silent or near-silent, has long silent stretches, or
 misses the loudness / true-peak targets.
-Uses only ffprobe + ffmpeg (atrim, astats, ebur128, silencedetect).
+Uses only ffprobe + ffmpeg (atrim, aresample, astats, ebur128, silencedetect).
 
 Usage:
   python3 audio_qa.py final.mp4 [--target-lufs -14] [--tolerance 1.0]
@@ -15,16 +15,20 @@ import argparse, json, re, subprocess, sys
 
 # Seconds of picture allowed with no audio under it, at the start or in total.
 MAX_AUDIO_GAP_S = 0.5
+# The coverage check resamples to this rate before astats counts samples.
+COUNT_RATE = 48000
 
 
 def run(cmd):
-    return subprocess.run(cmd, capture_output=True, text=True)
+    # ffmpeg reads keys from stdin while it runs ('q' stops it), so it must
+    # never see the caller's stdin, such as a list of files piped to a loop.
+    return subprocess.run(cmd, capture_output=True, text=True, stdin=subprocess.DEVNULL)
 
 
 def probe(path):
     p = run(["ffprobe", "-v", "error", "-show_entries",
              "stream=index,codec_type,codec_name,channels,sample_rate,start_time,duration"
-             ":stream_disposition=attached_pic:format=start_time,duration",
+             ":stream_disposition=attached_pic:format=duration",
              "-of", "json", path])
     if p.returncode != 0:
         raise RuntimeError(f"ffprobe failed: {p.stderr.strip()}")
@@ -38,18 +42,14 @@ def seconds(value):
         return None
 
 
-def picture_span(path, video, fmt):
+def picture_span(path, video):
     """(start, end) of the picture in seconds on the file's own clock, or None."""
     start, length = seconds(video.get("start_time")), seconds(video.get("duration"))
     if start is not None and length:
         return start, start + length
-    file_length = seconds(fmt.get("duration"))
-    if start is not None and file_length:
-        # MKV and WebM give no stream duration. No stream ends after the file
-        # does, so the file's end is the latest the picture can end.
-        file_start = seconds(fmt.get("start_time"))
-        return start, (start if file_start is None else file_start) + file_length
-    # A file written to a pipe can give no duration at all: use the frame times.
+    # MKV, WebM and a file written to a pipe give no stream duration: use the
+    # frame times. Not the file's duration, which a longer audio track or a
+    # late subtitle stretches past the last frame.
     p = run(["ffprobe", "-v", "error", "-select_streams", str(video.get("index", "v:0")),
              "-show_entries", "packet=pts_time,duration_time", "-of", "csv=p=0", path])
     frames = []
@@ -63,24 +63,30 @@ def picture_span(path, video, fmt):
     return first, max(t + d for t, d in frames)
 
 
-def audio_seconds_between(path, sample_rate, start, end):
+def audio_seconds_between(path, start, end):
     """Seconds of the first audio stream whose samples fall from start to end.
 
     -copyts keeps the file's own clock, so the times from ffprobe line up, and
     atrim drops every sample outside the picture before astats counts them.
+    When the audio format changes part way (MPEG-TS parts joined with cat),
+    ffmpeg starts a new filter graph and astats prints one count per graph,
+    so the counts are resampled to one rate and added up.
     """
-    if not sample_rate:
-        raise RuntimeError("ffprobe gave no sample rate for the audio stream")
     p = run(["ffmpeg", "-hide_banner", "-nostats", "-copyts", "-i", path, "-map", "0:a:0",
-             "-af", f"atrim=start={start:.6f}:end={end:.6f},astats", "-f", "null", "-"])
-    counts = re.findall(r"Number of samples:\s*(\d+)", p.stderr)
-    if p.returncode != 0 or not counts:
+             "-af", f"atrim=start={start:.6f}:end={end:.6f},aresample={COUNT_RATE},astats",
+             "-f", "null", "-"])
+    if p.returncode != 0:
         last = p.stderr.strip().splitlines()[-1:] or ["no output"]
-        raise RuntimeError(f"ffmpeg exited {p.returncode} without a sample count: {last[0]}")
-    return int(counts[-1]) / sample_rate
+        raise RuntimeError(f"ffmpeg exited {p.returncode}: {last[0]}")
+    counts = re.findall(r"Number of samples:\s*(\d+)", p.stderr)
+    if not counts:
+        raise RuntimeError(
+            f"ffmpeg printed no count for {start:.2f}-{end:.2f} s, where the picture is. "
+            "Either no audio overlaps the picture, or this ffmpeg's astats prints no count.")
+    return sum(int(c) for c in counts) / COUNT_RATE
 
 
-def check_coverage(report, path, audio, video, fmt):
+def check_coverage(report, path, audio, video):
     """Fail when part of the picture has no audio samples under it.
 
     The silence checks only see samples that exist, so a track that starts
@@ -91,7 +97,7 @@ def check_coverage(report, path, audio, video, fmt):
     a_start, v_start = seconds(audio.get("start_time")), seconds(video.get("start_time"))
     lead = None if a_start is None or v_start is None else a_start - v_start
     report["audio_start_offset_s"] = None if lead is None else round(lead, 3)
-    span = picture_span(path, video, fmt)
+    span = picture_span(path, video)
     if not span or span[1] <= span[0]:
         report["video_duration_s"] = None
         report["checks"]["audio_covers_picture"] = False
@@ -102,7 +108,7 @@ def check_coverage(report, path, audio, video, fmt):
     picture = span[1] - span[0]
     report["video_duration_s"] = round(picture, 3)
     try:
-        heard = audio_seconds_between(path, seconds(audio.get("sample_rate")), *span)
+        heard = audio_seconds_between(path, *span)
     except RuntimeError as e:
         report["checks"]["audio_covers_picture"] = False
         report["failures"].append(f"COULD NOT COUNT AUDIO SAMPLES: {e}")
@@ -164,7 +170,7 @@ def main():
 
     # Audio covers the picture (skipped for audio-only files such as a mix)
     if video:
-        check_coverage(report, a.video, audio[0], video[0], info.get("format", {}))
+        check_coverage(report, a.video, audio[0], video[0])
 
     # Loudness + true peak (EBU R128)
     p = run(["ffmpeg", "-hide_banner", "-nostats", "-i", a.video, "-map", "0:a:0",
