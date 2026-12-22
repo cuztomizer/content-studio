@@ -594,6 +594,24 @@ def video_sort_key(video: dict[str, Any]) -> tuple:
     return (video.get("published") or "", video.get("published_time") or "", video.get("id") or "")
 
 
+def resolve_video_count(
+    scraped_count: Any,
+    previous_count: Any,
+    tracked_videos: Any,
+) -> int | None:
+    """Never let a partial public scrape drop video_count below tracked uploads."""
+    scraped = scraped_count if isinstance(scraped_count, int) else None
+    previous = previous_count if isinstance(previous_count, int) else None
+    tracked = tracked_videos if isinstance(tracked_videos, int) else None
+    chosen = scraped if scraped is not None else previous
+    floors = [value for value in (previous, tracked) if value is not None]
+    if chosen is None:
+        return max(floors) if floors else None
+    if floors and chosen < max(floors):
+        return max(floors)
+    return chosen
+
+
 def refresh_channel(channel: dict[str, Any]) -> dict[str, Any]:
     """Return scraped public metrics for one channel. Missing keys mean keep last known."""
     channel_id = channel.get("id")
@@ -645,8 +663,12 @@ def refresh_channel(channel: dict[str, Any]) -> dict[str, Any]:
             log(f"  listing {path} failed for {channel.get('slug')}: {exc}")
 
     scraped["listing_ids"] = list(dict.fromkeys(listing_ids))
-    if listing_ok and scraped["listing_ids"]:
-        scraped["video_count"] = len(scraped["listing_ids"])
+    listing_count = len(scraped["listing_ids"]) if listing_ok and scraped["listing_ids"] else None
+    about_count = scraped.get("video_count") if isinstance(scraped.get("video_count"), int) else None
+    if listing_count is not None or about_count is not None:
+        # Channel listing pages are paginated. A short first page is a partial
+        # scrape, so keep the higher About-page or listing count.
+        scraped["video_count"] = max(value for value in (listing_count, about_count) if value is not None)
     elif rss_videos and scraped.get("video_count") is None:
         scraped["video_count"] = max(len(rss_videos), channel.get("video_count") or 0)
 
@@ -1181,8 +1203,13 @@ def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
                 )
             else:
                 channel["total_views"] = scraped_views
+        previous_video_count = channel.get("video_count")
         if scraped.get("video_count") is not None:
-            channel["video_count"] = scraped["video_count"]
+            channel["video_count"] = resolve_video_count(
+                scraped.get("video_count"),
+                previous_video_count,
+                channel.get("tracked_videos"),
+            )
         if scraped.get("joined"):
             channel["joined"] = scraped["joined"]
 
@@ -1223,8 +1250,11 @@ def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
         if channel_videos:
             channel["sum_video_views"] = sum(int(video.get("views") or 0) for video in channel_videos)
             channel["sum_likes"] = sum(int(video.get("likes") or 0) for video in channel_videos)
-            if channel.get("video_count") is None:
-                channel["video_count"] = len(channel_videos)
+            channel["video_count"] = resolve_video_count(
+                channel.get("video_count"),
+                previous_video_count,
+                channel.get("tracked_videos"),
+            )
         elif scraped.get("no_content"):
             channel["tracked_videos"] = 0
             channel["sum_video_views"] = 0
@@ -1378,6 +1408,11 @@ def validate(original: dict[str, Any], updated: dict[str, Any]) -> None:
         for key in ("slug", "name", "handle", "id", "status", "platform", "schedule", "approval", "style_guide", "runbook"):
             if before.get(key) != after.get(key):
                 raise RuntimeError(f"channel metadata changed for {before.get('slug')}: {key}")
+        if isinstance(after.get("video_count"), int) and isinstance(after.get("tracked_videos"), int):
+            if after["video_count"] < after["tracked_videos"]:
+                raise RuntimeError(
+                    f"video_count for {after.get('slug')} fell below tracked_videos"
+                )
     competition = updated["production_competition"]
     original_comp = original["production_competition"]
     for side in ("four_station_production_line", "self_contained_bots"):

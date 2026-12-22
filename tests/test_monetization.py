@@ -3,6 +3,7 @@ import sys
 import unittest
 from datetime import datetime
 from pathlib import Path
+from unittest.mock import patch
 from zoneinfo import ZoneInfo
 
 
@@ -213,19 +214,75 @@ class MonetizationMathTests(unittest.TestCase):
         self.assertEqual(countdown["days"], 40)
         self.assertGreater(countdown["seconds_remaining"], 0)
 
+    def test_partial_scrape_cannot_lower_video_count_below_tracked_videos(self):
+        self.assertEqual(refresh.resolve_video_count(1, 24, 24), 24)
+        self.assertEqual(refresh.resolve_video_count(1, 24, 23), 24)
+        self.assertEqual(refresh.resolve_video_count(30, 24, 24), 30)
+        self.assertEqual(refresh.resolve_video_count(None, 24, 24), 24)
+        self.assertEqual(refresh.resolve_video_count(5, None, 5), 5)
+
     def test_refresh_preserves_editorial_sections_when_recomputing_monetization(self):
         original = json.loads((REPO_ROOT / "docs" / "data.json").read_text(encoding="utf-8"))
         snapshot = json.loads(json.dumps(original))
-        board = refresh.compute_monetization(
-            original["channels"],
-            original["videos"],
-            AS_OF,
-        )
-        original["monetization"] = board
-        self.assertEqual(original["goals"], snapshot["goals"])
-        self.assertEqual(original["weekly_schedule"], snapshot["weekly_schedule"])
-        self.assertEqual(original["skills"], snapshot["skills"])
-        youtube_slugs = [row["slug"] for row in original["channels"] if row.get("id")]
+        videos_by_channel = {}
+        for video in snapshot["videos"]:
+            videos_by_channel.setdefault(video.get("channel_slug"), []).append(video)
+
+        def fake_refresh_channel(channel_row):
+            if channel_row.get("status") == "Terminated":
+                return {"ok": True, "terminated": True, "videos": {}, "listing_ids": []}
+            channel_videos = videos_by_channel.get(channel_row.get("slug")) or []
+            listing_ids = [video["id"] for video in channel_videos]
+            # Simulate the partial listing that previously dropped Multiverse
+            # What Ifs from 24 public uploads to 1.
+            if channel_row.get("slug") == "multiverse-what-ifs":
+                listing_ids = listing_ids[:1]
+            return {
+                "ok": True,
+                "videos": {
+                    video["id"]: {
+                        "id": video["id"],
+                        "title": video.get("title"),
+                        "views": video.get("views"),
+                        "likes": video.get("likes"),
+                        "type": video.get("type"),
+                        "url": video.get("url"),
+                    }
+                    for video in channel_videos
+                },
+                "listing_ids": listing_ids,
+                "subscribers": channel_row.get("subscribers"),
+                "subscribers_text": channel_row.get("subscribers_text"),
+                "total_views": channel_row.get("total_views"),
+                "video_count": 1 if channel_row.get("slug") == "multiverse-what-ifs" else channel_row.get("video_count"),
+                "joined": channel_row.get("joined"),
+            }
+
+        def fake_refresh_video(video_id, known):
+            return dict(known)
+
+        with patch.object(refresh, "refresh_channel", side_effect=fake_refresh_channel), patch.object(
+            refresh, "refresh_video", side_effect=fake_refresh_video
+        ):
+            updated, channels_ok, videos_ok = refresh.refresh(original)
+
+        refresh.validate(snapshot, updated)
+        self.assertGreater(channels_ok, 0)
+        self.assertGreater(videos_ok, 0)
+        self.assertEqual(updated["goals"]["shorts_views_target"], snapshot["goals"]["shorts_views_target"])
+        self.assertEqual(updated["goals"]["monetization_target"], snapshot["goals"]["monetization_target"])
+        self.assertEqual(updated["weekly_schedule"], snapshot["weekly_schedule"])
+        self.assertEqual(updated["skills"], snapshot["skills"])
+        self.assertEqual(updated["routines"], snapshot["routines"])
+        self.assertEqual(updated["pipeline"], snapshot["pipeline"])
+        flagship = next(row for row in updated["channels"] if row["slug"] == "multiverse-what-ifs")
+        self.assertEqual(flagship["tracked_videos"], 24)
+        self.assertEqual(flagship["video_count"], 24)
+        competition = updated["production_competition"]["four_station_production_line"]
+        self.assertEqual(competition["per_channel"]["multiverse-what-ifs"]["public_uploads"], 24)
+        self.assertEqual(competition["public_uploads"], 29)
+        youtube_slugs = [row["slug"] for row in updated["channels"] if row.get("id")]
+        board = updated["monetization"]
         self.assertEqual([row["slug"] for row in board["channels"]], youtube_slugs)
         self.assertTrue(all("rolling_90d_shorts_views" in row for row in board["channels"]))
         self.assertTrue(all("subscribers_pct" in row for row in board["channels"]))
