@@ -4,6 +4,8 @@
 - Pick the Marvel vs DC matchup and decide the winner using the Thanos rule (with Stones = Thanos wins; without Stones = closer fight or opponent can win).
 - Script the battle beats, the turning point, the winner, and end with "Subscribe to Crossover Clash... for the next clash." Never use Doctor Doom's `"Subscribe... or face my displeasure."`
 - Draft short titles, thumbnail concept, description, comment.
+- Hook and verdict (Style Guide): the first line starts by 0.3 s and asks the matchup, naming both fighters; cut to each fighter alone as it is named, by about 4 s. The last spoken line before the closer names the one winner in plain words.
+- List every power or feat the script states, with its source (film, comic or series), and check each one. On the benchmark, a disputed point or fact drew the top comment on its two best Shorts of the day. The Thanos rule and the locked outcome are not facts to check.
 
 ## 2. Optional punch-up (Comedy Studio)
 - Only for funny matchups; keep battle videos dramatic.
