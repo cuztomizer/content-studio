@@ -187,6 +187,16 @@ def is_studio_owned(path: str) -> bool:
     return any(normalized.startswith(prefix) for prefix in STUDIO_OWNED_PREFIXES)
 
 
+def is_env_or_placeholder_name(value: str) -> bool:
+    if not re.fullmatch(r"[A-Z][A-Z0-9_]{2,}", value):
+        return False
+    if value.startswith("YOUR_"):
+        return True
+    if value.endswith(("_KEY", "_TOKEN", "_SECRET", "_PASSWORD")):
+        return True
+    return value in {"REDACTED", "PLACEHOLDER", "CHANGEME", "DUMMY", "EXAMPLE"}
+
+
 def is_placeholder(value: str) -> bool:
     raw = value.strip().rstrip(",;")
     if raw.startswith("<") and raw.endswith(">"):
@@ -199,7 +209,7 @@ def is_placeholder(value: str) -> bool:
         return True
     if stripped.startswith("os.environ") or "getenv(" in stripped:
         return True
-    if re.fullmatch(r"[A-Z][A-Z0-9_]{2,}", stripped):
+    if is_env_or_placeholder_name(stripped):
         return True
     if "your" in lowered and ("key" in lowered or "password" in lowered or "token" in lowered):
         return True

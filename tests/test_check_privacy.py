@@ -63,6 +63,14 @@ def sample_ops_token() -> str:
     return "ops_" + ("F" * 24)
 
 
+def sample_all_caps_password() -> str:
+    return "SUPER" + "SECRETPASS123"
+
+
+def sample_all_caps_secret() -> str:
+    return "MYALL" + "CAPSSECRET99"
+
+
 def init_temp_repo(root: Path) -> None:
     subprocess.run(["git", "init"], cwd=root, check=True, capture_output=True)
     subprocess.run(["git", "config", "user.email", "reviewer@example.com"], cwd=root, check=True)
@@ -180,6 +188,27 @@ class CheckPrivacyTests(unittest.TestCase):
         )
         self.assertEqual(len(env_findings), 1)
         self.assertEqual(env_findings[0].kind, "api_key_or_token")
+
+    def test_all_caps_assigned_password_and_secret_are_rejected(self):
+        password_findings = check_privacy.scan_text(
+            ".env",
+            "PASSWORD" + "=" + sample_all_caps_password() + "\n",
+        )
+        self.assertEqual(len(password_findings), 1)
+        self.assertEqual(password_findings[0].kind, "password")
+        self.assertNotIn(sample_all_caps_password(), password_findings[0].render())
+
+        quoted_secret = "SECRET_KEY" + '="' + sample_all_caps_secret() + '"'
+        secret_findings = check_privacy.scan_text(".env", quoted_secret + "\n")
+        self.assertEqual(len(secret_findings), 1)
+        self.assertEqual(secret_findings[0].kind, "api_key_or_token")
+        self.assertNotIn(sample_all_caps_secret(), secret_findings[0].render())
+
+        env_ref = check_privacy.scan_text(
+            "config.yml",
+            "api_key" + ": " + "ELEVENLABS_API_KEY\n",
+        )
+        self.assertEqual(env_ref, [])
 
     def test_unquoted_secret_placeholders_are_allowed(self):
         for line in (

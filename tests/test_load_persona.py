@@ -106,6 +106,8 @@ REQUIRED_PHRASES = {
         "max 2 Shorts/day",
         "Multiverse What Ifs, Multiverso, Comics Lane Truth, and Crossover Clash",
         "Doom closer exclusivity",
+        "pure canon",
+        "@theissue_one",
         "marvelcomicsapp.com",
         "YouTube Audio Library",
         "hard-cut loop ending",
