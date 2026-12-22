@@ -4,7 +4,7 @@ Studio reference for **Comics Lane Truth** (`@comicslanetruth`) and **Multiverse
 
 - **Documented:** December 22, 2026
 - **Comic source:** *Secret Wars* (2015) #1–#9, written by Jonathan Hickman, drawn by Esad Ribić. Prelude: *New Avengers* (2013) and the *Time Runs Out* arc.
-- **Movie source (separate lane):** *Avengers: Doomsday* (opened December 18, 2026). Movie beats live only in the comparison section. They are never Comics Lane Truth canon.
+- **Movie source (separate lane):** *Avengers: Doomsday* (opened December 18, 2026). Movie beats live in the Multiverse What Ifs adaptation lane and in the comparison section. They are never Comics Lane Truth canon.
 
 This file is public-safe. It holds story facts, issue citations, and channel-lane rules only.
 
@@ -12,7 +12,7 @@ This file is public-safe. It holds story facts, issue citations, and channel-lan
 
 | Lane | Channel | What this file authorizes |
 |---|---|---|
-| **Comics Lane Truth** | `@comicslanetruth` | Pure 2015 comic canon. Issue-by-issue Parts 7–9 and the full #1–#9 roadmap. `@theissue_one` comic-panel style. Zero hypotheticals. Zero CTA. Zero Doom closer. |
+| **Comics Lane Truth** | `@comicslanetruth` | Pure 2015 comic canon. Full #1–#9 roadmap. After the Dec 22–27 run, Parts 8–9 remain; Part 7 closes Sun Dec 27 morning. `@theissue_one` comic-panel style. Zero hypotheticals. Zero CTA. Zero Doom closer. |
 | **Multiverse What Ifs** | `@MultiverseWhatIfs` | What-If adaptations grounded in the cited comic beats, plus verified *Doomsday* movie hooks. Hybrid MCU / cinematic clips + real comic panels. Adaptation briefs in this file carry no Subscribe CTA copy. Finished Shorts still follow the locked channel Style Guide. |
 | **Multiverso ¿Qué Pasaría Si?** | `@MultiversoQuePasariaSi` | Spanish mirror of an approved Multiverse What Ifs Short. Same picture. Spanish audio and captions only. |
 
@@ -232,15 +232,15 @@ These beats are canon, and they sit **after** *Secret Wars* #9. Comics Lane Trut
 
 ---
 
-## 4. Comics Lane Truth roadmap (Parts 7–9 and the full slate)
+## 4. Comics Lane Truth roadmap (Parts 8–9 remaining after Dec 27)
 
 **Tags:** `comics-lane-truth` `@theissue_one` `pure-canon` `zero-cta`
 
-Channel lock: 100% real comic panels, cold-open climax, `@theissue_one` style, zero hypotheticals, zero CTA, zero Doom closer, hard-cut loop ending.
+Channel lock: 100% real comic panels from `marvelcomicsapp.com`, cold-open climax, `@theissue_one` style, YouTube Audio Library orchestral bed, zero SFX, zero hypotheticals, zero CTA, zero Doom closer, hard-cut loop ending.
 
 ### Parts already on the Dec 22–27 slate
 
-The observability slate puts *Secret Wars* (2015) #1 and #2 on December 22, then #3–#7 in order, with Battleworld-domain and 1984-vs-2015 Shorts in the evening slots. Parts 7–9 below are the remaining core-issue Shorts after that run.
+The observability slate puts *Secret Wars* (2015) #1 and #2 on December 22, then #3–#7 in order on the morning slots, with Battleworld-domain and 1984-vs-2015 Shorts in the evening slots. Part 7 (*Secret Wars* #7) closes that run on Sunday, December 27, at 7:00 AM ET. After December 27, only Parts 8–9 (*Secret Wars* #8 and #9) remain as core-issue Shorts.
 
 ### Part 7 — *Secret Wars* #7, "King of the Dead"
 
@@ -261,7 +261,8 @@ The observability slate puts *Secret Wars* (2015) #1 and #2 on December 22, then
 
 ### Standing Comics Lane Truth rules for this bible
 
-- Real scanned panels only. No MCU clips. No generated faces.
+- Real scanned panels only, sourced from `marvelcomicsapp.com`. No MCU clips. No generated faces.
+- Sweeping orchestral music from the YouTube Audio Library only. Zero SFX.
 - No "What If." No *Doomsday* plot as if it were Hickman canon.
 - No subscribe line. No Doctor Doom closer.
 - If a fact is not in the cited issue or a cited prelude issue, leave it out.
@@ -306,7 +307,7 @@ Use these only on Multiverse What Ifs / Multiverso, and only after the movie fac
 
 ## 6. 2015 comic canon vs *Avengers: Doomsday* (2026)
 
-**Tags:** `comparison` `doomsday` `movie-canon` `comics-lane-truth` `multiverse-what-ifs`
+**Tags:** `comparison` `doomsday` `movie-canon` `multiverse-what-ifs`
 
 *Avengers: Doomsday* opened December 18, 2026. It borrows Battleworld, God Emperor Doom, and incursions. It does **not** retell Hickman's #1–#9. Comics Lane Truth stays on the comic column. Multiverse What Ifs may use the movie column as a hook, labeled as the film.
 
