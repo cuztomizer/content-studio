@@ -21,6 +21,7 @@ EXPECTED_SLUGS = [
     "crossover-clash",
     "multiverse-what-ifs",
     "multiverso-que-pasaria-si",
+    "pr-reviewer",
     "script-and-story",
     "visuals-and-animation",
 ]
@@ -94,6 +95,18 @@ REQUIRED_PHRASES = {
         "Thanos with the Infinity Stones must win",
         "Base Thanos without the Stones",
     ],
+    "pr-reviewer": [
+        "never author feature PRs",
+        "APPROVE",
+        "REQUEST CHANGES",
+        "100% full-bleed 9:16",
+        "7:00 AM ET",
+        "5:00 PM ET",
+        "Doom closer exclusivity",
+        "orchestral pure-canon",
+        "Secret Wars",
+        "check_privacy.py",
+    ],
 }
 
 
@@ -114,7 +127,7 @@ class LoadPersonaTests(unittest.TestCase):
         self.assertEqual(slugs, EXPECTED_SLUGS)
         for item in catalog:
             self.assertEqual(item["version"], "1.0.0")
-            self.assertIn(item["lane"], {"production", "channel"})
+            self.assertIn(item["lane"], {"production", "channel", "review"})
 
     def test_load_each_persona_includes_locked_rules(self):
         for slug, phrases in REQUIRED_PHRASES.items():

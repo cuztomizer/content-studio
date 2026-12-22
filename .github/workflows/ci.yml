@@ -1,0 +1,71 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install test dependencies
+        run: |
+          python3 -m pip install --upgrade pip pytest
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Run pytest
+        run: python3 -m pytest -q
+
+      - name: Validate JSON files
+        run: |
+          python3 - <<'PY'
+          import json
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          result = subprocess.run(
+              ["git", "ls-files", "-z", "--", "*.json"],
+              check=True,
+              capture_output=True,
+          )
+          files = [Path(item.decode("utf-8")) for item in result.stdout.split(b"\0") if item]
+          failed = False
+          for path in files:
+              try:
+                  json.loads(path.read_text(encoding="utf-8"))
+              except Exception as exc:
+                  print(f"{path}: {exc}")
+                  failed = True
+          print(f"validated {len(files)} JSON files")
+          sys.exit(1 if failed else 0)
+          PY
+
+      - name: Privacy scan tracked files
+        run: python3 scripts/check_privacy.py
+
+      - name: Privacy scan pull request diff
+        if: github.event_name == 'pull_request'
+        run: |
+          git fetch origin "${{ github.base_ref }}"
+          python3 scripts/check_privacy.py --diff "origin/${{ github.base_ref }}"

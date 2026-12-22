@@ -32,9 +32,12 @@ personas/              versioned per-bot persona files, loaded at execution time
 scripts/
   load_persona.py      fetch a persona by slug (`--list` / `--slug <slug>`)
   preflight_check.py   validates an episode manifest against a channel's channel.json
+  check_privacy.py     fail CI on private emails, vault IDs, tokens, or bot UUIDs
 tests/
   test_load_persona.py loader and persona-catalog checks
   test_preflight_check.py  preflight unit tests and example valid/invalid manifests
+  test_check_privacy.py privacy scanner unit tests
+  test_json_files.py   tracked JSON parse checks
 skills/
   skills.json          catalog: every skills.sh source, URL, install command, license, notes
   install-skills.sh    prints the install commands (add --run to install)
@@ -67,6 +70,7 @@ docs/                  GitHub Pages observability dashboard + studio docs
 scripts/
   refresh_observability.py   public YouTube metrics refresh (stdlib only)
 .github/workflows/
+  ci.yml                     pytest, JSON validation, and privacy scan on PRs and main
   refresh-observability.yml  refreshes docs/data.json every 30 minutes
 ```
 
@@ -153,7 +157,9 @@ Vendored skills are copied from their upstream GitHub repos. Each folder has a `
 See `excluded` in [`skills/skills.json`](skills/skills.json): skills listed on skills.sh whose files are gone from GitHub (`hyperframes-audio`, `embedded-captions`, Runway `rw-generate-video`), duplicated vendor CLI wrappers, and the AGPL skill.
 
 ## Personas
-Every production-lane bot and each channel bot has a dedicated persona in [`personas/`](personas/README.md). At execution time the bot loads `personas/<slug>.md` with [`scripts/load_persona.py`](scripts/load_persona.py) and injects that text before doing any work. Station 1, the Upstream Comic Lore & Story Architect, researches real Marvel comics first and then feeds both the What-If channels and Comics Lane Truth.
+Every production-lane bot, each channel bot, and the independent PR Reviewer has a dedicated persona in [`personas/`](personas/README.md). At execution time the bot loads `personas/<slug>.md` with [`scripts/load_persona.py`](scripts/load_persona.py) and injects that text before doing any work. Station 1, the Upstream Comic Lore & Story Architect, researches real Marvel comics first and then feeds both the What-If channels and Comics Lane Truth. The PR Reviewer never authors feature PRs; it independently checks CI, the privacy gate, and Gabriel's locked studio rules before returning APPROVE or REQUEST CHANGES.
+
+GitHub Actions CI (`.github/workflows/ci.yml`) runs on pull requests targeting `main` and on pushes to `main`. It executes `pytest` across the repo, validates every tracked `.json` file, and runs [`scripts/check_privacy.py`](scripts/check_privacy.py).
 
 ## How studios use this repo
 1. Load the bot persona from [`personas/`](personas/README.md) (`python3 scripts/load_persona.py --slug <slug>`) and inject it before any work.

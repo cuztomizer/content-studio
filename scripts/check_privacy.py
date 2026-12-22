@@ -1,0 +1,422 @@
+#!/usr/bin/env python3
+"""Fail CI when tracked files or a PR diff leak private material.
+
+The scanner looks for:
+- private mailbox addresses (gmail, hotmail, and similar), except synthetic
+  example.com fixtures and GitHub noreply addresses
+- vault IDs
+- API keys and tokens
+- bot UUIDs
+
+Usage:
+  python3 scripts/check_privacy.py
+  python3 scripts/check_privacy.py --diff origin/main
+  python3 scripts/check_privacy.py --paths personas/pr-reviewer.md
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import subprocess
+import sys
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Iterable
+
+
+EXIT_OK = 0
+EXIT_FINDINGS = 1
+EXIT_USAGE = 2
+
+PRIVATE_EMAIL_DOMAINS = (
+    "gmail.com",
+    "googlemail.com",
+    "hotmail.com",
+    "outlook.com",
+    "live.com",
+    "msn.com",
+    "yahoo.com",
+    "ymail.com",
+    "icloud.com",
+    "me.com",
+    "mac.com",
+    "aol.com",
+    "protonmail.com",
+    "proton.me",
+    "gmx.com",
+    "mail.com",
+    "yandex.com",
+    "zoho.com",
+)
+
+ALLOWED_EMAIL_DOMAINS = (
+    "example.com",
+    "example.org",
+    "example.net",
+    "users.noreply.github.com",
+)
+
+EMAIL_RE = re.compile(
+    r"\b[A-Z0-9._%+-]+@([A-Z0-9.-]+\.[A-Z]{2,})\b",
+    re.IGNORECASE,
+)
+UUID_RE = re.compile(
+    r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b",
+    re.IGNORECASE,
+)
+VAULT_ASSIGN_RE = re.compile(
+    r"(?i)\b(?:vault[_-]?id|1password[_-]?vault(?:[_-]?id)?)\b\s*[:=]\s*['\"]?([A-Za-z0-9._-]{8,})"
+)
+VAULT_TOKEN_RE = re.compile(r"\bhvs\.[A-Za-z0-9_-]{20,}\b")
+PRIVATE_KEY_RE = re.compile(
+    r"-----BEGIN (?:RSA |OPENSSH |EC |DSA )?PRIVATE KEY-----"
+)
+TOKEN_PATTERNS: tuple[tuple[re.Pattern[str], str], ...] = (
+    (re.compile(r"\bghp_[A-Za-z0-9]{20,}\b"), "github_token"),
+    (re.compile(r"\bgho_[A-Za-z0-9]{20,}\b"), "github_oauth_token"),
+    (re.compile(r"\bghu_[A-Za-z0-9]{20,}\b"), "github_user_token"),
+    (re.compile(r"\bghs_[A-Za-z0-9]{20,}\b"), "github_server_token"),
+    (re.compile(r"\bgithub_pat_[A-Za-z0-9_]{20,}\b"), "github_pat"),
+    (re.compile(r"\bAKIA[0-9A-Z]{16}\b"), "aws_access_key"),
+    (re.compile(r"\bsk-(?:live|proj|ant)-[A-Za-z0-9_-]{16,}\b"), "api_key"),
+    (re.compile(r"\bxox[baprs]-[A-Za-z0-9-]{10,}\b"), "slack_token"),
+    (re.compile(r"\bAIza[0-9A-Za-z_-]{30,}\b"), "google_api_key"),
+)
+ASSIGNED_SECRET_RE = re.compile(
+    r"""(?ix)
+    \b(?:api[_-]?key|secret[_-]?key|access[_-]?token|auth[_-]?token|client[_-]?secret)
+    \b\s*[:=]\s*['"]([^'"]+)['"]
+    """
+)
+QUERY_SECRET_RE = re.compile(
+    r"(?i)(?:api[_-]?key|access[_-]?token)=([A-Za-z0-9_-]{16,})"
+)
+BEARER_RE = re.compile(r"(?i)\bBearer\s+([A-Za-z0-9._\-+/=]{20,})")
+
+PLACEHOLDER_VALUES = {
+    "your-api-key",
+    "your_api_key",
+    "your_api_key_here",
+    "<your_api_key_here>",
+    "changeme",
+    "placeholder",
+    "example",
+    "dummy",
+    "redacted",
+    "xxx",
+    "xxxx",
+}
+
+# Upstream public documentation artifacts already present on main.
+ALLOWLISTED_PUBLIC_VALUES = {
+    # Remotion docs public Algolia search-only key.
+    "3e42dbd4f895fe93ff5cf40d860c4a85",
+}
+
+SYNTHETIC_UUID_MARKERS = (
+    "0123456789ab",
+    "00000000-0000-",
+    "ffffffff-ffff-",
+)
+
+STUDIO_OWNED_PREFIXES = (
+    "personas/",
+    "channels/",
+    "docs/",
+    "handoffs/",
+    "scripts/",
+    "tests/",
+    "brainstorms/",
+    ".github/",
+)
+STUDIO_OWNED_FILES = {
+    "README.md",
+}
+
+SKIP_SUFFIXES = {
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".gif",
+    ".webp",
+    ".mp3",
+    ".mp4",
+    ".wav",
+    ".zip",
+    ".gz",
+    ".pdf",
+    ".woff",
+    ".woff2",
+    ".ttf",
+    ".ico",
+}
+
+
+@dataclass(frozen=True)
+class Finding:
+    path: str
+    line: int
+    kind: str
+    detail: str
+
+    def render(self) -> str:
+        return f"{self.path}:{self.line}: {self.kind}: {self.detail}"
+
+
+def repo_root() -> Path:
+    return Path(__file__).resolve().parents[1]
+
+
+def is_studio_owned(path: str) -> bool:
+    normalized = path.replace("\\", "/")
+    if normalized in STUDIO_OWNED_FILES:
+        return True
+    return any(normalized.startswith(prefix) for prefix in STUDIO_OWNED_PREFIXES)
+
+
+def is_placeholder(value: str) -> bool:
+    stripped = value.strip().strip("<>")
+    lowered = stripped.lower()
+    if lowered in PLACEHOLDER_VALUES:
+        return True
+    if stripped.startswith("$") or stripped.startswith("process.env") or stripped.startswith("os.getenv"):
+        return True
+    if re.fullmatch(r"[A-Z][A-Z0-9_]{2,}", stripped):
+        return True
+    if "your" in lowered and "key" in lowered:
+        return True
+    return False
+
+
+def is_allowed_email_domain(domain: str) -> bool:
+    lowered = domain.lower().rstrip(".")
+    return any(lowered == allowed or lowered.endswith("." + allowed) for allowed in ALLOWED_EMAIL_DOMAINS)
+
+
+def is_private_email_domain(domain: str) -> bool:
+    lowered = domain.lower().rstrip(".")
+    return any(lowered == private or lowered.endswith("." + private) for private in PRIVATE_EMAIL_DOMAINS)
+
+
+def is_synthetic_uuid(value: str) -> bool:
+    lowered = value.lower()
+    return any(marker in lowered for marker in SYNTHETIC_UUID_MARKERS)
+
+
+def redact(value: str) -> str:
+    if len(value) <= 8:
+        return "***"
+    return value[:3] + "…" + value[-2:]
+
+
+def scan_text(path: str, text: str) -> list[Finding]:
+    findings: list[Finding] = []
+    studio_owned = is_studio_owned(path)
+
+    for line_no, line in enumerate(text.splitlines(), start=1):
+        for match in EMAIL_RE.finditer(line):
+            email = match.group(0)
+            domain = match.group(1)
+            if is_allowed_email_domain(domain):
+                continue
+            if is_private_email_domain(domain) or studio_owned:
+                findings.append(
+                    Finding(path, line_no, "private_email", f"mailbox address {redact(email)}")
+                )
+
+        vault_match = VAULT_ASSIGN_RE.search(line)
+        if vault_match and not is_placeholder(vault_match.group(1)):
+            findings.append(
+                Finding(path, line_no, "vault_id", f"vault identifier {redact(vault_match.group(1))}")
+            )
+        if VAULT_TOKEN_RE.search(line):
+            findings.append(Finding(path, line_no, "vault_id", "vault service token"))
+
+        if PRIVATE_KEY_RE.search(line):
+            findings.append(Finding(path, line_no, "api_key_or_token", "private key block"))
+
+        for pattern, kind in TOKEN_PATTERNS:
+            token_match = pattern.search(line)
+            if token_match:
+                findings.append(
+                    Finding(path, line_no, "api_key_or_token", f"{kind} {redact(token_match.group(0))}")
+                )
+
+        assigned = ASSIGNED_SECRET_RE.search(line)
+        if assigned:
+            value = assigned.group(1)
+            if (
+                not is_placeholder(value)
+                and value not in ALLOWLISTED_PUBLIC_VALUES
+                and len(value) >= 12
+            ):
+                findings.append(
+                    Finding(path, line_no, "api_key_or_token", f"assigned secret {redact(value)}")
+                )
+
+        query_secret = QUERY_SECRET_RE.search(line)
+        if query_secret:
+            value = query_secret.group(1)
+            if not is_placeholder(value) and value not in ALLOWLISTED_PUBLIC_VALUES:
+                findings.append(
+                    Finding(path, line_no, "api_key_or_token", f"query secret {redact(value)}")
+                )
+
+        bearer = BEARER_RE.search(line)
+        if bearer and not is_placeholder(bearer.group(1)):
+            findings.append(
+                Finding(path, line_no, "api_key_or_token", f"bearer token {redact(bearer.group(1))}")
+            )
+
+        for uuid_match in UUID_RE.finditer(line):
+            value = uuid_match.group(0)
+            if is_synthetic_uuid(value):
+                continue
+            context = line.lower()
+            bot_context = any(token in context for token in ("bot", "agent", "persona"))
+            if studio_owned or bot_context:
+                findings.append(
+                    Finding(path, line_no, "bot_uuid", f"uuid-like identifier {redact(value)}")
+                )
+
+    return findings
+
+
+def read_text(path: Path) -> str | None:
+    if path.suffix.lower() in SKIP_SUFFIXES:
+        return None
+    try:
+        return path.read_text(encoding="utf-8")
+    except (UnicodeDecodeError, OSError):
+        return None
+
+
+def git_tracked_files(root: Path) -> list[str]:
+    result = subprocess.run(
+        ["git", "ls-files", "-z"],
+        cwd=root,
+        check=True,
+        capture_output=True,
+    )
+    files = [item.decode("utf-8") for item in result.stdout.split(b"\0") if item]
+    return files
+
+
+def scan_paths(root: Path, paths: Iterable[str]) -> list[Finding]:
+    findings: list[Finding] = []
+    for relative in paths:
+        path = root / relative
+        if not path.is_file():
+            continue
+        text = read_text(path)
+        if text is None:
+            continue
+        findings.extend(scan_text(relative.replace("\\", "/"), text))
+    return findings
+
+
+def scan_diff(root: Path, base_ref: str) -> list[Finding]:
+    result = subprocess.run(
+        ["git", "diff", "--unified=0", f"{base_ref}...HEAD"],
+        cwd=root,
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+    if result.returncode not in (0, 1):
+        raise RuntimeError(result.stderr.strip() or f"git diff failed against {base_ref}")
+
+    findings: list[Finding] = []
+    current_path = "diff"
+    current_line = 0
+    added_buffer: list[tuple[str, int, str]] = []
+
+    for raw in result.stdout.splitlines():
+        if raw.startswith("+++ b/"):
+            current_path = raw[6:]
+            continue
+        if raw.startswith("@@"):
+            match = re.search(r"\+(\d+)", raw)
+            current_line = int(match.group(1)) if match else 0
+            continue
+        if raw.startswith("+") and not raw.startswith("+++"):
+            added_buffer.append((current_path, current_line, raw[1:]))
+            current_line += 1
+
+    grouped: dict[str, list[str]] = {}
+    line_maps: dict[str, list[int]] = {}
+    for path, line_no, content in added_buffer:
+        grouped.setdefault(path, []).append(content)
+        line_maps.setdefault(path, []).append(line_no)
+
+    for path, lines in grouped.items():
+        scanned = scan_text(path, "\n".join(lines))
+        mapping = line_maps[path]
+        for finding in scanned:
+            original_line = mapping[finding.line - 1] if 0 < finding.line <= len(mapping) else finding.line
+            findings.append(Finding(path, original_line, finding.kind, finding.detail))
+    return findings
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        description="Scan tracked files and optional PR diffs for private emails, vault IDs, tokens, and bot UUIDs."
+    )
+    parser.add_argument(
+        "--diff",
+        metavar="BASE_REF",
+        help="also scan added lines in the diff against BASE_REF (for example origin/main)",
+    )
+    parser.add_argument(
+        "--paths",
+        nargs="+",
+        help="scan these paths instead of every git-tracked file",
+    )
+    parser.add_argument(
+        "--root",
+        type=Path,
+        default=None,
+        help=argparse.SUPPRESS,
+    )
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    root = args.root.resolve() if args.root else repo_root()
+
+    try:
+        if args.paths:
+            findings = scan_paths(root, args.paths)
+        else:
+            findings = scan_paths(root, git_tracked_files(root))
+        if args.diff:
+            findings.extend(scan_diff(root, args.diff))
+    except (subprocess.CalledProcessError, RuntimeError) as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return EXIT_USAGE
+
+    # Deduplicate identical findings from the tree scan plus the diff scan.
+    unique: list[Finding] = []
+    seen: set[tuple[str, int, str, str]] = set()
+    for finding in findings:
+        key = (finding.path, finding.line, finding.kind, finding.detail)
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append(finding)
+
+    if unique:
+        print(f"privacy scan failed: {len(unique)} finding(s)")
+        for finding in unique:
+            print(finding.render())
+        return EXIT_FINDINGS
+
+    print("privacy scan passed")
+    return EXIT_OK
+
+
+if __name__ == "__main__":
+    sys.exit(main())
