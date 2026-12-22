@@ -6,7 +6,9 @@
   "status": "active",
   "closer": {
     "text": "Suscríbete... o enfrenta mi ira.",
-    "speaker_only": "Doctor Doom"
+    "speaker_only": "Doctor Doom",
+    "required_when_speaker_present": "Doctor Doom",
+    "notes": "Required only when Doctor Doom speaks in the Short. Narration-only masters skip this closer. A narrator never delivers it."
   },
   "allow_cta": true,
   "forbidden_phrases": [
@@ -35,7 +37,7 @@
   "video": {
     "resolution": "1080x1920",
     "fps": 30,
-    "widescreen_framing": "full_width_blurred_bg",
+    "widescreen_framing": "full_bleed_9x16_subject_centered",
     "caption_margins": {
       "left": 90,
       "right": 90

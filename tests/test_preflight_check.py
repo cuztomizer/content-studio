@@ -52,7 +52,7 @@ class ChannelConfigTests(unittest.TestCase):
                 "status": "active",
                 "closer_text": "Subscribe to Crossover Clash... for the next clash.",
             },
-            "comics-lane-truth": {
+            "comic-panel-recaps": {
                 "language": "en",
                 "status": "active",
                 "closer_text": None,
@@ -74,7 +74,7 @@ class ChannelConfigTests(unittest.TestCase):
             self.assertIn(data["status"], {"active", "on_hold"})
             self.assertEqual(data["video"]["resolution"], "1080x1920")
             self.assertEqual(data["video"]["fps"], 30)
-            self.assertEqual(data["video"]["widescreen_framing"], "full_width_blurred_bg")
+            self.assertEqual(data["video"]["widescreen_framing"], "full_bleed_9x16_subject_centered")
             self.assertEqual(data["video"]["caption_margins"], {"left": 90, "right": 90})
             self.assertEqual(data["audio"]["target_lufs"], -14.0)
             self.assertEqual(data["audio"]["max_true_peak_dbtp"], -1.0)
@@ -94,12 +94,15 @@ class ChannelConfigTests(unittest.TestCase):
 
         clash = json.loads((CHANNELS_DIR / "crossover-clash" / "channel.json").read_text(encoding="utf-8"))
         self.assertTrue(clash["closer"]["require_explicit_winner"])
-        comics = json.loads((CHANNELS_DIR / "comics-lane-truth" / "channel.json").read_text(encoding="utf-8"))
+        comics = json.loads((CHANNELS_DIR / "comic-panel-recaps" / "channel.json").read_text(encoding="utf-8"))
         self.assertFalse(comics["allow_cta"])
         self.assertEqual(
             comics["forbidden_phrases"],
             ["face my displeasure", "Subscribe... or face my displeasure", "enfrenta mi ira"],
         )
+        self.assertFalse((CHANNELS_DIR / "comics-lane-truth").exists())
+        doom = json.loads((CHANNELS_DIR / "multiverse-what-ifs" / "channel.json").read_text(encoding="utf-8"))
+        self.assertEqual(doom["closer"]["required_when_speaker_present"], "Doctor Doom")
         dub = json.loads(
             (CHANNELS_DIR / "multiverso-que-pasaria-si" / "channel.json").read_text(encoding="utf-8")
         )
@@ -119,7 +122,7 @@ class PreflightPassTests(unittest.TestCase):
             "multiverse-what-ifs",
             "multiverso-que-pasaria-si",
             "crossover-clash",
-            "comics-lane-truth",
+            "comic-panel-recaps",
             "nuvo-cuts",
         ):
             manifest_path = VALID_DIR / f"{slug}.json"
@@ -133,6 +136,17 @@ class PreflightPassTests(unittest.TestCase):
                 manifest_path=manifest_path,
             )
             self.assertEqual(errors, [])
+
+    def test_comics_lane_truth_alias_loads_canonical_config(self):
+        manifest_path = VALID_DIR / "comic-panel-recaps.json"
+        result = run_cli("comics-lane-truth", manifest_path)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_narration_only_master_skips_doom_closer_when_doom_does_not_speak(self):
+        manifest_path = VALID_DIR / "multiverse-what-ifs-narration-only.json"
+        result = run_cli("multiverse-what-ifs", manifest_path)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("PREFLIGHT PASS", result.stdout)
 
 
 class PreflightFailTests(unittest.TestCase):
@@ -154,7 +168,7 @@ class PreflightFailTests(unittest.TestCase):
 
     def test_comics_lane_truth_rejects_doom_closer_phrase(self):
         output = self.assert_fails(
-            "comics-lane-truth",
+            "comic-panel-recaps",
             "comics-lane-doom-closer.json",
             "face my displeasure",
         )
@@ -181,11 +195,18 @@ class PreflightFailTests(unittest.TestCase):
             "caption margins are too tight",
         )
 
-    def test_widescreen_cropped_zoom_fails(self):
+    def test_widescreen_blurred_or_letterbox_bars_fail(self):
         self.assert_fails(
             "multiverse-what-ifs",
-            "widescreen-cropped-zoom.json",
-            "cropped zoom",
+            "widescreen-blurred-bars.json",
+            "full-bleed 9:16 subject-centered",
+        )
+
+    def test_narration_only_master_rejects_narrator_speaking_doom_closer(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "narration-only-doom-closer.json",
+            "must be spoken",
         )
 
     def test_dub_episode_requires_pinned_source_video(self):

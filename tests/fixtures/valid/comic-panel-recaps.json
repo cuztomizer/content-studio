@@ -1,5 +1,5 @@
 {
-  "channel_slug": "comics-lane-truth",
+  "channel_slug": "comic-panel-recaps",
   "episode_id": "kang-invisible-woman-example",
   "language": "en",
   "format": "comic_recap",
@@ -15,7 +15,7 @@
     "resolution": "1080x1920",
     "fps": 30,
     "caption_margins": {"left": 90, "right": 90},
-    "widescreen_framing": "full_width_blurred_bg",
+    "widescreen_framing": "full_bleed_9x16_subject_centered",
     "clips": [
       {"id": "panel-01", "source_aspect": "9:16", "framing": "comic_panel"}
     ]

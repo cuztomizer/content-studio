@@ -15,7 +15,6 @@ Each channel (or studio brand) gets its own folder with the same core files:
 | [multiverse-what-ifs](multiverse-what-ifs/README.md) | Multiverse What Ifs (@MultiverseWhatIfs) | Active |
 | [crossover-clash](crossover-clash/README.md) | Crossover Clash (@CrossoverClashes) | Active, posts need Gabriel's OK |
 | [multiverso-que-pasaria-si](multiverso-que-pasaria-si/README.md) | Multiverso ¿Qué Pasaría Si? (@MultiversoQuePasariaSi) | Active, Spanish dubs |
-| [comics-lane-truth](comics-lane-truth/README.md) | Comics Lane Truth (@comicslanetruth) | Active, no CTA / no Doom closer |
 | [nuvo-cuts](nuvo-cuts/README.md) | Nuvo Cuts (@Nuvocuts) | On hold |
 | [miami-moms](miami-moms/README.md) | Miami Moms (Sheyla's local parenting brand) | Active brand |
 | [history-after-dark](history-after-dark/README.md) | History After Dark with Scarlett (@scarlettafterdk) | Active |
@@ -42,6 +41,7 @@ Use **only** the closer listed for that channel. Doctor Doom's signature line is
 - Only **our Doctor Doom character** may speak it. A generic narrator, host, or any other character never says it.
 - It belongs **only** on Multiverse What Ifs (`@MultiverseWhatIfs`).
 - The Spanish counterpart `"Suscríbete... o enfrenta mi ira."` belongs **only** on Multiverso ¿Qué Pasaría Si? (`@MultiversoQuePasariaSi`), and **only when Doom himself is delivering it**.
+- The Doom closer applies only when Doctor Doom speaks in the Short. Narration-only masters, where Doom does not speak, skip the closer. A narrator never delivers it.
 - Never use this slogan on Comics Lane Truth (`@comicslanetruth`), Crossover Clash (`@CrossoverClashes`), or any other channel.
 
 | Channel | Handle | Closer | Who may speak it |

@@ -20,7 +20,7 @@
   "video": {
     "caption_margins": {"left": 90, "right": 90},
     "clips": [
-      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_width_blurred_bg"}
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_bleed_9x16_subject_centered"}
     ]
   },
   "audio": {

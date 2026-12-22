@@ -1,6 +1,6 @@
 {
   "channel_slug": "multiverse-what-ifs",
-  "episode_id": "bad-crop",
+  "episode_id": "bad-blurred-bars",
   "language": "en",
   "format": "story",
   "speakers": [
@@ -16,9 +16,9 @@
   },
   "video": {
     "caption_margins": {"left": 90, "right": 90},
-    "widescreen_framing": "cropped_zoom",
+    "widescreen_framing": "full_width_blurred_bg",
     "clips": [
-      {"id": "wide-01", "source_aspect": "16:9", "framing": "cropped_zoom"}
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_width_blurred_bg"}
     ]
   },
   "audio": {

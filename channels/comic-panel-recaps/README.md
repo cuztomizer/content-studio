@@ -14,6 +14,7 @@
 
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)
 - Runbook: [RUNBOOK.md](RUNBOOK.md)
+- Machine config: [channel.json](channel.json)
 - Where the rules come from: handoff `bench-2026-12-19-infinite-versus` and its answer [`ans-2026-12-19-infinite-versus-study`](../../handoffs/from-arbiter/2026-12-19-infinite-versus-study.md)
 - Account placement: [Channel & Account Groupings](../../docs/ACCOUNT_GROUPINGS.md)
 

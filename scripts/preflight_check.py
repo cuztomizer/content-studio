@@ -26,22 +26,31 @@ DOOM_CLOSER_MARKERS = (
     "suscríbete... o enfrenta mi ira",
     "suscribete... o enfrenta mi ira",
 )
-CROPPED_FRAMING = {
-    "crop",
-    "cropped",
+FORBIDDEN_FRAMING = {
+    "full_width_blurred_bg",
+    "blurred_bg",
+    "blurred_background",
+    "blur",
+    "letterbox",
+    "letterboxed",
+    "pillarbox",
+    "bars",
+    "pad",
+    "padded",
     "cropped_zoom",
     "crop_zoom",
-    "zoom",
     "overzoom",
     "over_zoom",
     "over-zoomed",
-    "16:9_crop",
-    "center_crop",
-    "centre_crop",
-    "fill_crop",
+    "overly_tight",
 }
 WIDE_ASPECTS = {"16:9", "16/9", "widescreen", "landscape"}
 PASS_VALUES = {"pass", "passed", "ok", "true", "success"}
+CHANNEL_ALIASES = {
+    "comics-lane-truth": "comic-panel-recaps",
+    "comicslanetruth": "comic-panel-recaps",
+}
+FULL_BLEED_FRAMING = "full_bleed_9x16_subject_centered"
 
 
 class PreflightError(Exception):
@@ -79,8 +88,12 @@ def contains_phrase(haystack: str, phrase: str) -> bool:
     return normalize(phrase) in normalize(haystack)
 
 
+def canonical_channel_slug(channel: str) -> str:
+    return CHANNEL_ALIASES.get(channel, channel)
+
+
 def channel_config_path(channel: str, channels_dir: Path) -> Path:
-    return channels_dir / channel / "channel.json"
+    return channels_dir / canonical_channel_slug(channel) / "channel.json"
 
 
 def load_channel(channel: str, channels_dir: Path) -> dict[str, Any]:
@@ -89,7 +102,15 @@ def load_channel(channel: str, channels_dir: Path) -> dict[str, Any]:
     if not isinstance(data, dict):
         raise PreflightError(f"{path} must contain a JSON object.")
     slug = data.get("channel_slug")
-    if slug and slug != channel:
+    aliases = {canonical_channel_slug(channel), channel}
+    aliases.update(str(item) for item in (data.get("aliases") or []) if item)
+    if slug:
+        aliases.add(str(slug))
+        aliases.add(canonical_channel_slug(str(slug)))
+    if slug and canonical_channel_slug(channel) not in {
+        str(slug),
+        canonical_channel_slug(str(slug)),
+    }:
         raise PreflightError(
             f"Channel slug mismatch: --channel {channel!r} but {path} has channel_slug {slug!r}."
         )
@@ -317,6 +338,23 @@ def channel_allows_doom_closer(channel: dict[str, Any]) -> bool:
     return bool(speaker_only) and doom_closer_in(text)
 
 
+def doctor_doom_speaks(manifest: dict[str, Any]) -> bool:
+    if manifest.get("narration_only") is True:
+        # Narration-only masters can mention Doom without him speaking.
+        for line in iter_dialogue(manifest):
+            if line.get("scan_only"):
+                continue
+            if is_doctor_doom(line.get("speaker")) and str(line.get("text") or "").strip():
+                return True
+        return False
+    for line in iter_dialogue(manifest):
+        if line.get("scan_only"):
+            continue
+        if is_doctor_doom(line.get("speaker")) and str(line.get("text") or "").strip():
+            return True
+    return False
+
+
 def check_closer_and_phrases(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
     errors: list[str] = []
     forbidden = [str(p) for p in (channel.get("forbidden_phrases") or []) if str(p).strip()]
@@ -403,10 +441,16 @@ def check_closer_and_phrases(channel: dict[str, Any], manifest: dict[str, Any]) 
                         f"{required!r} must be spoken only by {speaker_only!r}, "
                         f"not {line.get('speaker')!r}."
                     )
+        required_when = closer_cfg.get("required_when_speaker_present") or speaker_only
+        doom_must_close = bool(speaker_only) and is_doctor_doom(speaker_only or required_when)
         if not found:
-            errors.append(
-                f"CLOSER CHECK FAILED: episode is missing the required closer {required!r}."
-            )
+            if doom_must_close and not doctor_doom_speaks(manifest):
+                # Narration-only masters skip Doom's closer when Doom never speaks.
+                pass
+            else:
+                errors.append(
+                    f"CLOSER CHECK FAILED: episode is missing the required closer {required!r}."
+                )
 
     return errors
 
@@ -536,48 +580,46 @@ def check_video(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
                     f"(left={left}, right={right}; minimum {min_left}/{min_right})."
                 )
 
-    required_framing = normalize(video_cfg.get("widescreen_framing") or "full_width_blurred_bg")
+    required_framing = normalize(video_cfg.get("widescreen_framing") or FULL_BLEED_FRAMING)
     video = manifest.get("video") if isinstance(manifest.get("video"), dict) else {}
     manifest_framing = normalize(
         manifest.get("widescreen_framing") or video.get("widescreen_framing") or ""
     )
     if manifest_framing and manifest_framing != required_framing:
-        if manifest_framing in CROPPED_FRAMING or "crop" in manifest_framing or "zoom" in manifest_framing:
-            errors.append(
-                "FRAMING CHECK FAILED: widescreen clips use cropped zoom "
-                f"({manifest_framing}) instead of {required_framing}."
-            )
-        else:
-            errors.append(
-                "FRAMING CHECK FAILED: widescreen_framing must be "
-                f"{required_framing}, not {manifest_framing}."
-            )
+        errors.append(
+            "FRAMING CHECK FAILED: widescreen_framing must be "
+            f"{required_framing} (100% full-bleed 9:16 subject-centered, "
+            f"zero blurred or letterbox bars), not {manifest_framing}."
+        )
+    if video.get("blurred_background") or video.get("letterbox") or video.get("bars"):
+        errors.append(
+            "FRAMING CHECK FAILED: widescreen clips must fill the 9:16 frame with "
+            "zero blurred or letterbox bars."
+        )
 
     clips = iter_clips(manifest)
-    saw_widescreen = False
     for clip in clips:
         if not clip_is_widescreen(clip):
             continue
-        saw_widescreen = True
         framing = framing_value(clip)
         clip_id = clip.get("id") or clip.get("name") or "unnamed clip"
+        if clip.get("blurred_background") or clip.get("letterbox") or clip.get("bars"):
+            errors.append(
+                f"FRAMING CHECK FAILED: widescreen clip {clip_id!r} uses blurred or "
+                "letterbox bars. Use 100% full-bleed 9:16 subject-centered framing."
+            )
         if not framing:
             errors.append(
                 f"FRAMING CHECK FAILED: widescreen clip {clip_id!r} is missing framing; "
                 f"use {required_framing}."
             )
             continue
-        if framing != required_framing:
+        if framing != required_framing or framing in FORBIDDEN_FRAMING:
             errors.append(
                 f"FRAMING CHECK FAILED: widescreen clip {clip_id!r} uses {framing!r} "
-                f"instead of {required_framing} (never an over-zoomed 16:9 crop)."
+                f"instead of {required_framing} (full-bleed 9:16 subject-centered, "
+                "zero blurred or letterbox bars)."
             )
-
-    if saw_widescreen and manifest_framing in CROPPED_FRAMING:
-        errors.append(
-            "FRAMING CHECK FAILED: widescreen clips use cropped zoom instead of "
-            "full-width blurred background."
-        )
     return errors
 
 
@@ -723,7 +765,7 @@ def check_audio(channel: dict[str, Any], manifest: dict[str, Any], manifest_path
 def check_identity(channel: dict[str, Any], manifest: dict[str, Any], channel_slug: str) -> list[str]:
     errors: list[str] = []
     manifest_slug = manifest.get("channel_slug") or manifest.get("channel")
-    if manifest_slug and manifest_slug != channel_slug:
+    if manifest_slug and canonical_channel_slug(str(manifest_slug)) != canonical_channel_slug(channel_slug):
         errors.append(
             f"CHANNEL CHECK FAILED: manifest channel {manifest_slug!r} does not match --channel {channel_slug!r}."
         )
@@ -745,7 +787,7 @@ def run_checks(
 ) -> list[str]:
     channel = load_channel(channel_slug, channels_dir)
     errors: list[str] = []
-    errors.extend(check_identity(channel, manifest, channel_slug))
+    errors.extend(check_identity(channel, manifest, canonical_channel_slug(channel_slug)))
     errors.extend(check_voices(channel, manifest))
     errors.extend(check_closer_and_phrases(channel, manifest))
     errors.extend(check_winner(channel, manifest))

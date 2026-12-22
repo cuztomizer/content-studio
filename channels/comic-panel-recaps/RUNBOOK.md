@@ -34,6 +34,7 @@
 - Final 1080x1920, 30 fps. Captions from the word timings.
 - QA against the Style Guide: 0 bars, 0 blurred borders, 0 full pages, 0 static panels; no caption gap over 0.5 s; first word within 0.1 s; ends within 0.5 s of the last story word; **no CTA and no Doom closer**.
 - `studio-final-assembly-qa`: confirm the Short ends on the final story beat or twist with no CTA. Skip lip-sync checks. Re-run audible-audio QA on the final file.
+- Run `python3 scripts/preflight_check.py --channel comic-panel-recaps --manifest <episode_manifest.json>` against [channel.json](channel.json).
 
 ## 6. Pre-publish approval (mandatory)
 - Send the owner in chat: final video, custom thumbnail, title (+ alternates), description, QA results.
