@@ -29,10 +29,17 @@ Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the
 - Final mix at **-14 LUFS**, true peak <= -1 dBTP, no static/hiss/crackle.
 - Mandatory audible-audio QA pass.
 - **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
-- Every Short ends with Doom saying **"Subscribe... or face my displeasure."**
+- Every Short ends with **Doctor Doom himself** saying **"Subscribe... or face my displeasure."** This is Doom's in-character signature closer.
+
+## Closer rule (Gabriel, Dec 19, 2026)
+- **"Subscribe... or face my displeasure."** is **exclusively Doctor Doom's signature line**.
+- Only **our Doctor Doom character** may speak it. A generic narrator or any other character never delivers it.
+- This line belongs **only** on Multiverse What Ifs (`@MultiverseWhatIfs`). The Spanish Doom delivery `"Suscríbete... o enfrenta mi ira."` belongs only on `@MultiversoQuePasariaSi`.
+- Never reuse this slogan on Comics Lane Truth (`@comicslanetruth`), Crossover Clash, or any other channel.
 
 ## Do's
 - Keep Doom central; let him win or get the last word.
+- End every Short with Doom himself speaking **"Subscribe... or face my displeasure."**
 - Keep Doom's lines short, flat and certain.
 - Use approved character designs and reuse the same references across shots.
 - Keep titles short, enticing and thrilling, **under 40 characters**, spoiler-free.
@@ -47,3 +54,5 @@ Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the
 - Don't use Pixabay or code-generated music.
 - Don't spoil the twist in the title, description or comment.
 - Don't post comments from Nuvo Cuts.
+- Don't let a narrator or any character other than Doctor Doom speak **"Subscribe... or face my displeasure."**
+- Don't reuse Doom's closer on any other channel.

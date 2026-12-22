@@ -2,7 +2,7 @@
 
 ## 1. Idea & script (Station 1: Script & Story)
 - Pick the Marvel vs DC matchup and decide the winner using the Thanos rule (with Stones = Thanos wins; without Stones = closer fight or opponent can win).
-- Script the battle beats, the turning point, the winner, and end with "Subscribe to Crossover Clash... for the next clash."
+- Script the battle beats, the turning point, the winner, and end with "Subscribe to Crossover Clash... for the next clash." Never use Doctor Doom's `"Subscribe... or face my displeasure."`
 - Draft short titles, thumbnail concept, description, comment.
 
 ## 2. Optional punch-up (Comedy Studio)
