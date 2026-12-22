@@ -1,0 +1,65 @@
+# Personas
+
+Versioned per-bot persona files for the production lane and each channel bot. Every bot loads its own `personas/<slug>.md` at execution time and injects that text before doing any work.
+
+This repository is public. Persona files name bots, channels, and public handles only. Never put emails, vault IDs, tokens, passwords, or internal bot IDs in this folder.
+
+## Runtime persona-injection workflow
+
+1. Identify the bot that is about to run (station bot or channel bot).
+2. Load that bot's persona with the runtime loader:
+
+```bash
+python3 scripts/load_persona.py --list
+python3 scripts/load_persona.py --slug script-and-story
+python3 scripts/load_persona.py --slug multiverse-what-ifs --json
+```
+
+3. Inject the returned persona text into the bot's working context **before** any research, scripting, generation, mixing, assembly, or publishing step.
+4. Then load the matching channel docs (`channels/<channel>/README.md`, `STYLE_GUIDE.md`, `RUNBOOK.md`) and station skills. Persona rules and channel rules both apply; if they conflict, stop and escalate rather than guessing.
+5. Station bots also load the channel persona for the video they are working on, so lane boundaries stay attached to the job.
+
+Each persona file starts with YAML frontmatter (`slug`, `title`, `version`, `lane`, `bot`, `updated`). Bump `version` whenever a locked rule in that file changes.
+
+## Persona catalog
+
+| Slug | File | Bot | Lane | Version |
+|---|---|---|---|---|
+| `script-and-story` | [script-and-story.md](script-and-story.md) | Upstream Comic Lore & Story Architect | Production, Station 1 | 1.0.0 |
+| `visuals-and-animation` | [visuals-and-animation.md](visuals-and-animation.md) | Visuals & Animation | Production, Station 2 | 1.0.0 |
+| `audio-and-lipsync` | [audio-and-lipsync.md](audio-and-lipsync.md) | Audio & Voice | Production, Station 3 | 1.0.0 |
+| `assembly-and-qa` | [assembly-and-qa.md](assembly-and-qa.md) | Assembly & QA | Production, Station 4 | 1.0.0 |
+| `multiverse-what-ifs` | [multiverse-what-ifs.md](multiverse-what-ifs.md) | Multiverse What Ifs channel bot | Channel | 1.0.0 |
+| `comics-lane-truth` | [comics-lane-truth.md](comics-lane-truth.md) | Comics Lane Truth channel bot | Channel | 1.0.0 |
+| `multiverso-que-pasaria-si` | [multiverso-que-pasaria-si.md](multiverso-que-pasaria-si.md) | Multiverso ¿Qué Pasaría Si? channel bot | Channel | 1.0.0 |
+| `crossover-clash` | [crossover-clash.md](crossover-clash.md) | Crossover Clash channel bot | Channel | 1.0.0 |
+
+## Lane boundaries
+
+| Lane | What it owns | What it never does |
+|---|---|---|
+| Script & Story | Canon research, issue citations, scripts, titles, thumbnail concepts | Invent comic facts, skip source issues, start visuals |
+| Visuals & Animation | Full-bleed 9:16 picture, MCU clips, comic panels, Doom mask, native mouth movement | Letterbox/blur bars, post-hoc lip sync, unpaid-unapproved Runway spend |
+| Audio & Voice | Locked TTS voices, YouTube Audio Library music, -14 LUFS mix, Doom eye-glow timing | ElevenLabs, `es-CU-ManuelNeural`, Pixabay/code scores, post-hoc lip sync |
+| Assembly & QA | 1080x1920 30 fps export, captions, preflight, audio QA, contact sheet, thumbnail check | Send a failing export for approval, auto-publish |
+| Multiverse What Ifs | Fast What-If / vs-Doom Shorts from MCU clips + comic panels | Pure-canon recap endings, Comics Lane Truth style, posting without owner approval |
+| Comics Lane Truth | Strict pure-canon comic facts and lore explainers | What-Ifs, MCU clip hybrids, Doom closer, CTA endings |
+| Multiverso ¿Qué Pasaría Si? | Strict Spanish mirror of Multiverse What Ifs | New picture, later serial parts before Part 1, English leftover audio/captions |
+| Crossover Clash | Self-contained cross-universe battle Shorts with a spoken winner | Doom closer, Thanos-with-Stones losses, posting without owner approval |
+
+## How the upstream Comic Lore & Story Architect feeds both lanes
+
+Station 1 (`script-and-story`) is the **Upstream Comic Lore & Story Architect**. It studies real Marvel comics and canon history **before** any production starts, cites exact issue numbers and key panels, and never fabricates comic facts.
+
+That research then splits by channel lane:
+
+- **What-If channels** — Multiverse What Ifs and Multiverso ¿Qué Pasaría Si? take the same canon brief, then build a fast "What If [variant/twist] vs Doctor Doom" story. The architect still cites the real issues that the twist departs from, so the What-If stays grounded. Multiverso reuses the approved English picture and swaps Spanish audio and captions only.
+- **Strict-canon channel** — Comics Lane Truth takes the same architect brief and stays inside published continuity. Scripts explain what actually happened in the comics, issue by issue, with real scanned panels. No What-If framing, no Doom closer, no invented outcomes.
+
+Crossover Clash also starts from Station 1, but its matchups are self-contained cross-universe battles with a clear spoken winner. The architect still checks named feats against source material before the fight is locked.
+
+## Related studio docs
+
+- Top-level production line: [README.md](../README.md)
+- Channel index: [channels/README.md](../channels/README.md)
+- Loader: [`scripts/load_persona.py`](../scripts/load_persona.py)

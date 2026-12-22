@@ -1,11 +1,16 @@
-# Comic-Panel Recaps Style Guide (draft)
+# Comics Lane Truth Style Guide (draft)
 
-Draft for the planned comic-panel recap channel, from handoff `bench-2026-12-19-infinite-versus` and its answer `ans-2026-12-19-infinite-versus-study`. Numbers marked A or B were measured on the two benchmark Shorts (A: Invisible Woman Outsmarts Kang, 125 s; B: Reed Richards Becomes Four-Dimensional, 102 s).
+Draft Style Guide for **Comics Lane Truth** (`@comicslanetruth`), the real-comic-panel Shorts channel. Rules come from handoff `bench-2026-12-19-infinite-versus` and its answer `ans-2026-12-19-infinite-versus-study`. Numbers marked A or B were measured on the two benchmark Shorts (A: Invisible Woman Outsmarts Kang, 125 s; B: Reed Richards Becomes Four-Dimensional, 102 s).
 
 **This is a format, not a hit formula.** On the benchmark channel a Short with the same look, voice and pace got 41K views. The look gets a Short into the game; the story decides the rest.
 
 ## Feel and identity
 One complete comic-book story per Short, told fast by one narrator over the comic's own panels. No host, no recurring character of ours, no closer line. The story is the star.
+
+## Ending (Gabriel, Dec 19, 2026)
+- Every Short ends cleanly on the **final story beat or twist**.
+- **No CTA and no Doom closer**, so the Short loops naturally.
+- Never use `"Subscribe... or face my displeasure."` or `"Suscríbete... o enfrenta mi ira."` That slogan is exclusively Doctor Doom's line on Multiverse What Ifs / Multiverso, spoken only by Doom himself.
 
 ## Story choice
 - One complete, self-contained story per Short, usually one issue. Log series and issue.
@@ -39,12 +44,13 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 ## Audio standards
 - One narrator, third person, past tense, **190-230 words per minute** (A 212, B 224).
 - **No silence of 0.3 s or more** (test the final mix at -30 dB).
-- **No music bed** by default (A and B have none). Sound effects on action lines only.
+- **Sweeping orchestral music bed** under the dramatic narration (@theissue_one style, locked Dec 21, 2026). The track must come **only from the YouTube Audio Library** (no Pixabay, no code-generated scores).
+- **Zero SFX**: no explosions, lasers, footsteps or other sound-effect clutter.
 - Check every proper name by ear before the render. The benchmark's mispronounced villain name drew dozens of mocking comments.
 - Final mix at **-14 LUFS**, true peak <= -1 dBTP. The benchmarks sit near -25 LUFS; do not copy that.
 - Mandatory audible-audio QA pass.
 - **No post-hoc lip sync** (studio rule; nothing here has a mouth to sync).
-- Stop within **0.5 s** of the last story word. No call to action, outro or end card.
+- Stop within **0.5 s** of the last story word. No call to action, outro, end card, or Doom closer. The Short ends on the final story beat or twist so it can loop.
 
 ## Title and description
 - Title: one named character, present-tense verb, the event. **Under 40 characters.** No hashtag or emoji. State the event, not how it happens.
@@ -73,7 +79,8 @@ From handoff `bench-2026-12-19-iora-lab-battleworld-summary` and its answer [`an
 
 ## Don'ts
 - Don't add bars, blur fills, full pages, title cards, logos or watermarks.
-- Don't add a music bed or a closer line except as a logged test.
+- Don't add sound effects, and don't use music from outside the YouTube Audio Library.
+- Don't add a CTA, outro, closer line, or Doctor Doom's `"Subscribe... or face my displeasure."`
 - Don't put page images in this repo.
 - Don't judge the format, or any rule here, on one Short.
 - Don't add or fix lip sync in post-processing on already-generated video (studio rule).

@@ -1,10 +1,11 @@
-# Comic-Panel Recaps Runbook (draft)
+# Comics Lane Truth Runbook (draft)
 
-**Status: planned.** Nothing is published until the owner has created the channel and the pass line below is written down. The first Shorts are a pilot, made by hand with the skills the studio already has.
+**Status: channel live** at [@comicslanetruth](https://www.youtube.com/@comicslanetruth) (`UC0sx8Nhw-RDfvFj2TK7yDmg`). The first Shorts are a pilot, made by hand with the skills the studio already has. Profile refresh follows the [Channel & Profile Setup Pipeline](../../pipelines/channel-setup-pipeline.md).
 
 ## 0. Before the first upload
 - **Page source (owner).** Confirm where page images come from and that a cropped panel is still sharp at 1080 px wide. Marvel Unlimited's library import closes on 2026-12-21. Its successor app (run by WEBTOON) blocked screenshots at launch; one report (Comics Beat, 2026-11-20) says an update two days later restored screenshots and screen recording. Nobody has re-tested today's app. No page image goes in this repo.
-- **Channel (owner).** The owner creates the channel and decides its account. See [Channel & Account Groupings](../../docs/ACCOUNT_GROUPINGS.md).
+- **Channel.** Comics Lane Truth is live at `@comicslanetruth`. Account placement: [Channel & Account Groupings](../../docs/ACCOUNT_GROUPINGS.md).
+- **Channel profile.** Banner, avatar, bio and display-name changes go through the Channel & Profile Setup bot: owner review in chat, then YouTube Studio, then a live check of `youtube.com/@comicslanetruth`.
 - **Pass line, written before upload 1.** Suggested: after 14 Shorts, **go** if median day-7 views reach 3x the flagship's at the same age. **Stop** if they are below the flagship's, at any copyright strike, or at two blocked uploads. Otherwise make 10 more and read it again. The owner sets the final numbers.
 - **Summary pilot, written before upload 1** (from [`ans-2026-12-20-iora-lab-battleworld-study`](../../handoffs/from-arbiter/2026-12-20-iora-lab-battleworld-study.md)). The first 14 Shorts alternate: 7 summary Shorts ("What is X?", [Style Guide](STYLE_GUIDE.md), Summary variant) and 7 full-story Shorts, starting with a summary. Tie both kinds to the film the same way: X, or the full story's title character, appears in Avengers: Doomsday. Read it with the pass line above, when the 14th Short is 7 days old. The channel's pass line reads all 14 Shorts, both kinds together; its stop (or a strike, or two blocked uploads) ends both kinds. The numbers below are suggestions; the owner sets the final ones:
   - **Go** if the summaries' median day-7 views is at least the full stories' median, and at least 2 of the 7 summaries reach 10,000 views by day 7. Then every other upload is a summary while the film is in theaters; after that, a summary only when a new film, trailer or show raises a "What is X?" question.
@@ -24,14 +25,14 @@
 ## 2. Script (Station 1)
 - About **375-600 words** for 100-160 s. One narrator, third person, past tense. No "you", no questions to the viewer, no quoted dialogue.
 - Default outline (a starting point, not a gate): the story's strangest fact first, with the character's name; rewind on "because"; the threat; the rule; the stakes said aloud; two or three try-and-fail steps; the big move; a twist or bigger threat in the last 15-25 s; stop.
-- Checked: the main answer comes after **70%** of the runtime; no call to action.
+- Checked: the main answer comes after **70%** of the runtime; the Short ends on the final story beat or twist; **no call to action and no Doom closer**.
 - Write one line per panel: about 8 words, with the page and panel it sits on.
 - Draft 3 titles (one named character, present-tense verb, the event; under 40 characters), a thumbnail concept and a description.
 - **Summary Short:** about **200-270 words** for 60-80 s; if the two disagree, the time wins. Default outline (a starting point, not a gate): the title question and a one-line "In the comics," answer with the strangest fact; how X came to be, naming the one character; up to three concrete examples, one line and one panel each; what the character wants; the turn after 70% of the runtime; one line that says what X really was; stop. Present tense is allowed for what X is. Titles: "What is X?" (Style Guide, Summary variant).
 
 ## 3. Narration (Station 3: Audio), before the panels are timed
 - One narrator at **190-230 words per minute**. Make a pronunciation list for every proper name and check each one by ear.
-- No silence of 0.3 s or more. No music bed. Sound effects on action lines only.
+- No silence of 0.3 s or more. Dramatic narration over a **sweeping orchestral music bed** from the **YouTube Audio Library only** (no Pixabay, no code-generated scores). **Zero SFX**: no explosions, lasers, footsteps or other sound-effect clutter.
 - Mix to **-14 LUFS**, true peak <= -1 dBTP. Run `studio-audible-audio-qa`; it must PASS. Its script only fails gaps over 2.5 s, so also test the final mix for silence of 0.3 s at -30 dB.
 - Save word timings for the captions.
 
@@ -43,15 +44,16 @@
 
 ## 5. Assembly & QA (Station 4)
 - Final 1080x1920, 30 fps. Captions from the word timings.
-- QA against the Style Guide: 0 bars, 0 blurred borders, 0 full pages, 0 static panels; no caption gap over 0.5 s; first word within 0.1 s; ends within 0.5 s of the last story word; no closer.
-- `studio-final-assembly-qa`, skipping its closer and lip-sync checks. Re-run audible-audio QA on the final file.
+- QA against the Style Guide: 0 bars, 0 blurred borders, 0 full pages, 0 static panels; no caption gap over 0.5 s; first word within 0.1 s; ends within 0.5 s of the last story word; **no CTA and no Doom closer**.
+- `studio-final-assembly-qa`: confirm the Short ends on the final story beat or twist with no CTA. Skip lip-sync checks. Re-run audible-audio QA on the final file.
+- Run `python3 scripts/preflight_check.py --channel comic-panel-recaps --manifest <episode_manifest.json>` against [channel.json](channel.json).
 
 ## 6. Pre-publish approval (mandatory)
 - Send the owner in chat: final video, custom thumbnail, title (+ alternates), description, QA results.
 - Wait for an explicit OK. Never auto-publish.
 
 ## 7. Publish & spacing
-- At most **1 Short a day** during the pilot; at least **8 hours** since the last Short on the channel.
+- Twice daily: **7:00 AM ET** and **5:00 PM ET**; at most **2 Shorts a day**; at least **8 hours** since the last Short on the channel.
 - Check on the first upload whether YouTube added dubbed audio tracks. YouTube can refuse to dub speech that is too fast.
 
 ## 8. After publishing: log every Short

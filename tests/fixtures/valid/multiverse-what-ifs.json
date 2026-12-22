@@ -1,0 +1,40 @@
+{
+  "channel_slug": "multiverse-what-ifs",
+  "episode_id": "doom-dmv-example",
+  "language": "en",
+  "format": "story",
+  "is_dub": false,
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"},
+    {"speaker": "Doctor Doom", "role": "character", "voice_id": "en-US-ChristopherNeural"},
+    {"speaker": "Thor", "role": "character", "voice_id": "en-US-GuyNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "What if Doctor Doom ran the DMV?"},
+    {"speaker": "Doctor Doom", "text": "Take a number. Doom does not wait."},
+    {"speaker": "Thor", "text": "I only wanted a license."},
+    {"speaker": "Doctor Doom", "text": "Subscribe... or face my displeasure."}
+  ],
+  "closer": {
+    "text": "Subscribe... or face my displeasure.",
+    "speaker": "Doctor Doom"
+  },
+  "video": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "caption_margins": {"left": 90, "right": 90},
+    "widescreen_framing": "full_bleed_9x16_subject_centered",
+    "clips": [
+      {"id": "native-01", "source_aspect": "9:16", "framing": "native_vertical"},
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_bleed_9x16_subject_centered"}
+    ]
+  },
+  "audio": {
+    "music_source": "youtube_audio_library",
+    "qa_report": {
+      "passed": true,
+      "integrated_lufs": -14.1,
+      "true_peak_dbtp": -1.2
+    }
+  }
+}

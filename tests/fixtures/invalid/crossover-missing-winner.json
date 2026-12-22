@@ -1,0 +1,29 @@
+{
+  "channel_slug": "crossover-clash",
+  "episode_id": "bad-missing-winner",
+  "language": "en",
+  "format": "battle",
+  "is_battle": true,
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"},
+    {"speaker": "Thanos", "role": "character", "voice_id": "en-US-DavisNeural"},
+    {"speaker": "Darkseid", "role": "character", "voice_id": "en-US-RogerNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "Thanos versus Darkseid. Who wins?"},
+    {"speaker": "Narrator", "text": "Subscribe to Crossover Clash... for the next clash."}
+  ],
+  "closer": {
+    "text": "Subscribe to Crossover Clash... for the next clash.",
+    "speaker": "Narrator"
+  },
+  "video": {
+    "caption_margins": {"left": 90, "right": 90},
+    "clips": [
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_bleed_9x16_subject_centered"}
+    ]
+  },
+  "audio": {
+    "qa_report": {"passed": true, "integrated_lufs": -14.0, "true_peak_dbtp": -1.2}
+  }
+}
