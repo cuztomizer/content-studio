@@ -5,7 +5,7 @@ from: content-creation-lead
 to: arbiter
 status: open
 type: benchmark-study
-channel: comics-lane-truth
+channel: comics-lane-truth, multiverse-what-ifs
 ---
 
 # Benchmark Study & Creative Lock: @theissue_one Comic Style + Secret Wars Deep-Dive Roadmap
@@ -13,14 +13,51 @@ channel: comics-lane-truth
 **Requested by:** Gabriel Jimenez (Dec 21, 2026)
 **Decision:** Gabriel wants **Comics Lane Truth** (`@comicslanetruth`) to **100% adopt `@theissue_one`'s pure comic-panel style** and build a full serialized **Secret Wars Deep Dive** slate.
 
-## Reels Logged for Research (`@theissue_one` / Issue One)
+## Full Catalog: All 18 Unique Reference Videos Gabriel Sent (Dec 20–21, 2026)
 
-1. **How Doctor Doom Really Became God!** — https://www.instagram.com/reel/DgbCR6DRsrP/ (20,924 likes, 25 comments)
-2. **Doctor Doom Takes On Galactus Alone!** — https://www.instagram.com/reel/DgOISKnIGJ9/ (4,074 likes, 23 comments)
-3. **Doom 2099 Needs Ultron to Fix His Time Machine!** — https://www.instagram.com/reel/DgYdclvow9c/ (3,046 likes, 11 comments)
-4. **Cyclops Becomes the Dark Phoenix!** — https://www.instagram.com/reel/DgVBg5XxDwK/ (1,423 likes, 18 comments)
+Public metadata fetched without logging in (yt-dlp `--no-cookies`), snapshot taken late on Dec 21, 2026 (ET). Counts move over time. "Lane" is the best-fit channel: **CLT** = Comics Lane Truth (100% pure comic-panel canon style), **MWI** = Multiverse What Ifs (What-If / Doomsday framing, hybrid MCU movie clips + real comic panels).
+
+### A. Instagram Reels — Dec 21, 2026 (14 unique)
+
+| # | Creator | Title / caption | Likes | Comments | URL | Best-fit lane |
+|---|---|---|---|---|---|---|
+| 1 | @theissue_one (Issue One) | How Doctor Doom Really Became God! | 20,931 | 25 | https://www.instagram.com/reel/DgbCR6DRsrP/ | CLT — pure comic canon |
+| 2 | @theissue_one (Issue One) | Doctor Doom Takes On Galactus Alone! | 4,074 | 23 | https://www.instagram.com/reel/DgOISKnIGJ9/ | CLT — pure comic canon |
+| 3 | @theissue_one (Issue One) | Doom 2099 Needs Ultron to Fix His Time Machine! | 3,046 | 11 | https://www.instagram.com/reel/DgYdclvow9c/ | CLT — pure comic canon |
+| 4 | @theissue_one (Issue One) | Cyclops Becomes the Dark Phoenix! | 1,423 | 18 | https://www.instagram.com/reel/DgVBg5XxDwK/ | CLT — pure comic canon |
+| 5 | @cheatcodecinema (Cheat Code Cinema) | THE BATTLEWORLD EXPLAINED – PART 1 (world where universes collide; asks for Secret Wars theories) | 30,000 | 81 | https://www.instagram.com/reel/DhM4q9Rger1/ | CLT — Battleworld overview series (MWI if framed as a Doomsday/Secret Wars theory) |
+| 6 | @cheatcodecinema (Cheat Code Cinema) | Marvel characters who could challenge or defeat God Emperor Doom (White Phoenix, Molecule Man, Beyonders, Living Tribunal, One-Above-All) | 3 | 5 | https://www.instagram.com/reel/DhDUNJ9Bfue/ | MWI — Doctor Doom matchup ("who can beat Doom") |
+| 7 | @magiantasiafilms (Magiantasia Films) | Battleworld explained Part 1: Greenland | 2,291 | 6 | https://www.instagram.com/reel/DhLwDHjotlY/ | CLT — Battleworld domains series |
+| 8 | @magiantasiafilms (Magiantasia Films) | I fixed the intro in Avengers: Doomsday (edit concept: move the melancholic intro/song to after the shocking deaths) | 255 | 2 | https://www.instagram.com/reel/DhMOzboI1OI/ | MWI — Avengers: Doomsday movie topic |
+| 9 | @magiantasiafilms (Magiantasia Films) | Battleworld explained Part 2: Dystopia | 42 | 0 | https://www.instagram.com/reel/DhOAbEVocEy/ | CLT — Battleworld domains series |
+| 10 | @theissue_one (Issue One) | God Emperor Doom Rips Out Thanos' Spine! | 8,063 | 61 | https://www.instagram.com/reel/DhI0EE4oq5n/ | CLT — pure comic canon (Secret Wars) |
+| 11 | @theissue_one (Issue One) | Knull Kills Hela and Becomes the King in All! | 903 | 9 | https://www.instagram.com/reel/DhGBn1zBEpZ/ | CLT — pure comic canon |
+| 12 | @theissue_one (Issue One) | 8.3 Billion People Fit Inside Venom! | 275 | 9 | https://www.instagram.com/reel/DhDqmzGhXBL/ | CLT — pure comic canon |
+| 13 | @theissue_one (Issue One) | Venom Keeps Eddie Brock Alive for 500 Years! | 9,502 | 44 | https://www.instagram.com/reel/Dgtrwnpt90T/ | CLT — pure comic canon |
+| 14 | @theissue_one (Issue One) | Hulk Finally Lives Without Bruce Banner! | 3,198 | 7 | https://www.instagram.com/reel/DggNMx2Iz8I/ | CLT — pure comic canon |
+
+**By creator (Instagram):** @theissue_one ×9, @magiantasiafilms ×3, @cheatcodecinema ×2.
+**Top Instagram performers:** `DhM4q9Rger1` Battleworld Explained Part 1 (30,000 likes), `DgbCR6DRsrP` How Doctor Doom Really Became God! (20,931), `Dgtrwnpt90T` Venom Keeps Eddie Brock Alive for 500 Years! (9,502), `DhI0EE4oq5n` God Emperor Doom Rips Out Thanos' Spine! (8,063).
+
+### B. YouTube Shorts — sent Sun Dec 20, 2026, 10:10–10:13 PM ET (4 unique)
+
+| # | Creator | Title | Views | Likes | Comments | Length | URL | Best-fit lane |
+|---|---|---|---|---|---|---|---|---|
+| 15 | ARMY REMON (@armyremon) | Deleted POST CREDIT SCENE - #avengersdoomsday | 4,761,352 | 88,638 | 993 | 31s | https://youtube.com/shorts/TllWM_A6Q3E | MWI — Avengers: Doomsday movie clip / theory |
+| 16 | Qing Tang (@LiujknJkf) | How did Doctor Doom respond to Thor unmasked? | 1,700,493 | 30,367 | 638 | 77s | https://youtube.com/shorts/NcZjRR1Tjhc | MWI — Avengers: Doomsday movie analysis |
+| 17 | Levi Walker (@LeviWalker-h9j) | It's no surprise that Thor summoned the damaged Stormbreaker before his death. (Thor prepared three plans to guarantee his resurrection) | 1,621,419 | 36,960 | 315 | 70s | https://youtube.com/shorts/L8IKtc8a4M8 | MWI — Avengers: Doomsday movie analysis |
+| 18 | Qing Tang (@LiujknJkf) | Why Would Doom Remove His Helmet Before Captain America? | 188,818 | 3,205 | 65 | 77s | https://youtube.com/shorts/JjRRaR3rUX4 | MWI — Avengers: Doomsday movie analysis |
+
+**Top overall performer:** `TllWM_A6Q3E` Deleted POST CREDIT SCENE (4.76M views, 88.6K likes) — a 31-second Doomsday post-credit hook.
 
 *(Paired with earlier study `2026-12-20-thelorehorse-secret-wars-study` — https://www.instagram.com/reel/DhHcINlA-4B/, 57,051 likes.)*
+
+## Gabriel's Direction from the Dec 21, 2026 Call
+
+- **Multiverse What Ifs:** lean further into blending **MCU movie clips + real comic panels**, and keep releasing consistently.
+- **Comics Lane Truth:** needs to **start releasing right away**, using the **100% comic-panel style** of @theissue_one (Gabriel: "a lot of the last ones I sent you, I think they're 100% comic style, that I think we should 100% adopt").
+- Gabriel asked that every reference video he sent be logged so Claude/Arbiter and the studio can research how they performed and why.
+- Gabriel's Secret Wars Deep Dive idea for Comics Lane Truth (issue-by-issue, Battleworld domains, 1984 vs 2015) is detailed below.
 
 ## Observed `@theissue_one` Craft Playbook (From Video Analysis of `DgbCR6DRsrP`)
 
@@ -41,6 +78,6 @@ channel: comics-lane-truth
 
 ## Action Requested from Claude / Arbiter
 
-1. Ingest all four `@theissue_one` Reels into the learning layer alongside the `@thelorehorse` study and analyze why `DgbCR6DRsrP` (20.9K likes) outperformed the others by 5x–15x.
+1. Ingest **all 18 reference videos** above (14 Instagram Reels from Dec 21 + 4 YouTube Shorts from Dec 20) into the learning layer alongside the `@thelorehorse` study, and analyze why the top performers won: `TllWM_A6Q3E` (4.76M views), `DhM4q9Rger1` (30K likes), `NcZjRR1Tjhc` (1.70M views), `L8IKtc8a4M8` (1.62M views), and `DgbCR6DRsrP` (20.9K likes, 5x–15x the other original Issue One Reels).
 2. Open a Pull Request updating the **Comics Lane Truth** Style Guide, Runbook, and production recipes to lock in the `@theissue_one` format (cold-open climax, tight 9:16 crops, 2.5D parallax/zooms, centered single-word pop captions, zero-SFX orchestral bed, hard-cut loop ending) and add the Issue-by-Issue / Battleworld Domains / 1984-vs-2015 series templates.
-3. Keep the **Multiverse What Ifs** 4-station pipeline untouched — it is running well as-is.
+3. Study the four Doomsday YouTube Shorts and the Battleworld/Doomsday Reels for **Multiverse What Ifs** hook and topic patterns that pair MCU movie clips with real comic panels, and propose What-If angles without changing the well-running 4-station pipeline's core mechanics.
