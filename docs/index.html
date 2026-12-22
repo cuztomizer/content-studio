@@ -180,12 +180,31 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 .whpair b{font-size:.95rem}
 @media(max-width:1000px){.mon-sum{grid-template-columns:1fr}}
 @media(max-width:560px){.whpair{grid-template-columns:1fr}}
+.rev-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 14px}
+.rev-sum .kpi .v{font-size:1.35rem}
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:12px}
+.rev-card h3{margin:0;font-size:1.02rem}
+.rev-split{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.rev-pane{background:var(--panel2);border-radius:10px;padding:10px}
+.rev-pane h4{margin:0 0 6px;font-size:.74rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.rev-pane.actual{border:1px dashed var(--line);background:transparent}
+.rev-metric{display:flex;justify-content:space-between;gap:8px;font-size:.82rem;margin:3px 0;align-items:baseline}
+.rev-metric span{white-space:nowrap}
+.rev-metric b{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.rev-total{margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:.86rem}
+.rev-pane h4 .badge{white-space:normal;line-height:1.25}
+.b-bench{background:rgba(34,211,238,.15);color:var(--accent2)}
+.b-actual{background:rgba(100,116,139,.2);color:var(--hold)}
+.b-pre{background:rgba(245,158,11,.15);color:var(--warn)}
+#sectorTable td.t{min-width:180px}
+@media(max-width:1000px){.rev-sum{grid-template-columns:1fr}}
+@media(max-width:560px){.rev-split{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="bar">
   <div class="logo"><span>Content Studio</span> · Observability</div>
-  <nav><a href="#monetization">Monetization</a><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#skills">Skills</a></nav>
+  <nav><a href="#monetization">Monetization</a><a href="#revenue">RPM &amp; Revenue</a><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#skills">Skills</a></nav>
   <div class="spacer"></div>
   <a href="https://github.com/cuztomizer/content-studio" target="_blank" rel="noopener">Repo ↗</a>
   <button id="themeBtn" aria-label="Toggle theme">☀ Light</button>
@@ -197,6 +216,22 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
   <div class="note" id="monBasis"></div>
   <div class="mon-sum" id="monSummary"></div>
   <div class="mon-grid" id="monChannels"></div>
+
+  <h2 id="revenue">RPM, CPM &amp; Revenue Tracking <small>benchmarks vs actual YouTube Studio</small></h2>
+  <div class="note" id="revBasis"></div>
+  <div class="rev-sum" id="revSummary"></div>
+  <h2 id="revChannelsHead" style="margin-top:18px;font-size:1.02rem">Per-Channel RPM, CPM &amp; Revenue Tracker <small>public views × industry benchmarks; Studio actuals stay empty until YPP</small></h2>
+  <div class="rev-grid" id="revChannels"></div>
+  <h2 id="revSectorsHead" style="margin-top:22px;font-size:1.02rem">Sector RPM &amp; CPM Benchmarks <small>7 studio sectors · typical US ranges</small></h2>
+  <div class="note" id="revSectorNote"></div>
+  <div class="tablewrap"><table id="sectorTable">
+    <thead><tr>
+      <th>Sector</th><th>Studio channels</th>
+      <th class="num">Shorts RPM</th><th class="num">Shorts CPM</th>
+      <th class="num">Long-form RPM (8+ min)</th><th class="num">Long-form CPM</th>
+      <th>Notes</th>
+    </tr></thead><tbody></tbody>
+  </table></div>
 
   <h2 id="channels">Channel Performance &amp; Observability</h2>
   <div class="grid" id="channelCards"></div>
@@ -345,6 +380,80 @@ function renderMonetization(){
   }).join('');
 }
 
+const money = n => {
+  if(n===null||n===undefined) return '—';
+  const v=Number(n);
+  const digits = Math.abs(v)>0 && Math.abs(v)<0.01 ? 4 : 2;
+  return '$'+v.toLocaleString('en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits});
+};
+const rangeMoney = (band, digits) => {
+  if(!band || band.low===null || band.low===undefined) return '—';
+  const fmtBand = n => '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits});
+  return fmtBand(band.low)+'–'+fmtBand(band.high);
+};
+const rangeUsd = band => rangeMoney(band, 2);
+function renderRevenue(){
+  const R=D.revenue;
+  const basis=document.getElementById('revBasis');
+  const summary=document.getElementById('revSummary');
+  const grid=document.getElementById('revChannels');
+  const sectorNote=document.getElementById('revSectorNote');
+  const sectorBody=document.querySelector('#sectorTable tbody');
+  if(!R || !Array.isArray(R.channels) || !R.channels.length){
+    basis.innerHTML='<b>RPM, CPM &amp; Revenue:</b> waiting for the next public YouTube refresh to compute benchmark projections.';
+    summary.innerHTML=''; grid.innerHTML=''; sectorNote.innerHTML=''; sectorBody.innerHTML='';
+    return;
+  }
+  basis.innerHTML='<b>How to read this panel:</b> '+esc(R.basis_note||'')+' '+esc(R.benchmark_note||'')+' '+esc(R.actual_note||'')+' '+esc(R.public_views_note||'');
+  const sum=R.summary||{};
+  const projected=sum.projected_revenue_usd||{};
+  summary.innerHTML=[
+    ['Channels pre-monetization', fmt(sum.pre_monetization_channels)+' / '+fmt(sum.youtube_channels), 'YouTube Partner Program not unlocked'],
+    ['Actual Studio revenue', esc(sum.actual_studio_display||'null / Pre-monetization'), 'YouTube Studio RPM, CPM and revenue stay null'],
+    ['Projected at current views', rangeUsd(projected), projected.label||'Benchmark / projected estimate'],
+  ].map(([l,v,s])=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
+
+  grid.innerHTML=R.channels.map(ch=>{
+    const badge=(ch.status==='Active'||ch.status==='Live')?'b-active':((ch.status==='On hold'||ch.status==='Terminated')?'b-hold':'b-onboard');
+    const b=ch.benchmark||{};
+    const proj=ch.projected_revenue_usd||{};
+    const actual=ch.actual_youtube_studio||{};
+    const actualVal=v => (v===null||v===undefined)?'null':money(v);
+    return '<div class="card rev-card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><div><h3>'+esc(ch.name)+'</h3><div class="handle">'+esc(ch.handle||'')+' · '+esc(ch.sector_name||'')+'</div></div><div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end"><span class="badge b-pre">'+esc(ch.monetization_status||'Pre-monetization')+'</span><span class="badge '+badge+'">'+esc(ch.status||'')+'</span></div></div>'
+      +'<div class="meta" style="margin-top:8px"><b>Public views:</b> '+fmt(ch.shorts_views)+' Shorts · '+fmt(ch.long_form_views)+' long-form'+(ch.long_form_8plus_views?' · '+fmt(ch.long_form_8plus_views)+' on 8+ min videos':'')+'</div>'
+      +'<div class="rev-split">'
+      +'<div class="rev-pane"><h4><span class="badge b-bench">Benchmark / projected</span></h4>'
+      +'<div class="rev-metric"><span>Shorts RPM</span><b>'+rangeMoney(b.shorts_rpm_usd,2)+'</b></div>'
+      +'<div class="rev-metric"><span>Shorts CPM</span><b>'+rangeMoney(b.shorts_cpm_usd,2)+'</b></div>'
+      +'<div class="rev-metric"><span>Long-form RPM</span><b>'+rangeMoney(b.long_form_rpm_usd,2)+'</b></div>'
+      +'<div class="rev-metric"><span>Long-form CPM</span><b>'+rangeMoney(b.long_form_cpm_usd,2)+'</b></div>'
+      +'<div class="sub2">Industry benchmarks for a US audience. Not Studio data.</div></div>'
+      +'<div class="rev-pane actual"><h4><span class="badge b-actual">Actual YouTube Studio</span></h4>'
+      +'<div class="rev-metric"><span>Revenue</span><b>'+actualVal(actual.revenue_usd)+'</b></div>'
+      +'<div class="rev-metric"><span>Shorts RPM</span><b>'+actualVal(actual.shorts_rpm_usd)+'</b></div>'
+      +'<div class="rev-metric"><span>Shorts CPM</span><b>'+actualVal(actual.shorts_cpm_usd)+'</b></div>'
+      +'<div class="rev-metric"><span>Long-form RPM</span><b>'+actualVal(actual.long_form_rpm_usd)+'</b></div>'
+      +'<div class="rev-metric"><span>Long-form CPM</span><b>'+actualVal(actual.long_form_cpm_usd)+'</b></div>'
+      +'<div class="sub2">'+esc(actual.display||'null / Pre-monetization')+'</div></div></div>'
+      +'<div class="rev-total"><div class="mon-row"><span>Estimated revenue at current views</span><b>'+rangeUsd(proj.total)+'</b></div>'
+      +'<div class="mon-meta"><span>Shorts '+rangeUsd(proj.shorts)+'</span><span>Long-form '+rangeUsd(proj.long_form)+'</span></div>'
+      +'<div class="sub2">Benchmark / projected estimate, not earned revenue.</div>'
+      +'<div class="sub2">'+esc(proj.note||'')+'</div></div>'
+      +(ch.audience_note?'<div class="sub2">'+esc(ch.audience_note)+'</div>':'')
+      +(ch.url?'<div class="links"><a href="'+ch.url+'" target="_blank" rel="noopener">YouTube ↗</a></div>':'')
+      +'</div>';
+  }).join('');
+
+  sectorNote.innerHTML='<b>Industry benchmarks only.</b> Typical US Shorts RPM vs long-form (8+ min) RPM and CPM so the studio can compare revenue potential by niche. These ranges are not any studio channel\'s YouTube Studio numbers. Shorts CPM is implied from Shorts RPM and YouTube\'s 45% Shorts creator share.';
+  sectorBody.innerHTML=(R.sectors||[]).map(s=>'<tr><td>'+esc(s.name)+'<div class="sub2">'+esc(s.air_niche||'')+' · '+esc(s.label||'Industry benchmark')+'</div></td>'
+    +'<td class="t">'+(s.studio_channels&&s.studio_channels.length?esc(s.studio_channels.join(', ')):'No live studio channel yet')+'</td>'
+    +'<td class="num">'+rangeMoney(s.shorts_rpm_usd,2)+'</td>'
+    +'<td class="num">'+rangeMoney(s.shorts_cpm_usd,2)+'</td>'
+    +'<td class="num">'+rangeMoney(s.long_form_rpm_usd,2)+'</td>'
+    +'<td class="num">'+rangeMoney(s.long_form_cpm_usd,2)+'</td>'
+    +'<td class="t">'+esc(s.notes||'')+'</td></tr>').join('') || '<tr><td colspan="7">No sector benchmarks loaded.</td></tr>';
+}
+
 function render(){
   const k=D.kpis, q=D.approval_queue||[];
   document.getElementById('kpis').innerHTML = [
@@ -357,6 +466,7 @@ function render(){
   ].map(([l,v,s])=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
 
   renderMonetization();
+  renderRevenue();
 
   document.getElementById('channelCards').innerHTML = D.channels.map(c=>{
     const b = (c.status==='Active'||c.status==='Live')?'b-active':((c.status==='On hold'||c.status==='Terminated')?'b-hold':'b-onboard');
