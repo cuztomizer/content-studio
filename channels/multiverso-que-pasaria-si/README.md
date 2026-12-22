@@ -6,6 +6,7 @@
 | Channel ID | `UCXJit2g4C45BTTIlIadGiVQ` |
 | Platform | YouTube Shorts and long-form |
 | Status | Active |
+| Production | Shared 4-station production line. Spanish mirror of Multiverse What Ifs with zero duplicate video generation |
 | Focus | Strict Spanish mirrors of finished Multiverse What Ifs videos |
 | Schedule | 2 Shorts/day at 7:00 AM ET and 5:00 PM ET; at least 8 hours between Shorts; at least 1 long-form/day, ramping to 1–2/day |
 | Publishing | Send to Gabriel in chat for approval before publishing |

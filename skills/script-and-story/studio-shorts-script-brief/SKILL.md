@@ -13,6 +13,8 @@ Custom studio skill. Pair it with the vendored craft skills in this folder:
 Read `channels/<channel>/README.md`, `STYLE_GUIDE.md` and `RUNBOOK.md`. Channel rules win over any generic advice in vendored skills.
 
 ## 2. Pick the format
+- **Comics Lane Truth:** straight-canon full-issue walkthroughs and Shorts scripts. Stay inside published continuity.
+- **Multiverse What Ifs:** genuine-twist What-If scripts. Every paired pitch starts with a one-line Canon vs. Twist check.
 - **Recap / explanation** of the source material (for Multiverse: straight Marvel comics recaps and explanations).
 - **What If / scenario** built on a recap that already exists.
 - **Sitcom / comedy sketch**, **battle / "who wins"**, **dub / localization**, or **local roundup**.

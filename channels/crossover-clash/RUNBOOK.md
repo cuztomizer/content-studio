@@ -1,6 +1,8 @@
 # Crossover Clash Runbook
 
-## 1. Idea & script (Station 1: Script & Story)
+Crossover Clash stays **self-contained**. The Crossover Clash channel bot owns script, visuals, audio, assembly, QC, metadata, and publishing. It is not on the shared 4-station production line used by Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, and Comics Lane Truth. The quality gates below still apply.
+
+## 1. Idea & script (channel bot)
 - Pick the Marvel vs DC matchup and decide the winner using the Thanos rule (with Stones = Thanos wins; without Stones = closer fight or opponent can win).
 - Script the battle beats, the turning point, the winner, and end with a story-specific closer that names the winner and explains the stakes. Zero Subscribe CTA. Never use Doctor Doom's Multiverse line.
 - Draft short titles, thumbnail concept, description, comment.
@@ -10,19 +12,19 @@
 ## 2. Optional punch-up (Comedy Studio)
 - Only for funny matchups; keep battle videos dramatic.
 
-## 3. Visuals & animation (Station 2)
+## 3. Visuals & animation (channel bot)
 - Lock character designs; check signature details and any movie look Gabriel named.
 - Generate vertical shots with both fighters in frame; calm motion, bridged cuts.
-- Animate speaking unmasked characters' mouth movement **natively while generating each shot**. **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
+- Animate speaking unmasked characters' mouth movement **natively while generating each shot**. **No post-hoc lip sync — mouth movement is animated natively at video-generation time, never retrofitted in post-processing.**
 - Make the custom thumbnail.
 - Runway or other paid generation only if Gabriel explicitly approves it for this video.
 
-## 4. Audio & lip-sync (Station 3)
+## 4. Audio & lip-sync (channel bot)
 - Voices, battle SFX, music, -14 LUFS mix.
-- Check that every speaking unmasked character has native mouth movement from Station 2; masked characters follow the still-mask rule with voice-driven eye glow timed by Station 3. **No post-hoc lip sync**; bad shots go back to Station 2 to regenerate.
+- Check that every speaking unmasked character has native mouth movement from the visuals step; masked characters follow the still-mask rule with voice-driven eye glow timed during audio. **No post-hoc lip sync**; bad shots go back to visuals to regenerate.
 - Run audible-audio QA. Must PASS.
 
-## 5. Assembly & QA (Station 4)
+## 5. Assembly & QA (channel bot)
 - Shorts: final 1080x1920 30 fps export. Long-form: 1920×1080 30 fps, no burned-in captions, matching `.srt`. ffprobe check; contact sheet for on-model characters; lip-sync check; re-run audio QA.
 - Declare the winner in the episode manifest and run `python3 scripts/preflight_check.py --channel crossover-clash --manifest <episode_manifest.json>`.
 

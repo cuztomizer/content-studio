@@ -6,7 +6,8 @@
 | Channel ID | `UC0sx8Nhw-RDfvFj2TK7yDmg` |
 | Platform | YouTube Shorts and long-form |
 | Status | Live. Real-comic-panel Shorts and daily long-form walkthroughs. Public page joined Dec 19, 2026 |
-| Studio | Content Creation Lead, through the 4-station line |
+| Studio | Content Creation Lead, through the shared 4-station production line |
+| Production | 4-station production line. Script & Story writes the canon scripts. Visuals & Animation captures the real comic-panel footage once for the flywheel. The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing |
 | Format | Real comic panels from marvelcomicsapp.com. Upstream source of the reuse flywheel |
 | Schedule | 2 Shorts/day at 7:00 AM ET and 5:00 PM ET; at least 8 hours between Shorts; at least 1 long-form/day, ramping to 1–2/day; pre-publish approval before going Public |
 | Publishing | Never auto-publish. Every video goes to Gabriel in chat for approval first |

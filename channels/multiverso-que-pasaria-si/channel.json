@@ -4,6 +4,23 @@
   "handle": "@MultiversoQuePasariaSi",
   "language": "es",
   "status": "active",
+  "production": {
+    "mode": "four_station_production_line",
+    "channel_bot_owns": [
+      "channel_strategy",
+      "final_qc",
+      "metadata",
+      "publishing"
+    ],
+    "stations": [
+      "script-and-story",
+      "visuals-and-animation",
+      "audio-and-lipsync",
+      "assembly-and-qa"
+    ],
+    "flywheel_role": "spanish_mirror",
+    "notes": "Multiverso ¿Qué Pasaría Si? runs on the shared 4-station production line as the Spanish mirror of Multiverse What Ifs. Reuse the finished English picture. Swap Spanish VO, captions, and thumbnail only. Zero duplicate video generation."
+  },
   "closer": {
     "type": "story_specific",
     "required": true,

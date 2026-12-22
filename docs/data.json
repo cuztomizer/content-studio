@@ -31,6 +31,7 @@
    "handle": "@MultiverseWhatIfs",
    "id": "UCRbYHjbJT5u35Bpfda4BSUA",
    "status": "Active",
+   "production_mode": "four_station_production_line",
    "platform": "YouTube Shorts",
    "schedule": "Twice daily 7:00 AM & 5:00 PM ET; max 2 Shorts/day; ≥8 h gap. Week of Tue Dec 22 – Sun Dec 27: 2 Shorts/day on Avengers: Doomsday & Secret Wars What-Ifs",
    "approval": "Mandatory: every Short goes to Gabriel for approval before publishing Public",
@@ -53,6 +54,7 @@
    "handle": "@CrossoverClashes",
    "id": "UCp8SHsP4AfOUDWulrz1nRyQ",
    "status": "Active",
+   "production_mode": "self_contained",
    "platform": "YouTube Shorts",
    "schedule": "Twice daily, 7 AM & 5 PM ET; ≥8 h gap; pre-publish approval in chat",
    "approval": "Mandatory: needs Gabriel's OK in chat before posting",
@@ -74,6 +76,7 @@
    "handle": "@MultiversoQuePasariaSi",
    "id": "UCXJit2g4C45BTTIlIadGiVQ",
    "status": "Active",
+   "production_mode": "four_station_production_line",
    "platform": "YouTube Shorts (Spanish dubs)",
    "schedule": "Twice daily 7:00 AM & 5:00 PM ET; ≥8 h gap; pre-publish approval in chat. Week of Tue Dec 22 – Sun Dec 27: strict Spanish mirrors of every Multiverse What Ifs Short",
    "approval": "Mandatory: sent to Gabriel for approval before publishing",
@@ -96,6 +99,7 @@
    "handle": "@comicslanetruth",
    "id": "UC0sx8Nhw-RDfvFj2TK7yDmg",
    "status": "Active",
+   "production_mode": "four_station_production_line",
    "platform": "YouTube Shorts (real comic panels)",
    "schedule": "Twice daily 7:00 AM & 5:00 PM ET; ≥8 h gap; pre-publish approval in chat. Week of Tue Dec 22 – Sun Dec 27: Secret Wars Deep Dive slate",
    "approval": "Mandatory: every Short goes to Gabriel for approval before publishing Public",
@@ -1585,12 +1589,12 @@
   {
    "stage": "Station 1",
    "name": "Script & Story",
-   "description": "Hooks, story and Shorts script. Optional Comedy Studio punch-up pass."
+   "description": "Comics Lane Truth straight-canon full-issue walkthroughs and Shorts scripts. Multiverse What Ifs genuine-twist What-If scripts. Optional Comedy Studio punch-up pass."
   },
   {
    "stage": "Station 2",
    "name": "Visuals & Animation",
-   "description": "Character-accurate stills and calm, anime-style animation. Native generation-time mouth movement for speaking characters. Custom thumbnail."
+   "description": "Capture and render real comic-panel footage once for the flywheel: Comics Lane Truth canon first, then reused by Multiverse What Ifs and mirrored in Spanish by Multiverso with zero duplicate video generation. Character-accurate stills, native generation-time mouth movement, custom thumbnail."
   },
   {
    "stage": "Station 3",
@@ -3058,11 +3062,12 @@
  },
  "production_competition": {
   "as_of_et": "2026-12-22T15:14:12-05:00",
-  "description": "Head-to-head 2-vs-2 production eval: shared 4-station production line vs self-contained per-channel bots. Judged on output quality, redo rate, and YouTube views.",
+  "description": "Head-to-head 3-vs-1 production eval: shared 4-station production line (Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, Comics Lane Truth) vs the self-contained Crossover Clash channel bot. Judged on output quality, redo rate, and YouTube views.",
   "four_station_production_line": {
    "channels": [
     "multiverse-what-ifs",
-    "multiverso-que-pasaria-si"
+    "multiverso-que-pasaria-si",
+    "comics-lane-truth"
    ],
    "per_channel": {
     "multiverse-what-ifs": {
@@ -3076,6 +3081,12 @@
      "channel_views": 6216,
      "public_uploads": 6,
      "sum_likes": 287
+    },
+    "comics-lane-truth": {
+     "subscribers": null,
+     "channel_views": 0,
+     "public_uploads": 0,
+     "sum_likes": 0
     }
    },
    "subscribers": 104,
@@ -3090,16 +3101,9 @@
   },
   "self_contained_bots": {
    "channels": [
-    "comics-lane-truth",
     "crossover-clash"
    ],
    "per_channel": {
-    "comics-lane-truth": {
-     "subscribers": null,
-     "channel_views": 0,
-     "public_uploads": 0,
-     "sum_likes": 0
-    },
     "crossover-clash": {
      "subscribers": 4,
      "channel_views": 416,

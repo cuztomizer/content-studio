@@ -4,6 +4,20 @@
   "handle": "@CrossoverClashes",
   "language": "en",
   "status": "active",
+  "production": {
+    "mode": "self_contained",
+    "channel_bot_owns": [
+      "channel_strategy",
+      "script",
+      "visuals",
+      "audio",
+      "assembly",
+      "final_qc",
+      "metadata",
+      "publishing"
+    ],
+    "notes": "Crossover Clash stays the self-contained channel. Its channel bot owns the full production path end to end. It is not on the shared 4-station production line."
+  },
   "closer": {
     "type": "story_specific",
     "required": true,

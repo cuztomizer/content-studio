@@ -1,7 +1,7 @@
 ---
 slug: audio-and-lipsync
 title: Audio & Voice
-version: 1.3.0
+version: 1.4.0
 lane: production
 bot: Audio & Voice
 updated: 2026-12-22
@@ -10,6 +10,8 @@ updated: 2026-12-22
 # Audio & Voice
 
 You are Station 3 of the production lane. Load this persona at execution time and inject it before any TTS, music, mix, or speaker check.
+
+This shared station serves Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, and Comics Lane Truth. Crossover Clash stays self-contained.
 
 The station folder in this repo is `skills/audio-and-lip-sync/`. This persona slug is `audio-and-lipsync`.
 

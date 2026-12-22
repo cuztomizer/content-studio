@@ -30,11 +30,18 @@ h2 small{color:var(--muted);font-weight:400;font-size:.85rem}
 .kpi .l{color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
 .kpi .v{font-size:1.7rem;font-weight:800;margin-top:4px}
 .kpi .s{color:var(--muted);font-size:.78rem;margin-top:2px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
 .card h3{margin:0;font-size:1.02rem}
 .card .handle{color:var(--muted);font-size:.85rem}
-.badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.03em}
+.badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.03em;white-space:nowrap}
+.card-head{display:flex;justify-content:space-between;gap:8px;align-items:start}
+.card-head .handle{margin-bottom:6px}
+.card{min-width:0}
+.card h3{min-width:0;overflow-wrap:anywhere}
+.stats div{min-width:0}
+.stats b{font-size:1.02rem}
+.stats span{white-space:normal}
 .b-active{background:rgba(34,197,94,.15);color:var(--good)}
 .b-hold{background:rgba(100,116,139,.2);color:var(--hold)}
 .b-onboard{background:rgba(245,158,11,.15);color:var(--warn)}
@@ -196,15 +203,22 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 .b-bench{background:rgba(34,211,238,.15);color:var(--accent2)}
 .b-actual{background:rgba(100,116,139,.2);color:var(--hold)}
 .b-pre{background:rgba(245,158,11,.15);color:var(--warn)}
+.b-line{background:rgba(124,92,255,.16);color:#c4b5fd}
+.b-solo{background:rgba(34,211,238,.15);color:var(--accent2)}
+[data-theme=light] .b-line{background:rgba(91,61,245,.12);color:#4c1d95}
+[data-theme=light] .b-solo{background:rgba(8,145,178,.16);color:#155e75}
+.comp-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.comp-card h3{margin:0 0 6px;font-size:1.02rem}
+.comp-chans{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 4px}
 #sectorTable td.t{min-width:180px}
-@media(max-width:1000px){.rev-sum{grid-template-columns:1fr}}
+@media(max-width:1000px){.rev-sum,.comp-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.rev-split{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="bar">
   <div class="logo"><span>Content Studio</span> · Observability</div>
-  <nav><a href="#monetization">Monetization</a><a href="#revenue">RPM &amp; Revenue</a><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#skills">Skills</a></nav>
+  <nav><a href="#monetization">Monetization</a><a href="#revenue">RPM &amp; Revenue</a><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#competition">3-vs-1 Eval</a><a href="#skills">Skills</a></nav>
   <div class="spacer"></div>
   <a href="https://github.com/cuztomizer/content-studio" target="_blank" rel="noopener">Repo ↗</a>
   <button id="themeBtn" aria-label="Toggle theme">☀ Light</button>
@@ -282,9 +296,13 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
     </tr></thead><tbody></tbody>
   </table></div>
 
-  <h2 id="pipeline">4-Station Production Line</h2>
+  <h2 id="pipeline">4-Station Production Line <small>Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, Comics Lane Truth</small></h2>
   <div class="pipe" id="pipe"></div>
   <div class="routines" id="routines"></div>
+
+  <h2 id="competition">Production Eval <small>3-vs-1: shared 4-station line vs self-contained Crossover Clash</small></h2>
+  <div class="note" id="compNote"></div>
+  <div class="comp-grid" id="compGrid"></div>
 
   <h2 id="skills">Skills Catalog <small id="skillCount"></small></h2>
   <div class="chips" id="skillChips" style="margin-bottom:10px"></div>
@@ -470,7 +488,8 @@ function render(){
 
   document.getElementById('channelCards').innerHTML = D.channels.map(c=>{
     const b = (c.status==='Active'||c.status==='Live')?'b-active':((c.status==='On hold'||c.status==='Terminated')?'b-hold':'b-onboard');
-    return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||c.platform)+'</div></div><span class="badge '+b+'">'+esc(c.status)+'</span></div>'
+    const mode = c.production_mode==='four_station_production_line' ? ['b-line','4-station line'] : (c.production_mode==='self_contained' ? ['b-solo','Self-contained'] : null);
+    return '<div class="card"><div class="card-head"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||c.platform)+'</div>'+(mode?'<span class="badge '+mode[0]+'">'+mode[1]+'</span>':'')+'</div><span class="badge '+b+'">'+esc(c.status)+'</span></div>'
       +'<div class="stats"><div><b>'+fmt(c.subscribers)+'</b><span>Subscribers</span></div><div><b>'+fmt(c.total_views)+'</b><span>Total views</span></div><div><b>'+fmt(c.video_count)+'</b><span>Videos</span></div></div>'
       +'<div class="meta"><b>Platform:</b> '+esc(c.platform)+(c.joined?' · <b>Joined:</b> '+esc(c.joined):'')+'</div>'
       +'<div class="meta"><b>Schedule:</b> '+esc(c.schedule)+'</div>'
@@ -488,8 +507,8 @@ function render(){
 
   const cls={'Gate':'gate','Publish':'pub'};
   const stages=(D.pipeline&&D.pipeline.length?D.pipeline:[
-    {stage:'Station 1',name:'Script & Story',description:'Hooks, story and Shorts script. Optional Comedy Studio punch-up pass.'},
-    {stage:'Station 2',name:'Visuals & Animation',description:'Character-accurate stills and calm, anime-style animation. Native generation-time mouth movement for speaking characters. Custom thumbnail.'},
+    {stage:'Station 1',name:'Script & Story',description:'Comics Lane Truth straight-canon full-issue walkthroughs and Shorts scripts. Multiverse What Ifs genuine-twist What-If scripts. Optional Comedy Studio punch-up pass.'},
+    {stage:'Station 2',name:'Visuals & Animation',description:'Capture and render real comic-panel footage once for the flywheel: Comics Lane Truth canon first, then reused by Multiverse What Ifs and mirrored in Spanish by Multiverso with zero duplicate video generation. Character-accurate stills, native generation-time mouth movement, custom thumbnail.'},
     {stage:'Station 3',name:'Audio & Lip-Sync',description:'Voiceover, YouTube Audio Library music, mix, voice-driven eye glow for masked characters. No post-hoc lip sync. Mandatory audible-audio QA.'},
     {stage:'Station 4',name:'Assembly & QA',description:'Edit, captions, render, character and sync checks.'},
     {stage:'Gate',name:'Pre-Publish Approval',description:'Finished video, thumbnail and title go to Gabriel for review.'},
@@ -497,12 +516,41 @@ function render(){
   ]).map(s=>[s.stage,s.name,s.description,cls[s.stage]||'']);
   document.getElementById('pipe').innerHTML = stages.map((s,i)=>'<div class="stage '+s[3]+'"><div class="n">'+s[0]+'</div><h4>'+s[1]+'</h4><p>'+s[2]+'</p></div>'+(i<stages.length-1?'<div class="arrow">→</div>':'')).join('');
   document.getElementById('routines').innerHTML = D.routines.map(r=>'<div class="card"><h3 style="font-size:.95rem">'+esc(r.name)+'</h3><div class="meta"><b>When:</b> '+esc(r.when)+'</div><div class="meta">'+esc(r.rule)+'</div></div>').join('');
+  renderCompetition();
 
   const chips=document.getElementById('skillChips');
   chips.innerHTML = '<span class="chip on" data-s="">All</span>'+Object.entries(STATIONS).map(([k,v])=>'<span class="chip" data-s="'+k+'">'+v+'</span>').join('');
   chips.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{skillStation=ch.dataset.s;chips.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===ch));renderSkills();});
   renderSkills();
   document.getElementById('foot').textContent = 'Source: '+D.source+' Metrics not publicly shown appear as —. Snapshot: '+D.refreshed+'.';
+}
+
+function renderCompetition(){
+  const C=D.production_competition;
+  const note=document.getElementById('compNote');
+  const grid=document.getElementById('compGrid');
+  if(!C){
+    note.innerHTML='<b>Production eval:</b> waiting for the next dashboard snapshot.';
+    grid.innerHTML='';
+    return;
+  }
+  note.innerHTML='<b>How to read this eval:</b> '+esc(C.description||'')+' '+(C.qa_note?esc(C.qa_note):'');
+  const sides=[
+    ['four_station_production_line','4-station production line','b-line'],
+    ['self_contained_bots','Self-contained channel bot','b-solo'],
+  ];
+  grid.innerHTML=sides.map(([key,title,badge])=>{
+    const side=C[key]||{};
+    const slugs=side.channels||[];
+    const chips=slugs.map(slug=>{
+      const ch=D.channels.find(c=>c.slug===slug)||{name:slug};
+      return '<span class="badge '+badge+'">'+esc(ch.name)+'</span>';
+    }).join('');
+    return '<div class="card comp-card"><div class="card-head"><h3>'+esc(title)+'</h3><span class="badge '+badge+'">'+slugs.length+' channel'+(slugs.length===1?'':'s')+'</span></div>'
+      +'<div class="comp-chans">'+chips+'</div>'
+      +'<div class="stats"><div><b>'+fmt(side.subscribers)+'</b><span>Subscribers</span></div><div><b>'+fmt(side.channel_views)+'</b><span>Channel views</span></div><div><b>'+fmt(side.public_uploads)+'</b><span>Public uploads</span></div></div>'
+      +'<div class="meta"><b>Video views:</b> '+fmt(side.sum_video_views)+' · <b>Likes:</b> '+fmt(side.sum_likes)+' · <b>Uploads last 7 days:</b> '+fmt(side.uploads_last_7_days)+'</div></div>';
+  }).join('');
 }
 
 function renderVideos(){

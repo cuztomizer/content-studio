@@ -7,6 +7,7 @@
 | Platform | YouTube Shorts and long-form |
 | Status | Active |
 | Studio | Multiverse Studio (orchestrates Script & Story, Visuals & Animation, Audio & Lip-Sync, Assembly & QA; Comedy Studio for punch-ups) |
+| Production | Shared 4-station production line with Multiverso ¿Qué Pasaría Si? and Comics Lane Truth |
 | Schedule | 2 Shorts/day at 7:00 AM ET and 5:00 PM ET; at least 8 hours between Shorts; at least 1 long-form/day, ramping to 1–2/day |
 | Publishing | Never auto-publish. Every video goes to Gabriel in chat for approval first |
 | Closer | Story-specific last line. Doctor Doom gets the win or the final cold word. Zero Subscribe CTA. Never use `"Subscribe... or face my displeasure."` |
