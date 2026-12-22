@@ -446,3 +446,109 @@ def test_cut_file_that_does_not_record_its_length_reads_as_a_shorter_file(tmp_pa
     _, report = run_gate(cut, tmp_path / "qa.json")
 
     assert report["video_duration_s"] < 7, report
+
+
+def has_encoder(name):
+    listing = subprocess.run([FFMPEG, "-hide_banner", "-encoders"], capture_output=True, text=True,
+                             check=False).stdout if FFMPEG else ""
+    return any(line.split()[1:2] == [name] for line in listing.splitlines())
+
+
+@pytest.mark.skipif(not has_encoder("libx264"), reason="needs ffmpeg's libx264 encoder")
+@pytest.mark.parametrize("audio_seconds, passed", [(6.2, False), (10.1, True)])
+def test_variable_frame_rate_picture_with_b_frames_is_measured_to_its_last_frame(
+        tmp_path, audio_seconds, passed):
+    # Frames every 1/30 s up to 5 s, then one every 2 s up to 10 s, encoded
+    # with B-frames. MP4 records this stream's length as about 6.1 s (the sum
+    # of its decode steps), though its last frame shows from 10.0 s to 10.03 s.
+    # Measured from the recorded length, 6.2 s of audio used to pass.
+    picture = tmp_path / "vfr_picture.mp4"
+    made = subprocess.run(
+        [FFMPEG, "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi",
+         "-i", PICTURE.format(seconds=11), "-vf", "select='lt(t,5)+not(mod(n,60))'",
+         "-fps_mode", "vfr", "-c:v", "libx264", "-bf", "3", str(picture)],
+        capture_output=True, text=True, check=False,
+    )
+    assert made.returncode == 0, made.stderr
+    clip = tmp_path / "vfr.mp4"
+    made = subprocess.run(
+        [FFMPEG, "-hide_banner", "-loglevel", "error", "-y", "-i", str(picture), "-f", "lavfi",
+         "-i", f"sine=frequency=1000:sample_rate=48000:duration={audio_seconds}",
+         "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", TONE_FILTER,
+         "-c:a", "aac", "-b:a", "128k", str(clip)],
+        capture_output=True, text=True, check=False,
+    )
+    assert made.returncode == 0, made.stderr
+
+    result, report = run_gate(clip, tmp_path / "qa.json")
+
+    assert report["video_duration_s"] == pytest.approx(10.03, abs=0.05), report
+    assert (result.returncode == 0) is passed, result.stdout
+    assert ("AUDIO SHORTER THAN PICTURE" in failures(report)) is not passed
+
+
+@pytest.mark.skipif(not has_encoder("libx264"), reason="needs ffmpeg's libx264 encoder")
+def test_constant_frame_rate_picture_with_b_frames_and_full_audio_passes(tmp_path):
+    # The usual final: H.264 with B-frames at a constant 30 fps. Reading the
+    # frame times must not push its length past the recorded one.
+    clip = make_clip(tmp_path / "final.mp4", audio_seconds=10,
+                     extra_args=("-c:v", "libx264", "-bf", "3"))
+
+    result, report = run_gate(clip, tmp_path / "qa.json")
+
+    assert result.returncode == 0, result.stdout
+    assert report["video_duration_s"] == pytest.approx(10.0, abs=0.05)
+
+
+def test_a_tag_that_reads_like_a_sample_count_is_not_counted(tmp_path):
+    # ffmpeg prints a file's tags in its log, next to astats' own lines. Only
+    # astats' lines may be counted, or this tag adds 10 s of audio that is not
+    # there.
+    clip = make_clip(tmp_path / "tagged.mp4", audio_seconds=5,
+                     extra_args=("-metadata", "comment=Number of samples: 480000"))
+
+    result, report = run_gate(clip, tmp_path / "qa.json")
+
+    assert result.returncode == 1, result.stdout
+    assert report["audio_under_picture_s"] == pytest.approx(5.0, abs=0.1)
+    assert "AUDIO SHORTER THAN PICTURE" in failures(report)
+
+
+def test_more_audio_counted_than_the_picture_can_hold_fails(monkeypatch):
+    # Only samples inside the picture's span are counted, so a count longer
+    # than the picture means the count is wrong (for example a clock that
+    # restarts part way through the file). It must not pass as covered.
+    monkeypatch.setattr(audio_qa, "picture_span", lambda path, video: (0.0, 10.0))
+    monkeypatch.setattr(audio_qa, "audio_seconds_between", lambda path, start, end: 13.0)
+    report = {"checks": {}, "failures": [], "warnings": []}
+    audio = {"start_time": "0.000000"}
+    video = {"start_time": "0.000000", "duration": "10.000000"}
+
+    audio_qa.check_coverage(report, "final.mp4", audio, video)
+
+    assert report["checks"]["audio_covers_picture"] is False
+    assert "AUDIO COUNT DOES NOT ADD UP" in failures(report)
+
+
+def test_gate_fails_when_the_silence_check_cannot_run(tmp_path):
+    # A stand-in ffmpeg that fails only the silence pass. No silences are
+    # parsed from a failed run, so it used to pass.
+    bin_dir = tmp_path / "bin"
+    bin_dir.mkdir()
+    stand_in = bin_dir / "ffmpeg"
+    stand_in.write_text(
+        "#!/bin/sh\ncase \"$*\" in *silencedetect*) exit 1;; esac\n"
+        f"exec {shlex.quote(FFMPEG)} \"$@\"\n",
+        encoding="utf-8",
+    )
+    stand_in.chmod(0o755)
+    (bin_dir / "ffprobe").symlink_to(shutil.which("ffprobe"))
+    clip = make_clip(tmp_path / "good.mp4", audio_seconds=10)
+
+    result, report = run_gate(
+        clip, tmp_path / "qa.json",
+        env={**os.environ, "PATH": f"{bin_dir}{os.pathsep}{os.environ.get('PATH', '')}"},
+    )
+
+    assert result.returncode == 1, result.stdout
+    assert "COULD NOT RUN THE SILENCE CHECK" in failures(report)

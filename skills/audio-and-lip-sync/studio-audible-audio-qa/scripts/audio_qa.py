@@ -42,25 +42,44 @@ def seconds(value):
         return None
 
 
-def picture_span(path, video):
-    """(start, end) of the picture in seconds on the file's own clock, or None."""
-    start, length = seconds(video.get("start_time")), seconds(video.get("duration"))
-    if start is not None and length:
-        return start, start + length
-    # MKV, WebM and a file written to a pipe give no stream duration: use the
-    # frame times. Not the file's duration, which a longer audio track or a
-    # late subtitle stretches past the last frame.
+def frame_times(path, video):
+    """(time, length) of every frame the file shows, from its packets.
+
+    Packets flagged D are frames an edit list hides (a stream-copy cut), so
+    they are skipped.
+    """
     p = run(["ffprobe", "-v", "error", "-select_streams", str(video.get("index", "v:0")),
-             "-show_entries", "packet=pts_time,duration_time", "-of", "csv=p=0", path])
+             "-show_entries", "packet=pts_time,duration_time,flags", "-of", "csv=p=0", path])
     frames = []
     for line in p.stdout.splitlines():
-        pts, _, frame_length = line.partition(",")
-        if seconds(pts) is not None:
-            frames.append((seconds(pts), seconds(frame_length) or 0.0))
+        pts, frame_length, flags = (line.split(",") + ["", ""])[:3]
+        if "D" in flags or seconds(pts) is None:
+            continue
+        frames.append((seconds(pts), seconds(frame_length) or 0.0))
+    return frames
+
+
+def picture_span(path, video):
+    """(start, end) of the picture in seconds on the file's own clock, or None.
+
+    The end is the later of the stream's recorded length and the end of its
+    last frame. Either alone can fall short. In MP4 the recorded length is
+    the sum of the decode steps, which stops before the last frame when a
+    variable frame rate meets B-frames. ffprobe lists only the packets it can
+    read, so the frames of a cut file look complete. MKV, WebM and a file
+    written to a pipe record no stream length, so their frames decide. Never
+    the file's duration, which a longer audio track or a late subtitle
+    stretches past the last frame.
+    """
+    start, length = seconds(video.get("start_time")), seconds(video.get("duration"))
+    frames = frame_times(path, video)
     if not frames:
-        return None
+        return (start, start + length) if start is not None and length else None
     first = start if start is not None else min(t for t, _ in frames)
-    return first, max(t + d for t, d in frames)
+    end = max(t + d for t, d in frames)
+    if start is not None and length:
+        end = max(end, start + length)
+    return first, end
 
 
 def audio_seconds_between(path, start, end):
@@ -78,7 +97,10 @@ def audio_seconds_between(path, start, end):
     if p.returncode != 0:
         last = p.stderr.strip().splitlines()[-1:] or ["no output"]
         raise RuntimeError(f"ffmpeg exited {p.returncode}: {last[0]}")
-    counts = re.findall(r"Number of samples:\s*(\d+)", p.stderr)
+    # Only astats' own log lines: ffmpeg also prints the file's tags, and a
+    # tag could carry the same words.
+    counts = re.findall(r"^\[Parsed_astats_\d+ @ [^\]]+\] Number of samples: (\d+)\s*$",
+                        p.stderr, re.M)
     if not counts:
         raise RuntimeError(
             f"ffmpeg printed no count for {start:.2f}-{end:.2f} s, where the picture is. "
@@ -120,6 +142,14 @@ def check_coverage(report, path, audio, video):
         report["failures"].append(
             f"AUDIO STARTS LATE: the audio starts {lead:.2f} s after the picture "
             f"(max {MAX_AUDIO_GAP_S} s).")
+    if heard - picture > MAX_AUDIO_GAP_S:
+        # Only samples inside the picture's span are counted, so this means the
+        # count is wrong, for example a clock that restarts part way.
+        covered = False
+        report["failures"].append(
+            f"AUDIO COUNT DOES NOT ADD UP: {heard:.2f} s of audio counted under {picture:.2f} s "
+            "of picture. The file's clock may restart part way (parts joined with cat); "
+            "re-export the final as one MP4 and run the check again.")
     if picture - heard > MAX_AUDIO_GAP_S:
         covered = False
         report["failures"].append(
@@ -195,7 +225,10 @@ def main():
     # Silence stretches
     p = run(["ffmpeg", "-hide_banner", "-nostats", "-i", a.video, "-map", "0:a:0",
              "-af", f"silencedetect=noise={a.silence_db}dB:d=0.5", "-f", "null", "-"])
-    starts = [float(x) for x in re.findall(r"silence_start:\s*(-?[\d\.]+)", p.stderr)]
+    if p.returncode != 0:
+        # A failed run prints no silences, which would read as none found.
+        report["failures"].append(f"COULD NOT RUN THE SILENCE CHECK: ffmpeg exited {p.returncode}.")
+    starts =[float(x) for x in re.findall(r"silence_start:\s*(-?[\d\.]+)", p.stderr)]
     ends = [float(x) for x in re.findall(r"silence_end:\s*([\d\.]+)", p.stderr)]
     spans = []
     for i, s in enumerate(starts):
