@@ -3,11 +3,15 @@
 from __future__ import annotations
 
 import json
+import sys
 import unittest
 from pathlib import Path
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO_ROOT / "scripts"))
+import preflight_check  # noqa: E402
+
 FOUR_STATION = (
     "multiverse-what-ifs",
     "multiverso-que-pasaria-si",
@@ -89,6 +93,35 @@ class ProductionAssignmentTests(unittest.TestCase):
         strategy = (REPO_ROOT / "docs" / "STUDIO_STRATEGY.md").read_text(encoding="utf-8")
         self.assertIn("Crossover Clash stays self-contained", strategy)
         self.assertIn("Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing", strategy)
+
+    def test_check_production_rejects_wrong_mode_missing_publishing_and_manifest_mismatch(self):
+        comics = json.loads(
+            (REPO_ROOT / "channels" / "comic-panel-recaps" / "channel.json").read_text(encoding="utf-8")
+        )
+        wrong_mode = json.loads(json.dumps(comics))
+        wrong_mode["production"]["mode"] = "self_contained"
+        mode_errors = preflight_check.check_production(wrong_mode, {}, "comic-panel-recaps")
+        self.assertTrue(any("must use production.mode" in error for error in mode_errors), mode_errors)
+
+        missing_owns = json.loads(json.dumps(comics))
+        missing_owns["production"]["channel_bot_owns"] = ["channel_strategy", "final_qc"]
+        owns_errors = preflight_check.check_production(missing_owns, {}, "comics-lane-truth")
+        self.assertTrue(any("must own publishing" in error for error in owns_errors), owns_errors)
+
+        mismatch_errors = preflight_check.check_production(
+            comics,
+            {"production_mode": "self_contained"},
+            "comic-panel-recaps",
+        )
+        self.assertTrue(any("does not match channel production.mode" in error for error in mismatch_errors), mismatch_errors)
+
+        clash = json.loads(
+            (REPO_ROOT / "channels" / "crossover-clash" / "channel.json").read_text(encoding="utf-8")
+        )
+        clash_wrong = json.loads(json.dumps(clash))
+        clash_wrong["production"]["mode"] = "four_station_production_line"
+        clash_errors = preflight_check.check_production(clash_wrong, {}, "crossover-clash")
+        self.assertTrue(any("must use production.mode" in error for error in clash_errors), clash_errors)
 
 
 if __name__ == "__main__":

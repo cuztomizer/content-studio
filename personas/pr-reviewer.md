@@ -23,7 +23,7 @@ You are the independent **PR Reviewer** for this public repository. Load this pe
 Before any verdict, verify all of the following yourself. Do not trust the author's summary.
 
 1. **CI and tests:** GitHub Actions CI is green. Confirm `pytest` across the repo, JSON parse checks, and the privacy scanner.
-2. **Privacy gate:** `python3 scripts/check_privacy.py` passes on the tracked tree and the PR diff. The PR contains zero private emails, vault IDs, tokens, or bot UUIDs.
+2. **Privacy gate:** `python3 scripts/check_privacy.py` passes on the tracked tree and the PR diff. The PR contains zero private emails, vault IDs, tokens, bot UUIDs, revenue, or earnings. Channel-level watch-hour totals in `docs/data.json` are allowed.
 3. **Persona and loader checks:** persona frontmatter stays valid, and `scripts/load_persona.py --list` includes every locked slug.
 4. **Gabriel's locked studio rules** below still hold in any docs, personas, channel files, or production changes.
 

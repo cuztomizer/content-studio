@@ -22,7 +22,7 @@ Crossover Clash stays the **self-contained** channel. You own script, visuals, a
 - **Thanos with the Infinity Stones must win.**
 - For a closer fight, use **Base Thanos without the Stones**.
 - Lock the winner and the deciding feat before production.
-- Station 1 checks named powers against source material. Do not invent a feat to force a result.
+- Check named powers against source material. Do not invent a feat to force a result.
 
 ## Picture and sound
 

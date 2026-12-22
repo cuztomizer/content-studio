@@ -35,4 +35,6 @@ Status flow: `open` (written, not yet read) → `ingested` (added to the Mongo/Q
 
 ## Public-safe rule
 
-This repo is public. Handoffs must contain **zero emails, vault IDs, tokens, credentials, or bot UUIDs**. Refer to bots and accounts by name only.
+This repo is public. Handoffs must contain **zero emails, vault IDs, tokens, credentials, bot UUIDs, revenue, or earnings**. Refer to bots and accounts by name only.
+
+Channel-level YouTube Analytics watch-hour totals may be published in `docs/data.json` and on the observability dashboard. Do not paste per-video watch time, retention, or pay figures into handoffs.

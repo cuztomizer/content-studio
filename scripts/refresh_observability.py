@@ -1,18 +1,22 @@
 #!/usr/bin/env python3
 """Refresh docs/data.json from public YouTube pages, feeds, and watch pages.
 
-Uses only the Python standard library. No API keys or other secrets.
-Existing metadata that is not scraped from YouTube is preserved.
-A failed fetch for one channel or video keeps the last known values.
+Uses only the Python standard library. Public metrics need no secrets.
+Optional YouTube Analytics OAuth secrets, when present, fill rolling 365-day
+long-form watch hours. Existing metadata that is not scraped from YouTube is
+preserved. A failed fetch for one channel or video keeps the last known values.
+Analytics failures never abort the refresh.
 """
 
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -57,9 +61,25 @@ SHORTS_VIEWS_TARGET = 20_000_000
 ROLLING_WINDOW_DAYS = 90
 WATCH_HOURS_TARGET_CURRENT = 4_000
 WATCH_HOURS_TARGET_FEB_2027 = 8_000
+WATCH_HOURS_WINDOW_DAYS = 365
 REQUIRED_DAILY_PACE = SHORTS_VIEWS_TARGET / ROLLING_WINDOW_DAYS
 YPP_THRESHOLD_AT = datetime(2027, 2, 1, tzinfo=ET_TZ)
 WATCH_HOURS_UNAVAILABLE = "N/A — public API"
+WATCH_HOURS_PUBLIC_SOURCE = "public API"
+WATCH_HOURS_ANALYTICS_SOURCE = "YouTube Analytics API"
+WATCH_HOURS_ANALYTICS_BASIS = "youtube_analytics_365d_long_form"
+WATCH_HOURS_ANALYTICS_PER_VIDEO_BASIS = "youtube_analytics_365d_long_form_per_video"
+YT_OAUTH_TOKEN_URL = "https://oauth2.googleapis.com/token"
+YT_ANALYTICS_REPORTS_URL = "https://youtubeanalytics.googleapis.com/v2/reports"
+YT_ANALYTICS_CONTENT_TYPE_FILTERS = (
+    "creatorContentType==videoOnDemand",
+    "creatorContentType==VIDEO_ON_DEMAND",
+    "creatorContentType==video_on_demand",
+)
+YT_ANALYTICS_VIDEO_FILTER_LIMIT = 500
+YT_OAUTH_CLIENT_ID_ENV = "YT_OAUTH_CLIENT_ID"
+YT_OAUTH_CLIENT_SECRET_ENV = "YT_OAUTH_CLIENT_SECRET"
+YT_ANALYTICS_REFRESH_TOKENS_ENV = "YT_ANALYTICS_REFRESH_TOKENS_JSON"
 JOINED_DATE_FORMATS = ("%b %d, %Y", "%B %d, %Y")
 LONG_FORM_8MIN_SECONDS = 8 * 60
 SHORTS_CREATOR_SHARE = 0.45
@@ -1124,9 +1144,325 @@ def pace_status(avg_views_per_day: float | None, required: float = REQUIRED_DAIL
     return "behind"
 
 
-def watch_hours_slot(channel: dict[str, Any], videos: list[dict[str, Any]]) -> dict[str, Any]:
+_ANALYTICS_ACCESS_TOKENS: dict[str, str] = {}
+_ANALYTICS_CONFIG_WARNING_LOGGED = False
+
+
+def reset_analytics_state() -> None:
+    """Clear cached Analytics tokens. Used by tests and a fresh refresh run."""
+    global _ANALYTICS_CONFIG_WARNING_LOGGED
+    _ANALYTICS_ACCESS_TOKENS.clear()
+    _ANALYTICS_CONFIG_WARNING_LOGGED = False
+
+
+def hours_from_minutes(minutes: float) -> float:
+    return round(float(minutes) / 60.0 + 1e-12, 1)
+
+
+def watch_hours_display(hours: int | float | None) -> str:
+    if hours is None:
+        return WATCH_HOURS_UNAVAILABLE
+    value = float(hours)
+    if value == 0:
+        return "0h"
+    return f"{value:.1f}h"
+
+
+def analytics_http(
+    url: str,
+    *,
+    data: bytes | None = None,
+    headers: dict[str, str] | None = None,
+    retries: int = RETRY_COUNT,
+) -> tuple[int | None, bytes]:
+    """POST/GET helper for OAuth and YouTube Analytics. Never logs request secrets."""
+    req_headers = {
+        "User-Agent": USER_AGENT,
+        "Accept": "application/json",
+    }
+    if headers:
+        req_headers.update(headers)
+    last_status: int | None = None
+    last_body = b""
+    for attempt in range(1, retries + 1):
+        request = urllib.request.Request(url, data=data, headers=req_headers)
+        try:
+            with urllib.request.urlopen(request, timeout=REQUEST_TIMEOUT) as response:
+                return int(response.status), response.read()
+        except urllib.error.HTTPError as exc:
+            last_status = int(exc.code)
+            try:
+                last_body = exc.read() or b""
+            except Exception:  # noqa: BLE001 - error bodies are optional
+                last_body = b""
+            if last_status in {400, 401, 403, 404} or attempt >= retries:
+                return last_status, last_body
+            time.sleep(RETRY_SLEEP * attempt)
+        except (urllib.error.URLError, TimeoutError, OSError):
+            last_status = None
+            last_body = b""
+            if attempt < retries:
+                time.sleep(RETRY_SLEEP * attempt)
+    return last_status, last_body
+
+
+def parse_json_bytes(raw: bytes) -> Any | None:
+    if not raw:
+        return None
+    try:
+        return json.loads(raw.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError):
+        return None
+
+
+def oauth_error_code(payload: Any) -> str | None:
+    if isinstance(payload, dict):
+        error = payload.get("error")
+        if isinstance(error, str) and error:
+            return error
+        nested = payload.get("error")
+        if isinstance(nested, dict):
+            status = nested.get("status") or nested.get("message")
+            if isinstance(status, str) and status:
+                return status
+    return None
+
+
+def load_analytics_credentials() -> tuple[str, str, dict[str, str]] | None:
+    """Return OAuth client credentials and per-slug refresh tokens, or None."""
+    global _ANALYTICS_CONFIG_WARNING_LOGGED
+    client_id = (os.environ.get(YT_OAUTH_CLIENT_ID_ENV) or "").strip()
+    oauth_secret = (os.environ.get(YT_OAUTH_CLIENT_SECRET_ENV) or "").strip()
+    raw_tokens = (os.environ.get(YT_ANALYTICS_REFRESH_TOKENS_ENV) or "").strip()
+    if not client_id or not oauth_secret or not raw_tokens:
+        return None
+    try:
+        parsed = json.loads(raw_tokens)
+    except json.JSONDecodeError:
+        if not _ANALYTICS_CONFIG_WARNING_LOGGED:
+            log("YouTube Analytics skipped: refresh-token JSON is not valid")
+            _ANALYTICS_CONFIG_WARNING_LOGGED = True
+        return None
+    if not isinstance(parsed, dict):
+        if not _ANALYTICS_CONFIG_WARNING_LOGGED:
+            log("YouTube Analytics skipped: refresh-token JSON must be an object")
+            _ANALYTICS_CONFIG_WARNING_LOGGED = True
+        return None
+    tokens: dict[str, str] = {}
+    for slug, token in parsed.items():
+        if isinstance(slug, str) and isinstance(token, str) and slug.strip() and token.strip():
+            tokens[slug.strip()] = token.strip()
+    if not tokens:
+        if not _ANALYTICS_CONFIG_WARNING_LOGGED:
+            log("YouTube Analytics skipped: refresh-token JSON has no channel tokens")
+            _ANALYTICS_CONFIG_WARNING_LOGGED = True
+        return None
+    return client_id, oauth_secret, tokens
+
+
+def exchange_refresh_token(client_id: str, oauth_secret: str, refresh_token: str, slug: str) -> str | None:
+    cached = _ANALYTICS_ACCESS_TOKENS.get(slug)
+    if cached:
+        return cached
+    body = urllib.parse.urlencode(
+        {
+            "client_id": client_id,
+            "client_secret": oauth_secret,
+            "refresh_token": refresh_token,
+            "grant_type": "refresh_token",
+        }
+    ).encode("utf-8")
+    status, raw = analytics_http(
+        YT_OAUTH_TOKEN_URL,
+        data=body,
+        headers={"Content-Type": "application/x-www-form-urlencoded"},
+    )
+    payload = parse_json_bytes(raw)
+    if status != 200 or not isinstance(payload, dict):
+        reason = oauth_error_code(payload) or (f"HTTP {status}" if status else "network error")
+        log(f"YouTube Analytics unavailable for {slug}: {reason}")
+        return None
+    bearer = payload.get("access_token")
+    if not isinstance(bearer, str) or not bearer:
+        log(f"YouTube Analytics unavailable for {slug}: token exchange returned no access token")
+        return None
+    _ANALYTICS_ACCESS_TOKENS[slug] = bearer
+    return bearer
+
+
+def analytics_report_url(params: dict[str, str]) -> str:
+    return f"{YT_ANALYTICS_REPORTS_URL}?{urllib.parse.urlencode(params)}"
+
+
+def query_analytics_report(bearer: str, params: dict[str, str]) -> tuple[int | None, Any]:
+    status, raw = analytics_http(
+        analytics_report_url(params),
+        headers={"Authorization": f"Bearer {bearer}"},
+    )
+    return status, parse_json_bytes(raw)
+
+
+def minutes_from_analytics_payload(payload: Any) -> float | None:
+    if not isinstance(payload, dict):
+        return None
+    headers = payload.get("columnHeaders") or []
+    metric_index = None
+    if isinstance(headers, list):
+        for index, header in enumerate(headers):
+            if isinstance(header, dict) and header.get("name") == "estimatedMinutesWatched":
+                metric_index = index
+                break
+    rows = payload.get("rows")
+    if rows is None:
+        return 0.0
+    if not isinstance(rows, list):
+        return None
+    total = 0.0
+    for row in rows:
+        if not isinstance(row, list) or not row:
+            continue
+        value = row[metric_index] if metric_index is not None and metric_index < len(row) else row[-1]
+        try:
+            total += float(value)
+        except (TypeError, ValueError):
+            return None
+    return total
+
+
+def analytics_window(as_of: datetime) -> tuple[str, str]:
+    end = to_et(as_of).date()
+    start = end - timedelta(days=WATCH_HOURS_WINDOW_DAYS)
+    return start.isoformat(), end.isoformat()
+
+
+def long_form_video_ids(videos: list[dict[str, Any]]) -> list[str]:
+    ids: list[str] = []
+    seen: set[str] = set()
+    for video in videos:
+        if not is_long_form_video(video):
+            continue
+        video_id = video.get("id")
+        if isinstance(video_id, str) and video_id and video_id not in seen:
+            seen.add(video_id)
+            ids.append(video_id)
+    return ids
+
+
+def query_long_form_minutes_by_content_type(
+    bearer: str,
+    start_date: str,
+    end_date: str,
+) -> tuple[float | None, bool]:
+    """Return (minutes, rejected). rejected is True when every content-type filter failed."""
+    rejected = False
+    for content_filter in YT_ANALYTICS_CONTENT_TYPE_FILTERS:
+        status, payload = query_analytics_report(
+            bearer,
+            {
+                "ids": "channel==MINE",
+                "startDate": start_date,
+                "endDate": end_date,
+                "metrics": "estimatedMinutesWatched",
+                "filters": content_filter,
+            },
+        )
+        if status == 200:
+            minutes = minutes_from_analytics_payload(payload)
+            if minutes is not None:
+                return minutes, False
+            return None, False
+        if status == 400:
+            rejected = True
+            continue
+        return None, False
+    return None, rejected
+
+
+def query_long_form_minutes_by_video(
+    bearer: str,
+    video_ids: list[str],
+    start_date: str,
+    end_date: str,
+) -> float | None:
+    if not video_ids:
+        return 0.0
+    total = 0.0
+    for offset in range(0, len(video_ids), YT_ANALYTICS_VIDEO_FILTER_LIMIT):
+        batch = video_ids[offset : offset + YT_ANALYTICS_VIDEO_FILTER_LIMIT]
+        status, payload = query_analytics_report(
+            bearer,
+            {
+                "ids": "channel==MINE",
+                "startDate": start_date,
+                "endDate": end_date,
+                "metrics": "estimatedMinutesWatched",
+                "dimensions": "video",
+                "filters": "video==" + ",".join(batch),
+            },
+        )
+        if status != 200:
+            return None
+        minutes = minutes_from_analytics_payload(payload)
+        if minutes is None:
+            return None
+        total += minutes
+    return total
+
+
+def fetch_channel_analytics_watch_hours(
+    channel: dict[str, Any],
+    videos: list[dict[str, Any]],
+    as_of: datetime,
+) -> dict[str, Any] | None:
+    slug = str(channel.get("slug") or "")
+    credentials = load_analytics_credentials()
+    if credentials is None:
+        return None
+    client_id, oauth_secret, tokens = credentials
+    refresh_token = tokens.get(slug)
+    if not refresh_token:
+        log(f"YouTube Analytics skipped for {slug}: no refresh token configured")
+        return None
+    bearer = exchange_refresh_token(client_id, oauth_secret, refresh_token, slug)
+    if not bearer:
+        return None
+    start_date, end_date = analytics_window(as_of)
+    minutes, rejected = query_long_form_minutes_by_content_type(bearer, start_date, end_date)
+    basis = WATCH_HOURS_ANALYTICS_BASIS
+    if minutes is None and rejected:
+        minutes = query_long_form_minutes_by_video(
+            bearer,
+            long_form_video_ids(videos),
+            start_date,
+            end_date,
+        )
+        basis = WATCH_HOURS_ANALYTICS_PER_VIDEO_BASIS
+    if minutes is None:
+        log(f"YouTube Analytics unavailable for {slug}: report query failed")
+        return None
+    hours = hours_from_minutes(minutes)
+    return {
+        "hours": hours,
+        "basis": basis,
+        "source": WATCH_HOURS_ANALYTICS_SOURCE,
+        "start_date": start_date,
+        "end_date": end_date,
+    }
+
+
+def watch_hours_slot(
+    channel: dict[str, Any],
+    videos: list[dict[str, Any]],
+    analytics: dict[str, Any] | None = None,
+) -> dict[str, Any]:
     long_form = [video for video in videos if is_long_form_video(video)]
-    if channel.get("status") == "Terminated" and not videos:
+    source = WATCH_HOURS_PUBLIC_SOURCE
+    if analytics and isinstance(analytics.get("hours"), (int, float)):
+        hours = analytics["hours"]
+        display = watch_hours_display(hours)
+        basis = str(analytics.get("basis") or WATCH_HOURS_ANALYTICS_BASIS)
+        source = str(analytics.get("source") or WATCH_HOURS_ANALYTICS_SOURCE)
+    elif channel.get("status") == "Terminated" and not videos:
         hours = None
         display = WATCH_HOURS_UNAVAILABLE
         basis = "terminated_no_public_metrics"
@@ -1140,11 +1476,12 @@ def watch_hours_slot(channel: dict[str, Any], videos: list[dict[str, Any]]) -> d
         basis = "no_public_long_form_uploads"
     progress_4000 = goal_progress(hours, WATCH_HOURS_TARGET_CURRENT)
     progress_8000 = goal_progress(hours, WATCH_HOURS_TARGET_FEB_2027)
-    return {
+    slot = {
         "hours": hours,
         "display": display,
         "long_form_uploads": len(long_form),
         "basis": basis,
+        "source": source,
         "target_4000": WATCH_HOURS_TARGET_CURRENT,
         "target_8000": WATCH_HOURS_TARGET_FEB_2027,
         "pct_4000": progress_4000["pct"],
@@ -1152,6 +1489,10 @@ def watch_hours_slot(channel: dict[str, Any], videos: list[dict[str, Any]]) -> d
         "remaining_4000": progress_4000["remaining"],
         "remaining_8000": progress_8000["remaining"],
     }
+    if analytics and analytics.get("start_date") and analytics.get("end_date"):
+        slot["start_date"] = analytics["start_date"]
+        slot["end_date"] = analytics["end_date"]
+    return slot
 
 
 def countdown_to_threshold(as_of: datetime) -> dict[str, Any]:
@@ -1208,7 +1549,11 @@ def compute_channel_monetization(
         "required_daily_pace": round(REQUIRED_DAILY_PACE + 1e-12, 2),
         "pace_ratio": pace_ratio,
         "pace_status": pace_status(avg_views_per_day),
-        "watch_hours": watch_hours_slot(channel, channel_videos),
+        "watch_hours": watch_hours_slot(
+            channel,
+            channel_videos,
+            fetch_channel_analytics_watch_hours(channel, channel_videos, as_of),
+        ),
         "shorts_uploads": sum(1 for video in channel_videos if is_short_video(video)),
         "long_form_uploads": sum(1 for video in channel_videos if is_long_form_video(video)),
     }
@@ -1226,6 +1571,25 @@ def closest_channel(rows: list[dict[str, Any]], key: str) -> dict[str, Any] | No
         key: best.get(key),
         "pct": best.get("subscribers_pct") if key == "subscribers" else best.get("shorts_views_pct"),
     }
+
+
+def watch_hours_basis_note(rows: list[dict[str, Any]]) -> str:
+    analytics_backed = any(
+        (row.get("watch_hours") or {}).get("source") == WATCH_HOURS_ANALYTICS_SOURCE
+        for row in rows
+    )
+    if analytics_backed:
+        return (
+            "Each YouTube channel is scored on its own. Rolling 90-day Shorts views "
+            "are estimated from public lifetime views and channel age. Long-form watch "
+            "hours use rolling 365-day YouTube Analytics when a channel is authorized; "
+            "otherwise public pages cannot expose watch hours."
+        )
+    return (
+        "Each YouTube channel is scored on its own. Rolling 90-day Shorts views "
+        "are estimated from public lifetime views and channel age. Watch hours "
+        "are not exposed on public YouTube pages."
+    )
 
 
 def compute_monetization(
@@ -1253,11 +1617,7 @@ def compute_monetization(
         "countdown": countdown_to_threshold(as_of),
         "closest_to_subscribers": closest_channel(rows, "subscribers"),
         "closest_to_shorts_views": closest_channel(rows, "rolling_90d_shorts_views"),
-        "basis_note": (
-            "Each YouTube channel is scored on its own. Rolling 90-day Shorts views "
-            "are estimated from public lifetime views and channel age. Watch hours "
-            "are not exposed on public YouTube pages."
-        ),
+        "basis_note": watch_hours_basis_note(rows),
         "channels": rows,
     }
 
@@ -1571,6 +1931,7 @@ def write_data(data: dict[str, Any]) -> None:
 
 
 def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
+    reset_analytics_state()
     pulled_at = now_et()
     existing_videos = {video["id"]: video for video in data.get("videos") or [] if video.get("id")}
     previous_uploads = {

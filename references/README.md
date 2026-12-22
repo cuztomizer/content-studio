@@ -94,4 +94,6 @@ A reference is something to learn from. It is logged here whether it did well or
 
 ## Public numbers only
 
-This repo is public. The library holds only what any signed-out visitor can see: views, likes, comments, subscribers, dates, durations. Nothing from YouTube Studio belongs here: no watch time, retention, impressions, click-through, viewer countries, demographics or revenue, for our channels or anyone else's. The script cannot read those numbers and no one should type them in.
+This repo is public. The reference library holds only what any signed-out visitor can see: views, likes, comments, subscribers, dates, durations. Do not put other creators' Studio numbers here, and do not put our retention, impressions, click-through, viewer countries, demographics, revenue, or earnings here.
+
+The one exception is channel-level YouTube Analytics watch-hour totals for this studio's own channels. Those rolling 365-day long-form totals may be published in [`docs/data.json`](../docs/data.json) and on the observability dashboard. Per-video watch time stays out of the repo.
