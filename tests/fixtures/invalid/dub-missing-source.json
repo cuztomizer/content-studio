@@ -1,0 +1,28 @@
+{
+  "channel_slug": "multiverso-que-pasaria-si",
+  "episode_id": "bad-missing-source",
+  "language": "es",
+  "format": "dub",
+  "is_dub": true,
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "es-DO-EmilioNeural"},
+    {"speaker": "Doctor Doom", "role": "character", "voice_id": "es-MX-JorgeNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "¿Y si el Doctor Doom dirigiera el DMV?"},
+    {"speaker": "Doctor Doom", "text": "Suscríbete... o enfrenta mi ira."}
+  ],
+  "closer": {
+    "text": "Suscríbete... o enfrenta mi ira.",
+    "speaker": "Doctor Doom"
+  },
+  "video": {
+    "caption_margins": {"left": 90, "right": 90},
+    "clips": [
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_bleed_9x16_subject_centered"}
+    ]
+  },
+  "audio": {
+    "qa_report": {"passed": true, "integrated_lufs": -14.0, "true_peak_dbtp": -1.2}
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "channel_slug": "nuvo-cuts",
+  "episode_id": "titans-kael-example",
+  "language": "en",
+  "format": "story",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"},
+    {"speaker": "Kael", "role": "character", "voice_id": "en-US-AndrewNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "Kael reached the frozen gate before the ash fell."},
+    {"speaker": "Kael", "text": "If we turn back now, the city burns."}
+  ],
+  "closer": null,
+  "video": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "caption_margins": {"left": 90, "right": 90},
+    "widescreen_framing": "full_bleed_9x16_subject_centered",
+    "clips": [
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_bleed_9x16_subject_centered"}
+    ]
+  },
+  "audio": {
+    "music_source": "youtube_audio_library",
+    "qa_report": {
+      "passed": true,
+      "integrated_lufs": -14.2,
+      "true_peak_dbtp": -1.3
+    }
+  }
+}

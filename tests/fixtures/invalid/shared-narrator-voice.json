@@ -1,0 +1,27 @@
+{
+  "channel_slug": "multiverse-what-ifs",
+  "episode_id": "bad-shared-voice",
+  "language": "en",
+  "format": "story",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"},
+    {"speaker": "Doctor Doom", "role": "character", "voice_id": "en-US-BrianMultilingualNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "What if Doctor Doom ran the DMV?"},
+    {"speaker": "Doctor Doom", "text": "Subscribe... or face my displeasure."}
+  ],
+  "closer": {
+    "text": "Subscribe... or face my displeasure.",
+    "speaker": "Doctor Doom"
+  },
+  "video": {
+    "caption_margins": {"left": 90, "right": 90},
+    "clips": [
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_bleed_9x16_subject_centered"}
+    ]
+  },
+  "audio": {
+    "qa_report": {"passed": true, "integrated_lufs": -14.0, "true_peak_dbtp": -1.2}
+  }
+}
