@@ -1,6 +1,6 @@
 {
- "refreshed": "Dec 22, 2026 12:00 AM ET",
- "refreshed_iso": "2026-12-22T00:00:36.716097-05:00",
+ "refreshed": "Dec 22, 2026 12:38 AM ET",
+ "refreshed_iso": "2026-12-22T00:38:54.256427-05:00",
  "source": "Public YouTube channel About pages, public RSS feeds, channel listings, and public watch-page metadata, pulled live.",
  "kpis": {
   "active_channels": 5,
@@ -37,12 +37,12 @@
    "subscribers": 90,
    "subscribers_text": "90 subscribers",
    "total_views": 40187,
-   "video_count": 24,
+   "video_count": 1,
    "joined": "Dec 5, 2026",
    "url": "https://www.youtube.com/channel/UCRbYHjbJT5u35Bpfda4BSUA",
    "tracked_videos": 24,
-   "sum_video_views": 49022,
-   "sum_likes": 1282,
+   "sum_video_views": 49038,
+   "sum_likes": 1283,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverse-what-ifs/STYLE_GUIDE.md",
    "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverse-what-ifs/RUNBOOK.md",
    "note": "Leaning further into hybrid MCU movie clips + real comic panels, blended with storyline. OneDrive MCU Clip Vault seeded: 13 official HD trailers/clips across 10 character folders (Content Studio/MCU Clip Vault). Adapting proven viral story concepts (e.g. Ghost Rider / Doctor Doom) into original Shorts and 8–9 min long-form videos. Avengers: Doomsday spoiler Shorts carry a DOOMSDAY SPOILER ALERT thumbnail badge."
@@ -63,7 +63,7 @@
    "joined": "Dec 12, 2026",
    "url": "https://www.youtube.com/channel/UCp8SHsP4AfOUDWulrz1nRyQ",
    "tracked_videos": 5,
-   "sum_video_views": 405,
+   "sum_video_views": 406,
    "sum_likes": 19,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/crossover-clash/STYLE_GUIDE.md",
    "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/crossover-clash/RUNBOOK.md"
@@ -84,8 +84,8 @@
    "joined": "Dec 14, 2026",
    "url": "https://www.youtube.com/channel/UCXJit2g4C45BTTIlIadGiVQ",
    "tracked_videos": 5,
-   "sum_video_views": 6081,
-   "sum_likes": 249,
+   "sum_video_views": 6091,
+   "sum_likes": 250,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverso-que-pasaria-si/STYLE_GUIDE.md",
    "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverso-que-pasaria-si/RUNBOOK.md",
    "note": "Strict mirror of Multiverse What Ifs: identical video and visuals, only the Spanish audio track and captions are swapped. Serials always start from Part 1."
@@ -243,8 +243,8 @@
    "type": "Short",
    "published": "2026-12-20",
    "published_time": "17:00",
-   "views": 3820,
-   "likes": 119,
+   "views": 3836,
+   "likes": 120,
    "comments": 3,
    "duration": 61,
    "url": "https://www.youtube.com/shorts/gal9mz0FYYo"
@@ -257,7 +257,7 @@
    "type": "Short",
    "published": "2026-12-20",
    "published_time": "08:28",
-   "views": 92,
+   "views": 93,
    "likes": 3,
    "comments": 1,
    "duration": 45,
@@ -271,8 +271,8 @@
    "type": "Short",
    "published": "2026-12-20",
    "published_time": "08:25",
-   "views": 2051,
-   "likes": 68,
+   "views": 2060,
+   "likes": 69,
    "comments": 1,
    "duration": 66,
    "url": "https://www.youtube.com/shorts/n15KaDiZT8M"
@@ -439,7 +439,7 @@
    "type": "Short",
    "published": "2026-12-16",
    "published_time": "21:26",
-   "views": 186,
+   "views": 187,
    "likes": 10,
    "comments": 1,
    "duration": 43,
@@ -1561,7 +1561,7 @@
   "lip_sync": "No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing."
  },
  "analytics": {
-  "pulled_at_et": "2026-12-22T00:00:36-05:00",
+  "pulled_at_et": "2026-12-22T00:38:54-05:00",
   "source": "Public YouTube video metadata (lifetime views, likes, comments per upload) and public channel About pages.",
   "basis_note": "Views are each upload's lifetime views as of the pull time, plotted by the date the upload was published (ET). They are not daily views or impressions. Newer uploads have had less time to collect views.",
   "moving_average_window": 3,
@@ -2018,7 +2018,7 @@
     "title": "Doom vs el Elfo en el Estante 🎄 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-16T21:26:52-05:00",
-    "views": 186,
+    "views": 187,
     "likes": 10,
     "comments": 1,
     "duration_s": 43,
@@ -2162,8 +2162,8 @@
     "title": "¿Red Hulk vs Doom en Battleworld? 🔥",
     "format": "Short",
     "published_at_et": "2026-12-20T08:25:08-05:00",
-    "views": 2051,
-    "likes": 68,
+    "views": 2060,
+    "likes": 69,
     "comments": 1,
     "duration_s": 66,
     "url": "https://www.youtube.com/shorts/n15KaDiZT8M"
@@ -2174,7 +2174,7 @@
     "title": "Spider-Man vs Batman: Who Wins? 💥",
     "format": "Short",
     "published_at_et": "2026-12-20T08:28:34-05:00",
-    "views": 92,
+    "views": 93,
     "likes": 3,
     "comments": 1,
     "duration_s": 45,
@@ -2186,8 +2186,8 @@
     "title": "Rune King Thor vs Doom?! #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-20T17:00:20-05:00",
-    "views": 3820,
-    "likes": 119,
+    "views": 3836,
+    "likes": 120,
     "comments": 3,
     "duration_s": 61,
     "url": "https://www.youtube.com/shorts/gal9mz0FYYo"
@@ -2213,18 +2213,18 @@
      "uploads": 24,
      "shorts": 23,
      "long_form": 1,
-     "sum_views": 49022,
-     "avg_views_per_upload": 2042.6,
+     "sum_views": 49038,
+     "avg_views_per_upload": 2043.3,
      "median_views": 1070,
-     "sum_likes_known": 1282,
+     "sum_likes_known": 1283,
      "likes_unknown_uploads": 0,
      "like_rate_pct": 2.62,
      "like_rate_basis_uploads": 24,
      "sum_comments_known": 34,
      "comments_unknown_uploads": 0,
-     "engagement_rate_pct": 2.68,
+     "engagement_rate_pct": 2.69,
      "avg_duration_s": 64.4,
-     "shorts_views": 48942,
+     "shorts_views": 48958,
      "long_form_views": 80,
      "first_upload_et": "2026-12-05T22:34:50-05:00",
      "latest_upload_et": "2026-12-21T07:00:09-05:00",
@@ -2252,8 +2252,8 @@
       {
        "id": "gal9mz0FYYo",
        "title": "Rune King Thor vs Doom?! #Shorts",
-       "views": 3820,
-       "likes": 119,
+       "views": 3836,
+       "likes": 120,
        "published_at_et": "2026-12-20T17:00:20-05:00",
        "channel_slug": "multiverse-what-ifs"
       },
@@ -2322,9 +2322,9 @@
      },
      "recent_half": {
       "uploads": 12,
-      "avg_views": 3188.7
+      "avg_views": 3190.0
      },
-     "recent_vs_earlier_pct": 255.7
+     "recent_vs_earlier_pct": 255.8
     }
    },
    "crossover-clash": {
@@ -2334,25 +2334,25 @@
      "uploads": 5,
      "shorts": 5,
      "long_form": 0,
-     "sum_views": 405,
-     "avg_views_per_upload": 81.0,
+     "sum_views": 406,
+     "avg_views_per_upload": 81.2,
      "median_views": 90,
      "sum_likes_known": 19,
      "likes_unknown_uploads": 0,
-     "like_rate_pct": 4.69,
+     "like_rate_pct": 4.68,
      "like_rate_basis_uploads": 5,
      "sum_comments_known": 5,
      "comments_unknown_uploads": 0,
-     "engagement_rate_pct": 5.93,
+     "engagement_rate_pct": 5.91,
      "avg_duration_s": 37.4,
-     "shorts_views": 405,
+     "shorts_views": 406,
      "long_form_views": 0,
      "first_upload_et": "2026-12-13T11:11:24-05:00",
      "latest_upload_et": "2026-12-20T08:28:34-05:00",
      "active_span_days": 6.9,
      "uploads_per_week": 5.07,
      "median_gap_hours": 45.4,
-     "days_since_latest_upload": 1.6,
+     "days_since_latest_upload": 1.7,
      "top_performers": [
       {
        "id": "F3ZU7bJy8SA",
@@ -2365,7 +2365,7 @@
       {
        "id": "5M6tQriS3LQ",
        "title": "Spider-Man vs Batman: Who Wins? 💥",
-       "views": 92,
+       "views": 93,
        "likes": 3,
        "published_at_et": "2026-12-20T08:28:34-05:00",
        "channel_slug": "crossover-clash"
@@ -2423,7 +2423,7 @@
       {
        "id": "5M6tQriS3LQ",
        "title": "Spider-Man vs Batman: Who Wins? 💥",
-       "views": 92,
+       "views": 93,
        "likes": 3,
        "published_at_et": "2026-12-20T08:28:34-05:00",
        "channel_slug": "crossover-clash"
@@ -2443,9 +2443,9 @@
      },
      "recent_half": {
       "uploads": 2,
-      "avg_views": 91.0
+      "avg_views": 91.5
      },
-     "recent_vs_earlier_pct": 287.2
+     "recent_vs_earlier_pct": 289.4
     }
    },
    "multiverso-que-pasaria-si": {
@@ -2455,31 +2455,31 @@
      "uploads": 5,
      "shorts": 5,
      "long_form": 0,
-     "sum_views": 6081,
-     "avg_views_per_upload": 1216.2,
+     "sum_views": 6091,
+     "avg_views_per_upload": 1218.2,
      "median_views": 1307,
-     "sum_likes_known": 249,
+     "sum_likes_known": 250,
      "likes_unknown_uploads": 0,
-     "like_rate_pct": 4.09,
+     "like_rate_pct": 4.1,
      "like_rate_basis_uploads": 5,
      "sum_comments_known": 5,
      "comments_unknown_uploads": 0,
-     "engagement_rate_pct": 4.18,
+     "engagement_rate_pct": 4.19,
      "avg_duration_s": 44.8,
-     "shorts_views": 6081,
+     "shorts_views": 6091,
      "long_form_views": 0,
      "first_upload_et": "2026-12-16T21:26:52-05:00",
      "latest_upload_et": "2026-12-20T08:25:08-05:00",
      "active_span_days": 3.5,
      "uploads_per_week": 10.0,
      "median_gap_hours": 20.3,
-     "days_since_latest_upload": 1.6,
+     "days_since_latest_upload": 1.7,
      "top_performers": [
       {
        "id": "n15KaDiZT8M",
        "title": "¿Red Hulk vs Doom en Battleworld? 🔥",
-       "views": 2051,
-       "likes": 68,
+       "views": 2060,
+       "likes": 69,
        "published_at_et": "2026-12-20T08:25:08-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
       },
@@ -2510,7 +2510,7 @@
       {
        "id": "LxgsTWnu-uk",
        "title": "Doom vs el Elfo en el Estante 🎄 #Shorts",
-       "views": 186,
+       "views": 187,
        "likes": 10,
        "published_at_et": "2026-12-16T21:26:52-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
@@ -2520,7 +2520,7 @@
       {
        "id": "LxgsTWnu-uk",
        "title": "Doom vs el Elfo en el Estante 🎄 #Shorts",
-       "views": 186,
+       "views": 187,
        "likes": 10,
        "published_at_et": "2026-12-16T21:26:52-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
@@ -2552,21 +2552,21 @@
       {
        "id": "n15KaDiZT8M",
        "title": "¿Red Hulk vs Doom en Battleworld? 🔥",
-       "views": 2051,
-       "likes": 68,
+       "views": 2060,
+       "likes": 69,
        "published_at_et": "2026-12-20T08:25:08-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
       }
      ],
      "earlier_half": {
       "uploads": 2,
-      "avg_views": 746.5
+      "avg_views": 747.0
      },
      "recent_half": {
       "uploads": 2,
-      "avg_views": 1537.5
+      "avg_views": 1542.0
      },
-     "recent_vs_earlier_pct": 106.0
+     "recent_vs_earlier_pct": 106.4
     }
    },
    "nuvo-cuts": {
@@ -2720,7 +2720,7 @@
      "active_span_days": 7.6,
      "uploads_per_week": 7.37,
      "median_gap_hours": 29.7,
-     "days_since_latest_upload": 15.6,
+     "days_since_latest_upload": 15.7,
      "top_performers": [
       {
        "id": "jBHAQ9L9OW0",
@@ -2837,10 +2837,10 @@
     "uploads": 53,
     "shorts": 52,
     "long_form": 1,
-    "sum_views": 56310,
-    "avg_views_per_upload": 1062.5,
+    "sum_views": 56337,
+    "avg_views_per_upload": 1063.0,
     "median_views": 180,
-    "sum_likes_known": 1586,
+    "sum_likes_known": 1588,
     "likes_unknown_uploads": 0,
     "like_rate_pct": 2.82,
     "like_rate_basis_uploads": 53,
@@ -2848,7 +2848,7 @@
     "comments_unknown_uploads": 0,
     "engagement_rate_pct": 2.92,
     "avg_duration_s": 55.9,
-    "shorts_views": 56230,
+    "shorts_views": 56257,
     "long_form_views": 80,
     "first_upload_et": "2026-11-20T11:43:29-05:00",
     "latest_upload_et": "2026-12-21T07:00:09-05:00",
@@ -2876,16 +2876,16 @@
      {
       "id": "gal9mz0FYYo",
       "title": "Rune King Thor vs Doom?! #Shorts",
-      "views": 3820,
-      "likes": 119,
+      "views": 3836,
+      "likes": 120,
       "published_at_et": "2026-12-20T17:00:20-05:00",
       "channel_slug": "multiverse-what-ifs"
      },
      {
       "id": "n15KaDiZT8M",
       "title": "¿Red Hulk vs Doom en Battleworld? 🔥",
-      "views": 2051,
-      "likes": 68,
+      "views": 2060,
+      "likes": 69,
       "published_at_et": "2026-12-20T08:25:08-05:00",
       "channel_slug": "multiverso-que-pasaria-si"
      },
@@ -2946,14 +2946,14 @@
     },
     "recent_half": {
      "uploads": 26,
-     "avg_views": 1784.6
+     "avg_views": 1785.7
     },
-    "recent_vs_earlier_pct": 453.9
+    "recent_vs_earlier_pct": 454.2
    }
   }
  },
  "production_competition": {
-  "as_of_et": "2026-12-22T00:00:36-05:00",
+  "as_of_et": "2026-12-22T00:38:54-05:00",
   "description": "Head-to-head 2-vs-2 production eval: shared 4-station production line vs self-contained per-channel bots. Judged on output quality, redo rate, and YouTube views.",
   "four_station_production_line": {
    "channels": [
@@ -2964,23 +2964,23 @@
     "multiverse-what-ifs": {
      "subscribers": 90,
      "channel_views": 40187,
-     "public_uploads": 24,
-     "sum_likes": 1282
+     "public_uploads": 1,
+     "sum_likes": 1283
     },
     "multiverso-que-pasaria-si": {
      "subscribers": 13,
      "channel_views": 5970,
      "public_uploads": 5,
-     "sum_likes": 249
+     "sum_likes": 250
     }
    },
    "subscribers": 103,
    "channel_views": 46157,
-   "sum_video_views": 55103,
-   "public_uploads": 29,
+   "sum_video_views": 55129,
+   "public_uploads": 6,
    "uploads_last_7_days": 16,
    "uploads_today": 0,
-   "sum_likes": 1531,
+   "sum_likes": 1533,
    "first_pass_qa_pass_rate": null,
    "redo_count": null
   },
@@ -3005,7 +3005,7 @@
    },
    "subscribers": 3,
    "channel_views": 367,
-   "sum_video_views": 405,
+   "sum_video_views": 406,
    "public_uploads": 5,
    "uploads_last_7_days": 3,
    "uploads_today": 0,
@@ -3020,7 +3020,7 @@
   "shorts_views_target": 20000000,
   "window_days": 90,
   "long_form_watch_hours_target": 4000,
-  "current_public_shorts_views_all_channels": 56230,
+  "current_public_shorts_views_all_channels": 56257,
   "note": "Current figure is the sum of lifetime public views on tracked Shorts across all studio YouTube channels, not a rolling 90-day Shorts-feed count."
  },
  "weekly_schedule": {
@@ -3052,5 +3052,313 @@
    "comics_lane_truth": "7:00 AM: Secret Wars (2015) #3–#7 in order; 5:00 PM: Battleworld domains + 1984 vs 2015 Secret Wars; Sunday: stitch Parts 1–5 into a long-form compilation for watch hours"
   },
   "status": "Proposed plan pending Gabriel's lock-in."
+ },
+ "monetization": {
+  "as_of_et": "2026-12-22T00:38:54-05:00",
+  "threshold_date": "2027-02-01",
+  "threshold_note": "Starting Feb 1, 2027, new YouTube Partner Program applicants need 1,000 subscribers plus either 20 million qualified Shorts views in 90 days or 8,000 qualified watch hours in 365 days. Until then the public entry path remains 1,000 subscribers plus 10 million Shorts views or 4,000 watch hours.",
+  "subscribers_target": 1000,
+  "shorts_views_target": 20000000,
+  "window_days": 90,
+  "required_daily_pace": 222222.22,
+  "watch_hours_target_current": 4000,
+  "watch_hours_target_feb_2027": 8000,
+  "countdown": {
+   "target_date": "2027-02-01",
+   "target_label": "Feb 1, 2027",
+   "days": 40,
+   "hours": 23,
+   "seconds_remaining": 3540065
+  },
+  "closest_to_subscribers": {
+   "slug": "multiverse-what-ifs",
+   "name": "Multiverse What Ifs",
+   "handle": "@MultiverseWhatIfs",
+   "subscribers": 90,
+   "pct": 9.0
+  },
+  "closest_to_shorts_views": {
+   "slug": "multiverse-what-ifs",
+   "name": "Multiverse What Ifs",
+   "handle": "@MultiverseWhatIfs",
+   "rolling_90d_shorts_views": 48958,
+   "pct": 0.2448
+  },
+  "basis_note": "Each YouTube channel is scored on its own. Rolling 90-day Shorts views are estimated from public lifetime views and channel age. Watch hours are not exposed on public YouTube pages.",
+  "channels": [
+   {
+    "slug": "multiverse-what-ifs",
+    "name": "Multiverse What Ifs",
+    "handle": "@MultiverseWhatIfs",
+    "status": "Active",
+    "url": "https://www.youtube.com/channel/UCRbYHjbJT5u35Bpfda4BSUA",
+    "joined": "Dec 5, 2026",
+    "channel_age_days": 17,
+    "active_window_days": 17,
+    "subscribers": 90,
+    "subscribers_hidden": false,
+    "subscribers_target": 1000,
+    "subscribers_pct": 9.0,
+    "subscribers_remaining": 910,
+    "rolling_90d_shorts_views": 48958,
+    "rolling_90d_method": "lifetime_public_shorts_views",
+    "rolling_90d_note": "Channel is 90 days old or younger, so public lifetime Shorts views equal the rolling 90-day window.",
+    "shorts_views_target": 20000000,
+    "shorts_views_pct": 0.2448,
+    "shorts_views_remaining": 19951042,
+    "avg_views_per_day": 2879.9,
+    "required_daily_pace": 222222.22,
+    "pace_ratio": 0.013,
+    "pace_status": "behind",
+    "watch_hours": {
+     "hours": null,
+     "display": "N/A — public API",
+     "long_form_uploads": 1,
+     "basis": "public_api_does_not_expose_watch_hours",
+     "target_4000": 4000,
+     "target_8000": 8000,
+     "pct_4000": null,
+     "pct_8000": null,
+     "remaining_4000": null,
+     "remaining_8000": null
+    },
+    "shorts_uploads": 23,
+    "long_form_uploads": 1
+   },
+   {
+    "slug": "crossover-clash",
+    "name": "Crossover Clash",
+    "handle": "@CrossoverClashes",
+    "status": "Active",
+    "url": "https://www.youtube.com/channel/UCp8SHsP4AfOUDWulrz1nRyQ",
+    "joined": "Dec 12, 2026",
+    "channel_age_days": 10,
+    "active_window_days": 10,
+    "subscribers": 3,
+    "subscribers_hidden": false,
+    "subscribers_target": 1000,
+    "subscribers_pct": 0.3,
+    "subscribers_remaining": 997,
+    "rolling_90d_shorts_views": 406,
+    "rolling_90d_method": "lifetime_public_shorts_views",
+    "rolling_90d_note": "Channel is 90 days old or younger, so public lifetime Shorts views equal the rolling 90-day window.",
+    "shorts_views_target": 20000000,
+    "shorts_views_pct": 0.002,
+    "shorts_views_remaining": 19999594,
+    "avg_views_per_day": 40.6,
+    "required_daily_pace": 222222.22,
+    "pace_ratio": 0.0002,
+    "pace_status": "behind",
+    "watch_hours": {
+     "hours": 0,
+     "display": "0h",
+     "long_form_uploads": 0,
+     "basis": "no_public_long_form_uploads",
+     "target_4000": 4000,
+     "target_8000": 8000,
+     "pct_4000": 0.0,
+     "pct_8000": 0.0,
+     "remaining_4000": 4000,
+     "remaining_8000": 8000
+    },
+    "shorts_uploads": 5,
+    "long_form_uploads": 0
+   },
+   {
+    "slug": "multiverso-que-pasaria-si",
+    "name": "Multiverso ¿Qué Pasaría Si?",
+    "handle": "@MultiversoQuePasariaSi",
+    "status": "Active",
+    "url": "https://www.youtube.com/channel/UCXJit2g4C45BTTIlIadGiVQ",
+    "joined": "Dec 14, 2026",
+    "channel_age_days": 8,
+    "active_window_days": 8,
+    "subscribers": 13,
+    "subscribers_hidden": false,
+    "subscribers_target": 1000,
+    "subscribers_pct": 1.3,
+    "subscribers_remaining": 987,
+    "rolling_90d_shorts_views": 6091,
+    "rolling_90d_method": "lifetime_public_shorts_views",
+    "rolling_90d_note": "Channel is 90 days old or younger, so public lifetime Shorts views equal the rolling 90-day window.",
+    "shorts_views_target": 20000000,
+    "shorts_views_pct": 0.0305,
+    "shorts_views_remaining": 19993909,
+    "avg_views_per_day": 761.4,
+    "required_daily_pace": 222222.22,
+    "pace_ratio": 0.0034,
+    "pace_status": "behind",
+    "watch_hours": {
+     "hours": 0,
+     "display": "0h",
+     "long_form_uploads": 0,
+     "basis": "no_public_long_form_uploads",
+     "target_4000": 4000,
+     "target_8000": 8000,
+     "pct_4000": 0.0,
+     "pct_8000": 0.0,
+     "remaining_4000": 4000,
+     "remaining_8000": 8000
+    },
+    "shorts_uploads": 5,
+    "long_form_uploads": 0
+   },
+   {
+    "slug": "comics-lane-truth",
+    "name": "Comics Lane Truth",
+    "handle": "@comicslanetruth",
+    "status": "Active",
+    "url": "https://www.youtube.com/channel/UC0sx8Nhw-RDfvFj2TK7yDmg",
+    "joined": "Dec 19, 2026",
+    "channel_age_days": 3,
+    "active_window_days": 3,
+    "subscribers": null,
+    "subscribers_hidden": true,
+    "subscribers_target": 1000,
+    "subscribers_pct": null,
+    "subscribers_remaining": null,
+    "rolling_90d_shorts_views": 0,
+    "rolling_90d_method": "lifetime_public_shorts_views",
+    "rolling_90d_note": "Channel is 90 days old or younger, so public lifetime Shorts views equal the rolling 90-day window.",
+    "shorts_views_target": 20000000,
+    "shorts_views_pct": 0.0,
+    "shorts_views_remaining": 20000000,
+    "avg_views_per_day": 0.0,
+    "required_daily_pace": 222222.22,
+    "pace_ratio": 0.0,
+    "pace_status": "behind",
+    "watch_hours": {
+     "hours": 0,
+     "display": "0h",
+     "long_form_uploads": 0,
+     "basis": "no_public_long_form_uploads",
+     "target_4000": 4000,
+     "target_8000": 8000,
+     "pct_4000": 0.0,
+     "pct_8000": 0.0,
+     "remaining_4000": 4000,
+     "remaining_8000": 8000
+    },
+    "shorts_uploads": 0,
+    "long_form_uploads": 0
+   },
+   {
+    "slug": "nuvo-cuts",
+    "name": "Nuvo Cuts",
+    "handle": "@Nuvocuts",
+    "status": "On hold",
+    "url": "https://www.youtube.com/channel/UCftHhEWVfIMmV73M3w5LLbQ",
+    "joined": "Nov 19, 2026",
+    "channel_age_days": 33,
+    "active_window_days": 33,
+    "subscribers": 3,
+    "subscribers_hidden": false,
+    "subscribers_target": 1000,
+    "subscribers_pct": 0.3,
+    "subscribers_remaining": 997,
+    "rolling_90d_shorts_views": 584,
+    "rolling_90d_method": "lifetime_public_shorts_views",
+    "rolling_90d_note": "Channel is 90 days old or younger, so public lifetime Shorts views equal the rolling 90-day window.",
+    "shorts_views_target": 20000000,
+    "shorts_views_pct": 0.0029,
+    "shorts_views_remaining": 19999416,
+    "avg_views_per_day": 17.7,
+    "required_daily_pace": 222222.22,
+    "pace_ratio": 0.0001,
+    "pace_status": "behind",
+    "watch_hours": {
+     "hours": 0,
+     "display": "0h",
+     "long_form_uploads": 0,
+     "basis": "no_public_long_form_uploads",
+     "target_4000": 4000,
+     "target_8000": 8000,
+     "pct_4000": 0.0,
+     "pct_8000": 0.0,
+     "remaining_4000": 4000,
+     "remaining_8000": 8000
+    },
+    "shorts_uploads": 11,
+    "long_form_uploads": 0
+   },
+   {
+    "slug": "history-after-dark",
+    "name": "History After Dark with Scarlett",
+    "handle": "@scarlettafterdk",
+    "status": "Active",
+    "url": "https://www.youtube.com/channel/UCOeJJOUjCIfP3jWyQg1xHig",
+    "joined": "Nov 28, 2026",
+    "channel_age_days": 24,
+    "active_window_days": 24,
+    "subscribers": 3,
+    "subscribers_hidden": false,
+    "subscribers_target": 1000,
+    "subscribers_pct": 0.3,
+    "subscribers_remaining": 997,
+    "rolling_90d_shorts_views": 218,
+    "rolling_90d_method": "lifetime_public_shorts_views",
+    "rolling_90d_note": "Channel is 90 days old or younger, so public lifetime Shorts views equal the rolling 90-day window.",
+    "shorts_views_target": 20000000,
+    "shorts_views_pct": 0.0011,
+    "shorts_views_remaining": 19999782,
+    "avg_views_per_day": 9.1,
+    "required_daily_pace": 222222.22,
+    "pace_ratio": 0.0,
+    "pace_status": "behind",
+    "watch_hours": {
+     "hours": 0,
+     "display": "0h",
+     "long_form_uploads": 0,
+     "basis": "no_public_long_form_uploads",
+     "target_4000": 4000,
+     "target_8000": 8000,
+     "pct_4000": 0.0,
+     "pct_8000": 0.0,
+     "remaining_4000": 4000,
+     "remaining_8000": 8000
+    },
+    "shorts_uploads": 8,
+    "long_form_uploads": 0
+   },
+   {
+    "slug": "flipped-classics",
+    "name": "Flipped Classics",
+    "handle": "@FlippedClassics",
+    "status": "Terminated",
+    "url": "https://www.youtube.com/channel/UCFwT76Tt8cUklmo49_TJo8Q",
+    "joined": null,
+    "channel_age_days": null,
+    "active_window_days": null,
+    "subscribers": null,
+    "subscribers_hidden": true,
+    "subscribers_target": 1000,
+    "subscribers_pct": null,
+    "subscribers_remaining": null,
+    "rolling_90d_shorts_views": 0,
+    "rolling_90d_method": "lifetime_public_shorts_views",
+    "rolling_90d_note": "Channel age is not publicly available, so this uses public lifetime Shorts views.",
+    "shorts_views_target": 20000000,
+    "shorts_views_pct": 0.0,
+    "shorts_views_remaining": 20000000,
+    "avg_views_per_day": null,
+    "required_daily_pace": 222222.22,
+    "pace_ratio": null,
+    "pace_status": "no_data",
+    "watch_hours": {
+     "hours": null,
+     "display": "N/A — public API",
+     "long_form_uploads": 0,
+     "basis": "terminated_no_public_metrics",
+     "target_4000": 4000,
+     "target_8000": 8000,
+     "pct_4000": null,
+     "pct_8000": null,
+     "remaining_4000": null,
+     "remaining_8000": null
+    },
+    "shorts_uploads": 0,
+    "long_form_uploads": 0
+   }
+  ]
  }
 }

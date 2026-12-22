@@ -52,6 +52,16 @@ SOURCE_TEXT = (
     "and public watch-page metadata, pulled live."
 )
 
+SUBSCRIBERS_TARGET = 1_000
+SHORTS_VIEWS_TARGET = 20_000_000
+ROLLING_WINDOW_DAYS = 90
+WATCH_HOURS_TARGET_CURRENT = 4_000
+WATCH_HOURS_TARGET_FEB_2027 = 8_000
+REQUIRED_DAILY_PACE = SHORTS_VIEWS_TARGET / ROLLING_WINDOW_DAYS
+YPP_THRESHOLD_AT = datetime(2027, 2, 1, tzinfo=ET_TZ)
+WATCH_HOURS_UNAVAILABLE = "N/A — public API"
+JOINED_DATE_FORMATS = ("%b %d, %Y", "%B %d, %Y")
+
 
 class FetchError(Exception):
     """Raised when a public YouTube fetch fails after retries."""
@@ -847,6 +857,260 @@ def update_production_competition(
     competition["as_of_et"] = pulled_at.replace(microsecond=0).isoformat()
 
 
+def parse_joined_date(value: Any) -> datetime | None:
+    if not value:
+        return None
+    text = str(value).strip()
+    for fmt in JOINED_DATE_FORMATS:
+        try:
+            return datetime.strptime(text, fmt).replace(tzinfo=ET_TZ)
+        except ValueError:
+            continue
+    return None
+
+
+def parse_video_published(video: dict[str, Any]) -> datetime | None:
+    raw = video.get("published_at_et")
+    if raw:
+        try:
+            return to_et(datetime.fromisoformat(str(raw)))
+        except ValueError:
+            pass
+    published = video.get("published")
+    if not published:
+        return None
+    time_part = video.get("published_time") or "00:00"
+    try:
+        return datetime.fromisoformat(f"{published}T{time_part}:00").replace(tzinfo=ET_TZ)
+    except ValueError:
+        return None
+
+
+def is_long_form_video(video: dict[str, Any]) -> bool:
+    return video.get("format") == "Long-form" or video.get("type") == "Video"
+
+
+def is_short_video(video: dict[str, Any]) -> bool:
+    return not is_long_form_video(video)
+
+
+def first_upload_at(videos: list[dict[str, Any]]) -> datetime | None:
+    dates = [parsed for parsed in (parse_video_published(video) for video in videos) if parsed]
+    return min(dates) if dates else None
+
+
+def channel_age_days(
+    channel: dict[str, Any],
+    videos: list[dict[str, Any]],
+    as_of: datetime,
+) -> int | None:
+    start = parse_joined_date(channel.get("joined")) or first_upload_at(videos)
+    if not start:
+        return None
+    days = (to_et(as_of).date() - to_et(start).date()).days
+    return max(days, 1)
+
+
+def rolling_90d_shorts_views(
+    videos: list[dict[str, Any]],
+    as_of: datetime,
+    age_days: int | None,
+) -> tuple[int, str, str]:
+    """Estimate rolling 90-day Shorts views from public lifetime video views.
+
+    Channels that are 90 days old or younger have existed entirely inside the
+    current window, so lifetime public Shorts views equal the rolling total.
+    Older channels can only be approximated from Shorts published in the window,
+    because public pages do not expose views accrued on older Shorts.
+    """
+    shorts = [video for video in videos if is_short_video(video)]
+    if age_days is None or age_days <= ROLLING_WINDOW_DAYS:
+        views = sum(int(video.get("views") or 0) for video in shorts)
+        note = (
+            "Channel age is not publicly available, so this uses public lifetime Shorts views."
+            if age_days is None
+            else "Channel is 90 days old or younger, so public lifetime Shorts views equal the rolling 90-day window."
+        )
+        return (
+            views,
+            "lifetime_public_shorts_views",
+            note,
+        )
+    window_start = to_et(as_of) - timedelta(days=ROLLING_WINDOW_DAYS)
+    in_window = []
+    for video in shorts:
+        published = parse_video_published(video)
+        if published is None or published >= window_start:
+            in_window.append(video)
+    views = sum(int(video.get("views") or 0) for video in in_window)
+    return (
+        views,
+        "shorts_published_in_last_90_days",
+        "Public pages do not expose views accrued in the last 90 days on older Shorts, so this uses lifetime views of Shorts published in the window.",
+    )
+
+
+def goal_progress(current: int | float | None, target: int | float) -> dict[str, Any]:
+    if current is None or not isinstance(current, (int, float)):
+        return {"current": None, "target": target, "pct": None, "remaining": None}
+    current_value = float(current)
+    remaining = max(0.0, float(target) - current_value)
+    pct_complete = 0.0 if not target else min(100.0, 100.0 * current_value / float(target))
+    remaining_out: int | float = int(remaining) if remaining == int(remaining) else round(remaining, 1)
+    return {
+        "current": int(current_value) if current_value == int(current_value) else current_value,
+        "target": target,
+        "pct": round(pct_complete + 1e-12, 4),
+        "remaining": remaining_out,
+    }
+
+
+def pace_status(avg_views_per_day: float | None, required: float = REQUIRED_DAILY_PACE) -> str:
+    if avg_views_per_day is None:
+        return "no_data"
+    if avg_views_per_day >= required:
+        return "ahead"
+    return "behind"
+
+
+def watch_hours_slot(channel: dict[str, Any], videos: list[dict[str, Any]]) -> dict[str, Any]:
+    long_form = [video for video in videos if is_long_form_video(video)]
+    if channel.get("status") == "Terminated" and not videos:
+        hours = None
+        display = WATCH_HOURS_UNAVAILABLE
+        basis = "terminated_no_public_metrics"
+    elif long_form:
+        hours = None
+        display = WATCH_HOURS_UNAVAILABLE
+        basis = "public_api_does_not_expose_watch_hours"
+    else:
+        hours = 0
+        display = "0h"
+        basis = "no_public_long_form_uploads"
+    progress_4000 = goal_progress(hours, WATCH_HOURS_TARGET_CURRENT)
+    progress_8000 = goal_progress(hours, WATCH_HOURS_TARGET_FEB_2027)
+    return {
+        "hours": hours,
+        "display": display,
+        "long_form_uploads": len(long_form),
+        "basis": basis,
+        "target_4000": WATCH_HOURS_TARGET_CURRENT,
+        "target_8000": WATCH_HOURS_TARGET_FEB_2027,
+        "pct_4000": progress_4000["pct"],
+        "pct_8000": progress_8000["pct"],
+        "remaining_4000": progress_4000["remaining"],
+        "remaining_8000": progress_8000["remaining"],
+    }
+
+
+def countdown_to_threshold(as_of: datetime) -> dict[str, Any]:
+    remaining = YPP_THRESHOLD_AT - to_et(as_of)
+    total_seconds = max(0, int(remaining.total_seconds()))
+    return {
+        "target_date": "2027-02-01",
+        "target_label": "Feb 1, 2027",
+        "days": total_seconds // 86400,
+        "hours": (total_seconds % 86400) // 3600,
+        "seconds_remaining": total_seconds,
+    }
+
+
+def compute_channel_monetization(
+    channel: dict[str, Any],
+    videos: list[dict[str, Any]],
+    as_of: datetime,
+) -> dict[str, Any]:
+    channel_videos = [video for video in videos if video.get("channel_slug") == channel.get("slug")]
+    age_days = channel_age_days(channel, channel_videos, as_of)
+    active_window_days = None if age_days is None else min(ROLLING_WINDOW_DAYS, age_days)
+    rolling_views, method, method_note = rolling_90d_shorts_views(channel_videos, as_of, age_days)
+    subscribers = channel.get("subscribers")
+    subs_progress = goal_progress(subscribers if isinstance(subscribers, int) else None, SUBSCRIBERS_TARGET)
+    views_progress = goal_progress(rolling_views, SHORTS_VIEWS_TARGET)
+    avg_views_per_day = None
+    if active_window_days:
+        avg_views_per_day = round(rolling_views / active_window_days + 1e-12, 1)
+    pace_ratio = None
+    if avg_views_per_day is not None and REQUIRED_DAILY_PACE:
+        pace_ratio = round(avg_views_per_day / REQUIRED_DAILY_PACE + 1e-12, 4)
+    return {
+        "slug": channel.get("slug"),
+        "name": channel.get("name"),
+        "handle": channel.get("handle"),
+        "status": channel.get("status"),
+        "url": channel.get("url"),
+        "joined": channel.get("joined"),
+        "channel_age_days": age_days,
+        "active_window_days": active_window_days,
+        "subscribers": subscribers if isinstance(subscribers, int) else None,
+        "subscribers_hidden": subscribers is None,
+        "subscribers_target": SUBSCRIBERS_TARGET,
+        "subscribers_pct": subs_progress["pct"],
+        "subscribers_remaining": subs_progress["remaining"],
+        "rolling_90d_shorts_views": rolling_views,
+        "rolling_90d_method": method,
+        "rolling_90d_note": method_note,
+        "shorts_views_target": SHORTS_VIEWS_TARGET,
+        "shorts_views_pct": views_progress["pct"],
+        "shorts_views_remaining": views_progress["remaining"],
+        "avg_views_per_day": avg_views_per_day,
+        "required_daily_pace": round(REQUIRED_DAILY_PACE + 1e-12, 2),
+        "pace_ratio": pace_ratio,
+        "pace_status": pace_status(avg_views_per_day),
+        "watch_hours": watch_hours_slot(channel, channel_videos),
+        "shorts_uploads": sum(1 for video in channel_videos if is_short_video(video)),
+        "long_form_uploads": sum(1 for video in channel_videos if is_long_form_video(video)),
+    }
+
+
+def closest_channel(rows: list[dict[str, Any]], key: str) -> dict[str, Any] | None:
+    eligible = [row for row in rows if isinstance(row.get(key), (int, float))]
+    if not eligible:
+        return None
+    best = max(eligible, key=lambda row: (row[key], row.get("name") or ""))
+    return {
+        "slug": best.get("slug"),
+        "name": best.get("name"),
+        "handle": best.get("handle"),
+        key: best.get(key),
+        "pct": best.get("subscribers_pct") if key == "subscribers" else best.get("shorts_views_pct"),
+    }
+
+
+def compute_monetization(
+    channels: list[dict[str, Any]],
+    videos: list[dict[str, Any]],
+    as_of: datetime,
+) -> dict[str, Any]:
+    youtube_channels = [channel for channel in channels if channel.get("id")]
+    rows = [compute_channel_monetization(channel, videos, as_of) for channel in youtube_channels]
+    return {
+        "as_of_et": to_et(as_of).replace(microsecond=0).isoformat(),
+        "threshold_date": "2027-02-01",
+        "threshold_note": (
+            "Starting Feb 1, 2027, new YouTube Partner Program applicants need "
+            "1,000 subscribers plus either 20 million qualified Shorts views in 90 days "
+            "or 8,000 qualified watch hours in 365 days. Until then the public entry "
+            "path remains 1,000 subscribers plus 10 million Shorts views or 4,000 watch hours."
+        ),
+        "subscribers_target": SUBSCRIBERS_TARGET,
+        "shorts_views_target": SHORTS_VIEWS_TARGET,
+        "window_days": ROLLING_WINDOW_DAYS,
+        "required_daily_pace": round(REQUIRED_DAILY_PACE + 1e-12, 2),
+        "watch_hours_target_current": WATCH_HOURS_TARGET_CURRENT,
+        "watch_hours_target_feb_2027": WATCH_HOURS_TARGET_FEB_2027,
+        "countdown": countdown_to_threshold(as_of),
+        "closest_to_subscribers": closest_channel(rows, "subscribers"),
+        "closest_to_shorts_views": closest_channel(rows, "rolling_90d_shorts_views"),
+        "basis_note": (
+            "Each YouTube channel is scored on its own. Rolling 90-day Shorts views "
+            "are estimated from public lifetime views and channel age. Watch hours "
+            "are not exposed on public YouTube pages."
+        ),
+        "channels": rows,
+    }
+
+
 def load_data() -> dict[str, Any]:
     with DATA_PATH.open(encoding="utf-8") as handle:
         return json.load(handle)
@@ -1049,6 +1313,12 @@ def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
             if video.get("type") == "Short"
         )
 
+    data["monetization"] = compute_monetization(
+        data.get("channels") or [],
+        public_videos,
+        pulled_at,
+    )
+
     data["refreshed"] = format_refreshed(pulled_at)
     data["refreshed_iso"] = pulled_at.isoformat()
     data["source"] = SOURCE_TEXT
@@ -1070,6 +1340,7 @@ def validate(original: dict[str, Any], updated: dict[str, Any]) -> None:
         "rules",
         "analytics",
         "production_competition",
+        "monetization",
     ]
     missing = [key for key in required if key not in updated]
     if missing:
@@ -1118,6 +1389,13 @@ def validate(original: dict[str, Any], updated: dict[str, Any]) -> None:
             raise RuntimeError("QA pass rate should stay as stored")
         if competition[side].get("redo_count") != original_comp[side].get("redo_count"):
             raise RuntimeError("redo count should stay as stored")
+    monetization = updated.get("monetization")
+    if not isinstance(monetization, dict) or not isinstance(monetization.get("channels"), list):
+        raise RuntimeError("monetization scoreboard was not recomputed")
+    youtube_slugs = [channel["slug"] for channel in updated["channels"] if channel.get("id")]
+    scored_slugs = [row.get("slug") for row in monetization["channels"]]
+    if scored_slugs != youtube_slugs:
+        raise RuntimeError("monetization scoreboard must track every YouTube channel separately")
 
 
 def main() -> int:
