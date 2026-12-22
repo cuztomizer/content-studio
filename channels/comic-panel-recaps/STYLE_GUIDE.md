@@ -44,7 +44,8 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 ## Audio standards
 - One narrator, third person, past tense, **190-230 words per minute** (A 212, B 224).
 - **No silence of 0.3 s or more** (test the final mix at -30 dB).
-- **No music bed** by default (A and B have none). Sound effects on action lines only.
+- **Sweeping orchestral music bed** under the dramatic narration (@theissue_one style, locked Dec 21, 2026). The track must come **only from the YouTube Audio Library** (no Pixabay, no code-generated scores).
+- **Zero SFX**: no explosions, lasers, footsteps or other sound-effect clutter.
 - Check every proper name by ear before the render. The benchmark's mispronounced villain name drew dozens of mocking comments.
 - Final mix at **-14 LUFS**, true peak <= -1 dBTP. The benchmarks sit near -25 LUFS; do not copy that.
 - Mandatory audible-audio QA pass.
@@ -64,7 +65,7 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 
 ## Don'ts
 - Don't add bars, blur fills, full pages, title cards, logos or watermarks.
-- Don't add a music bed except as a logged test.
+- Don't add sound effects, and don't use music from outside the YouTube Audio Library.
 - Don't add a CTA, outro, closer line, or Doctor Doom's `"Subscribe... or face my displeasure."`
 - Don't put page images in this repo.
 - Don't judge the format, or any rule here, on one Short.

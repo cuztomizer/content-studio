@@ -2,7 +2,9 @@
   "channel_slug": "comic-panel-recaps",
   "channel_name": "Comics Lane Truth",
   "handle": "@comicslanetruth",
-  "aliases": ["comics-lane-truth"],
+  "aliases": [
+    "comics-lane-truth"
+  ],
   "language": "en",
   "status": "active",
   "closer": null,
@@ -37,7 +39,9 @@
     "target_lufs": -14.0,
     "max_true_peak_dbtp": -1.0,
     "music_source": "youtube_audio_library_only",
-    "require_audio_qa_pass": true
+    "require_audio_qa_pass": true,
+    "music_bed": "sweeping_orchestral",
+    "allow_sfx": false
   },
   "dub_rules": {
     "require_pinned_source_video": false
