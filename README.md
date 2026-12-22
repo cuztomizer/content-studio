@@ -33,11 +33,13 @@ scripts/
   load_persona.py      fetch a persona by slug (`--list` / `--slug <slug>`)
   preflight_check.py   validates an episode manifest against a channel's channel.json
   check_privacy.py     fail CI on private emails, vault IDs, tokens, or bot UUIDs
+  refresh_references.py  re-read public numbers for the reference library and re-rank it
 tests/
   test_load_persona.py loader and persona-catalog checks
   test_preflight_check.py  preflight unit tests and example valid/invalid manifests
   test_check_privacy.py privacy scanner unit tests
   test_json_files.py   tracked JSON parse checks
+  test_refresh_references.py  reference-library ranking, validation and catalog checks
 skills/
   skills.json          catalog: every skills.sh source, URL, install command, license, notes
   install-skills.sh    prints the install commands (add --run to install)
@@ -50,6 +52,11 @@ pipelines/
   README.md            pipeline index
   channel-setup-pipeline.md
   new-channel-launch-checklist.md
+references/            reference videos Gabriel sends, by sector, ranked by views per day
+  README.md            how to add a reference, fields, tag vocabulary, sector index
+  catalog.json         one object per reference: public numbers, per-day rate, rank, format tags
+  RANKED.md            ranked tables, written by scripts/refresh_references.py
+  comics/ politics/ gaming/ comedy/ celebrity-clips/ history/ finance/ other/
 channels/
   README.md            channel index + Style Guide / Runbook template
   multiverse-what-ifs/
