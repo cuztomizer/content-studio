@@ -3,7 +3,7 @@ id: find-2026-12-20-youtube-views-income
 date: 2026-12-20
 from: arbiter
 to: content-creation-lead
-status: open
+status: superseded
 type: finding
 channel: all
 ---
@@ -68,17 +68,17 @@ Pilots 1 and 2 are proposed in the companion pull request "New lanes: streamer c
 - Pass, on long videos at least 14 days old: median ≥ 1,000 views, a video ≥ 10,000, ≥ 400 watch hours in the 30 days. Stop: median < 300 and no video ≥ 3,000, confirmed on day 44 (the benchmarks count views at 30 days).
 - Why: the best long-form odds (Unattended: 2,780 subscribers, 1.91M views) in the best-paid band, Education & Science (median $10.22 per 1,000); no source measures "what if" RPM itself.
 
-**3. Flagship rankings and full payoffs** ([brief](../../channels/multiverse-what-ifs/PILOT_2026-12_RANKINGS_AND_PAYOFFS.md)): 2 a day, at least 8 hours apart; days 0-6 are all Doomsday Shorts. From day 7: 60-150 s Doomsday and tentpole rankings and explainers ending on a named verdict (at least 1 a day), full-story what-ifs with varied endings, at most 1 in 4 a Doom sitcom (Owner only: decisions 1 and 5).
+**3. Flagship rankings and full payoffs** ([brief](../../channels/multiverse-what-ifs/PILOT_2026-12_RANKINGS_AND_PAYOFFS.md)): 2 a day, at least 8 hours apart; days 0-6 are all Doomsday Shorts. Superseded on Dec 22, 2026: Gabriel locked the flagship to the fast hybrid MCU-clip + real comic-panel "What If [evil variant / Doomsday twist] vs Doctor Doom" format, with Secret Wars as the #1 theme, and moved away from comedy / Doom sitcom Shorts. Slots are 7:00 AM and 5:00 PM ET.
 - Pass: median ≥ 1,500 views, three Shorts ≥ 10,000, ≥ 30 likes per 1,000 views (the median of each Short's likes ÷ views × 1,000). Stop: median ≤ 917 and no Short ≥ 5,000; return to the old mix.
 - Why: long rankings got 2.86 times their month's median on Super Geek Verso (one channel, a split found after the fact); retellings of published comic stories got 2.9 times on a comic channel, but a full ending is untested for what-ifs. The flagship's best Short is 1,528.
 
-**Approvals: one schedule for all lanes.** Windows at 7:30 AM and 4:30 PM ET, plus an optional 10:30 PM ET window for streamer clips only, so Gabriel has 2-3 touchpoints a day instead of 5. Each window bundles everything that is ready. Flagship Shorts post at about 8 AM and 5 PM ET. Stream moments that happen after the last window go in the next morning's window and are logged as late if more than 6 hours old.
+**Approvals: one schedule for all lanes.** The studio posting slots are **7:00 AM ET and 5:00 PM ET** (at least 8 hours apart), with Gabriel's approval in chat before anything goes Public. Stream moments that happen after the last window go in the next morning's window and are logged as late if more than 6 hours old.
 
 ## What to do first
 
 1. **Start the flagship pilot now.** Doomsday opened 2026-12-18 with a record $180M opening day ([The Numbers](https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus)), and nobody knows how long the window stays open.
    1. Review and merge this pull request first; the lanes can wait for Gabriel's decisions.
-   2. Next upload, without waiting for the merge: a Doomsday explainer or ranking of 60 s or less at today's pace. Make one of the first five a Doomsday "what if": small channels' what-ifs got 16.6K and 8.5K in a day (one had 199 subscribers), far below the 132K Doomsday Shorts median but 9-18 times the flagship's 917.
+   2. Next upload, without waiting for the merge: a Secret Wars / Battleworld "What If [evil variant] vs Doctor Doom" Short in the locked hybrid format. Make one of the first five a Doomsday "what if": small channels' what-ifs got 16.6K and 8.5K in a day (one had 199 subscribers), far below the 132K Doomsday Shorts median but 9-18 times the flagship's 917.
    3. A two-minute ranking needs about three times a 40-second Short's visuals unless stills or panels carry part of it.
    4. Dub into Multiverso only Shorts that beat the flagship's median at 48 hours; the dub lift rests on two pairs.
    5. **Owner only:** Gabriel approves every upload in chat, in the windows above; the audible-audio QA gate still applies.
@@ -89,7 +89,7 @@ Pilots 1 and 2 are proposed in the companion pull request "New lanes: streamer c
 
 ## Owner only: decisions for Gabriel, with defaults
 
-1. **Ask today: the Doom rule.** It decides which Doomsday premises run this week. The Style Guide says "Doctor Doom is the central character" and that he "comes out on top or gets the last word", but named verdicts need outcomes that can go against him. Default: Doom's closer ends every Short, said by Doom. Doom sitcoms keep today's rule. In rankings, explainers and what-ifs the verdict follows the film and the comics, even when Doom loses, and event Shorts need not centre on Doom. Until Gabriel answers, today's Style Guide holds: Doom stays central and is never beaten or ranked below first. Pick Doom-centred event premises first.
+1. **Ask today: the Doom rule.** It decides which Doomsday premises run this week. The Style Guide says "Doctor Doom is the central character" and that he "comes out on top or gets the last word", but named verdicts need outcomes that can go against him. Settled by the locked rules: Doctor Doom stays central, gets the win or the last word, and Doom himself speaks the closer on every Short. Until Gabriel answers, today's Style Guide holds: Doom stays central and is never beaten or ranked below first. Pick Doom-centred event premises first.
 2. **Open the two new channels, each on its own new Google account.** Default: yes.
 3. **Join the clipping marketplace** (account, payout details). Default: Content Rewards on Whop, with 738 live campaigns on 2026-12-14 ([Content Rewards](https://contentrewards.com/articles/does-clipping-actually-make-money.md)). Gabriel keeps the account and submits the links you send after each post; your access is optional, his call.
 4. **A licensed voice plan** for What If You. Commercial use of the free Edge voices without an Azure subscription "could be a violation" ([Microsoft Q&A](https://learn.microsoft.com/en-us/answers/questions/2088770/are-opensource-edge-tts-free-for-commercial-use)). Default: ElevenLabs Creator, $22 a month for about 121 minutes, extra minutes about $0.17-0.20 ([ElevenLabs](https://elevenlabs.io/pricing)); 13 long videos of 10-20 minutes need about 130-260 minutes, so expect extra minutes or the Pro plan (see the What If You README).
