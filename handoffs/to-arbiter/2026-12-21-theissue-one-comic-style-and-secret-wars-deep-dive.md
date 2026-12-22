@@ -13,7 +13,7 @@ channel: comics-lane-truth, multiverse-what-ifs
 **Requested by:** Gabriel Jimenez (Dec 21, 2026)
 **Decision:** Gabriel wants **Comics Lane Truth** (`@comicslanetruth`) to **100% adopt `@theissue_one`'s pure comic-panel style** and build a full serialized **Secret Wars Deep Dive** slate.
 
-## Full Catalog: All 20 Unique Reference Videos Gabriel Sent (Dec 20–21, 2026)
+## Full Catalog: All 21 Unique Reference Videos Gabriel Sent (Dec 20–21, 2026)
 
 Public metadata fetched without logging in (yt-dlp `--no-cookies`), snapshot taken late on Dec 21, 2026 (ET). Counts move over time. "Lane" is the best-fit channel: **CLT** = Comics Lane Truth (100% pure comic-panel canon style), **MWI** = Multiverse What Ifs (What-If / Doomsday framing, hybrid MCU movie clips + real comic panels).
 
@@ -50,16 +50,18 @@ Public metadata fetched without logging in (yt-dlp `--no-cookies`), snapshot tak
 
 **Top overall performer:** `TllWM_A6Q3E` Deleted POST CREDIT SCENE (4.76M views, 88.6K likes) — a 31-second Doomsday post-credit hook.
 
-### C. YouTube — sent late Mon Dec 21, 2026 (2 unique: 1 long-form + 1 Short)
+### C. YouTube — sent late Mon Dec 21, 2026 (3 unique: 1 long-form + 2 Shorts)
 
 | # | Creator | Title | Views | Likes | Comments | Length | Uploaded | URL | Best-fit lane |
 |---|---|---|---|---|---|---|---|---|---|
 | 19 | CapeConix (@CapeConix) | The Only Creature Doctor Doom Is Afraid Of (And It’s Already In The MCU) — Ghost Rider / Zarathos vs Doctor Doom (Champions #16, Doomed 2099, One World Under Doom #9, Mephisto & Cynthia von Doom, MCU / Avengers: Doomsday ties) | 624,141 | 3,106 | 160 | 8:57 (537s) | 2026-12-03 | https://youtu.be/2fBQYW6nw88 | MWI — 8–9 min long-form deep dive + Short adaptation; CLT — canon lore |
 | 20 | Melody Wave (@멜로디웨이브) | Superior Iron Man vs. Doctor Doom | 171,646 | 2,692 | 29 | 25s | 2026-12-20 | https://youtube.com/shorts/oSF431zh2XY | MWI — Superior Iron Man vs Doom matchup (tight sub-30s cut) |
+| 21 | SHADOW ARCHIVE (@SHADOWARCHIVE-2001) | Everyone Was WRONG About the Latverian Witches in Avengers: Doomsday… #shorts — Latverian Witches beside Doctor Doom, Doom’s dark magic comic roots, Professor X, The Sentry, and the Incursions | 44,517 | 774 | 90 | 100s (1:40) | 2026-12-16 | https://youtube.com/shorts/KQXlIP-00N0 | MWI — Avengers: Doomsday theory + MCU/comic hybrid |
 
-**Notes on #19–#20:**
+**Notes on #19–#21:**
 - **#19 CapeConix** is long-form (8:57), not a Short. It bridges pure comic canon (Ghost Rider / Zarathos, Champions #16, Doomed 2099, One World Under Doom #9, Mephisto & Cynthia von Doom) into MCU / Avengers: Doomsday speculation, and passed 624K views within ~18 days of upload. It is the clearest blueprint so far for 8–9 minute deep dives that stack long-form watch hours.
 - **#20 Melody Wave** is a 25-second Superior Iron Man vs Doctor Doom matchup that reached ~172K views within about a day of upload, which shows tight sub-30s matchup cuts are performing right now.
+- **#21 SHADOW ARCHIVE** is a 1:40 Doomsday theory Short about the Latverian Witches standing beside Doctor Doom, tying Doom’s dark magic comic roots to Professor X, The Sentry, and the Incursions. It fits Multiverse What Ifs as a Doomsday theory built from MCU clips plus comic panels.
 - A fresh public metadata check late on Dec 21 (yt-dlp no-cookies) showed #19 at 624,196 views / 3,107 likes and #20 at 171,646 views / 2,694 likes; the table keeps the counts recorded when Gabriel sent them.
 
 *(Paired with earlier study `2026-12-20-thelorehorse-secret-wars-study` — https://www.instagram.com/reel/DhHcINlA-4B/, 57,051 likes.)*
@@ -97,7 +99,7 @@ Public metadata fetched without logging in (yt-dlp `--no-cookies`), snapshot tak
 
 ## Action Requested from Claude / Arbiter
 
-1. Ingest **all 20 reference videos** above (14 Instagram Reels from Dec 21 + 4 YouTube Shorts from Dec 20 + the CapeConix long-form video and Melody Wave Short from late Dec 21) into the learning layer alongside the `@thelorehorse` study, and analyze why the top performers won: `TllWM_A6Q3E` (4.76M views), `DhM4q9Rger1` (30K likes), `NcZjRR1Tjhc` (1.70M views), `L8IKtc8a4M8` (1.62M views), and `DgbCR6DRsrP` (20.9K likes, 5x–15x the other original Issue One Reels).
+1. Ingest **all 21 reference videos** above (14 Instagram Reels from Dec 21 + 4 YouTube Shorts from Dec 20 + the CapeConix long-form video, the Melody Wave Short, and the SHADOW ARCHIVE Latverian Witches Short from late Dec 21) into the learning layer alongside the `@thelorehorse` study, and analyze why the top performers won: `TllWM_A6Q3E` (4.76M views), `DhM4q9Rger1` (30K likes), `NcZjRR1Tjhc` (1.70M views), `L8IKtc8a4M8` (1.62M views), and `DgbCR6DRsrP` (20.9K likes, 5x–15x the other original Issue One Reels).
 2. Open a Pull Request updating the **Comics Lane Truth** Style Guide, Runbook, and production recipes to lock in the `@theissue_one` format (cold-open climax, tight 9:16 crops, 2.5D parallax/zooms, centered single-word pop captions, zero-SFX orchestral bed, hard-cut loop ending) and add the Issue-by-Issue / Battleworld Domains / 1984-vs-2015 series templates.
 3. Study the four Doomsday YouTube Shorts and the Battleworld/Doomsday Reels for **Multiverse What Ifs** hook and topic patterns that pair MCU movie clips with real comic panels, and propose What-If angles without changing the well-running 4-station pipeline's core mechanics.
 4. Treat the reference videos as **proven story concepts to adapt**, not only as style samples: propose original Shorts and 8–9 minute long-form adaptations of the top performers (starting with our own original Ghost Rider / Doctor Doom story based on #19), with the MCU movie clips and comic panels each adaptation needs.
