@@ -5,6 +5,7 @@ Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the
 
 ## Content
 - Mix formats: straight Marvel comics recaps and explanations first, then What If scenarios based on them. Don't get stuck on only "What If".
+- Real What-If twist and market check: when a paired long-form episode reuses Comics Lane Truth comic-panel footage, verify exact comic canon and what is currently out in the market (MCU movies in theaters, trailers, current news). Build a genuine, unmistakable What-If twist / divergence point. Never a thin canon retelling with MCU characters swapped in. Every What-If pitch starts with a one-line **Canon vs. Twist** check.
 - A Short runs as long as the story needs; no fixed 45-second cap.
 
 ## Tone boundaries
@@ -50,7 +51,7 @@ Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the
 - End every Short with Doom's story-specific final cold word. Zero Subscribe CTA.
 - Keep Doom's lines short, flat and certain.
 - Use approved character designs and reuse the same references across shots.
-- Keep titles short, punchy, enticing and thrilling, **under 40 characters**, spoiler-free, fully readable without truncating. Same rule for long-form.
+- Keep titles short, punchy, enticing and thrilling, **<= 40 characters**, spoiler-free, fully readable without truncating. Same rule for long-form.
 - Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame. Model: Red Hulk vs Doctor Doom.
 - If a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
 - Blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines.

@@ -78,13 +78,18 @@
     "allow_ai_generated_comic_art": false,
     "reuse_face_safe_panels_from": "comic-panel-recaps"
   },
+  "what_if_rules": {
+    "require_canon_vs_twist": true,
+    "require_market_check": true,
+    "notes": "Paired What-If long-form that reuses Comics Lane Truth panels must verify exact comic canon and the current market, then diverge at a genuine twist. Every pitch starts with a one-line Canon vs. Twist check."
+  },
   "face_safe_comic_panels": true,
   "packaging": {
     "max_title_chars": 40,
     "short_punchy_titles": true,
     "shorts_thumbnail_desktop_safe_margin_pct": 18,
     "paired_shorts_pump_same_episode": true,
-    "notes": "Short punchy titles under 40 characters. Shorts thumbnails keep title words, badges, and key faces inside the desktop-safe center zone with at least 18% margin from top and bottom. Paired Shorts pump their own full long-form episode."
+    "notes": "Short punchy titles <= 40 characters. Shorts thumbnails keep title words, badges, and key faces inside the desktop-safe center zone with at least 18% margin from top and bottom. Paired Shorts pump their own full long-form episode."
   },
   "clip_sources": {
     "allow_xmen_tas_92": true,

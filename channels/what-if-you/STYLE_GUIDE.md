@@ -14,7 +14,7 @@ Each video drops "you" into one extreme premise and shows, step by step, what wo
 
 ## The premise test
 All six must hold:
-1. **A title of 36-58 characters** starting "What If You", "What Actually Happens" or "How Long You'd Last". The top 15 long videos had 36-58-character titles; 13 began "What If You".
+1. **A short, punchy title of <= 40 characters** starting "What If You", "What Actually Happens" or "How Long You'd Last". Studio-wide lock: titles stay fully readable without truncating.
 2. **It escalates**, best in the title: a time span, "every" or "can't stop". 32 such titles got a median 3.1 times their channel's median views, the other 139 got 0.9; a number alone did nothing.
 3. **One picture shows it:** "you" in the extreme state, as all 12 top thumbnails showed their premise.
 4. **Real science fills 8-12 chapters:** 15+ facts.

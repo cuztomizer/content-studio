@@ -1,7 +1,7 @@
 ---
 slug: comics-lane-truth
 title: Comics Lane Truth
-version: 1.2.0
+version: 1.3.0
 lane: channel
 bot: Comics Lane Truth
 updated: 2026-12-22
@@ -51,7 +51,7 @@ Capture untouched real comic panels from Marvel Comics powered by WEBTOON at `ht
 
 Every Short ends with a tight, story-specific closer that explains the stakes and either lands the final story beat or pumps the exact next part. No subscribe line. No Doctor Doom closer. `"Subscribe... or face my displeasure."` is forbidden on this channel. If the Short promotes a paired long-form episode, pump that same full episode, not a future Part 2 that is not live yet.
 
-Titles stay short, punchy, and **under 40 characters**. Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center zone, with at least **18%** margin from top and bottom. This channel stays 100% real comic panels; X-Men '92 / X-Men '97 clips belong on hybrid channels.
+Titles stay short, punchy, and **<= 40 characters**. Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center zone, with at least **18%** margin from top and bottom. This channel stays 100% real comic panels; X-Men '92 / X-Men '97 clips belong on hybrid channels.
 
 ## Schedule and approval
 

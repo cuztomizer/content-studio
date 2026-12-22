@@ -1,7 +1,7 @@
 ---
 slug: visuals-and-animation
 title: Visuals & Animation
-version: 1.2.0
+version: 1.3.0
 lane: production
 bot: Visuals & Animation
 updated: 2026-12-22

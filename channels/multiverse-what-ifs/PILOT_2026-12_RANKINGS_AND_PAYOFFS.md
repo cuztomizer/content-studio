@@ -39,7 +39,7 @@ Plots are studied and locked with Gabriel **before** production starts: the upst
 ## Rules for What-If vs Doctor Doom Shorts
 
 1. **Hook by 2 s, first word by 0.3 s:** open on the strangest moment of the matchup, naming the variant and Doctor Doom.
-2. **Name the film within 5 s.** Titles under 40 characters, never giving away No. 1, the answer or the ending; if "Doomsday" won't fit, put #AvengersDoomsday in the description.
+2. **Name the film within 5 s.** Titles <= 40 characters, never giving away No. 1, the answer or the ending; if "Doomsday" won't fit, put #AvengersDoomsday in the description.
 3. **Named verdict last,** then Doom's closer, said by Doom, never the narrator; stop within 1 s.
 
 Why 1-3: Super Geek Verso's 150,406-view Short said its first word at 0.28 s, tied it to "the new Avengers film" at 4.2 s without naming it (a same-day sibling named it at 3.6 s), and named its winner at 60% and last ([PR #6](https://github.com/cuztomizer/content-studio/pull/6)); a comic hit opened on its result ([comic answer](../../handoffs/from-arbiter/2026-12-19-infinite-versus-study.md)).
@@ -54,7 +54,7 @@ Why 1-3: Super Geek Verso's 150,406-view Short said its first word at 0.28 s, ti
 - **Picture:** official MCU movie clips blended with real comic panels (Secret Wars 1984 / 2015 and Battleworld panels for Secret Wars matchups). Every shot is **100% full-bleed 9:16, subject-centered**, with zero blurred or letterbox bars.
 - **Premise:** one evil variant or Doomsday twist faces Doctor Doom, framed as a What If. Doom stays central and gets the win or the last word.
 - **Story:** cold-open hook on the clash; stakes said aloud; the variant's strongest move; Doom's counter and the turn; the named outcome.
-- **Titles:** "What If [Evil Variant / Doomsday Twist] vs Doctor Doom?" or "[Variant] vs Doom on Battleworld?!", under 40 characters, spoiler-free.
+- **Titles:** "What If [Evil Variant / Doomsday Twist] vs Doctor Doom?" or "[Variant] vs Doom on Battleworld?!", <= 40 characters, spoiler-free.
 
 **Proven examples:** "Red Hulk vs Doom on Battleworld" (18.5K views) and "Superior Iron Man vs Doom" (8.8K views).
 

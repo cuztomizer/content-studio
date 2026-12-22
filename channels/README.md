@@ -45,7 +45,7 @@ Long-form 16:9 videos are **1920×1080**, **30 fps**, clean widescreen, **NO bur
 
 ## Packaging lock (Gabriel, Dec 22, 2026)
 
-- Titles on every channel, Shorts and long-form: short, punchy, under **40 characters**, fully readable without truncating.
+- Titles on every channel, Shorts and long-form: short, punchy, **<= 40 characters** (40 chars max), fully readable without truncating.
 - Shorts thumbnails: every title word, badge, and key face stays inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame.
 - Paired Shorts pump their own full long-form episode. Do not tease a future Part 2 that is not live yet.
 - Hybrid channels blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines. Comics Lane Truth stays 100% real comic panels.

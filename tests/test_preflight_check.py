@@ -344,6 +344,40 @@ class PreflightFailTests(unittest.TestCase):
             "X-Men '92 / X-Men '97",
         )
 
+    def test_comics_lane_truth_rejects_curly_apostrophe_xmen_clips(self):
+        self.assert_fails(
+            "comic-panel-recaps",
+            "comics-lane-xmen-curly-apostrophe.json",
+            "X-Men '92 / X-Men '97",
+        )
+
+    def test_paired_short_dialogue_cannot_tease_unposted_next_part(self):
+        self.assert_fails(
+            "comic-panel-recaps",
+            "paired-short-dialogue-teases-part-2.json",
+            "future part that is not live yet",
+        )
+
+    def test_what_if_long_form_requires_canon_vs_twist(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "what-if-missing-canon-vs-twist.json",
+            "Canon vs. Twist",
+        )
+
+    def test_forty_character_title_is_allowed(self):
+        manifest_path = VALID_DIR / "multiverse-what-ifs.json"
+        manifest = load_manifest(manifest_path)
+        manifest["title"] = "1234567890123456789012345678901234567890"
+        self.assertEqual(len(manifest["title"]), 40)
+        errors = preflight_check.run_checks(
+            "multiverse-what-ifs",
+            manifest,
+            channels_dir=CHANNELS_DIR,
+            manifest_path=manifest_path,
+        )
+        self.assertEqual(errors, [])
+
     def test_dub_episode_requires_pinned_source_video(self):
         self.assert_fails(
             "multiverso-que-pasaria-si",

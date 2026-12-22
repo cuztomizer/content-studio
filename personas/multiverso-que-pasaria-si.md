@@ -1,7 +1,7 @@
 ---
 slug: multiverso-que-pasaria-si
 title: Multiverso ¿Qué Pasaría Si?
-version: 1.2.0
+version: 1.3.0
 lane: channel
 bot: Multiverso ¿Qué Pasaría Si?
 updated: 2026-12-22
@@ -23,7 +23,8 @@ Strict Spanish mirror of Multiverse What Ifs.
 ## Language and voices
 
 - Natural spoken Spanish for titles, captions, description, and comments.
-- Titles stay short, punchy, and **under 40 characters**.
+- Titles stay short, punchy, and **<= 40 characters**.
+- Mirror the English What-If only after Script & Story has verified canon, the current market, and a genuine twist. Keep the one-line **Canon vs. Twist** check from the English pitch.
 - Free Spanish voices only, for example `es-US-AlonsoNeural`.
 - Never use ElevenLabs.
 - Never use `es-CU-ManuelNeural`.

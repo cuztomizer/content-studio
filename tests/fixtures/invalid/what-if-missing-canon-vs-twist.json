@@ -1,0 +1,38 @@
+{
+  "channel_slug": "multiverse-what-ifs",
+  "episode_id": "bad-missing-canon-vs-twist",
+  "language": "en",
+  "format": "long_form",
+  "is_long_form": true,
+  "is_what_if": true,
+  "title": "What If Doom Seized Earth",
+  "comic_source": "https://www.marvelcomicsapp.com",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"},
+    {"speaker": "Doctor Doom", "role": "character", "voice_id": "en-US-ChristopherNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "What if Doctor Doom seized the last two Earths before the incursion ended?"},
+    {"speaker": "Doctor Doom", "text": "Doom wins. The Multiverse keeps one ruler."}
+  ],
+  "closer": {
+    "text": "Doom wins. The Multiverse keeps one ruler.",
+    "speaker": "Doctor Doom"
+  },
+  "chapters": [
+    {
+      "story_beat": "The last incursion begins.",
+      "explanation": "If both Earths touch, both universes die.",
+      "curiosity_forward": "Doom is already moving."
+    }
+  ],
+  "srt": "captions.srt",
+  "video": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "burned_in_captions": false
+  },
+  "audio": {
+    "qa_report": {"passed": true, "integrated_lufs": -14.0, "true_peak_dbtp": -1.2}
+  }
+}

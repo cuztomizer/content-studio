@@ -1,0 +1,45 @@
+{
+  "channel_slug": "comic-panel-recaps",
+  "episode_id": "bad-paired-dialogue-part-2",
+  "language": "en",
+  "format": "comic_recap",
+  "title": "Secret Wars #1 Begins",
+  "thumbnail": {
+    "desktop_safe_center_zone": true,
+    "top_margin_pct": 18,
+    "bottom_margin_pct": 18
+  },
+  "comic_source": "https://www.marvelcomicsapp.com",
+  "paired_longform": {
+    "part": 1,
+    "episode": "Secret Wars #1",
+    "full_episode_live": false
+  },
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "The last two Earths collided and the Multiverse ended."},
+    {"speaker": "Narrator", "text": "Watch the next part when Battleworld rises."},
+    {"speaker": "Narrator", "text": "Watch the full episode of Secret Wars #1."}
+  ],
+  "closer": {
+    "text": "Watch the full episode of Secret Wars #1.",
+    "speaker": "Narrator"
+  },
+  "video": {
+    "caption_margins": {"left": 90, "right": 90},
+    "clips": [
+      {
+        "id": "panel-01",
+        "source_aspect": "9:16",
+        "framing": "comic_panel",
+        "comic_source": "https://www.marvelcomicsapp.com",
+        "face_safe": true
+      }
+    ]
+  },
+  "audio": {
+    "qa_report": {"passed": true, "integrated_lufs": -14.0, "true_peak_dbtp": -1.2}
+  }
+}

@@ -5,9 +5,10 @@ Orchestrated by Multiverse Studio through the 4-station line. No History Studio 
 ## 1. Idea & script (Station 1: Script & Story)
 - Choose the format: Marvel comics recap/explanation, a What If follow-up to a recap, or a funny Doom story.
 - Use `skills/script-and-story/studio-shorts-script-brief` plus the vendored scripting/hook skills.
+- What-If pitches, especially paired long-form that reuses Comics Lane Truth panels: verify exact comic canon and the current market (MCU movies, trailers, news). Put a one-line **Canon vs. Twist** check at the top. Build a genuine divergence point, never a thin canon retelling with MCU characters swapped in.
 - Script: first-2-second MCU household-name hook, beat table, Doom central with the last word, mark masked vs unmasked speakers, end with a story-specific closer. Doctor Doom gets the win or the final cold word. Zero Subscribe CTA. Never copy a dropped Subscribe line onto another channel.
 - Long-form scripts map every chapter: land the beat, explain why it matters, pump curiosity into the next chapter.
-- Draft 3 titles (short, thrilling, under 40 characters, spoiler-free), thumbnail concept, description, comment draft.
+- Draft 3 titles (short, thrilling, <= 40 characters, spoiler-free), thumbnail concept, description, comment draft.
 
 ## 2. Optional punch-up (Comedy Studio)
 - Send the script for punchier lines and hooks; keep Doom deadpan and oblivious.

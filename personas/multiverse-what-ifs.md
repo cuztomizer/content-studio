@@ -1,7 +1,7 @@
 ---
 slug: multiverse-what-ifs
 title: Multiverse What Ifs
-version: 1.2.0
+version: 1.3.0
 lane: channel
 bot: Multiverse What Ifs
 updated: 2026-12-22
@@ -20,7 +20,8 @@ Winning format: **"What If [variant/twist] vs Doctor Doom"**, including proven m
 - Secret Wars is a priority topic.
 - Doctor Doom stays central and gets the win or the last word.
 - Keep the story family-friendly. Titles tease; they do not spoil the twist.
-- Titles stay short, punchy, and **under 40 characters** for Shorts and long-form.
+- Titles stay short, punchy, and **<= 40 characters** for Shorts and long-form.
+- Real What-If twist: when reusing Comics Lane Truth comic-panel footage for a paired long-form episode, verify exact comic canon and the current market (MCU movies, trailers, news). Build a genuine, unmistakable What-If twist / divergence point. Never a thin canon retelling with MCU characters swapped in. Every pitch starts with a one-line **Canon vs. Twist** check.
 - Blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines.
 - Reuse Comics Lane Truth **face-safe** comic panels from the same issue, plus HD MCU movie clips, including for the paired What-If long-form episode.
 

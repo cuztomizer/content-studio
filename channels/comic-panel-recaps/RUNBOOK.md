@@ -29,7 +29,7 @@
 - Checked: the main answer comes after **70%** of the runtime; the Short ends on a story-specific closer that explains the stakes or pumps the next part; **no Subscribe CTA and no Doom closer**.
 - Long-form scripts map every chapter: land the canon beat, explain why it matters in plain high-stakes terms, pump curiosity into the next chapter.
 - Write one line per panel: about 8 words, with the page and panel it sits on.
-- Draft 3 titles (one named character, present-tense verb, the event; under 40 characters), a thumbnail concept and a description.
+- Draft 3 titles (one named character, present-tense verb, the event; <= 40 characters), a thumbnail concept and a description.
 - **Summary Short:** about **200-270 words** for 60-80 s; if the two disagree, the time wins. Default outline (a starting point, not a gate): the title question and a one-line "In the comics," answer with the strangest fact; how X came to be, naming the one character; up to three concrete examples, one line and one panel each; what the character wants; the turn after 70% of the runtime; one line that says what X really was; stop. Present tense is allowed for what X is. Titles: "What is X?" (Style Guide, Summary variant).
 
 ## 3. Narration (Station 3: Audio), before the panels are timed

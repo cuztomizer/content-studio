@@ -38,7 +38,7 @@ Deliver `script.md` with:
 Checks: no swearing where the channel forbids it; titles, description and comment tease the story and never reveal the twist or ending.
 
 ## 4. Package
-- **Titles:** 3 options, short, punchy, thrilling, **under 40 characters**, fully readable without truncating.
+- **Titles:** 3 options, short, punchy, thrilling, **<= 40 characters**, fully readable without truncating.
 - **Thumbnail concept:** main character(s), expression, 2-4 words of text, composition.
 - **Description:** 1-2 sentences plus hashtags.
 - **Comment draft:** spoiler-free question to viewers; say whether it is pinned or unpinned per channel.

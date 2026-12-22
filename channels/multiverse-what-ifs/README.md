@@ -12,6 +12,7 @@
 | Closer | Story-specific last line. Doctor Doom gets the win or the final cold word. Zero Subscribe CTA. Never use `"Subscribe... or face my displeasure."` |
 | Comments | Posted from the Multiverse What Ifs channel, never Nuvo Cuts. Thumbnails matter more than pinned comments |
 | Content mix | Straight Marvel comics recaps/explanations first, then What If scenarios built on them, plus funny Doom stories |
+| What-If twist | Paired long-form that reuses Comics Lane Truth panels needs a real canon-vs-market What-If twist. Every pitch starts with a one-line **Canon vs. Twist** check. Never a thin canon retelling with MCU characters swapped in |
 
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)
 - Runbook: [RUNBOOK.md](RUNBOOK.md)

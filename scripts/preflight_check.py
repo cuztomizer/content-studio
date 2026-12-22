@@ -1155,8 +1155,27 @@ def paired_longform(manifest: dict[str, Any]) -> dict[str, Any]:
     return {}
 
 
+def fold_apostrophes(text: str) -> str:
+    return (
+        str(text or "")
+        .replace("\u2018", "'")
+        .replace("\u2019", "'")
+        .replace("\u02bc", "'")
+        .replace("`", "'")
+    )
+
+
 def later_part_tease(text: str, current_part: int | None) -> bool:
-    lowered = normalize(text)
+    lowered = normalize(fold_apostrophes(text))
+    generic = (
+        "next part",
+        "siguiente parte",
+        "part 2",
+        "parte 2",
+    )
+    if any(needle in lowered for needle in generic):
+        if current_part is None or current_part < 2:
+            return True
     if current_part is None:
         return "part 2" in lowered or "parte 2" in lowered
     next_part = current_part + 1
@@ -1166,6 +1185,21 @@ def later_part_tease(text: str, current_part: int | None) -> bool:
         f"part{next_part}",
     )
     return any(needle in lowered for needle in needles)
+
+
+def spoken_and_script_texts(manifest: dict[str, Any]) -> list[str]:
+    texts = collect_texts(manifest)
+    for key in ("script", "script_text", "narration"):
+        value = manifest.get(key)
+        if isinstance(value, str) and value.strip():
+            texts.append(value)
+        elif isinstance(value, list):
+            for item in value:
+                if isinstance(item, str) and item.strip():
+                    texts.append(item)
+                elif isinstance(item, dict) and item.get("text"):
+                    texts.append(str(item.get("text")))
+    return texts
 
 
 def check_packaging(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
@@ -1179,12 +1213,12 @@ def check_packaging(channel: dict[str, Any], manifest: dict[str, Any]) -> list[s
         if not title:
             errors.append(
                 "TITLE CHECK FAILED: title is missing; keep titles short, punchy, "
-                f"and under {int(max_title)} characters."
+                f"and <= {int(max_title)} characters."
             )
         elif len(title) > int(max_title):
             errors.append(
                 "TITLE CHECK FAILED: title is too long to stay fully readable "
-                f"({len(title)} chars; max {int(max_title)})."
+                f"({len(title)} chars; <= {int(max_title)} / {int(max_title)} chars max)."
             )
 
     if not is_long_form(manifest):
@@ -1227,10 +1261,19 @@ def check_packaging(channel: dict[str, Any], manifest: dict[str, Any]) -> list[s
                 current_part = int(part_raw) if part_raw is not None else None
             except (TypeError, ValueError):
                 current_part = None
-            if later_part_tease(closer_text, current_part):
+            full_episode_live = paired.get("full_episode_live")
+            scan_texts = [closer_text, *spoken_and_script_texts(manifest)]
+            if any(later_part_tease(text, current_part) for text in scan_texts if text):
                 errors.append(
                     "CLOSER CHECK FAILED: a paired Short must pump its own full long-form "
                     "episode, not tease a future part that is not live yet."
+                )
+            if full_episode_live is False and any(
+                later_part_tease(text, current_part) for text in scan_texts if text
+            ):
+                errors.append(
+                    "CLOSER CHECK FAILED: full_episode_live is false, so the Short cannot "
+                    "tease a later part that is not live yet."
                 )
             episode_label = str(
                 paired.get("episode") or paired.get("title") or paired.get("label") or ""
@@ -1270,13 +1313,15 @@ def check_clip_sources(channel: dict[str, Any], manifest: dict[str, Any]) -> lis
     source_cfg = channel.get("clip_sources") or {}
     if not source_cfg:
         return []
-    haystack = clip_source_blob(manifest)
+    haystack = normalize(fold_apostrophes(clip_source_blob(manifest)))
     if not haystack:
         return []
     errors: list[str] = []
     xmen_markers = (
         "x-men: the animated series",
         "x-men the animated series",
+        "x-men animated series",
+        "x-men: tas",
         "x-men tas",
         "xmen tas",
         "x-men '92",
@@ -1296,6 +1341,40 @@ def check_clip_sources(channel: dict[str, Any], manifest: dict[str, Any]) -> lis
             f"allowed on {channel.get('channel_slug')}."
         )
     return errors
+
+
+def check_what_if_twist(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    rules = channel.get("what_if_rules") or {}
+    if not rules.get("require_canon_vs_twist"):
+        return []
+    fmt = normalize(manifest.get("format") or "")
+    needs_check = (
+        manifest.get("is_what_if") is True
+        or "what if" in fmt
+        or "what-if" in fmt
+        or fmt in {"what_if", "whatif"}
+        or bool(paired_longform(manifest))
+        or is_long_form(manifest)
+    )
+    if not needs_check:
+        return []
+    pitch = manifest.get("canon_vs_twist") or manifest.get("canon_vs_twist_check")
+    if isinstance(pitch, dict):
+        pitch = pitch.get("line") or pitch.get("text")
+    text = str(pitch or "").strip()
+    if not text:
+        return [
+            "WHAT-IF CHECK FAILED: What-If pitch is missing the one-line "
+            "Canon vs. Twist check."
+        ]
+    if rules.get("require_market_check") and not (
+        manifest.get("market_check") or manifest.get("market_checked") is True
+    ):
+        return [
+            "WHAT-IF CHECK FAILED: What-If pitch is missing the current-market check "
+            "(MCU movies, trailers, current news)."
+        ]
+    return []
 
 
 def check_identity(channel: dict[str, Any], manifest: dict[str, Any], channel_slug: str) -> list[str]:
@@ -1335,6 +1414,7 @@ def run_checks(
     errors.extend(check_comic_source(channel, manifest))
     errors.extend(check_packaging(channel, manifest))
     errors.extend(check_clip_sources(channel, manifest))
+    errors.extend(check_what_if_twist(channel, manifest))
     errors.extend(check_dub(channel, manifest))
     errors.extend(check_audio(channel, manifest, manifest_path))
     # Deduplicate while preserving order.
