@@ -77,7 +77,7 @@ Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity,
 - [Interim Architecture: Direct Path](docs/ARCHITECTURE.md): the locked Dec 19, 2026 setup. Content Creation Lead runs production, observability and this Markdown vault; Arbiter connects directly to `content-studio` (no Marketiz in the middle yet), runs the Mongo + Qdrant learning layer, and writes approved learnings back into the Markdown knowledge base. The Channel & Profile Setup bot reports to Content Creation Lead.
 - [Channel & Profile Setup Pipeline](pipelines/channel-setup-pipeline.md): 7-stage runbook for spinning up or refreshing a YouTube channel, plus the [New Channel Launch Checklist](pipelines/new-channel-launch-checklist.md).
 - [Handoffs: Content Creation Lead ↔ Claude/Arbiter](handoffs/README.md): async two-way notes, benchmark studies and findings in `handoffs/to-arbiter/`; rule, Style Guide and skill updates come back as Pull Requests for Content Creation Lead to review.
-- [Observability dashboard](https://cuztomizer.github.io/content-studio/) (data feed: [`docs/data.json`](docs/data.json)). GitHub Actions refreshes that feed every 30 minutes from public YouTube pages, with no API keys. You can also run **Refresh observability dashboard** from the Actions tab.
+- [Observability dashboard](https://cuztomizer.github.io/content-studio/) (data feed: [`docs/data.json`](docs/data.json)). GitHub Actions refreshes that feed every 30 minutes from public YouTube pages, with no API keys. You can also run **Refresh observability dashboard** from the Actions tab. The dashboard scores each YouTube channel separately against the 1,000-subscriber, 20M rolling 90-day Shorts views, and 4,000h / 8,000h watch-hour monetization goals.
 
 ## Skills catalog
 

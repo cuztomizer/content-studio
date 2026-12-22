@@ -23,7 +23,7 @@ nav a{color:var(--muted)}
 button,select,input{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font:inherit;font-size:.9rem}
 button{cursor:pointer}
 main{max-width:1280px;margin:auto;padding:20px}
-h2{font-size:1.15rem;margin:34px 0 12px;display:flex;align-items:center;gap:8px}
+h2{font-size:1.15rem;margin:34px 0 12px;display:flex;align-items:center;gap:8px;scroll-margin-top:88px}
 h2 small{color:var(--muted);font-weight:400;font-size:.85rem}
 .kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
 .kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
@@ -154,19 +154,49 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 @media(max-width:1000px){.sumgrid{grid-template-columns:1fr}}
 @media(max-width:560px){.ovgrid{grid-template-columns:repeat(2,1fr)}.crow{grid-template-columns:90px 1fr 48px}}
 @media(max-width:1000px){.kpis{grid-template-columns:repeat(3,1fr)}.charts{grid-template-columns:1fr}}
-@media(max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}.arrow{display:none}}
+@media(max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}.arrow{display:none}h2{scroll-margin-top:180px}}
+.mon-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 14px}
+.mon-sum .kpi .v{font-size:1.35rem}
+.mon-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:12px}
+.mon-card h3{margin:0;font-size:1.02rem}
+.mon-goal{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.mon-goal:first-of-type{border-top:0;padding-top:8px}
+.mon-goal h4{margin:0 0 6px;font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.mon-row{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:.86rem}
+.mon-row b{font-variant-numeric:tabular-nums}
+.mbar{height:9px;background:var(--panel2);border-radius:999px;overflow:hidden;margin:7px 0 5px}
+.mbar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2));min-width:0}
+.mbar.na i{background:var(--hold);width:0}
+.mon-meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:.78rem}
+.pace{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-size:.8rem}
+.pace .dot{width:8px;height:8px;border-radius:50%;background:var(--hold)}
+.pace.ahead .dot{background:var(--good)}
+.pace.behind .dot{background:var(--bad)}
+.pace.ahead{color:var(--good)}
+.pace.behind{color:var(--bad)}
+.whpair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.whpair div{background:var(--panel2);border-radius:10px;padding:8px}
+.whpair span{display:block;color:var(--muted);font-size:.72rem}
+.whpair b{font-size:.95rem}
+@media(max-width:1000px){.mon-sum{grid-template-columns:1fr}}
+@media(max-width:560px){.whpair{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="bar">
   <div class="logo"><span>Content Studio</span> · Observability</div>
-  <nav><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#skills">Skills</a></nav>
+  <nav><a href="#monetization">Monetization</a><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#skills">Skills</a></nav>
   <div class="spacer"></div>
   <a href="https://github.com/cuztomizer/content-studio" target="_blank" rel="noopener">Repo ↗</a>
   <button id="themeBtn" aria-label="Toggle theme">☀ Light</button>
 </div></header>
 <main>
   <section class="kpis" id="kpis"></section>
+
+  <h2 id="monetization">YouTube Monetization Goals <small>each YouTube channel scored separately</small></h2>
+  <div class="note" id="monBasis"></div>
+  <div class="mon-sum" id="monSummary"></div>
+  <div class="mon-grid" id="monChannels"></div>
 
   <h2 id="channels">Channel Performance &amp; Observability</h2>
   <div class="grid" id="channelCards"></div>
@@ -244,7 +274,76 @@ fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;render();
   let t='dark';try{t=localStorage.getItem('cs-theme')||'dark'}catch(e){}
   applyTheme(t);
   setupAnalytics();
+  setInterval(()=>{
+    const el=document.getElementById('monCountdown');
+    if(!el || !D || !D.monetization) return;
+    el.textContent=countdownParts(D.monetization.threshold_date||'2027-02-01').label;
+  }, 60000);
 }).catch(e=>{document.getElementById('kpis').textContent='Could not load data.json';});
+
+const MON_SUBS_TARGET=1000, MON_SHORTS_TARGET=20000000, MON_PACE=20000000/90, MON_WH_NOW=4000, MON_WH_NEXT=8000;
+const monPct = (n, digits) => (n===null||n===undefined)?'—':Number(n).toFixed(digits==null?(Number(n)<1?3:1):digits)+'%';
+const monBar = (pct, na) => {
+  const raw = na||pct===null||pct===undefined ? 0 : Math.max(0, Math.min(100, Number(pct)));
+  const width = raw>0 && raw<1.5 ? 1.5 : raw;
+  return '<div class="mbar'+(na?' na':'')+'"><i style="width:'+width+'%"></i></div>';
+};
+function countdownParts(targetIso){
+  const target=new Date(targetIso+'T00:00:00-05:00').getTime();
+  const diff=Math.max(0, target-Date.now());
+  const days=Math.floor(diff/86400000), hours=Math.floor((diff%86400000)/3600000);
+  return {days, hours, label: days+'d '+hours+'h'};
+}
+function renderMonetization(){
+  const M=D.monetization;
+  const basis=document.getElementById('monBasis');
+  const summary=document.getElementById('monSummary');
+  const grid=document.getElementById('monChannels');
+  if(!M || !Array.isArray(M.channels) || !M.channels.length){
+    basis.innerHTML='<b>Monetization scoreboard:</b> waiting for the next public YouTube refresh to compute per-channel goals.';
+    summary.innerHTML=''; grid.innerHTML='';
+    return;
+  }
+  basis.innerHTML='<b>How to read this scoreboard:</b> '+esc(M.basis_note||'')+' '+esc(M.threshold_note||'');
+  const cd=countdownParts(M.threshold_date||'2027-02-01');
+  const closestSubs=M.closest_to_subscribers, closestViews=M.closest_to_shorts_views;
+  summary.innerHTML=[
+    ['Countdown to Feb 1, 2027', '<span id="monCountdown">'+esc(cd.label)+'</span>', '20M Shorts views / 8,000 watch-hour entry path'],
+    ['Closest to 1,000 subscribers', closestSubs?esc(closestSubs.name):'—', closestSubs?(fmt(closestSubs.subscribers)+' subs · '+monPct(closestSubs.pct,1)+' of goal'):'no public subscriber counts'],
+    ['Closest to 20M Shorts views', closestViews?esc(closestViews.name):'—', closestViews?(fmt(closestViews.rolling_90d_shorts_views)+' rolling 90-day views · '+monPct(closestViews.pct)+' of goal'):'no public Shorts views'],
+  ].map(([l,v,s])=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
+
+  grid.innerHTML=M.channels.map(ch=>{
+    const badge = (ch.status==='Active'||ch.status==='Live')?'b-active':((ch.status==='On hold'||ch.status==='Terminated')?'b-hold':'b-onboard');
+    const subsHidden = ch.subscribers===null||ch.subscribers===undefined;
+    const subsNow = subsHidden ? 'Not shown publicly' : fmt(ch.subscribers);
+    const subsRemain = subsHidden ? 'subscriber count not public' : fmt(ch.subscribers_remaining)+' remaining';
+    const paceClass = ch.pace_status==='ahead'?'ahead':(ch.pace_status==='behind'?'behind':'');
+    const paceLabel = ch.pace_status==='ahead'?'Ahead of required pace':(ch.pace_status==='behind'?'Behind required pace':'Pace unavailable');
+    const avg = ch.avg_views_per_day===null||ch.avg_views_per_day===undefined?'—':fmt(Math.round(ch.avg_views_per_day));
+    const windowDays = ch.active_window_days===null||ch.active_window_days===undefined?'—':ch.active_window_days;
+    const wh=ch.watch_hours||{};
+    const whNa = wh.hours===null||wh.hours===undefined;
+    const whDisplay = wh.display || (whNa?'N/A — public API':'0h');
+    return '<div class="card mon-card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><div><h3>'+esc(ch.name)+'</h3><div class="handle">'+esc(ch.handle||'')+(ch.joined?' · joined '+esc(ch.joined):'')+'</div></div><span class="badge '+badge+'">'+esc(ch.status||'')+'</span></div>'
+      +'<div class="mon-goal"><h4>Subscribers goal</h4>'
+      +'<div class="mon-row"><span>'+subsNow+' / '+fmt(MON_SUBS_TARGET)+'</span><b>'+monPct(ch.subscribers_pct,1)+'</b></div>'
+      +monBar(ch.subscribers_pct, subsHidden)
+      +'<div class="mon-meta"><span>'+subsRemain+'</span><span>target 1,000</span></div></div>'
+      +'<div class="mon-goal"><h4>Rolling 90-day Shorts views</h4>'
+      +'<div class="mon-row"><span>'+fmt(ch.rolling_90d_shorts_views)+' / '+fmt(MON_SHORTS_TARGET)+'</span><b>'+monPct(ch.shorts_views_pct)+'</b></div>'
+      +monBar(ch.shorts_views_pct, false)
+      +'<div class="mon-meta"><span>'+fmt(ch.shorts_views_remaining)+' remaining</span><span>20M threshold from Feb 1, 2027</span></div>'
+      +'<div class="pace '+paceClass+'"><span class="dot"></span><span>'+paceLabel+' · '+avg+' views/day over '+windowDays+'-day window vs '+fmt(Math.round(MON_PACE))+' required</span></div>'
+      +'<div class="mon-meta" style="margin-top:4px"><span>'+esc(ch.rolling_90d_note||'')+'</span></div></div>'
+      +'<div class="mon-goal"><h4>Long-form watch hours</h4>'
+      +'<div class="mon-row"><span>'+esc(whDisplay)+'</span><b>'+(wh.long_form_uploads||0)+' long-form upload'+(wh.long_form_uploads===1?'':'s')+'</b></div>'
+      +'<div class="whpair"><div><span>Current 4,000h path</span>'+monBar(wh.pct_4000, whNa)+'<b>'+(whNa?'N/A — public API':(fmt(wh.hours)+'h · '+monPct(wh.pct_4000)))+'</b></div>'
+      +'<div><span>Feb 1, 2027 · 8,000h path</span>'+monBar(wh.pct_8000, whNa)+'<b>'+(whNa?'N/A — public API':(fmt(wh.hours)+'h · '+monPct(wh.pct_8000)))+'</b></div></div></div>'
+      +(ch.url?'<div class="links"><a href="'+ch.url+'" target="_blank" rel="noopener">YouTube ↗</a></div>':'')
+      +'</div>';
+  }).join('');
+}
 
 function render(){
   const k=D.kpis, q=D.approval_queue||[];
@@ -256,6 +355,8 @@ function render(){
     ['Approval Queue', q.length, q.map(x=>esc(x.title)+' · '+esc(x.file)).join('<br>')],
     ['Last Refreshed', '<span style="font-size:1rem">'+esc(D.refreshed)+'</span>', 'live snapshot'],
   ].map(([l,v,s])=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
+
+  renderMonetization();
 
   document.getElementById('channelCards').innerHTML = D.channels.map(c=>{
     const b = (c.status==='Active'||c.status==='Live')?'b-active':((c.status==='On hold'||c.status==='Terminated')?'b-hold':'b-onboard');
