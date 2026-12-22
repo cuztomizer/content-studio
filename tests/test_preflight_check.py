@@ -102,7 +102,8 @@ class ChannelConfigTests(unittest.TestCase):
         )
         self.assertFalse((CHANNELS_DIR / "comics-lane-truth").exists())
         doom = json.loads((CHANNELS_DIR / "multiverse-what-ifs" / "channel.json").read_text(encoding="utf-8"))
-        self.assertEqual(doom["closer"]["required_when_speaker_present"], "Doctor Doom")
+        self.assertNotIn("required_when_speaker_present", doom["closer"])
+        self.assertTrue(doom["closer"]["required"])
         dub = json.loads(
             (CHANNELS_DIR / "multiverso-que-pasaria-si" / "channel.json").read_text(encoding="utf-8")
         )
@@ -142,11 +143,6 @@ class PreflightPassTests(unittest.TestCase):
         result = run_cli("comics-lane-truth", manifest_path)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
-    def test_narration_only_master_skips_doom_closer_when_doom_does_not_speak(self):
-        manifest_path = VALID_DIR / "multiverse-what-ifs-narration-only.json"
-        result = run_cli("multiverse-what-ifs", manifest_path)
-        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-        self.assertIn("PREFLIGHT PASS", result.stdout)
 
 
 class PreflightFailTests(unittest.TestCase):
@@ -200,6 +196,13 @@ class PreflightFailTests(unittest.TestCase):
             "multiverse-what-ifs",
             "widescreen-blurred-bars.json",
             "full-bleed 9:16 subject-centered",
+        )
+
+    def test_narration_only_master_still_requires_doom_closer(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "narration-only-missing-doom-closer.json",
+            "missing the required closer",
         )
 
     def test_narration_only_master_rejects_narrator_speaking_doom_closer(self):

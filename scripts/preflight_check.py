@@ -338,23 +338,6 @@ def channel_allows_doom_closer(channel: dict[str, Any]) -> bool:
     return bool(speaker_only) and doom_closer_in(text)
 
 
-def doctor_doom_speaks(manifest: dict[str, Any]) -> bool:
-    if manifest.get("narration_only") is True:
-        # Narration-only masters can mention Doom without him speaking.
-        for line in iter_dialogue(manifest):
-            if line.get("scan_only"):
-                continue
-            if is_doctor_doom(line.get("speaker")) and str(line.get("text") or "").strip():
-                return True
-        return False
-    for line in iter_dialogue(manifest):
-        if line.get("scan_only"):
-            continue
-        if is_doctor_doom(line.get("speaker")) and str(line.get("text") or "").strip():
-            return True
-    return False
-
-
 def check_closer_and_phrases(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
     errors: list[str] = []
     forbidden = [str(p) for p in (channel.get("forbidden_phrases") or []) if str(p).strip()]
@@ -441,16 +424,10 @@ def check_closer_and_phrases(channel: dict[str, Any], manifest: dict[str, Any]) 
                         f"{required!r} must be spoken only by {speaker_only!r}, "
                         f"not {line.get('speaker')!r}."
                     )
-        required_when = closer_cfg.get("required_when_speaker_present") or speaker_only
-        doom_must_close = bool(speaker_only) and is_doctor_doom(speaker_only or required_when)
         if not found:
-            if doom_must_close and not doctor_doom_speaks(manifest):
-                # Narration-only masters skip Doom's closer when Doom never speaks.
-                pass
-            else:
-                errors.append(
-                    f"CLOSER CHECK FAILED: episode is missing the required closer {required!r}."
-                )
+            errors.append(
+                f"CLOSER CHECK FAILED: episode is missing the required closer {required!r}."
+            )
 
     return errors
 

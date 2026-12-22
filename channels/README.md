@@ -41,7 +41,7 @@ Use **only** the closer listed for that channel. Doctor Doom's signature line is
 - Only **our Doctor Doom character** may speak it. A generic narrator, host, or any other character never says it.
 - It belongs **only** on Multiverse What Ifs (`@MultiverseWhatIfs`).
 - The Spanish counterpart `"Suscríbete... o enfrenta mi ira."` belongs **only** on Multiverso ¿Qué Pasaría Si? (`@MultiversoQuePasariaSi`), and **only when Doom himself is delivering it**.
-- The Doom closer applies only when Doctor Doom speaks in the Short. Narration-only masters, where Doom does not speak, skip the closer. A narrator never delivers it.
+- Every Multiverse What Ifs / Multiverso Short ends with Doctor Doom himself speaking this closer, including narration-only masters. A narrator never delivers it.
 - Never use this slogan on Comics Lane Truth (`@comicslanetruth`), Crossover Clash (`@CrossoverClashes`), or any other channel.
 
 | Channel | Handle | Closer | Who may speak it |

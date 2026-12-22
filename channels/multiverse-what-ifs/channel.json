@@ -7,8 +7,8 @@
   "closer": {
     "text": "Subscribe... or face my displeasure.",
     "speaker_only": "Doctor Doom",
-    "required_when_speaker_present": "Doctor Doom",
-    "notes": "Required only when Doctor Doom speaks in the Short. Narration-only masters skip this closer. A narrator never delivers it."
+    "notes": "Every Multiverse What Ifs Short ends with Doctor Doom himself speaking this closer, including narration-only masters. A narrator never delivers it.",
+    "required": true
   },
   "allow_cta": true,
   "forbidden_phrases": [
