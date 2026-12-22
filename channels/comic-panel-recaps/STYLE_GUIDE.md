@@ -7,6 +7,11 @@ Draft Style Guide for **Comics Lane Truth** (`@comicslanetruth`), the real-comic
 ## Feel and identity
 One complete comic-book story per Short, told fast by one narrator over the comic's own panels. No host, no recurring character of ours, no closer line. The story is the star.
 
+## Ending (Gabriel, Dec 19, 2026)
+- Every Short ends cleanly on the **final story beat or twist**.
+- **No CTA and no Doom closer**, so the Short loops naturally.
+- Never use `"Subscribe... or face my displeasure."` or `"Suscríbete... o enfrenta mi ira."` That slogan is exclusively Doctor Doom's line on Multiverse What Ifs / Multiverso, spoken only by Doom himself.
+
 ## Story choice
 - One complete, self-contained story per Short, usually one issue. Log series and issue.
 - Score every candidate on the checklist before scripting. Log the score and one line of proof per point.
@@ -44,7 +49,7 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 - Final mix at **-14 LUFS**, true peak <= -1 dBTP. The benchmarks sit near -25 LUFS; do not copy that.
 - Mandatory audible-audio QA pass.
 - **No post-hoc lip sync** (studio rule; nothing here has a mouth to sync).
-- Stop within **0.5 s** of the last story word. No call to action, outro or end card.
+- Stop within **0.5 s** of the last story word. No call to action, outro, end card, or Doom closer. The Short ends on the final story beat or twist so it can loop.
 
 ## Title and description
 - Title: one named character, present-tense verb, the event. **Under 40 characters.** No hashtag or emoji. State the event, not how it happens.
@@ -59,7 +64,8 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 
 ## Don'ts
 - Don't add bars, blur fills, full pages, title cards, logos or watermarks.
-- Don't add a music bed or a closer line except as a logged test.
+- Don't add a music bed except as a logged test.
+- Don't add a CTA, outro, closer line, or Doctor Doom's `"Subscribe... or face my displeasure."`
 - Don't put page images in this repo.
 - Don't judge the format, or any rule here, on one Short.
 - Don't add or fix lip sync in post-processing on already-generated video (studio rule).

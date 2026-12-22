@@ -12,7 +12,11 @@ Custom studio skill. Pair with vendored `ffmpeg`, `ffmpeg-skill`, `vertical-shor
 - 1080x1920, 30 fps, H.264 + AAC, vertical.
 - Captions if the channel uses them; keep them clear of faces and the Shorts UI.
 - Mix to the channel loudness (default -14 LUFS, true peak <= -1 dBTP).
-- End on the channel's exact closer line.
+- End on the channel's closer rule in `channels/README.md`.
+  - Multiverse What Ifs: last line is **Doctor Doom himself** saying `"Subscribe... or face my displeasure."` Fail QA if a narrator or another character speaks it.
+  - Multiverso ¿Qué Pasaría Si?: last line is **Doctor Doom himself** saying `"Suscríbete... o enfrenta mi ira."`
+  - Comics Lane Truth: end on the final story beat or twist with **no CTA and no Doom closer**.
+  - Crossover Clash and every other channel: use that channel's own closer only. Fail QA if Doom's Multiverse slogan appears.
 
 ## 2. Technical QA
 ```bash
@@ -26,6 +30,7 @@ python3 ../../audio-and-lip-sync/studio-audible-audio-qa/scripts/audio_qa.py fin
 - Contact sheet, one frame per shot: characters on-model, no repeated still at different crops, characters sharing a scene are together.
 - Cuts bridged; motion calm; channel-specific bans respected (see the channel STYLE_GUIDE).
 - Lip-sync / masked-character eye glow checked at phone size.
+- Closer check: Doom's signature line only when Doctor Doom himself speaks it on Multiverse What Ifs or Multiverso; Comics Lane Truth ends on the final story beat or twist with no CTA.
 
 ## 4. Metadata
 - Title short and spoiler-free; description and comment tease without revealing the twist.

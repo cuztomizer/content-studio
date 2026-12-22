@@ -5,7 +5,7 @@ Orchestrated by Multiverse Studio through the 4-station line. No History Studio 
 ## 1. Idea & script (Station 1: Script & Story)
 - Choose the format: Marvel comics recap/explanation, a What If follow-up to a recap, or a funny Doom story.
 - Use `skills/script-and-story/studio-shorts-script-brief` plus the vendored scripting/hook skills.
-- Script: 0-3 s hook, beat table, Doom central with the last word, mark masked vs unmasked speakers, end with "Subscribe... or face my displeasure."
+- Script: 0-3 s hook, beat table, Doom central with the last word, mark masked vs unmasked speakers, end with **Doctor Doom himself** saying `"Subscribe... or face my displeasure."` Never assign that line to a narrator or another character. Never copy it onto another channel.
 - Draft 3 titles (short, thrilling, under 40 characters, spoiler-free), thumbnail concept, description, comment draft.
 
 ## 2. Optional punch-up (Comedy Studio)
@@ -26,7 +26,7 @@ Orchestrated by Multiverse Studio through the 4-station line. No History Studio 
 - Run `studio-audible-audio-qa` (`scripts/audio_qa.py`). Must PASS.
 
 ## 5. Assembly & QA (Station 4)
-- Final 1080x1920 30 fps export, captions if used, closer last.
+- Final 1080x1920 30 fps export, captions if used, Doom's closer last, spoken by Doctor Doom.
 - `studio-final-assembly-qa`: ffprobe checks, contact sheet, lip-sync check at phone size, re-run audible-audio QA on the final file.
 
 ## 6. Pre-publish approval (mandatory)

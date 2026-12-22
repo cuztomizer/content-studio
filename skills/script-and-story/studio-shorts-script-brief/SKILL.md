@@ -24,7 +24,12 @@ Deliver `script.md` with:
 - **Beat table:** one row per beat with `time | visual (shot + characters in frame) | speaker | line | SFX/music cue`.
 - **Escalation and turn:** the story changes direction at least once.
 - **Payoff / last word:** follow the channel's rule for who wins or gets the last word.
-- **Closer:** the channel's exact subscribe line, word for word.
+- **Closer:** follow the channel closer table in `channels/README.md`.
+  - If the channel has a subscribe line, use that channel's exact line, word for word.
+  - **`"Subscribe... or face my displeasure."` is exclusively Doctor Doom's signature line.** Only our Doctor Doom character may speak it, and only on Multiverse What Ifs. Never assign it to a narrator or another character.
+  - Spanish dubs on `@MultiversoQuePasariaSi` use `"Suscríbete... o enfrenta mi ira."` only when Doom himself delivers it.
+  - Never copy Doom's closer onto Comics Lane Truth (`@comicslanetruth`), Crossover Clash, or any other channel.
+  - Comics Lane Truth Shorts end on the final story beat or twist with **no CTA and no Doom closer**, so the Short loops naturally.
 - Mark every speaking character as **masked** or **unmasked** so Station 3 knows whether to use lip-sync or the masked-character treatment.
 
 Checks: no swearing where the channel forbids it; titles, description and comment tease the story and never reveal the twist or ending.
