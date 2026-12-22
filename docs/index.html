@@ -314,7 +314,7 @@ function renderMonetization(){
   ].map(([l,v,s])=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
 
   grid.innerHTML=M.channels.map(ch=>{
-    const badge = ch.status==='Active'?'b-active':((ch.status==='On hold'||ch.status==='Terminated')?'b-hold':'b-onboard');
+    const badge = (ch.status==='Active'||ch.status==='Live')?'b-active':((ch.status==='On hold'||ch.status==='Terminated')?'b-hold':'b-onboard');
     const subsHidden = ch.subscribers===null||ch.subscribers===undefined;
     const subsNow = subsHidden ? 'Not shown publicly' : fmt(ch.subscribers);
     const subsRemain = subsHidden ? 'subscriber count not public' : fmt(ch.subscribers_remaining)+' remaining';
