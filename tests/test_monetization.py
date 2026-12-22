@@ -286,6 +286,9 @@ class MonetizationMathTests(unittest.TestCase):
         self.assertEqual([row["slug"] for row in board["channels"]], youtube_slugs)
         self.assertTrue(all("rolling_90d_shorts_views" in row for row in board["channels"]))
         self.assertTrue(all("subscribers_pct" in row for row in board["channels"]))
+        revenue = updated["revenue"]
+        self.assertEqual([row["slug"] for row in revenue["channels"]], youtube_slugs)
+        self.assertEqual(len(revenue["sectors"]), 7)
 
 
 if __name__ == "__main__":

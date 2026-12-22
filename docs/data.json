@@ -3360,5 +3360,718 @@
     "long_form_uploads": 0
    }
   ]
+ },
+ "revenue": {
+  "as_of_et": "2026-12-22T08:33:41-05:00",
+  "currency": "USD",
+  "market": "US",
+  "basis_note": "Each YouTube channel is tracked separately. Benchmark RPM and CPM are industry ranges for a US audience. Projected revenue multiplies current public views by those ranges. Actual YouTube Studio revenue, RPM and CPM stay null / Pre-monetization until a channel unlocks YPP.",
+  "benchmark_note": "Benchmark / projected figures are labeled industry estimates. They are not YouTube Studio payouts and they are not a forecast that these channels will earn that amount.",
+  "actual_note": "Actual YouTube Studio data is not available from public pages. Every Actual field is null, and every channel is marked Pre-monetization, so no Studio revenue is fabricated.",
+  "public_views_note": "Public view counts include plays that never become paid engaged views. Judge real money in YouTube Studio after monetization.",
+  "shorts_creator_share": 0.45,
+  "long_form_midroll_seconds": 480,
+  "sources": [
+   {
+    "name": "AIR Media-Tech, How Much Does YouTube Really Pay in 2026?",
+    "url": "https://air.io/en/air-data-findings/how-much-does-youtube-really-pay-in-2026-real-rpm-data-from-300-channels",
+    "used_for": "Long-form RPM P25-P75, advertiser CPM, and Studio CPM by niche"
+   },
+   {
+    "name": "AIR Media-Tech, YouTube Shorts RPM vs Long-Form (2026)",
+    "url": "https://air.io/en/air-data-findings/youtube-shorts-rpm-vs-long-form-how-much-do-shorts-earn-in-2026",
+    "used_for": "Shorts RPM cluster of $0.07-$0.20 and US Shorts RPM context"
+   }
+  ],
+  "summary": {
+   "youtube_channels": 7,
+   "pre_monetization_channels": 7,
+   "monetized_channels": 0,
+   "actual_studio_revenue_usd": null,
+   "actual_studio_display": "null / Pre-monetization",
+   "projected_revenue_usd": {
+    "low": 4.0897,
+    "high": 11.89,
+    "label": "Benchmark / projected estimate at current public views"
+   }
+  },
+  "channels": [
+   {
+    "slug": "multiverse-what-ifs",
+    "name": "Multiverse What Ifs",
+    "handle": "@MultiverseWhatIfs",
+    "status": "Active",
+    "url": "https://www.youtube.com/channel/UCRbYHjbJT5u35Bpfda4BSUA",
+    "sector": "comics",
+    "sector_name": "Comics",
+    "monetization_status": "Pre-monetization",
+    "shorts_views": 49943,
+    "long_form_views": 82,
+    "long_form_8plus_views": 82,
+    "long_form_under_8_views": 0,
+    "payable_long_form_views": 82,
+    "shorts_uploads": 23,
+    "long_form_uploads": 1,
+    "long_form_8plus_uploads": 1,
+    "benchmark": {
+     "label": "Industry benchmark / projected",
+     "market": "US",
+     "shorts_rpm_usd": {
+      "low": 0.07,
+      "high": 0.2
+     },
+     "shorts_cpm_usd": {
+      "low": 0.16,
+      "high": 0.44
+     },
+     "shorts_cpm_basis": "Implied from the Shorts RPM range and YouTube's 45% Shorts creator share. Shorts ads run in a pooled feed, so this is not a per-video Studio CPM.",
+     "long_form_rpm_usd": {
+      "low": 0.88,
+      "high": 5.02
+     },
+     "long_form_cpm_usd": {
+      "low": 6.5,
+      "high": 8.0
+     },
+     "long_form_studio_cpm_usd": 3.98,
+     "long_form_length_note": "Long-form ranges assume 8+ minute videos, where mid-roll ads can run.",
+     "air_niche": "Entertainment",
+     "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
+    },
+    "projected_revenue_usd": {
+     "label": "Benchmark / projected estimate at current public views",
+     "shorts": {
+      "low": 3.496,
+      "high": 9.9886
+     },
+     "long_form": {
+      "low": 0.0722,
+      "high": 0.4116
+     },
+     "total": {
+      "low": 3.5682,
+      "high": 10.4002
+     },
+     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "actual_youtube_studio": {
+     "label": "Actual YouTube Studio",
+     "revenue_usd": null,
+     "shorts_rpm_usd": null,
+     "shorts_cpm_usd": null,
+     "long_form_rpm_usd": null,
+     "long_form_cpm_usd": null,
+     "display": "null / Pre-monetization",
+     "note": "YouTube Studio revenue, RPM and CPM are not public and are not collected by this dashboard. Values stay null until a channel is in the YouTube Partner Program and Studio numbers are entered from a private source. Nothing here is estimated into the Actual column."
+    },
+    "audience_note": "US benchmark ranges for a typical audience in this sector."
+   },
+   {
+    "slug": "crossover-clash",
+    "name": "Crossover Clash",
+    "handle": "@CrossoverClashes",
+    "status": "Active",
+    "url": "https://www.youtube.com/channel/UCp8SHsP4AfOUDWulrz1nRyQ",
+    "sector": "comics",
+    "sector_name": "Comics",
+    "monetization_status": "Pre-monetization",
+    "shorts_views": 418,
+    "long_form_views": 0,
+    "long_form_8plus_views": 0,
+    "long_form_under_8_views": 0,
+    "payable_long_form_views": 0,
+    "shorts_uploads": 5,
+    "long_form_uploads": 0,
+    "long_form_8plus_uploads": 0,
+    "benchmark": {
+     "label": "Industry benchmark / projected",
+     "market": "US",
+     "shorts_rpm_usd": {
+      "low": 0.07,
+      "high": 0.2
+     },
+     "shorts_cpm_usd": {
+      "low": 0.16,
+      "high": 0.44
+     },
+     "shorts_cpm_basis": "Implied from the Shorts RPM range and YouTube's 45% Shorts creator share. Shorts ads run in a pooled feed, so this is not a per-video Studio CPM.",
+     "long_form_rpm_usd": {
+      "low": 0.88,
+      "high": 5.02
+     },
+     "long_form_cpm_usd": {
+      "low": 6.5,
+      "high": 8.0
+     },
+     "long_form_studio_cpm_usd": 3.98,
+     "long_form_length_note": "Long-form ranges assume 8+ minute videos, where mid-roll ads can run.",
+     "air_niche": "Entertainment",
+     "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
+    },
+    "projected_revenue_usd": {
+     "label": "Benchmark / projected estimate at current public views",
+     "shorts": {
+      "low": 0.0293,
+      "high": 0.0836
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "total": {
+      "low": 0.0293,
+      "high": 0.0836
+     },
+     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "actual_youtube_studio": {
+     "label": "Actual YouTube Studio",
+     "revenue_usd": null,
+     "shorts_rpm_usd": null,
+     "shorts_cpm_usd": null,
+     "long_form_rpm_usd": null,
+     "long_form_cpm_usd": null,
+     "display": "null / Pre-monetization",
+     "note": "YouTube Studio revenue, RPM and CPM are not public and are not collected by this dashboard. Values stay null until a channel is in the YouTube Partner Program and Studio numbers are entered from a private source. Nothing here is estimated into the Actual column."
+    },
+    "audience_note": "US benchmark ranges for a typical audience in this sector."
+   },
+   {
+    "slug": "multiverso-que-pasaria-si",
+    "name": "Multiverso ¿Qué Pasaría Si?",
+    "handle": "@MultiversoQuePasariaSi",
+    "status": "Active",
+    "url": "https://www.youtube.com/channel/UCXJit2g4C45BTTIlIadGiVQ",
+    "sector": "comics",
+    "sector_name": "Comics",
+    "monetization_status": "Pre-monetization",
+    "shorts_views": 6227,
+    "long_form_views": 0,
+    "long_form_8plus_views": 0,
+    "long_form_under_8_views": 0,
+    "payable_long_form_views": 0,
+    "shorts_uploads": 5,
+    "long_form_uploads": 0,
+    "long_form_8plus_uploads": 0,
+    "benchmark": {
+     "label": "Industry benchmark / projected",
+     "market": "US",
+     "shorts_rpm_usd": {
+      "low": 0.07,
+      "high": 0.2
+     },
+     "shorts_cpm_usd": {
+      "low": 0.16,
+      "high": 0.44
+     },
+     "shorts_cpm_basis": "Implied from the Shorts RPM range and YouTube's 45% Shorts creator share. Shorts ads run in a pooled feed, so this is not a per-video Studio CPM.",
+     "long_form_rpm_usd": {
+      "low": 0.88,
+      "high": 5.02
+     },
+     "long_form_cpm_usd": {
+      "low": 6.5,
+      "high": 8.0
+     },
+     "long_form_studio_cpm_usd": 3.98,
+     "long_form_length_note": "Long-form ranges assume 8+ minute videos, where mid-roll ads can run.",
+     "air_niche": "Entertainment",
+     "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
+    },
+    "projected_revenue_usd": {
+     "label": "Benchmark / projected estimate at current public views",
+     "shorts": {
+      "low": 0.4359,
+      "high": 1.2454
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "total": {
+      "low": 0.4359,
+      "high": 1.2454
+     },
+     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "actual_youtube_studio": {
+     "label": "Actual YouTube Studio",
+     "revenue_usd": null,
+     "shorts_rpm_usd": null,
+     "shorts_cpm_usd": null,
+     "long_form_rpm_usd": null,
+     "long_form_cpm_usd": null,
+     "display": "null / Pre-monetization",
+     "note": "YouTube Studio revenue, RPM and CPM are not public and are not collected by this dashboard. Values stay null until a channel is in the YouTube Partner Program and Studio numbers are entered from a private source. Nothing here is estimated into the Actual column."
+    },
+    "audience_note": "US benchmark ranges. Spanish-language or worldwide audiences often earn less."
+   },
+   {
+    "slug": "comics-lane-truth",
+    "name": "Comics Lane Truth",
+    "handle": "@comicslanetruth",
+    "status": "Active",
+    "url": "https://www.youtube.com/channel/UC0sx8Nhw-RDfvFj2TK7yDmg",
+    "sector": "comics",
+    "sector_name": "Comics",
+    "monetization_status": "Pre-monetization",
+    "shorts_views": 0,
+    "long_form_views": 0,
+    "long_form_8plus_views": 0,
+    "long_form_under_8_views": 0,
+    "payable_long_form_views": 0,
+    "shorts_uploads": 0,
+    "long_form_uploads": 0,
+    "long_form_8plus_uploads": 0,
+    "benchmark": {
+     "label": "Industry benchmark / projected",
+     "market": "US",
+     "shorts_rpm_usd": {
+      "low": 0.07,
+      "high": 0.2
+     },
+     "shorts_cpm_usd": {
+      "low": 0.16,
+      "high": 0.44
+     },
+     "shorts_cpm_basis": "Implied from the Shorts RPM range and YouTube's 45% Shorts creator share. Shorts ads run in a pooled feed, so this is not a per-video Studio CPM.",
+     "long_form_rpm_usd": {
+      "low": 0.88,
+      "high": 5.02
+     },
+     "long_form_cpm_usd": {
+      "low": 6.5,
+      "high": 8.0
+     },
+     "long_form_studio_cpm_usd": 3.98,
+     "long_form_length_note": "Long-form ranges assume 8+ minute videos, where mid-roll ads can run.",
+     "air_niche": "Entertainment",
+     "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
+    },
+    "projected_revenue_usd": {
+     "label": "Benchmark / projected estimate at current public views",
+     "shorts": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "total": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "actual_youtube_studio": {
+     "label": "Actual YouTube Studio",
+     "revenue_usd": null,
+     "shorts_rpm_usd": null,
+     "shorts_cpm_usd": null,
+     "long_form_rpm_usd": null,
+     "long_form_cpm_usd": null,
+     "display": "null / Pre-monetization",
+     "note": "YouTube Studio revenue, RPM and CPM are not public and are not collected by this dashboard. Values stay null until a channel is in the YouTube Partner Program and Studio numbers are entered from a private source. Nothing here is estimated into the Actual column."
+    },
+    "audience_note": "US benchmark ranges for a typical audience in this sector."
+   },
+   {
+    "slug": "nuvo-cuts",
+    "name": "Nuvo Cuts",
+    "handle": "@Nuvocuts",
+    "status": "On hold",
+    "url": "https://www.youtube.com/channel/UCftHhEWVfIMmV73M3w5LLbQ",
+    "sector": "celebrity-clips",
+    "sector_name": "Celebrity/Streamer Clips",
+    "monetization_status": "Pre-monetization",
+    "shorts_views": 586,
+    "long_form_views": 0,
+    "long_form_8plus_views": 0,
+    "long_form_under_8_views": 0,
+    "payable_long_form_views": 0,
+    "shorts_uploads": 11,
+    "long_form_uploads": 0,
+    "long_form_8plus_uploads": 0,
+    "benchmark": {
+     "label": "Industry benchmark / projected",
+     "market": "US",
+     "shorts_rpm_usd": {
+      "low": 0.07,
+      "high": 0.2
+     },
+     "shorts_cpm_usd": {
+      "low": 0.16,
+      "high": 0.44
+     },
+     "shorts_cpm_basis": "Implied from the Shorts RPM range and YouTube's 45% Shorts creator share. Shorts ads run in a pooled feed, so this is not a per-video Studio CPM.",
+     "long_form_rpm_usd": {
+      "low": 0.88,
+      "high": 5.02
+     },
+     "long_form_cpm_usd": {
+      "low": 6.5,
+      "high": 8.0
+     },
+     "long_form_studio_cpm_usd": 3.98,
+     "long_form_length_note": "Long-form ranges assume 8+ minute videos, where mid-roll ads can run.",
+     "air_niche": "Entertainment",
+     "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
+    },
+    "projected_revenue_usd": {
+     "label": "Benchmark / projected estimate at current public views",
+     "shorts": {
+      "low": 0.041,
+      "high": 0.1172
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "total": {
+      "low": 0.041,
+      "high": 0.1172
+     },
+     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "actual_youtube_studio": {
+     "label": "Actual YouTube Studio",
+     "revenue_usd": null,
+     "shorts_rpm_usd": null,
+     "shorts_cpm_usd": null,
+     "long_form_rpm_usd": null,
+     "long_form_cpm_usd": null,
+     "display": "null / Pre-monetization",
+     "note": "YouTube Studio revenue, RPM and CPM are not public and are not collected by this dashboard. Values stay null until a channel is in the YouTube Partner Program and Studio numbers are entered from a private source. Nothing here is estimated into the Actual column."
+    },
+    "audience_note": "US benchmark ranges for a typical audience in this sector."
+   },
+   {
+    "slug": "history-after-dark",
+    "name": "History After Dark with Scarlett",
+    "handle": "@scarlettafterdk",
+    "status": "Active",
+    "url": "https://www.youtube.com/channel/UCOeJJOUjCIfP3jWyQg1xHig",
+    "sector": "history",
+    "sector_name": "History",
+    "monetization_status": "Pre-monetization",
+    "shorts_views": 218,
+    "long_form_views": 0,
+    "long_form_8plus_views": 0,
+    "long_form_under_8_views": 0,
+    "payable_long_form_views": 0,
+    "shorts_uploads": 8,
+    "long_form_uploads": 0,
+    "long_form_8plus_uploads": 0,
+    "benchmark": {
+     "label": "Industry benchmark / projected",
+     "market": "US",
+     "shorts_rpm_usd": {
+      "low": 0.07,
+      "high": 0.2
+     },
+     "shorts_cpm_usd": {
+      "low": 0.16,
+      "high": 0.44
+     },
+     "shorts_cpm_basis": "Implied from the Shorts RPM range and YouTube's 45% Shorts creator share. Shorts ads run in a pooled feed, so this is not a per-video Studio CPM.",
+     "long_form_rpm_usd": {
+      "low": 2.31,
+      "high": 19.5
+     },
+     "long_form_cpm_usd": {
+      "low": 9.5,
+      "high": 12.0
+     },
+     "long_form_studio_cpm_usd": 5.91,
+     "long_form_length_note": "Long-form ranges assume 8+ minute videos, where mid-roll ads can run.",
+     "air_niche": "Education & Science",
+     "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
+    },
+    "projected_revenue_usd": {
+     "label": "Benchmark / projected estimate at current public views",
+     "shorts": {
+      "low": 0.0153,
+      "high": 0.0436
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "total": {
+      "low": 0.0153,
+      "high": 0.0436
+     },
+     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "actual_youtube_studio": {
+     "label": "Actual YouTube Studio",
+     "revenue_usd": null,
+     "shorts_rpm_usd": null,
+     "shorts_cpm_usd": null,
+     "long_form_rpm_usd": null,
+     "long_form_cpm_usd": null,
+     "display": "null / Pre-monetization",
+     "note": "YouTube Studio revenue, RPM and CPM are not public and are not collected by this dashboard. Values stay null until a channel is in the YouTube Partner Program and Studio numbers are entered from a private source. Nothing here is estimated into the Actual column."
+    },
+    "audience_note": "US benchmark ranges for a typical audience in this sector."
+   },
+   {
+    "slug": "flipped-classics",
+    "name": "Flipped Classics",
+    "handle": "@FlippedClassics",
+    "status": "Terminated",
+    "url": "https://www.youtube.com/channel/UCFwT76Tt8cUklmo49_TJo8Q",
+    "sector": "other",
+    "sector_name": "Other",
+    "monetization_status": "Pre-monetization",
+    "shorts_views": 0,
+    "long_form_views": 0,
+    "long_form_8plus_views": 0,
+    "long_form_under_8_views": 0,
+    "payable_long_form_views": 0,
+    "shorts_uploads": 0,
+    "long_form_uploads": 0,
+    "long_form_8plus_uploads": 0,
+    "benchmark": {
+     "label": "Industry benchmark / projected",
+     "market": "US",
+     "shorts_rpm_usd": {
+      "low": 0.07,
+      "high": 0.2
+     },
+     "shorts_cpm_usd": {
+      "low": 0.16,
+      "high": 0.44
+     },
+     "shorts_cpm_basis": "Implied from the Shorts RPM range and YouTube's 45% Shorts creator share. Shorts ads run in a pooled feed, so this is not a per-video Studio CPM.",
+     "long_form_rpm_usd": {
+      "low": 1.35,
+      "high": 4.16
+     },
+     "long_form_cpm_usd": {
+      "low": 6.5,
+      "high": 8.0
+     },
+     "long_form_studio_cpm_usd": 4.05,
+     "long_form_length_note": "Long-form ranges assume 8+ minute videos, where mid-roll ads can run.",
+     "air_niche": "Music",
+     "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
+    },
+    "projected_revenue_usd": {
+     "label": "Benchmark / projected estimate at current public views",
+     "shorts": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "total": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "actual_youtube_studio": {
+     "label": "Actual YouTube Studio",
+     "revenue_usd": null,
+     "shorts_rpm_usd": null,
+     "shorts_cpm_usd": null,
+     "long_form_rpm_usd": null,
+     "long_form_cpm_usd": null,
+     "display": "Terminated — no Studio data",
+     "note": "YouTube Studio revenue, RPM and CPM are not public and are not collected by this dashboard. Values stay null until a channel is in the YouTube Partner Program and Studio numbers are entered from a private source. Nothing here is estimated into the Actual column."
+    },
+    "audience_note": "US benchmark ranges for a typical audience in this sector."
+   }
+  ],
+  "sectors": [
+   {
+    "id": "comics",
+    "name": "Comics",
+    "air_niche": "Entertainment",
+    "studio_channels": [
+     "Multiverse What Ifs",
+     "Crossover Clash",
+     "Multiverso ¿Qué Pasaría Si?",
+     "Comics Lane Truth"
+    ],
+    "shorts_rpm_usd": {
+     "low": 0.07,
+     "high": 0.2
+    },
+    "shorts_cpm_usd": {
+     "low": 0.16,
+     "high": 0.44
+    },
+    "long_form_rpm_usd": {
+     "low": 0.88,
+     "high": 5.02
+    },
+    "long_form_cpm_usd": {
+     "low": 6.5,
+     "high": 8.0
+    },
+    "long_form_studio_cpm_usd": 3.98,
+    "notes": "Mapped to AIR Entertainment. Studio comics notes already use the $0.07–$0.20 Shorts RPM band and about $0.90–$5 long-form RPM.",
+    "label": "Industry benchmark"
+   },
+   {
+    "id": "gaming",
+    "name": "Gaming",
+    "air_niche": "Gaming",
+    "studio_channels": [],
+    "shorts_rpm_usd": {
+     "low": 0.06,
+     "high": 0.29
+    },
+    "shorts_cpm_usd": {
+     "low": 0.13,
+     "high": 0.64
+    },
+    "long_form_rpm_usd": {
+     "low": 0.7,
+     "high": 3.62
+    },
+    "long_form_cpm_usd": {
+     "low": 6.5,
+     "high": 8.0
+    },
+    "long_form_studio_cpm_usd": 4.05,
+    "notes": "AIR Gaming long-form RPM median $2.05. Shorts RPM uses the published 3–14% of long-form band. Made-for-kids gaming pays far less.",
+    "label": "Industry benchmark"
+   },
+   {
+    "id": "quick-comedy",
+    "name": "Quick Comedy",
+    "air_niche": "Entertainment",
+    "studio_channels": [],
+    "shorts_rpm_usd": {
+     "low": 0.07,
+     "high": 0.2
+    },
+    "shorts_cpm_usd": {
+     "low": 0.16,
+     "high": 0.44
+    },
+    "long_form_rpm_usd": {
+     "low": 0.88,
+     "high": 5.02
+    },
+    "long_form_cpm_usd": {
+     "low": 6.5,
+     "high": 8.0
+    },
+    "long_form_studio_cpm_usd": 3.98,
+    "notes": "Mapped to AIR Entertainment, median long-form RPM $2.43. Comedy Shorts remain a discovery format; long-form carries the pay.",
+    "label": "Industry benchmark"
+   },
+   {
+    "id": "politics",
+    "name": "Politics",
+    "air_niche": "News & Politics",
+    "studio_channels": [],
+    "shorts_rpm_usd": {
+     "low": 0.08,
+     "high": 0.36
+    },
+    "shorts_cpm_usd": {
+     "low": 0.18,
+     "high": 0.8
+    },
+    "long_form_rpm_usd": {
+     "low": 1.79,
+     "high": 3.62
+    },
+    "long_form_cpm_usd": {
+     "low": 7.0,
+     "high": 9.0
+    },
+    "long_form_studio_cpm_usd": 4.51,
+    "notes": "AIR News & Politics sample is small (under 10 channels). Sensitive events and reused-clip reviews can limit ads even inside this band.",
+    "label": "Industry benchmark"
+   },
+   {
+    "id": "celebrity-clips",
+    "name": "Celebrity/Streamer Clips",
+    "air_niche": "Entertainment",
+    "studio_channels": [
+     "Nuvo Cuts"
+    ],
+    "shorts_rpm_usd": {
+     "low": 0.07,
+     "high": 0.2
+    },
+    "shorts_cpm_usd": {
+     "low": 0.16,
+     "high": 0.44
+    },
+    "long_form_rpm_usd": {
+     "low": 0.88,
+     "high": 5.02
+    },
+    "long_form_cpm_usd": {
+     "low": 6.5,
+     "high": 8.0
+    },
+    "long_form_studio_cpm_usd": 3.98,
+    "notes": "YouTube ad share applies only after original commentary. Unedited clips are often ineligible, and paid clipping campaigns are a separate income path from these ad RPM ranges.",
+    "label": "Industry benchmark"
+   },
+   {
+    "id": "history",
+    "name": "History",
+    "air_niche": "Education & Science",
+    "studio_channels": [
+     "History After Dark with Scarlett"
+    ],
+    "shorts_rpm_usd": {
+     "low": 0.07,
+     "high": 0.2
+    },
+    "shorts_cpm_usd": {
+     "low": 0.16,
+     "high": 0.44
+    },
+    "long_form_rpm_usd": {
+     "low": 2.31,
+     "high": 19.5
+    },
+    "long_form_cpm_usd": {
+     "low": 9.5,
+     "high": 12.0
+    },
+    "long_form_studio_cpm_usd": 5.91,
+    "notes": "No history-only Studio RPM is public. AIR Education & Science is the closest measured band (median $10.22). Graphic war footage can drop a video into limited ads.",
+    "label": "Industry benchmark"
+   },
+   {
+    "id": "finance",
+    "name": "Finance",
+    "air_niche": "Business & Finance",
+    "studio_channels": [],
+    "shorts_rpm_usd": {
+     "low": 0.06,
+     "high": 0.28
+    },
+    "shorts_cpm_usd": {
+     "low": 0.13,
+     "high": 0.62
+    },
+    "long_form_rpm_usd": {
+     "low": 0.73,
+     "high": 5.17
+    },
+    "long_form_cpm_usd": {
+     "low": 7.5,
+     "high": 9.5
+    },
+    "long_form_studio_cpm_usd": 4.84,
+    "notes": "AIR Business & Finance sample is small; median Studio RPM is $2.01. Advertiser-facing US personal-finance quotes often run much higher and are not used here. Some brand-story formats sit closer to Education.",
+    "label": "Industry benchmark"
+   }
+  ]
  }
 }
