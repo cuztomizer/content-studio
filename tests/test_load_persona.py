@@ -21,6 +21,7 @@ EXPECTED_SLUGS = [
     "crossover-clash",
     "multiverse-what-ifs",
     "multiverso-que-pasaria-si",
+    "pr-reviewer",
     "script-and-story",
     "visuals-and-animation",
 ]
@@ -94,6 +95,30 @@ REQUIRED_PHRASES = {
         "Thanos with the Infinity Stones must win",
         "Base Thanos without the Stones",
     ],
+    "pr-reviewer": [
+        "never author feature PRs",
+        "APPROVE",
+        "REQUEST CHANGES",
+        "100% full-bleed 9:16 subject-centered",
+        "7:00 AM ET",
+        "5:00 PM ET",
+        "8+ hour gap",
+        "max 2 Shorts/day",
+        "Multiverse What Ifs, Multiverso, Comics Lane Truth, and Crossover Clash",
+        "Doom closer exclusivity",
+        "pure canon",
+        "@theissue_one",
+        "marvelcomicsapp.com",
+        "YouTube Audio Library",
+        "hard-cut loop ending",
+        "hybrid MCU-clip + real comic-panel",
+        "Doomsday What-If vs Doom",
+        "DOOMSDAY / SPOILER ALERT",
+        "Secret Wars",
+        "Zero new Runway spend",
+        "flock /workspace/clipper/RENDER.lock nice -n 10 ffmpeg -threads 2",
+        "check_privacy.py",
+    ],
 }
 
 
@@ -114,7 +139,7 @@ class LoadPersonaTests(unittest.TestCase):
         self.assertEqual(slugs, EXPECTED_SLUGS)
         for item in catalog:
             self.assertEqual(item["version"], "1.0.0")
-            self.assertIn(item["lane"], {"production", "channel"})
+            self.assertIn(item["lane"], {"production", "channel", "review"})
 
     def test_load_each_persona_includes_locked_rules(self):
         for slug, phrases in REQUIRED_PHRASES.items():

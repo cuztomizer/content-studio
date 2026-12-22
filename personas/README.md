@@ -1,6 +1,6 @@
 # Personas
 
-Versioned per-bot persona files for the production lane and each channel bot. Every bot loads its own `personas/<slug>.md` at execution time and injects that text before doing any work.
+Versioned per-bot persona files for the production lane, each channel bot, and the review lane. Every bot loads its own `personas/<slug>.md` at execution time and injects that text before doing any work.
 
 This repository is public. Persona files name bots, channels, and public handles only. Never put emails, vault IDs, tokens, passwords, or internal bot IDs in this folder.
 
@@ -33,6 +33,7 @@ Each persona file starts with YAML frontmatter (`slug`, `title`, `version`, `lan
 | `comics-lane-truth` | [comics-lane-truth.md](comics-lane-truth.md) | Comics Lane Truth channel bot | Channel | 1.0.0 |
 | `multiverso-que-pasaria-si` | [multiverso-que-pasaria-si.md](multiverso-que-pasaria-si.md) | Multiverso ¿Qué Pasaría Si? channel bot | Channel | 1.0.0 |
 | `crossover-clash` | [crossover-clash.md](crossover-clash.md) | Crossover Clash channel bot | Channel | 1.0.0 |
+| `pr-reviewer` | [pr-reviewer.md](pr-reviewer.md) | Independent PR Reviewer | Review | 1.0.0 |
 
 ## Lane boundaries
 
@@ -46,6 +47,7 @@ Each persona file starts with YAML frontmatter (`slug`, `title`, `version`, `lan
 | Comics Lane Truth | Strict pure-canon comic facts and lore explainers | What-Ifs, MCU clip hybrids, Doom closer, CTA endings |
 | Multiverso ¿Qué Pasaría Si? | Strict Spanish mirror of Multiverse What Ifs | New picture, later serial parts before Part 1, English leftover audio/captions |
 | Crossover Clash | Self-contained cross-universe battle Shorts with a spoken winner | Doom closer, Thanos-with-Stones losses, posting without owner approval |
+| PR Reviewer | Independent CI, privacy, and locked-rule review of pull requests | Authoring feature PRs, merging, reviewing its own work |
 
 ## How the upstream Comic Lore & Story Architect feeds both lanes
 

@@ -1,0 +1,263 @@
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+SCRIPT = REPO_ROOT / "scripts" / "check_privacy.py"
+sys.path.insert(0, str(REPO_ROOT / "scripts"))
+
+import check_privacy
+
+
+def run_cli(*args: str, cwd: Path | None = None) -> subprocess.CompletedProcess[str]:
+    return subprocess.run(
+        [sys.executable, str(SCRIPT), *args],
+        check=False,
+        capture_output=True,
+        text=True,
+        cwd=cwd or REPO_ROOT,
+    )
+
+
+def private_mailbox() -> str:
+    return "fixture.user@" + "gmail.com"
+
+
+def sample_github_token() -> str:
+    return "ghp_" + ("A" * 36)
+
+
+def sample_bot_uuid() -> str:
+    parts = ("123e4567", "e89b", "12d3", "a456", "426614174000")
+    return "-".join(parts)
+
+
+def sample_vault_id() -> str:
+    return "vaultid" + "fixture01"
+
+
+def sample_password() -> str:
+    return "fixture" + "Pass99"
+
+
+def sample_unquoted_secret() -> str:
+    return "unquoted" + "SecretValue24"
+
+
+def sample_classic_sk_token() -> str:
+    return "sk-" + ("C" * 24)
+
+
+def sample_sk_underscore_token() -> str:
+    return "sk_" + ("D" * 24)
+
+
+def sample_runway_key() -> str:
+    return "key_" + ("E" * 24)
+
+
+def sample_ops_token() -> str:
+    return "ops_" + ("F" * 24)
+
+
+def sample_all_caps_password() -> str:
+    return "SUPER" + "SECRETPASS123"
+
+
+def sample_all_caps_secret() -> str:
+    return "MYALL" + "CAPSSECRET99"
+
+
+def init_temp_repo(root: Path) -> None:
+    subprocess.run(["git", "init"], cwd=root, check=True, capture_output=True)
+    subprocess.run(["git", "config", "user.email", "reviewer@example.com"], cwd=root, check=True)
+    subprocess.run(["git", "config", "user.name", "Privacy Fixture"], cwd=root, check=True)
+    (root / "README.md").write_text("clean fixture repo\n", encoding="utf-8")
+    subprocess.run(["git", "add", "README.md"], cwd=root, check=True, capture_output=True)
+    subprocess.run(["git", "commit", "-m", "init"], cwd=root, check=True, capture_output=True)
+
+
+class CheckPrivacyTests(unittest.TestCase):
+    def test_example_com_fixture_is_allowed(self):
+        findings = check_privacy.scan_text("tests/fixture.md", "Contact user@example.com for fixtures.\n")
+        self.assertEqual(findings, [])
+
+    def test_github_noreply_is_allowed(self):
+        findings = check_privacy.scan_text(
+            ".github/workflows/refresh-observability.yml",
+            'git config user.email "41898282+github-actions[bot]@users.noreply.github.com"\n',
+        )
+        self.assertEqual(findings, [])
+
+    def test_private_mailbox_is_rejected(self):
+        findings = check_privacy.scan_text("docs/leak.md", f"owner {private_mailbox()}\n")
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].kind, "private_email")
+        self.assertNotIn(private_mailbox(), findings[0].render())
+
+    def test_vault_id_assignment_is_rejected(self):
+        findings = check_privacy.scan_text(
+            "docs/leak.md",
+            "vault_id: " + sample_vault_id() + "\n",
+        )
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].kind, "vault_id")
+
+    def test_vault_policy_language_is_allowed(self):
+        findings = check_privacy.scan_text(
+            "docs/ACCOUNT_GROUPINGS.md",
+            "This file intentionally contains no email addresses, vault IDs, tokens or internal bot IDs.\n",
+        )
+        self.assertEqual(findings, [])
+
+    def test_github_token_is_rejected(self):
+        findings = check_privacy.scan_text("scripts/leak.py", sample_github_token() + "\n")
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].kind, "api_key_or_token")
+
+    def test_placeholder_api_key_docs_are_allowed(self):
+        findings = check_privacy.scan_text(
+            "skills/audio-and-lip-sync/text-to-speech/references/installation.md",
+            'export ELEVENLABS_API_KEY="your-api-key"\n',
+        )
+        self.assertEqual(findings, [])
+
+    def test_assigned_secret_is_rejected(self):
+        findings = check_privacy.scan_text(
+            "scripts/leak.py",
+            'api_key = "' + ("s" * 24) + '"\n',
+        )
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].kind, "api_key_or_token")
+
+    def test_bot_uuid_in_studio_file_is_rejected(self):
+        findings = check_privacy.scan_text(
+            "personas/pr-reviewer.md",
+            "bot id " + sample_bot_uuid() + "\n",
+        )
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].kind, "bot_uuid")
+
+    def test_synthetic_upstream_uuid_is_allowed(self):
+        findings = check_privacy.scan_text(
+            "skills/audio-and-lip-sync/dubbing/references/api-reference.md",
+            '"id": "0199a3f0-1c2d-7abc-8def-0123456789ab"\n',
+        )
+        self.assertEqual(findings, [])
+
+    def test_cli_passes_on_current_repo(self):
+        result = run_cli()
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("privacy scan passed", result.stdout)
+
+    def test_cli_fails_on_private_fixture_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            leak = Path(tmp) / "leak.md"
+            leak.write_text(f"contact {private_mailbox()}\n", encoding="utf-8")
+            result = run_cli("--root", tmp, "--paths", "leak.md")
+            self.assertEqual(result.returncode, check_privacy.EXIT_FINDINGS)
+            self.assertIn("private_email", result.stdout)
+            self.assertNotIn(private_mailbox(), result.stdout)
+
+    def test_assigned_password_is_rejected(self):
+        line = "password" + ' = "' + sample_password() + '"'
+        findings = check_privacy.scan_text("scripts/leak.py", line + "\n")
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].kind, "password")
+        self.assertNotIn(sample_password(), findings[0].render())
+
+        yaml_line = "PASSWORD" + ": " + sample_password()
+        yaml_findings = check_privacy.scan_text("config.yml", yaml_line + "\n")
+        self.assertEqual(len(yaml_findings), 1)
+        self.assertEqual(yaml_findings[0].kind, "password")
+
+    def test_unquoted_yaml_and_env_secrets_are_rejected(self):
+        yaml_findings = check_privacy.scan_text(
+            "config.yml",
+            "api_key" + ": " + sample_unquoted_secret() + "\n",
+        )
+        self.assertEqual(len(yaml_findings), 1)
+        self.assertEqual(yaml_findings[0].kind, "api_key_or_token")
+
+        env_findings = check_privacy.scan_text(
+            ".env",
+            "SECRET_KEY" + "=" + sample_unquoted_secret() + "\n",
+        )
+        self.assertEqual(len(env_findings), 1)
+        self.assertEqual(env_findings[0].kind, "api_key_or_token")
+
+    def test_all_caps_assigned_password_and_secret_are_rejected(self):
+        password_findings = check_privacy.scan_text(
+            ".env",
+            "PASSWORD" + "=" + sample_all_caps_password() + "\n",
+        )
+        self.assertEqual(len(password_findings), 1)
+        self.assertEqual(password_findings[0].kind, "password")
+        self.assertNotIn(sample_all_caps_password(), password_findings[0].render())
+
+        quoted_secret = "SECRET_KEY" + '="' + sample_all_caps_secret() + '"'
+        secret_findings = check_privacy.scan_text(".env", quoted_secret + "\n")
+        self.assertEqual(len(secret_findings), 1)
+        self.assertEqual(secret_findings[0].kind, "api_key_or_token")
+        self.assertNotIn(sample_all_caps_secret(), secret_findings[0].render())
+
+        env_ref = check_privacy.scan_text(
+            "config.yml",
+            "api_key" + ": " + "ELEVENLABS_API_KEY\n",
+        )
+        self.assertEqual(env_ref, [])
+
+    def test_unquoted_secret_placeholders_are_allowed(self):
+        for line in (
+            "api_key: <value>",
+            "SECRET_KEY=REDACTED",
+            "api_key: example",
+            "SECRET_KEY=changeme",
+            "api_key: dummy",
+        ):
+            findings = check_privacy.scan_text("config.yml", line + "\n")
+            self.assertEqual(findings, [], line)
+
+    def test_expanded_secret_prefixes_are_rejected(self):
+        samples = (
+            sample_classic_sk_token(),
+            sample_sk_underscore_token(),
+            sample_runway_key(),
+            sample_ops_token(),
+        )
+        for token in samples:
+            findings = check_privacy.scan_text("scripts/leak.py", token + "\n")
+            self.assertTrue(findings, token)
+            self.assertEqual(findings[0].kind, "api_key_or_token")
+            self.assertNotIn(token, findings[0].render())
+
+    def test_diff_scan_catches_leak_and_rejects_invalid_base(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            init_temp_repo(root)
+            subprocess.run(["git", "checkout", "-b", "feature"], cwd=root, check=True, capture_output=True)
+            leak = root / "docs"
+            leak.mkdir()
+            (leak / "leak.md").write_text("owner " + private_mailbox() + "\n", encoding="utf-8")
+            subprocess.run(["git", "add", "docs/leak.md"], cwd=root, check=True, capture_output=True)
+            subprocess.run(["git", "commit", "-m", "leak"], cwd=root, check=True, capture_output=True)
+
+            findings = check_privacy.scan_diff(root, "master")
+            if not findings:
+                findings = check_privacy.scan_diff(root, "main")
+            self.assertTrue(findings)
+            self.assertEqual(findings[0].kind, "private_email")
+
+            result = run_cli("--root", str(root), "--diff", "not-a-real-base-ref")
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("error:", result.stderr)
+
+            with self.assertRaises(RuntimeError):
+                check_privacy.scan_diff(root, "not-a-real-base-ref")
+
+
+if __name__ == "__main__":
+    unittest.main()
