@@ -39,7 +39,7 @@
    "handle": "@comicslanetruth",
    "format": "Short",
    "status": "in_progress",
-   "status_note": "Building Test #1 Short for review",
+   "status_note": "v2 rendered & QA'd (Did Sinister Really Win? — 55.6s, 174 WPM, 22 cuts, canon fixed) — awaiting Gabriel's review to publish",
    "opened_on": "2026-12-23",
    "hypothesis": "Adopting ComicsThe1ne's 0.0s cold open + radial zoom-blur snap-in, faster ~220–235 WPM dry forward narration (zero music/SFX), ~1.5s real-comic-panel cuts, centered 2–4 word white captions with a single yellow keyword highlight, and ≤5-word spoiler-hook title on a self-contained 45–50s canon incident will lift Shorts views and retention vs. our current Secret Wars Shorts baseline.",
    "variables_tested": [
@@ -88,11 +88,11 @@
    },
    "test_video": {
     "label": "Test #1",
-    "title": null,
+    "title": "Did Sinister Really Win?",
     "url": null,
     "video_id": null,
     "published_at_et": null,
-    "note": "Pending Gabriel's review. Link is added after the Short goes Public."
+    "note": "v2 built and visually QA'd (55.6s, 155 words, 174.0 WPM at +15%, 22 panel cuts averaging 2.53s, -15.9 LUFS, dry narration, centered yellow-highlight captions, canon verified against Secret Wars #2 pp. 26–29). v1 (+45% / 225 WPM / 1.5s cuts) was rejected as too fast. Pending Gabriel's review before going Public."
    },
    "metrics": {
     "24h": {
