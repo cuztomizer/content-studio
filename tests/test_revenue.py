@@ -24,6 +24,7 @@ def channel(**overrides):
         "handle": "@MultiverseWhatIfs",
         "id": "UCaaaaaaaaaaaaaaaaaaaaaa",
         "status": "Active",
+        "joined": "Dec 5, 2026",
         "url": "https://www.youtube.com/channel/UCaaaaaaaaaaaaaaaaaaaaaa",
     }
     row.update(overrides)
@@ -35,6 +36,9 @@ def video(**overrides):
         "id": "vid1",
         "channel_slug": "multiverse-what-ifs",
         "type": "Short",
+        "published": "2026-12-10",
+        "published_time": "07:00",
+        "published_at_et": "2026-12-10T07:00:00-05:00",
         "views": 1000,
         "duration": 34,
     }
@@ -123,6 +127,10 @@ class RevenueBenchmarkTests(unittest.TestCase):
         projected = row["projected_revenue_usd"]["total"]
         self.assertGreater(projected["high"], projected["low"])
         self.assertGreater(projected["low"], 0)
+        self.assertEqual(row["projected_revenue_usd"]["label"], "Lifetime cumulative (benchmark)")
+        self.assertEqual(row["projected_daily_revenue_usd"]["label"], "Per day (projected)")
+        self.assertEqual(row["projected_monthly_revenue_usd"]["label"], "30-day run-rate (projected)")
+        self.assertIsNone(row["actual_youtube_studio"]["revenue_usd"])
 
     def test_spanish_channel_keeps_us_benchmarks_with_audience_note(self):
         row = refresh.compute_channel_revenue(
@@ -174,6 +182,14 @@ class RevenueBenchmarkTests(unittest.TestCase):
         self.assertEqual(board["summary"]["monetized_channels"], 0)
         self.assertIsNone(board["summary"]["actual_studio_revenue_usd"])
         self.assertEqual(board["summary"]["actual_studio_display"], "null / Pre-monetization")
+        self.assertEqual(board["summary"]["projected_revenue_usd"]["label"], "Lifetime cumulative (benchmark)")
+        self.assertEqual(board["summary"]["projected_daily_revenue_usd"]["label"], "Per day (projected)")
+        self.assertEqual(board["summary"]["projected_monthly_revenue_usd"]["label"], "30-day run-rate (projected)")
+        self.assertIsNotNone(board["summary"]["projected_daily_revenue_usd"]["low"])
+        self.assertAlmostEqual(
+            board["summary"]["projected_monthly_revenue_usd"]["low"],
+            round(board["summary"]["projected_daily_revenue_usd"]["low"] * 30, 4),
+        )
         history = next(row for row in board["channels"] if row["slug"] == "history-after-dark")
         self.assertEqual(history["sector"], "history")
         self.assertEqual(history["benchmark"]["long_form_rpm_usd"], {"low": 2.31, "high": 19.50})
@@ -241,8 +257,227 @@ class RevenueBenchmarkTests(unittest.TestCase):
         flagship = next(row for row in board["channels"] if row["slug"] == "multiverse-what-ifs")
         self.assertEqual(flagship["sector"], "comics")
         self.assertGreater(flagship["shorts_views"], 0)
+        self.assertEqual(flagship["projected_revenue_usd"]["label"], "Lifetime cumulative (benchmark)")
+        self.assertEqual(flagship["projected_daily_revenue_usd"]["label"], "Per day (projected)")
+        self.assertIsNotNone(flagship["projected_daily_revenue_usd"]["window_days"])
         self.assertEqual(updated["skills"], snapshot["skills"])
         self.assertEqual(updated["routines"], snapshot["routines"])
+
+
+class DailyProjectedRevenueTests(unittest.TestCase):
+    def test_young_channel_divides_lifetime_views_by_days_since_first_upload(self):
+        videos = [
+            video(
+                id="s1",
+                views=17_000,
+                published="2026-12-05",
+                published_at_et="2026-12-05T07:00:00-05:00",
+            ),
+            video(
+                id="lf1",
+                type="Video",
+                views=170,
+                duration=528,
+                published="2026-12-12",
+                published_at_et="2026-12-12T07:00:00-05:00",
+            ),
+        ]
+        velocity = refresh.compute_daily_view_velocity(channel(), videos, AS_OF)
+        self.assertEqual(velocity["catalog_days"], 17)
+        self.assertEqual(velocity["window_days"], 17)
+        self.assertEqual(velocity["method"], "lifetime_public_views_over_days_since_first_upload")
+        self.assertEqual(velocity["daily_views_shorts"], 1000.0)
+        self.assertEqual(velocity["daily_views_long_form"], 10.0)
+        self.assertIn("days since first upload", velocity["note"])
+        self.assertIn("28-day trailing window", velocity["note"])
+
+        row = refresh.compute_channel_revenue(channel(), videos, AS_OF)
+        daily = row["projected_daily_revenue_usd"]
+        self.assertEqual(daily["window_days"], 17)
+        self.assertEqual(daily["daily_views_shorts"], 1000.0)
+        self.assertEqual(daily["daily_views_long_form"], 10.0)
+        self.assertEqual(daily["shorts"]["low"], 0.07)
+        self.assertEqual(daily["shorts"]["high"], 0.2)
+        self.assertEqual(daily["long_form"]["low"], 0.0088)
+        self.assertEqual(daily["long_form"]["high"], 0.0502)
+        self.assertEqual(daily["low"], 0.0788)
+        self.assertEqual(daily["high"], 0.2502)
+        monthly = row["projected_monthly_revenue_usd"]
+        self.assertEqual(monthly["low"], 2.364)
+        self.assertEqual(monthly["high"], 7.506)
+        self.assertEqual(row["projected_revenue_usd"]["label"], "Lifetime cumulative (benchmark)")
+        self.assertGreater(row["projected_revenue_usd"]["total"]["low"], daily["low"])
+
+    def test_brand_new_channel_uses_one_day_instead_of_the_28_day_window(self):
+        videos = [
+            video(
+                views=2_800,
+                published="2026-12-22",
+                published_time="07:00",
+                published_at_et="2026-12-22T07:00:00-05:00",
+            )
+        ]
+        velocity = refresh.compute_daily_view_velocity(
+            channel(joined="Dec 22, 2026"),
+            videos,
+            AS_OF,
+        )
+        self.assertEqual(velocity["catalog_days"], 1)
+        self.assertEqual(velocity["window_days"], 1)
+        self.assertEqual(velocity["daily_views_shorts"], 2800.0)
+        # Spreading the same views over 28 days would understate the brand-new rate.
+        self.assertGreater(velocity["daily_views_shorts"], 2800 / 28)
+
+        row = refresh.compute_channel_revenue(channel(joined="Dec 22, 2026"), videos, AS_OF)
+        daily = row["projected_daily_revenue_usd"]
+        self.assertEqual(daily["low"], 0.196)
+        self.assertEqual(daily["high"], 0.56)
+        self.assertEqual(row["projected_monthly_revenue_usd"]["low"], 5.88)
+
+    def test_zero_views_project_zero_daily_and_monthly_revenue(self):
+        videos = [video(views=0), video(id="lf1", type="Video", views=0, duration=600)]
+        row = refresh.compute_channel_revenue(channel(), videos, AS_OF)
+        daily = row["projected_daily_revenue_usd"]
+        monthly = row["projected_monthly_revenue_usd"]
+        self.assertEqual(daily["daily_views_shorts"], 0.0)
+        self.assertEqual(daily["daily_views_long_form"], 0.0)
+        self.assertEqual(daily["low"], 0.0)
+        self.assertEqual(daily["high"], 0.0)
+        self.assertEqual(monthly["low"], 0.0)
+        self.assertEqual(monthly["high"], 0.0)
+        self.assertEqual(row["projected_revenue_usd"]["total"]["low"], 0.0)
+        self.assertIsNone(row["actual_youtube_studio"]["revenue_usd"])
+        self.assertEqual(row["actual_youtube_studio"]["display"], "null / Pre-monetization")
+
+    def test_shorts_only_channel_has_zero_long_form_daily_revenue(self):
+        videos = [
+            video(
+                views=8_500,
+                published="2026-12-05",
+                published_at_et="2026-12-05T07:00:00-05:00",
+            )
+        ]
+        row = refresh.compute_channel_revenue(channel(), videos, AS_OF)
+        daily = row["projected_daily_revenue_usd"]
+        self.assertEqual(row["long_form_uploads"], 0)
+        self.assertEqual(daily["daily_views_long_form"], 0.0)
+        self.assertEqual(daily["long_form"]["low"], 0.0)
+        self.assertEqual(daily["long_form"]["high"], 0.0)
+        self.assertEqual(daily["daily_views_shorts"], 500.0)
+        self.assertEqual(daily["low"], daily["shorts"]["low"])
+        self.assertEqual(daily["high"], daily["shorts"]["high"])
+        self.assertGreater(daily["low"], 0)
+
+    def test_channel_older_than_28_days_uses_uploads_published_in_the_trailing_window(self):
+        videos = [
+            video(
+                id="old",
+                views=28_000,
+                published="2026-11-01",
+                published_at_et="2026-11-01T07:00:00-04:00",
+            ),
+            video(
+                id="recent",
+                views=2_800,
+                published="2026-12-10",
+                published_at_et="2026-12-10T07:00:00-05:00",
+            ),
+            video(
+                id="oldlf",
+                type="Video",
+                views=560,
+                duration=600,
+                published="2026-11-02",
+                published_at_et="2026-11-02T07:00:00-04:00",
+            ),
+            video(
+                id="newlf",
+                type="Video",
+                views=280,
+                duration=600,
+                published="2026-12-15",
+                published_at_et="2026-12-15T07:00:00-05:00",
+            ),
+        ]
+        old_channel = channel(joined="Oct 1, 2026")
+        velocity = refresh.compute_daily_view_velocity(old_channel, videos, AS_OF)
+        self.assertGreater(velocity["catalog_days"], 28)
+        self.assertEqual(velocity["window_days"], 28)
+        self.assertEqual(velocity["method"], "uploads_published_in_trailing_28_days")
+        self.assertEqual(velocity["window_shorts_views"], 2800)
+        self.assertEqual(velocity["window_long_form_views"], 280)
+        self.assertEqual(velocity["daily_views_shorts"], 100.0)
+        self.assertEqual(velocity["daily_views_long_form"], 10.0)
+        self.assertIn("trailing 28-day window", velocity["note"])
+        self.assertIn("Public pages do not expose views gained", velocity["note"])
+
+    def test_missing_dates_do_not_invent_an_inflated_daily_rate(self):
+        undated = {
+            "id": "vid1",
+            "channel_slug": "multiverse-what-ifs",
+            "type": "Short",
+            "views": 50_000,
+            "duration": 34,
+        }
+        velocity = refresh.compute_daily_view_velocity(
+            channel(joined=None),
+            [undated],
+            AS_OF,
+        )
+        self.assertIsNone(velocity["window_days"])
+        self.assertIsNone(velocity["daily_views_shorts"])
+        self.assertEqual(velocity["method"], "catalog_age_unknown")
+        row = refresh.compute_channel_revenue(channel(joined=None), [undated], AS_OF)
+        self.assertIsNone(row["projected_daily_revenue_usd"]["low"])
+        self.assertIsNone(row["projected_monthly_revenue_usd"]["low"])
+        self.assertGreater(row["projected_revenue_usd"]["total"]["low"], 0)
+
+    def test_summary_rolls_up_daily_and_monthly_rates_across_channels(self):
+        channels = [
+            channel(),
+            channel(
+                slug="history-after-dark",
+                name="History After Dark with Scarlett",
+                handle="@scarlettafterdk",
+                id="UCbbbbbbbbbbbbbbbbbbbbbb",
+                joined="Dec 5, 2026",
+            ),
+        ]
+        videos = [
+            video(
+                views=17_000,
+                published="2026-12-05",
+                published_at_et="2026-12-05T07:00:00-05:00",
+            ),
+            video(
+                id="h1",
+                channel_slug="history-after-dark",
+                views=1_700,
+                published="2026-12-05",
+                published_at_et="2026-12-05T07:00:00-05:00",
+            ),
+        ]
+        board = refresh.compute_revenue(channels, videos, AS_OF)
+        comics = next(row for row in board["channels"] if row["slug"] == "multiverse-what-ifs")
+        history = next(row for row in board["channels"] if row["slug"] == "history-after-dark")
+        summary_daily = board["summary"]["projected_daily_revenue_usd"]
+        self.assertEqual(
+            summary_daily["low"],
+            round(comics["projected_daily_revenue_usd"]["low"] + history["projected_daily_revenue_usd"]["low"], 4),
+        )
+        self.assertEqual(
+            summary_daily["daily_views_shorts"],
+            comics["daily_views_shorts"] + history["daily_views_shorts"],
+        )
+        self.assertEqual(summary_daily["window_days"], 17)
+        self.assertEqual(
+            board["summary"]["projected_monthly_revenue_usd"]["high"],
+            round(summary_daily["high"] * 30, 4),
+        )
+        self.assertEqual(board["summary"]["projected_revenue_usd"]["label"], "Lifetime cumulative (benchmark)")
+        self.assertIsNone(board["summary"]["actual_studio_revenue_usd"])
+        self.assertIn("28-day", board["basis_note"])
+        self.assertIn("days since first upload", board["basis_note"])
 
 
 class DashboardRevenueMarkupTests(unittest.TestCase):
@@ -254,6 +489,13 @@ class DashboardRevenueMarkupTests(unittest.TestCase):
         self.assertIn("Benchmark / projected", html)
         self.assertIn("Actual YouTube Studio", html)
         self.assertIn("null / Pre-monetization", html)
+        self.assertIn("Projected Revenue / Day", html)
+        self.assertIn("30-Day Run-Rate", html)
+        self.assertIn("Lifetime Projected (Cumulative)", html)
+        self.assertIn("Per day (projected)", html)
+        self.assertIn("Lifetime cumulative (benchmark)", html)
+        self.assertIn("projected_daily_revenue_usd", html)
+        self.assertIn("projected_monthly_revenue_usd", html)
         self.assertIn("renderRevenue()", html)
         self.assertIn('href="#revenue"', html)
 

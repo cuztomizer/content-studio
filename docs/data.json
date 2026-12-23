@@ -3721,8 +3721,10 @@
   "as_of_et": "2026-12-22T18:51:56-05:00",
   "currency": "USD",
   "market": "US",
-  "basis_note": "Each YouTube channel is tracked separately. Benchmark RPM and CPM are industry ranges for a US audience. Projected revenue multiplies current public views by those ranges. Actual YouTube Studio revenue, RPM and CPM stay null / Pre-monetization until a channel unlocks YPP.",
-  "benchmark_note": "Benchmark / projected figures are labeled industry estimates. They are not YouTube Studio payouts and they are not a forecast that these channels will earn that amount.",
+  "velocity_window_days": 28,
+  "monthly_run_rate_days": 30,
+  "basis_note": "Each YouTube channel is tracked separately. Benchmark RPM and CPM are industry ranges for a US audience. Lifetime cumulative projected revenue multiplies current public views by those ranges. Per-day projected revenue multiplies daily view velocity by the same RPM ranges. Daily views use a trailing 28-day window, or days since first upload when the channel is younger than that window, so brand-new channels are not inflated. The 30-day run-rate is 30 times the daily rate. Actual YouTube Studio revenue, RPM and CPM stay null / Pre-monetization until a channel unlocks YPP.",
+  "benchmark_note": "Benchmark / projected figures are labeled industry estimates. They are not YouTube Studio payouts and they are not a forecast that these channels will earn that amount. Lifetime cumulative, per day, and 30-day run-rate are separate numbers.",
   "actual_note": "Actual YouTube Studio data is not available from public pages. Every Actual field is null, and every channel is marked Pre-monetization, so no Studio revenue is fabricated.",
   "public_views_note": "Public view counts include plays that never become paid engaged views. Judge real money in YouTube Studio after monetization.",
   "shorts_creator_share": 0.45,
@@ -3748,7 +3750,40 @@
    "projected_revenue_usd": {
     "low": 4.5189,
     "high": 13.2442,
-    "label": "Benchmark / projected estimate at current public views"
+    "label": "Lifetime cumulative (benchmark)"
+   },
+   "projected_daily_revenue_usd": {
+    "label": "Per day (projected)",
+    "low": 0.3815,
+    "high": 1.1549,
+    "shorts": {
+     "low": 0.3587,
+     "high": 1.0249
+    },
+    "long_form": {
+     "low": 0.0228,
+     "high": 0.13
+    },
+    "daily_views_shorts": 5125.0,
+    "daily_views_long_form": 25.9,
+    "window_days": null,
+    "preferred_window_days": 28,
+    "note": "Sum of each channel's per-day projected benchmark rate. Each channel uses its own active window: the trailing 28-day window, or days since first upload when the catalog is younger than that window (minimum 1 day). Public pages do not expose views gained in the last 28 days on older uploads."
+   },
+   "projected_monthly_revenue_usd": {
+    "label": "30-day run-rate (projected)",
+    "low": 11.445,
+    "high": 34.647,
+    "shorts": {
+     "low": 10.761,
+     "high": 30.747
+    },
+    "long_form": {
+     "low": 0.684,
+     "high": 3.9
+    },
+    "days": 30,
+    "note": "30 × the per-day projected benchmark rate. This is a run-rate, not earned revenue."
    }
   },
   "channels": [
@@ -3769,6 +3804,11 @@
     "shorts_uploads": 25,
     "long_form_uploads": 3,
     "long_form_8plus_uploads": 3,
+    "daily_views_shorts": 3094.2,
+    "daily_views_long_form": 6.6,
+    "velocity_window_days": 17,
+    "velocity_method": "lifetime_public_views_over_days_since_first_upload",
+    "velocity_note": "Days since first upload is 17, within the 28-day trailing window, so daily views = public lifetime views / 17 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window.",
     "benchmark": {
      "label": "Industry benchmark / projected",
      "market": "US",
@@ -3795,7 +3835,7 @@
      "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
     },
     "projected_revenue_usd": {
-     "label": "Benchmark / projected estimate at current public views",
+     "label": "Lifetime cumulative (benchmark)",
      "shorts": {
       "low": 3.6821,
       "high": 10.5204
@@ -3808,7 +3848,40 @@
       "low": 3.7807,
       "high": 11.0826
      },
-     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+     "note": "Public lifetime views times the sector benchmark RPM range. This is the lifetime cumulative benchmark total, not a daily rate and not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_daily_revenue_usd": {
+     "label": "Per day (projected)",
+     "low": 0.2224,
+     "high": 0.6519,
+     "shorts": {
+      "low": 0.2166,
+      "high": 0.6188
+     },
+     "long_form": {
+      "low": 0.0058,
+      "high": 0.0331
+     },
+     "daily_views_shorts": 3094.2,
+     "daily_views_long_form": 6.6,
+     "window_days": 17,
+     "method": "lifetime_public_views_over_days_since_first_upload",
+     "note": "Daily Shorts views times the sector Shorts RPM range, plus daily payable long-form views times the sector long-form RPM range. Days since first upload is 17, within the 28-day trailing window, so daily views = public lifetime views / 17 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window. This is not earned revenue. Pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_monthly_revenue_usd": {
+     "label": "30-day run-rate (projected)",
+     "low": 6.672,
+     "high": 19.557,
+     "shorts": {
+      "low": 6.498,
+      "high": 18.564
+     },
+     "long_form": {
+      "low": 0.174,
+      "high": 0.993
+     },
+     "days": 30,
+     "note": "30 × the per-day projected benchmark rate. This is a run-rate, not earned revenue."
     },
     "actual_youtube_studio": {
      "label": "Actual YouTube Studio",
@@ -3839,6 +3912,11 @@
     "shorts_uploads": 6,
     "long_form_uploads": 1,
     "long_form_8plus_uploads": 1,
+    "daily_views_shorts": 47.7,
+    "daily_views_long_form": 0.0,
+    "velocity_window_days": 9,
+    "velocity_method": "lifetime_public_views_over_days_since_first_upload",
+    "velocity_note": "Days since first upload is 9, within the 28-day trailing window, so daily views = public lifetime views / 9 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window.",
     "benchmark": {
      "label": "Industry benchmark / projected",
      "market": "US",
@@ -3865,7 +3943,7 @@
      "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
     },
     "projected_revenue_usd": {
-     "label": "Benchmark / projected estimate at current public views",
+     "label": "Lifetime cumulative (benchmark)",
      "shorts": {
       "low": 0.03,
       "high": 0.0858
@@ -3878,7 +3956,40 @@
       "low": 0.03,
       "high": 0.0858
      },
-     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+     "note": "Public lifetime views times the sector benchmark RPM range. This is the lifetime cumulative benchmark total, not a daily rate and not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_daily_revenue_usd": {
+     "label": "Per day (projected)",
+     "low": 0.0033,
+     "high": 0.0095,
+     "shorts": {
+      "low": 0.0033,
+      "high": 0.0095
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "daily_views_shorts": 47.7,
+     "daily_views_long_form": 0.0,
+     "window_days": 9,
+     "method": "lifetime_public_views_over_days_since_first_upload",
+     "note": "Daily Shorts views times the sector Shorts RPM range, plus daily payable long-form views times the sector long-form RPM range. Days since first upload is 9, within the 28-day trailing window, so daily views = public lifetime views / 9 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window. This is not earned revenue. Pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_monthly_revenue_usd": {
+     "label": "30-day run-rate (projected)",
+     "low": 0.099,
+     "high": 0.285,
+     "shorts": {
+      "low": 0.099,
+      "high": 0.285
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "days": 30,
+     "note": "30 × the per-day projected benchmark rate. This is a run-rate, not earned revenue."
     },
     "actual_youtube_studio": {
      "label": "Actual YouTube Studio",
@@ -3909,6 +4020,11 @@
     "shorts_uploads": 7,
     "long_form_uploads": 1,
     "long_form_8plus_uploads": 1,
+    "daily_views_shorts": 1416.0,
+    "daily_views_long_form": 0.3,
+    "velocity_window_days": 6,
+    "velocity_method": "lifetime_public_views_over_days_since_first_upload",
+    "velocity_note": "Days since first upload is 6, within the 28-day trailing window, so daily views = public lifetime views / 6 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window.",
     "benchmark": {
      "label": "Industry benchmark / projected",
      "market": "US",
@@ -3935,7 +4051,7 @@
      "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
     },
     "projected_revenue_usd": {
-     "label": "Benchmark / projected estimate at current public views",
+     "label": "Lifetime cumulative (benchmark)",
      "shorts": {
       "low": 0.5947,
       "high": 1.6992
@@ -3948,7 +4064,40 @@
       "low": 0.5965,
       "high": 1.7092
      },
-     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+     "note": "Public lifetime views times the sector benchmark RPM range. This is the lifetime cumulative benchmark total, not a daily rate and not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_daily_revenue_usd": {
+     "label": "Per day (projected)",
+     "low": 0.0994,
+     "high": 0.2847,
+     "shorts": {
+      "low": 0.0991,
+      "high": 0.2832
+     },
+     "long_form": {
+      "low": 0.0003,
+      "high": 0.0015
+     },
+     "daily_views_shorts": 1416.0,
+     "daily_views_long_form": 0.3,
+     "window_days": 6,
+     "method": "lifetime_public_views_over_days_since_first_upload",
+     "note": "Daily Shorts views times the sector Shorts RPM range, plus daily payable long-form views times the sector long-form RPM range. Days since first upload is 6, within the 28-day trailing window, so daily views = public lifetime views / 6 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window. This is not earned revenue. Pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_monthly_revenue_usd": {
+     "label": "30-day run-rate (projected)",
+     "low": 2.982,
+     "high": 8.541,
+     "shorts": {
+      "low": 2.973,
+      "high": 8.496
+     },
+     "long_form": {
+      "low": 0.009,
+      "high": 0.045
+     },
+     "days": 30,
+     "note": "30 × the per-day projected benchmark rate. This is a run-rate, not earned revenue."
     },
     "actual_youtube_studio": {
      "label": "Actual YouTube Studio",
@@ -3979,6 +4128,11 @@
     "shorts_uploads": 1,
     "long_form_uploads": 1,
     "long_form_8plus_uploads": 1,
+    "daily_views_shorts": 551.0,
+    "daily_views_long_form": 19.0,
+    "velocity_window_days": 1,
+    "velocity_method": "lifetime_public_views_over_days_since_first_upload",
+    "velocity_note": "Days since first upload is 1, within the 28-day trailing window, so daily views = public lifetime views / 1 day since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window.",
     "benchmark": {
      "label": "Industry benchmark / projected",
      "market": "US",
@@ -4005,7 +4159,7 @@
      "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
     },
     "projected_revenue_usd": {
-     "label": "Benchmark / projected estimate at current public views",
+     "label": "Lifetime cumulative (benchmark)",
      "shorts": {
       "low": 0.0386,
       "high": 0.1102
@@ -4018,7 +4172,40 @@
       "low": 0.0553,
       "high": 0.2056
      },
-     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+     "note": "Public lifetime views times the sector benchmark RPM range. This is the lifetime cumulative benchmark total, not a daily rate and not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_daily_revenue_usd": {
+     "label": "Per day (projected)",
+     "low": 0.0553,
+     "high": 0.2056,
+     "shorts": {
+      "low": 0.0386,
+      "high": 0.1102
+     },
+     "long_form": {
+      "low": 0.0167,
+      "high": 0.0954
+     },
+     "daily_views_shorts": 551.0,
+     "daily_views_long_form": 19.0,
+     "window_days": 1,
+     "method": "lifetime_public_views_over_days_since_first_upload",
+     "note": "Daily Shorts views times the sector Shorts RPM range, plus daily payable long-form views times the sector long-form RPM range. Days since first upload is 1, within the 28-day trailing window, so daily views = public lifetime views / 1 day since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window. This is not earned revenue. Pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_monthly_revenue_usd": {
+     "label": "30-day run-rate (projected)",
+     "low": 1.659,
+     "high": 6.168,
+     "shorts": {
+      "low": 1.158,
+      "high": 3.306
+     },
+     "long_form": {
+      "low": 0.501,
+      "high": 2.862
+     },
+     "days": 30,
+     "note": "30 × the per-day projected benchmark rate. This is a run-rate, not earned revenue."
     },
     "actual_youtube_studio": {
      "label": "Actual YouTube Studio",
@@ -4049,6 +4236,11 @@
     "shorts_uploads": 11,
     "long_form_uploads": 0,
     "long_form_8plus_uploads": 0,
+    "daily_views_shorts": 7.0,
+    "daily_views_long_form": 0.0,
+    "velocity_window_days": 28,
+    "velocity_method": "uploads_published_in_trailing_28_days",
+    "velocity_note": "Daily views use the trailing 28-day window. Public pages do not expose views gained in that window on older uploads, so this uses public lifetime views of Shorts and payable long-form uploads published in the last 28 days, divided by 28.",
     "benchmark": {
      "label": "Industry benchmark / projected",
      "market": "US",
@@ -4075,7 +4267,7 @@
      "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
     },
     "projected_revenue_usd": {
-     "label": "Benchmark / projected estimate at current public views",
+     "label": "Lifetime cumulative (benchmark)",
      "shorts": {
       "low": 0.0411,
       "high": 0.1174
@@ -4088,7 +4280,40 @@
       "low": 0.0411,
       "high": 0.1174
      },
-     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+     "note": "Public lifetime views times the sector benchmark RPM range. This is the lifetime cumulative benchmark total, not a daily rate and not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_daily_revenue_usd": {
+     "label": "Per day (projected)",
+     "low": 0.0005,
+     "high": 0.0014,
+     "shorts": {
+      "low": 0.0005,
+      "high": 0.0014
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "daily_views_shorts": 7.0,
+     "daily_views_long_form": 0.0,
+     "window_days": 28,
+     "method": "uploads_published_in_trailing_28_days",
+     "note": "Daily Shorts views times the sector Shorts RPM range, plus daily payable long-form views times the sector long-form RPM range. Daily views use the trailing 28-day window. Public pages do not expose views gained in that window on older uploads, so this uses public lifetime views of Shorts and payable long-form uploads published in the last 28 days, divided by 28. This is not earned revenue. Pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_monthly_revenue_usd": {
+     "label": "30-day run-rate (projected)",
+     "low": 0.015,
+     "high": 0.042,
+     "shorts": {
+      "low": 0.015,
+      "high": 0.042
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "days": 30,
+     "note": "30 × the per-day projected benchmark rate. This is a run-rate, not earned revenue."
     },
     "actual_youtube_studio": {
      "label": "Actual YouTube Studio",
@@ -4119,6 +4344,11 @@
     "shorts_uploads": 8,
     "long_form_uploads": 0,
     "long_form_8plus_uploads": 0,
+    "daily_views_shorts": 9.1,
+    "daily_views_long_form": 0.0,
+    "velocity_window_days": 24,
+    "velocity_method": "lifetime_public_views_over_days_since_first_upload",
+    "velocity_note": "Days since first upload is 24, within the 28-day trailing window, so daily views = public lifetime views / 24 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window.",
     "benchmark": {
      "label": "Industry benchmark / projected",
      "market": "US",
@@ -4145,7 +4375,7 @@
      "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
     },
     "projected_revenue_usd": {
-     "label": "Benchmark / projected estimate at current public views",
+     "label": "Lifetime cumulative (benchmark)",
      "shorts": {
       "low": 0.0153,
       "high": 0.0436
@@ -4158,7 +4388,40 @@
       "low": 0.0153,
       "high": 0.0436
      },
-     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+     "note": "Public lifetime views times the sector benchmark RPM range. This is the lifetime cumulative benchmark total, not a daily rate and not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_daily_revenue_usd": {
+     "label": "Per day (projected)",
+     "low": 0.0006,
+     "high": 0.0018,
+     "shorts": {
+      "low": 0.0006,
+      "high": 0.0018
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "daily_views_shorts": 9.1,
+     "daily_views_long_form": 0.0,
+     "window_days": 24,
+     "method": "lifetime_public_views_over_days_since_first_upload",
+     "note": "Daily Shorts views times the sector Shorts RPM range, plus daily payable long-form views times the sector long-form RPM range. Days since first upload is 24, within the 28-day trailing window, so daily views = public lifetime views / 24 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window. This is not earned revenue. Pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_monthly_revenue_usd": {
+     "label": "30-day run-rate (projected)",
+     "low": 0.018,
+     "high": 0.054,
+     "shorts": {
+      "low": 0.018,
+      "high": 0.054
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "days": 30,
+     "note": "30 × the per-day projected benchmark rate. This is a run-rate, not earned revenue."
     },
     "actual_youtube_studio": {
      "label": "Actual YouTube Studio",
@@ -4189,6 +4452,11 @@
     "shorts_uploads": 0,
     "long_form_uploads": 0,
     "long_form_8plus_uploads": 0,
+    "daily_views_shorts": 0.0,
+    "daily_views_long_form": 0.0,
+    "velocity_window_days": 1,
+    "velocity_method": "no_public_uploads",
+    "velocity_note": "No public uploads are tracked, so daily Shorts and long-form views are 0. The window is days since first upload when that date is known, otherwise 1 day, capped at the 28-day trailing window.",
     "benchmark": {
      "label": "Industry benchmark / projected",
      "market": "US",
@@ -4215,7 +4483,7 @@
      "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
     },
     "projected_revenue_usd": {
-     "label": "Benchmark / projected estimate at current public views",
+     "label": "Lifetime cumulative (benchmark)",
      "shorts": {
       "low": 0.0,
       "high": 0.0
@@ -4228,7 +4496,40 @@
       "low": 0.0,
       "high": 0.0
      },
-     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+     "note": "Public lifetime views times the sector benchmark RPM range. This is the lifetime cumulative benchmark total, not a daily rate and not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_daily_revenue_usd": {
+     "label": "Per day (projected)",
+     "low": 0.0,
+     "high": 0.0,
+     "shorts": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "daily_views_shorts": 0.0,
+     "daily_views_long_form": 0.0,
+     "window_days": 1,
+     "method": "no_public_uploads",
+     "note": "Daily Shorts views times the sector Shorts RPM range, plus daily payable long-form views times the sector long-form RPM range. No public uploads are tracked, so daily Shorts and long-form views are 0. The window is days since first upload when that date is known, otherwise 1 day, capped at the 28-day trailing window. This is not earned revenue. Pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_monthly_revenue_usd": {
+     "label": "30-day run-rate (projected)",
+     "low": 0.0,
+     "high": 0.0,
+     "shorts": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "days": 30,
+     "note": "30 × the per-day projected benchmark rate. This is a run-rate, not earned revenue."
     },
     "actual_youtube_studio": {
      "label": "Actual YouTube Studio",

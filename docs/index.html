@@ -188,8 +188,13 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 .wh-source{display:block;margin-top:6px;color:var(--muted);font-size:.72rem}
 @media(max-width:1000px){.mon-sum{grid-template-columns:1fr}}
 @media(max-width:560px){.whpair{grid-template-columns:1fr}}
-.rev-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 14px}
-.rev-sum .kpi .v{font-size:1.35rem}
+.rev-sum{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:8px 0 14px}
+.rev-sum .kpi .v{font-size:1.2rem}
+.rev-sum .kpi.featured{border-color:var(--accent2)}
+.rev-rates{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+.rev-rates div{background:var(--panel2);border-radius:10px;padding:8px 10px}
+.rev-rates span{display:block;color:var(--muted);font-size:.72rem}
+.rev-rates b{display:block;font-size:1.02rem;font-variant-numeric:tabular-nums;margin-top:2px}
 .rev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:12px}
 .rev-card h3{margin:0;font-size:1.02rem}
 .rev-split{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
@@ -212,8 +217,8 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 .comp-card h3{margin:0 0 6px;font-size:1.02rem}
 .comp-chans{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 4px}
 #sectorTable td.t{min-width:180px}
-@media(max-width:1000px){.rev-sum,.comp-grid{grid-template-columns:1fr}}
-@media(max-width:560px){.rev-split{grid-template-columns:1fr}}
+@media(max-width:1000px){.rev-sum,.comp-grid,.rev-rates{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.rev-split,.rev-sum,.rev-rates{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -232,7 +237,7 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
   <div class="mon-sum" id="monSummary"></div>
   <div class="mon-grid" id="monChannels"></div>
 
-  <h2 id="revenue">RPM, CPM &amp; Revenue Tracking <small>benchmarks vs actual YouTube Studio</small></h2>
+  <h2 id="revenue">RPM, CPM &amp; Revenue Tracking <small>per day, 30-day run-rate, lifetime cumulative, vs actual YouTube Studio</small></h2>
   <div class="note" id="revBasis"></div>
   <div class="rev-sum" id="revSummary"></div>
   <h2 id="revChannelsHead" style="margin-top:18px;font-size:1.02rem">Per-Channel RPM, CPM &amp; Revenue Tracker <small>public views × industry benchmarks; Studio actuals stay empty until YPP</small></h2>
@@ -417,6 +422,20 @@ const rangeMoney = (band, digits) => {
   return fmtBand(band.low)+'–'+fmtBand(band.high);
 };
 const rangeUsd = band => rangeMoney(band, 2);
+const rangeUsdRate = band => {
+  if(!band || band.low===null || band.low===undefined) return '—';
+  const hi=Math.max(Math.abs(Number(band.low)||0), Math.abs(Number(band.high)||0));
+  return rangeMoney(band, hi>0 && hi<1 ? 4 : 2);
+};
+const dailyViewsLabel = daily => {
+  if(!daily) return 'Daily views basis unavailable';
+  const shorts=daily.daily_views_shorts;
+  const longForm=daily.daily_views_long_form;
+  const windowDays=daily.window_days;
+  const views=(shorts===null||shorts===undefined?'—':fmt(shorts))+' Shorts views/day · '+(longForm===null||longForm===undefined?'—':fmt(longForm))+' long-form views/day';
+  if(windowDays===null||windowDays===undefined) return views+' · per-channel windows';
+  return views+' · '+fmt(windowDays)+'-day window';
+};
 function renderRevenue(){
   const R=D.revenue;
   const basis=document.getElementById('revBasis');
@@ -432,20 +451,32 @@ function renderRevenue(){
   basis.innerHTML='<b>How to read this panel:</b> '+esc(R.basis_note||'')+' '+esc(R.benchmark_note||'')+' '+esc(R.actual_note||'')+' '+esc(R.public_views_note||'');
   const sum=R.summary||{};
   const projected=sum.projected_revenue_usd||{};
+  const daily=sum.projected_daily_revenue_usd||{};
+  const monthly=sum.projected_monthly_revenue_usd||{};
   summary.innerHTML=[
-    ['Channels pre-monetization', fmt(sum.pre_monetization_channels)+' / '+fmt(sum.youtube_channels), 'YouTube Partner Program not unlocked'],
-    ['Actual Studio revenue', esc(sum.actual_studio_display||'null / Pre-monetization'), 'YouTube Studio RPM, CPM and revenue stay null'],
-    ['Projected at current views', rangeUsd(projected), projected.label||'Benchmark / projected estimate'],
-  ].map(([l,v,s])=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
+    ['Projected Revenue / Day', rangeUsdRate(daily), (daily.label||'Per day (projected)')+' · '+dailyViewsLabel(daily), true],
+    ['30-Day Run-Rate', rangeUsdRate(monthly), monthly.label||'30-day run-rate (projected)', true],
+    ['Lifetime Projected (Cumulative)', rangeUsd(projected), projected.label||'Lifetime cumulative (benchmark)', false],
+    ['Actual YouTube Studio', esc(sum.actual_studio_display||'null / Pre-monetization'), 'YouTube Studio RPM, CPM and revenue stay null', false],
+    ['Channels pre-monetization', fmt(sum.pre_monetization_channels)+' / '+fmt(sum.youtube_channels), 'YouTube Partner Program not unlocked', false],
+  ].map(([l,v,s,featured])=>'<div class="kpi'+(featured?' featured':'')+'"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
 
   grid.innerHTML=R.channels.map(ch=>{
     const badge=(ch.status==='Active'||ch.status==='Live')?'b-active':((ch.status==='On hold'||ch.status==='Terminated')?'b-hold':'b-onboard');
     const b=ch.benchmark||{};
     const proj=ch.projected_revenue_usd||{};
+    const daily=ch.projected_daily_revenue_usd||{};
+    const monthly=ch.projected_monthly_revenue_usd||{};
     const actual=ch.actual_youtube_studio||{};
     const actualVal=v => (v===null||v===undefined)?'null':money(v);
     return '<div class="card rev-card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><div><h3>'+esc(ch.name)+'</h3><div class="handle">'+esc(ch.handle||'')+' · '+esc(ch.sector_name||'')+'</div></div><div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end"><span class="badge b-pre">'+esc(ch.monetization_status||'Pre-monetization')+'</span><span class="badge '+badge+'">'+esc(ch.status||'')+'</span></div></div>'
       +'<div class="meta" style="margin-top:8px"><b>Public views:</b> '+fmt(ch.shorts_views)+' Shorts · '+fmt(ch.long_form_views)+' long-form'+(ch.long_form_8plus_views?' · '+fmt(ch.long_form_8plus_views)+' on 8+ min videos':'')+'</div>'
+      +'<div class="rev-rates">'
+      +'<div><span>Per day (projected)</span><b>'+rangeUsdRate(daily)+'</b><div class="sub2">'+esc(dailyViewsLabel(daily))+'</div></div>'
+      +'<div><span>30-Day Run-Rate</span><b>'+rangeUsdRate(monthly)+'</b><div class="sub2">'+(monthly.label||'30-day run-rate (projected)')+'</div></div>'
+      +'<div><span>Lifetime Projected (Cumulative)</span><b>'+rangeUsd(proj.total)+'</b><div class="sub2">'+(proj.label||'Lifetime cumulative (benchmark)')+'</div></div>'
+      +'<div><span>Actual YouTube Studio</span><b>'+esc(actual.display||'null / Pre-monetization')+'</b><div class="sub2">Stays empty until YPP</div></div>'
+      +'</div>'
       +'<div class="rev-split">'
       +'<div class="rev-pane"><h4><span class="badge b-bench">Benchmark / projected</span></h4>'
       +'<div class="rev-metric"><span>Shorts RPM</span><b>'+rangeMoney(b.shorts_rpm_usd,2)+'</b></div>'
@@ -460,9 +491,12 @@ function renderRevenue(){
       +'<div class="rev-metric"><span>Long-form RPM</span><b>'+actualVal(actual.long_form_rpm_usd)+'</b></div>'
       +'<div class="rev-metric"><span>Long-form CPM</span><b>'+actualVal(actual.long_form_cpm_usd)+'</b></div>'
       +'<div class="sub2">'+esc(actual.display||'null / Pre-monetization')+'</div></div></div>'
-      +'<div class="rev-total"><div class="mon-row"><span>Estimated revenue at current views</span><b>'+rangeUsd(proj.total)+'</b></div>'
+      +'<div class="rev-total"><div class="mon-row"><span>Per day (projected)</span><b>'+rangeUsdRate(daily)+'</b></div>'
+      +'<div class="mon-meta"><span>Shorts '+rangeUsdRate(daily.shorts)+'</span><span>Long-form '+rangeUsdRate(daily.long_form)+'</span></div>'
+      +'<div class="sub2">'+esc(daily.note||ch.velocity_note||'')+'</div>'
+      +'<div class="mon-row" style="margin-top:8px"><span>Lifetime cumulative (benchmark)</span><b>'+rangeUsd(proj.total)+'</b></div>'
       +'<div class="mon-meta"><span>Shorts '+rangeUsd(proj.shorts)+'</span><span>Long-form '+rangeUsd(proj.long_form)+'</span></div>'
-      +'<div class="sub2">Benchmark / projected estimate, not earned revenue.</div>'
+      +'<div class="sub2">Lifetime cumulative benchmark total, not a daily rate and not earned revenue.</div>'
       +'<div class="sub2">'+esc(proj.note||'')+'</div></div>'
       +(ch.audience_note?'<div class="sub2">'+esc(ch.audience_note)+'</div>':'')
       +(ch.url?'<div class="links"><a href="'+ch.url+'" target="_blank" rel="noopener">YouTube ↗</a></div>':'')
