@@ -1,10 +1,10 @@
 ---
 slug: comics-lane-truth
 title: Comics Lane Truth
-version: 1.5.0
+version: 1.6.0
 lane: channel
 bot: Comics Lane Truth
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Comics Lane Truth
@@ -61,6 +61,14 @@ Titles stay short, punchy, and **<= 40 characters**. Never put hashtags in the t
 - At least 8 hours between Shorts.
 - At least **1 long-form video per day**, ramping to **1–2/day**.
 - Pre-publish owner approval is mandatory. Never auto-publish.
+
+## 1-to-1 beat-to-visual sync lock
+
+Final QC refuses a shippable cut unless `beats.json` maps every 1-3 sentence spoken beat 1-to-1 to its own per-beat TTS audio and matching comic visual (`page` + `panel`/`region`). Paragraph-weight splitting is banned.
+
+Require a current `sync_qa_sheet.png` with the exact spoken sentence under each timestamped frame, plus `sync_qa_verified: true`. Ban narration/visual mismatches, unnarrated blank/text-only comic pages (memorial pages, white section-title/void cards unless explicitly narrated in that beat), and audio-only closer tack-ons. Never freeze-hold the last frame through a new closer.
+
+Hard gates: `scripts/validate_beats.py`, `scripts/sync_qa_sheet.py`, and `scripts/shippable_gate.py` must all pass.
 
 ## Lane boundaries
 

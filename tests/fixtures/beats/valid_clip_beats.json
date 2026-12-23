@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "episode_id": "doom-dmv-example",
+  "channel_slug": "multiverse-what-ifs",
+  "sync_qa_verified": true,
+  "beats": [
+    {
+      "beat_id": "b01",
+      "spoken": "What if Doctor Doom ran the DMV?",
+      "speaker": "Narrator",
+      "tts_audio": "tts/b01.wav",
+      "start_sec": 0.0,
+      "end_sec": 1.0,
+      "visual": {
+        "kind": "clip",
+        "clip_path": "clips/doom-desk.mp4",
+        "start_sec": 12.0,
+        "end_sec": 13.4,
+        "visual_subject": "Doctor Doom seated at a metal desk",
+        "frames_verified": true
+      }
+    },
+    {
+      "beat_id": "b02",
+      "spoken": "Take a number. Doom does not wait.",
+      "speaker": "Doctor Doom",
+      "tts_audio": "tts/b02.wav",
+      "start_sec": 1.0,
+      "end_sec": 2.0,
+      "visual": {
+        "kind": "comic_panel",
+        "page": 2,
+        "panel": 1,
+        "visual_subject": "Doctor Doom holding a ticket"
+      }
+    },
+    {
+      "beat_id": "b03",
+      "spoken": "Doom wins. The room belongs to him now.",
+      "speaker": "Doctor Doom",
+      "tts_audio": "tts/b03.wav",
+      "start_sec": 2.0,
+      "end_sec": 3.0,
+      "is_closer": true,
+      "visual": {
+        "kind": "animated_clip",
+        "clip_path": "clips/doom-win.mp4",
+        "start_sec": 40.0,
+        "end_sec": 42.2,
+        "visual_subject": "Doctor Doom standing over the empty room",
+        "frames_verified": true
+      }
+    }
+  ],
+  "closer": {
+    "text": "Doom wins. The room belongs to him now.",
+    "speaker": "Doctor Doom",
+    "visual": {
+      "kind": "animated_clip",
+      "clip_path": "clips/doom-win.mp4"
+    }
+  }
+}

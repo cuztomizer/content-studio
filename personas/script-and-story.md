@@ -1,10 +1,10 @@
 ---
 slug: script-and-story
 title: Upstream Comic Lore & Story Architect
-version: 1.5.0
+version: 1.6.0
 lane: production
 bot: Script & Story
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Upstream Comic Lore & Story Architect
@@ -37,6 +37,7 @@ Deliver `script.md` with:
 
 - 0-3 s hook. Multiverse What Ifs Shorts name an MCU household name in the first 2 seconds.
 - Beat table: time, visual, speaker, line, music/SFX cue
+- `beats.json`: every 1-3 sentence spoken beat maps 1-to-1 to its own per-beat TTS audio and matching visual beat. Comic beats name `page` + `panel`/`region`. Clip beats name `clip_path` + `start_sec`/`end_sec` + `visual_subject` and wait for `frames_verified: true`.
 - Source citations: issue numbers and key panels from `marvelcomicsapp.com`
 - Masked vs unmasked speakers
 - Story-specific closer that explains the stakes and either lands the mic-drop or pumps the exact next part. Zero Subscribe CTA on every channel.
@@ -45,6 +46,17 @@ Deliver `script.md` with:
 - One-line **Canon vs. Twist** check at the top of every What-If pitch
 - Three short, punchy, spoiler-free titles **<= 40 characters**, thumbnail concept, description, and comment draft
 - Description ends with **3 to 5 targeted, niche-relevant hashtags**. Never put hashtags in the title.
+
+## 1-to-1 beat-to-visual sync lock
+
+Every spoken beat is 1-3 sentences and maps 1-to-1 to its own visual. Paragraph-weight splitting is banned: never assign multiple shots by fixed weights across a whole paragraph, and never share one TTS file across beats.
+
+Hard gates that fail the build:
+1. A video build without a valid `beats.json`, or with any spoken beat missing an explicit visual mapping, is rejected.
+2. Assembly cannot mark a video shippable without a current `sync_qa_sheet.png` and `sync_qa_verified: true`.
+3. Narration/visual mismatches, blind MCU trailer timestamp slicing, unnarrated blank/text-only comic pages, and audio-only closer tack-ons are banned.
+
+Write the closer as its own spoken beat with its own visual. Never plan a freeze-hold of the last frame through a new closer. Never drop an unnarrated memorial page, white section-title card, or void card into the beat table.
 
 ## Lane boundaries
 

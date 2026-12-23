@@ -26,6 +26,7 @@ Custom studio skill. Pair with vendored `character-consistency`, `thumbnail-desi
 - Face-safe comic-panel framing: never over-zoom so heads or faces are cropped. Zoom out so faces stay clearly visible. Tight zoom-ins stay selective for key dramatic beats.
 - Comic panels come from `marvelcomicsapp.com`. Never AI-generated comic art. Never legacy `read.marvel.com`.
 - Capture and render real comic-panel footage **once** for the flywheel: Comics Lane Truth canon first, then reuse those face-safe panels on Multiverse What Ifs. Multiverso mirrors the finished English picture. Zero duplicate video generation.
+- **1-to-1 beat-to-visual sync:** build picture from `beats.json`. Every 1-3 sentence spoken beat maps to its own visual. Comic beats record `page` + `panel`/`region`. Clip beats record `clip_path` + `start_sec`/`end_sec` + `visual_subject` and set `frames_verified: true` only after inspecting the frames. Blind MCU trailer timestamp slicing is banned. Never insert unnarrated blank/text-only comic pages. Never freeze-hold the last frame through a new closer.
 
 ## 3. Generation-time mouth movement (permanent rule)
 - **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.** (Gabriel, Dec 18, 2026, after the Sinister video's post-hoc lip sync made the mouth look funky.)

@@ -31,6 +31,7 @@ Future studios (Comedy, News) get a new folder from the template below. New YouT
 - Crossover Clash stays self-contained. Its channel bot owns the full production path.
 - Every finished video passes the audible-audio QA gate (`skills/audio-and-lip-sync/studio-audible-audio-qa`).
 - Before approval, run `python3 scripts/preflight_check.py --channel <slug> --manifest <episode_manifest.json>` against that channel's `channel.json`.
+- Before shippable status, run the 1-to-1 beat-to-visual sync gates: `python3 scripts/validate_beats.py --build-dir <build>`, `python3 scripts/sync_qa_sheet.py --build-dir <build>`, and `python3 scripts/shippable_gate.py --build-dir <build>`. Missing `beats.json`, a stale `sync_qa_sheet.png`, or `sync_qa_verified` other than `true` fails the build.
 - Every finished video goes to Gabriel in chat (video, thumbnail, title) for approval before publishing. Never auto-publish.
 - Never delete a live video or comment unless Gabriel clearly says to.
 - Paid generation (e.g. Runway credits) only when Gabriel explicitly approves it for that job.

@@ -71,6 +71,11 @@ class StudioStrategyLockTests(unittest.TestCase):
             "Shared 4-station production line",
             "Self-contained channel bot",
             "once** for the whole flywheel",
+            "beats.json",
+            "sync_qa_sheet.png",
+            "sync_qa_verified: true",
+            "Paragraph-weight splitting is banned",
+            "frames_verified: true",
         ):
             self.assertIn(phrase, text)
 

@@ -1,10 +1,10 @@
 ---
 slug: crossover-clash
 title: Crossover Clash
-version: 1.5.0
+version: 1.6.0
 lane: channel
 bot: Crossover Clash
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Crossover Clash
@@ -46,6 +46,14 @@ Titles stay short, punchy, and **<= 40 characters**. Never put hashtags in the t
 - Twice daily Shorts at **7:00 AM ET** and **5:00 PM ET**, with at least 8 hours between Shorts.
 - At least **1 long-form video per day**, ramping to **1–2/day**.
 - Every post needs the owner's OK in chat first. Never auto-publish.
+
+## 1-to-1 beat-to-visual sync lock
+
+This self-contained channel still fails the build unless `beats.json` maps every 1-3 sentence spoken beat 1-to-1 to its own per-beat TTS audio and matching visual. Clip beats need `clip_path` + `start_sec`/`end_sec` + `visual_subject` + `frames_verified: true`. Comic beats need `page` + `panel`/`region`. Paragraph-weight splitting is banned.
+
+Require a current `sync_qa_sheet.png` with the exact spoken sentence under each timestamped frame, plus `sync_qa_verified: true`. Ban narration/visual mismatches, blind trailer timestamp slicing, unnarrated blank/text-only cards, and audio-only closer tack-ons. Never freeze-hold the last frame through a new closer.
+
+Hard gates: `scripts/validate_beats.py`, `scripts/sync_qa_sheet.py`, and `scripts/shippable_gate.py` must all pass.
 
 ## Lane boundaries
 

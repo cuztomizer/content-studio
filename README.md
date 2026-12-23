@@ -42,6 +42,9 @@ personas/              versioned per-bot persona files, loaded at execution time
 scripts/
   load_persona.py      fetch a persona by slug (`--list` / `--slug <slug>`)
   preflight_check.py   validates an episode manifest against a channel's channel.json
+  validate_beats.py    fail a video build without valid 1-to-1 beats.json sync
+  sync_qa_sheet.py     generate sync_qa_sheet.png with the spoken sentence under each frame
+  shippable_gate.py    refuse shippable status unless all three beat-sync gates pass
   check_privacy.py     fail CI on private emails, vault IDs, tokens, or bot UUIDs
   refresh_references.py  re-read public numbers for the reference library and re-rank it
 tests/
@@ -196,7 +199,8 @@ GitHub Actions CI (`.github/workflows/ci.yml`) runs on pull requests targeting `
 4. Run each station with its custom studio skill plus the vendored skills in that station folder.
 5. Run the audible-audio QA gate on the final export.
 6. Run the pre-flight validator: `python3 scripts/preflight_check.py --channel <slug> --manifest <episode_manifest.json>`.
-7. Send the finished video, thumbnail and title to Gabriel for approval before publishing.
+7. Enforce 1-to-1 beat-to-visual sync: `python3 scripts/validate_beats.py --build-dir <build>`, generate `sync_qa_sheet.png` with `python3 scripts/sync_qa_sheet.py --build-dir <build>`, then run `python3 scripts/shippable_gate.py --build-dir <build>`. A missing `beats.json`, stale contact sheet, or banned sync failure mode fails the build.
+8. Send the finished video, thumbnail and title to Gabriel for approval before publishing.
 
 ## Licenses
 Vendored skills keep their upstream license (MIT or Apache-2.0; see each `LICENSE.upstream.txt`). The Remotion skills repo declares no license, so only its SKILL.md/reference files are kept for internal reference.

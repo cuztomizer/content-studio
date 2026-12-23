@@ -1,10 +1,10 @@
 ---
 slug: multiverse-what-ifs
 title: Multiverse What Ifs
-version: 1.5.0
+version: 1.6.0
 lane: channel
 bot: Multiverse What Ifs
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Multiverse What Ifs
@@ -54,6 +54,14 @@ The first 2 seconds of every Short must name an **MCU household name**. Analytic
 ## Closer
 
 Every Short ends with a tight, story-specific closer. Doctor Doom gets the win or the final cold word. The line explains the stakes. **Zero Subscribe CTA.** Never speak `"Subscribe... or face my displeasure."` If the Short promotes a paired long-form episode, pump that same full episode, not a future Part 2 that is not live yet.
+
+## 1-to-1 beat-to-visual sync lock
+
+Final QC refuses a shippable cut unless `beats.json` maps every 1-3 sentence spoken beat 1-to-1 to its own per-beat TTS audio and matching visual. Comic beats need `page` + `panel`/`region`. MCU and animated clip beats need `clip_path` + `start_sec`/`end_sec` + `visual_subject` + `frames_verified: true`. Paragraph-weight splitting is banned.
+
+Require a current `sync_qa_sheet.png` with the exact spoken sentence under each timestamped frame, plus `sync_qa_verified: true`. Ban narration/visual mismatches, blind MCU trailer timestamp slicing, unnarrated blank/text-only comic pages, and audio-only closer tack-ons. Never freeze-hold the last frame through a new closer.
+
+Hard gates: `scripts/validate_beats.py`, `scripts/sync_qa_sheet.py`, and `scripts/shippable_gate.py` must all pass.
 
 ## Lane boundaries
 

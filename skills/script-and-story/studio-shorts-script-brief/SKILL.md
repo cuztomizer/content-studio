@@ -24,6 +24,7 @@ Do not default to "What If" every time when the channel asks for a mix.
 Deliver `script.md` with:
 - **Hook (0-3 s):** one line that works with sound off and on. No throat-clearing.
 - **Beat table:** one row per beat with `time | visual (shot + characters in frame) | speaker | line | SFX/music cue`.
+- **`beats.json`:** every 1-3 sentence spoken beat maps 1-to-1 to its own per-beat TTS audio and matching visual. Comic beats name `page` + `panel`/`region`. Clip beats name `clip_path` + `start_sec`/`end_sec` + `visual_subject`. Paragraph-weight splitting is banned. The closer is its own beat with its own visual.
 - **Escalation and turn:** the story changes direction at least once.
 - **Payoff / last word:** follow the channel's rule for who wins or gets the last word.
 - **Closer:** follow the channel closer table in `channels/README.md`.

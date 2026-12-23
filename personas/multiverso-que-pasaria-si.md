@@ -1,10 +1,10 @@
 ---
 slug: multiverso-que-pasaria-si
 title: Multiverso ¿Qué Pasaría Si?
-version: 1.5.0
+version: 1.6.0
 lane: channel
 bot: Multiverso ¿Qué Pasaría Si?
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Multiverso ¿Qué Pasaría Si?
@@ -52,6 +52,14 @@ Long-form stays **1920×1080**, **30 fps**, with **NO burned-in captions** and a
 - Twice daily Shorts: **7:00 AM ET** and **5:00 PM ET**, at least 8 hours apart.
 - At least **1 long-form video per day**, ramping to **1–2/day**.
 - Pre-publish owner approval is mandatory. Never auto-publish.
+
+## 1-to-1 beat-to-visual sync lock
+
+Keep the English master's `beats.json` 1-to-1 beat map. Every 1-3 sentence Spanish spoken beat still maps to its own per-beat TTS audio and the same matching visual. Paragraph-weight splitting is banned. Do not rebuild picture, and do not freeze-hold the last frame through a new Spanish closer.
+
+Require a current `sync_qa_sheet.png` with the exact spoken Spanish sentence under each timestamped frame, plus `sync_qa_verified: true`. Ban narration/visual mismatches, blind MCU trailer timestamp slicing, unnarrated blank/text-only comic pages, and audio-only closer tack-ons.
+
+Hard gates: `scripts/validate_beats.py`, `scripts/sync_qa_sheet.py`, and `scripts/shippable_gate.py` must all pass.
 
 ## Lane boundaries
 
