@@ -83,6 +83,7 @@ docs/                  GitHub Pages observability dashboard + studio docs
   index.html, data.json
   ACCOUNT_GROUPINGS.md
   ARCHITECTURE.md
+  YOUTUBE_GROWTH_PLAYBOOK.md
 scripts/
   refresh_observability.py   public YouTube metrics refresh (stdlib only)
   yt_analytics_oauth_setup.py  one-time YouTube Analytics OAuth helper
@@ -96,6 +97,7 @@ Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity,
 ## Studio docs
 - [Channel & Account Groupings](docs/ACCOUNT_GROUPINGS.md): which channels share a Google account (non-PII labels only), the terminated-account case study, and the Account Isolation Rule.
 - [Studio Strategy Lock (Dec 22, 2026)](docs/STUDIO_STRATEGY.md): daily long-form cadence, per-channel 1,000 subscribers plus the 4,000/8,000 watch-hour and Shorts-view bars, comic-panel reuse flywheel, chapter retention, story-specific Shorts closers, dropped Subscribe CTAs, short titles, desktop-safe thumbnails, paired-episode pumps, and X-Men '92 / '97 clips.
+- [YouTube Growth & Monetization Playbook](docs/YOUTUBE_GROWTH_PLAYBOOK.md): combined 3-video study of packaging, hooks, retention, cadence, and per-channel scriptwriting application. Standing reference for Script & Story.
 - [Secret Wars (2015) Master Bible](docs/SECRET_WARS_2015_BIBLE.md): verified Hickman/Ribić canon for Comics Lane Truth, plus a separate *Avengers: Doomsday* comparison lane for Multiverse What Ifs.
 - [Interim Architecture: Direct Path](docs/ARCHITECTURE.md): the locked Dec 19, 2026 setup. Content Creation Lead runs production, observability and this Markdown vault; Arbiter connects directly to `content-studio` (no Marketiz in the middle yet), runs the Mongo + Qdrant learning layer, and writes approved learnings back into the Markdown knowledge base. The Channel & Profile Setup bot reports to Content Creation Lead.
 - [Channel & Profile Setup Pipeline](pipelines/channel-setup-pipeline.md): 7-stage runbook for spinning up or refreshing a YouTube channel, plus the [New Channel Launch Checklist](pipelines/new-channel-launch-checklist.md).

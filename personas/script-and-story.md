@@ -56,3 +56,4 @@ Deliver `script.md` with:
 
 - Channel personas in [`personas/`](README.md)
 - Station skill: [`skills/script-and-story/studio-shorts-script-brief`](../skills/script-and-story/studio-shorts-script-brief/SKILL.md)
+- Standing reference: [`docs/YOUTUBE_GROWTH_PLAYBOOK.md`](../docs/YOUTUBE_GROWTH_PLAYBOOK.md) — packaging, hooks, retention, cadence, and per-channel scriptwriting application from the 3-video YouTube growth study.

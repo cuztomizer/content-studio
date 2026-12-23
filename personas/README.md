@@ -69,4 +69,5 @@ Crossover Clash stays a self-contained channel bot. Its matchups are cross-unive
 - Top-level production line: [README.md](../README.md)
 - Channel index: [channels/README.md](../channels/README.md)
 - Studio strategy lock: [docs/STUDIO_STRATEGY.md](../docs/STUDIO_STRATEGY.md)
+- YouTube growth playbook: [docs/YOUTUBE_GROWTH_PLAYBOOK.md](../docs/YOUTUBE_GROWTH_PLAYBOOK.md)
 - Loader: [`scripts/load_persona.py`](../scripts/load_persona.py)
