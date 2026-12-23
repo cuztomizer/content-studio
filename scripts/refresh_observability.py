@@ -86,6 +86,11 @@ SHORTS_CREATOR_SHARE = 0.45
 PRE_MONETIZATION = "Pre-monetization"
 MONETIZED = "Monetized"
 ACTUAL_STUDIO_UNAVAILABLE = "null / Pre-monetization"
+VELOCITY_WINDOW_DAYS = 28
+MONTHLY_RUN_RATE_DAYS = 30
+LIFETIME_PROJECTED_LABEL = "Lifetime cumulative (benchmark)"
+DAILY_PROJECTED_LABEL = "Per day (projected)"
+MONTHLY_PROJECTED_LABEL = "30-day run-rate (projected)"
 
 # Industry benchmarks only. These are not this studio's YouTube Studio numbers.
 # Long-form RPM P25–P75 and advertiser CPM come from AIR Media-Tech's 2026
@@ -1648,10 +1653,10 @@ def channel_sector_id(channel: dict[str, Any]) -> str:
     return CHANNEL_SECTORS.get(channel.get("slug") or "", "other")
 
 
-def revenue_range(views: int | None, rpm_range: dict[str, float]) -> dict[str, float | None]:
+def revenue_range(views: int | float | None, rpm_range: dict[str, float]) -> dict[str, float | None]:
     if views is None:
         return {"low": None, "high": None}
-    views_value = max(0, int(views))
+    views_value = max(0.0, float(views))
     return {
         "low": money(views_value * float(rpm_range["low"]) / 1000.0),
         "high": money(views_value * float(rpm_range["high"]) / 1000.0),
@@ -1667,6 +1672,183 @@ def add_revenue_ranges(
     return {
         "low": money(float(left["low"]) + float(right["low"])),
         "high": money(float(left["high"] or 0) + float(right["high"] or 0)),
+    }
+
+
+def scale_revenue_range(
+    band: dict[str, float | None],
+    factor: float,
+) -> dict[str, float | None]:
+    if band.get("low") is None or band.get("high") is None:
+        return {"low": None, "high": None}
+    return {
+        "low": money(float(band["low"]) * float(factor)),
+        "high": money(float(band["high"]) * float(factor)),
+    }
+
+
+def days_since_first_upload(
+    channel: dict[str, Any],
+    videos: list[dict[str, Any]],
+    as_of: datetime,
+) -> int | None:
+    """Days since the first public upload, falling back to the joined date.
+
+    Same-day catalogs count as 1 day so a brand-new channel is never divided
+    by zero and never inflated by a longer trailing window.
+    """
+    start = first_upload_at(videos) or parse_joined_date(channel.get("joined"))
+    if not start:
+        return None
+    days = (to_et(as_of).date() - to_et(start).date()).days
+    return max(days, 1)
+
+
+def videos_published_in_window(
+    videos: list[dict[str, Any]],
+    as_of: datetime,
+    window_days: int,
+) -> list[dict[str, Any]]:
+    window_start = to_et(as_of) - timedelta(days=window_days)
+    in_window: list[dict[str, Any]] = []
+    for video in videos:
+        published = parse_video_published(video)
+        if published is None or published >= window_start:
+            in_window.append(video)
+    return in_window
+
+
+def daily_views_per_day(views: int | float, window_days: int) -> float:
+    if window_days <= 0:
+        return 0.0
+    return round(float(views) / float(window_days) + 1e-12, 1)
+
+
+def compute_daily_view_velocity(
+    channel: dict[str, Any],
+    videos: list[dict[str, Any]],
+    as_of: datetime,
+) -> dict[str, Any]:
+    """Public Shorts and long-form views per day over the active trailing window.
+
+    Preferred window is 28 days. Channels younger than that use days since
+    first upload (minimum 1). Public pages do not expose views gained in the
+    last 28 days on older uploads, so older channels use lifetime views of
+    uploads published inside the trailing window.
+    """
+    catalog_days = days_since_first_upload(channel, videos, as_of)
+    if not videos:
+        window_days = 1 if catalog_days is None else min(VELOCITY_WINDOW_DAYS, catalog_days)
+        return {
+            "window_days": window_days,
+            "catalog_days": catalog_days,
+            "daily_views_shorts": 0.0,
+            "daily_views_long_form": 0.0,
+            "window_shorts_views": 0,
+            "window_long_form_views": 0,
+            "method": "no_public_uploads",
+            "note": (
+                "No public uploads are tracked, so daily Shorts and long-form "
+                "views are 0. The window is days since first upload when that "
+                f"date is known, otherwise 1 day, capped at the {VELOCITY_WINDOW_DAYS}-day "
+                "trailing window."
+            ),
+        }
+    if catalog_days is None:
+        return {
+            "window_days": None,
+            "catalog_days": None,
+            "daily_views_shorts": None,
+            "daily_views_long_form": None,
+            "window_shorts_views": None,
+            "window_long_form_views": None,
+            "method": "catalog_age_unknown",
+            "note": (
+                "Public upload dates and the channel joined date are missing, "
+                "so a daily view rate is not computed. Dividing lifetime views "
+                "by an unknown age would inflate a brand-new channel."
+            ),
+        }
+
+    window_days = min(VELOCITY_WINDOW_DAYS, catalog_days)
+    if catalog_days <= VELOCITY_WINDOW_DAYS:
+        window_videos = videos
+        method = "lifetime_public_views_over_days_since_first_upload"
+        note = (
+            f"Days since first upload is {catalog_days}, within the "
+            f"{VELOCITY_WINDOW_DAYS}-day trailing window, so daily views = "
+            f"public lifetime views / {window_days} day"
+            f"{'' if window_days == 1 else 's'} since first upload "
+            "(minimum 1 day). This avoids inflating a brand-new channel by "
+            "spreading its views over a longer unused window."
+        )
+    else:
+        window_videos = videos_published_in_window(videos, as_of, window_days)
+        method = "uploads_published_in_trailing_28_days"
+        note = (
+            f"Daily views use the trailing {VELOCITY_WINDOW_DAYS}-day window. "
+            "Public pages do not expose views gained in that window on older "
+            "uploads, so this uses public lifetime views of Shorts and "
+            f"payable long-form uploads published in the last {VELOCITY_WINDOW_DAYS} days, "
+            f"divided by {window_days}."
+        )
+
+    split = split_public_views(window_videos)
+    return {
+        "window_days": window_days,
+        "catalog_days": catalog_days,
+        "daily_views_shorts": daily_views_per_day(split["shorts_views"], window_days),
+        "daily_views_long_form": daily_views_per_day(split["payable_long_form_views"], window_days),
+        "window_shorts_views": split["shorts_views"],
+        "window_long_form_views": split["payable_long_form_views"],
+        "method": method,
+        "note": note,
+    }
+
+
+def projected_daily_slot(
+    velocity: dict[str, Any],
+    sector: dict[str, Any],
+) -> dict[str, Any]:
+    shorts_views = velocity.get("daily_views_shorts")
+    long_form_views = velocity.get("daily_views_long_form")
+    shorts = revenue_range(shorts_views, sector["shorts_rpm_usd"])
+    long_form = revenue_range(long_form_views, sector["long_form_rpm_usd"])
+    total = add_revenue_ranges(shorts, long_form)
+    window_days = velocity.get("window_days")
+    return {
+        "label": DAILY_PROJECTED_LABEL,
+        "low": total["low"],
+        "high": total["high"],
+        "shorts": shorts,
+        "long_form": long_form,
+        "daily_views_shorts": shorts_views,
+        "daily_views_long_form": long_form_views,
+        "window_days": window_days,
+        "method": velocity.get("method"),
+        "note": (
+            "Daily Shorts views times the sector Shorts RPM range, plus daily "
+            "payable long-form views times the sector long-form RPM range. "
+            + str(velocity.get("note") or "")
+            + " This is not earned revenue. Pre-monetization channels earn $0 "
+            "from YouTube ads until YPP is unlocked."
+        ),
+    }
+
+
+def projected_monthly_slot(daily: dict[str, Any]) -> dict[str, Any]:
+    total = scale_revenue_range({"low": daily.get("low"), "high": daily.get("high")}, MONTHLY_RUN_RATE_DAYS)
+    return {
+        "label": MONTHLY_PROJECTED_LABEL,
+        "low": total["low"],
+        "high": total["high"],
+        "shorts": scale_revenue_range(daily.get("shorts") or {}, MONTHLY_RUN_RATE_DAYS),
+        "long_form": scale_revenue_range(daily.get("long_form") or {}, MONTHLY_RUN_RATE_DAYS),
+        "days": MONTHLY_RUN_RATE_DAYS,
+        "note": (
+            f"{MONTHLY_RUN_RATE_DAYS} × the per-day projected benchmark rate. "
+            "This is a run-rate, not earned revenue."
+        ),
     }
 
 
@@ -1765,7 +1947,9 @@ def benchmark_slot(sector: dict[str, Any]) -> dict[str, Any]:
 def compute_channel_revenue(
     channel: dict[str, Any],
     videos: list[dict[str, Any]],
+    as_of: datetime | None = None,
 ) -> dict[str, Any]:
+    as_of = as_of or now_et()
     channel_videos = [video for video in videos if video.get("channel_slug") == channel.get("slug")]
     sector_id = channel_sector_id(channel)
     sector = sector_by_id(sector_id)
@@ -1774,6 +1958,9 @@ def compute_channel_revenue(
     shorts_projected = revenue_range(views["shorts_views"], sector["shorts_rpm_usd"])
     long_form_projected = revenue_range(views["payable_long_form_views"], sector["long_form_rpm_usd"])
     total_projected = add_revenue_ranges(shorts_projected, long_form_projected)
+    velocity = compute_daily_view_velocity(channel, channel_videos, as_of)
+    daily_projected = projected_daily_slot(velocity, sector)
+    monthly_projected = projected_monthly_slot(daily_projected)
     status = monetization_status_for(channel)
     return {
         "slug": channel.get("slug"),
@@ -1792,19 +1979,27 @@ def compute_channel_revenue(
         "shorts_uploads": views["shorts_uploads"],
         "long_form_uploads": views["long_form_uploads"],
         "long_form_8plus_uploads": views["long_form_8plus_uploads"],
+        "daily_views_shorts": velocity["daily_views_shorts"],
+        "daily_views_long_form": velocity["daily_views_long_form"],
+        "velocity_window_days": velocity["window_days"],
+        "velocity_method": velocity["method"],
+        "velocity_note": velocity["note"],
         "benchmark": benchmark,
         "projected_revenue_usd": {
-            "label": "Benchmark / projected estimate at current public views",
+            "label": LIFETIME_PROJECTED_LABEL,
             "shorts": shorts_projected,
             "long_form": long_form_projected,
             "total": total_projected,
             "note": (
                 "Public lifetime views times the sector benchmark RPM range. "
-                "This is not earned revenue. Public view counts also overstate "
+                "This is the lifetime cumulative benchmark total, not a daily "
+                "rate and not earned revenue. Public view counts also overstate "
                 "paid engaged views, and pre-monetization channels earn $0 from "
                 "YouTube ads until YPP is unlocked."
             ),
         },
+        "projected_daily_revenue_usd": daily_projected,
+        "projected_monthly_revenue_usd": monthly_projected,
         "actual_youtube_studio": actual_studio_slot(channel),
         "audience_note": (
             "US benchmark ranges. Spanish-language or worldwide audiences often earn less."
@@ -1848,31 +2043,91 @@ def compute_revenue(
     as_of: datetime,
 ) -> dict[str, Any]:
     youtube_channels = [channel for channel in channels if channel.get("id")]
-    rows = [compute_channel_revenue(channel, videos) for channel in youtube_channels]
+    rows = [compute_channel_revenue(channel, videos, as_of) for channel in youtube_channels]
     projected_low = 0.0
     projected_high = 0.0
     have_projection = False
+    daily_low = 0.0
+    daily_high = 0.0
+    daily_shorts_low = 0.0
+    daily_shorts_high = 0.0
+    daily_long_low = 0.0
+    daily_long_high = 0.0
+    daily_views_shorts = 0.0
+    daily_views_long_form = 0.0
+    have_daily = False
+    window_days_seen: set[int] = set()
     for row in rows:
         total = (row.get("projected_revenue_usd") or {}).get("total") or {}
-        if total.get("low") is None or total.get("high") is None:
+        if total.get("low") is not None and total.get("high") is not None:
+            projected_low += float(total["low"])
+            projected_high += float(total["high"])
+            have_projection = True
+        daily = row.get("projected_daily_revenue_usd") or {}
+        if daily.get("low") is None or daily.get("high") is None:
             continue
-        projected_low += float(total["low"])
-        projected_high += float(total["high"])
-        have_projection = True
+        daily_low += float(daily["low"])
+        daily_high += float(daily["high"])
+        shorts = daily.get("shorts") or {}
+        long_form = daily.get("long_form") or {}
+        daily_shorts_low += float(shorts.get("low") or 0)
+        daily_shorts_high += float(shorts.get("high") or 0)
+        daily_long_low += float(long_form.get("low") or 0)
+        daily_long_high += float(long_form.get("high") or 0)
+        daily_views_shorts += float(daily.get("daily_views_shorts") or 0)
+        daily_views_long_form += float(daily.get("daily_views_long_form") or 0)
+        if isinstance(daily.get("window_days"), int):
+            window_days_seen.add(int(daily["window_days"]))
+        have_daily = True
+    summary_window_days = next(iter(window_days_seen)) if len(window_days_seen) == 1 else None
+    daily_summary = {
+        "label": DAILY_PROJECTED_LABEL,
+        "low": money(daily_low) if have_daily else None,
+        "high": money(daily_high) if have_daily else None,
+        "shorts": {
+            "low": money(daily_shorts_low) if have_daily else None,
+            "high": money(daily_shorts_high) if have_daily else None,
+        },
+        "long_form": {
+            "low": money(daily_long_low) if have_daily else None,
+            "high": money(daily_long_high) if have_daily else None,
+        },
+        "daily_views_shorts": round(daily_views_shorts + 1e-12, 1) if have_daily else None,
+        "daily_views_long_form": round(daily_views_long_form + 1e-12, 1) if have_daily else None,
+        "window_days": summary_window_days,
+        "preferred_window_days": VELOCITY_WINDOW_DAYS,
+        "note": (
+            "Sum of each channel's per-day projected benchmark rate. Each "
+            f"channel uses its own active window: the trailing {VELOCITY_WINDOW_DAYS}-day "
+            "window, or days since first upload when the catalog is younger "
+            "than that window (minimum 1 day). Public pages do not expose "
+            "views gained in the last 28 days on older uploads."
+        ),
+    }
+    monthly_summary = projected_monthly_slot(daily_summary)
     return {
         "as_of_et": to_et(as_of).replace(microsecond=0).isoformat(),
         "currency": "USD",
         "market": "US",
+        "velocity_window_days": VELOCITY_WINDOW_DAYS,
+        "monthly_run_rate_days": MONTHLY_RUN_RATE_DAYS,
         "basis_note": (
             "Each YouTube channel is tracked separately. Benchmark RPM and CPM "
-            "are industry ranges for a US audience. Projected revenue multiplies "
-            "current public views by those ranges. Actual YouTube Studio revenue, "
-            "RPM and CPM stay null / Pre-monetization until a channel unlocks YPP."
+            "are industry ranges for a US audience. Lifetime cumulative "
+            "projected revenue multiplies current public views by those ranges. "
+            "Per-day projected revenue multiplies daily view velocity by the "
+            f"same RPM ranges. Daily views use a trailing {VELOCITY_WINDOW_DAYS}-day "
+            "window, or days since first upload when the channel is younger "
+            "than that window, so brand-new channels are not inflated. The "
+            f"30-day run-rate is {MONTHLY_RUN_RATE_DAYS} times the daily rate. "
+            "Actual YouTube Studio revenue, RPM and CPM stay null / "
+            "Pre-monetization until a channel unlocks YPP."
         ),
         "benchmark_note": (
             "Benchmark / projected figures are labeled industry estimates. They "
             "are not YouTube Studio payouts and they are not a forecast that "
-            "these channels will earn that amount."
+            "these channels will earn that amount. Lifetime cumulative, per day, "
+            "and 30-day run-rate are separate numbers."
         ),
         "actual_note": (
             "Actual YouTube Studio data is not available from public pages. "
@@ -1910,8 +2165,10 @@ def compute_revenue(
             "projected_revenue_usd": {
                 "low": money(projected_low) if have_projection else None,
                 "high": money(projected_high) if have_projection else None,
-                "label": "Benchmark / projected estimate at current public views",
+                "label": LIFETIME_PROJECTED_LABEL,
             },
+            "projected_daily_revenue_usd": daily_summary,
+            "projected_monthly_revenue_usd": monthly_summary,
         },
         "channels": rows,
         "sectors": compute_sector_benchmarks(channels),
@@ -2237,6 +2494,24 @@ def validate(original: dict[str, Any], updated: dict[str, Any]) -> None:
             raise RuntimeError("actual YouTube Studio revenue must stay null until Studio data exists")
         if row.get("monetization_status") != PRE_MONETIZATION:
             raise RuntimeError("channels without Studio revenue must stay Pre-monetization")
+        lifetime = row.get("projected_revenue_usd") or {}
+        if lifetime.get("label") != LIFETIME_PROJECTED_LABEL:
+            raise RuntimeError("lifetime projected revenue must stay labeled as lifetime cumulative")
+        daily = row.get("projected_daily_revenue_usd") or {}
+        monthly = row.get("projected_monthly_revenue_usd") or {}
+        if daily.get("label") != DAILY_PROJECTED_LABEL:
+            raise RuntimeError("daily projected revenue must stay labeled as per day")
+        if monthly.get("label") != MONTHLY_PROJECTED_LABEL:
+            raise RuntimeError("monthly projected revenue must stay labeled as a 30-day run-rate")
+    summary = revenue.get("summary") or {}
+    if summary.get("actual_studio_revenue_usd") is not None:
+        raise RuntimeError("summary actual Studio revenue must stay null until Studio data exists")
+    if (summary.get("projected_revenue_usd") or {}).get("label") != LIFETIME_PROJECTED_LABEL:
+        raise RuntimeError("summary lifetime projected revenue must stay labeled as lifetime cumulative")
+    if (summary.get("projected_daily_revenue_usd") or {}).get("label") != DAILY_PROJECTED_LABEL:
+        raise RuntimeError("summary daily projected revenue must stay labeled as per day")
+    if (summary.get("projected_monthly_revenue_usd") or {}).get("label") != MONTHLY_PROJECTED_LABEL:
+        raise RuntimeError("summary monthly projected revenue must stay labeled as a 30-day run-rate")
 
 
 def main() -> int:
