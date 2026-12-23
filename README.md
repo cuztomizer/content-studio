@@ -85,6 +85,7 @@ docs/                  GitHub Pages observability dashboard + studio docs
   ARCHITECTURE.md
 scripts/
   refresh_observability.py   public YouTube metrics refresh (stdlib only)
+  console_feed.py            pushes each new docs/data.json to the owner's private console (stdlib only)
   yt_analytics_oauth_setup.py  one-time YouTube Analytics OAuth helper
 .github/workflows/
   ci.yml                     pytest, JSON validation, and privacy scan on PRs and main
