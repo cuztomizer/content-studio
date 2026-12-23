@@ -26,6 +26,7 @@ Companion canon file for the 2015 event: [`docs/SECRET_WARS_2015_BIBLE.md`](SECR
 | Status | Meaning |
 |---|---|
 | `Study ready` | Station 1 has a verified dossier or study slate. Page-level Marvel Comics App pass still required before scripting. |
+| `Study ready (panel pass pending)` | Gabriel approved the canon beats. Exact page and panel numbers still need a Marvel Comics App pass before scripting. |
 | `Research in progress (deep-dive dossier incoming)` | Section is structured and waiting on Station 1 verification. Do not script yet. |
 | `Queued` | Issues and core promise are locked. Deep-dive dossier not started. |
 | `Chapter 1 review gate` | Script and produce the hook, Quest #1, and Chapter 1 first. Gabriel reviews before the rest of the episode. |
@@ -73,14 +74,38 @@ Video: [Doctor Doom Is the Godfather of Valeria… Richards?!](https://www.youtu
 | Chapter | Recap timestamp | Saga beat | Studio episode |
 |---|---|---|---|
 | **Ch 8 — Doom vs. Valeria Richards** | `00:00` | Godfather bond, *Unthinkable*, the later Fantastic Four run | Ep 8 |
-| **Ch 9 — Doom vs. The Beyonders & *Secret Wars*** | `06:09` | 1984 Beyonder theft, incursions, God Emperor Doom, Battleworld | Ep 9 |
+| **Ch 9 — Doom vs. The Beyonders & *Secret Wars*** | `06:09` | 1984 Beyonder theft at `07:06–11:26`, then incursions, God Emperor Doom, Battleworld | Ep 9A / Ep 9B |
 | **Ch 10 — Doom vs. Everyone / *One World Under Doom*** | `16:31` | Sorcerer Supreme mantle, then Doom ruling the world | Ep 10 |
 
-The ten recap chapters are the story spine. The ten studio episodes are the production map. Ep 2 folds recap Ch 2 and Ch 3 into one kings episode. Ep 5 and Ep 6 are studio expansions on the Part 2 enemies stretch. Ep 7 folds recap Ch 6 and Ch 7.
+The ten recap chapters are the story spine. The **eleven studio episodes** are the production map. Ep 2 folds recap Ch 2 and Ch 3 into one kings episode. Ep 5 and Ep 6 are studio expansions on the Part 2 enemies stretch. Ep 7 folds recap Ch 6 and Ch 7. Recap Ch 9 splits into Ep 9A (*Secret Wars* 1984) and Ep 9B (*Secret Wars* 2015).
 
 ---
 
-## 2. Curated comics and episode roadmap
+## 2. Season-level master storyline and plot arc
+
+One connected season: **Ep 1 → Ep 2 → Ep 3 → Ep 4 → Ep 5 → Ep 6 → Ep 7 → Ep 8 → Ep 9A → Ep 9B → Ep 10**. Each episode is a complete watch. The chain is the reason the next episode exists.
+
+Season engine: Doom's life is a sequence of grabs for power that keep circling the same wound. He wants his mother's soul, a face he can live with, a throne no rival can take, and a world that finally obeys him. Every win costs him the person or the power he reached for.
+
+| Ep | Core emotional / plot engine | How it connects to the next episode | Curated Marvel Comics App issues | Comics Lane Truth vs Multiverse What Ifs |
+|---|---|---|---|---|
+| **1** | Origin wound: Cynthia, Werner, the scar, the mask, Latveria, Midsummer's Eve | The masked king now has a country. The next fight is with other kings. | *Books of Doom* #1–6; *Fantastic Four Annual* #2; *Fantastic Four* #5 | CLT: origin walkthrough. MWI: twist the college accident or the mask. |
+| **2** | Kings' rivalry: Namor, then Black Panther, Wakanda, Bast | Rival kings cannot free Cynthia. Doom turns to magic and the one debt he cannot pay alone. | *Fantastic Four* #6; *Doomwar* #1–6 | CLT: Namor + Doomwar canon. MWI: twist the kings' alliance or Bast's judgment. |
+| **3** | Mother's soul: Strange's boon, Hell, Cynthia's rejection | Doom already tried another road to Hell: Camelot, Morgan, and Iron Man. | *Triumph and Torment*; backstory *FF Annual* #2, *Astonishing Tales* #8, *Books of Doom* #1–6 | CLT: *Triumph and Torment* flagship. MWI: Cynthia accepts, Strange betrays, or Mephisto frees her as bait. |
+| **4** | Iron Man mirror: Camelot, 2093, then Doom in the Iron Man armor | After armor and time, Doom reaches for a queen and a stolen life: Wanda. | *Iron Man* #149–150; #249–250; *Infamous Iron Man* #1–12 | CLT: Doomquest, 2093, then Infamous Iron Man after page pass. MWI: Excalibur chooses Doom, or Doom remembers 2093. |
+| **5** | Almost married: Wanda's amnesia, the wedding set for tomorrow, the Life Force | The same Wanda later stands with Doom when *AXIS* inverts the heroes. | *Children's Crusade* #1–9; aftermath *AXIS* #3, #6, #8–9; *Avengers World* #15–16 | CLT: wedding walkthrough. MWI: the wedding happens, Wanda says yes, or the Life Force stays with Doom. |
+| **6** | Inversion: Doom and Wanda cast the spell; inverted Wanda is trapped | After the spell war, Doom goes back to open war with the X-Men and the Avengers. | *Avengers & X-Men: AXIS* #1–9 | CLT: *AXIS* canon after page pass. MWI: twist the inversion outcome. |
+| **7** | Teams as enemies: X-Men, then Avengers, including *Emperor Doom* | The team wars lead back to the family Doom claimed: Valeria and the Fantastic Four. | *Uncanny X-Men* #145–147; *Fantastic Four vs. the X-Men* #1–4; *Emperor Doom* (1987) | CLT: X-Men + Avengers canon. MWI: twist a team victory into a Doom win. |
+| **8** | Godfather bond: Valeria, *Unthinkable*, the later Fantastic Four run | Family war is not enough. Doom's first grab at god-power is the 1984 Beyonder. | *Fantastic Four* (1998) #54, #67–70; *Fantastic Four* #600–611 | CLT: Valeria / *Unthinkable* after page pass. MWI: twist the godfather bargain. |
+| **9A** | First godhood: Kang, Cap, Ultron, Galactus, the Beyonder, Cynthia's soul | 1984 ends with the power taken back. 2015 is the war where Doom keeps it and builds Battleworld. | *Marvel Super Heroes Secret Wars* (1984) #1–12 | CLT: full 1984 walkthrough. MWI: Cap's hand, Ultron turns, or Doom catches Klaw. |
+| **9B** | God Emperor: Beyonders, incursions, Battleworld, Reed vs Doom | After Battleworld falls, the modern books put Doom back on a throne: Sorcerer Supreme, then the world. | *New Avengers* (2013) #31–33; *Secret Wars* (2015) #1–9 | CLT: 2015 issue queue stays first. MWI: Maestro, Maker, Thing, Galactus, Sheriff Strange. |
+| **10** | Modern throne: Sorcerer Supreme, then *One World Under Doom* | Season closer. What-If channels may pair a labeled *Doomsday* hook. Comics Lane Truth stays on the comics. | *Blood Hunt* #1–5; *One World Under Doom* #1–9 | CLT: *Blood Hunt* then *One World Under Doom*. MWI: twist the modern reign, labeled as What-If. |
+
+**Production order vs season order:** Comics Lane Truth's locked slate still starts with *Secret Wars* (2015) #1. Season order is the story spine. Capture panels once, then reuse them.
+
+---
+
+## 3. Curated comics and episode roadmap
 
 Read and share these issues on the Marvel Comics App. One studio episode can cover more than one recap chapter when the comics form one story.
 
@@ -94,7 +119,8 @@ Read and share these issues on the Marvel Comics App. One studio episode can cov
 | **6** | Red Onslaught & the Inversion (*AXIS*) | *Avengers & X-Men: AXIS* #1–9 | Part 2 expansion | `Queued` |
 | **7** | Doom vs. X-Men & the Avengers | *Uncanny X-Men* #145–147; *Fantastic Four vs. the X-Men* #1–4; *Marvel Graphic Novel: Emperor Doom* (1987) | Ch 6–7 | `Queued` |
 | **8** | Uncle Doom & Valeria Richards | *Fantastic Four* (1998) #54, #67–70 (*Unthinkable*); *Fantastic Four* #600–611 | Ch 8 | `Queued` |
-| **9** | Doom vs. the Beyonders & *Secret Wars* | *Marvel Super Heroes Secret Wars* (1984) #10–12; *New Avengers* (2013) #31–33; *Secret Wars* (2015) #1–9 | Ch 9 | `Study ready` |
+| **9A** | *Secret Wars* (1984): Kang, Cap, Ultron & the Beyonder | *Marvel Super Heroes Secret Wars* (1984) #1–12 | Ch 9; Recap Part 3 `07:06–11:26` | `Study ready (panel pass pending)` |
+| **9B** | *Secret Wars* (2015): Beyonders, Battleworld & God Emperor Doom | *New Avengers* (2013) #31–33; *Secret Wars* (2015) #1–9 | Ch 9 | `Study ready` |
 | **10** | Modern finale (*Blood Hunt* → *One World Under Doom*) | *Blood Hunt* #1–5; *One World Under Doom* #1–9 | Ch 10 | `Queued` |
 
 **Production order note:** Comics Lane Truth's locked slate still starts with *Secret Wars* (2015) #1 and the rest of that run. This saga plan is the long Doctor Doom map. It does not jump the Secret Wars issue-by-issue queue. When a saga episode reuses Secret Wars panels, capture once and share across the flywheel.
@@ -103,7 +129,7 @@ Read and share these issues on the Marvel Comics App. One studio episode can cov
 
 ---
 
-## 3. Episode plans
+## 4. Episode plans
 
 ### Ep 1 — The Origin of Doom
 
@@ -520,19 +546,96 @@ Spanish mirror title: `¿Y Si La Fuerza Vital Elegía a Doom?` (36)
 
 ---
 
-### Ep 9 — Doom vs. the Beyonders & *Secret Wars*
+### Ep 9A — *Secret Wars* (1984): Kang, Cap, Ultron & the Beyonder
+
+**Status:** `Study ready (panel pass pending)`  
+**Recap:** Part 3, Ch 9, Marvel Recap `07:06–11:26`  
+**Issues:** *Marvel Super Heroes Secret Wars* (1984) #1–12  
+**Approval:** Gabriel approved these 1984 beats on December 23, 2026. Exact page and panel numbers still need a Marvel Comics App pass before scripting.
+
+**Core canon promise:** Doom reaches for a being to whom the gods are insects, refuses Captain America's hand, uses Ultron against Kang, steals the Beyonder's power, and loses it when the Beyonder hides inside Klaw.
+
+**Read / share on Marvel Comics App:** *Marvel Super Heroes Secret Wars* (1984) #1–12. The approved Doom arc sits in the later issues. The long-form still walks the full 12-issue event so the Kang, Cap, Ultron, Galactus, and Beyonder beats have their setup.
+
+#### 9A.1 Verified beats from Marvel Recap Part 3 (`07:06–11:26`)
+
+These beats are locked for scripting after the panel pass. Quote the recap lines only after the page pass confirms the comic lettering.
+
+1. Doom tells the villains to stop fighting and *"reach out to a being to whom the gods are insects,"* then flies out alone to contact the Beyonder.
+2. Kang shoots down Doom's jet. Doom survives via his force field. Captain America offers him a hand. Doom slaps it away (*"Doom needs the aid of no man!"*) and swears Cap, the others, the Beyonder, and the universe will rue the moment.
+3. Doom takes revenge on Kang by ordering Ultron to slay him.
+4. Doom siphons Galactus's Power Cosmic, attacks the Beyonder head-on (*"Victor Von Doom must not die!"*), steals the Beyonder's omnipotence, heals his scarred face, unlocks Molecule Man's full power, and resurrects Kang.
+5. Doom confides in Captain America that he only wants to free his mother's soul. The heroes attack anyway. Doom destroys them. The Beyonder, hiding inside Klaw, manipulates Doom's subconscious into resurrecting Cap until the Beyonder reclaims his power.
+
+Cynthia link: even at god-power, Doom tells Cap the prize he wants is his mother's soul. That ties 9A back to Ep 3 and forward to 9B, where he keeps stolen cosmic power and builds Battleworld.
+
+#### 9A.2 Comics Lane Truth long-form (8–10 min)
+
+**Recommended title:** `Secret Wars 1984: Doom vs Beyonder` (34)
+
+Other title options: `Doom Steals the Beyonder's Power` (32); `When Doom Became a God in 1984` (30).
+
+**Lane rules:** strict canon, real 1984 panels, zero hypotheticals, zero Doom closer, zero Subscribe CTA, story-specific closer.
+
+**0:00–0:10 cold-open hook:** Open on Doom, already holding stolen omnipotence, with the heroes down. End goal: how he took the Beyonder's power, and how he lost it.
+
+**Quest #1:** To see how Doom reached that height, go back to the moment he told the villains to stop fighting and reach for a being to whom the gods are insects.
+
+| Ch | Chapter | Micro-payoff | Plain-English stakes | End cliffhanger |
+|---|---|---|---|---|
+| 1 | Gods Are Insects | Doom stops the villain fight and flies out alone to contact the Beyonder. | Doom will not share a war he thinks he can win by going over everyone's head. | Kang shoots the jet out of the sky. |
+| 2 | Cap's Hand | Force field saves Doom. Cap offers a hand. Doom slaps it away and vows revenge. | One refused hand turns a possible ally into another enemy. | Doom now wants Kang dead. |
+| 3 | Ultron's Order | Doom orders Ultron to slay Kang. | Doom uses a machine killer to settle a personal score. | With Kang down, Doom turns toward Galactus and the Beyonder. |
+| 4 | Power Cosmic & the Beyonder | Doom siphons Galactus's Power Cosmic, attacks the Beyonder, steals omnipotence, heals his face, unlocks Molecule Man, and resurrects Kang. | The scarred king becomes a god, and the face he hid is suddenly whole. | God-Doom still wants one human thing: his mother's soul. |
+| 5 (finale) | Cap, the Heroes, and Klaw | Doom tells Cap he only wants Cynthia free. The heroes attack. Doom destroys them. The Beyonder, hiding in Klaw, twists Doom's mind into resurrecting Cap, then takes the power back. | Doom had everything except trust. The god-power leaves the same way it came: through a trick he did not see. | Close on the story-specific closer. |
+
+**Story-specific closer:** Doom stole a god's power, told Captain America he only wanted his mother free, and lost the power to the Beyonder hiding inside Klaw.
+
+**Chapter 1 review gate** applies before the rest of the episode is produced.
+
+#### 9A.3 Multiverse What Ifs + Multiverso flywheel pitches
+
+Reuse the same 1984 real comic panels plus MCU clips. Every pitch starts with **Canon vs. Twist**. Doom stays central and gets the last word. Spanish titles stay **<= 40 characters**. The requested pitch names are kept below; YouTube titles are shortened to the studio lock.
+
+**Pitch A — What If Doom Took Captain America's Hand?**  
+YouTube title: `What If Doom Took Cap's Hand?` (29)  
+Spanish mirror title: `¿Y Si Doom Aceptaba la Mano de Cap?` (35)  
+**Canon vs. Twist:** In canon Doom rejects Cap's hand and goes to war with everyone. **Twist:** Doom accepts Cap's hand, and they forge an uneasy alliance to confront the Beyonder together.
+
+**Pitch B — What If Ultron Turned on Doom After Killing Kang?**  
+YouTube title: `What If Ultron Turned on Doom?` (30)  
+Spanish mirror title: `¿Y Si Ultrón Traicionaba a Doom?` (32)  
+**Canon vs. Twist:** In canon Ultron obeys Doom and kills Kang. **Twist:** Ultron breaks free the instant Kang falls and hunts Doom for the Power Cosmic.
+
+**Pitch C — What If Doom Caught the Beyonder Inside Klaw?**  
+YouTube title: `What If Doom Found Klaw's Secret?` (33)  
+Spanish mirror title: `¿Y Si Doom Descubría a Klaw?` (28)  
+**Canon vs. Twist:** In canon Klaw manipulates Doom's subconscious so the Beyonder steals his power back. **Twist:** Doom exposes Klaw early, keeps omnipotence, and marches straight into Hell for his mother.
+
+**Overlap note:** Multiverse What Ifs already has a 1984 Beyonder recap on disk. These three pitches are new divergences, not a second straight 1984 retelling. Do not post a 9A What-If the same day Comics Lane Truth publishes the matching 1984 canon beat.
+
+#### 9A.4 Open items before scripting Ep 9A
+
+1. Marvel Comics App page pass of *Secret Wars* (1984) #1–12: lock page and panel numbers for the jet, Cap's hand, Ultron and Kang, Galactus, the Beyonder theft, the healed face, Cap's confidence, and the Klaw trap.
+2. Confirm the quoted recap lines against the comic lettering before they go on screen.
+3. Gabriel picks the Comics Lane Truth title and which What-If pitch to develop. Then Station 1 writes Chapter 1 only.
+
+---
+
+### Ep 9B — *Secret Wars* (2015): Beyonders, Battleworld & God Emperor Doom
 
 **Status:** `Study ready`  
-**Recap:** Part 3, Ch 9 (`06:09`)  
-**Issues:** *Marvel Super Heroes Secret Wars* (1984) #10–12; *New Avengers* (2013) #31–33; *Secret Wars* (2015) #1–9
+**Recap:** Part 3, Ch 9 (`06:09`), after the 1984 segment  
+**Issues:** *New Avengers* (2013) #31–33; *Secret Wars* (2015) #1–9
 
-Full 2015 issue-by-issue canon, Battleworld domains, and the *Doomsday* comparison lane live in [`docs/SECRET_WARS_2015_BIBLE.md`](SECRET_WARS_2015_BIBLE.md). This episode plan adds the saga placement, the 1984 and *New Avengers* prelude reads, the Comics Lane Truth next beats from the December 22 study slate, and the What-If pitches that do not overlap work already on disk.
+Full 2015 issue-by-issue canon, Battleworld domains, and the *Doomsday* comparison lane live in [`docs/SECRET_WARS_2015_BIBLE.md`](SECRET_WARS_2015_BIBLE.md). This episode plan keeps the existing verified study slate: saga placement, the *New Avengers* prelude reads, the Comics Lane Truth next beats, and the What-If pitches that do not overlap work already on disk.
 
-#### 9.1 Read / share on Marvel Comics App
+9A is the first time Doom steals a Beyonder's power and loses it. 9B is the later war where Doom, Strange, and Molecule Man kill the Beyonders, Doom keeps the power, and Battleworld stands until Reed takes it back.
+
+#### 9B.1 Read / share on Marvel Comics App
 
 | Issue | Why it is on the slate |
 |---|---|
-| *Marvel Super Heroes Secret Wars* (1984) #10–12 | Doom steals the Beyonder's power, then loses it. First "Doom as god" dry run. |
 | *New Avengers* (2013) #31–33 | Incursion endgame that leads into *Secret Wars* (2015) #1 |
 | *Secret Wars* (2015) #1–9 | God Emperor Doom, Battleworld, Reed vs Doom |
 
@@ -540,7 +643,7 @@ Comics Lane Truth priority reader order from the study slate: *Secret Wars* (201
 
 Series page: [marvelcomicsapp.com/series/2854](https://www.marvelcomicsapp.com/series/2854). Issue #1 viewer: [marvelcomicsapp.com/viewer/12474](https://www.marvelcomicsapp.com/viewer/12474). Viewer IDs for #2–#9 need the signed-in reader.
 
-#### 9.2 Overlap already on the studio slate
+#### 9B.2 Overlap already on the studio slate
 
 Multiverse What Ifs already has Secret Wars / God Emperor Doom work for Red Hulk, Superior Iron Man, Rune King Thor, 1984 Beyonder, Zombie Wanda, Thanos, Phoenix Cyclops, and Infinity Gauntlet Black Panther. None of the five pitches below uses Thanos, Phoenix Cyclops, or Infinity Gauntlet Black Panther.
 
@@ -548,7 +651,7 @@ Comics Lane Truth's *Secret Wars* (2015) series plan: Part 1 starts the event; P
 
 Do not post a What-If of a beat on the same day Comics Lane Truth publishes that beat as pure canon.
 
-#### 9.3 Comics Lane Truth next 3 pure-canon beats
+#### 9B.3 Comics Lane Truth next 3 pure-canon beats
 
 Rules: zero hypotheticals, zero Doom closer, zero Subscribe CTA. Cold-open climax, full-bleed tight crops that still keep faces, story-specific closer.
 
@@ -572,7 +675,7 @@ Closer / cliffhanger: Doom had just lost the one man he trusted. And his world b
 
 Keep the #4 Beyonder flashback short. Part 1 already covers that myth.
 
-#### 9.4 Multiverse What Ifs pitches (Secret Wars)
+#### 9B.4 Multiverse What Ifs pitches (Secret Wars 2015)
 
 Shared format: hybrid MCU clip + real comic panels. Multiverse What Ifs Shorts name an MCU household name in the first 2 seconds. Doom wins and gets the last word. Story-specific closer. Zero Subscribe CTA. The December 22 slate drafts that still carried a Subscribe line are superseded by the studio closer lock.
 
@@ -589,7 +692,7 @@ Verified canon: *Secret Wars* (2015) #6, #7, #9. Frame the Maker's end as a clea
 **Canon vs. Twist:** In canon giant Ben never reaches Doom; Franklin and Galactus stop him. **Twist:** the living Shield marches on Castle Doom and Doom stops him with a word.
 
 **Pitch 4 — `Galactus vs God Emperor Doom` (28)**  
-**Canon vs. Twist:** In canon Galactus serves Doom and answers to Franklin. **Twist:** Galactus turns on Doom, then stops when Doom steps forward. Keep this pitch on 2015 Battleworld Galactus. The 1984 Doom-vs-Galactus story is a separate Comics Lane Truth standalone.
+**Canon vs. Twist:** In canon Galactus serves Doom and answers to Franklin. **Twist:** Galactus turns on Doom, then stops when Doom steps forward. Keep this pitch on 2015 Battleworld Galactus. The 1984 Doom-vs-Galactus story belongs to Ep 9A.
 
 **Pitch 5 — `Sheriff Strange vs God Emperor Doom` (35)**  
 **Canon vs. Twist:** In canon Strange hides the Earth-616 raft, then dies for disobeying Doom. **Twist:** Strange leads the survivors against Doom, and Doom closes his fist on every spell. Soft overlap with Comics Lane Truth Parts 3–4; do not post the same day.
@@ -623,11 +726,11 @@ Verified canon: *Secret Wars* (2015) #6, #7, #9. Frame the Maker's end as a clea
 
 ---
 
-## 4. Two-lane content flywheel and retention rules
+## 5. Two-lane content flywheel and retention rules
 
 Locked with [`docs/STUDIO_STRATEGY.md`](STUDIO_STRATEGY.md). These rules apply to every episode in this plan.
 
-### 4.1 Lane 1 — Comics Lane Truth (`@comicslanetruth`)
+### 5.1 Lane 1 — Comics Lane Truth (`@comicslanetruth`)
 
 - Strict canon only.
 - Real comic panels from the Marvel Comics App.
@@ -641,7 +744,7 @@ Locked with [`docs/STUDIO_STRATEGY.md`](STUDIO_STRATEGY.md). These rules apply t
 - Face-safe framing: never crop heads or faces.
 - Sweeping orchestral music from the YouTube Audio Library. Follow the channel Style Guide for SFX.
 
-### 4.2 Lane 2 — Multiverse What Ifs (`@MultiverseWhatIfs`) and Multiverso ¿Qué Pasaría Si? (`@MultiversoQuePasariaSi`)
+### 5.2 Lane 2 — Multiverse What Ifs (`@MultiverseWhatIfs`) and Multiverso ¿Qué Pasaría Si? (`@MultiversoQuePasariaSi`)
 
 - Reuse the same real comic panels captured for Comics Lane Truth, plus MCU clips.
 - Every pitch **must** have an unmistakable What-If divergence.
@@ -652,7 +755,7 @@ Locked with [`docs/STUDIO_STRATEGY.md`](STUDIO_STRATEGY.md). These rules apply t
 - Multiverso mirrors the finished English video. Spanish VO, captions, and thumbnail only.
 - Multiverse What Ifs Shorts name an MCU household name in the first 2 seconds.
 
-### 4.3 Retention standard (long-form)
+### 5.3 Retention standard (long-form)
 
 1. **First 10 seconds:** hook with something going wrong.
 2. **Quest #1** right after the hook.
@@ -662,7 +765,7 @@ Locked with [`docs/STUDIO_STRATEGY.md`](STUDIO_STRATEGY.md). These rules apply t
 
 Shorts still follow each channel's Style Guide for length, captions, and packaging. Desktop-safe Shorts thumbnails keep title words, badges, and key faces inside the center vertical zone, with at least 18% margin from the top and bottom of the 9:16 frame.
 
-### 4.4 Flywheel order
+### 5.4 Flywheel order
 
 1. Script & Story writes the Comics Lane Truth canon walkthrough first.
 2. Visuals & Animation captures the real panels once.
@@ -672,17 +775,17 @@ Shorts still follow each channel's Style Guide for length, captions, and packagi
 
 ---
 
-## 5. Open items before the next script
+## 6. Open items before the next script
 
-1. Page-level Marvel Comics App pass for every `Study ready` episode before scripting, including Ep 5 *Children's Crusade* #1–9.
+1. Page-level Marvel Comics App pass for every `Study ready` episode before scripting, including Ep 5 *Children's Crusade* #1–9 and Ep 9A *Secret Wars* (1984) #1–12.
 2. Station 1 page pass for *Infamous Iron Man* #1–12 before Ep 4C.
-3. Gabriel picks: *Triumph and Torment* as the first non-Secret-Wars flagship or not; publication order vs recap order for Camelot; whether Ep 5 leads with the wedding; which What-If pitches to develop.
-4. Keep Comics Lane Truth's *Secret Wars* (2015) issue queue moving. This saga plan sits beside that queue.
+3. Gabriel picks: *Triumph and Torment* as the first non-Secret-Wars flagship or not; publication order vs recap order for Camelot; whether Ep 5 leads with the wedding; which 9A What-If pitch to develop.
+4. Keep Comics Lane Truth's *Secret Wars* (2015) issue queue moving. Season order still places Ep 9A before Ep 9B.
 5. Re-check MCU news before any What-If that leans on *Avengers: Doomsday*, *VisionQuest*, or Wanda in stasis.
 
 ---
 
-## 6. Source list
+## 7. Source list
 
 Marvel Recap spine:
 
@@ -690,11 +793,12 @@ Marvel Recap spine:
 - Marvel Entertainment, [*Doctor Doom's Greatest Enemies*](https://www.youtube.com/watch?v=s7ar4QqzAZs)
 - Marvel Entertainment, [*Doctor Doom Is the Godfather of Valeria… Richards?!*](https://www.youtube.com/watch?v=lf7GPEPn9yg)
 
-Station 1 dossiers used for Ep 3, Ep 4 Camelot / 2093, Ep 5, and Ep 9:
+Station 1 dossiers and approved beats used for Ep 3, Ep 4 Camelot / 2093, Ep 5, Ep 9A, and Ep 9B:
 
 - *Triumph and Torment* study dossier, December 22, 2026: canon beats, corrections, CLT outline, What-If pitches A–E.
-- *Secret Wars* study slate, December 22, 2026: overlap check, five What-If pitches, three Comics Lane Truth next beats.
+- *Secret Wars* study slate, December 22, 2026: overlap check, five What-If pitches, three Comics Lane Truth next beats. Used for Ep 9B.
 - Doom & Scarlet Witch / *Children's Crusade* study dossier, December 22, 2026: issue-by-issue beats, canon corrections, Marvel Recap `20:55–24:56` check, MCU market context, CLT outline, What-If pitches A–C.
+- Gabriel-approved *Secret Wars* (1984) beats, December 23, 2026: Marvel Recap Part 3 `07:06–11:26`, Kang / Cap / Ultron / Galactus / Beyonder / Klaw arc, Comics Lane Truth walkthrough, What-If pitches A–C. Used for Ep 9A. Panel pass still pending.
 
 Comic canon already filed in-repo:
 
