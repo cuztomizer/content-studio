@@ -7,7 +7,7 @@ Runs through the 4-station production line, adapted for History After Dark. A fu
 - Research and write a fact sheet: each claim, 2 independent sources with URL and date opened, the exact wording to use, and the nuance or uncertainty.
 - Write the spec: hook (myth-bust, on camera, ~2 s) -> intro line -> place/setup with a place tag -> 2-3 scenic beats -> "But the real story..." -> twist -> payoff -> sign-off. 45-58 s, hard cap 59 s, about 120-140 spoken words.
 - Mark each shot `studio`, `location` or `scenic`, and give host shots the exact spoken line.
-- Draft the title ("<myth statement> <emoji> | History After Dark with Scarlett #Shorts"), description with sources and AI disclosure, hashtags, tags, comment asking viewers to pick the next place, short caption for Instagram/TikTok/X, and thumbnail concept.
+- Draft the title ("<myth statement> <emoji> | History After Dark with Scarlett"), description with sources and AI disclosure ending with 3 to 5 targeted niche hashtags, tags, comment asking viewers to pick the next place, short caption for Instagram/TikTok/X, and thumbnail concept. Never put hashtags in the YouTube title.
 - If running an experiment, change only one variable per episode.
 
 ## 2. Optional punch-up (Comedy Studio)

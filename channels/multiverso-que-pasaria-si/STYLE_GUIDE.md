@@ -6,7 +6,8 @@ The Spanish-language home for Multiverse What Ifs Shorts: same stories, same cha
 ## Language
 - Natural, neutral Spanish that sounds spoken, not translated word for word.
 - Titles, descriptions and comments in Spanish, short and spoiler-free.
-- Titles stay short, punchy, and **<= 40 characters** for Shorts and long-form.
+- Titles stay short, punchy, and **<= 40 characters** for Shorts and long-form. Never put hashtags in the title.
+- Every video description ends with **3 to 5 targeted, niche-relevant hashtags**. Never fewer than 3, never spammy.
 - Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame.
 - If a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
 

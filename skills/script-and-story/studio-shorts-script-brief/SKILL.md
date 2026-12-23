@@ -40,9 +40,9 @@ Deliver `script.md` with:
 Checks: no swearing where the channel forbids it; titles, description and comment tease the story and never reveal the twist or ending.
 
 ## 4. Package
-- **Titles:** 3 options, short, punchy, thrilling, **<= 40 characters**, fully readable without truncating.
+- **Titles:** 3 options, short, punchy, thrilling, **<= 40 characters**, fully readable without truncating. Never put hashtags in the title.
 - **Thumbnail concept:** main character(s), expression, 2-4 words of text, composition.
-- **Description:** 1-2 sentences plus hashtags.
+- **Description:** 1-2 sentences, then **3 to 5 targeted, niche-relevant hashtags at the bottom**. Never fewer than 3, never spammy.
 - **Comment draft:** spoiler-free question to viewers; say whether it is pinned or unpinned per channel.
 - **Punch-up (optional):** send to Comedy Studio for punchier lines and hooks, then fold the changes back in.
 

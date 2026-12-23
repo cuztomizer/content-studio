@@ -62,6 +62,9 @@ class StudioStrategyLockTests(unittest.TestCase):
             "Paired Shorts pump their own full episode",
             "X-Men '97",
             "Canon vs. Twist",
+            "3 to 5 targeted, niche-relevant hashtags",
+            "bottom of the video description",
+            "Never stuff hashtags into the video title",
             "Comics",
             "Gaming",
             "Finance",
@@ -102,6 +105,9 @@ class StudioStrategyLockTests(unittest.TestCase):
             self.assertEqual(data["packaging"]["max_title_chars"], 40)
             self.assertEqual(data["packaging"]["shorts_thumbnail_desktop_safe_margin_pct"], 18)
             self.assertTrue(data["packaging"]["paired_shorts_pump_same_episode"])
+            self.assertEqual(data["packaging"]["description_hashtags_min"], 3)
+            self.assertEqual(data["packaging"]["description_hashtags_max"], 5)
+            self.assertTrue(data["packaging"]["forbid_title_hashtags"])
 
 
 if __name__ == "__main__":

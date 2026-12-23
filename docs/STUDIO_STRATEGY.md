@@ -82,6 +82,7 @@ Locked the same day, December 22, 2026:
 2. **Desktop-safe Shorts thumbnails** on every channel. Keep every title word, badge, and key face inside the desktop-safe center vertical zone, with at least **18% margin from both the top and bottom edges** of the 9:16 frame, so desktop YouTube's Shorts shelf crop never slices off thumbnail text. Model: Red Hulk vs Doctor Doom's centered layout.
 3. **Paired Shorts pump their own full episode.** When a Short promotes a paired long-form episode, such as the Part 1 Short for *Secret Wars* #1, its closing line must pump that same Part 1 / full long-form episode. Do not tease a future Part 2 that is not live yet.
 4. **X-Men: The Animated Series ('92) and X-Men '97 clips** belong in studio videos where they fit, especially the Sinister Origin Story Series and X-Men / Age of Apocalypse storylines. Comics Lane Truth stays 100% real comic panels; hybrid channels blend those animated clips where they fit.
+5. **Description hashtags (all studio YouTube channels, Shorts and long-form).** Every video includes **3 to 5 targeted, niche-relevant hashtags at the bottom of the video description**. Never stuff hashtags into the video title. YouTube surfaces the first 3 description hashtags as clickable topic/discovery tags right above or below the title, helping classify new channels and capture niche search/browse traffic without cluttering titles. Keep it strictly between **3 and 5 hashtags** per video: never fewer than 3, never spammy.
 
 ## 6. Real What-If twist and market check
 

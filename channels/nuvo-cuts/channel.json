@@ -31,7 +31,10 @@
     "max_title_chars": 40,
     "short_punchy_titles": true,
     "shorts_thumbnail_desktop_safe_margin_pct": 18,
-    "paired_shorts_pump_same_episode": true
+    "paired_shorts_pump_same_episode": true,
+    "description_hashtags_min": 3,
+    "description_hashtags_max": 5,
+    "forbid_title_hashtags": true
   },
   "video": {
     "resolution": "1080x1920",

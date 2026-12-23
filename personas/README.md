@@ -25,15 +25,15 @@ Each persona file starts with YAML frontmatter (`slug`, `title`, `version`, `lan
 
 | Slug | File | Bot | Lane | Version |
 |---|---|---|---|---|
-| `script-and-story` | [script-and-story.md](script-and-story.md) | Upstream Comic Lore & Story Architect | Production, Station 1 | 1.4.0 |
-| `visuals-and-animation` | [visuals-and-animation.md](visuals-and-animation.md) | Visuals & Animation | Production, Station 2 | 1.4.0 |
-| `audio-and-lipsync` | [audio-and-lipsync.md](audio-and-lipsync.md) | Audio & Voice | Production, Station 3 | 1.4.0 |
-| `assembly-and-qa` | [assembly-and-qa.md](assembly-and-qa.md) | Assembly & QA | Production, Station 4 | 1.4.0 |
-| `multiverse-what-ifs` | [multiverse-what-ifs.md](multiverse-what-ifs.md) | Multiverse What Ifs channel bot | Channel | 1.4.0 |
-| `comics-lane-truth` | [comics-lane-truth.md](comics-lane-truth.md) | Comics Lane Truth channel bot | Channel | 1.4.0 |
-| `multiverso-que-pasaria-si` | [multiverso-que-pasaria-si.md](multiverso-que-pasaria-si.md) | Multiverso ¿Qué Pasaría Si? channel bot | Channel | 1.4.0 |
-| `crossover-clash` | [crossover-clash.md](crossover-clash.md) | Crossover Clash channel bot | Channel | 1.4.0 |
-| `pr-reviewer` | [pr-reviewer.md](pr-reviewer.md) | Independent PR Reviewer | Review | 1.4.0 |
+| `script-and-story` | [script-and-story.md](script-and-story.md) | Upstream Comic Lore & Story Architect | Production, Station 1 | 1.5.0 |
+| `visuals-and-animation` | [visuals-and-animation.md](visuals-and-animation.md) | Visuals & Animation | Production, Station 2 | 1.5.0 |
+| `audio-and-lipsync` | [audio-and-lipsync.md](audio-and-lipsync.md) | Audio & Voice | Production, Station 3 | 1.5.0 |
+| `assembly-and-qa` | [assembly-and-qa.md](assembly-and-qa.md) | Assembly & QA | Production, Station 4 | 1.5.0 |
+| `multiverse-what-ifs` | [multiverse-what-ifs.md](multiverse-what-ifs.md) | Multiverse What Ifs channel bot | Channel | 1.5.0 |
+| `comics-lane-truth` | [comics-lane-truth.md](comics-lane-truth.md) | Comics Lane Truth channel bot | Channel | 1.5.0 |
+| `multiverso-que-pasaria-si` | [multiverso-que-pasaria-si.md](multiverso-que-pasaria-si.md) | Multiverso ¿Qué Pasaría Si? channel bot | Channel | 1.5.0 |
+| `crossover-clash` | [crossover-clash.md](crossover-clash.md) | Crossover Clash channel bot | Channel | 1.5.0 |
+| `pr-reviewer` | [pr-reviewer.md](pr-reviewer.md) | Independent PR Reviewer | Review | 1.5.0 |
 
 ## Lane boundaries
 

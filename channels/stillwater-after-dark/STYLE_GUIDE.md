@@ -45,7 +45,8 @@ Launch #1 Luxury Alpine Christmas Chalet (fireplace + tree + falling snow), foll
 - Shorts: **1080×1920**, 30 fps, 15 seconds, full-bleed 9:16, cozy crop of the same living scene.
 - Living motion only: fire, embers, snow, rain, water, lantern glow, tree lights. No hard smash cuts.
 - Thumbnails: clean, dark-screen, cozy, readable on TVs. Shorts thumbnails keep every title word and key visual inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame.
-- Titles: short, punchy, **<= 40 characters**, fully readable without truncating.
+- Titles: short, punchy, **<= 40 characters**, fully readable without truncating. Never put hashtags in the title.
+- Every video description ends with **3 to 5 targeted, niche-relevant hashtags**. Never fewer than 3, never spammy.
 
 ## Audio standards
 - 100% original or royalty-free soundscapes. YouTube Audio Library is allowed. Copyrighted commercial tracks are forbidden.
@@ -57,7 +58,8 @@ Launch #1 Luxury Alpine Christmas Chalet (fireplace + tree + falling snow), foll
 
 ## Title and thumbnail rules
 - Clean, dark-screen cozy thumbnails readable on TVs.
-- Concise, punchy titles, <= 40 characters.
+- Concise, punchy titles, <= 40 characters, with no hashtags in the title.
+- Description ends with 3 to 5 targeted, niche-relevant hashtags.
 - Zero Subscribe CTA on titles, thumbnails, descriptions, Shorts, long-form, and Live.
 
 ## Do's

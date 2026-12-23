@@ -62,7 +62,10 @@
     "short_punchy_titles": true,
     "shorts_thumbnail_desktop_safe_margin_pct": 18,
     "dark_screen_tv_thumbnails": true,
-    "notes": "Clean, dark-screen cozy thumbnails readable on TVs. Concise punchy titles <= 40 characters. Zero Subscribe CTA."
+    "description_hashtags_min": 3,
+    "description_hashtags_max": 5,
+    "forbid_title_hashtags": true,
+    "notes": "Clean, dark-screen cozy thumbnails readable on TVs. Concise punchy titles <= 40 characters. Never put hashtags in the title. Every video includes 3 to 5 targeted, niche-relevant hashtags at the bottom of the description. Zero Subscribe CTA."
   },
   "voices": {
     "require_spoken_voices": false,

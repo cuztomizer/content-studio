@@ -68,7 +68,10 @@
     "short_punchy_titles": true,
     "shorts_thumbnail_desktop_safe_margin_pct": 18,
     "paired_shorts_pump_same_episode": true,
-    "notes": "Short punchy Spanish titles <= 40 characters. Shorts thumbnails keep title words, badges, and key faces inside the desktop-safe center zone with at least 18% margin from top and bottom. Paired Shorts pump their own full long-form episode."
+    "description_hashtags_min": 3,
+    "description_hashtags_max": 5,
+    "forbid_title_hashtags": true,
+    "notes": "Short punchy Spanish titles <= 40 characters. Never put hashtags in the title. Every video includes 3 to 5 targeted, niche-relevant hashtags at the bottom of the description. Shorts thumbnails keep title words, badges, and key faces inside the desktop-safe center zone with at least 18% margin from top and bottom. Paired Shorts pump their own full long-form episode."
   },
   "clip_sources": {
     "allow_xmen_tas_92": true,

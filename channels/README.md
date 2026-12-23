@@ -52,6 +52,10 @@ Long-form 16:9 videos are **1920×1080**, **30 fps**, clean widescreen, **NO bur
 - Paired Shorts pump their own full long-form episode. Do not tease a future Part 2 that is not live yet.
 - Hybrid channels blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines. Comics Lane Truth stays 100% real comic panels.
 
+## Description hashtags (Gabriel, Dec 22, 2026)
+
+Every video, Shorts and long-form, on every studio YouTube channel includes **3 to 5 targeted, niche-relevant hashtags at the bottom of the video description**. Never stuff hashtags into the video title. YouTube surfaces the first 3 description hashtags as clickable topic/discovery tags right above or below the title, which helps classify new channels and capture niche search/browse traffic without cluttering titles. Keep the count strictly between 3 and 5: never fewer than 3, never spammy.
+
 ## Channel closers (Gabriel, Dec 22, 2026)
 
 Spoken Subscribe CTAs are **dropped** on every active YouTube channel. Every Short ends with a tight, story-specific closer that explains the stakes and either lands the mic-drop or pumps the exact next part. If the Short promotes a paired long-form episode, that closer pumps the same full episode, not a future Part 2 that is not live yet.

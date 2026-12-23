@@ -2,7 +2,7 @@
 
 ## 1. Source & script (Station 1: Script & Story)
 - Pick a Multiverse What Ifs Short or daily long-form video that Gabriel approved/published.
-- Translate and adapt the dialogue into natural Spanish; adapt title, description and comment into Spanish.
+- Translate and adapt the dialogue into natural Spanish; adapt title, description and comment into Spanish. Keep the title hashtag-free and end the Spanish description with 3 to 5 targeted niche hashtags.
 - Mirror the English story-specific closer in Spanish. Doctor Doom gets the win or the final cold word. Zero Subscribe CTA. Never copy a dropped Subscribe line onto another channel.
 
 ## 2. Optional punch-up

@@ -12,7 +12,7 @@
 - Pick the scenery from the evergreen rotation: Alpine Christmas Chalet, Midnight Rainy Ocean Villa, Misty Lantern Forest Waterfall, Rainy Kyoto Night Penthouse, Stormy Cliffside Library.
 - Write the living-scene phases (example: Golden Dusk → Deep Midnight Snowfall → Soft Moonlit Glow) and the 20–30 minute cross-fade plan.
 - List the motion layers: flickering flames, rising embers, twinkling tree lights, drifting snow / rain / water.
-- Draft a punchy title <= 40 characters, a dark-screen TV thumbnail, description, and tags. Zero Subscribe CTA.
+- Draft a punchy title <= 40 characters with no hashtags, a dark-screen TV thumbnail, a description ending with 3 to 5 targeted niche hashtags, and tags. Zero Subscribe CTA.
 
 ## 2. Optional punch-up
 - Skip comedy punch-up. Tighten the title and thumbnail only.
