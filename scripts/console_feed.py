@@ -224,13 +224,23 @@ def utf16_len(text: str) -> int:
 
 
 def clip(value: Any, limit: int) -> str | None:
-    """Trimmed text cut to `limit` characters (an ellipsis marks a cut); None when empty or not text."""
+    """Trimmed text cut to `limit` UTF-16 units (an ellipsis marks a cut); None when empty or not text."""
     if not isinstance(value, str):
         return None
     text = " ".join(value.split())
     if not text:
         return None
-    return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
+    if utf16_len(text) <= limit:
+        return text
+    kept: list[str] = []
+    used = 0
+    for char in text:
+        width = 2 if ord(char) > 0xFFFF else 1
+        if used + width > limit - 1:  # room for the one-unit ellipsis
+            break
+        kept.append(char)
+        used += width
+    return "".join(kept).rstrip() + "…"
 
 
 def count(value: Any, maximum: int | None = None) -> int | None:

@@ -72,9 +72,9 @@ def schema_errors(value, schema, path="$"):
     if isinstance(value, str):
         if "pattern" in schema and not re.search(schema["pattern"], value):
             errors.append(f"{path}: {value!r} does not match {schema['pattern']}")
-        if len(value) < schema.get("minLength", 0):
+        if feed.utf16_len(value) < schema.get("minLength", 0):
             errors.append(f"{path}: shorter than {schema['minLength']}")
-        if "maxLength" in schema and len(value) > schema["maxLength"]:
+        if "maxLength" in schema and feed.utf16_len(value) > schema["maxLength"]:
             errors.append(f"{path}: longer than {schema['maxLength']}")
         if schema.get("format") == "uri" and not re.match(r"^[a-z][a-z0-9+.-]*:", value):
             errors.append(f"{path}: not a URI")
@@ -223,6 +223,19 @@ class MappingTests(unittest.TestCase):
         self.assertTrue(payload["videos"][0]["title"].endswith("…"))
         self.assertEqual(len(payload["approvalQueue"][0]["note"]), 400)
         self.assertEqual(schema_errors(payload, SCHEMA), [])
+
+    def test_limits_count_utf16_units_as_the_console_does(self):
+        # An emoji is 2 UTF-16 units: 400 characters of them would be 800 units, and zod would refuse the snapshot.
+        note = "🎬" * 300 + "x" * 100
+        v = version(T0, approval_queue=[{"title": "Ready 🎬", "note": note}])
+        cut = feed.build_payload(v, [])["approvalQueue"][0]["note"]
+        self.assertLessEqual(feed.utf16_len(cut), 400)
+        self.assertTrue(cut.endswith("…"))
+        self.assertNotIn("\ufffd", cut)  # never half an emoji
+        self.assertEqual(feed.utf16_len("🎬a"), 3)
+        self.assertEqual(feed.clip("🎬🎬", 4), "🎬🎬")
+        self.assertEqual(feed.clip("🎬🎬🎬", 4), "🎬…")
+        self.assertTrue(schema_errors({"at": "2026-12-23T00:39:03.026Z", "refreshedEt": "🎬" * 41}, SCHEMA))
 
 
 class ViewsPerDayTests(unittest.TestCase):
