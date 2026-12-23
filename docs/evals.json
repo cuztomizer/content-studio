@@ -1,0 +1,157 @@
+{
+ "schema_version": "1.0.0",
+ "updated_at_et": "2026-12-23",
+ "docs": "docs/tests-and-evals.md",
+ "dashboard": "https://cuztomizer.github.io/content-studio/#evals",
+ "metric_windows": [
+  "24h",
+  "72h",
+  "7d"
+ ],
+ "public_metric_fields": [
+  "views",
+  "likes"
+ ],
+ "studio_only_metric_fields": [
+  "stayed_to_watch_pct",
+  "avg_pct_viewed",
+  "subs_gained"
+ ],
+ "studio_only_note": "Stayed-to-watch %, average percentage viewed, and subscribers gained are YouTube Studio numbers. They stay null in this public registry and are scored with Gabriel in chat.",
+ "statuses": [
+  "planned",
+  "in_progress",
+  "published",
+  "scoring",
+  "complete"
+ ],
+ "verdicts": [
+  "adopt",
+  "iterate",
+  "drop"
+ ],
+ "tests": [
+  {
+   "id": "EVAL-001",
+   "title": "ComicsThe1ne-Style Rapid Real-Panel Short",
+   "channel": "Comics Lane Truth",
+   "channel_slug": "comics-lane-truth",
+   "handle": "@comicslanetruth",
+   "format": "Short",
+   "status": "in_progress",
+   "status_note": "Building Test #1 Short for review",
+   "opened_on": "2026-12-23",
+   "hypothesis": "Adopting ComicsThe1ne's 0.0s cold open + radial zoom-blur snap-in, faster ~220–235 WPM dry forward narration (zero music/SFX), ~1.5s real-comic-panel cuts, centered 2–4 word white captions with a single yellow keyword highlight, and ≤5-word spoiler-hook title on a self-contained 45–50s canon incident will lift Shorts views and retention vs. our current Secret Wars Shorts baseline.",
+   "variables_tested": [
+    "0.0s cold open + radial zoom-blur snap-in",
+    "~220–235 WPM dry forward narration with zero music and zero SFX",
+    "~1.5s real-comic-panel cut cadence with slow push-ins and intact speech bubbles",
+    "Centered 2–4 word white captions with a single yellow keyword highlight",
+    "Title of 5 words or fewer",
+    "Complete micro-story ending on a punchline closer, with no Subscribe CTA"
+   ],
+   "held_constant": [
+    "Same channel: Comics Lane Truth (@comicslanetruth)",
+    "Real comic panels from marvelcomicsapp.com, face-safe framing",
+    "Straight-canon incident, no What-If twist",
+    "Gabriel approval before the Short goes Public",
+    "Compared with current Comics Lane Truth Secret Wars Shorts, not a different channel"
+   ],
+   "reference": {
+    "url": "https://youtube.com/shorts/R-6-TmepkIs",
+    "channel": "@ComicsThe1ne",
+    "title": "Black Cat Kills The Punisher's Dog",
+    "views": 24300,
+    "views_label": "24.3K",
+    "duration_s": 47.7,
+    "channel_median_views": 13000,
+    "channel_shorts_count": 898,
+    "snapshot_note": "Public snapshot recorded when EVAL-001 opened: 24.3K views, 47.7s, channel median ~13K across 898 Shorts."
+   },
+   "baseline": {
+    "label": "Current @comicslanetruth Secret Wars Shorts",
+    "videos": [
+     {
+      "label": "Part 1",
+      "title": "What Really Started Secret Wars?",
+      "url": "https://youtube.com/shorts/zFbQQkJUWTM",
+      "video_id": "zFbQQkJUWTM",
+      "note": "First live Comics Lane Truth Secret Wars Short. Public title does not say Part 1; it is the Part 1 baseline named in the eval brief."
+     },
+     {
+      "label": "Part 2",
+      "title": "Welcome to Battleworld (Part 2)",
+      "url": "https://youtube.com/shorts/pTj6FBYPHDQ",
+      "video_id": "pTj6FBYPHDQ"
+     }
+    ]
+   },
+   "test_video": {
+    "label": "Test #1",
+    "title": null,
+    "url": null,
+    "video_id": null,
+    "published_at_et": null,
+    "note": "Pending Gabriel's review. Link is added after the Short goes Public."
+   },
+   "metrics": {
+    "24h": {
+     "test": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     },
+     "baseline": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     }
+    },
+    "72h": {
+     "test": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     },
+     "baseline": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     }
+    },
+    "7d": {
+     "test": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     },
+     "baseline": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     }
+    }
+   },
+   "verdict": null,
+   "verdict_note": "Pending. Score after Test #1 publishes and the 24h, 72h, and 7d windows are read."
+  }
+ ]
+}

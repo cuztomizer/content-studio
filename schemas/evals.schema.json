@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/cuztomizer/content-studio/schemas/evals.schema.json",
+  "title": "Studio Tests & Evals registry",
+  "description": "Machine-readable content-format experiments for the Content Studio dashboard. Public views and likes may be filled after publish. Studio-only retention and subscriber-gain fields stay null in this public file.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "updated_at_et",
+    "docs",
+    "metric_windows",
+    "public_metric_fields",
+    "studio_only_metric_fields",
+    "statuses",
+    "verdicts",
+    "tests"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "updated_at_et": {
+      "type": "string"
+    },
+    "docs": {
+      "type": "string"
+    },
+    "metric_windows": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "string",
+        "enum": ["24h", "72h", "7d"]
+      }
+    },
+    "public_metric_fields": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "studio_only_metric_fields": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "statuses": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["planned", "in_progress", "published", "scoring", "complete"]
+      }
+    },
+    "verdicts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["adopt", "iterate", "drop"]
+      }
+    },
+    "tests": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/eval_test" }
+    }
+  },
+  "$defs": {
+    "metric_snapshot": {
+      "type": "object",
+      "required": [
+        "captured_at_et",
+        "views",
+        "likes",
+        "stayed_to_watch_pct",
+        "avg_pct_viewed",
+        "subs_gained"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "captured_at_et": { "type": ["string", "null"] },
+        "views": { "type": ["integer", "null"] },
+        "likes": { "type": ["integer", "null"] },
+        "stayed_to_watch_pct": { "type": ["number", "null"] },
+        "avg_pct_viewed": { "type": ["number", "null"] },
+        "subs_gained": { "type": ["integer", "null"] }
+      }
+    },
+    "video_ref": {
+      "type": "object",
+      "required": ["label", "title", "url"],
+      "additionalProperties": true,
+      "properties": {
+        "label": { "type": "string" },
+        "title": { "type": ["string", "null"] },
+        "url": { "type": ["string", "null"] },
+        "video_id": { "type": ["string", "null"] }
+      }
+    },
+    "eval_test": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "channel",
+        "channel_slug",
+        "handle",
+        "format",
+        "status",
+        "hypothesis",
+        "variables_tested",
+        "held_constant",
+        "reference",
+        "baseline",
+        "test_video",
+        "metrics",
+        "verdict"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^EVAL-[0-9]{3}$"
+        },
+        "title": { "type": "string" },
+        "channel": { "type": "string" },
+        "channel_slug": { "type": "string" },
+        "handle": { "type": "string" },
+        "format": {
+          "type": "string",
+          "enum": ["Short", "Long-form"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["planned", "in_progress", "published", "scoring", "complete"]
+        },
+        "status_note": { "type": ["string", "null"] },
+        "opened_on": { "type": "string" },
+        "hypothesis": { "type": "string" },
+        "variables_tested": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" }
+        },
+        "held_constant": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" }
+        },
+        "reference": {
+          "type": "object",
+          "required": ["url", "channel", "title"],
+          "additionalProperties": true
+        },
+        "baseline": {
+          "type": "object",
+          "required": ["label", "videos"],
+          "additionalProperties": true,
+          "properties": {
+            "videos": {
+              "type": "array",
+              "minItems": 1,
+              "items": { "$ref": "#/$defs/video_ref" }
+            }
+          }
+        },
+        "test_video": { "$ref": "#/$defs/video_ref" },
+        "metrics": {
+          "type": "object",
+          "required": ["24h", "72h", "7d"],
+          "additionalProperties": false,
+          "properties": {
+            "24h": { "$ref": "#/$defs/window_pair" },
+            "72h": { "$ref": "#/$defs/window_pair" },
+            "7d": { "$ref": "#/$defs/window_pair" }
+          }
+        },
+        "verdict": {
+          "type": ["string", "null"],
+          "enum": ["adopt", "iterate", "drop", null]
+        },
+        "verdict_note": { "type": ["string", "null"] }
+      }
+    },
+    "window_pair": {
+      "type": "object",
+      "required": ["test", "baseline"],
+      "additionalProperties": true,
+      "properties": {
+        "test": { "$ref": "#/$defs/metric_snapshot" },
+        "baseline": { "$ref": "#/$defs/metric_snapshot" }
+      }
+    }
+  }
+}

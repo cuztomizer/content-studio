@@ -17,13 +17,13 @@ header{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:co
 .bar{max-width:1280px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .logo{font-weight:800;font-size:1.15rem;letter-spacing:.2px}
 .logo span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-nav{display:flex;gap:14px;flex-wrap:wrap;font-size:.9rem}
+nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.86rem}
 nav a{color:var(--muted)}
 .spacer{flex:1}
 button,select,input{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font:inherit;font-size:.9rem}
 button{cursor:pointer}
 main{max-width:1280px;margin:auto;padding:20px}
-h2{font-size:1.15rem;margin:34px 0 12px;display:flex;align-items:center;gap:8px;scroll-margin-top:88px}
+h2{font-size:1.15rem;margin:34px 0 12px;display:flex;align-items:center;gap:8px;scroll-margin-top:128px}
 h2 small{color:var(--muted);font-weight:400;font-size:.85rem}
 .kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
 .kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
@@ -161,7 +161,7 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 @media(max-width:1000px){.sumgrid{grid-template-columns:1fr}}
 @media(max-width:560px){.ovgrid{grid-template-columns:repeat(2,1fr)}.crow{grid-template-columns:90px 1fr 48px}}
 @media(max-width:1000px){.kpis{grid-template-columns:repeat(3,1fr)}.charts{grid-template-columns:1fr}}
-@media(max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}.arrow{display:none}h2{scroll-margin-top:180px}}
+@media(max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}.arrow{display:none}h2{scroll-margin-top:230px}}
 .mon-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 14px}
 .mon-sum .kpi .v{font-size:1.35rem}
 .mon-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:12px}
@@ -219,12 +219,30 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 #sectorTable td.t{min-width:180px}
 @media(max-width:1000px){.rev-sum,.comp-grid,.rev-rates{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.rev-split,.rev-sum,.rev-rates{grid-template-columns:1fr}}
+.eval-sum{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 14px}
+.eval-grid{display:grid;gap:12px}
+.eval-card h3{margin:0;font-size:1.05rem}
+.eval-hyp{margin:10px 0 0;font-size:.9rem}
+.eval-split{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.eval-pane{background:var(--panel2);border-radius:10px;padding:10px 12px}
+.eval-pane h4{margin:0 0 6px;font-size:.74rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.eval-pane ul{margin:0;padding-left:18px;font-size:.84rem}
+.eval-pane li{margin:3px 0}
+.eval-metrics{margin-top:12px}
+.eval-metrics td.t,.eval-metrics th{white-space:normal}
+.b-eval-open{background:rgba(245,158,11,.15);color:var(--warn)}
+.b-eval-live{background:rgba(34,211,238,.15);color:var(--accent2)}
+.b-adopt{background:rgba(34,197,94,.15);color:var(--good)}
+.b-iterate{background:rgba(245,158,11,.15);color:var(--warn)}
+.b-drop{background:rgba(239,68,68,.15);color:var(--bad)}
+@media(max-width:1000px){.eval-sum,.eval-split{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.eval-sum,.eval-split{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="bar">
   <div class="logo"><span>Content Studio</span> · Observability</div>
-  <nav><a href="#monetization">Monetization</a><a href="#revenue">RPM &amp; Revenue</a><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#competition">3-vs-1 Eval</a><a href="#skills">Skills</a></nav>
+  <nav><a href="#monetization">Monetization</a><a href="#revenue">RPM &amp; Revenue</a><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#competition">3-vs-1 Eval</a><a href="#evals">Tests &amp; Evals</a><a href="#skills">Skills</a></nav>
   <div class="spacer"></div>
   <a href="https://github.com/cuztomizer/content-studio" target="_blank" rel="noopener">Repo ↗</a>
   <button id="themeBtn" aria-label="Toggle theme">☀ Light</button>
@@ -310,6 +328,12 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
   <div class="note" id="compNote"></div>
   <div class="comp-grid" id="compGrid"></div>
 
+  <h2 id="evals">Tests &amp; Evals <small>format experiments scored against a named baseline</small></h2>
+  <div class="note" id="evalNote"></div>
+  <div class="eval-sum" id="evalSummary"></div>
+  <div class="chips" id="evalChips" style="margin-bottom:10px"></div>
+  <div class="eval-grid" id="evalGrid"></div>
+
   <h2 id="skills">Skills Catalog <small id="skillCount"></small></h2>
   <div class="chips" id="skillChips" style="margin-bottom:10px"></div>
   <div class="tablewrap"><table id="stable">
@@ -323,13 +347,16 @@ const fmt = n => (n===null||n===undefined) ? '—' : Number(n).toLocaleString('e
 const esc = s => String(s??'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const STATIONS = {'channel-and-profile-setup':'Channel & Profile Setup','script-and-story':'1 · Script & Story','visuals-and-animation':'2 · Visuals & Animation','audio-and-lip-sync':'3 · Audio & Lip-Sync','assembly-and-qa':'4 · Assembly & QA'};
 const COLORS = ['#7c5cff','#22d3ee','#f59e0b','#64748b','#ec4899','#10b981','#f43f5e','#a3e635'];
-let D, charts=[], sortKey='published', sortDir='desc', skillStation='';
+let D, E=null, charts=[], sortKey='published', sortDir='desc', skillStation='', evalFilter='all';
 
 const themeBtn = document.getElementById('themeBtn');
 function applyTheme(t){document.documentElement.dataset.theme=t;themeBtn.textContent = t==='dark'?'☀ Light':'🌙 Dark';try{localStorage.setItem('cs-theme',t)}catch(e){} drawCharts(); if(D) renderAnalytics();}
 themeBtn.onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
 
-fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;render();
+Promise.all([
+  fetch('data.json',{cache:'no-store'}).then(r=>r.json()),
+  fetch('evals.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)
+]).then(([d,evals])=>{D=d;E=evals;render();
   let t='dark';try{t=localStorage.getItem('cs-theme')||'dark'}catch(e){}
   applyTheme(t);
   setupAnalytics();
@@ -558,6 +585,7 @@ function render(){
   document.getElementById('pipe').innerHTML = stages.map((s,i)=>'<div class="stage '+s[3]+'"><div class="n">'+s[0]+'</div><h4>'+s[1]+'</h4><p>'+s[2]+'</p></div>'+(i<stages.length-1?'<div class="arrow">→</div>':'')).join('');
   document.getElementById('routines').innerHTML = D.routines.map(r=>'<div class="card"><h3 style="font-size:.95rem">'+esc(r.name)+'</h3><div class="meta"><b>When:</b> '+esc(r.when)+'</div><div class="meta">'+esc(r.rule)+'</div></div>').join('');
   renderCompetition();
+  renderEvals();
 
   const chips=document.getElementById('skillChips');
   chips.innerHTML = '<span class="chip on" data-s="">All</span>'+Object.entries(STATIONS).map(([k,v])=>'<span class="chip" data-s="'+k+'">'+v+'</span>').join('');
@@ -592,6 +620,91 @@ function renderCompetition(){
       +'<div class="stats"><div><b>'+fmt(side.subscribers)+'</b><span>Subscribers</span></div><div><b>'+fmt(side.channel_views)+'</b><span>Channel views</span></div><div><b>'+fmt(side.public_uploads)+'</b><span>Public uploads</span></div></div>'
       +'<div class="meta"><b>Video views:</b> '+fmt(side.sum_video_views)+' · <b>Likes:</b> '+fmt(side.sum_likes)+' · <b>Uploads last 7 days:</b> '+fmt(side.uploads_last_7_days)+'</div></div>';
   }).join('');
+}
+
+function evalStatusBadge(status){
+  if(status==='complete') return 'b-pass';
+  if(status==='published'||status==='scoring') return 'b-eval-live';
+  if(status==='planned') return 'b-hold';
+  return 'b-eval-open';
+}
+function evalVerdictBadge(verdict){
+  if(verdict==='adopt') return '<span class="badge b-adopt">adopt</span>';
+  if(verdict==='iterate') return '<span class="badge b-iterate">iterate</span>';
+  if(verdict==='drop') return '<span class="badge b-drop">drop</span>';
+  return '<span class="badge b-hold">pending</span>';
+}
+function evalMetricCell(snapshot, key, studioOnly){
+  if(!snapshot) return '—';
+  const value=snapshot[key];
+  if(value===null||value===undefined) return studioOnly?'—':'pending';
+  if(key==='stayed_to_watch_pct'||key==='avg_pct_viewed') return pct(value,1);
+  return fmt(value);
+}
+function evalLink(url, label){
+  if(!url) return '<span class="muted">'+esc(label||'pending')+'</span>';
+  return '<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(label||url)+' ↗</a>';
+}
+function renderEvals(){
+  const note=document.getElementById('evalNote');
+  const summary=document.getElementById('evalSummary');
+  const chips=document.getElementById('evalChips');
+  const grid=document.getElementById('evalGrid');
+  if(!note||!summary||!chips||!grid) return;
+  if(!E || !Array.isArray(E.tests) || !E.tests.length){
+    note.innerHTML='<b>Tests &amp; Evals:</b> waiting for the static eval registry.';
+    summary.innerHTML=''; chips.innerHTML=''; grid.innerHTML='';
+    return;
+  }
+  note.innerHTML='<b>How to read these tests:</b> each card is one isolated format experiment. Public views and likes fill in at 24h, 72h, and 7d after publish. Stayed-to-watch %, avg % viewed, and subscribers gained stay pending on this public page. Workflow: <a href="https://github.com/cuztomizer/content-studio/blob/main/docs/tests-and-evals.md" target="_blank" rel="noopener">docs/tests-and-evals.md</a>.';
+  const tests=E.tests;
+  const open=tests.filter(t=>t.status!=='complete').length;
+  const done=tests.filter(t=>t.status==='complete').length;
+  const pendingVerdict=tests.filter(t=>!t.verdict).length;
+  summary.innerHTML=[
+    ['Open tests', fmt(open), 'planned, in progress, published, or scoring'],
+    ['Completed tests', fmt(done), 'verdict recorded'],
+    ['Pending verdicts', fmt(pendingVerdict), 'adopt, iterate, or drop'],
+    ['Registry updated', '<span style="font-size:1rem">'+esc(E.updated_at_et||'—')+'</span>', 'static evals.json'],
+  ].map(([l,v,s])=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
+  const filters=[['all','All'],['open','Open'],['complete','Completed']];
+  chips.innerHTML=filters.map(([k,n])=>'<span class="chip'+(evalFilter===k?' on':'')+'" data-f="'+k+'">'+n+'</span>').join('');
+  chips.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{evalFilter=ch.dataset.f;renderEvals();});
+  const rows=tests.filter(t=>evalFilter==='all'||(evalFilter==='complete'?t.status==='complete':t.status!=='complete'));
+  grid.innerHTML=rows.map(t=>{
+    const vars=(t.variables_tested||[]).map(v=>'<li>'+esc(v)+'</li>').join('');
+    const held=(t.held_constant||[]).map(v=>'<li>'+esc(v)+'</li>').join('');
+    const baseline=(t.baseline&&t.baseline.videos||[]).map(v=>'<div class="meta"><b>'+esc(v.label||'Baseline')+':</b> '+esc(v.title||'')+' · '+evalLink(v.url,'Watch')+'</div>').join('');
+    const ref=t.reference||{};
+    const testVideo=t.test_video||{};
+    const windows=['24h','72h','7d'];
+    const metricRows=windows.map(window=>{
+      const pair=(t.metrics||{})[window]||{};
+      const testSnap=pair.test||{};
+      const baseSnap=pair.baseline||{};
+      return '<tr><td>'+window+'</td>'
+        +'<td class="num">'+evalMetricCell(testSnap,'views')+'</td>'
+        +'<td class="num">'+evalMetricCell(baseSnap,'views')+'</td>'
+        +'<td class="num">'+evalMetricCell(testSnap,'stayed_to_watch_pct',true)+'</td>'
+        +'<td class="num">'+evalMetricCell(testSnap,'avg_pct_viewed',true)+'</td>'
+        +'<td class="num">'+evalMetricCell(testSnap,'likes')+'</td>'
+        +'<td class="num">'+evalMetricCell(testSnap,'subs_gained',true)+'</td></tr>';
+    }).join('');
+    return '<div class="card eval-card"><div class="card-head"><div><h3>'+esc(t.id)+' · '+esc(t.title)+'</h3>'
+      +'<div class="handle">'+esc(t.channel||'')+' · '+esc(t.handle||'')+' · '+esc(t.format||'')+'</div></div>'
+      +'<div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end"><span class="badge '+evalStatusBadge(t.status)+'">'+esc(t.status||'')+'</span>'+evalVerdictBadge(t.verdict)+'</div></div>'
+      +(t.status_note?'<div class="meta">'+esc(t.status_note)+'</div>':'')
+      +'<p class="eval-hyp"><b>Hypothesis:</b> '+esc(t.hypothesis||'')+'</p>'
+      +'<div class="eval-split"><div class="eval-pane"><h4>Variables tested</h4><ul>'+vars+'</ul></div>'
+      +'<div class="eval-pane"><h4>Held constant vs baseline</h4><ul>'+held+'</ul>'
+      +'<div class="meta" style="margin-top:8px"><b>Baseline:</b> '+esc((t.baseline&&t.baseline.label)||'')+'</div>'+baseline+'</div></div>'
+      +'<div class="links"><span>Reference: '+evalLink(ref.url, (ref.channel?ref.channel+' · ':'')+(ref.title||'Reference'))+'</span>'
+      +'<span>Test: '+evalLink(testVideo.url, testVideo.title||'pending review')+'</span></div>'
+      +(ref.snapshot_note?'<div class="sub2">'+esc(ref.snapshot_note)+'</div>':'')
+      +'<div class="tablewrap eval-metrics"><table><thead><tr><th>Window</th><th class="num">Test views</th><th class="num">Baseline views</th><th class="num">Stayed-to-watch %</th><th class="num">Avg % viewed</th><th class="num">Likes</th><th class="num">Subs gained</th></tr></thead><tbody>'
+      +metricRows+'</tbody></table></div>'
+      +'<div class="meta" style="margin-top:8px"><b>Verdict:</b> '+(t.verdict?esc(t.verdict):'pending')+(t.verdict_note?' · '+esc(t.verdict_note):'')+'</div></div>';
+  }).join('') || '<div class="empty">No tests match this filter.</div>';
 }
 
 function renderVideos(){

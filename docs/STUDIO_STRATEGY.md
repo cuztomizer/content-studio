@@ -118,3 +118,4 @@ Run `python3 scripts/validate_beats.py`, `python3 scripts/sync_qa_sheet.py`, and
 - Beat sync validator: [`scripts/validate_beats.py`](../scripts/validate_beats.py)
 - Sync QA sheet: [`scripts/sync_qa_sheet.py`](../scripts/sync_qa_sheet.py)
 - Shippable gate: [`scripts/shippable_gate.py`](../scripts/shippable_gate.py)
+- Tests & Evals: [`docs/tests-and-evals.md`](tests-and-evals.md)
