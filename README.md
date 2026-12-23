@@ -85,6 +85,7 @@ docs/                  GitHub Pages observability dashboard + studio docs
   index.html, data.json
   ACCOUNT_GROUPINGS.md
   ARCHITECTURE.md
+  YOUTUBE_GROWTH_PLAYBOOK.md
 scripts/
   refresh_observability.py   public YouTube metrics refresh (stdlib only)
   console_feed.py            pushes each new docs/data.json to the owner's private console (stdlib only)
@@ -100,6 +101,7 @@ Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity,
 ## Studio docs
 - [Channel & Account Groupings](docs/ACCOUNT_GROUPINGS.md): which channels share a Google account (non-PII labels only), the terminated-account case study, and the Account Isolation Rule.
 - [Studio Strategy Lock (Dec 22, 2026)](docs/STUDIO_STRATEGY.md): daily long-form cadence, per-channel 1,000 subscribers plus the 4,000/8,000 watch-hour and Shorts-view bars, comic-panel reuse flywheel, chapter retention, story-specific Shorts closers, dropped Subscribe CTAs, short titles, desktop-safe thumbnails, paired-episode pumps, and X-Men '92 / '97 clips.
+- [YouTube Growth & Monetization Playbook](docs/YOUTUBE_GROWTH_PLAYBOOK.md): combined 3-video study of packaging, hooks, retention, cadence, and per-channel scriptwriting application. Standing reference for Script & Story.
 - [Secret Wars (2015) Master Bible](docs/SECRET_WARS_2015_BIBLE.md): verified Hickman/Ribić canon for Comics Lane Truth, plus a separate *Avengers: Doomsday* comparison lane for Multiverse What Ifs.
 - [Doctor Doom Saga: Master Storyline, Curated Comics & Episode Plan](docs/DOCTOR_DOOM_SAGA_PLAN.md): 10-chapter Marvel Recap spine, 12-episode comics roadmap, season plot arc, Station 1 dossiers for *Triumph and Torment*, *Children's Crusade*, and *Secret Wars*, and the two-lane flywheel rules.
 - [Doctor Doom research bank](docs/research/doctor-doom/README.md): full story bank, *Triumph and Torment* and *Children's Crusade* dossiers, and clean Marvel Recap transcripts.
