@@ -76,7 +76,7 @@ Video: [Doctor Doom Is the Godfather of Valeria… Richards?!](https://www.youtu
 |---|---|---|---|
 | **Ch 8 — Doom vs. Valeria Richards** | `00:00` | Godfather bond, *Unthinkable*, the later Fantastic Four run | Ep 8 |
 | **Ch 9 — Doom vs. The Beyonders & *Secret Wars*** | `06:09` | 1984 Beyonder theft at `07:06–11:26`, then Incursions, God Emperor Doom, Battleworld | Ep 9A / Ep 9B / Ep 9C |
-| **Ch 10 — Doom vs. Everyone / *One World Under Doom*** | `16:31` | Sorcerer Supreme mantle, then Doom ruling the world | Ep 10 |
+| **Ch 10 — Doom vs. Everyone / *One World Under Doom*** | `16:31`; story beats `16:34–27:30` | Sorcerer Supreme mantle, then Doom ruling the world | Ep 10 |
 
 The ten recap chapters are the story spine. The **twelve studio episodes** are the production map. Ep 2 folds recap Ch 2 and Ch 3 into one kings episode. Ep 5 and Ep 6 are studio expansions on the Part 2 enemies stretch. Ep 7 folds recap Ch 6 and Ch 7. Recap Ch 9 splits into a trilogy: Ep 9A (*Secret Wars* 1984), Ep 9B (*Time Runs Out* / why the Incursions happened), and Ep 9C (*Secret Wars* 2015).
 
@@ -101,7 +101,7 @@ Season engine: Doom's life is a sequence of grabs for power that keep circling t
 | **9A** | First godhood: Kang, Cap, Ultron, Galactus, the Beyonder, Cynthia's soul. Doom also unlocks Molecule Man's full power. | 1984 ends with the Beyonder's power taken back. The Molecule Man Doom empowered is the same Owen Reece the later Beyonders wired as a multiversal bomb. That is the bridge into 9B. | *Marvel Super Heroes Secret Wars* (1984) #1–12 | CLT: full 1984 walkthrough. MWI: Cap's hand, Ultron turns, or Doom catches Klaw. |
 | **9B** | Why the Incursions happened: the Beyonders' Molecule Man experiment, the rule that killing one Molecule Man destroys that universe, Rabum Alal's hunt, then the bomb turned on the Beyonders | The multiverse shrinks to the final collision. 9C opens on Battleworld, where Doom has already taken the Beyonders' power and Reed's life. | *New Avengers* (2013) #31–33 | CLT: strict-canon Incursion origin. MWI: *What If Doom Spared Molecule Man?* |
 | **9C** | God Emperor Doom does not just seize power. He steals Reed Richards's life: Sue as wife and Queen of Battleworld, Valeria and Franklin as his children, Johnny as the sun, Ben as the Shield. The #9 finale: the two Reeds reach Molecule Man, the Maker falls, Doom admits Reed would have done better, and Reed restores the multiverse and heals Doom's face. | The healed face bridges into *Infamous Iron Man*. After Battleworld falls, the modern books put Doom back on a throne: Sorcerer Supreme, then the world. | *Secret Wars* (2015) #1–9 | CLT: 2015 issue queue stays first. MWI: Maestro, Maker, Thing, Galactus, Sheriff Strange. |
-| **10** | Modern throne: Sorcerer Supreme, then *One World Under Doom* | Season closer. What-If channels may pair a labeled *Doomsday* hook. Comics Lane Truth stays on the comics. | *Blood Hunt* #1–5; *One World Under Doom* #1–9 | CLT: *Blood Hunt* then *One World Under Doom*. MWI: twist the modern reign, labeled as What-If. |
+| **10** | Modern throne: Strange gives Doom the Sorcerer Supreme mantle, Doom takes the world, Valeria dies by his accident, and Doom trades his life to revive her. | Season closer. What-If channels may pair a labeled *Doomsday* hook. Comics Lane Truth stays on the comics. | *Blood Hunt* #1–5; *One World Under Doom* #1–9 | CLT: full *Blood Hunt* → *One World Under Doom* walkthrough. MWI: mantle returned, or Valeria never dies. |
 
 **Ep 9A → Ep 9B → Ep 9C bridge:** In 1984, Doom unlocks Molecule Man's full power and loses the Beyonder's omnipotence. Ep 9B is the missing origin chapter. *New Avengers* (2013) #33 explains why the Beyonders engineered Owen Reece as a singular multiversal being, one living bomb in every reality, designed to detonate simultaneously and wipe out the entire multiverse in one instant just to see what would happen. **Killing a single Molecule Man instantly destroys that entire universe.** Doom, as **Rabum Alal**, "The Great Destroyer," with Earth-616's Molecule Man, Doctor Strange, and the Black Swans, hunted and killed Molecule Men across thousands of realities, knowingly destroying entire universes early so the Beyonders could not detonate all of existence at once. That is what triggered the Incursions and shrank the multiverse down to the final collision. Doom then gathered the remaining Molecule Men into a weapon, destroyed the Beyonders, and seized their power. Ep 9C is the payoff: on Battleworld, God Emperor Doom does not just hold that power. He steals Reed Richards's entire life, making Sue Storm his wife and Queen of Battleworld, with Valeria and Franklin as his children, Johnny Storm as the sun, and Ben Grimm as the Shield. That theft pays off the Ep 8 Valeria thread and fuels the final Reed vs Doom confrontation. *Secret Wars* (2015) #9 closes it: the two Reeds reach Molecule Man, the Maker falls, Doom admits Reed would have done a better job, and Reed restores the multiverse and heals Doom's scarred face.
 
@@ -126,7 +126,7 @@ Read and share these issues on the Marvel Comics App. One studio episode can cov
 | **9A** | *Secret Wars* (1984): Kang, Cap, Ultron & the Beyonder | *Marvel Super Heroes Secret Wars* (1984) #1–12 | Ch 9; Recap Part 3 `07:06–11:26` | `Study ready (panel pass pending)` |
 | **9B** | *Time Runs Out*: Why the Incursions Happened (Rabum Alal & the Molecule Men) | *New Avengers* (2013) #31–33 | Ch 9 | `Queued — high priority bridge` |
 | **9C** | *Secret Wars* (2015): God Emperor Doom & Battleworld | *Secret Wars* (2015) #1–9 | Ch 9 | `Study ready` |
-| **10** | Modern finale (*Blood Hunt* → *One World Under Doom*) | *Blood Hunt* #1–5; *One World Under Doom* #1–9 | Ch 10 | `Queued` |
+| **10** | Modern finale (*Blood Hunt* → *One World Under Doom*) | *Blood Hunt* #1–5; *One World Under Doom* #1–9 | Ch 10; Recap Part 3 `16:34–27:30` | `Study ready (panel pass pending)` |
 
 **Production order note:** Comics Lane Truth's locked slate still starts with *Secret Wars* (2015) #1 and the rest of that run. This saga plan is the long Doctor Doom map. It does not jump the Secret Wars issue-by-issue queue. When a saga episode reuses Secret Wars panels, capture once and share across the flywheel.
 
@@ -788,24 +788,102 @@ Verified canon: *Secret Wars* (2015) #6, #7, #9. Frame the Maker's end as a clea
 
 ### Ep 10 — Modern finale (*Blood Hunt* → *One World Under Doom*)
 
-**Status:** `Queued`  
-**Recap:** Part 3, Ch 10 (`16:31`)  
-**Issues:** *Blood Hunt* #1–5; *One World Under Doom* #1–9
+**Status:** `Study ready (panel pass pending)`  
+**Recap:** Part 3, Ch 10 (`16:31`); verified story beats `16:34–27:30`  
+**Issues:** *Blood Hunt* #1–5 (2024); *One World Under Doom* #1–9
 
-**Core canon promise:** Doom takes the Sorcerer Supreme mantle in *Blood Hunt*, then *One World Under Doom* #1–9, leading into *Avengers: Doomsday* conversation on the What-If channels only.
+**Core canon promise:** Doom takes the Sorcerer Supreme mantle in *Blood Hunt*, rules one world under Latveria, loses Valeria by accident, and trades his life to revive her.
 
-**Read / share on Marvel Comics App**
+**Verification note:** These beats are locked from Marvel Recap Part 3. Exact page and panel numbers still need a Marvel Comics App pass before scripting. Quote the recap lines only after that pass confirms the comic lettering.
 
-| Issue | Why it is on the slate |
-|---|---|
-| *Blood Hunt* #1–5 | Doom takes the Sorcerer Supreme mantle |
-| *One World Under Doom* #1–9 | Doom vs everyone; modern finale of the recap |
+**Lane split:** Comics Lane Truth tells the comic events only. Multiverse What Ifs may pair a verified comic beat with a labeled *Doomsday* hook after a market check. Do not narrate *Doomsday* plot as *One World Under Doom* canon. Keep Valeria's death and the prison drain non-graphic.
 
-**Lane split:** Comics Lane Truth tells the comic events only. Multiverse What Ifs may pair a verified comic beat with a labeled *Doomsday* hook after a market check. Do not narrate *Doomsday* plot as *One World Under Doom* canon.
+#### 10.1 *Blood Hunt* (2024)
 
-**Station 1 still owes:** page-level pass of both events; confirm the Sorcerer Supreme transfer; confirm *One World Under Doom* issue titles and ending before any Doomsday-adjacent What-If.
+- Varnae, possessing Blade, blots out the sun with Darkforce.
+- The Bloodcoven downs Thor.
+- Moon Knight, the resurrected Thor, and the Avengers fight back.
+- Strange gives Doom the Sorcerer Supreme title and a piece of his soul, on the condition that Doom returns it. *"All hail the Sorcerer Supreme."* / *"No. All hail Doom."*
+- Doom repels the Darkforce, refuses to return the mantle (*"only just begun saving the world"*), and declares himself Superior Sorcerer Supreme and Emperor of the World.
 
-**CLT working title options (<= 40 chars):** `When Doctor Doom Became Sorcerer` (32); `One World Under Doctor Doom` (27).
+#### 10.2 *One World Under Doom*
+
+- World leaders unite Earth under Latveria: no war, universal healthcare, free education.
+- Doom and the Doom Dinosaur wipe out Hydra, Baron Zemo, and the Red Skull in one day.
+- Valeria asks why. Doom says *"glory."* Only Doom is qualified to unify the world.
+- The Fantastic Four attack at the UN. Doom cures the Thing back into human Ben Grimm.
+- Heroes team with the Masters of Evil to ambush Doom in Latveria and find he used diplomacy, not mind control.
+
+#### 10.3 Dormammu and the dark secret
+
+- Dormammu invades Manhattan, strips Doom's armor, and shatters his bones. Doom rises: *"Doom. Never. Fails!!!"* He summons the Avengers to banish Dormammu.
+- During a televised debate with Reed, the heroes expose Doom's hidden prison, which drains Latverian citizens, including children, to power his magic.
+
+#### 10.4 Finale
+
+- Reed fights as "Scientist Supreme."
+- Doom mimics Scarlet Witch's *"no more mutants"* spell on the X-Men.
+- Doom tanks a Stormbreaker-wielding Thing.
+- Doom locks a fixed moment in time and accidentally impales and kills Valeria Richards.
+- Doom summons the Living Tribunal to be *"fully seen,"* trades his life, titles, planet, and soul to revive Valeria, and crumbles to dust in Reed's lab, leaving his mask and last will.
+
+This is the season closer. Ep 8's Valeria bond ends here: Doom gives up the world to bring her back.
+
+#### 10.5 Comics Lane Truth long-form (8–10 min)
+
+**Recommended title:** `One World Under Doctor Doom` (27)
+
+Other title options: `When Doom Became Sorcerer Supreme` (33); `Doom Traded Everything for Valeria` (34).
+
+**Lane rules:** strict canon, real *Blood Hunt* and *One World Under Doom* panels, zero hypotheticals, zero Doom closer, zero Subscribe CTA, story-specific closer.
+
+**0:00–0:10 cold-open hook:** Open on Doom refusing to return the Sorcerer Supreme mantle. End goal: how he took the world, and what he paid to bring Valeria back.
+
+**Quest #1:** To see why Strange handed Doom the title, go back to the day the sun went out.
+
+| Ch | Chapter | Micro-payoff | Plain-English stakes | End cliffhanger |
+|---|---|---|---|---|
+| 1 | The Sun Goes Out | Varnae blots out the sun. Bloodcoven downs Thor. Moon Knight, resurrected Thor, and the Avengers fight back. | The world is dark, and the usual heroes are losing. | Strange needs a sorcerer strong enough to hold the line. |
+| 2 | All Hail Doom | Strange gives Doom the mantle and a piece of his soul, on condition Doom returns it. Doom repels the Darkforce and keeps the title. | The man who saved the sky will not give the power back. | Doom declares himself emperor of the world. |
+| 3 | One World Under Latveria | Nations unite. Doom and the Doom Dinosaur wipe out Hydra, Zemo, and the Red Skull in one day. Valeria asks why. Doom says glory. | Peace arrives with a tyrant's price. | The Fantastic Four come to the UN. |
+| 4 | The Thing Walks Away Human | Doom cures Ben Grimm. Heroes and the Masters of Evil ambush Doom and find diplomacy, not mind control. | Doom's rule is harder to fight because much of it looks like consent. | Something older than Latveria is coming for Manhattan. |
+| 5 | Doom Never Fails | Dormammu strips the armor and shatters Doom's bones. Doom rises and the Avengers banish Dormammu. | Even broken, Doom will not stay down. | The debate with Reed is about to show the hidden cost. |
+| 6 | The Hidden Prison | Heroes expose the prison draining Latverian citizens, including children, to power Doom's magic. | The glory was paid for in secret. | Reed steps in as Scientist Supreme. |
+| 7 (finale) | Valeria | Doom depowers the X-Men, tanks Stormbreaker Thing, and locks a moment in time. Valeria dies by accident. Doom trades his life, titles, planet, and soul to revive her, then crumbles to dust, leaving the mask and last will. | The emperor who took the world gives it all back for one girl. | Close on the story-specific closer. |
+
+**Story-specific closer:** Doom took the world, lost Valeria by accident, and spent his life, titles, planet, and soul to bring her back.
+
+**Chapter 1 review gate** applies before the rest of the episode is produced.
+
+#### 10.6 Paired Comics Lane Truth Shorts (titles <= 40 chars)
+
+**Short 1 — `When Doom Became Sorcerer Supreme` (33)**  
+Hook: Strange handed Doom the title, and Doom refused to give it back. Beats: the sun goes out; the mantle and the soul-piece; Doom keeps it and claims the world. Closer pumps this same long-form.
+
+**Short 2 — `Doom Cured the Thing` (20)**  
+Hook: Doom turned the Thing back into Ben Grimm. Beats: one world under Latveria; the UN fight; the cure. Closer pumps this same long-form.
+
+**Short 3 — `Doom Traded Everything for Valeria` (34)**  
+Hook: Doom killed Valeria by accident, then spent his life to revive her. Beats: the hidden prison; the frozen moment; the Living Tribunal trade and the mask left behind. Closer pumps this same long-form.
+
+#### 10.7 Multiverse What Ifs + Multiverso pitches
+
+Two pitches. Every pitch starts with **Canon vs. Twist**. Doom stays central and gets the last word. Reuse the same real panels plus MCU clips. Spanish titles stay **<= 40 characters**. Multiverso mirrors the chosen English pitch.
+
+**Pitch A — `What If Doom Gave the Mantle Back?` (34)**  
+Spanish mirror title: `¿Y Si Doom Devolvía el Manto?` (29)  
+**Canon vs. Twist:** In canon Doom refuses to return the Sorcerer Supreme mantle and declares himself emperor. **Twist:** Doom returns the mantle to Strange, and the world still crowns him emperor because the nations already chose Latveria.
+
+**Pitch B — `What If Valeria Never Died?` (27)**  
+Spanish mirror title: `¿Y Si Valeria Nunca Moría?` (26)  
+**Canon vs. Twist:** In canon Doom accidentally kills Valeria and trades his life, titles, planet, and soul to revive her. **Twist:** Valeria lives, Doom keeps the throne, and Reed has to stop a living emperor.
+
+#### 10.8 Open items before scripting Ep 10
+
+1. Marvel Comics App page pass of *Blood Hunt* #1–5 and *One World Under Doom* #1–9.
+2. Confirm the quoted recap lines against the comic lettering before they go on screen.
+3. Confirm how Valeria dies and how the prison drain is drawn, so the narration stays accurate and non-graphic.
+4. Gabriel picks the Comics Lane Truth title and which What-If pitch to develop. Then Station 1 writes Chapter 1 only.
 
 ---
 
@@ -860,7 +938,7 @@ Shorts still follow each channel's Style Guide for length, captions, and packagi
 
 ## 6. Open items before the next script
 
-1. Page-level Marvel Comics App pass for every `Study ready` episode before scripting, including Ep 5 *Children's Crusade* #1–9 and Ep 9A *Secret Wars* (1984) #1–12.
+1. Page-level Marvel Comics App pass for every `Study ready` episode before scripting, including Ep 5 *Children's Crusade* #1–9, Ep 9A *Secret Wars* (1984) #1–12, and Ep 10 *Blood Hunt* #1–5 plus *One World Under Doom* #1–9.
 2. Station 1 page pass for *New Avengers* (2013) #31–33 before Ep 9B scripts. This is the high-priority bridge.
 3. Station 1 page pass for *Infamous Iron Man* #1–12 before Ep 4C.
 4. Gabriel picks: *Triumph and Torment* as the first non-Secret-Wars flagship or not; publication order vs recap order for Camelot; whether Ep 5 leads with the wedding; which 9A or 9B What-If pitch to develop.
@@ -877,13 +955,14 @@ Marvel Recap spine:
 - Marvel Entertainment, [*Doctor Doom's Greatest Enemies*](https://www.youtube.com/watch?v=s7ar4QqzAZs)
 - Marvel Entertainment, [*Doctor Doom Is the Godfather of Valeria… Richards?!*](https://www.youtube.com/watch?v=lf7GPEPn9yg)
 
-Station 1 dossiers and approved beats used for Ep 3, Ep 4 Camelot / 2093, Ep 5, Ep 9A, Ep 9B, and Ep 9C:
+Station 1 dossiers and approved beats used for Ep 3, Ep 4 Camelot / 2093, Ep 5, Ep 9A, Ep 9B, Ep 9C, and Ep 10:
 
 - *Triumph and Torment* study dossier, December 22, 2026: canon beats, corrections, CLT outline, What-If pitches A–E.
 - *Secret Wars* study slate, December 22, 2026: overlap check, five What-If pitches, three Comics Lane Truth next beats. Used for Ep 9C.
 - Doom & Scarlet Witch / *Children's Crusade* study dossier, December 22, 2026: issue-by-issue beats, canon corrections, Marvel Recap `20:55–24:56` check, MCU market context, CLT outline, What-If pitches A–C.
 - Gabriel-approved *Secret Wars* (1984) beats, December 23, 2026: Marvel Recap Part 3 `07:06–11:26`, Kang / Cap / Ultron / Galactus / Beyonder / Klaw arc, Comics Lane Truth walkthrough, What-If pitches A–C. Used for Ep 9A. Panel pass still pending.
 - Gabriel-requested *Time Runs Out* bridge, December 23, 2026: Beyonders' Molecule Man experiment, the one-kill-one-universe rule, Rabum Alal's hunt, and the bomb turned on the Beyonders. Used for Ep 9B. Status remains `Queued — high priority bridge` until the page pass.
+- Marvel Recap Part 3 `16:34–27:30` beats for *Blood Hunt* and *One World Under Doom*, December 23, 2026. Used for Ep 10. Panel pass still pending.
 
 Comic canon already filed in-repo:
 
