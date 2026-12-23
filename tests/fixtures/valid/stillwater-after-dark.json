@@ -1,0 +1,35 @@
+{
+  "channel_slug": "stillwater-after-dark",
+  "episode_id": "alpine-chalet-short-example",
+  "language": "en",
+  "format": "short",
+  "speakers": [],
+  "dialogue": [],
+  "closer": null,
+  "video": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "widescreen_framing": "full_bleed_9x16_subject_centered",
+    "clips": [
+      {
+        "id": "chalet-01",
+        "source_aspect": "16:9",
+        "framing": "full_bleed_9x16_subject_centered"
+      }
+    ]
+  },
+  "audio": {
+    "music_source": "original_royalty_free",
+    "qa_report": {
+      "passed": true,
+      "integrated_lufs": -14.1,
+      "true_peak_dbtp": -1.4
+    }
+  },
+  "title": "Alpine Chalet Fireplace Snow",
+  "thumbnail": {
+    "desktop_safe_center_zone": true,
+    "top_margin_pct": 18,
+    "bottom_margin_pct": 18
+  }
+}
