@@ -18,5 +18,8 @@
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)
 - Runbook: [RUNBOOK.md](RUNBOOK.md)
 - Canon bible: [Secret Wars (2015) Master Bible](../../docs/SECRET_WARS_2015_BIBLE.md)
+- Saga roadmap: [Doctor Doom Saga Plan](../../docs/DOCTOR_DOOM_SAGA_PLAN.md)
+- Doctor Doom research bank: [docs/research/doctor-doom](../../docs/research/doctor-doom/README.md)
+- Mister Sinister study: [Mister Sinister Saga Study](../../docs/MISTER_SINISTER_SAGA_STUDY.md)
 - Machine config: [channel.json](channel.json)
 - Earlier best practices: [cuztomizer/nuvo-cuts -> multiverse-what-ifs/best-practices](https://github.com/cuztomizer/nuvo-cuts/tree/main/multiverse-what-ifs/best-practices)
