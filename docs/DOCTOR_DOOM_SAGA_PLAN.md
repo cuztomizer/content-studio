@@ -57,13 +57,13 @@ Video: [Doctor Doom's Greatest Enemies](https://www.youtube.com/watch?v=s7ar4Qqz
 | **Ch 4 — Doom vs. Mephisto / *Triumph and Torment*** | `00:00` | Cynthia's soul, the Sorcerer Supreme contest, the descent into Hell | Ep 3 |
 | **Ch 5 — Doom vs. Iron Man / Camelot / 2093 / *Infamous Iron Man*** | `06:49` | *Doomquest*, *Recurring Knightmare*, Doom later wearing the Iron Man armor | Ep 4 |
 | **Ch 6 — Doom vs. X-Men** | `13:27` | Latveria, mutant power, Doom using or hunting the X-Men | Ep 7 |
-| **Ch 7 — Doom vs. The Avengers** | `17:51` | Doom against Earth's assembled heroes, including *Emperor Doom* | Ep 7 |
+| **Ch 7 — Doom vs. The Avengers** | `17:51` | Doom against Earth's assembled heroes, including *Emperor Doom*. Doom & Wanda sit inside this chapter at `20:55–24:56` as a ~4 min summary | Ep 7 / Ep 5 |
 
 Studio expansions that sit on this same enemies stretch, after the Iron Man chapter and before the X-Men / Avengers pairing:
 
 | Expansion | Why it is on the slate | Studio episode |
 |---|---|---|
-| Doom & Scarlet Witch, *The Children's Crusade* | Wanda's amnesia in Latveria, the interrupted wedding, the Life Force | Ep 5 |
+| Doom & Scarlet Witch, *The Children's Crusade* | Wanda's amnesia in Latveria, the wedding set for the next day, the Life Force. Marvel Recap covers this only briefly inside Ch 7 | Ep 5 |
 | Red Onslaught & the Inversion, *AXIS* | Doom and Scarlet Witch cast the inversion spell | Ep 6 |
 
 ### Part 3 — Doctor Doom Is the Godfather of Valeria… Richards?!
@@ -90,7 +90,7 @@ Read and share these issues on the Marvel Comics App. One studio episode can cov
 | **2** | Doom vs. Namor & Black Panther | *Fantastic Four* #6; *Doomwar* #1–6 | Ch 2–3 | `Queued` |
 | **3** | Doom vs. Mephisto (*Triumph and Torment*) | *Doctor Strange & Doctor Doom: Triumph and Torment* (1989 OGN); backstory: *Fantastic Four Annual* #2, *Astonishing Tales* #8, *Books of Doom* #1–6 | Ch 4 | `Study ready` |
 | **4** | Doom vs. Iron Man (Camelot, 2093 & *Infamous Iron Man*) | *Iron Man* #149–150; *Iron Man* #249–250; *Infamous Iron Man* #1–12 | Ch 5 | `Study ready` for Camelot / 2093; *Infamous Iron Man* still needs a page pass |
-| **5** | Doom & Scarlet Witch ("Almost Got Married") | *Avengers: The Children's Crusade* #1–9 | Part 2 expansion | `Research in progress (deep-dive dossier incoming)` |
+| **5** | Doom & Scarlet Witch ("Almost Got Married") | *Avengers: The Children's Crusade* #1–9; aftermath: *AXIS* #3, #6, #8–9; *Avengers World* #15–16 | Part 2 expansion; Recap Part 2 `20:55–24:56` | `Study ready` |
 | **6** | Red Onslaught & the Inversion (*AXIS*) | *Avengers & X-Men: AXIS* #1–9 | Part 2 expansion | `Queued` |
 | **7** | Doom vs. X-Men & the Avengers | *Uncanny X-Men* #145–147; *Fantastic Four vs. the X-Men* #1–4; *Marvel Graphic Novel: Emperor Doom* (1987) | Ch 6–7 | `Queued` |
 | **8** | Uncle Doom & Valeria Richards | *Fantastic Four* (1998) #54, #67–70 (*Unthinkable*); *Fantastic Four* #600–611 | Ch 8 | `Queued` |
@@ -329,55 +329,132 @@ Publication order puts Doomquest (1981) before *Triumph and Torment* (1989). Sag
 
 ### Ep 5 — Doom & Scarlet Witch ("Almost Got Married")
 
-**Status:** `Research in progress (deep-dive dossier incoming)`  
-**Issues:** *Avengers: The Children's Crusade* #1–9  
-**Core canon promise (unverified until the dossier lands):** Wanda's amnesia in Latveria, the interrupted wedding to Doom, the Life Force reveal, Doom stealing the Life Force.
+**Status:** `Study ready`  
+**Issues:** *Avengers: The Children's Crusade* #1–9 (2010–2012, Allan Heinberg & Jim Cheung). Aftermath: *Avengers & X-Men: AXIS* #3, #6, #8–9 and *Avengers World* #15–16.  
+**Core canon promise:** Wanda's amnesia in Latveria, the wedding set for the next day, the Life Force reveal, Patriot's arrow, Doom taking the Life Force, the second proposal, and the overload that burns Doom back to his scarred self.
 
-Do not script this episode until Station 1 files the deep-dive dossier. The tables below are the empty structure that dossier must fill.
+**Station 1 verification level:** Cross-checked across Marvel Database, Comics Archeology, Marvel Heroes Library, and uncannyxmen.net. Page and panel numbers are **not** locked. Before any script, Station 1 does a page-level pass in the Marvel Comics App. Scene cues below name scenes, not page numbers. Dialogue is paraphrased until that pass confirms exact lines.
 
-#### 5.1 Source lock
+**Marvel Recap coverage:** Part 2, *Doctor Doom's Greatest Enemies*, does cover Doom & Wanda. The segment sits inside **"Doom VS The Avengers"** (chapter start `17:51`) and runs about **`20:55–24:56`**. The same narration appears in the Parts 1–3 compilation at about `48:43–52:44`. Marvel gave it a **~4-minute summary**, not a chapter of its own. The wedding dress, the Life Force backstory, Doom's second proposal, Patriot's arrow, and Doom's final denial are compressed or left out. Do not pitch this episode as "Marvel never told this story."
 
-| Field | Value |
+#### 5.1 Corrections that stay locked
+
+1. **Lead-in issues.** *Young Avengers Presents* #3, *Uncanny X-Men* #526, and *Mighty Avengers* #29 are background only. None of them spots Wanda in Latveria. The real trail is *Children's Crusade* #2: the search finds "Wanda" in Wundagore, she is a **Doombot**, and that points everyone to Latveria. *CC* #3 has Wiccan sneak into Castle Doom and find the real Wanda.
+2. **No altar scene.** The wedding **never happens on panel**. In #3 Wanda says she is getting married *tomorrow*, and Doom is her betrothed. In #4 she appears **in her wedding dress**, says everything felt "too perfect," and leaves with Wiccan. The wedding is pre-empted before the ceremony. Do not script an altar scene unless the page pass finds one.
+3. **Patriot fires the arrow.** In #7, Patriot grabs Kate Bishop's bow and fires an incendiary arrow meant for Doom. It hits **Wanda**. The spell breaks, and the Life Force ends up in Doom. Marvel Recap credits Wiccan with the warning. The comic credits Patriot.
+4. **Life Force overload, not a recap verdict.** Marvel Recap says the Life Force "judged him unworthy." The issue synopses show Doom greedily drawing in *more* power from the reopened portal. The unstable energy overwhelms him and burns him back to his scarred self. Scripts describe the overload. The "judged unworthy" line may be mentioned only as the recap's interpretation.
+5. **Doom's feelings stay ambiguous.** In #7 Doom admits he first hoped to take Wanda's lost power, and insists they fell in love. In #8, after losing the power, he claims he never loved her and that he made her destroy the Avengers and the mutants. Comics Archeology reads the #8 claim as Doom taking the blame. Comics Lane Truth presents both of Doom's statements and leaves the question open.
+6. **Face healing.** At the end of #7 Doom's mask falls away and his scarred face is healed. Marvel Heroes Library adds that his green garb turns white. In #8 he is scarred again once the power leaves him.
+7. **Second proposal.** After taking the power, Doom asks Wanda to marry him again. She agrees **only if he gives up the Life Force**. He refuses.
+8. **Who dies.** Scott Lang survives. **Cassie Lang / Stature** dies in #8. #9 has no Doom on panel.
+9. **Recap inaccuracies to avoid.** The recap says the plan was to give the Life Force to Doom so he could complete the spell. In the comics, Wanda and Wiccan cast with Doom, and Doom ends up with the power after the spell is broken. The recap says Wanda was "restored to normal." She loses the Life Force power, and the X-Men still blame her.
+
+#### 5.2 Lead-ins (background only)
+
+| Issue | Beat |
 |---|---|
-| Series | *Avengers: The Children's Crusade* |
-| Issues | #1–9 |
-| Marvel Comics App | Confirm availability and viewer IDs in the signed-in reader |
-| Related recap | Part 2 enemies stretch; not a named recap chapter |
-| Page pass | Not started |
+| *Young Avengers Presents* #3 (2008) | Billy and Tommy search Genosha, Wundagore, and Cresskill. No Latveria. |
+| *Mighty Avengers* #29 (2009) | A fake "Scarlet Witch" attacks the Young Avengers. Ronin's kiss proves she is not Wanda. |
+| *Uncanny X-Men* #526 (2010) | Magneto learns Wiccan and Speed may be his grandsons. Sets up Magneto in *CC* #2. |
 
-#### 5.2 Canon beat table (populate from the dossier)
+#### 5.3 Issue-by-issue canon (*Children's Crusade* #1–9)
 
-| # | Beat | Issue | Scene cue / page | Verified? |
+| Issue | Verified beats | Scene cue (page # TBD in page pass) |
+|---|---|---|
+| **#1** | Young Avengers fight the Sons of the Serpent. Wiccan's power surge knocks them out. The Avengers fear "another Scarlet Witch." Recap of Wanda's breakdown, *Disassembled*, and *House of M*. Stature suggests finding Wanda. Magneto arrives. | Wiccan's power surge; Magneto's arrival |
+| **#2** | Magneto helps find Wanda. Wiccan teleports the team to **Wundagore**. Quicksilver throws stakes. One impales a woman who looks like Wanda. **She is a Doombot.** | Wundagore search; Doombot reveal |
+| **#3** | Wiccan sneaks into Castle Doom, disguises himself as Wanda, and is attacked by the real Wanda. **Wanda says she is getting married tomorrow. Doom walks in as her betrothed.** | Wiccan disguised as Wanda; the "married tomorrow" reveal |
+| **#4** | Doom says Wanda is there of her own free will and tells her it is not too late to reconsider. **Wanda, in her wedding dress, finds Wiccan** and wants to know who she was. Outside, the heroes fight. Wolverine seizes Wanda. **Iron Lad** blasts him away. | Doom vs Wiccan; Wanda in the wedding dress; Iron Lad's blast |
+| **#5** | Magneto tackles Doom. Iron Lad takes the Young Avengers and Wanda into the timestream, back to just before *Disassembled*. Cassie reaches Scott Lang. They return with Wanda and Scott. **Wanda remembers who she is.** | Magneto vs Doom; Cassie hugging her father; Wanda's memory returning |
+| **#6** | **No Doom on panel.** Wanda briefly relapses. Wiccan reaches her and tells her he and Speed are her sons reborn. Wanda restores Rictor's mutant powers. The X-Men arrive. | Wanda's relapse; Rictor re-powered |
+| **#7** | Wanda takes the Young Avengers back to Castle Doom. **Life Force reveal:** she asked Doom for help after her sons died; the Life Force overwhelmed her. Doom admits he first wanted her power and says they fell in love. **Patriot's arrow hits Wanda.** Doom's mask falls. A healed, glowing Doom has taken the Life Force. | Life Force flashback; Patriot's arrow; mask falling |
+| **#8** | Empowered Doom proposes again. Wanda agrees only if he surrenders the Life Force. He refuses. Doom offers miracles, then grows giant. Scott Lang distracts him and survives. **Cassie strikes Doom and dies.** Wanda and Wiccan reopen the portal. Doom draws in more power, it overwhelms him, and he returns to his scarred self. He claims he never loved Wanda and leaves. | Second proposal; giant Doom; Cassie striking Doom; portal overload; last page |
+| **#9** | **No Doom on panel.** Scott mourns Cassie. Cyclops lets Wanda live to atone. Wanda refuses to rejoin the Avengers. The Young Avengers disband. | Scott holding Cassie; the statues |
+
+#### 5.4 Aftermath: *AXIS* and *Avengers World*
+
+These beats belong to the Doom & Wanda thread. Ep 6 still owns the full *AXIS* #1–9 walkthrough.
+
+- ***AXIS* #3:** Doom and Scarlet Witch cast a spell to drive Professor X's mind out of Red Onslaught. It backfires and **inverts** heroes and villains.
+- ***AXIS* #6:** Inverted Doom wants to make Latveria a democracy. Inverted Wanda attacks him over *House of M*. Quicksilver and Magneto stop her.
+- ***AXIS* #8:** Wanda wrecks Doomstadt. Doom returns with the resurrected Doctor Voodoo, whose brother Daniel possesses Wanda.
+- ***Avengers World* #15–16:** Doom has Valeria recruit Avengers to lure Wanda into a trap. In #16, inverted Doom is tempted to heal his own face and instead **resurrects Cassie Lang**.
+- ***AXIS* #9:** Doom and the possessed Wanda help cast the re-inversion spell.
+
+Do not claim a Doom–Wanda romance beat in *Secret Wars* (2015), *Trial of Magneto*, or *One World Under Doom* without a later page check. The only *One World Under Doom* link in this pass is Marvel Recap Part 3's line that Doom depowers the X-Men "mimicking" M-Day.
+
+#### 5.5 December 2026 MCU market context
+
+- ***VisionQuest* finale post-credits (reported November 11, 2026):** The scene replays Wanda buried under Mount Wundagore. Green magic lifts the rubble, and a hooded figure says Wanda's power will be his. Outlets identify him as Doctor Doom. Billy and Tommy are left looking for their mother.
+- ***Avengers: Doomsday* (opened December 18, 2026):** Published ending explainers report Wanda frozen in stasis in Doom's vault. Doom says no one gave him more difficulty than the Scarlet Witch. The Latverian witches are not revealed to be Wanda.
+- **Fan expectation:** outlets are already speculating toward a partial *Children's Crusade* lane: Doom holding an amnesiac Wanda, with Billy and Tommy searching. What-If pitches must diverge from both the comic and that expectation. The freshest unused angles are **the wedding itself** and **Wanda's choice**.
+- **Clip vault:** Wanda footage currently lives inside the *Multiverse of Madness* trailer. Dedicated *VisionQuest* or *Doomsday* Wanda shots are a later Station 2 sourcing task, and only from official sources.
+- **Existing Multiverse What Ifs overlap:** Zombie Wanda vs God Emperor Doom, and "Doctor Doom Raised Wanda's Twins." The pitches below avoid both.
+
+Movie beats stay on Multiverse What Ifs / Multiverso. Comics Lane Truth stays on the comic.
+
+#### 5.6 Comics Lane Truth long-form (8–10 min)
+
+**Recommended title:** `Doctor Doom & Scarlet Witch: The Wedding` (40)
+
+Other title options: `Doom & Wanda: The Wedding That Never Was` (40); `Scarlet Witch Was Engaged to Doctor Doom` (40); `Children's Crusade: Doom & Scarlet Witch` (40).
+
+**Thumbnail concept (Station 4 owns design; real Cheung panels only):** Wanda in the wedding dress beside Doom in Castle Doom (#4), or Doom's mask falling as the healed Doom rises (#7). One focal pairing. Minimal text.
+
+**0:00–0:10 cold-open hook (something goes wrong immediately):** Open on the #7 panel of Doom's iron mask falling, with the healed, glowing Doom overhead. End goal: whether the wedding happens, and who walks away with Wanda's power.
+
+**Quest #1 (right after the hook):** To find out how Wanda ended up in Castle Doom, go back to the sons who went looking for her. Cut to *CC* #1.
+
+| Ch | Chapter | Micro-payoff | Plain-English stakes | End cliffhanger |
 |---|---|---|---|---|
-| 1 | Wanda's amnesia in Latveria | TBD | TBD | No |
-| 2 | Doom and Wanda's interrupted wedding | TBD | TBD | No |
-| 3 | Life Force reveal | TBD | TBD | No |
-| 4 | Doom stealing the Life Force | TBD | TBD | No |
-| 5 | Aftermath for Wanda, Doom, and the Young Avengers | TBD | TBD | No |
+| 1 | The Sons Who Went Looking (#1–2) | Wiccan's surge scares the Avengers. Magneto joins. The "Wanda" in Wundagore is a Doombot. | Two boys who may be Wanda's lost sons go looking for a mother the Avengers want dead. | If that was not Wanda, who put a robot in her place? |
+| 2 | The Bride in Castle Doom (#3) | Wiccan sneaks in disguised as Wanda. She says she is getting married tomorrow. Doom walks in. | Wanda has no memory, and she is about to marry Doom. | Wiccan came to rescue his mother. Is Doom her captor, or her betrothed? |
+| 3 | The Wedding Dress (#4) | Wanda, in her wedding dress, wants her past. Wolverine grabs her. Iron Lad saves her. | If Wanda learns who she was, the wedding falls apart. | The wedding never happens. A boy from the future wants to go back to the day everything broke. |
+| 4 | Back to the Day It Broke (#5–6) | Magneto tackles Doom. Iron Lad's time jump. Cassie reaches Scott. Wanda remembers, then restores Rictor. | Wanda gets her mind back, and a dead father comes home alive. | The X-Men want her punished. Wanda goes to Doom. |
+| 5 | The Life Force (#7) | Life Force flashback. Doom says they fell in love. Patriot's arrow hits Wanda. | Was Doom her savior or the man who broke her? Even Wanda cannot fully remember. | Wanda wakes. The power is gone. Doom's mask falls from above. |
+| 6 | Doom's Second Proposal (#8, first half) | Healed Doom proposes again. Wanda says yes if he gives up the power. He refuses, then grows giant. | Wanda turns a second chance into a test. Doom fails it. | Wanda and Wiccan need a distraction. Cassie's father volunteers. |
+| 7 (finale) | The Power That Burned Doom (#8–9) | Scott survives. Cassie dies. The portal overload burns Doom back to his scarred self. He denies he ever loved Wanda. #9: Scott mourns, Wanda walks away, the Young Avengers disband. | Doom loses the power. The woman he wanted to marry hears him deny the love. The cost is Cassie's life. | Close on the story-specific closer. |
 
-#### 5.3 Comics Lane Truth outline (populate after verification)
+**Story-specific closer:** The wedding never happened. Wanda walked away to redeem herself, and Scott Lang was left holding the daughter he had just gotten back.
 
-| Ch | Working title | Micro-payoff | Stakes | Cliffhanger |
-|---|---|---|---|---|
-| Hook | First 10s: something going wrong | TBD | TBD | — |
-| Quest #1 | Right after the hook | TBD | TBD | TBD |
-| 1 | TBD | TBD | TBD | TBD |
-| Finale | Biggest moment saved | TBD | TBD | Story-specific closer |
+**Optional later pointer, only after an AXIS episode is live:** Years later, in *AXIS*, the same Doom would use Wanda's power to bring Cassie Lang back.
 
-**Working title hold (<= 40 chars):** `Doom and Wanda Almost Married` (29)
+**Runtime target:** about 8.5–9.5 min. Keep Cassie's death non-graphic. Keep the Life Force question open.
 
-#### 5.4 What-If pitches (populate after Canon vs. Twist check)
+#### 5.7 Paired Comics Lane Truth Shorts (titles <= 40 chars)
 
-| Pitch | Canon vs. Twist | Title (<= 40) | Status |
-|---|---|---|---|
-| A | TBD | TBD | Waiting on dossier |
-| B | TBD | TBD | Waiting on dossier |
+**Short 1 — `Scarlet Witch Was Engaged to Doom` (33)**  
+Hook: Wiccan found his mother. She told him she is getting married tomorrow. Beats: Doombot Wanda, then Latveria; amnesia and Doom as betrothed; wedding dress, and the wedding never happens. Closer pumps this same long-form.
 
-#### 5.5 Open items
+**Short 2 — `Doom Proposed to Wanda Twice` (28)**  
+Hook: Doctor Doom asked the Scarlet Witch to marry him a second time. Beats: first wedding set before her memory returned; Life Force, healed face, second proposal; she says yes if he gives up the power, and he refuses. Closer pumps this same long-form.
 
-1. Station 1 deep-dive dossier: issue-by-issue beats, corrections, panel cues, CLT outline, What-If pitches.
-2. Confirm *Children's Crusade* reading order against *House of M* only as cited prelude, never as a substitute for #1–9.
-3. Chapter 1 review gate before full production.
+**Short 3 — `How Doom Lost Wanda's Power` (27)**  
+Hook: Doom finally had the Scarlet Witch's power, and it burned him. Beats: Patriot's arrow; giant Doom and Cassie; portal overload and Doom's denial. Closer pumps this same long-form.
+
+#### 5.8 Multiverse What Ifs + Multiverso flywheel pitches
+
+Every pitch starts with **Canon vs. Twist**. Doom stays central and gets the last word. Reuse the same real *Children's Crusade* panels plus vault clips. Never a straight canon retelling. Do not pitch "Doom captures Wanda": that is already the live MCU expectation. Change the wedding or Wanda's choice. Spanish titles below are shortened to the studio **<= 40 character** lock. Multiverso mirrors the chosen English pitch.
+
+**Pitch A — `What If Wanda Married Doctor Doom?` (34)**  
+Spanish mirror title: `¿Y Si Wanda Se Casaba Con Doom?` (31)  
+**Canon vs. Twist:** In canon (*CC* #4–5) Wanda leaves in her wedding dress to learn her past, and Iron Lad's time jump ends the engagement before the ceremony. **Twist:** the wedding goes ahead. Wanda marries Doom with her memory still gone, and when Wiccan later restores it, she has to choose between her sons and her husband.
+
+**Pitch B — `What If Wanda Said Yes to Doom?` (31)**  
+Spanish mirror title: `¿Y Si Wanda Le Decía Que Sí a Doom?` (35)  
+**Canon vs. Twist:** In canon (*CC* #8) the empowered Doom proposes again, and Wanda agrees only if he gives up the Life Force. He refuses. **Twist:** Wanda says yes with no condition and becomes Doom's queen, then secretly works with Wiccan from inside the throne to drain the Life Force.
+
+**Pitch C — `What If the Life Force Chose Doom?` (34)**  
+Spanish mirror title: `¿Y Si La Fuerza Vital Elegía a Doom?` (36)  
+**Canon vs. Twist:** In canon (*CC* #8) Doom draws extra power from the reopened portal, it overwhelms him, and he burns back to his scarred self. **Twist:** the Life Force stays with Doom, and the empowered Doom offers Wanda her sons' original lives if she rules beside him. Keep Cassie's death off-screen or implied.
+
+#### 5.9 Open items before scripting Ep 5
+
+1. Page-level Marvel Comics App pass of *CC* #1–9: wedding-dress panel, Doom's entrance in #3, Life Force flashback, mask falling, second proposal, portal overload, Doom's denial. Confirm exact dialogue before quoting any line on screen.
+2. Confirm on the page that no wedding ceremony or altar scene is drawn.
+3. Confirm on the page how Cassie dies and how Scott survives, so the narration stays accurate and non-graphic.
+4. Gabriel picks the Comics Lane Truth title and the What-If pitch. Then Station 1 writes Chapter 1 only, for review.
+5. Station 2 decides whether to source official *VisionQuest* or *Doomsday* Wanda footage.
 
 ---
 
@@ -389,7 +466,7 @@ Do not script this episode until Station 1 files the deep-dive dossier. The tabl
 
 **Read / share on Marvel Comics App:** *Avengers & X-Men: AXIS* #1–9.
 
-**Station 1 still owes:** page-level pass; confirm who is inverted, how Doom and Wanda cast the spell, and how Brother Voodoo traps inverted Wanda; lock panel cues.
+**Station 1 still owes:** page-level pass of the full *AXIS* #1–9 run. Ep 5 already locks the Doom–Wanda aftermath beats: inversion spell in #3, inverted Wanda attacking Doom in #6, Doctor Voodoo / Daniel possessing Wanda in #8, Cassie Lang's resurrection in *Avengers World* #16, and the re-inversion in #9. Ep 6 still needs its own page pass for Red Onslaught, the full inversion cast, and panel cues.
 
 **CLT working title options (<= 40 chars):** `Doom and Wanda Invert the Heroes` (32); `When Doom Cast the AXIS Spell` (29).
 
@@ -597,12 +674,11 @@ Shorts still follow each channel's Style Guide for length, captions, and packagi
 
 ## 5. Open items before the next script
 
-1. Page-level Marvel Comics App pass for every `Study ready` episode before scripting.
-2. Station 1 deep-dive dossier for Ep 5 (*Children's Crusade*).
-3. Station 1 page pass for *Infamous Iron Man* #1–12 before Ep 4C.
-4. Gabriel picks: *Triumph and Torment* as the first non-Secret-Wars flagship or not; publication order vs recap order for Camelot; which What-If pitches to develop.
-5. Keep Comics Lane Truth's *Secret Wars* (2015) issue queue moving. This saga plan sits beside that queue.
-6. Re-check MCU news before any What-If that leans on *Avengers: Doomsday*.
+1. Page-level Marvel Comics App pass for every `Study ready` episode before scripting, including Ep 5 *Children's Crusade* #1–9.
+2. Station 1 page pass for *Infamous Iron Man* #1–12 before Ep 4C.
+3. Gabriel picks: *Triumph and Torment* as the first non-Secret-Wars flagship or not; publication order vs recap order for Camelot; whether Ep 5 leads with the wedding; which What-If pitches to develop.
+4. Keep Comics Lane Truth's *Secret Wars* (2015) issue queue moving. This saga plan sits beside that queue.
+5. Re-check MCU news before any What-If that leans on *Avengers: Doomsday*, *VisionQuest*, or Wanda in stasis.
 
 ---
 
@@ -614,10 +690,11 @@ Marvel Recap spine:
 - Marvel Entertainment, [*Doctor Doom's Greatest Enemies*](https://www.youtube.com/watch?v=s7ar4QqzAZs)
 - Marvel Entertainment, [*Doctor Doom Is the Godfather of Valeria… Richards?!*](https://www.youtube.com/watch?v=lf7GPEPn9yg)
 
-Station 1 dossiers used for Ep 3, Ep 4 Camelot / 2093, and Ep 9:
+Station 1 dossiers used for Ep 3, Ep 4 Camelot / 2093, Ep 5, and Ep 9:
 
 - *Triumph and Torment* study dossier, December 22, 2026: canon beats, corrections, CLT outline, What-If pitches A–E.
 - *Secret Wars* study slate, December 22, 2026: overlap check, five What-If pitches, three Comics Lane Truth next beats.
+- Doom & Scarlet Witch / *Children's Crusade* study dossier, December 22, 2026: issue-by-issue beats, canon corrections, Marvel Recap `20:55–24:56` check, MCU market context, CLT outline, What-If pitches A–C.
 
 Comic canon already filed in-repo:
 
