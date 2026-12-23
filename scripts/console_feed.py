@@ -54,6 +54,7 @@ never a response body.
 from __future__ import annotations
 
 import argparse
+import functools
 import json
 import os
 import re
@@ -80,6 +81,10 @@ VIEWS_PER_DAY_WINDOW = timedelta(days=7)
 MIN_ELAPSED_DAYS = 1.0
 # The console refuses an "at" older than 7 days; a margin covers the time a backfill takes.
 CONSOLE_MAX_AGE = timedelta(days=7) - timedelta(minutes=30)
+# History read from git: the console's 7-day window, plus the 7-day views/day base of its oldest
+# snapshot, plus slack. data.json gets up to 48 commits a day, so older history is never read.
+HISTORY_WINDOW = timedelta(days=16)
+# The console's body limit, in UTF-16 code units (JavaScript string length), as it measures it.
 MAX_BODY_CHARS = 256 * 1024
 MAX_CHANNELS = 20
 MAX_VIDEOS = 400
@@ -112,6 +117,18 @@ class Version:
     data: dict[str, Any]
     ref: str
 
+    @functools.cached_property
+    def totals(self) -> dict[str, int]:
+        """Each channel's lifetime views as reported (channel_total_views), read once per version."""
+        out: dict[str, int] = {}
+        for channel in self.data.get("channels") or []:
+            slug = channel.get("slug") if isinstance(channel, dict) else None
+            if isinstance(slug, str):
+                total = channel_total_views(self.data, slug)
+                if total is not None:
+                    out[slug] = total
+        return out
+
 
 # ---- time ----
 
@@ -142,32 +159,50 @@ def iso_z(moment: datetime) -> str:
 # ---- history ----
 
 
-def git_versions(repo: Path, rel: str = DATA_REL) -> list[Version]:
-    """Every committed version of `rel`, newest commit first. Empty without git or history."""
+def git_versions(repo: Path, rel: str = DATA_REL, since: datetime | None = None) -> list[Version]:
+    """Committed versions of `rel`, newest commit first: those committed since `since` (all without it).
+
+    One `git log` and one `git cat-file --batch` read every blob, however many commits there are. Empty without git
+    or history.
+    """
+    command = ["git", "-C", str(repo), "log", "--format=%H"]
+    if since is not None:
+        command.append(f"--since={since.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}")
     try:
-        log_out = subprocess.run(
-            ["git", "-C", str(repo), "log", "--format=%H", "--", rel],
+        log_out = subprocess.run([*command, "--", rel], check=True, capture_output=True, text=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return []
+    shas = [line.strip() for line in log_out.splitlines() if line.strip()]
+    if not shas:
+        return []
+    try:
+        blobs = subprocess.run(
+            ["git", "-C", str(repo), "cat-file", "--batch"],
+            input="".join(f"{sha}:{rel}\n" for sha in shas).encode("utf-8"),
             check=True,
             capture_output=True,
-            text=True,
         ).stdout
     except (OSError, subprocess.CalledProcessError):
         return []
     versions: list[Version] = []
-    for sha in (line.strip() for line in log_out.splitlines()):
-        if not sha:
-            continue
+    pos = 0
+    for sha in shas:
+        end = blobs.find(b"\n", pos)
+        if end < 0:
+            break
+        header = blobs[pos:end].split()
+        pos = end + 1
+        if len(header) != 3 or header[1] != b"blob":
+            continue  # "<object> missing": the file did not exist at that commit
+        size = int(header[2])
+        blob = blobs[pos : pos + size]
+        pos += size + 1
         try:
-            blob = subprocess.run(
-                ["git", "-C", str(repo), "show", f"{sha}:{rel}"],
-                check=True,
-                capture_output=True,
-            ).stdout
             data = json.loads(blob.decode("utf-8"))
-        except (OSError, subprocess.CalledProcessError, ValueError):
+        except ValueError:
             continue
         at = parse_refreshed(data) if isinstance(data, dict) else None
-        if at is not None:
+        if at is not None and (since is None or at >= since):
             versions.append(Version(at=at, data=data, ref=sha[:12]))
     return versions
 
@@ -181,6 +216,11 @@ def distinct_versions(versions: Iterable[Version]) -> list[Version]:
 
 
 # ---- mapping ----
+
+
+def utf16_len(text: str) -> int:
+    """Length in UTF-16 code units, as JavaScript and the console's zod `.max()` count it (an emoji is 2)."""
+    return len(text.encode("utf-16-le")) // 2
 
 
 def clip(value: Any, limit: int) -> str | None:
@@ -249,10 +289,10 @@ def channel_total_views(data: dict[str, Any], slug: str) -> int | None:
 
 def views_per_day(slug: str, current: Version, earlier: list[Version]) -> float | None:
     """Lifetime-views change per day against the version about 7 days older (else the oldest), or None."""
-    now_total = channel_total_views(current.data, slug)
+    now_total = current.totals.get(slug)
     if now_total is None:
         return None
-    candidates = [v for v in earlier if v.at < current.at and channel_total_views(v.data, slug) is not None]
+    candidates = [v for v in earlier if v.at < current.at and slug in v.totals]
     if not candidates:
         return None
     candidates.sort(key=lambda v: v.at)
@@ -262,7 +302,7 @@ def views_per_day(slug: str, current: Version, earlier: list[Version]) -> float 
     elapsed_days = (current.at - base.at).total_seconds() / 86_400
     if elapsed_days < MIN_ELAPSED_DAYS:
         return None
-    gained = now_total - (channel_total_views(base.data, slug) or 0)
+    gained = now_total - base.totals[slug]
     if gained < 0:
         return None
     return round(gained / elapsed_days, 1)
@@ -423,11 +463,10 @@ def ingest_url(override: str | None) -> str:
     return url
 
 
-def body_of(payload: dict[str, Any]) -> bytes:
+def body_of(payload: dict[str, Any]) -> tuple[bytes, int]:
+    """The request body, and its size in UTF-16 units as the console measures it."""
     text = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
-    if len(text) > MAX_BODY_CHARS:
-        raise ValueError(f"payload is {len(text)} characters; the console takes at most {MAX_BODY_CHARS}")
-    return text.encode("utf-8")
+    return text.encode("utf-8"), utf16_len(text)
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -458,11 +497,11 @@ def error_code(body: bytes) -> str | None:
     return code if isinstance(code, str) and ERROR_CODE_RE.match(code) else None
 
 
-def post(url: str, token: str, payload: dict[str, Any], opener: Opener = open_without_redirects) -> tuple[int, str | None]:
+def post(url: str, token: str, body: bytes, opener: Opener = open_without_redirects) -> tuple[int, str | None]:
     """POST one snapshot: the HTTP status (0 without a reply) and a short, safe detail for the log."""
     request = urllib.request.Request(
         url,
-        data=body_of(payload),
+        data=body,
         method="POST",
         headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json", "User-Agent": USER_AGENT},
     )
@@ -501,9 +540,9 @@ def load_current(path: Path) -> Version | None:
     return Version(at=at, data=data, ref="working tree")
 
 
-def plan(args: argparse.Namespace) -> list[tuple[Version, list[Version]]] | None:
-    """The versions to send, each with the history before it, oldest first."""
-    history = git_versions(Path(args.repo), args.rel)
+def plan(args: argparse.Namespace, since: datetime | None = None) -> list[tuple[Version, list[Version]]] | None:
+    """The versions to send, each with the history before it, oldest first. History starts at `since`."""
+    history = git_versions(Path(args.repo), args.rel, since)
     current = load_current(Path(args.data))
     if current is None:
         return None
@@ -525,26 +564,34 @@ def main(argv: list[str] | None = None, opener: Opener = open_without_redirects,
     parser.add_argument("--url", default=None, help=f"ingest URL (default ${URL_ENV})")
     args = parser.parse_args(argv)
 
-    jobs = plan(args)
+    moment = now or datetime.now(timezone.utc)
+    jobs = plan(args, moment - HISTORY_WINDOW)
     if jobs is None:
         return EXIT_FAILED
-    moment = now or datetime.now(timezone.utc)
-    sendable: list[dict[str, Any]] = []
+    # Planned in every mode, dry run included: too old or too large is known before anything is sent.
+    sendable: list[tuple[dict[str, Any], bytes]] = []
+    too_large = 0
     for version, earlier in jobs:
-        payload = build_payload(version, earlier)
         if moment - version.at > CONSOLE_MAX_AGE:
-            log(f"skip {version.ref} {summary(payload)}: older than the console's 7-day window")
+            log(f"skip {version.ref} at={iso_z(version.at)}: older than the console's 7-day window")
             continue
-        sendable.append(payload)
+        payload = build_payload(version, earlier)
+        body, size = body_of(payload)
+        if size > MAX_BODY_CHARS:
+            too_large += 1
+            log(f"skip {version.ref} {summary(payload)}: {size} characters, the console takes at most {MAX_BODY_CHARS}")
+            continue
+        sendable.append((payload, body))
 
     if args.dry_run:
-        print(json.dumps(sendable if args.backfill else (sendable[0] if sendable else None), ensure_ascii=False, indent=1))
-        for payload in sendable:
+        payloads = [payload for payload, _ in sendable]
+        print(json.dumps(payloads if args.backfill else (payloads[0] if payloads else None), ensure_ascii=False, indent=1))
+        for payload in payloads:
             log(f"dry run, not posted: {summary(payload)}")
-        return EXIT_OK if sendable else EXIT_FAILED
+        return EXIT_OK if payloads and not too_large else EXIT_FAILED
 
     if not sendable:
-        log("Nothing to send: the data is older than the console accepts")
+        log("Nothing to send: the data is too old or too large for the console")
         return EXIT_FAILED
     token = os.environ.get(TOKEN_ENV, "").strip()
     if not token:
@@ -556,9 +603,9 @@ def main(argv: list[str] | None = None, opener: Opener = open_without_redirects,
         log(str(exc))
         return EXIT_USAGE
 
-    failed = 0
-    for payload in sendable:
-        status, detail = post(url, token, payload, opener)
+    failed = too_large
+    for payload, body in sendable:
+        status, detail = post(url, token, body, opener)
         if status == 202:
             log(f"posted {summary(payload)} -> 202")
             continue

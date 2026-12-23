@@ -264,6 +264,23 @@ class HistoryTests(unittest.TestCase):
         b2 = feed.Version(at=T0 + timedelta(days=1), data=data_at(T0 + timedelta(days=1)), ref="older commit")
         self.assertEqual([v.ref for v in feed.distinct_versions([b1, a, b2])], [a.ref, "newest commit"])
 
+    def test_reads_only_history_since_the_window_start(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            subprocess.run(["git", "init", "-q", str(repo)], check=True)
+            (repo / "docs").mkdir()
+            times = [T0 - timedelta(days=20), T0 - timedelta(days=10), T0]
+            for i, at in enumerate(times):
+                stamp = at.strftime("%Y-%m-%dT%H:%M:%SZ")
+                env = {**os.environ, "GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@example.com", "GIT_COMMITTER_NAME": "t",
+                       "GIT_COMMITTER_EMAIL": "t@example.com", "GIT_AUTHOR_DATE": stamp, "GIT_COMMITTER_DATE": stamp}
+                (repo / "docs" / "data.json").write_text(json.dumps(data_at(at)), encoding="utf-8")
+                subprocess.run(["git", "-C", str(repo), "add", "docs/data.json"], check=True, env=env)
+                subprocess.run(["git", "-C", str(repo), "-c", "commit.gpgsign=false", "commit", "-q", "-m", f"v{i}"], check=True, env=env)
+            since = T0 - feed.HISTORY_WINDOW
+            self.assertEqual([v.at for v in feed.distinct_versions(feed.git_versions(repo, since=since))], times[1:])
+            self.assertEqual(len(feed.git_versions(repo)), 3)
+
     def test_reads_every_committed_version_from_git(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
@@ -383,6 +400,21 @@ class MainTests(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("-> 0 network error (URLError)", err.getvalue())
         self.assertNotIn("console.example.com", err.getvalue())
+
+    def test_an_oversized_payload_is_skipped_in_every_mode_without_a_traceback(self):
+        with patch.object(feed, "MAX_BODY_CHARS", 100):
+            code, out, err = self.run_main("--dry-run")
+            self.assertEqual((code, json.loads(out), self.calls), (1, None, []))
+            self.assertIn("the console takes at most 100", err)
+            code, _, err = self.run_main(env={feed.TOKEN_ENV: "t0k3n"})
+            self.assertEqual((code, self.calls), (1, []))
+            self.assertNotIn("Traceback", err)
+
+    def test_a_version_too_old_for_the_console_is_not_even_built(self):
+        self.now = T0 + timedelta(days=11)
+        with patch.object(feed, "build_payload", wraps=feed.build_payload) as build:
+            code, _, _ = self.run_main(env={feed.TOKEN_ENV: "t0k3n"})
+        self.assertEqual((code, build.call_count), (1, 0))
 
     def test_data_older_than_the_console_window_is_not_sent(self):
         self.now = T0 + timedelta(days=11)
