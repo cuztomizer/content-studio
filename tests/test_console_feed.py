@@ -1,9 +1,14 @@
 """Tests for scripts/console_feed.py, the content feed into the private console.
 
 The payload is checked against tests/fixtures/console_content_payload.schema.json:
-the console's own ContentPayload (zod) exported as JSON Schema by the console's
-scripts/export-content-schema.ts. Refresh that copy when the console's schema
-changes. A small checker below covers the keywords the export uses.
+a byte-identical copy of the console's committed docs/bots/content-payload.schema.json,
+its ContentPayload (zod) exported as JSON Schema. The console's own test fails when
+that export drifts from its schema; copy it here again when it changes. A small
+checker below covers the keywords the export uses, and counts string lengths in
+UTF-16 units, as zod does.
+
+tests/fixtures/console_feed_data.json is the 2026-12-22 7:39 PM ET docs/data.json,
+trimmed to the keys the feed reads, so the mapping tests do not move with the data.
 """
 
 import http.server
@@ -31,6 +36,7 @@ import console_feed as feed
 
 
 SCHEMA = json.loads((REPO_ROOT / "tests" / "fixtures" / "console_content_payload.schema.json").read_text(encoding="utf-8"))
+DATA_FIXTURE = REPO_ROOT / "tests" / "fixtures" / "console_feed_data.json"
 UTC = timezone.utc
 URL = "https://console.example.com/api/ingest/domain/content"
 T0 = datetime(2026, 12, 19, 1, 0, tzinfo=UTC)
@@ -143,13 +149,28 @@ class SchemaTests(unittest.TestCase):
         self.assertTrue(schema_errors({**good, "source": "Content Studio"}, SCHEMA))
         self.assertTrue(schema_errors({**good, "channels": [{"id": "a", "name": "A", "shortsShare": 1.5}]}, SCHEMA))
 
-    def test_the_current_data_file_maps_to_a_valid_payload(self):
-        current = feed.load_current(feed.DATA_PATH)
-        history = feed.distinct_versions([current, *feed.git_versions(REPO_ROOT)])
-        payload = feed.build_payload(current, [v for v in history if v.at < current.at])
+    def test_a_real_data_file_maps_to_its_active_channels(self):
+        # The fixture, not the live file: its channel list and counts do not change with the next refresh.
+        current = feed.load_current(DATA_FIXTURE)
+        payload = feed.build_payload(current, [])
         self.assertValid(payload)
         self.assertEqual(payload["source"], "content-studio")
+        self.assertEqual(payload["at"], "2026-12-23T00:39:03.026Z")
+        self.assertEqual(
+            [c["id"] for c in payload["channels"]],
+            ["multiverse-what-ifs", "crossover-clash", "multiverso-que-pasaria-si", "comics-lane-truth", "history-after-dark", "stillwater-after-dark"],
+        )
         self.assertEqual(len(payload["channels"]), current.data["kpis"]["active_channels"])
+        by_id = {c["id"]: c for c in payload["channels"]}
+        self.assertNotIn("totalViews", by_id["comics-lane-truth"])  # the About page lags its 747 video views
+        self.assertTrue(by_id["stillwater-after-dark"]["subscribersHidden"])
+        self.assertEqual(by_id["multiverse-what-ifs"]["totalViews"], 49_919)
+
+    def test_the_live_data_file_maps_to_a_valid_payload(self):
+        # Only validity: whatever the next refresh writes must still be a payload the console accepts.
+        current = feed.load_current(feed.DATA_PATH)
+        history = feed.distinct_versions([current, *feed.git_versions(REPO_ROOT)])
+        self.assertValid(feed.build_payload(current, [v for v in history if v.at < current.at]))
 
     def test_every_historical_version_maps_to_a_valid_payload(self):
         versions = feed.distinct_versions(feed.git_versions(REPO_ROOT))
@@ -160,7 +181,7 @@ class SchemaTests(unittest.TestCase):
                 self.assertValid(feed.build_payload(v, versions[:i]))
 
     def test_no_dollar_figure_is_ever_sent(self):
-        current = feed.load_current(feed.DATA_PATH)
+        current = feed.load_current(DATA_FIXTURE)
         text = json.dumps(feed.build_payload(current, []))
         for word in ("Usd", "revenue", "projected", "rpm", "Rpm"):
             self.assertNotIn(word, text)
@@ -168,7 +189,7 @@ class SchemaTests(unittest.TestCase):
 
 class MappingTests(unittest.TestCase):
     def test_at_is_the_refresh_time_in_utc_with_milliseconds(self):
-        v = feed.load_current(feed.DATA_PATH)
+        v = feed.load_current(DATA_FIXTURE)
         payload = feed.build_payload(v, [])
         self.assertRegex(payload["at"], r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$")
         self.assertEqual(feed.iso_z(datetime(2026, 12, 22, 19, 39, 3, 26308, tzinfo=timezone(timedelta(hours=-5)))), "2026-12-23T00:39:03.026Z")
