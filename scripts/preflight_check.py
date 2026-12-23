@@ -282,6 +282,8 @@ def check_voices(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]
     )
 
     if not speakers:
+        if voices.get("require_spoken_voices", True) is False:
+            return errors
         errors.append("VOICE CHECK FAILED: manifest has no speakers with voice_id assignments.")
         return errors
 
@@ -651,7 +653,7 @@ def is_long_form(manifest: dict[str, Any]) -> bool:
         return True
     video = manifest.get("video") if isinstance(manifest.get("video"), dict) else {}
     resolution = str(video.get("resolution") or manifest.get("resolution") or "").replace(" ", "")
-    return resolution in {"1920x1080", "1920×1080"}
+    return resolution in {"1920x1080", "1920×1080", "3840x2160", "3840×2160"}
 
 
 def srt_path(manifest: dict[str, Any]) -> str:
@@ -703,13 +705,22 @@ def check_long_form(channel: dict[str, Any], manifest: dict[str, Any]) -> list[s
     long_form_cfg = channel.get("long_form") or {}
     video = manifest.get("video") if isinstance(manifest.get("video"), dict) else {}
     required_resolution = str(long_form_cfg.get("resolution") or "1920x1080")
+    allowed_resolutions = [
+        str(item).replace(" ", "")
+        for item in (long_form_cfg.get("allowed_resolutions") or [required_resolution])
+        if str(item).strip()
+    ]
+    allowed_normalized = set()
+    for item in allowed_resolutions:
+        allowed_normalized.add(item)
+        allowed_normalized.add(item.replace("x", "×"))
     required_fps = int(long_form_cfg.get("fps") or 30)
     resolution = str(video.get("resolution") or manifest.get("resolution") or "").replace(" ", "")
     fps = video.get("fps") or manifest.get("fps")
-    if resolution and resolution not in {required_resolution, required_resolution.replace("x", "×")}:
+    if resolution and resolution not in allowed_normalized:
         errors.append(
             "LONG-FORM CHECK FAILED: long-form resolution must be "
-            f"{required_resolution}, not {resolution}."
+            f"{' or '.join(allowed_resolutions)}, not {resolution}."
         )
     if not resolution:
         errors.append(
@@ -878,12 +889,17 @@ def check_video(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
     min_left = int(required_margins.get("left", 90))
     min_right = int(required_margins.get("right", 90))
     margins = caption_margins(manifest)
+    captions_optional = bool(video_cfg.get("captions_optional"))
     if not margins:
-        errors.append(
-            "CAPTION CHECK FAILED: caption margins are missing; "
-            f"left and right must be at least {min_left}."
-        )
-    else:
+        if captions_optional:
+            margins = {"left": min_left, "right": min_right}
+        else:
+            errors.append(
+                "CAPTION CHECK FAILED: caption margins are missing; "
+                f"left and right must be at least {min_left}."
+            )
+            margins = {}
+    if margins:
         try:
             left = int(margins.get("left"))
             right = int(margins.get("right"))
@@ -1074,6 +1090,24 @@ def check_audio(channel: dict[str, Any], manifest: dict[str, Any], manifest_path
             errors.append(
                 "AUDIO QA CHECK FAILED: music_source must be the YouTube Audio Library only, "
                 f"not {music_source!r}."
+            )
+    if music_rule == "original_royalty_free_or_youtube_audio_library" and music_source:
+        allowed = {
+            "youtube_audio_library",
+            "youtube_audio_library_only",
+            "youtube audio library",
+            "original",
+            "original_royalty_free",
+            "royalty_free",
+            "royalty-free",
+            "original_royalty_free_or_youtube_audio_library",
+            "none",
+            "no_music",
+        }
+        if normalize(music_source) not in allowed:
+            errors.append(
+                "AUDIO QA CHECK FAILED: music_source must be original, royalty-free, "
+                f"or the YouTube Audio Library, not {music_source!r}."
             )
     return errors
 

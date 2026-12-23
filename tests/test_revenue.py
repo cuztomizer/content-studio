@@ -241,8 +241,26 @@ class RevenueBenchmarkTests(unittest.TestCase):
         flagship = next(row for row in board["channels"] if row["slug"] == "multiverse-what-ifs")
         self.assertEqual(flagship["sector"], "comics")
         self.assertGreater(flagship["shorts_views"], 0)
+        stillwater = next(row for row in board["channels"] if row["slug"] == "stillwater-after-dark")
+        self.assertEqual(stillwater["sector"], "other")
+        self.assertEqual(stillwater["handle"], "@StillWaterAfterDark")
         self.assertEqual(updated["skills"], snapshot["skills"])
         self.assertEqual(updated["routines"], snapshot["routines"])
+
+    def test_stillwater_after_dark_maps_to_other_music_fallback(self):
+        self.assertEqual(refresh.CHANNEL_SECTORS["stillwater-after-dark"], "other")
+        row = refresh.compute_channel_revenue(
+            channel(
+                slug="stillwater-after-dark",
+                name="StillWaterAfterDark",
+                handle="@StillWaterAfterDark",
+                id="UCfhaFhBVjcTti-7Pk5tx9VQ",
+            ),
+            [],
+        )
+        self.assertEqual(row["sector"], "other")
+        self.assertEqual(row["sector_name"], "Other")
+        self.assertEqual(row["benchmark"]["air_niche"], "Music")
 
 
 class DashboardRevenueMarkupTests(unittest.TestCase):

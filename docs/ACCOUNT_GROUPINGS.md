@@ -2,7 +2,7 @@
 
 Non-PII map of which channels share a Google account. Accounts are named by safe labels only. This file intentionally contains **no email addresses, vault IDs, tokens or internal bot IDs**.
 
-Last updated: Dec 19, 2026.
+Last updated: Dec 23, 2026.
 
 ## Studio Account A: Primary Multiverse & Hollywood Brand Hub
 
@@ -20,11 +20,12 @@ Last updated: Dec 19, 2026.
 - Nuvo Cuts Instagram (@nuvocuts) — **Banned**.
 - Nuvo Cuts TikTok — **Never finished**.
 
-## Studio Account B: Isolated History Hub
+## Studio Account B (Isolated — History & Experimental)
 
 | Channel | Handle | Status | Notes |
 |---|---|---|---|
 | [History After Dark with Scarlett](../channels/history-after-dark/README.md) | @scarlettafterdk | Paused (conserving credits) | Kept on its own account, separate from the flagship hub |
+| [StillWaterAfterDark](../channels/stillwater-after-dark/README.md) | [@StillWaterAfterDark](https://www.youtube.com/@StillWaterAfterDark) | Active (Launching) | Tranquil music, deep sleep, and luxury ambient sceneries. Channel ID `UCfhaFhBVjcTti-7Pk5tx9VQ`. Completely separate from flagship Marvel Studio Account A |
 
 ## Terminated Legacy Account: Blast-Radius Case Study
 
@@ -40,7 +41,7 @@ Both channels lived on one shared Google account. When Google terminated that ac
 | Channel / studio | Status | Notes |
 |---|---|---|
 | [Miami Moms](../channels/miami-moms/README.md) | Onboarding | Local parenting brand (Instagram, blog) |
-| Music Studio | Planned | Gets its own dedicated Google account; no channels are created until that account exists |
+| Music Studio | Planned | Future dedicated Google account for a full Music Studio. StillWaterAfterDark is already live as an experimental ambient channel on Studio Account B (Isolated — History & Experimental), not on flagship Studio Account A |
 | News Studio | Planned | Gets its own dedicated Google account; no channels are created until that account exists |
 
 ## Account Isolation Rule

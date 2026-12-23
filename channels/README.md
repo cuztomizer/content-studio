@@ -19,6 +19,7 @@ Each channel (or studio brand) gets its own folder with the same core files:
 | [comic-panel-recaps](comic-panel-recaps/README.md) | Comics Lane Truth (@comicslanetruth) | Live: real-comic-panel Shorts on the 4-station line |
 | [miami-moms](miami-moms/README.md) | Miami Moms (Sheyla's local parenting brand) | Active brand |
 | [history-after-dark](history-after-dark/README.md) | History After Dark with Scarlett (@scarlettafterdk) | Active |
+| [stillwater-after-dark](stillwater-after-dark/README.md) | StillWaterAfterDark (@StillWaterAfterDark) | Active (Launching). Isolated on Studio Account B (Isolated — History & Experimental) |
 | [flipped-classics](flipped-classics/README.md) | Flipped Classics (@FlippedClassics) | Terminated on YouTube |
 | [untold-files](untold-files/README.md) | Untold Files (Instagram & X @getuntoldfiles) | Active brand, no YouTube yet |
 
@@ -62,6 +63,7 @@ Spoken Subscribe CTAs are **dropped** on every active YouTube channel. Every Sho
 | Crossover Clash | @CrossoverClashes | Story-specific closer that names the winner. Zero Subscribe CTA | This channel's narrator or declared winner voice. Never Doom's Multiverse line |
 | Comics Lane Truth | @comicslanetruth | Story-specific closer that explains the stakes or pumps the next part. Zero Subscribe CTA | Narrator. Never Doom's line |
 | History After Dark with Scarlett | @scarlettafterdk | `"Follow me... every map has a secret."` plus the follow end card | Scarlett Vale. Never Doom's line |
+| StillWaterAfterDark | @StillWaterAfterDark | None spoken. Shorts funnel to the matching 3-hour upload or Live. Zero Subscribe CTA | No host voice |
 | Every other channel or brand | see that folder | That channel's Style Guide / README only | Never a dropped Subscribe CTA from the four active YouTube channels |
 
 ---

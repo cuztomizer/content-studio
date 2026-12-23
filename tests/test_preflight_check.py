@@ -146,6 +146,46 @@ class ChannelConfigTests(unittest.TestCase):
             en["voices"]["narrator"]["voice_id"],
         )
 
+    def test_stillwater_after_dark_config_locks_ambient_rules(self):
+        path = CHANNELS_DIR / "stillwater-after-dark" / "channel.json"
+        self.assertTrue(path.exists(), f"missing {path}")
+        data = json.loads(path.read_text(encoding="utf-8"))
+        self.assertEqual(data["channel_slug"], "stillwater-after-dark")
+        self.assertEqual(data["handle"], "@StillWaterAfterDark")
+        self.assertEqual(data["channel_id"], "UCfhaFhBVjcTti-7Pk5tx9VQ")
+        self.assertEqual(data["language"], "en")
+        self.assertEqual(data["status"], "active")
+        self.assertEqual(
+            data["account_group"],
+            "Studio Account B (Isolated — History & Experimental)",
+        )
+        self.assertEqual(data["production"]["mode"], "self_contained")
+        self.assertIn("publishing", data["production"]["channel_bot_owns"])
+        self.assertFalse(data["allow_cta"])
+        self.assertFalse(data["closer"]["subscribe_cta"])
+        self.assertFalse(data["closer"]["required"])
+        self.assertEqual(data["video"]["resolution"], "1080x1920")
+        self.assertEqual(data["video"]["fps"], 30)
+        self.assertTrue(data["video"]["captions_optional"])
+        self.assertEqual(data["audio"]["target_lufs"], -14.0)
+        self.assertEqual(data["audio"]["max_true_peak_dbtp"], -1.0)
+        self.assertEqual(
+            data["audio"]["music_source"],
+            "original_royalty_free_or_youtube_audio_library",
+        )
+        self.assertTrue(data["audio"]["require_audio_qa_pass"])
+        self.assertFalse(data["voices"]["require_spoken_voices"])
+        self.assertTrue(data["approval"]["require_owner_prepublish_approval"])
+        self.assertEqual(data["long_form"]["resolution"], "1920x1080")
+        self.assertIn("3840x2160", data["long_form"]["allowed_resolutions"])
+        self.assertEqual(data["long_form"]["fps"], 30)
+        self.assertFalse(data["long_form"]["burned_in_captions"])
+        self.assertFalse(data["long_form"]["require_srt"])
+        self.assertTrue(data["long_form"]["living_scene"])
+        self.assertEqual(data["packaging"]["max_title_chars"], 40)
+        self.assertEqual(data["packaging"]["shorts_thumbnail_desktop_safe_margin_pct"], 18)
+        self.assertTrue(data["packaging"]["dark_screen_tv_thumbnails"])
+
 
 class PreflightPassTests(unittest.TestCase):
     def test_valid_manifests_pass_for_every_configured_channel(self):
@@ -155,6 +195,7 @@ class PreflightPassTests(unittest.TestCase):
             "crossover-clash",
             "comic-panel-recaps",
             "nuvo-cuts",
+            "stillwater-after-dark",
         ):
             manifest_path = VALID_DIR / f"{slug}.json"
             result = run_cli(slug, manifest_path)
@@ -175,6 +216,10 @@ class PreflightPassTests(unittest.TestCase):
         paired_path = VALID_DIR / "multiverse-what-ifs-paired-short.json"
         paired = run_cli("multiverse-what-ifs", paired_path)
         self.assertEqual(paired.returncode, 0, paired.stdout + paired.stderr)
+
+        stillwater_long_form = VALID_DIR / "stillwater-after-dark-long-form.json"
+        stillwater = run_cli("stillwater-after-dark", stillwater_long_form)
+        self.assertEqual(stillwater.returncode, 0, stillwater.stdout + stillwater.stderr)
 
     def test_comics_lane_truth_alias_loads_canonical_config(self):
         manifest_path = VALID_DIR / "comic-panel-recaps.json"

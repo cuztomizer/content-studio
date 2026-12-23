@@ -321,9 +321,11 @@ class MonetizationMathTests(unittest.TestCase):
         self.assertEqual(updated["routines"], snapshot["routines"])
         self.assertEqual(updated["pipeline"], snapshot["pipeline"])
         flagship = next(row for row in updated["channels"] if row["slug"] == "multiverse-what-ifs")
-        self.assertEqual(flagship["tracked_videos"], 26)
-        self.assertEqual(flagship["video_count"], 26)
+        snapshot_flagship = next(row for row in snapshot["channels"] if row["slug"] == "multiverse-what-ifs")
+        self.assertEqual(flagship["tracked_videos"], snapshot_flagship["tracked_videos"])
+        self.assertEqual(flagship["video_count"], snapshot_flagship["video_count"])
         competition = updated["production_competition"]["four_station_production_line"]
+        snapshot_competition = snapshot["production_competition"]["four_station_production_line"]
         self.assertEqual(
             competition["channels"],
             ["multiverse-what-ifs", "multiverso-que-pasaria-si", "comics-lane-truth"],
@@ -332,10 +334,16 @@ class MonetizationMathTests(unittest.TestCase):
             updated["production_competition"]["self_contained_bots"]["channels"],
             ["crossover-clash"],
         )
-        self.assertEqual(competition["per_channel"]["multiverse-what-ifs"]["public_uploads"], 26)
-        self.assertEqual(competition["public_uploads"], 32)
+        self.assertEqual(
+            competition["per_channel"]["multiverse-what-ifs"]["public_uploads"],
+            snapshot_competition["per_channel"]["multiverse-what-ifs"]["public_uploads"],
+        )
+        self.assertEqual(competition["public_uploads"], snapshot_competition["public_uploads"])
         comics = next(row for row in updated["channels"] if row["slug"] == "comics-lane-truth")
         self.assertEqual(comics["production_mode"], "four_station_production_line")
+        stillwater = next(row for row in updated["channels"] if row["slug"] == "stillwater-after-dark")
+        self.assertEqual(stillwater["id"], "UCfhaFhBVjcTti-7Pk5tx9VQ")
+        self.assertEqual(stillwater["handle"], "@StillWaterAfterDark")
         youtube_slugs = [row["slug"] for row in updated["channels"] if row.get("id")]
         board = updated["monetization"]
         self.assertEqual([row["slug"] for row in board["channels"]], youtube_slugs)

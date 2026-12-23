@@ -3,7 +3,7 @@
  "refreshed_iso": "2026-12-22T19:39:03.026308-05:00",
  "source": "Public YouTube channel About pages, public RSS feeds, channel listings, and public watch-page metadata, pulled live.",
  "kpis": {
-  "active_channels": 5,
+  "active_channels": 6,
   "combined_subscribers": 123,
   "combined_views": 57355,
   "live_videos": 64
@@ -180,6 +180,29 @@
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/history-after-dark/STYLE_GUIDE.md",
    "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/history-after-dark/RUNBOOK.md",
    "note": "Socials: Instagram & X @scarlettafterdk, TikTok @scarlettvale439. Planned siblings: Dumbest Day in History (@historysdumbestday), Unsolved History (@unsolvedhistory)."
+  },
+  {
+   "slug": "stillwater-after-dark",
+   "name": "StillWaterAfterDark",
+   "handle": "@StillWaterAfterDark",
+   "id": "UCfhaFhBVjcTti-7Pk5tx9VQ",
+   "status": "Active",
+   "production_mode": "self_contained",
+   "platform": "YouTube long-form, Live, and Shorts",
+   "schedule": "3–8 hour dark-screen long-form; 24/7 Live after activation; 15-second cozy Shorts funneling to the full ambience",
+   "approval": "Mandatory: every video goes to Gabriel for approval before publishing Public",
+   "subscribers": null,
+   "subscribers_text": "Subscriber count not shown publicly",
+   "total_views": 0,
+   "video_count": 0,
+   "joined": "Dec 22, 2026",
+   "url": "https://www.youtube.com/channel/UCfhaFhBVjcTti-7Pk5tx9VQ",
+   "tracked_videos": 0,
+   "sum_video_views": 0,
+   "sum_likes": 0,
+   "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/stillwater-after-dark/STYLE_GUIDE.md",
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/stillwater-after-dark/RUNBOOK.md",
+   "note": "Active (Launching) on Studio Account B (Isolated — History & Experimental). Tranquil music, deep sleep, and luxury ambient sceneries. No public uploads yet."
   },
   {
    "slug": "flipped-classics",
@@ -3106,6 +3129,11 @@
      "recent_vs_earlier_pct": -57.4
     }
    },
+   "stillwater-after-dark": {
+    "has_data": false,
+    "platform": "YouTube long-form, Live, and Shorts",
+    "summary": null
+   },
    "flipped-classics": {
     "has_data": false,
     "platform": "YouTube (Music Studio)",
@@ -3676,6 +3704,46 @@
     "long_form_uploads": 0
    },
    {
+    "slug": "stillwater-after-dark",
+    "name": "StillWaterAfterDark",
+    "handle": "@StillWaterAfterDark",
+    "status": "Active",
+    "url": "https://www.youtube.com/channel/UCfhaFhBVjcTti-7Pk5tx9VQ",
+    "joined": "Dec 22, 2026",
+    "channel_age_days": 1,
+    "active_window_days": 1,
+    "subscribers": null,
+    "subscribers_hidden": true,
+    "subscribers_target": 1000,
+    "subscribers_pct": null,
+    "subscribers_remaining": null,
+    "rolling_90d_shorts_views": 0,
+    "rolling_90d_method": "lifetime_public_shorts_views",
+    "rolling_90d_note": "Channel is 90 days old or younger, so public lifetime Shorts views equal the rolling 90-day window.",
+    "shorts_views_target": 20000000,
+    "shorts_views_pct": 0.0,
+    "shorts_views_remaining": 20000000,
+    "avg_views_per_day": 0.0,
+    "required_daily_pace": 222222.22,
+    "pace_ratio": 0.0,
+    "pace_status": "behind",
+    "watch_hours": {
+     "hours": 0,
+     "display": "0h",
+     "long_form_uploads": 0,
+     "basis": "no_public_long_form_uploads",
+     "source": "public API",
+     "target_4000": 4000,
+     "target_8000": 8000,
+     "pct_4000": 0.0,
+     "pct_8000": 0.0,
+     "remaining_4000": 4000,
+     "remaining_8000": 8000
+    },
+    "shorts_uploads": 0,
+    "long_form_uploads": 0
+   },
+   {
     "slug": "flipped-classics",
     "name": "Flipped Classics",
     "handle": "@FlippedClassics",
@@ -3740,8 +3808,8 @@
    }
   ],
   "summary": {
-   "youtube_channels": 7,
-   "pre_monetization_channels": 7,
+   "youtube_channels": 8,
+   "pre_monetization_channels": 8,
    "monetized_channels": 0,
    "actual_studio_revenue_usd": null,
    "actual_studio_display": "null / Pre-monetization",
@@ -4157,6 +4225,76 @@
      "total": {
       "low": 0.0153,
       "high": 0.0436
+     },
+     "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "actual_youtube_studio": {
+     "label": "Actual YouTube Studio",
+     "revenue_usd": null,
+     "shorts_rpm_usd": null,
+     "shorts_cpm_usd": null,
+     "long_form_rpm_usd": null,
+     "long_form_cpm_usd": null,
+     "display": "null / Pre-monetization",
+     "note": "YouTube Studio revenue, RPM and CPM are not public and are not collected by this dashboard. Values stay null until a channel is in the YouTube Partner Program and Studio numbers are entered from a private source. Nothing here is estimated into the Actual column."
+    },
+    "audience_note": "US benchmark ranges for a typical audience in this sector."
+   },
+   {
+    "slug": "stillwater-after-dark",
+    "name": "StillWaterAfterDark",
+    "handle": "@StillWaterAfterDark",
+    "status": "Active",
+    "url": "https://www.youtube.com/channel/UCfhaFhBVjcTti-7Pk5tx9VQ",
+    "sector": "other",
+    "sector_name": "Other",
+    "monetization_status": "Pre-monetization",
+    "shorts_views": 0,
+    "long_form_views": 0,
+    "long_form_8plus_views": 0,
+    "long_form_under_8_views": 0,
+    "payable_long_form_views": 0,
+    "shorts_uploads": 0,
+    "long_form_uploads": 0,
+    "long_form_8plus_uploads": 0,
+    "benchmark": {
+     "label": "Industry benchmark / projected",
+     "market": "US",
+     "shorts_rpm_usd": {
+      "low": 0.07,
+      "high": 0.2
+     },
+     "shorts_cpm_usd": {
+      "low": 0.16,
+      "high": 0.44
+     },
+     "shorts_cpm_basis": "Implied from the Shorts RPM range and YouTube's 45% Shorts creator share. Shorts ads run in a pooled feed, so this is not a per-video Studio CPM.",
+     "long_form_rpm_usd": {
+      "low": 1.35,
+      "high": 4.16
+     },
+     "long_form_cpm_usd": {
+      "low": 6.5,
+      "high": 8.0
+     },
+     "long_form_studio_cpm_usd": 4.05,
+     "long_form_length_note": "Long-form ranges assume 8+ minute videos, where mid-roll ads can run.",
+     "air_niche": "Music",
+     "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
+    },
+    "projected_revenue_usd": {
+     "label": "Benchmark / projected estimate at current public views",
+     "shorts": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "total": {
+      "low": 0.0,
+      "high": 0.0
      },
      "note": "Public lifetime views times the sector benchmark RPM range. This is not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
     },

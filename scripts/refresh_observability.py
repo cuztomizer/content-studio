@@ -197,6 +197,7 @@ CHANNEL_SECTORS = {
     "comics-lane-truth": "comics",
     "nuvo-cuts": "celebrity-clips",
     "history-after-dark": "history",
+    "stillwater-after-dark": "other",
     "flipped-classics": "other",
 }
 
