@@ -1,0 +1,52 @@
+name: Console content feed
+
+# Pushes docs/data.json to the private console without refreshing it first. The refresh workflow already pushes
+# after every new docs/data.json; run this one by hand for a backfill (one snapshot per version in git history,
+# oldest first, so the console's daily series has real history) or to look at the payload (dry run).
+
+on:
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "Send every historical version of docs/data.json, oldest first (the console keeps 7 days)"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Print the payload(s) and post nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: console-feed
+  cancel-in-progress: false
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    env:
+      CONSOLE_FEED_ENABLED: ${{ secrets.CONSOLE_INGEST_URL != '' && secrets.CONSOLE_INGEST_TOKEN != '' }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push docs/data.json to the console
+        if: env.CONSOLE_FEED_ENABLED == 'true' || inputs.dry_run
+        env:
+          CONSOLE_INGEST_URL: ${{ secrets.CONSOLE_INGEST_URL }}
+          CONSOLE_INGEST_TOKEN: ${{ secrets.CONSOLE_INGEST_TOKEN }}
+          BACKFILL: ${{ inputs.backfill }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          args=()
+          if [ "$BACKFILL" = "true" ]; then args+=(--backfill); fi
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          python3 scripts/console_feed.py "${args[@]}"
+
+      - name: Explain the skip
+        if: env.CONSOLE_FEED_ENABLED != 'true' && !inputs.dry_run
+        run: echo "::warning::The CONSOLE_INGEST_URL and CONSOLE_INGEST_TOKEN secrets are not both set, so nothing was sent to the console."

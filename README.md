@@ -89,7 +89,8 @@ scripts/
   yt_analytics_oauth_setup.py  one-time YouTube Analytics OAuth helper
 .github/workflows/
   ci.yml                     pytest, JSON validation, and privacy scan on PRs and main
-  refresh-observability.yml  refreshes docs/data.json every 30 minutes
+  refresh-observability.yml  refreshes docs/data.json every 30 minutes, then pushes it to the console
+  console-feed.yml           manual console push: latest, backfill of every version, or dry run
 ```
 
 Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity, tone, visual/audio standards, Do's and Don'ts) and `RUNBOOK.md` (step-by-step production through approval and publishing). Production channels also lock machine-readable rules in `channel.json` (closer, voices, video, audio, dub, approval).
