@@ -1,10 +1,10 @@
 ---
 slug: audio-and-lipsync
 title: Audio & Voice
-version: 1.5.0
+version: 1.6.0
 lane: production
 bot: Audio & Voice
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Audio & Voice
@@ -52,6 +52,14 @@ Before handoff, confirm:
 - Doom lines, including the story-specific last word where the channel requires it, are on the Doom voice
 - Comics Lane Truth has no Doom closer and no SFX clutter
 - Spanish mirrors have no leftover English speech
+
+## 1-to-1 beat-to-visual sync lock
+
+Render **per-beat TTS audio**. Every 1-3 sentence spoken beat in `beats.json` gets its own TTS file. Paragraph-weight splitting is banned: never synthesize one paragraph WAV and slice it across shots by fixed weights.
+
+The closer is its own spoken beat with its own TTS file and its own visual beat. Never tack closer audio onto a freeze-hold of the last frame.
+
+Hard gates that fail the build: missing or invalid `beats.json`; missing current `sync_qa_sheet.png` or `sync_qa_verified: true`; narration/visual mismatch; blind MCU trailer timestamp slicing; unnarrated blank/text-only comic pages; audio-only closer tack-ons.
 
 ## Lane boundaries
 

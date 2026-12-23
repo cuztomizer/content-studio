@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "episode_id": "kang-clock-example",
+  "channel_slug": "comic-panel-recaps",
+  "sync_qa_verified": true,
+  "sync_qa_sheet": "sync_qa_sheet.png",
+  "beats": [
+    {
+      "beat_id": "b01",
+      "spoken": "Invisible Woman outsmarted Kang when the city ran out of time.",
+      "speaker": "Narrator",
+      "tts_audio": "tts/b01.wav",
+      "start_sec": 0.0,
+      "end_sec": 1.0,
+      "visual": {
+        "kind": "comic_panel",
+        "page": 4,
+        "panel": 2,
+        "visual_subject": "Invisible Woman facing Kang"
+      }
+    },
+    {
+      "beat_id": "b02",
+      "spoken": "She turned his own clock against him, and Kang lost the city.",
+      "speaker": "Narrator",
+      "tts_audio": "tts/b02.wav",
+      "start_sec": 1.0,
+      "end_sec": 2.0,
+      "is_closer": true,
+      "visual": {
+        "kind": "comic_panel",
+        "page": 5,
+        "region": "bottom-right panel",
+        "visual_subject": "Kang's clock breaking"
+      }
+    }
+  ],
+  "closer": {
+    "text": "She turned his own clock against him, and Kang lost the city.",
+    "speaker": "Narrator"
+  }
+}

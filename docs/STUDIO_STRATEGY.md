@@ -95,6 +95,16 @@ Then build the script around a **genuine, unmistakable What-If twist / divergenc
 
 Every What-If pitch carries a one-line **"Canon vs. Twist"** check at the top before production starts.
 
+## 7. 1-to-1 beat-to-visual sync lock
+
+Locked for every active YouTube channel, every production station, every channel bot, and Content Creation Lead. These gates fail the build:
+
+1. **`beats.json` schema and sync validator.** Reject any video build that lacks a valid `beats.json` or has any spoken beat missing an explicit visual mapping (`page` + `panel`/`region` for comic panels, or `clip_path` + `start_sec`/`end_sec` + `visual_subject` + `frames_verified: true` for movie/animated clips). Paragraph-weight splitting is banned. Every 1-3 sentence spoken beat maps 1-to-1 to its own per-beat TTS audio and matching visual beat.
+2. **`sync_qa_sheet.png` contact sheet.** Generate a timestamped QA contact sheet with the exact spoken sentence rendered under each timestamped frame. Block shippable status if `sync_qa_sheet.png` is missing, out of date, or fails QA sign-off (`sync_qa_verified: true`).
+3. **Assembly and QA hard blocker.** Refuse to finalize or mark shippable any video where narration and visuals do not match, or where a banned failure mode occurs: blind MCU trailer timestamp slicing without verified frame inspection (`frames_verified: true`); unnarrated blank/text-only comic pages (memorial pages, white section-title/void cards unless explicitly narrated in that beat); audio-only closer tack-ons without a dedicated visual beat in `beats.json` (never freeze-hold the last frame through a new closer).
+
+Run `python3 scripts/validate_beats.py`, `python3 scripts/sync_qa_sheet.py`, and `python3 scripts/shippable_gate.py` before approval.
+
 ## Related docs
 
 - Channel index and closer table: [`channels/README.md`](../channels/README.md)
@@ -105,3 +115,6 @@ Every What-If pitch carries a one-line **"Canon vs. Twist"** check at the top be
 - Doctor Doom research bank: [`docs/research/doctor-doom/README.md`](research/doctor-doom/README.md)
 - Mister Sinister saga study: [`docs/MISTER_SINISTER_SAGA_STUDY.md`](MISTER_SINISTER_SAGA_STUDY.md)
 - Preflight validator: [`scripts/preflight_check.py`](../scripts/preflight_check.py)
+- Beat sync validator: [`scripts/validate_beats.py`](../scripts/validate_beats.py)
+- Sync QA sheet: [`scripts/sync_qa_sheet.py`](../scripts/sync_qa_sheet.py)
+- Shippable gate: [`scripts/shippable_gate.py`](../scripts/shippable_gate.py)

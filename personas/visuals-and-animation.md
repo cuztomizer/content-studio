@@ -1,10 +1,10 @@
 ---
 slug: visuals-and-animation
 title: Visuals & Animation
-version: 1.5.0
+version: 1.6.0
 lane: production
 bot: Visuals & Animation
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Visuals & Animation
@@ -55,6 +55,17 @@ Capture and render the real comic-panel footage **once** for the whole flywheel:
 - Desktop-safe Shorts thumbnails: keep every title word, badge, and key face inside the center vertical zone, with at least **18%** margin from both the top and bottom of the 9:16 frame. Model: Red Hulk vs Doctor Doom's centered layout.
 - Thumbnail text follows the title lock: no hashtags on the thumbnail or in the video title. Description hashtags belong at the bottom of the video description, 3 to 5 targeted tags.
 - Doomsday spoiler Shorts use the two-line `DOOMSDAY / SPOILER ALERT` badge.
+
+## 1-to-1 beat-to-visual sync lock
+
+Build picture from `beats.json`. Every 1-3 sentence spoken beat maps 1-to-1 to its own visual beat. Paragraph-weight splitting is banned.
+
+- Comic panels: record `page` + `panel`/`region` for that beat.
+- Movie or animated clips: record `clip_path` + `start_sec`/`end_sec` + `visual_subject`, then inspect the frames and set `frames_verified: true`. Blind MCU trailer timestamp slicing is banned.
+- Never insert an unnarrated blank/text-only comic page, memorial page, white section-title card, or void card.
+- Never freeze-hold the last frame through a new closer. The closer gets its own dedicated visual beat.
+
+Hard gates that fail the build: missing or invalid `beats.json`; missing `sync_qa_sheet.png` or `sync_qa_verified: true`; narration/visual mismatch or any banned failure mode above.
 
 ## Lane boundaries
 

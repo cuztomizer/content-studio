@@ -1,10 +1,10 @@
 ---
 slug: assembly-and-qa
 title: Assembly & QA
-version: 1.5.0
+version: 1.6.0
 lane: production
 bot: Assembly & QA
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # Assembly & QA
@@ -31,6 +31,12 @@ A Short is not ready for approval until every gate below passes:
 5. **Custom 1080x1920 thumbnail verification:** readable at phone size, on-model, spoiler-safe unless the channel requires a spoiler badge. Confirm desktop-safe center-zone placement: at least **18%** margin from top and bottom so the desktop Shorts shelf crop cannot slice off title text.
 6. **Title check:** Shorts and long-form titles stay short, punchy, and **<= 40 characters**. Never put hashtags in the title.
 7. **Description hashtags:** every video includes **3 to 5 targeted, niche-relevant hashtags at the bottom of the description**. Never fewer than 3, never spammy.
+8. **`beats.json` schema and sync validator:** reject any video build that lacks a valid `beats.json` or has any spoken beat missing an explicit visual mapping (`page` + `panel`/`region` for comic panels, or `clip_path` + `start_sec`/`end_sec` + `visual_subject` + `frames_verified: true` for movie/animated clips). Paragraph-weight splitting is banned. Every 1-3 sentence spoken beat maps 1-to-1 to its own per-beat TTS audio and matching visual beat. Run `python3 scripts/validate_beats.py --build-dir <build>`.
+9. **`sync_qa_sheet.png` contact sheet:** generate the timestamped QA sheet with `python3 scripts/sync_qa_sheet.py --build-dir <build>`. The exact spoken sentence is rendered under each timestamped frame. Block shippable status if the sheet is missing, out of date, or fails QA sign-off (`sync_qa_verified: true`).
+10. **Assembly hard blocker:** run `python3 scripts/shippable_gate.py --build-dir <build>`. Refuse to finalize or mark shippable any video where narration and visuals do not match, or where a banned failure mode occurs:
+    - Blind MCU trailer timestamp slicing without verified frame inspection (`frames_verified: true`).
+    - Unnarrated blank/text-only comic pages (memorial pages, white section-title/void cards unless explicitly narrated in that beat).
+    - Audio-only closer tack-ons without a dedicated visual beat in `beats.json` (never freeze-hold the last frame through a new closer).
 
 ## Doomsday spoiler thumbnails
 
@@ -67,3 +73,6 @@ SPOILER ALERT
 
 - Station skill: [`skills/assembly-and-qa/studio-final-assembly-qa`](../skills/assembly-and-qa/studio-final-assembly-qa/SKILL.md)
 - Audio QA: [`skills/audio-and-lip-sync/studio-audible-audio-qa/scripts/audio_qa.py`](../skills/audio-and-lip-sync/studio-audible-audio-qa/scripts/audio_qa.py)
+- Beat sync validator: [`scripts/validate_beats.py`](../scripts/validate_beats.py)
+- Sync QA sheet: [`scripts/sync_qa_sheet.py`](../scripts/sync_qa_sheet.py)
+- Shippable gate: [`scripts/shippable_gate.py`](../scripts/shippable_gate.py)

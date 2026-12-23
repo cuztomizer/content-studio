@@ -34,6 +34,11 @@ python3 ../../audio-and-lip-sync/studio-audible-audio-qa/scripts/audio_qa.py fin
 - Lip-sync / masked-character eye glow checked at phone size.
 - Closer check: story-specific closer, zero Subscribe CTA. Comics Lane Truth has no Doom closer. Face-safe comic panels: heads and faces stay visible.
 - Long-form check: 1920×1080 30 fps, no burned-in captions, matching `.srt` present.
+- **1-to-1 beat-to-visual sync (hard gates, fail the build):**
+  - `python3 scripts/validate_beats.py --build-dir <build>` — reject a missing/invalid `beats.json` or any spoken beat without an explicit visual mapping. Paragraph-weight splitting is banned.
+  - `python3 scripts/sync_qa_sheet.py --build-dir <build>` — write `sync_qa_sheet.png` with the exact spoken sentence under each timestamped frame.
+  - `python3 scripts/shippable_gate.py --build-dir <build>` — refuse shippable status if the sheet is missing, out of date, or `sync_qa_verified` is not `true`, or if narration and visuals do not match.
+  - Banned: blind MCU trailer timestamp slicing without `frames_verified: true`; unnarrated blank/text-only comic pages; audio-only closer tack-ons or freeze-holding the last frame through a new closer.
 
 ## 4. Metadata
 - Title short and spoiler-free; never put hashtags in the title. Description and comment tease without revealing the twist. Every video description ends with **3 to 5 targeted, niche-relevant hashtags**.

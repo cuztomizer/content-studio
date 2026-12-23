@@ -25,15 +25,15 @@ Each persona file starts with YAML frontmatter (`slug`, `title`, `version`, `lan
 
 | Slug | File | Bot | Lane | Version |
 |---|---|---|---|---|
-| `script-and-story` | [script-and-story.md](script-and-story.md) | Upstream Comic Lore & Story Architect | Production, Station 1 | 1.5.0 |
-| `visuals-and-animation` | [visuals-and-animation.md](visuals-and-animation.md) | Visuals & Animation | Production, Station 2 | 1.5.0 |
-| `audio-and-lipsync` | [audio-and-lipsync.md](audio-and-lipsync.md) | Audio & Voice | Production, Station 3 | 1.5.0 |
-| `assembly-and-qa` | [assembly-and-qa.md](assembly-and-qa.md) | Assembly & QA | Production, Station 4 | 1.5.0 |
-| `multiverse-what-ifs` | [multiverse-what-ifs.md](multiverse-what-ifs.md) | Multiverse What Ifs channel bot | Channel | 1.5.0 |
-| `comics-lane-truth` | [comics-lane-truth.md](comics-lane-truth.md) | Comics Lane Truth channel bot | Channel | 1.5.0 |
-| `multiverso-que-pasaria-si` | [multiverso-que-pasaria-si.md](multiverso-que-pasaria-si.md) | Multiverso ¿Qué Pasaría Si? channel bot | Channel | 1.5.0 |
-| `crossover-clash` | [crossover-clash.md](crossover-clash.md) | Crossover Clash channel bot | Channel | 1.5.0 |
-| `pr-reviewer` | [pr-reviewer.md](pr-reviewer.md) | Independent PR Reviewer | Review | 1.5.0 |
+| `script-and-story` | [script-and-story.md](script-and-story.md) | Upstream Comic Lore & Story Architect | Production, Station 1 | 1.6.0 |
+| `visuals-and-animation` | [visuals-and-animation.md](visuals-and-animation.md) | Visuals & Animation | Production, Station 2 | 1.6.0 |
+| `audio-and-lipsync` | [audio-and-lipsync.md](audio-and-lipsync.md) | Audio & Voice | Production, Station 3 | 1.6.0 |
+| `assembly-and-qa` | [assembly-and-qa.md](assembly-and-qa.md) | Assembly & QA | Production, Station 4 | 1.6.0 |
+| `multiverse-what-ifs` | [multiverse-what-ifs.md](multiverse-what-ifs.md) | Multiverse What Ifs channel bot | Channel | 1.6.0 |
+| `comics-lane-truth` | [comics-lane-truth.md](comics-lane-truth.md) | Comics Lane Truth channel bot | Channel | 1.6.0 |
+| `multiverso-que-pasaria-si` | [multiverso-que-pasaria-si.md](multiverso-que-pasaria-si.md) | Multiverso ¿Qué Pasaría Si? channel bot | Channel | 1.6.0 |
+| `crossover-clash` | [crossover-clash.md](crossover-clash.md) | Crossover Clash channel bot | Channel | 1.6.0 |
+| `pr-reviewer` | [pr-reviewer.md](pr-reviewer.md) | Independent PR Reviewer | Review | 1.6.0 |
 
 ## Lane boundaries
 
@@ -42,7 +42,7 @@ Each persona file starts with YAML frontmatter (`slug`, `title`, `version`, `lan
 | Script & Story | Canon research, issue citations, Comics Lane Truth canon scripts, Multiverse What Ifs What-If scripts, titles, thumbnail concepts | Invent comic facts, skip source issues, start visuals |
 | Visuals & Animation | Capture comic-panel footage once for the flywheel; full-bleed 9:16 picture, MCU clips, comic panels, Doom mask, native mouth movement | Duplicate comic-panel generation, letterbox/blur bars, post-hoc lip sync, unpaid-unapproved Runway spend |
 | Audio & Voice | Locked TTS voices, YouTube Audio Library music, -14 LUFS mix, Doom eye-glow timing | ElevenLabs, `es-CU-ManuelNeural`, Pixabay/code scores, post-hoc lip sync |
-| Assembly & QA | 1080x1920 30 fps export, captions, preflight, audio QA, contact sheet, thumbnail check | Send a failing export for approval, auto-publish |
+| Assembly & QA | 1080x1920 30 fps export, captions, preflight, audio QA, `beats.json` sync, `sync_qa_sheet.png`, contact sheet, thumbnail check | Send a failing export for approval, auto-publish, mark a video shippable without 1-to-1 beat-to-visual sync |
 | Multiverse What Ifs | Channel strategy, final QC, metadata, and publishing for What-If / vs-Doom Shorts on the 4-station line | Pure-canon recap endings, Comics Lane Truth style, posting without owner approval |
 | Comics Lane Truth | Channel strategy, final QC, metadata, and publishing for strict pure-canon explainers on the 4-station line | What-Ifs, MCU clip hybrids, Doom closer, CTA endings |
 | Multiverso ¿Qué Pasaría Si? | Channel strategy, final QC, metadata, and publishing for the Spanish mirror on the 4-station line | New picture, later serial parts before Part 1, English leftover audio/captions |
@@ -63,6 +63,16 @@ That research then splits by channel lane:
 - **Channel bots** — Comics Lane Truth, Multiverse What Ifs, and Multiverso each own channel strategy, final QC, metadata, and publishing.
 
 Crossover Clash stays a self-contained channel bot. Its matchups are cross-universe battles with a clear spoken winner.
+
+## 1-to-1 beat-to-visual sync lock
+
+Every channel bot, production station, Content Creation Lead, and the PR Reviewer keep the same hard gates. A video build fails unless:
+
+1. `beats.json` is valid and every spoken beat has an explicit visual mapping. Comic panels use `page` + `panel`/`region`. Movie or animated clips use `clip_path` + `start_sec`/`end_sec` + `visual_subject` + `frames_verified: true`. Paragraph-weight splitting is banned. Every 1-3 sentence spoken beat maps 1-to-1 to its own per-beat TTS audio and matching visual beat.
+2. `sync_qa_sheet.png` exists, is current, and shows the exact spoken sentence under each timestamped frame. Shippable status stays blocked until `sync_qa_verified: true`.
+3. Assembly refuses narration/visual mismatches, blind MCU trailer timestamp slicing, unnarrated blank/text-only comic pages, and audio-only closer tack-ons. Never freeze-hold the last frame through a new closer.
+
+Validators: [`scripts/validate_beats.py`](../scripts/validate_beats.py), [`scripts/sync_qa_sheet.py`](../scripts/sync_qa_sheet.py), [`scripts/shippable_gate.py`](../scripts/shippable_gate.py).
 
 ## Related studio docs
 
