@@ -36,6 +36,9 @@ jobs:
       - name: Run pytest
         run: python3 -m pytest -q
 
+      - name: Validate Tests & Evals registry
+        run: python3 scripts/validate_evals.py
+
       - name: Beat-sync validator CLIs expose failing exits
         run: |
           python3 scripts/validate_beats.py --help >/dev/null

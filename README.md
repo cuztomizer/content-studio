@@ -46,6 +46,7 @@ scripts/
   sync_qa_sheet.py     generate sync_qa_sheet.png with the spoken sentence under each frame
   shippable_gate.py    refuse shippable status unless all three beat-sync gates pass
   check_privacy.py     fail CI on private emails, vault IDs, tokens, or bot UUIDs
+  validate_evals.py    validate the Tests & Evals registry (`docs/evals.json`)
   refresh_references.py  re-read public numbers for the reference library and re-rank it
 tests/
   test_load_persona.py loader and persona-catalog checks
@@ -86,7 +87,8 @@ channels/
 handoffs/              async notes between Content Creation Lead and Claude/Arbiter
   README.md, to-arbiter/, from-arbiter/
 docs/                  GitHub Pages observability dashboard + studio docs
-  index.html, data.json
+  index.html, data.json, evals.json
+  tests-and-evals.md   format-experiment workflow, metric windows, and verdicts
   ACCOUNT_GROUPINGS.md
   ARCHITECTURE.md
   YOUTUBE_GROWTH_PLAYBOOK.md
@@ -113,7 +115,8 @@ Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity,
 - [Interim Architecture: Direct Path](docs/ARCHITECTURE.md): the locked Dec 19, 2026 setup. Content Creation Lead runs production, observability and this Markdown vault; Arbiter connects directly to `content-studio` (no Marketiz in the middle yet), runs the Mongo + Qdrant learning layer, and writes approved learnings back into the Markdown knowledge base. The Channel & Profile Setup bot reports to Content Creation Lead.
 - [Channel & Profile Setup Pipeline](pipelines/channel-setup-pipeline.md): 7-stage runbook for spinning up or refreshing a YouTube channel, plus the [New Channel Launch Checklist](pipelines/new-channel-launch-checklist.md).
 - [Handoffs: Content Creation Lead ↔ Claude/Arbiter](handoffs/README.md): async two-way notes, benchmark studies and findings in `handoffs/to-arbiter/`; rule, Style Guide and skill updates come back as Pull Requests for Content Creation Lead to review.
-- [Observability dashboard](https://cuztomizer.github.io/content-studio/) (data feed: [`docs/data.json`](docs/data.json)). GitHub Actions refreshes that feed every 30 minutes from public YouTube pages. Optional YouTube Analytics OAuth secrets fill rolling 365-day long-form watch hours with no daily AI token cost; setup is in [YouTube Analytics watch hours](docs/YT_ANALYTICS_SETUP.md). Channel-level watch-hour totals may be published on that dashboard. You can also run **Refresh observability dashboard** from the Actions tab. The dashboard scores each YouTube channel separately against the 1,000-subscriber, 20M rolling 90-day Shorts views, and 4,000h / 8,000h watch-hour monetization goals. Daily long-form is the studio path for those watch hours. It also tracks per-channel Shorts and long-form RPM/CPM, with industry benchmark projections kept separate from actual YouTube Studio revenue. Projected revenue is shown three ways: **per day** from live public view velocity, a **30-day run-rate**, and the **lifetime cumulative** benchmark total. Daily views use a 28-day trailing window, or days since first upload when a channel is younger than that window. Studio actuals stay `null` / `Pre-monetization` until a channel unlocks YPP. A sector table compares typical US RPM and CPM ranges across Comics, Gaming, Quick Comedy, Politics, Celebrity/Streamer Clips, History, and Finance.
+- [Tests & Evals](docs/tests-and-evals.md): how to open a format experiment, isolate changed variables, log 24h / 72h / 7d metrics, and record `adopt`, `iterate`, or `drop`. Registry: [`docs/evals.json`](docs/evals.json). Dashboard section: [Tests & Evals](https://cuztomizer.github.io/content-studio/#evals).
+- [Observability dashboard](https://cuztomizer.github.io/content-studio/) (data feed: [`docs/data.json`](docs/data.json); eval feed: [`docs/evals.json`](docs/evals.json)). GitHub Actions refreshes that feed every 30 minutes from public YouTube pages. Optional YouTube Analytics OAuth secrets fill rolling 365-day long-form watch hours with no daily AI token cost; setup is in [YouTube Analytics watch hours](docs/YT_ANALYTICS_SETUP.md). Channel-level watch-hour totals may be published on that dashboard. You can also run **Refresh observability dashboard** from the Actions tab. The dashboard scores each YouTube channel separately against the 1,000-subscriber, 20M rolling 90-day Shorts views, and 4,000h / 8,000h watch-hour monetization goals. Daily long-form is the studio path for those watch hours. It also tracks per-channel Shorts and long-form RPM/CPM, with industry benchmark projections kept separate from actual YouTube Studio revenue. Projected revenue is shown three ways: **per day** from live public view velocity, a **30-day run-rate**, and the **lifetime cumulative** benchmark total. Daily views use a 28-day trailing window, or days since first upload when a channel is younger than that window. Studio actuals stay `null` / `Pre-monetization` until a channel unlocks YPP. A sector table compares typical US RPM and CPM ranges across Comics, Gaming, Quick Comedy, Politics, Celebrity/Streamer Clips, History, and Finance.
 
 ## Skills catalog
 
