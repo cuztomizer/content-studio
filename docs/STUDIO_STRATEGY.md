@@ -100,4 +100,5 @@ Every What-If pitch carries a one-line **"Canon vs. Twist"** check at the top be
 - Channel configs: each active channel's `channel.json`
 - Personas: [`personas/README.md`](../personas/README.md)
 - Secret Wars canon: [`docs/SECRET_WARS_2015_BIBLE.md`](SECRET_WARS_2015_BIBLE.md)
+- Doctor Doom saga roadmap: [`docs/DOCTOR_DOOM_SAGA_PLAN.md`](DOCTOR_DOOM_SAGA_PLAN.md)
 - Preflight validator: [`scripts/preflight_check.py`](../scripts/preflight_check.py)
