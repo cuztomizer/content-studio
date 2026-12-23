@@ -9,7 +9,7 @@ Studio roadmap for **Comics Lane Truth** (`@comicslanetruth`), **Multiverse What
 
 This file is public-safe. It holds story facts, issue citations, episode status, and channel-lane rules only.
 
-Companion canon file for the 2015 event: [`docs/SECRET_WARS_2015_BIBLE.md`](SECRET_WARS_2015_BIBLE.md). Studio cadence and flywheel lock: [`docs/STUDIO_STRATEGY.md`](STUDIO_STRATEGY.md).
+Companion canon file for the 2015 event: [`docs/SECRET_WARS_2015_BIBLE.md`](SECRET_WARS_2015_BIBLE.md). Studio cadence and flywheel lock: [`docs/STUDIO_STRATEGY.md`](STUDIO_STRATEGY.md). Deep story bank, dossiers, and clean recap transcripts: [`docs/research/doctor-doom/`](research/doctor-doom/README.md).
 
 ## How to use this plan
 
@@ -964,9 +964,15 @@ Station 1 dossiers and approved beats used for Ep 3, Ep 4 Camelot / 2093, Ep 5, 
 - Gabriel-requested *Time Runs Out* bridge, December 23, 2026: Beyonders' Molecule Man experiment, the one-kill-one-universe rule, Rabum Alal's hunt, and the bomb turned on the Beyonders. Used for Ep 9B. Status remains `Queued — high priority bridge` until the page pass.
 - Marvel Recap Part 3 `16:34–27:30` beats for *Blood Hunt* and *One World Under Doom*, December 23, 2026. Used for Ep 10. Panel pass still pending.
 
-Comic canon already filed in-repo:
+Comic canon and research already filed in-repo:
 
 - [`docs/SECRET_WARS_2015_BIBLE.md`](SECRET_WARS_2015_BIBLE.md)
+- Doctor Doom research bank: [`docs/research/doctor-doom/README.md`](research/doctor-doom/README.md)
+- Full story bank: [`docs/research/doctor-doom/MARVEL_DOOM_FULL_STUDY.md`](research/doctor-doom/MARVEL_DOOM_FULL_STUDY.md)
+- *Triumph and Torment* dossier: [`docs/research/doctor-doom/TRIUMPH_AND_TORMENT_DOSSIER.md`](research/doctor-doom/TRIUMPH_AND_TORMENT_DOSSIER.md)
+- *Children's Crusade* dossier: [`docs/research/doctor-doom/DOOM_AND_WANDA_DOSSIER.md`](research/doctor-doom/DOOM_AND_WANDA_DOSSIER.md)
+- Clean Marvel Recap transcripts: [Part 1](research/doctor-doom/MARVEL_RECAP_PART1_CLEAN.md), [Part 2](research/doctor-doom/MARVEL_RECAP_PART2_CLEAN.md), [Part 3](research/doctor-doom/MARVEL_RECAP_PART3_CLEAN.md)
+- Mister Sinister Phase 1 study: [`docs/MISTER_SINISTER_SAGA_STUDY.md`](MISTER_SINISTER_SAGA_STUDY.md)
 
 Studio lane docs:
 

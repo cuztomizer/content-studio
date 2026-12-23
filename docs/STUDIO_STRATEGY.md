@@ -101,4 +101,6 @@ Every What-If pitch carries a one-line **"Canon vs. Twist"** check at the top be
 - Personas: [`personas/README.md`](../personas/README.md)
 - Secret Wars canon: [`docs/SECRET_WARS_2015_BIBLE.md`](SECRET_WARS_2015_BIBLE.md)
 - Doctor Doom saga roadmap: [`docs/DOCTOR_DOOM_SAGA_PLAN.md`](DOCTOR_DOOM_SAGA_PLAN.md)
+- Doctor Doom research bank: [`docs/research/doctor-doom/README.md`](research/doctor-doom/README.md)
+- Mister Sinister saga study: [`docs/MISTER_SINISTER_SAGA_STUDY.md`](MISTER_SINISTER_SAGA_STUDY.md)
 - Preflight validator: [`scripts/preflight_check.py`](../scripts/preflight_check.py)
