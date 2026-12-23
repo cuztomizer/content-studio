@@ -53,6 +53,7 @@ tests/
   test_check_privacy.py privacy scanner unit tests
   test_json_files.py   tracked JSON parse checks
   test_refresh_references.py  reference-library ranking, validation and catalog checks
+  test_audio_qa.py     audible-audio gate on tiny clips built with ffmpeg (skipped without it)
 skills/
   skills.json          catalog: every skills.sh source, URL, install command, license, notes
   install-skills.sh    prints the install commands (add --run to install)
