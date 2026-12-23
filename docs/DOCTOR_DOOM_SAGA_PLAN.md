@@ -100,10 +100,10 @@ Season engine: Doom's life is a sequence of grabs for power that keep circling t
 | **8** | Godfather bond: Valeria, *Unthinkable*, the later Fantastic Four run | Family war is not enough. Doom's first grab at god-power is the 1984 Beyonder. The Valeria bond pays off later, when Battleworld makes her Doom's daughter. | *Fantastic Four* (1998) #54, #67–70; *Fantastic Four* #600–611 | CLT: Valeria / *Unthinkable* after page pass. MWI: twist the godfather bargain. |
 | **9A** | First godhood: Kang, Cap, Ultron, Galactus, the Beyonder, Cynthia's soul. Doom also unlocks Molecule Man's full power. | 1984 ends with the Beyonder's power taken back. The Molecule Man Doom empowered is the same Owen Reece the later Beyonders wired as a multiversal bomb. That is the bridge into 9B. | *Marvel Super Heroes Secret Wars* (1984) #1–12 | CLT: full 1984 walkthrough. MWI: Cap's hand, Ultron turns, or Doom catches Klaw. |
 | **9B** | Why the Incursions happened: the Beyonders' Molecule Man experiment, the rule that killing one Molecule Man destroys that universe, Rabum Alal's hunt, then the bomb turned on the Beyonders | The multiverse shrinks to the final collision. 9C opens on Battleworld, where Doom has already taken the Beyonders' power and Reed's life. | *New Avengers* (2013) #31–33 | CLT: strict-canon Incursion origin. MWI: *What If Doom Spared Molecule Man?* |
-| **9C** | God Emperor Doom does not just seize power. He steals Reed Richards's life: Sue as wife and Queen of Battleworld, Valeria and Franklin as his children, Johnny as the sun, Ben as the Shield. That theft fuels Reed vs Doom. | After Battleworld falls, the modern books put Doom back on a throne: Sorcerer Supreme, then the world. | *Secret Wars* (2015) #1–9 | CLT: 2015 issue queue stays first. MWI: Maestro, Maker, Thing, Galactus, Sheriff Strange. |
+| **9C** | God Emperor Doom does not just seize power. He steals Reed Richards's life: Sue as wife and Queen of Battleworld, Valeria and Franklin as his children, Johnny as the sun, Ben as the Shield. The #9 finale: the two Reeds reach Molecule Man, the Maker falls, Doom admits Reed would have done better, and Reed restores the multiverse and heals Doom's face. | The healed face bridges into *Infamous Iron Man*. After Battleworld falls, the modern books put Doom back on a throne: Sorcerer Supreme, then the world. | *Secret Wars* (2015) #1–9 | CLT: 2015 issue queue stays first. MWI: Maestro, Maker, Thing, Galactus, Sheriff Strange. |
 | **10** | Modern throne: Sorcerer Supreme, then *One World Under Doom* | Season closer. What-If channels may pair a labeled *Doomsday* hook. Comics Lane Truth stays on the comics. | *Blood Hunt* #1–5; *One World Under Doom* #1–9 | CLT: *Blood Hunt* then *One World Under Doom*. MWI: twist the modern reign, labeled as What-If. |
 
-**Ep 9A → Ep 9B → Ep 9C bridge:** In 1984, Doom unlocks Molecule Man's full power and loses the Beyonder's omnipotence. Ep 9B is the missing origin chapter. *New Avengers* (2013) #33 explains why the Beyonders engineered Owen Reece as a singular multiversal being, one living bomb in every reality, designed to detonate simultaneously and wipe out the entire multiverse in one instant just to see what would happen. **Killing a single Molecule Man instantly destroys that entire universe.** Doom, as **Rabum Alal**, "The Great Destroyer," with Earth-616's Molecule Man, Doctor Strange, and the Black Swans, hunted and killed Molecule Men across thousands of realities, knowingly destroying entire universes early so the Beyonders could not detonate all of existence at once. That is what triggered the Incursions and shrank the multiverse down to the final collision. Doom then gathered the remaining Molecule Men into a weapon, destroyed the Beyonders, and seized their power. Ep 9C is the payoff: on Battleworld, God Emperor Doom does not just hold that power. He steals Reed Richards's entire life, making Sue Storm his wife and Queen of Battleworld, with Valeria and Franklin as his children, Johnny Storm as the sun, and Ben Grimm as the Shield. That theft pays off the Ep 8 Valeria thread and fuels the final Reed vs Doom confrontation.
+**Ep 9A → Ep 9B → Ep 9C bridge:** In 1984, Doom unlocks Molecule Man's full power and loses the Beyonder's omnipotence. Ep 9B is the missing origin chapter. *New Avengers* (2013) #33 explains why the Beyonders engineered Owen Reece as a singular multiversal being, one living bomb in every reality, designed to detonate simultaneously and wipe out the entire multiverse in one instant just to see what would happen. **Killing a single Molecule Man instantly destroys that entire universe.** Doom, as **Rabum Alal**, "The Great Destroyer," with Earth-616's Molecule Man, Doctor Strange, and the Black Swans, hunted and killed Molecule Men across thousands of realities, knowingly destroying entire universes early so the Beyonders could not detonate all of existence at once. That is what triggered the Incursions and shrank the multiverse down to the final collision. Doom then gathered the remaining Molecule Men into a weapon, destroyed the Beyonders, and seized their power. Ep 9C is the payoff: on Battleworld, God Emperor Doom does not just hold that power. He steals Reed Richards's entire life, making Sue Storm his wife and Queen of Battleworld, with Valeria and Franklin as his children, Johnny Storm as the sun, and Ben Grimm as the Shield. That theft pays off the Ep 8 Valeria thread and fuels the final Reed vs Doom confrontation. *Secret Wars* (2015) #9 closes it: the two Reeds reach Molecule Man, the Maker falls, Doom admits Reed would have done a better job, and Reed restores the multiverse and heals Doom's scarred face.
 
 **Production order vs season order:** Comics Lane Truth's locked slate still starts with *Secret Wars* (2015) #1. Season order is the story spine. Capture panels once, then reuse them.
 
@@ -700,7 +700,19 @@ That theft is the emotional engine of the final Reed vs Doom confrontation. Reed
 
 Comics Lane Truth states this as published canon from *Secret Wars* (2015) #2 onward. Multiverse What Ifs may twist the theft. It may not narrate the theft as a movie beat on Comics Lane Truth.
 
-#### 9C.2 Read / share on Marvel Comics App
+#### 9C.2 *Secret Wars* (2015) #9 climax and finale
+
+Source lock: *Secret Wars* (2015) #9, "Beyond," plus the hamburger setup in #6. Full issue beats stay in [`docs/SECRET_WARS_2015_BIBLE.md`](SECRET_WARS_2015_BIBLE.md). Frame the Maker's death as a clean energy slice, with no gore.
+
+1. **The two Reeds.** Earth-616 Reed Richards and the Maker, the Ultimate Reed, team up to reach Owen Reece, the Molecule Man, beneath Castle Doom.
+2. **The Maker falls.** When the Maker double-crosses 616 Reed, Molecule Man slices the Maker apart. Molecule Man has already been won over by Miles Morales giving him a burger.
+3. **Equals.** Molecule Man strips Doom's godlike power so Doom and Reed fight as equals. During the fight, Doom finally admits Reed would have done a better job with the power.
+4. **Reed restores the multiverse.** Molecule Man transfers the Beyonders' power to Reed Richards. Reed restores the multiverse and even heals Doom's scarred face.
+5. **The bridge out.** That healed face is the published bridge into *Infamous Iron Man*. On this saga map, *Infamous Iron Man* is currently filed under Ep 4 because Marvel Recap Part 2 covered it with Doom vs Iron Man. Ep 10 remains the modern finale: *Blood Hunt* into *One World Under Doom*. Comics Lane Truth should still say the #9 ending out loud: Doom unmasked, face healed, Reed holding the power.
+
+Comics Lane Truth Part 9 of the 2015 queue is this finale. Do not preview *Doomsday* in that Short.
+
+#### 9C.3 Read / share on Marvel Comics App
 
 | Issue | Why it is on the slate |
 |---|---|
@@ -710,7 +722,7 @@ Comics Lane Truth priority reader order from the study slate: *Secret Wars* (201
 
 Series page: [marvelcomicsapp.com/series/2854](https://www.marvelcomicsapp.com/series/2854). Issue #1 viewer: [marvelcomicsapp.com/viewer/12474](https://www.marvelcomicsapp.com/viewer/12474). Viewer IDs for #2–#9 need the signed-in reader.
 
-#### 9C.3 Overlap already on the studio slate
+#### 9C.4 Overlap already on the studio slate
 
 Multiverse What Ifs already has Secret Wars / God Emperor Doom work for Red Hulk, Superior Iron Man, Rune King Thor, 1984 Beyonder, Zombie Wanda, Thanos, Phoenix Cyclops, and Infinity Gauntlet Black Panther. None of the five pitches below uses Thanos, Phoenix Cyclops, or Infinity Gauntlet Black Panther.
 
@@ -718,7 +730,7 @@ Comics Lane Truth's *Secret Wars* (2015) series plan: Part 1 starts the event; P
 
 Do not post a What-If of a beat on the same day Comics Lane Truth publishes that beat as pure canon.
 
-#### 9C.4 Comics Lane Truth next 3 pure-canon beats
+#### 9C.5 Comics Lane Truth next 3 pure-canon beats
 
 Rules: zero hypotheticals, zero Doom closer, zero Subscribe CTA. Cold-open climax, full-bleed tight crops that still keep faces, story-specific closer.
 
@@ -744,7 +756,9 @@ Keep the #4 Beyonder flashback short. Ep 9B already owns the Incursion origin. P
 
 **9C long-form title holds (<= 40 chars):** `God Emperor Doom Stole Reed's Life` (34); `Sue Storm, Queen of Battleworld` (31); `When Doom Took Reed's Family` (28).
 
-#### 9C.5 Multiverse What Ifs pitches (Secret Wars 2015)
+**Finale title hold (<= 40 chars):** `Secret Wars #9: Reed Takes the Power` (36). Comics Lane Truth Part 9 stays the canon closer for this episode.
+
+#### 9C.6 Multiverse What Ifs pitches (Secret Wars 2015)
 
 Shared format: hybrid MCU clip + real comic panels. Multiverse What Ifs Shorts name an MCU household name in the first 2 seconds. Doom wins and gets the last word. Story-specific closer. Zero Subscribe CTA. The December 22 slate drafts that still carried a Subscribe line are superseded by the studio closer lock.
 
