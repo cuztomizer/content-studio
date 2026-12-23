@@ -30,9 +30,9 @@ views by days since first upload and uses per-niche long-form RPMs, which is
 not how the console projects (views/day from stored daily totals times its own
 cited RPM ranges), so the console computes its own "projected if monetized".
 
-Each snapshot carries source "content-studio": the console treats this feed as
-the source of truth for content and refuses content from other senders while
-this one is fresh.
+Each snapshot carries source "content-studio", which the console accepts only
+with its content-only token: it treats this feed as the source of truth for
+content and refuses content from other senders while this one is fresh.
 
 Usage:
   python3 scripts/console_feed.py                     # post the current docs/data.json
@@ -42,7 +42,13 @@ Usage:
 
 Environment (both required unless --dry-run):
   CONSOLE_INGEST_URL    the console's content ingest URL (https; http only for localhost)
-  CONSOLE_INGEST_TOKEN  its bearer token (the console's bot ingest token)
+  CONSOLE_INGEST_TOKEN  the console's content-only token (its CONTENT_INGEST_TOKEN): it
+                        writes the content domain and nothing else, so a leak from this
+                        public repo cannot touch the console's other data
+
+Safety: redirects are never followed (urllib would re-send the token to wherever
+a 3xx points), and only the status and the console's error code are logged,
+never a response body.
 """
 
 from __future__ import annotations
@@ -424,10 +430,36 @@ def body_of(payload: dict[str, Any]) -> bytes:
     return text.encode("utf-8")
 
 
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Never follow a redirect. urllib would re-send a POST as a GET to wherever a 301/302/303 points, any host and
+    plain http included, with the Authorization header, which would bypass the https check. A 3xx is a failure."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):  # noqa: D102 (urllib's signature)
+        return None
+
+
+_NO_REDIRECT_OPENER = urllib.request.build_opener(NoRedirect())
+
+
+def open_without_redirects(request: urllib.request.Request, timeout: float) -> Any:
+    return _NO_REDIRECT_OPENER.open(request, timeout=timeout)
+
+
 Opener = Callable[..., Any]
+ERROR_CODE_RE = re.compile(r"^[a-z_]{1,40}$")
 
 
-def post(url: str, token: str, payload: dict[str, Any], opener: Opener = urllib.request.urlopen) -> tuple[int, str]:
+def error_code(body: bytes) -> str | None:
+    """The console's `error.code` (e.g. "conflict"), the only part of a reply that is logged; None otherwise."""
+    try:
+        code = json.loads(body.decode("utf-8")).get("error", {}).get("code")
+    except (ValueError, AttributeError):
+        return None
+    return code if isinstance(code, str) and ERROR_CODE_RE.match(code) else None
+
+
+def post(url: str, token: str, payload: dict[str, Any], opener: Opener = open_without_redirects) -> tuple[int, str | None]:
+    """POST one snapshot: the HTTP status (0 without a reply) and a short, safe detail for the log."""
     request = urllib.request.Request(
         url,
         data=body_of(payload),
@@ -436,11 +468,15 @@ def post(url: str, token: str, payload: dict[str, Any], opener: Opener = urllib.
     )
     try:
         with opener(request, timeout=30) as response:
-            return int(response.status), response.read().decode("utf-8", "replace")
+            return int(response.status), None
     except urllib.error.HTTPError as exc:
-        return int(exc.code), exc.read().decode("utf-8", "replace")
+        try:
+            reply = exc.read()
+        except OSError:
+            reply = b""
+        return int(exc.code), error_code(reply)
     except (urllib.error.URLError, TimeoutError, OSError) as exc:
-        return 0, f"network error: {exc}"
+        return 0, f"network error ({type(exc).__name__})"
 
 
 def summary(payload: dict[str, Any]) -> str:
@@ -479,7 +515,7 @@ def plan(args: argparse.Namespace) -> list[tuple[Version, list[Version]]] | None
     return [(current, [v for v in versions if v.at < current.at])]
 
 
-def main(argv: list[str] | None = None, opener: Opener = urllib.request.urlopen, now: datetime | None = None) -> int:
+def main(argv: list[str] | None = None, opener: Opener = open_without_redirects, now: datetime | None = None) -> int:
     parser = argparse.ArgumentParser(description="Push docs/data.json to the console's content ingest.")
     parser.add_argument("--dry-run", action="store_true", help="print the payload(s) as JSON and post nothing")
     parser.add_argument("--backfill", action="store_true", help="send one snapshot per historical version, oldest first")
@@ -522,13 +558,14 @@ def main(argv: list[str] | None = None, opener: Opener = urllib.request.urlopen,
 
     failed = 0
     for payload in sendable:
-        status, text = post(url, token, payload, opener)
+        status, detail = post(url, token, payload, opener)
         if status == 202:
             log(f"posted {summary(payload)} -> 202")
             continue
         failed += 1
-        log(f"failed {summary(payload)} -> {status}: {text[:500]}")
-        if status in (401, 403, 409):
+        # Status and the console's error code only: this repo's Actions logs are public.
+        log(f"failed {summary(payload)} -> {status}{f' {detail}' if detail else ''}")
+        if status in (401, 403, 409) or 300 <= status < 400:
             break
     return EXIT_FAILED if failed else EXIT_OK
 

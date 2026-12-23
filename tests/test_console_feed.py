@@ -6,6 +6,7 @@ scripts/export-content-schema.ts. Refresh that copy when the console's schema
 changes. A small checker below covers the keywords the export uses.
 """
 
+import http.server
 import io
 import json
 import os
@@ -13,7 +14,10 @@ import re
 import subprocess
 import sys
 import tempfile
+import threading
 import unittest
+import urllib.error
+import urllib.request
 from contextlib import redirect_stderr, redirect_stdout
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -354,6 +358,32 @@ class MainTests(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("409", err)
 
+    def test_logs_the_status_and_error_code_never_the_reply_body(self):
+        body = json.dumps({"error": {"code": "conflict", "message": "Content comes from the content-studio feed; private detail"}})
+
+        def refuse(request, timeout):
+            self.calls.append(request)
+            raise urllib.error.HTTPError(request.full_url, 409, "Conflict", {}, io.BytesIO(body.encode("utf-8")))
+
+        out, err = io.StringIO(), io.StringIO()
+        with patch.dict(os.environ, {feed.URL_ENV: URL, feed.TOKEN_ENV: "t0k3n"}), redirect_stdout(out), redirect_stderr(err):
+            code = feed.main(["--data", str(self.data), "--repo", self.tmp.name], opener=refuse, now=self.now)
+        self.assertEqual(code, 1)
+        self.assertIn("-> 409 conflict", err.getvalue())
+        self.assertNotIn("private detail", err.getvalue())
+        self.assertNotIn("content-studio feed", err.getvalue())
+
+    def test_a_network_error_logs_its_kind_only(self):
+        def fail(request, timeout):
+            raise urllib.error.URLError("console.example.com unreachable")
+
+        err = io.StringIO()
+        with patch.dict(os.environ, {feed.URL_ENV: URL, feed.TOKEN_ENV: "t0k3n"}), redirect_stdout(io.StringIO()), redirect_stderr(err):
+            code = feed.main(["--data", str(self.data), "--repo", self.tmp.name], opener=fail, now=self.now)
+        self.assertEqual(code, 1)
+        self.assertIn("-> 0 network error (URLError)", err.getvalue())
+        self.assertNotIn("console.example.com", err.getvalue())
+
     def test_data_older_than_the_console_window_is_not_sent(self):
         self.now = T0 + timedelta(days=11)
         code, _, err = self.run_main(env={feed.TOKEN_ENV: "t0k3n"})
@@ -379,6 +409,58 @@ class MainTests(unittest.TestCase):
         self.assertEqual([p["at"] for p in sent], [feed.iso_z(t) for t in times[1:]])
         self.assertEqual([p["channels"][0].get("viewsPerDay") for p in sent], [round(1000 / 6, 1), round(2000 / 8, 1)])
         self.assertIn("skip", err)
+
+
+class RedirectTests(unittest.TestCase):
+    """A real local server answers the POST with a 302 to another path and records what reaches it."""
+
+    def setUp(self):
+        received = self.received = []
+
+        class Handler(http.server.BaseHTTPRequestHandler):
+            def _record(self):
+                received.append((self.command, self.path, self.headers.get("Authorization")))
+
+            def do_POST(self):
+                self._record()
+                self.rfile.read(int(self.headers.get("Content-Length") or 0))
+                self.send_response(302)
+                self.send_header("Location", "/elsewhere")
+                self.send_header("Content-Length", "0")
+                self.end_headers()
+
+            def do_GET(self):
+                self._record()
+                self.send_response(200)
+                self.send_header("Content-Length", "2")
+                self.end_headers()
+                self.wfile.write(b"ok")
+
+            def log_message(self, *args):
+                pass
+
+        self.server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        threading.Thread(target=self.server.serve_forever, daemon=True).start()
+        self.addCleanup(self.server.server_close)
+        self.addCleanup(self.server.shutdown)
+        self.url = f"http://127.0.0.1:{self.server.server_address[1]}/api/ingest/domain/content"
+
+    def test_urllib_by_default_would_resend_the_token_to_the_redirect_target(self):
+        request = urllib.request.Request(self.url, data=b"{}", method="POST", headers={"Authorization": "Bearer t0k3n"})
+        with urllib.request.urlopen(request, timeout=10) as response:
+            self.assertEqual(response.status, 200)
+        self.assertEqual(self.received[-1], ("GET", "/elsewhere", "Bearer t0k3n"))
+
+    def test_the_feed_never_follows_a_redirect_and_fails_the_run(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp) / "data.json"
+            data.write_text(json.dumps(data_at(T0)), encoding="utf-8")
+            err = io.StringIO()
+            with patch.dict(os.environ, {feed.TOKEN_ENV: "t0k3n"}), redirect_stdout(io.StringIO()), redirect_stderr(err):
+                code = feed.main(["--data", str(data), "--repo", tmp, "--url", self.url], now=T0 + timedelta(hours=1))
+        self.assertEqual(code, 1)
+        self.assertEqual([r[:2] for r in self.received], [("POST", "/api/ingest/domain/content")])
+        self.assertIn("-> 302", err.getvalue())
 
 
 if __name__ == "__main__":
