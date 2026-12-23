@@ -2,7 +2,7 @@
 
 Non-PII map of which channels share a Google account. Accounts are named by safe labels only. This file intentionally contains **no email addresses, vault IDs, tokens or internal bot IDs**.
 
-Last updated: Dec 19, 2026.
+Last updated: Dec 23, 2026.
 
 ## Studio Account A: Primary Multiverse & Hollywood Brand Hub
 
@@ -13,18 +13,19 @@ Last updated: Dec 19, 2026.
 | [Crossover Clash](../channels/crossover-clash/README.md) | @CrossoverClashes | Active | Crossover battles; posts need Gabriel's OK |
 | [Nuvo Cuts](../channels/nuvo-cuts/README.md) | @Nuvocuts | On hold | Clips and original story series |
 | [Untold Files](../channels/untold-files/README.md) | @getuntoldfiles (Instagram & X) | Active brand | Hollywood Studio; shares this account by choice; no YouTube channel yet |
-| [Comics Lane Truth](../channels/comic-panel-recaps/README.md) | [@comicslanetruth](https://www.youtube.com/@comicslanetruth) | Live | Real-comic-panel Shorts. Channel ID `UC0sx8Nhw-RDfvFj2TK7yDmg`. Format rules follow the INFINITE VERSUS SHOWDOWN benchmark style in [the benchmark study](../handoffs/to-arbiter/2026-12-19-comic-shorts-benchmark-infinite-versus.md). Shorts end on the final story beat or twist with no CTA and no Doom closer |
+| [Comics Lane Truth](../channels/comic-panel-recaps/README.md) | [@comicslanetruth](https://www.youtube.com/@comicslanetruth) | Live | Real-comic-panel Shorts and daily long-form. Channel ID `UC0sx8Nhw-RDfvFj2TK7yDmg`. Upstream source of the comic-panel reuse flywheel. Shorts end with a story-specific closer, no Subscribe CTA, and no Doom closer |
 
 **Inactive / non-YouTube social accounts tied to Nuvo Cuts (Studio Account A):**
 
 - Nuvo Cuts Instagram (@nuvocuts) — **Banned**.
 - Nuvo Cuts TikTok — **Never finished**.
 
-## Studio Account B: Isolated History Hub
+## Studio Account B (Isolated — History & Experimental)
 
 | Channel | Handle | Status | Notes |
 |---|---|---|---|
 | [History After Dark with Scarlett](../channels/history-after-dark/README.md) | @scarlettafterdk | Paused (conserving credits) | Kept on its own account, separate from the flagship hub |
+| [StillWaterAfterDark](../channels/stillwater-after-dark/README.md) | [@StillWaterAfterDark](https://www.youtube.com/@StillWaterAfterDark) | Active (Launching) | Tranquil music, deep sleep, and luxury ambient sceneries. Channel ID `UCfhaFhBVjcTti-7Pk5tx9VQ`. Completely separate from flagship Marvel Studio Account A |
 
 ## Terminated Legacy Account: Blast-Radius Case Study
 
@@ -40,7 +41,7 @@ Both channels lived on one shared Google account. When Google terminated that ac
 | Channel / studio | Status | Notes |
 |---|---|---|
 | [Miami Moms](../channels/miami-moms/README.md) | Onboarding | Local parenting brand (Instagram, blog) |
-| Music Studio | Planned | Gets its own dedicated Google account; no channels are created until that account exists |
+| Music Studio | Planned | Future dedicated Google account for a full Music Studio. StillWaterAfterDark is already live as an experimental ambient channel on Studio Account B (Isolated — History & Experimental), not on flagship Studio Account A |
 | News Studio | Planned | Gets its own dedicated Google account; no channels are created until that account exists |
 
 ## Account Isolation Rule

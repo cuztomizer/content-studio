@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/cuztomizer/content-studio/schemas/beats.schema.json",
+  "title": "Studio beats.json",
+  "description": "1-to-1 spoken-beat to visual-beat map. Every spoken beat has its own per-beat TTS audio and an explicit visual mapping.",
+  "type": "object",
+  "required": ["schema_version", "beats"],
+  "additionalProperties": true,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "episode_id": {
+      "type": "string"
+    },
+    "channel_slug": {
+      "type": "string"
+    },
+    "sync_qa_verified": {
+      "type": "boolean",
+      "description": "QA sign-off that the contact sheet was inspected and narration matches each visual."
+    },
+    "sync_qa_sheet": {
+      "type": "string",
+      "description": "Path to sync_qa_sheet.png, relative to the video build directory."
+    },
+    "beats": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/beat"
+      }
+    }
+  },
+  "$defs": {
+    "beat": {
+      "type": "object",
+      "required": ["beat_id", "spoken", "tts_audio", "visual"],
+      "additionalProperties": true,
+      "properties": {
+        "beat_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "spoken": {
+          "type": "string",
+          "minLength": 1,
+          "description": "One to three spoken sentences for this beat only."
+        },
+        "speaker": {
+          "type": "string"
+        },
+        "tts_audio": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Per-beat TTS audio path. Must be unique to this beat."
+        },
+        "start_sec": {
+          "type": "number",
+          "minimum": 0
+        },
+        "end_sec": {
+          "type": "number",
+          "minimum": 0
+        },
+        "is_closer": {
+          "type": "boolean"
+        },
+        "explicitly_narrated": {
+          "type": "boolean",
+          "description": "Required true when the visual is a blank, memorial, or text-only card."
+        },
+        "visual": {
+          "$ref": "#/$defs/visual"
+        }
+      }
+    },
+    "visual": {
+      "type": "object",
+      "required": ["kind"],
+      "additionalProperties": true,
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "comic_panel",
+            "clip",
+            "movie_clip",
+            "animated_clip",
+            "blank",
+            "text_only",
+            "memorial",
+            "memorial_page",
+            "void",
+            "void_card",
+            "section_title",
+            "title_card",
+            "white_card"
+          ]
+        },
+        "page": {
+          "description": "Comic page identifier. Required for comic_panel visuals."
+        },
+        "panel": {
+          "description": "Comic panel identifier. Required with page unless region is set."
+        },
+        "region": {
+          "description": "Comic panel region. Required with page unless panel is set."
+        },
+        "clip_path": {
+          "type": "string",
+          "description": "Source movie or animated clip path. Required for clip visuals."
+        },
+        "start_sec": {
+          "type": "number",
+          "minimum": 0
+        },
+        "end_sec": {
+          "type": "number",
+          "minimum": 0
+        },
+        "visual_subject": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What the inspected frames actually show. Required for clip visuals."
+        },
+        "frames_verified": {
+          "type": "boolean",
+          "description": "Must be true after frame inspection. Blind trailer timestamp slicing is banned."
+        }
+      }
+    }
+  }
+}

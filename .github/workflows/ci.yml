@@ -36,6 +36,14 @@ jobs:
       - name: Run pytest
         run: python3 -m pytest -q
 
+      - name: Beat-sync validator CLIs expose failing exits
+        run: |
+          python3 scripts/validate_beats.py --help >/dev/null
+          python3 scripts/sync_qa_sheet.py --help >/dev/null
+          python3 scripts/shippable_gate.py --help >/dev/null
+          python3 scripts/validate_beats.py --beats tests/fixtures/beats/valid_comic_beats.json
+          python3 scripts/validate_beats.py --beats tests/fixtures/beats/valid_clip_beats.json
+
       - name: Validate JSON files
         run: |
           python3 - <<'PY'

@@ -15,14 +15,25 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    env:
+      # "true" once the CONSOLE_INGEST_URL and CONSOLE_INGEST_TOKEN secrets are set; until then the console step is skipped.
+      CONSOLE_FEED_ENABLED: ${{ secrets.CONSOLE_INGEST_URL != '' && secrets.CONSOLE_INGEST_TOKEN != '' }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          # The console feed reads earlier versions of docs/data.json for views/day.
+          fetch-depth: 0
 
       - name: Refresh docs/data.json from public YouTube pages
+        env:
+          YT_OAUTH_CLIENT_ID: ${{ secrets.YT_OAUTH_CLIENT_ID }}
+          YT_OAUTH_CLIENT_SECRET: ${{ secrets.YT_OAUTH_CLIENT_SECRET }}
+          YT_ANALYTICS_REFRESH_TOKENS_JSON: ${{ secrets.YT_ANALYTICS_REFRESH_TOKENS_JSON }}
         run: python3 scripts/refresh_observability.py
 
       - name: Commit and push when metrics changed
+        id: commit
         run: |
           if git diff --quiet -- docs/data.json; then
             echo "docs/data.json is unchanged; nothing to commit."
@@ -33,3 +44,12 @@ jobs:
           git add docs/data.json
           git commit -m "Refresh observability data.json [skip ci]"
           git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # The private console's Content card (scripts/console_feed.py): after each new docs/data.json, or on a manual run.
+      - name: Push the content snapshot to the console
+        if: env.CONSOLE_FEED_ENABLED == 'true' && (steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch')
+        env:
+          CONSOLE_INGEST_URL: ${{ secrets.CONSOLE_INGEST_URL }}
+          CONSOLE_INGEST_TOKEN: ${{ secrets.CONSOLE_INGEST_TOKEN }}
+        run: python3 scripts/console_feed.py

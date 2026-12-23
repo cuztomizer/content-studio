@@ -13,12 +13,13 @@ Each channel (or studio brand) gets its own folder with the same core files:
 | Folder | Channel | Status |
 |---|---|---|
 | [multiverse-what-ifs](multiverse-what-ifs/README.md) | Multiverse What Ifs (@MultiverseWhatIfs) | Active |
-| [crossover-clash](crossover-clash/README.md) | Crossover Clash (@CrossoverClashes) | Active, posts need Gabriel's OK |
-| [multiverso-que-pasaria-si](multiverso-que-pasaria-si/README.md) | Multiverso ¿Qué Pasaría Si? (@MultiversoQuePasariaSi) | Active, Spanish dubs |
+| [crossover-clash](crossover-clash/README.md) | Crossover Clash (@CrossoverClashes) | Active, self-contained channel bot; posts need Gabriel's OK |
+| [multiverso-que-pasaria-si](multiverso-que-pasaria-si/README.md) | Multiverso ¿Qué Pasaría Si? (@MultiversoQuePasariaSi) | Active, Spanish dubs on the 4-station line |
 | [nuvo-cuts](nuvo-cuts/README.md) | Nuvo Cuts (@Nuvocuts) | On hold |
-| [comic-panel-recaps](comic-panel-recaps/README.md) | Comics Lane Truth (@comicslanetruth) | Live: real-comic-panel Shorts |
+| [comic-panel-recaps](comic-panel-recaps/README.md) | Comics Lane Truth (@comicslanetruth) | Live: real-comic-panel Shorts on the 4-station line |
 | [miami-moms](miami-moms/README.md) | Miami Moms (Sheyla's local parenting brand) | Active brand |
 | [history-after-dark](history-after-dark/README.md) | History After Dark with Scarlett (@scarlettafterdk) | Active |
+| [stillwater-after-dark](stillwater-after-dark/README.md) | StillWaterAfterDark (@StillWaterAfterDark) | Active (Launching). Isolated on Studio Account B (Isolated — History & Experimental) |
 | [flipped-classics](flipped-classics/README.md) | Flipped Classics (@FlippedClassics) | Terminated on YouTube |
 | [untold-files](untold-files/README.md) | Untold Files (Instagram & X @getuntoldfiles) | Active brand, no YouTube yet |
 
@@ -26,33 +27,49 @@ Future studios (Comedy, News) get a new folder from the template below. New YouT
 
 ## Rules that apply to every channel
 - Spin-up and profile refresh go through the Channel & Profile Setup bot and the [7-stage pipeline](../pipelines/channel-setup-pipeline.md). Banner, avatar and bio need explicit owner approval before YouTube Studio is touched.
-- Run the 4-station line: Script & Story -> (optional Comedy Studio punch-up) -> Visuals & Animation -> Audio & Lip-Sync -> Assembly & QA.
+- Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, and Comics Lane Truth run the shared 4-station line: Script & Story -> (optional Comedy Studio punch-up) -> Visuals & Animation -> Audio & Lip-Sync -> Assembly & QA. Those channel bots own strategy, final QC, metadata, and publishing.
+- Crossover Clash stays self-contained. Its channel bot owns the full production path.
 - Every finished video passes the audible-audio QA gate (`skills/audio-and-lip-sync/studio-audible-audio-qa`).
 - Before approval, run `python3 scripts/preflight_check.py --channel <slug> --manifest <episode_manifest.json>` against that channel's `channel.json`.
+- Before shippable status, run the 1-to-1 beat-to-visual sync gates: `python3 scripts/validate_beats.py --build-dir <build>`, `python3 scripts/sync_qa_sheet.py --build-dir <build>`, and `python3 scripts/shippable_gate.py --build-dir <build>`. Missing `beats.json`, a stale `sync_qa_sheet.png`, or `sync_qa_verified` other than `true` fails the build.
 - Every finished video goes to Gabriel in chat (video, thumbnail, title) for approval before publishing. Never auto-publish.
 - Never delete a live video or comment unless Gabriel clearly says to.
 - Paid generation (e.g. Runway credits) only when Gabriel explicitly approves it for that job.
 - **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.** Masked characters (Doctor Doom, Doombots) keep a still metallic mask with voice-driven eye glow.
 
-## Channel closers (Gabriel, Dec 19, 2026)
+## Daily cadence (Gabriel, Dec 22, 2026)
 
-Use **only** the closer listed for that channel. Doctor Doom's signature line is channel-locked.
+Every active YouTube channel — Comics Lane Truth, Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, and Crossover Clash — ships:
 
-**`"Subscribe... or face my displeasure."` is exclusively Doctor Doom's signature line.**
-- Only **our Doctor Doom character** may speak it. A generic narrator, host, or any other character never says it.
-- It belongs **only** on Multiverse What Ifs (`@MultiverseWhatIfs`).
-- The Spanish counterpart `"Suscríbete... o enfrenta mi ira."` belongs **only** on Multiverso ¿Qué Pasaría Si? (`@MultiversoQuePasariaSi`), and **only when Doom himself is delivering it**.
-- Every Multiverse What Ifs / Multiverso Short ends with Doctor Doom himself speaking this closer, including narration-only masters. A narrator never delivers it.
-- Never use this slogan on Comics Lane Truth (`@comicslanetruth`), Crossover Clash (`@CrossoverClashes`), or any other channel.
+- at least **1 long-form video per day**, ramping to **1–2/day**
+- **2 daily Shorts** at **7:00 AM ET** and **5:00 PM ET**, with an **8-hour minimum gap**
+
+Long-form 16:9 videos are **1920×1080**, **30 fps**, clean widescreen, **NO burned-in captions**, with a matching `.srt` track. Full lock: [`docs/STUDIO_STRATEGY.md`](../docs/STUDIO_STRATEGY.md).
+
+## Packaging lock (Gabriel, Dec 22, 2026)
+
+- Titles on every channel, Shorts and long-form: short, punchy, **<= 40 characters** (40 chars max), fully readable without truncating.
+- Shorts thumbnails: every title word, badge, and key face stays inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame.
+- Paired Shorts pump their own full long-form episode. Do not tease a future Part 2 that is not live yet.
+- Hybrid channels blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines. Comics Lane Truth stays 100% real comic panels.
+
+## Description hashtags (Gabriel, Dec 22, 2026)
+
+Every video, Shorts and long-form, on every studio YouTube channel includes **3 to 5 targeted, niche-relevant hashtags at the bottom of the video description**. Never stuff hashtags into the video title. YouTube surfaces the first 3 description hashtags as clickable topic/discovery tags right above or below the title, which helps classify new channels and capture niche search/browse traffic without cluttering titles. Keep the count strictly between 3 and 5: never fewer than 3, never spammy.
+
+## Channel closers (Gabriel, Dec 22, 2026)
+
+Spoken Subscribe CTAs are **dropped** on every active YouTube channel. Every Short ends with a tight, story-specific closer that explains the stakes and either lands the mic-drop or pumps the exact next part. If the Short promotes a paired long-form episode, that closer pumps the same full episode, not a future Part 2 that is not live yet.
 
 | Channel | Handle | Closer | Who may speak it |
 |---|---|---|---|
-| Multiverse What Ifs | @MultiverseWhatIfs | `"Subscribe... or face my displeasure."` | **Doctor Doom only**, in character, as the last line |
-| Multiverso ¿Qué Pasaría Si? | @MultiversoQuePasariaSi | `"Suscríbete... o enfrenta mi ira."` | **Doctor Doom only**, in character, as the last line |
-| Crossover Clash | @CrossoverClashes | `"Subscribe to Crossover Clash... for the next clash."` | This channel's own closer. Never Doom's line |
-| Comics Lane Truth | @comicslanetruth | **None.** End on the final story beat or twist, with no CTA, so the Short loops | No closer speaker. Never Doom's line |
+| Multiverse What Ifs | @MultiverseWhatIfs | Story-specific last line. Doom gets the win or the final cold word. Zero Subscribe CTA | **Doctor Doom** for the final cold word |
+| Multiverso ¿Qué Pasaría Si? | @MultiversoQuePasariaSi | Spanish story-specific last line. Zero Subscribe CTA | **Doctor Doom** for the final cold word |
+| Crossover Clash | @CrossoverClashes | Story-specific closer that names the winner. Zero Subscribe CTA | This channel's narrator or declared winner voice. Never Doom's Multiverse line |
+| Comics Lane Truth | @comicslanetruth | Story-specific closer that explains the stakes or pumps the next part. Zero Subscribe CTA | Narrator. Never Doom's line |
 | History After Dark with Scarlett | @scarlettafterdk | `"Follow me... every map has a secret."` plus the follow end card | Scarlett Vale. Never Doom's line |
-| Every other channel or brand | see that folder | That channel's Style Guide / README only | Never Doom's line |
+| StillWaterAfterDark | @StillWaterAfterDark | None spoken. Shorts funnel to the matching 3-hour upload or Live. Zero Subscribe CTA | No host voice |
+| Every other channel or brand | see that folder | That channel's Style Guide / README only | Never a dropped Subscribe CTA from the four active YouTube channels |
 
 ---
 
@@ -69,7 +86,7 @@ Use **only** the closer listed for that channel. Doctor Doom's signature line is
 | Status | Active / On hold |
 | Owner / studio | <studio bot> |
 | Schedule | <cadence and times, ET> |
-| Closer | "<exact subscribe line, or none — follow the Channel closers table above>" |
+| Closer | "<story-specific closer, or none — follow the Channel closers table above>" |
 | Comments | pinned / unpinned, posted from <channel> |
 
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)

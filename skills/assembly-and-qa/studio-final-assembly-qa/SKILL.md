@@ -9,14 +9,16 @@ Custom studio skill. Pair with vendored `ffmpeg`, `ffmpeg-skill`, `vertical-shor
 `youtube-publishing-and-metadata`, `youtube-seo`, `short-drama-review`.
 
 ## 1. Assemble
-- 1080x1920, 30 fps, H.264 + AAC, vertical.
-- Captions if the channel uses them; keep them clear of faces and the Shorts UI.
+- Shorts: 1080x1920, 30 fps, H.264 + AAC, vertical.
+- Long-form: 1920×1080, 30 fps, clean 16:9, **NO burned-in captions**. Generate and upload a matching `.srt` closed-caption track.
+- Shorts captions if the channel uses them; keep them clear of faces and the Shorts UI.
 - Mix to the channel loudness (default -14 LUFS, true peak <= -1 dBTP).
 - End on the channel's closer rule in `channels/README.md`.
-  - Multiverse What Ifs: last line is **Doctor Doom himself** saying `"Subscribe... or face my displeasure."` Fail QA if a narrator or another character speaks it.
-  - Multiverso ¿Qué Pasaría Si?: last line is **Doctor Doom himself** saying `"Suscríbete... o enfrenta mi ira."`
-  - Comics Lane Truth: end on the final story beat or twist with **no CTA and no Doom closer**.
-  - Crossover Clash and every other channel: use that channel's own closer only. Fail QA if Doom's Multiverse slogan appears.
+  - Spoken Subscribe CTAs are dropped studio-wide on the four active YouTube channels.
+  - Every Short ends with a story-specific closer that explains the stakes and either lands the mic-drop or pumps the exact next part.
+  - Multiverse What Ifs / Multiverso: Doctor Doom gets the win or the final cold word. Fail QA if a Subscribe CTA appears.
+  - Comics Lane Truth: story-specific closer, **no Subscribe CTA and no Doom closer**.
+  - Crossover Clash: story-specific closer that names the winner. Fail QA if a Subscribe CTA or Doom's Multiverse slogan appears.
 
 ## 2. Technical QA
 ```bash
@@ -30,10 +32,16 @@ python3 ../../audio-and-lip-sync/studio-audible-audio-qa/scripts/audio_qa.py fin
 - Contact sheet, one frame per shot: characters on-model, no repeated still at different crops, characters sharing a scene are together.
 - Cuts bridged; motion calm; channel-specific bans respected (see the channel STYLE_GUIDE).
 - Lip-sync / masked-character eye glow checked at phone size.
-- Closer check: Doom's signature line only when Doctor Doom himself speaks it on Multiverse What Ifs or Multiverso; Comics Lane Truth ends on the final story beat or twist with no CTA.
+- Closer check: story-specific closer, zero Subscribe CTA. Comics Lane Truth has no Doom closer. Face-safe comic panels: heads and faces stay visible.
+- Long-form check: 1920×1080 30 fps, no burned-in captions, matching `.srt` present.
+- **1-to-1 beat-to-visual sync (hard gates, fail the build):**
+  - `python3 scripts/validate_beats.py --build-dir <build>` — reject a missing/invalid `beats.json` or any spoken beat without an explicit visual mapping. Paragraph-weight splitting is banned.
+  - `python3 scripts/sync_qa_sheet.py --build-dir <build>` — write `sync_qa_sheet.png` with the exact spoken sentence under each timestamped frame.
+  - `python3 scripts/shippable_gate.py --build-dir <build>` — refuse shippable status if the sheet is missing, out of date, or `sync_qa_verified` is not `true`, or if narration and visuals do not match.
+  - Banned: blind MCU trailer timestamp slicing without `frames_verified: true`; unnarrated blank/text-only comic pages; audio-only closer tack-ons or freeze-holding the last frame through a new closer.
 
 ## 4. Metadata
-- Title short and spoiler-free; description and comment tease without revealing the twist.
+- Title short and spoiler-free; never put hashtags in the title. Description and comment tease without revealing the twist. Every video description ends with **3 to 5 targeted, niche-relevant hashtags**.
 - Custom thumbnail attached.
 - Comment posted from the correct channel identity.
 

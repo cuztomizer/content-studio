@@ -21,7 +21,12 @@ Custom studio skill. Pair with vendored `character-consistency`, `thumbnail-desi
 - **Zoom is not motion:** every cut lands on a new keyframe or clip with real movement or a changed pose.
 - Calm, smooth, anime-style movement. Avoid drastic or frantic motion, especially in fights.
 - Bridge scene changes with a match cut, continuing motion, or a short connecting shot so it never feels like a slideshow.
-- Vertical 1080x1920, 30 fps unless the channel says otherwise.
+- Shorts: vertical 1080x1920, 30 fps unless the channel says otherwise.
+- Long-form: 1920×1080, 30 fps, clean 16:9 widescreen.
+- Face-safe comic-panel framing: never over-zoom so heads or faces are cropped. Zoom out so faces stay clearly visible. Tight zoom-ins stay selective for key dramatic beats.
+- Comic panels come from `marvelcomicsapp.com`. Never AI-generated comic art. Never legacy `read.marvel.com`.
+- Capture and render real comic-panel footage **once** for the flywheel: Comics Lane Truth canon first, then reuse those face-safe panels on Multiverse What Ifs. Multiverso mirrors the finished English picture. Zero duplicate video generation.
+- **1-to-1 beat-to-visual sync:** build picture from `beats.json`. Every 1-3 sentence spoken beat maps to its own visual. Comic beats record `page` + `panel`/`region`. Clip beats record `clip_path` + `start_sec`/`end_sec` + `visual_subject` and set `frames_verified: true` only after inspecting the frames. Blind MCU trailer timestamp slicing is banned. Never insert unnarrated blank/text-only comic pages. Never freeze-hold the last frame through a new closer.
 
 ## 3. Generation-time mouth movement (permanent rule)
 - **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.** (Gabriel, Dec 18, 2026, after the Sinister video's post-hoc lip sync made the mouth look funky.)
@@ -34,8 +39,10 @@ Custom studio skill. Pair with vendored `character-consistency`, `thumbnail-desi
 
 ## 4. Custom thumbnail (required for every Short)
 - Vertical custom thumbnail, readable at phone size: 1-2 characters, clear faces/masks, high contrast, 2-4 words max.
+- Desktop-safe Shorts thumbnails: keep every title word, badge, and key face inside the center vertical zone, with at least **18%** margin from both the top and bottom of the 9:16 frame. Model: Red Hulk vs Doctor Doom's centered layout.
 - Characters must be on-model. No spoiler of the twist.
 - Export and check it at small size before handoff.
+- Blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines. Comics Lane Truth stays 100% real comic panels.
 
 ## 5. Handoff to Station 3
 Pass the shot list with clip paths, the character registry, and the thumbnail. Flag masked vs unmasked speakers per shot.

@@ -10,7 +10,8 @@
     "face my displeasure",
     "Subscribe... or face my displeasure",
     "enfrenta mi ira",
-    "Suscríbete... o enfrenta mi ira."
+    "Suscríbete... o enfrenta mi ira.",
+    "Subscribe to Crossover Clash... for the next clash."
   ],
   "voices": {
     "require_distinct_character_voices": true,
@@ -25,6 +26,15 @@
       "Night Shift Lead": "en-US-GuyNeural"
     },
     "notes": "Original characters keep distinct voices. The narrator never reads character dialogue. Doctor Doom's Multiverse closer is forbidden on this channel."
+  },
+  "packaging": {
+    "max_title_chars": 40,
+    "short_punchy_titles": true,
+    "shorts_thumbnail_desktop_safe_margin_pct": 18,
+    "paired_shorts_pump_same_episode": true,
+    "description_hashtags_min": 3,
+    "description_hashtags_max": 5,
+    "forbid_title_hashtags": true
   },
   "video": {
     "resolution": "1080x1920",

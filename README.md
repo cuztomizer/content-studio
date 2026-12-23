@@ -8,20 +8,30 @@ Before a channel enters the production line, the **Channel & Profile Setup** bot
 
 ## The 4-station production line
 
-Every video moves through four stations, orchestrated by the studio bot:
+The shared 4-station production line covers **Multiverse What Ifs**, **Multiverso ¿Qué Pasaría Si?**, and **Comics Lane Truth**. **Crossover Clash** stays self-contained: its channel bot owns that channel's full production path.
+
+On the 4-station line, every video moves through four stations, orchestrated by the studio bot:
 
 | # | Station | Bot | What it does | Folder |
 |---|---|---|---|---|
-| 1 | Script & Story | Script & Story | Format pick (recap/explanation, What If, sitcom, battle, dub, roundup), beat-by-beat script, hook, titles, thumbnail concept, description, comment draft | [`skills/script-and-story`](skills/script-and-story) |
+| 1 | Script & Story | Script & Story | Comics Lane Truth straight-canon full-issue walkthroughs and Shorts scripts; Multiverse What Ifs genuine-twist What-If scripts; format pick, beat-by-beat script, hook, titles, thumbnail concept, description, comment draft | [`skills/script-and-story`](skills/script-and-story) |
 | – | Optional punch-up | Comedy Studio | Punchier lines and hooks | – |
-| 2 | Visuals & Animation | Visuals & Animation | On-model character stills and clips (1080x1920), calm motion, bridged cuts, custom vertical thumbnail, **native generation-time mouth movement for speaking characters** | [`skills/visuals-and-animation`](skills/visuals-and-animation) |
+| 2 | Visuals & Animation | Visuals & Animation | Capture and render real comic-panel footage once for the flywheel (Comics Lane Truth canon first, then reused by Multiverse What Ifs and mirrored in Spanish by Multiverso with zero duplicate video generation). On-model character stills and clips (1080x1920), calm motion, bridged cuts, custom vertical thumbnail, **native generation-time mouth movement for speaking characters** | [`skills/visuals-and-animation`](skills/visuals-and-animation) |
 | 3 | Audio & Lip-Sync | Audio & Lip-Sync | Voiceover/TTS, YouTube Audio Library music, SFX, -14 LUFS mix, voice-driven eye-glow timing for masked characters, **mandatory audible-audio QA**. No post-hoc lip sync | [`skills/audio-and-lip-sync`](skills/audio-and-lip-sync) |
-| 4 | Assembly & QA | Assembly & QA | Final 1080x1920 30 fps export, captions, full video + audio QA, metadata | [`skills/assembly-and-qa`](skills/assembly-and-qa) |
+| 4 | Assembly & QA | Assembly & QA | Final 1080x1920 30 fps export, captions, full video + audio QA | [`skills/assembly-and-qa`](skills/assembly-and-qa) |
 | ✓ | Pre-publish approval | Gabriel | Finished video, thumbnail and title go to Gabriel in chat. Nothing publishes without his OK | – |
 
 **Lip-sync rule (permanent, Dec 18, 2026):** No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing. Masked characters (Doctor Doom, Doombots) keep a completely still metallic mask with voice-driven eye glow on the spoken words.
 
-**Closer rule (Gabriel, Dec 19, 2026):** `"Subscribe... or face my displeasure."` is exclusively Doctor Doom's signature line. Only our Doctor Doom character may speak it, and only on Multiverse What Ifs (`@MultiverseWhatIfs`). The Spanish Doom delivery `"Suscríbete... o enfrenta mi ira."` is only for `@MultiversoQuePasariaSi`. Every Multiverse What Ifs Short ends with Doctor Doom himself speaking this closer, including narration-only masters. A narrator never delivers it. Never use this slogan on Comics Lane Truth (`@comicslanetruth`), Crossover Clash, or any other channel. Comics Lane Truth Shorts end on the final story beat or twist with no CTA, so the Short loops naturally. Full closer table: [`channels/README.md`](channels/README.md).
+**Studio strategy lock (Gabriel, Dec 22, 2026):** Every active YouTube channel ships at least **1 long-form video per day** (ramping to 1–2/day) plus **2 daily Shorts** at **7:00 AM ET** and **5:00 PM ET**, with an 8-hour minimum gap. The goal, per channel, is 1,000 subscribers plus: 4,000 public long-form hours (12 months) or 10M Shorts views (90 days); from Feb 1, 2027, 8,000 hours (365 days) or 20M (90 days). Comics Lane Truth builds the straight-canon full-issue walkthrough first from `marvelcomicsapp.com` panels; Multiverse What Ifs reuses those face-safe panels plus HD MCU clips; Multiverso mirrors the finished English video with Spanish VO, captions, and thumbnail only. Comics Lane Truth, Multiverse What Ifs, and Multiverso run on the shared 4-station line. Channel bots on that line own strategy, final QC, metadata, and publishing.
+
+**What-If twist lock (Gabriel, Dec 22, 2026):** When Multiverse What Ifs or Multiverso reuses Comics Lane Truth comic-panel footage for a paired long-form episode, Script & Story verifies exact comic canon and the current market (MCU movies, trailers, news) and builds a genuine What-If twist. Every What-If pitch starts with a one-line **Canon vs. Twist** check. Never a thin canon retelling with MCU characters swapped in.
+
+**Closer rule (Gabriel, Dec 22, 2026):** Spoken Subscribe CTAs are dropped on Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, Comics Lane Truth, and Crossover Clash. Every Short ends with a tight, story-specific closer that explains the stakes and either lands the mic-drop (Doctor Doom gets the win / final cold word on Multiverse What Ifs) or pumps the exact next part. When a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet. Full closer table: [`channels/README.md`](channels/README.md). Locked strategy: [`docs/STUDIO_STRATEGY.md`](docs/STUDIO_STRATEGY.md).
+
+**Packaging lock (Gabriel, Dec 22, 2026):** Keep YouTube titles short, punchy, and <= 40 characters on every channel, for Shorts and long-form. Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, with at least 18% margin from the top and bottom of the 9:16 frame. Hybrid channels blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially for the Sinister Origin Story Series and X-Men / Age of Apocalypse storylines.
+
+**Description hashtags lock (Gabriel, Dec 22, 2026):** Every video, Shorts and long-form, on every studio YouTube channel includes **3 to 5 targeted, niche-relevant hashtags at the bottom of the video description**. Never stuff hashtags into the video title. YouTube surfaces the first 3 description hashtags as clickable topic/discovery tags right above or below the title, which helps classify new channels and capture niche search/browse traffic without cluttering titles. Keep the count strictly between 3 and 5: never fewer than 3, never spammy.
 
 ## Repository layout
 
@@ -32,6 +42,9 @@ personas/              versioned per-bot persona files, loaded at execution time
 scripts/
   load_persona.py      fetch a persona by slug (`--list` / `--slug <slug>`)
   preflight_check.py   validates an episode manifest against a channel's channel.json
+  validate_beats.py    fail a video build without valid 1-to-1 beats.json sync
+  sync_qa_sheet.py     generate sync_qa_sheet.png with the spoken sentence under each frame
+  shippable_gate.py    refuse shippable status unless all three beat-sync gates pass
   check_privacy.py     fail CI on private emails, vault IDs, tokens, or bot UUIDs
   refresh_references.py  re-read public numbers for the reference library and re-rank it
 tests/
@@ -67,6 +80,7 @@ channels/
   nuvo-cuts/
   miami-moms/
   history-after-dark/
+  stillwater-after-dark/   StillWaterAfterDark (@StillWaterAfterDark)
   flipped-classics/
   untold-files/
 handoffs/              async notes between Content Creation Lead and Claude/Arbiter
@@ -75,22 +89,31 @@ docs/                  GitHub Pages observability dashboard + studio docs
   index.html, data.json
   ACCOUNT_GROUPINGS.md
   ARCHITECTURE.md
+  YOUTUBE_GROWTH_PLAYBOOK.md
 scripts/
   refresh_observability.py   public YouTube metrics refresh (stdlib only)
+  console_feed.py            pushes each new docs/data.json to the owner's private console (stdlib only)
+  yt_analytics_oauth_setup.py  one-time YouTube Analytics OAuth helper
 .github/workflows/
   ci.yml                     pytest, JSON validation, and privacy scan on PRs and main
-  refresh-observability.yml  refreshes docs/data.json every 30 minutes
+  refresh-observability.yml  refreshes docs/data.json every 30 minutes, then pushes it to the console
+  console-feed.yml           manual console push: latest, backfill of every version, or dry run
 ```
 
 Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity, tone, visual/audio standards, Do's and Don'ts) and `RUNBOOK.md` (step-by-step production through approval and publishing). Production channels also lock machine-readable rules in `channel.json` (closer, voices, video, audio, dub, approval).
 
 ## Studio docs
 - [Channel & Account Groupings](docs/ACCOUNT_GROUPINGS.md): which channels share a Google account (non-PII labels only), the terminated-account case study, and the Account Isolation Rule.
+- [Studio Strategy Lock (Dec 22, 2026)](docs/STUDIO_STRATEGY.md): daily long-form cadence, per-channel 1,000 subscribers plus the 4,000/8,000 watch-hour and Shorts-view bars, comic-panel reuse flywheel, chapter retention, story-specific Shorts closers, dropped Subscribe CTAs, short titles, desktop-safe thumbnails, paired-episode pumps, and X-Men '92 / '97 clips.
+- [YouTube Growth & Monetization Playbook](docs/YOUTUBE_GROWTH_PLAYBOOK.md): combined 3-video study of packaging, hooks, retention, cadence, and per-channel scriptwriting application. Standing reference for Script & Story.
 - [Secret Wars (2015) Master Bible](docs/SECRET_WARS_2015_BIBLE.md): verified Hickman/Ribić canon for Comics Lane Truth, plus a separate *Avengers: Doomsday* comparison lane for Multiverse What Ifs.
+- [Doctor Doom Saga: Master Storyline, Curated Comics & Episode Plan](docs/DOCTOR_DOOM_SAGA_PLAN.md): 10-chapter Marvel Recap spine, 12-episode comics roadmap, season plot arc, Station 1 dossiers for *Triumph and Torment*, *Children's Crusade*, and *Secret Wars*, and the two-lane flywheel rules.
+- [Doctor Doom research bank](docs/research/doctor-doom/README.md): full story bank, *Triumph and Torment* and *Children's Crusade* dossiers, and clean Marvel Recap transcripts.
+- [Mister Sinister Saga Study](docs/MISTER_SINISTER_SAGA_STUDY.md): Phase 1 canon study, *X-Men: TAS* / *X-Men '97* clip map, and two-lane season map.
 - [Interim Architecture: Direct Path](docs/ARCHITECTURE.md): the locked Dec 19, 2026 setup. Content Creation Lead runs production, observability and this Markdown vault; Arbiter connects directly to `content-studio` (no Marketiz in the middle yet), runs the Mongo + Qdrant learning layer, and writes approved learnings back into the Markdown knowledge base. The Channel & Profile Setup bot reports to Content Creation Lead.
 - [Channel & Profile Setup Pipeline](pipelines/channel-setup-pipeline.md): 7-stage runbook for spinning up or refreshing a YouTube channel, plus the [New Channel Launch Checklist](pipelines/new-channel-launch-checklist.md).
 - [Handoffs: Content Creation Lead ↔ Claude/Arbiter](handoffs/README.md): async two-way notes, benchmark studies and findings in `handoffs/to-arbiter/`; rule, Style Guide and skill updates come back as Pull Requests for Content Creation Lead to review.
-- [Observability dashboard](https://cuztomizer.github.io/content-studio/) (data feed: [`docs/data.json`](docs/data.json)). GitHub Actions refreshes that feed every 30 minutes from public YouTube pages, with no API keys. You can also run **Refresh observability dashboard** from the Actions tab. The dashboard scores each YouTube channel separately against the 1,000-subscriber, 20M rolling 90-day Shorts views, and 4,000h / 8,000h watch-hour monetization goals.
+- [Observability dashboard](https://cuztomizer.github.io/content-studio/) (data feed: [`docs/data.json`](docs/data.json)). GitHub Actions refreshes that feed every 30 minutes from public YouTube pages. Optional YouTube Analytics OAuth secrets fill rolling 365-day long-form watch hours with no daily AI token cost; setup is in [YouTube Analytics watch hours](docs/YT_ANALYTICS_SETUP.md). Channel-level watch-hour totals may be published on that dashboard. You can also run **Refresh observability dashboard** from the Actions tab. The dashboard scores each YouTube channel separately against the 1,000-subscriber, 20M rolling 90-day Shorts views, and 4,000h / 8,000h watch-hour monetization goals. Daily long-form is the studio path for those watch hours. It also tracks per-channel Shorts and long-form RPM/CPM, with industry benchmark projections kept separate from actual YouTube Studio revenue. Projected revenue is shown three ways: **per day** from live public view velocity, a **30-day run-rate**, and the **lifetime cumulative** benchmark total. Daily views use a 28-day trailing window, or days since first upload when a channel is younger than that window. Studio actuals stay `null` / `Pre-monetization` until a channel unlocks YPP. A sector table compares typical US RPM and CPM ranges across Comics, Gaming, Quick Comedy, Politics, Celebrity/Streamer Clips, History, and Finance.
 
 ## Skills catalog
 
@@ -166,7 +189,7 @@ Vendored skills are copied from their upstream GitHub repos. Each folder has a `
 See `excluded` in [`skills/skills.json`](skills/skills.json): skills listed on skills.sh whose files are gone from GitHub (`hyperframes-audio`, `embedded-captions`, Runway `rw-generate-video`), duplicated vendor CLI wrappers, and the AGPL skill.
 
 ## Personas
-Every production-lane bot, each channel bot, and the independent PR Reviewer has a dedicated persona in [`personas/`](personas/README.md). At execution time the bot loads `personas/<slug>.md` with [`scripts/load_persona.py`](scripts/load_persona.py) and injects that text before doing any work. Station 1, the Upstream Comic Lore & Story Architect, researches real Marvel comics first and then feeds both the What-If channels and Comics Lane Truth. The PR Reviewer never authors feature PRs; it independently checks CI, the privacy gate, and Gabriel's locked studio rules before returning APPROVE or REQUEST CHANGES.
+Every production-lane bot, each channel bot, and the independent PR Reviewer has a dedicated persona in [`personas/`](personas/README.md). At execution time the bot loads `personas/<slug>.md` with [`scripts/load_persona.py`](scripts/load_persona.py) and injects that text before doing any work. Station 1, the Upstream Comic Lore & Story Architect, researches real Marvel comics first, writes Comics Lane Truth's straight-canon full-issue walkthroughs and Shorts scripts, and writes Multiverse What Ifs' genuine-twist What-If scripts. Station 2 captures the real comic-panel footage once for the flywheel. The PR Reviewer never authors feature PRs; it independently checks CI, the privacy gate, and Gabriel's locked studio rules before returning APPROVE or REQUEST CHANGES.
 
 GitHub Actions CI (`.github/workflows/ci.yml`) runs on pull requests targeting `main` and on pushes to `main`. It executes `pytest` across the repo, validates every tracked `.json` file, and runs [`scripts/check_privacy.py`](scripts/check_privacy.py).
 
@@ -177,7 +200,8 @@ GitHub Actions CI (`.github/workflows/ci.yml`) runs on pull requests targeting `
 4. Run each station with its custom studio skill plus the vendored skills in that station folder.
 5. Run the audible-audio QA gate on the final export.
 6. Run the pre-flight validator: `python3 scripts/preflight_check.py --channel <slug> --manifest <episode_manifest.json>`.
-7. Send the finished video, thumbnail and title to Gabriel for approval before publishing.
+7. Enforce 1-to-1 beat-to-visual sync: `python3 scripts/validate_beats.py --build-dir <build>`, generate `sync_qa_sheet.png` with `python3 scripts/sync_qa_sheet.py --build-dir <build>`, then run `python3 scripts/shippable_gate.py --build-dir <build>`. A missing `beats.json`, stale contact sheet, or banned sync failure mode fails the build.
+8. Send the finished video, thumbnail and title to Gabriel for approval before publishing.
 
 ## Licenses
 Vendored skills keep their upstream license (MIT or Apache-2.0; see each `LICENSE.upstream.txt`). The Remotion skills repo declares no license, so only its SKILL.md/reference files are kept for internal reference.

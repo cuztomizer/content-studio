@@ -47,7 +47,7 @@ Hooks: myth-bust or news hooks. Avoid question hooks (a question-hook test lost 
 
 ## Visual standards
 - **1080x1920 vertical.**
-- **Strong custom vertical thumbnail** for every Short. Thumbnail safe zone: desktop Shorts thumbnails crop to about the centre 2:3, so all text, the key number and Scarlett's face sit inside the centre 1080x1350 (y = 285 to 1635). Keep crop checks for the 2:3 and 4:5 crops. A hybrid poster (host + text) is the default; keep a text-only alternate.
+- **Strong custom vertical thumbnail** for every Short. Keep every title word, badge, key number, and Scarlett's face inside the desktop-safe center vertical zone, with at least **18%** margin from both the top and bottom edges of the 9:16 frame, so desktop YouTube's Shorts shelf crop never slices off thumbnail text. Keep crop checks for the 2:3 and 4:5 crops. A hybrid poster (host + text) is the default; keep a text-only alternate.
 - **Bold word-synced captions**: Poppins ExtraBold, white, with gold keywords (the myth word, numbers, place names, "NOT"), short chunks of up to 3 words, in the mobile-safe zone. Small place tags at the top.
 
 ## Audio standards
@@ -58,8 +58,8 @@ Hooks: myth-bust or news hooks. Avoid question hooks (a question-hook test lost 
 - Mandatory audible-audio QA pass (`scripts/audio_qa.py`).
 
 ## Titles, descriptions, captions
-- Title: "<myth statement> <1 emoji> | History After Dark with Scarlett #Shorts", short and clear.
-- YouTube description ends with the TikTok link line for the channel; lists sources and the AI disclosure.
+- Title: "<myth statement> <1 emoji> | History After Dark with Scarlett", short and clear. Never put hashtags in the title.
+- YouTube description lists sources and the AI disclosure, then ends with **3 to 5 targeted, niche-relevant hashtags**. Never fewer than 3, never spammy. The TikTok link line may sit above those hashtags.
 - Instagram / TikTok / X captions: no YouTube plug, no links, end with "Follow @scarlettafterdk for more".
 
 ## Do's

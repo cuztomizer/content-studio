@@ -14,7 +14,7 @@ Each video drops "you" into one extreme premise and shows, step by step, what wo
 
 ## The premise test
 All six must hold:
-1. **A title of 36-58 characters** starting "What If You", "What Actually Happens" or "How Long You'd Last". The top 15 long videos had 36-58-character titles; 13 began "What If You".
+1. **A short, punchy title of <= 40 characters** starting "What If You", "What Actually Happens" or "How Long You'd Last". Studio-wide lock: titles stay fully readable without truncating.
 2. **It escalates**, best in the title: a time span, "every" or "can't stop". 32 such titles got a median 3.1 times their channel's median views, the other 139 got 0.9; a number alone did nothing.
 3. **One picture shows it:** "you" in the extreme state, as all 12 top thumbnails showed their premise.
 4. **Real science fills 8-12 chapters:** 15+ facts.
@@ -67,7 +67,7 @@ For 10 or 20 minutes, scale the stages and keep the first minute.
   2. Chapters from 0:00.
   3. "Sources", numbered; then image credits.
   4. "Made with AI: the narrator's voice and many images are AI-generated. Every fact was checked against two independent sources, listed above."
-  5. 3 hashtags.
+  5. **3 to 5 targeted, niche-relevant hashtags** at the bottom. Never put hashtags in the title.
 
 ## Fact-check rule
 Check every claim (number, name, date, cause) against **two independent sources** (different publishers, neither citing the other) and list both in the description. Prefer NASA, NIH, peer-reviewed papers and university pages; Wikipedia only leads to sources. Cut a claim with one source; say the hypothetical part as an estimate ("Nobody has tested this, but…"). Why: AI-written facts drew corrections in comments ([Kapwing](https://kapwing.com/resources/we-grew-a-faceless-youtube-channel-to-1000-subscribers)), and 4 of 5 breakouts list their facts or sources (measured).

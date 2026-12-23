@@ -4,17 +4,118 @@
   "handle": "@MultiverseWhatIfs",
   "language": "en",
   "status": "active",
-  "closer": {
-    "text": "Subscribe... or face my displeasure.",
-    "speaker_only": "Doctor Doom",
-    "notes": "Every Multiverse What Ifs Short ends with Doctor Doom himself speaking this closer, including narration-only masters. A narrator never delivers it.",
-    "required": true
+  "production": {
+    "mode": "four_station_production_line",
+    "channel_bot_owns": [
+      "channel_strategy",
+      "final_qc",
+      "metadata",
+      "publishing"
+    ],
+    "stations": [
+      "script-and-story",
+      "visuals-and-animation",
+      "audio-and-lipsync",
+      "assembly-and-qa"
+    ],
+    "flywheel_role": "downstream_what_if_reuse",
+    "notes": "Multiverse What Ifs runs on the shared 4-station production line. Script & Story writes genuine-twist What-If scripts. Visuals & Animation reuses Comics Lane Truth face-safe comic-panel footage plus HD MCU clips. The channel bot owns strategy, final QC, metadata, and publishing."
   },
-  "allow_cta": true,
+  "closer": {
+    "type": "story_specific",
+    "required": true,
+    "subscribe_cta": false,
+    "speaker_only": "Doctor Doom",
+    "require_doom_last_word": true,
+    "notes": "Every Short ends with a tight story-specific closer. Doctor Doom gets the win or the final cold word. Explain the stakes. Never a Subscribe CTA."
+  },
+  "allow_cta": false,
   "forbidden_phrases": [
+    "Subscribe... or face my displeasure.",
     "Suscríbete... o enfrenta mi ira.",
-    "Subscribe to Crossover Clash... for the next clash."
+    "Subscribe to Crossover Clash... for the next clash.",
+    "face my displeasure",
+    "enfrenta mi ira"
   ],
+  "hook": {
+    "first_2_seconds_household_mcu_name": true,
+    "household_mcu_names": [
+      "Doctor Doom",
+      "Doom",
+      "Iron Man",
+      "Captain America",
+      "Thor",
+      "Hulk",
+      "Spider-Man",
+      "Black Widow",
+      "Hawkeye",
+      "Black Panther",
+      "Doctor Strange",
+      "Scarlet Witch",
+      "Vision",
+      "Thanos",
+      "Loki",
+      "Magneto",
+      "Wolverine",
+      "Deadpool",
+      "Captain Marvel",
+      "Ant-Man",
+      "Guardians of the Galaxy",
+      "Star-Lord",
+      "Groot",
+      "Rocket",
+      "Winter Soldier",
+      "Bucky",
+      "Falcon",
+      "War Machine",
+      "Nick Fury",
+      "Red Hulk",
+      "Shang-Chi"
+    ],
+    "notes": "First 2 seconds of every Multiverse What Ifs Short must name an MCU household name. Analytics: 70-71% Stayed-to-Watch for household names vs 49-60% for obscure comic names."
+  },
+  "cadence": {
+    "shorts_per_day": 2,
+    "short_slots_et": ["07:00", "17:00"],
+    "min_hours_between_shorts": 8,
+    "long_form_per_day_min": 1,
+    "long_form_per_day_ramp": [1, 2]
+  },
+  "long_form": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "aspect": "16:9",
+    "burned_in_captions": false,
+    "require_srt": true,
+    "chapter_micro_payoffs": true
+  },
+  "comic_source": {
+    "required_host": "marvelcomicsapp.com",
+    "forbidden_hosts": ["read.marvel.com"],
+    "allow_ai_generated_comic_art": false,
+    "reuse_face_safe_panels_from": "comic-panel-recaps"
+  },
+  "what_if_rules": {
+    "require_canon_vs_twist": true,
+    "require_market_check": true,
+    "notes": "Paired What-If long-form that reuses Comics Lane Truth panels must verify exact comic canon and the current market, then diverge at a genuine twist. Every pitch starts with a one-line Canon vs. Twist check."
+  },
+  "face_safe_comic_panels": true,
+  "packaging": {
+    "max_title_chars": 40,
+    "short_punchy_titles": true,
+    "shorts_thumbnail_desktop_safe_margin_pct": 18,
+    "paired_shorts_pump_same_episode": true,
+    "description_hashtags_min": 3,
+    "description_hashtags_max": 5,
+    "forbid_title_hashtags": true,
+    "notes": "Short punchy titles <= 40 characters. Never put hashtags in the title. Every video includes 3 to 5 targeted, niche-relevant hashtags at the bottom of the description. Shorts thumbnails keep title words, badges, and key faces inside the desktop-safe center zone with at least 18% margin from top and bottom. Paired Shorts pump their own full long-form episode."
+  },
+  "clip_sources": {
+    "allow_xmen_tas_92": true,
+    "allow_xmen_97": true,
+    "prefer_for": ["Sinister Origin Story Series", "X-Men", "Age of Apocalypse"]
+  },
   "voices": {
     "require_distinct_character_voices": true,
     "narrator_cannot_read_character_dialogue": true,
@@ -54,7 +155,9 @@
   },
   "approval": {
     "require_owner_prepublish_approval": true,
-    "min_hours_between_posts": 8,
-    "max_posts_per_day": 2
+    "max_shorts_per_day": 2,
+    "min_hours_between_shorts": 8,
+    "target_longform_per_day": 1,
+    "longform_per_day_ramp": [1, 2]
   }
 }

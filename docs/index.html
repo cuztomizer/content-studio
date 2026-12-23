@@ -30,11 +30,18 @@ h2 small{color:var(--muted);font-weight:400;font-size:.85rem}
 .kpi .l{color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
 .kpi .v{font-size:1.7rem;font-weight:800;margin-top:4px}
 .kpi .s{color:var(--muted);font-size:.78rem;margin-top:2px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
 .card h3{margin:0;font-size:1.02rem}
 .card .handle{color:var(--muted);font-size:.85rem}
-.badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.03em}
+.badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.03em;white-space:nowrap}
+.card-head{display:flex;justify-content:space-between;gap:8px;align-items:start}
+.card-head .handle{margin-bottom:6px}
+.card{min-width:0}
+.card h3{min-width:0;overflow-wrap:anywhere}
+.stats div{min-width:0}
+.stats b{font-size:1.02rem}
+.stats span{white-space:normal}
 .b-active{background:rgba(34,197,94,.15);color:var(--good)}
 .b-hold{background:rgba(100,116,139,.2);color:var(--hold)}
 .b-onboard{background:rgba(245,158,11,.15);color:var(--warn)}
@@ -178,14 +185,46 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 .whpair div{background:var(--panel2);border-radius:10px;padding:8px}
 .whpair span{display:block;color:var(--muted);font-size:.72rem}
 .whpair b{font-size:.95rem}
+.wh-source{display:block;margin-top:6px;color:var(--muted);font-size:.72rem}
 @media(max-width:1000px){.mon-sum{grid-template-columns:1fr}}
 @media(max-width:560px){.whpair{grid-template-columns:1fr}}
+.rev-sum{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:8px 0 14px}
+.rev-sum .kpi .v{font-size:1.2rem}
+.rev-sum .kpi.featured{border-color:var(--accent2)}
+.rev-rates{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+.rev-rates div{background:var(--panel2);border-radius:10px;padding:8px 10px}
+.rev-rates span{display:block;color:var(--muted);font-size:.72rem}
+.rev-rates b{display:block;font-size:1.02rem;font-variant-numeric:tabular-nums;margin-top:2px}
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:12px}
+.rev-card h3{margin:0;font-size:1.02rem}
+.rev-split{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.rev-pane{background:var(--panel2);border-radius:10px;padding:10px}
+.rev-pane h4{margin:0 0 6px;font-size:.74rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.rev-pane.actual{border:1px dashed var(--line);background:transparent}
+.rev-metric{display:flex;justify-content:space-between;gap:8px;font-size:.82rem;margin:3px 0;align-items:baseline}
+.rev-metric span{white-space:nowrap}
+.rev-metric b{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.rev-total{margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:.86rem}
+.rev-pane h4 .badge{white-space:normal;line-height:1.25}
+.b-bench{background:rgba(34,211,238,.15);color:var(--accent2)}
+.b-actual{background:rgba(100,116,139,.2);color:var(--hold)}
+.b-pre{background:rgba(245,158,11,.15);color:var(--warn)}
+.b-line{background:rgba(124,92,255,.16);color:#c4b5fd}
+.b-solo{background:rgba(34,211,238,.15);color:var(--accent2)}
+[data-theme=light] .b-line{background:rgba(91,61,245,.12);color:#4c1d95}
+[data-theme=light] .b-solo{background:rgba(8,145,178,.16);color:#155e75}
+.comp-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.comp-card h3{margin:0 0 6px;font-size:1.02rem}
+.comp-chans{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 4px}
+#sectorTable td.t{min-width:180px}
+@media(max-width:1000px){.rev-sum,.comp-grid,.rev-rates{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.rev-split,.rev-sum,.rev-rates{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="bar">
   <div class="logo"><span>Content Studio</span> · Observability</div>
-  <nav><a href="#monetization">Monetization</a><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#skills">Skills</a></nav>
+  <nav><a href="#monetization">Monetization</a><a href="#revenue">RPM &amp; Revenue</a><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#competition">3-vs-1 Eval</a><a href="#skills">Skills</a></nav>
   <div class="spacer"></div>
   <a href="https://github.com/cuztomizer/content-studio" target="_blank" rel="noopener">Repo ↗</a>
   <button id="themeBtn" aria-label="Toggle theme">☀ Light</button>
@@ -197,6 +236,22 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
   <div class="note" id="monBasis"></div>
   <div class="mon-sum" id="monSummary"></div>
   <div class="mon-grid" id="monChannels"></div>
+
+  <h2 id="revenue">RPM, CPM &amp; Revenue Tracking <small>per day, 30-day run-rate, lifetime cumulative, vs actual YouTube Studio</small></h2>
+  <div class="note" id="revBasis"></div>
+  <div class="rev-sum" id="revSummary"></div>
+  <h2 id="revChannelsHead" style="margin-top:18px;font-size:1.02rem">Per-Channel RPM, CPM &amp; Revenue Tracker <small>public views × industry benchmarks; Studio actuals stay empty until YPP</small></h2>
+  <div class="rev-grid" id="revChannels"></div>
+  <h2 id="revSectorsHead" style="margin-top:22px;font-size:1.02rem">Sector RPM &amp; CPM Benchmarks <small>7 studio sectors · typical US ranges</small></h2>
+  <div class="note" id="revSectorNote"></div>
+  <div class="tablewrap"><table id="sectorTable">
+    <thead><tr>
+      <th>Sector</th><th>Studio channels</th>
+      <th class="num">Shorts RPM</th><th class="num">Shorts CPM</th>
+      <th class="num">Long-form RPM (8+ min)</th><th class="num">Long-form CPM</th>
+      <th>Notes</th>
+    </tr></thead><tbody></tbody>
+  </table></div>
 
   <h2 id="channels">Channel Performance &amp; Observability</h2>
   <div class="grid" id="channelCards"></div>
@@ -247,9 +302,13 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
     </tr></thead><tbody></tbody>
   </table></div>
 
-  <h2 id="pipeline">4-Station Production Line</h2>
+  <h2 id="pipeline">4-Station Production Line <small>Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, Comics Lane Truth</small></h2>
   <div class="pipe" id="pipe"></div>
   <div class="routines" id="routines"></div>
+
+  <h2 id="competition">Production Eval <small>3-vs-1: shared 4-station line vs self-contained Crossover Clash</small></h2>
+  <div class="note" id="compNote"></div>
+  <div class="comp-grid" id="compGrid"></div>
 
   <h2 id="skills">Skills Catalog <small id="skillCount"></small></h2>
   <div class="chips" id="skillChips" style="margin-bottom:10px"></div>
@@ -325,6 +384,11 @@ function renderMonetization(){
     const wh=ch.watch_hours||{};
     const whNa = wh.hours===null||wh.hours===undefined;
     const whDisplay = wh.display || (whNa?'N/A — public API':'0h');
+    const whAnalytics = wh.source==='YouTube Analytics API';
+    const whSource = whAnalytics
+      ? 'YouTube Analytics API · rolling 365-day long-form'
+      : (whNa ? 'N/A — public API' : 'Public YouTube pages');
+    const whPathLabel = (pct) => whNa ? 'N/A — public API' : (whDisplay+' · '+monPct(pct));
     return '<div class="card mon-card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><div><h3>'+esc(ch.name)+'</h3><div class="handle">'+esc(ch.handle||'')+(ch.joined?' · joined '+esc(ch.joined):'')+'</div></div><span class="badge '+badge+'">'+esc(ch.status||'')+'</span></div>'
       +'<div class="mon-goal"><h4>Subscribers goal</h4>'
       +'<div class="mon-row"><span>'+subsNow+' / '+fmt(MON_SUBS_TARGET)+'</span><b>'+monPct(ch.subscribers_pct,1)+'</b></div>'
@@ -338,11 +402,115 @@ function renderMonetization(){
       +'<div class="mon-meta" style="margin-top:4px"><span>'+esc(ch.rolling_90d_note||'')+'</span></div></div>'
       +'<div class="mon-goal"><h4>Long-form watch hours</h4>'
       +'<div class="mon-row"><span>'+esc(whDisplay)+'</span><b>'+(wh.long_form_uploads||0)+' long-form upload'+(wh.long_form_uploads===1?'':'s')+'</b></div>'
-      +'<div class="whpair"><div><span>Current 4,000h path</span>'+monBar(wh.pct_4000, whNa)+'<b>'+(whNa?'N/A — public API':(fmt(wh.hours)+'h · '+monPct(wh.pct_4000)))+'</b></div>'
-      +'<div><span>Feb 1, 2027 · 8,000h path</span>'+monBar(wh.pct_8000, whNa)+'<b>'+(whNa?'N/A — public API':(fmt(wh.hours)+'h · '+monPct(wh.pct_8000)))+'</b></div></div></div>'
+      +'<div class="whpair"><div><span>Current 4,000h path</span>'+monBar(wh.pct_4000, whNa)+'<b>'+whPathLabel(wh.pct_4000)+'</b></div>'
+      +'<div><span>Feb 1, 2027 · 8,000h path</span>'+monBar(wh.pct_8000, whNa)+'<b>'+whPathLabel(wh.pct_8000)+'</b></div></div>'
+      +'<span class="wh-source">'+esc(whSource)+'</span></div>'
       +(ch.url?'<div class="links"><a href="'+ch.url+'" target="_blank" rel="noopener">YouTube ↗</a></div>':'')
       +'</div>';
   }).join('');
+}
+
+const money = n => {
+  if(n===null||n===undefined) return '—';
+  const v=Number(n);
+  const digits = Math.abs(v)>0 && Math.abs(v)<0.01 ? 4 : 2;
+  return '$'+v.toLocaleString('en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits});
+};
+const rangeMoney = (band, digits) => {
+  if(!band || band.low===null || band.low===undefined) return '—';
+  const fmtBand = n => '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits});
+  return fmtBand(band.low)+'–'+fmtBand(band.high);
+};
+const rangeUsd = band => rangeMoney(band, 2);
+const rangeUsdRate = band => {
+  if(!band || band.low===null || band.low===undefined) return '—';
+  const hi=Math.max(Math.abs(Number(band.low)||0), Math.abs(Number(band.high)||0));
+  return rangeMoney(band, hi>0 && hi<1 ? 4 : 2);
+};
+const dailyViewsLabel = daily => {
+  if(!daily) return 'Daily views basis unavailable';
+  const shorts=daily.daily_views_shorts;
+  const longForm=daily.daily_views_long_form;
+  const windowDays=daily.window_days;
+  const views=(shorts===null||shorts===undefined?'—':fmt(shorts))+' Shorts views/day · '+(longForm===null||longForm===undefined?'—':fmt(longForm))+' long-form views/day';
+  if(windowDays===null||windowDays===undefined) return views+' · per-channel windows';
+  return views+' · '+fmt(windowDays)+'-day window';
+};
+function renderRevenue(){
+  const R=D.revenue;
+  const basis=document.getElementById('revBasis');
+  const summary=document.getElementById('revSummary');
+  const grid=document.getElementById('revChannels');
+  const sectorNote=document.getElementById('revSectorNote');
+  const sectorBody=document.querySelector('#sectorTable tbody');
+  if(!R || !Array.isArray(R.channels) || !R.channels.length){
+    basis.innerHTML='<b>RPM, CPM &amp; Revenue:</b> waiting for the next public YouTube refresh to compute benchmark projections.';
+    summary.innerHTML=''; grid.innerHTML=''; sectorNote.innerHTML=''; sectorBody.innerHTML='';
+    return;
+  }
+  basis.innerHTML='<b>How to read this panel:</b> '+esc(R.basis_note||'')+' '+esc(R.benchmark_note||'')+' '+esc(R.actual_note||'')+' '+esc(R.public_views_note||'');
+  const sum=R.summary||{};
+  const projected=sum.projected_revenue_usd||{};
+  const daily=sum.projected_daily_revenue_usd||{};
+  const monthly=sum.projected_monthly_revenue_usd||{};
+  summary.innerHTML=[
+    ['Projected Revenue / Day', rangeUsdRate(daily), (daily.label||'Per day (projected)')+' · '+dailyViewsLabel(daily), true],
+    ['30-Day Run-Rate', rangeUsdRate(monthly), monthly.label||'30-day run-rate (projected)', true],
+    ['Lifetime Projected (Cumulative)', rangeUsd(projected), projected.label||'Lifetime cumulative (benchmark)', false],
+    ['Actual YouTube Studio', esc(sum.actual_studio_display||'null / Pre-monetization'), 'YouTube Studio RPM, CPM and revenue stay null', false],
+    ['Channels pre-monetization', fmt(sum.pre_monetization_channels)+' / '+fmt(sum.youtube_channels), 'YouTube Partner Program not unlocked', false],
+  ].map(([l,v,s,featured])=>'<div class="kpi'+(featured?' featured':'')+'"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
+
+  grid.innerHTML=R.channels.map(ch=>{
+    const badge=(ch.status==='Active'||ch.status==='Live')?'b-active':((ch.status==='On hold'||ch.status==='Terminated')?'b-hold':'b-onboard');
+    const b=ch.benchmark||{};
+    const proj=ch.projected_revenue_usd||{};
+    const daily=ch.projected_daily_revenue_usd||{};
+    const monthly=ch.projected_monthly_revenue_usd||{};
+    const actual=ch.actual_youtube_studio||{};
+    const actualVal=v => (v===null||v===undefined)?'null':money(v);
+    return '<div class="card rev-card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><div><h3>'+esc(ch.name)+'</h3><div class="handle">'+esc(ch.handle||'')+' · '+esc(ch.sector_name||'')+'</div></div><div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end"><span class="badge b-pre">'+esc(ch.monetization_status||'Pre-monetization')+'</span><span class="badge '+badge+'">'+esc(ch.status||'')+'</span></div></div>'
+      +'<div class="meta" style="margin-top:8px"><b>Public views:</b> '+fmt(ch.shorts_views)+' Shorts · '+fmt(ch.long_form_views)+' long-form'+(ch.long_form_8plus_views?' · '+fmt(ch.long_form_8plus_views)+' on 8+ min videos':'')+'</div>'
+      +'<div class="rev-rates">'
+      +'<div><span>Per day (projected)</span><b>'+rangeUsdRate(daily)+'</b><div class="sub2">'+esc(dailyViewsLabel(daily))+'</div></div>'
+      +'<div><span>30-Day Run-Rate</span><b>'+rangeUsdRate(monthly)+'</b><div class="sub2">'+(monthly.label||'30-day run-rate (projected)')+'</div></div>'
+      +'<div><span>Lifetime Projected (Cumulative)</span><b>'+rangeUsd(proj.total)+'</b><div class="sub2">'+(proj.label||'Lifetime cumulative (benchmark)')+'</div></div>'
+      +'<div><span>Actual YouTube Studio</span><b>'+esc(actual.display||'null / Pre-monetization')+'</b><div class="sub2">Stays empty until YPP</div></div>'
+      +'</div>'
+      +'<div class="rev-split">'
+      +'<div class="rev-pane"><h4><span class="badge b-bench">Benchmark / projected</span></h4>'
+      +'<div class="rev-metric"><span>Shorts RPM</span><b>'+rangeMoney(b.shorts_rpm_usd,2)+'</b></div>'
+      +'<div class="rev-metric"><span>Shorts CPM</span><b>'+rangeMoney(b.shorts_cpm_usd,2)+'</b></div>'
+      +'<div class="rev-metric"><span>Long-form RPM</span><b>'+rangeMoney(b.long_form_rpm_usd,2)+'</b></div>'
+      +'<div class="rev-metric"><span>Long-form CPM</span><b>'+rangeMoney(b.long_form_cpm_usd,2)+'</b></div>'
+      +'<div class="sub2">Industry benchmarks for a US audience. Not Studio data.</div></div>'
+      +'<div class="rev-pane actual"><h4><span class="badge b-actual">Actual YouTube Studio</span></h4>'
+      +'<div class="rev-metric"><span>Revenue</span><b>'+actualVal(actual.revenue_usd)+'</b></div>'
+      +'<div class="rev-metric"><span>Shorts RPM</span><b>'+actualVal(actual.shorts_rpm_usd)+'</b></div>'
+      +'<div class="rev-metric"><span>Shorts CPM</span><b>'+actualVal(actual.shorts_cpm_usd)+'</b></div>'
+      +'<div class="rev-metric"><span>Long-form RPM</span><b>'+actualVal(actual.long_form_rpm_usd)+'</b></div>'
+      +'<div class="rev-metric"><span>Long-form CPM</span><b>'+actualVal(actual.long_form_cpm_usd)+'</b></div>'
+      +'<div class="sub2">'+esc(actual.display||'null / Pre-monetization')+'</div></div></div>'
+      +'<div class="rev-total"><div class="mon-row"><span>Per day (projected)</span><b>'+rangeUsdRate(daily)+'</b></div>'
+      +'<div class="mon-meta"><span>Shorts '+rangeUsdRate(daily.shorts)+'</span><span>Long-form '+rangeUsdRate(daily.long_form)+'</span></div>'
+      +'<div class="sub2">'+esc(daily.note||ch.velocity_note||'')+'</div>'
+      +'<div class="mon-row" style="margin-top:8px"><span>Lifetime cumulative (benchmark)</span><b>'+rangeUsd(proj.total)+'</b></div>'
+      +'<div class="mon-meta"><span>Shorts '+rangeUsd(proj.shorts)+'</span><span>Long-form '+rangeUsd(proj.long_form)+'</span></div>'
+      +'<div class="sub2">Lifetime cumulative benchmark total, not a daily rate and not earned revenue.</div>'
+      +'<div class="sub2">'+esc(proj.note||'')+'</div></div>'
+      +(ch.audience_note?'<div class="sub2">'+esc(ch.audience_note)+'</div>':'')
+      +(ch.url?'<div class="links"><a href="'+ch.url+'" target="_blank" rel="noopener">YouTube ↗</a></div>':'')
+      +'</div>';
+  }).join('');
+
+  sectorNote.innerHTML='<b>Industry benchmarks only.</b> Typical US Shorts RPM vs long-form (8+ min) RPM and CPM so the studio can compare revenue potential by niche. These ranges are not any studio channel\'s YouTube Studio numbers. Shorts CPM is implied from Shorts RPM and YouTube\'s 45% Shorts creator share.';
+  sectorBody.innerHTML=(R.sectors||[]).map(s=>'<tr><td>'+esc(s.name)+'<div class="sub2">'+esc(s.air_niche||'')+' · '+esc(s.label||'Industry benchmark')+'</div></td>'
+    +'<td class="t">'+(s.studio_channels&&s.studio_channels.length?esc(s.studio_channels.join(', ')):'No live studio channel yet')+'</td>'
+    +'<td class="num">'+rangeMoney(s.shorts_rpm_usd,2)+'</td>'
+    +'<td class="num">'+rangeMoney(s.shorts_cpm_usd,2)+'</td>'
+    +'<td class="num">'+rangeMoney(s.long_form_rpm_usd,2)+'</td>'
+    +'<td class="num">'+rangeMoney(s.long_form_cpm_usd,2)+'</td>'
+    +'<td class="t">'+esc(s.notes||'')+'</td></tr>').join('') || '<tr><td colspan="7">No sector benchmarks loaded.</td></tr>';
 }
 
 function render(){
@@ -357,10 +525,12 @@ function render(){
   ].map(([l,v,s])=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
 
   renderMonetization();
+  renderRevenue();
 
   document.getElementById('channelCards').innerHTML = D.channels.map(c=>{
     const b = (c.status==='Active'||c.status==='Live')?'b-active':((c.status==='On hold'||c.status==='Terminated')?'b-hold':'b-onboard');
-    return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||c.platform)+'</div></div><span class="badge '+b+'">'+esc(c.status)+'</span></div>'
+    const mode = c.production_mode==='four_station_production_line' ? ['b-line','4-station line'] : (c.production_mode==='self_contained' ? ['b-solo','Self-contained'] : null);
+    return '<div class="card"><div class="card-head"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||c.platform)+'</div>'+(mode?'<span class="badge '+mode[0]+'">'+mode[1]+'</span>':'')+'</div><span class="badge '+b+'">'+esc(c.status)+'</span></div>'
       +'<div class="stats"><div><b>'+fmt(c.subscribers)+'</b><span>Subscribers</span></div><div><b>'+fmt(c.total_views)+'</b><span>Total views</span></div><div><b>'+fmt(c.video_count)+'</b><span>Videos</span></div></div>'
       +'<div class="meta"><b>Platform:</b> '+esc(c.platform)+(c.joined?' · <b>Joined:</b> '+esc(c.joined):'')+'</div>'
       +'<div class="meta"><b>Schedule:</b> '+esc(c.schedule)+'</div>'
@@ -378,8 +548,8 @@ function render(){
 
   const cls={'Gate':'gate','Publish':'pub'};
   const stages=(D.pipeline&&D.pipeline.length?D.pipeline:[
-    {stage:'Station 1',name:'Script & Story',description:'Hooks, story and Shorts script. Optional Comedy Studio punch-up pass.'},
-    {stage:'Station 2',name:'Visuals & Animation',description:'Character-accurate stills and calm, anime-style animation. Native generation-time mouth movement for speaking characters. Custom thumbnail.'},
+    {stage:'Station 1',name:'Script & Story',description:'Comics Lane Truth straight-canon full-issue walkthroughs and Shorts scripts. Multiverse What Ifs genuine-twist What-If scripts. Optional Comedy Studio punch-up pass.'},
+    {stage:'Station 2',name:'Visuals & Animation',description:'Capture and render real comic-panel footage once for the flywheel: Comics Lane Truth canon first, then reused by Multiverse What Ifs and mirrored in Spanish by Multiverso with zero duplicate video generation. Character-accurate stills, native generation-time mouth movement, custom thumbnail.'},
     {stage:'Station 3',name:'Audio & Lip-Sync',description:'Voiceover, YouTube Audio Library music, mix, voice-driven eye glow for masked characters. No post-hoc lip sync. Mandatory audible-audio QA.'},
     {stage:'Station 4',name:'Assembly & QA',description:'Edit, captions, render, character and sync checks.'},
     {stage:'Gate',name:'Pre-Publish Approval',description:'Finished video, thumbnail and title go to Gabriel for review.'},
@@ -387,12 +557,41 @@ function render(){
   ]).map(s=>[s.stage,s.name,s.description,cls[s.stage]||'']);
   document.getElementById('pipe').innerHTML = stages.map((s,i)=>'<div class="stage '+s[3]+'"><div class="n">'+s[0]+'</div><h4>'+s[1]+'</h4><p>'+s[2]+'</p></div>'+(i<stages.length-1?'<div class="arrow">→</div>':'')).join('');
   document.getElementById('routines').innerHTML = D.routines.map(r=>'<div class="card"><h3 style="font-size:.95rem">'+esc(r.name)+'</h3><div class="meta"><b>When:</b> '+esc(r.when)+'</div><div class="meta">'+esc(r.rule)+'</div></div>').join('');
+  renderCompetition();
 
   const chips=document.getElementById('skillChips');
   chips.innerHTML = '<span class="chip on" data-s="">All</span>'+Object.entries(STATIONS).map(([k,v])=>'<span class="chip" data-s="'+k+'">'+v+'</span>').join('');
   chips.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{skillStation=ch.dataset.s;chips.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===ch));renderSkills();});
   renderSkills();
   document.getElementById('foot').textContent = 'Source: '+D.source+' Metrics not publicly shown appear as —. Snapshot: '+D.refreshed+'.';
+}
+
+function renderCompetition(){
+  const C=D.production_competition;
+  const note=document.getElementById('compNote');
+  const grid=document.getElementById('compGrid');
+  if(!C){
+    note.innerHTML='<b>Production eval:</b> waiting for the next dashboard snapshot.';
+    grid.innerHTML='';
+    return;
+  }
+  note.innerHTML='<b>How to read this eval:</b> '+esc(C.description||'')+' '+(C.qa_note?esc(C.qa_note):'');
+  const sides=[
+    ['four_station_production_line','4-station production line','b-line'],
+    ['self_contained_bots','Self-contained channel bot','b-solo'],
+  ];
+  grid.innerHTML=sides.map(([key,title,badge])=>{
+    const side=C[key]||{};
+    const slugs=side.channels||[];
+    const chips=slugs.map(slug=>{
+      const ch=D.channels.find(c=>c.slug===slug)||{name:slug};
+      return '<span class="badge '+badge+'">'+esc(ch.name)+'</span>';
+    }).join('');
+    return '<div class="card comp-card"><div class="card-head"><h3>'+esc(title)+'</h3><span class="badge '+badge+'">'+slugs.length+' channel'+(slugs.length===1?'':'s')+'</span></div>'
+      +'<div class="comp-chans">'+chips+'</div>'
+      +'<div class="stats"><div><b>'+fmt(side.subscribers)+'</b><span>Subscribers</span></div><div><b>'+fmt(side.channel_views)+'</b><span>Channel views</span></div><div><b>'+fmt(side.public_uploads)+'</b><span>Public uploads</span></div></div>'
+      +'<div class="meta"><b>Video views:</b> '+fmt(side.sum_video_views)+' · <b>Likes:</b> '+fmt(side.sum_likes)+' · <b>Uploads last 7 days:</b> '+fmt(side.uploads_last_7_days)+'</div></div>';
+  }).join('');
 }
 
 function renderVideos(){
@@ -435,7 +634,7 @@ const etParts = iso => { const m=String(iso).match(/^(\d{4})-(\d{2})-(\d{2})(?:T
 const etLabel = iso => { const p=etParts(iso); return p?MON[p.mo-1]+' '+p.d:''; };
 const etFull = iso => { const p=etParts(iso); return p?MON[p.mo-1]+' '+p.d+', '+p.y+' '+p.h+':'+p.mi+' ET':''; };
 const shortTitle = (t,n=34) => { t=String(t||'').replace(/\s*#shorts\s*/ig,' ').trim(); return t.length>n?t.slice(0,n-1)+'…':t; };
-const SHORT_CH={'multiverse-what-ifs':'MWI','crossover-clash':'CC','multiverso-que-pasaria-si':'MQPS','nuvo-cuts':'Nuvo','history-after-dark':'HAD'};
+const SHORT_CH={'multiverse-what-ifs':'MWI','crossover-clash':'CC','multiverso-que-pasaria-si':'MQPS','nuvo-cuts':'Nuvo','history-after-dark':'HAD','stillwater-after-dark':'SWAD','comics-lane-truth':'CLT'};
 const shortChan=slug=>SHORT_CH[slug]||chName(slug);
 const wrapLabel=(t,n=24)=>{t=String(t||''); if(t.length<=n) return t; const cut=t.lastIndexOf(' ',n); const a=cut>8?t.slice(0,cut):t.slice(0,n); let b=t.slice(a.length).trim(); if(b.length>n) b=b.slice(0,n-1)+'…'; return [a,b];};
 const ts = iso => new Date(iso).getTime();
@@ -471,7 +670,7 @@ function renderAnalytics(){
   }
   empty.hidden=true; chartsBox.hidden=false;
   const s=info.summary, T=themeCols();
-  const scope = anSel==='all'?'all 5 YouTube channels':chName(anSel);
+  const scope = anSel==='all'?('all '+D.channels.filter(c=>c.id).length+' YouTube channels'):chName(anSel);
   const rv=s.recent_vs_earlier_pct;
   document.getElementById('anKpis').innerHTML=[
     ['Uploads', fmt(s.uploads), s.shorts+' Shorts · '+s.long_form+' long-form'],

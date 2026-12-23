@@ -7,7 +7,7 @@ Runs through the 4-station production line, adapted for History After Dark. A fu
 - Research and write a fact sheet: each claim, 2 independent sources with URL and date opened, the exact wording to use, and the nuance or uncertainty.
 - Write the spec: hook (myth-bust, on camera, ~2 s) -> intro line -> place/setup with a place tag -> 2-3 scenic beats -> "But the real story..." -> twist -> payoff -> sign-off. 45-58 s, hard cap 59 s, about 120-140 spoken words.
 - Mark each shot `studio`, `location` or `scenic`, and give host shots the exact spoken line.
-- Draft the title ("<myth statement> <emoji> | History After Dark with Scarlett #Shorts"), description with sources and AI disclosure, hashtags, tags, comment asking viewers to pick the next place, short caption for Instagram/TikTok/X, and thumbnail concept.
+- Draft the title ("<myth statement> <emoji> | History After Dark with Scarlett"), description with sources and AI disclosure ending with 3 to 5 targeted niche hashtags, tags, comment asking viewers to pick the next place, short caption for Instagram/TikTok/X, and thumbnail concept. Never put hashtags in the YouTube title.
 - If running an experiment, change only one variable per episode.
 
 ## 2. Optional punch-up (Comedy Studio)
@@ -22,7 +22,7 @@ Runs through the 4-station production line, adapted for History After Dark. A fu
 - **Animate Scarlett's mouth natively while generating each speaking shot**, with her saying the exact line. **No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing.**
 - Make up to 3 takes per host shot and keep the best: says the line exactly, mouth in sync, on-model face and outfit.
 - Check look rules: no walking, no blazer, at most one or two leans, side/3/4 framing, nothing explicit, no real-person likeness, no burned-in AI text.
-- Make the custom vertical thumbnail inside the centre 1080x1350 safe zone.
+- Make the custom vertical thumbnail with every title word, badge, key number, and Scarlett's face inside the desktop-safe center vertical zone, at least **18%** margin from the top and bottom of the 9:16 frame.
 
 ## 5. Audio & lip-sync (Station 3)
 - Voice: Scarlett's voice timbre for on-camera lines and narration. Voice matching is audio-only and leaves the picture untouched.

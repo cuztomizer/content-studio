@@ -33,6 +33,14 @@ REQUIRED_PHRASES = {
         "Comics Lane Truth",
         "Multiverse What Ifs",
         "Multiverso",
+        "Canon vs. Twist",
+        "straight-canon full-issue walkthroughs",
+        "genuine-twist What-If scripts",
+        "3 to 5 targeted, niche-relevant hashtags",
+        "beats.json",
+        "Paragraph-weight splitting is banned",
+        "sync_qa_sheet.png",
+        "frames_verified: true",
     ],
     "visuals-and-animation": [
         "100% full-bleed 9:16",
@@ -42,6 +50,12 @@ REQUIRED_PHRASES = {
         "voice-driven eye glow",
         "Post-hoc lip sync is permanently banned",
         "Zero new paid Runway spend",
+        "**once** for the whole flywheel",
+        "Zero duplicate video generation",
+        "beats.json",
+        "Blind MCU trailer timestamp slicing is banned",
+        "frames_verified: true",
+        "sync_qa_verified: true",
     ],
     "audio-and-lipsync": [
         "en-US-BrianMultilingualNeural",
@@ -52,6 +66,9 @@ REQUIRED_PHRASES = {
         "YouTube Audio Library",
         "-14 LUFS",
         "Zero SFX clutter",
+        "per-beat TTS audio",
+        "Paragraph-weight splitting is banned",
+        "beats.json",
     ],
     "assembly-and-qa": [
         "1080x1920, 30 fps",
@@ -60,8 +77,17 @@ REQUIRED_PHRASES = {
         "audio_qa.py",
         "DOOMSDAY",
         "SPOILER ALERT",
-        "Subscribe... or face my displeasure.",
-        "Never** put the Doom closer on Comics Lane Truth",
+        "NO burned-in captions",
+        ".srt",
+        "story-specific closer",
+        "Never** put a Doom Subscribe closer on Comics Lane Truth",
+        "3 to 5 targeted, niche-relevant hashtags",
+        "beats.json",
+        "sync_qa_sheet.png",
+        "sync_qa_verified: true",
+        "shippable_gate.py",
+        "Paragraph-weight splitting is banned",
+        "Audio-only closer tack-ons",
     ],
     "multiverse-what-ifs": [
         "What If [variant/twist] vs Doctor Doom",
@@ -71,6 +97,17 @@ REQUIRED_PHRASES = {
         "7:00 AM ET",
         "5:00 PM ET",
         "Pre-publish owner approval is mandatory",
+        "MCU household name",
+        "Zero Subscribe CTA",
+        "<= 40 characters",
+        "18%",
+        "X-Men '97",
+        "3 to 5 targeted, niche-relevant hashtags",
+        "4-station production line",
+        "beats.json",
+        "sync_qa_sheet.png",
+        "frames_verified: true",
+        "Paragraph-weight splitting is banned",
     ],
     "comics-lane-truth": [
         "@theissue_one",
@@ -80,20 +117,45 @@ REQUIRED_PHRASES = {
         "zero SFX",
         "Zero CTA",
         "Zero Doom closer",
-        "Secret Wars (2015) issue-by-issue",
+        "Secret Wars (2015) #1",
         "Battleworld domains",
         "1990s Age of Apocalypse",
+        "Legion Quest",
+        "marvelcomicsapp.com",
+        "Face-safe framing",
+        "<= 40 characters",
+        "18%",
+        "3 to 5 targeted, niche-relevant hashtags",
+        "4-station production line",
+        "channel strategy, final QC, metadata, and publishing",
+        "beats.json",
+        "sync_qa_sheet.png",
+        "memorial pages",
+        "shippable_gate.py",
     ],
     "multiverso-que-pasaria-si": [
         "Strict Spanish mirror of Multiverse What Ifs",
         "Zero duplicate video generation",
         "Never post a later part before Part 1",
-        "Suscríbete... o enfrenta mi ira.",
+        "Zero Subscribe CTA",
+        "Spanish VO, captions, and thumbnail only",
+        "3 to 5 targeted, niche-relevant hashtags",
+        "4-station production line",
+        "beats.json",
+        "sync_qa_verified: true",
+        "Paragraph-weight splitting is banned",
     ],
     "crossover-clash": [
         "clear spoken winner declaration",
         "Thanos with the Infinity Stones must win",
         "Base Thanos without the Stones",
+        "Zero Subscribe CTA",
+        "self-contained",
+        "not on the shared 4-station production line",
+        "3 to 5 targeted, niche-relevant hashtags",
+        "beats.json",
+        "frames_verified: true",
+        "shippable_gate.py",
     ],
     "pr-reviewer": [
         "never author feature PRs",
@@ -105,12 +167,13 @@ REQUIRED_PHRASES = {
         "8+ hour gap",
         "max 2 Shorts/day",
         "Multiverse What Ifs, Multiverso, Comics Lane Truth, and Crossover Clash",
-        "Doom closer exclusivity",
+        "Subscribe CTA dropped studio-wide",
         "pure canon",
         "@theissue_one",
         "marvelcomicsapp.com",
         "YouTube Audio Library",
-        "hard-cut loop ending",
+        "8,000",
+        "NO burned-in captions",
         "hybrid MCU-clip + real comic-panel",
         "Doomsday What-If vs Doom",
         "DOOMSDAY / SPOILER ALERT",
@@ -118,6 +181,18 @@ REQUIRED_PHRASES = {
         "Zero new Runway spend",
         "flock /workspace/clipper/RENDER.lock nice -n 10 ffmpeg -threads 2",
         "check_privacy.py",
+        "<= 40 characters",
+        "18% margin",
+        "3 to 5 targeted, niche-relevant hashtags",
+        "Never stuff hashtags into the video title",
+        "paired long-form episode",
+        "X-Men '97",
+        "4-station production line",
+        "self-contained",
+        "1-to-1 beat-to-visual sync",
+        "sync_qa_sheet.png",
+        "sync_qa_verified: true",
+        "Content Creation Lead",
     ],
 }
 
@@ -138,7 +213,7 @@ class LoadPersonaTests(unittest.TestCase):
         slugs = [item["slug"] for item in catalog]
         self.assertEqual(slugs, EXPECTED_SLUGS)
         for item in catalog:
-            self.assertEqual(item["version"], "1.0.0")
+            self.assertEqual(item["version"], "1.6.0")
             self.assertIn(item["lane"], {"production", "channel", "review"})
 
     def test_load_each_persona_includes_locked_rules(self):
@@ -159,7 +234,7 @@ class LoadPersonaTests(unittest.TestCase):
         loaded = run_cli("--slug", "script-and-story")
         self.assertEqual(loaded.returncode, 0, loaded.stderr)
         self.assertIn("Upstream Comic Lore & Story Architect", loaded.stdout)
-        self.assertIn("version: 1.0.0", loaded.stdout)
+        self.assertIn("version: 1.6.0", loaded.stdout)
 
         payload = run_cli("--slug", "comics-lane-truth", "--json")
         self.assertEqual(payload.returncode, 0, payload.stderr)

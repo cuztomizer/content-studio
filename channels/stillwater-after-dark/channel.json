@@ -1,0 +1,105 @@
+{
+  "channel_slug": "stillwater-after-dark",
+  "channel_name": "StillWaterAfterDark",
+  "handle": "@StillWaterAfterDark",
+  "channel_id": "UCfhaFhBVjcTti-7Pk5tx9VQ",
+  "language": "en",
+  "status": "active",
+  "account_group": "Studio Account B (Isolated — History & Experimental)",
+  "production": {
+    "mode": "self_contained",
+    "channel_bot_owns": [
+      "channel_strategy",
+      "visuals",
+      "audio",
+      "assembly",
+      "final_qc",
+      "metadata",
+      "publishing"
+    ],
+    "notes": "StillWaterAfterDark is an isolated ambient / sleep channel on Studio Account B (Isolated — History & Experimental). It is not on the Marvel 4-station production line and it never shares flagship Studio Account A."
+  },
+  "closer": {
+    "type": "none",
+    "required": false,
+    "subscribe_cta": false,
+    "notes": "Ambient uploads end on the living scene. Shorts funnel viewers to the matching 3-hour upload or Live. Zero Subscribe CTA."
+  },
+  "allow_cta": false,
+  "forbidden_phrases": [
+    "face my displeasure",
+    "Subscribe... or face my displeasure",
+    "enfrenta mi ira",
+    "Suscríbete... o enfrenta mi ira.",
+    "Subscribe to Crossover Clash... for the next clash.",
+    "like and subscribe",
+    "subscribe now"
+  ],
+  "cadence": {
+    "shorts_per_day": 2,
+    "short_slots_et": ["07:00", "17:00"],
+    "min_hours_between_shorts": 8,
+    "long_form_per_day_min": 1,
+    "long_form_hours_min": 3,
+    "long_form_hours_max": 8,
+    "live_after_activation": true
+  },
+  "long_form": {
+    "resolution": "1920x1080",
+    "allowed_resolutions": ["1920x1080", "3840x2160"],
+    "fps": 30,
+    "aspect": "16:9",
+    "burned_in_captions": false,
+    "require_srt": false,
+    "chapter_micro_payoffs": false,
+    "duration_hours_min": 3,
+    "duration_hours_max": 8,
+    "living_scene": true,
+    "forbid_flat_loop": true
+  },
+  "packaging": {
+    "max_title_chars": 40,
+    "short_punchy_titles": true,
+    "shorts_thumbnail_desktop_safe_margin_pct": 18,
+    "dark_screen_tv_thumbnails": true,
+    "description_hashtags_min": 3,
+    "description_hashtags_max": 5,
+    "forbid_title_hashtags": true,
+    "notes": "Clean, dark-screen cozy thumbnails readable on TVs. Concise punchy titles <= 40 characters. Never put hashtags in the title. Every video includes 3 to 5 targeted, niche-relevant hashtags at the bottom of the description. Zero Subscribe CTA."
+  },
+  "voices": {
+    "require_spoken_voices": false,
+    "require_distinct_character_voices": true,
+    "narrator_cannot_read_character_dialogue": true,
+    "notes": "No host voice. Ambient soundscapes only. If a speaking figure is ever added, voices must stay distinct and mouths are animated natively at generation time."
+  },
+  "video": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "widescreen_framing": "full_bleed_9x16_subject_centered",
+    "captions_optional": true,
+    "short_duration_seconds": 15,
+    "caption_margins": {
+      "left": 90,
+      "right": 90
+    }
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "max_true_peak_dbtp": -1.0,
+    "music_source": "original_royalty_free_or_youtube_audio_library",
+    "require_audio_qa_pass": true,
+    "spatial_multilayer": true,
+    "forbid_loop_seams": true,
+    "forbid_volume_spikes": true
+  },
+  "dub_rules": {
+    "require_pinned_source_video": false
+  },
+  "approval": {
+    "require_owner_prepublish_approval": true,
+    "max_shorts_per_day": 2,
+    "min_hours_between_shorts": 8,
+    "target_longform_per_day": 1
+  }
+}

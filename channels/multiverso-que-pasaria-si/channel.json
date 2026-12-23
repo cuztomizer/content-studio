@@ -4,17 +4,80 @@
   "handle": "@MultiversoQuePasariaSi",
   "language": "es",
   "status": "active",
-  "closer": {
-    "text": "Suscríbete... o enfrenta mi ira.",
-    "speaker_only": "Doctor Doom",
-    "notes": "Every Multiverso Short ends with Doctor Doom himself speaking this closer, including narration-only masters. A narrator never delivers it.",
-    "required": true
+  "production": {
+    "mode": "four_station_production_line",
+    "channel_bot_owns": [
+      "channel_strategy",
+      "final_qc",
+      "metadata",
+      "publishing"
+    ],
+    "stations": [
+      "script-and-story",
+      "visuals-and-animation",
+      "audio-and-lipsync",
+      "assembly-and-qa"
+    ],
+    "flywheel_role": "spanish_mirror",
+    "notes": "Multiverso ¿Qué Pasaría Si? runs on the shared 4-station production line as the Spanish mirror of Multiverse What Ifs. Reuse the finished English picture. Swap Spanish VO, captions, and thumbnail only. Zero duplicate video generation."
   },
-  "allow_cta": true,
+  "closer": {
+    "type": "story_specific",
+    "required": true,
+    "subscribe_cta": false,
+    "speaker_only": "Doctor Doom",
+    "require_doom_last_word": true,
+    "notes": "Spanish mirror of the English story-specific closer. Doctor Doom gets the win or the final cold word. Explain the stakes. Never a Subscribe CTA."
+  },
+  "allow_cta": false,
   "forbidden_phrases": [
     "Subscribe... or face my displeasure.",
-    "Subscribe to Crossover Clash... for the next clash."
+    "Suscríbete... o enfrenta mi ira.",
+    "Subscribe to Crossover Clash... for the next clash.",
+    "face my displeasure",
+    "enfrenta mi ira"
   ],
+  "cadence": {
+    "shorts_per_day": 2,
+    "short_slots_et": ["07:00", "17:00"],
+    "min_hours_between_shorts": 8,
+    "long_form_per_day_min": 1,
+    "long_form_per_day_ramp": [1, 2]
+  },
+  "long_form": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "aspect": "16:9",
+    "burned_in_captions": false,
+    "require_srt": true,
+    "chapter_micro_payoffs": true
+  },
+  "comic_source": {
+    "required_host": "marvelcomicsapp.com",
+    "forbidden_hosts": ["read.marvel.com"],
+    "allow_ai_generated_comic_art": false
+  },
+  "what_if_rules": {
+    "require_canon_vs_twist": true,
+    "require_market_check": true,
+    "notes": "Spanish mirrors keep the English Canon vs. Twist check. The paired What-If must be a genuine divergence, not a thin canon retelling."
+  },
+  "face_safe_comic_panels": true,
+  "packaging": {
+    "max_title_chars": 40,
+    "short_punchy_titles": true,
+    "shorts_thumbnail_desktop_safe_margin_pct": 18,
+    "paired_shorts_pump_same_episode": true,
+    "description_hashtags_min": 3,
+    "description_hashtags_max": 5,
+    "forbid_title_hashtags": true,
+    "notes": "Short punchy Spanish titles <= 40 characters. Never put hashtags in the title. Every video includes 3 to 5 targeted, niche-relevant hashtags at the bottom of the description. Shorts thumbnails keep title words, badges, and key faces inside the desktop-safe center zone with at least 18% margin from top and bottom. Paired Shorts pump their own full long-form episode."
+  },
+  "clip_sources": {
+    "allow_xmen_tas_92": true,
+    "allow_xmen_97": true,
+    "prefer_for": ["Sinister Origin Story Series", "X-Men", "Age of Apocalypse"]
+  },
   "voices": {
     "require_distinct_character_voices": true,
     "narrator_cannot_read_character_dialogue": true,
@@ -52,11 +115,16 @@
   "dub_rules": {
     "require_pinned_source_video": true,
     "source_channel_slug": "multiverse-what-ifs",
-    "notes": "Every episode must pin the exact original published English source footage path."
+    "reuse_english_picture": true,
+    "swap_only": ["spanish_vo", "captions", "thumbnail"],
+    "zero_duplicate_video_generation": true,
+    "notes": "Strictly mirror the finished Multiverse What Ifs English video. Swap only Spanish VO, captions, and thumbnail. Zero duplicate video generation. Pin the exact original published English source footage path."
   },
   "approval": {
     "require_owner_prepublish_approval": true,
-    "min_hours_between_posts": 8,
-    "max_posts_per_day": 2
+    "max_shorts_per_day": 2,
+    "min_hours_between_shorts": 8,
+    "target_longform_per_day": 1,
+    "longform_per_day_ramp": [1, 2]
   }
 }

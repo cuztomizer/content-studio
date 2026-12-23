@@ -1,0 +1,120 @@
+# Studio Strategy Lock (December 22, 2026)
+
+Gabriel locked the studio-wide cadence, monetization target, comic-panel reuse flywheel, long-form retention structure, Shorts closer, and visual-framing rules on **December 22, 2026**. These rules apply to every active YouTube channel and override older closer or cadence notes in channel docs.
+
+This file is public-safe. It names channels, handles, and production rules only.
+
+## Active YouTube channels
+
+| Channel | Handle | Production | Role in the flywheel |
+|---|---|---|---|
+| Comics Lane Truth | `@comicslanetruth` | Shared 4-station production line | Upstream straight-canon full-issue comic walkthroughs. Visuals & Animation captures untouched real comic panels once for the flywheel. The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing. |
+| Multiverse What Ifs | `@MultiverseWhatIfs` | Shared 4-station production line | Downstream What-If long-form and Shorts. Reuses Comics Lane Truth face-safe panels plus HD MCU clips. |
+| Multiverso ¿Qué Pasaría Si? | `@MultiversoQuePasariaSi` | Shared 4-station production line | Strict Spanish mirror of the finished Multiverse What Ifs English video. Zero duplicate video generation. |
+| Crossover Clash | `@CrossoverClashes` | Self-contained channel bot | Cross-universe battle Shorts and long-form, on the same daily cadence. |
+
+## 1. Daily long-form cadence and monetization target
+
+Locked studio-wide cadence on **every** active YouTube channel above:
+
+- **At least 1 long-form video per day**, ramping to **1–2 long-form videos per day**.
+- **2 daily Shorts**, in the **7:00 AM ET** and **5:00 PM ET** slots, with an **8-hour minimum gap**.
+
+Goal: Per channel, 1,000 subscribers plus: 4,000 public long-form hours (12 months) or 10M Shorts views (90 days); from Feb 1, 2027, 8,000 hours (365 days) or 20M (90 days). Daily long-form is the studio path for those watch hours.
+
+YouTube stays the **#1 priority** across the 7 horizontal sectors:
+
+1. Comics
+2. Gaming
+3. Quick Comedy / Funnies
+4. Politics
+5. Famous People / Streamer & Celebrity Clips
+6. History
+7. Finance
+
+## 2. Upstream-to-downstream comic-panel reuse flywheel
+
+Comics Lane Truth, Multiverse What Ifs, and Multiverso ¿Qué Pasaría Si? share the 4-station production line. Crossover Clash stays self-contained.
+
+1. **Script & Story writes Comics Lane Truth's straight-canon full-issue walkthroughs and Shorts scripts**, then writes Multiverse What Ifs' genuine-twist What-If scripts. Start Comics Lane Truth with *Secret Wars (2015) #1*, then the rest of *Secret Wars (2015)*, then Battleworld domains, then the 1990s *Age of Apocalypse* series starting with *Legion Quest* and Professor X.
+2. **Visuals & Animation captures and renders the real comic-panel footage once** for the whole flywheel. Capture **untouched real comic panels** from Marvel Comics powered by WEBTOON at [https://www.marvelcomicsapp.com](https://www.marvelcomicsapp.com). Never use AI-generated comic art. Never use legacy `read.marvel.com`. Comics Lane Truth canon comes first.
+3. **Multiverse What Ifs reuses those captured face-safe comic panels** plus HD MCU movie clips to produce a paired What-If long-form episode off the same issue.
+4. **Multiverso ¿Qué Pasaría Si? strictly mirrors the finished Multiverse What Ifs English video.** Swap only Spanish VO, captions, and thumbnail. **Zero duplicate video generation.**
+5. **The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing** for that channel.
+
+## 3. Standing chapter-by-chapter long-form retention structure
+
+Every chapter in a long-form narration, not just the ending, weaves micro-payoffs:
+
+1. Land the story / canon beat.
+2. Spell out why it matters in plain, high-stakes terms, with no unexplained comic jargon (**explanation of the explanation**).
+3. Pump curiosity forward into the next chapter.
+
+This structure exists to maximize Average View Duration and watch hours.
+
+Long-form **16:9** videos (**1920×1080**, **30 fps**) stay clean widescreen with **NO burned-in captions**. Always generate and upload a matching **`.srt` closed-caption track**.
+
+## 4. Shorts retention, story-specific closer, dropped Subscribe CTA, and visual framing
+
+The spoken Subscribe CTA is **dropped on every active YouTube channel**:
+
+- Drop `"Subscribe... or face my displeasure."` on Multiverse What Ifs.
+- Drop `"Suscríbete... o enfrenta mi ira."` on Multiverso ¿Qué Pasaría Si?
+- Drop `"Subscribe to Crossover Clash... for the next clash."` on Crossover Clash.
+- Comics Lane Truth already ended with no Subscribe CTA; that stays locked.
+
+Every Short ends with a **tight, story-specific closer line** that:
+
+- explains the stakes (**explanation of the explanation**), and
+- either lands that episode's final mic-drop beat (**Doctor Doom gets the win / final cold word** on Multiverse What Ifs) or pumps up the **exact next part** in the story.
+
+Zero Subscribe CTA, so viewers do not swipe away.
+
+**Face-safe comic-panel framing:** never over-zoom into comic panels so tightly that characters' heads or faces get cropped off. Zoom out slightly so faces stay clearly visible and viewers feel they are walking through the real comic. Keep tight zoom-ins selective for key dramatic beats.
+
+**First-2-second MCU household-name hook** on Multiverse What Ifs Shorts. Analytics: **70–71% Stayed-to-Watch** for household names vs **49–60%** for obscure comic names.
+
+## 5. Titles, desktop-safe Shorts thumbnails, paired-episode pumps, and X-Men animated clips
+
+Locked the same day, December 22, 2026:
+
+1. **Short, punchy titles** on every channel, for both Shorts and long-form. Keep YouTube titles short, punchy, and concise so they stay fully readable without truncating. Avoid long wordy titles. Studio lock: **<= 40 characters** (40 chars max).
+2. **Desktop-safe Shorts thumbnails** on every channel. Keep every title word, badge, and key face inside the desktop-safe center vertical zone, with at least **18% margin from both the top and bottom edges** of the 9:16 frame, so desktop YouTube's Shorts shelf crop never slices off thumbnail text. Model: Red Hulk vs Doctor Doom's centered layout.
+3. **Paired Shorts pump their own full episode.** When a Short promotes a paired long-form episode, such as the Part 1 Short for *Secret Wars* #1, its closing line must pump that same Part 1 / full long-form episode. Do not tease a future Part 2 that is not live yet.
+4. **X-Men: The Animated Series ('92) and X-Men '97 clips** belong in studio videos where they fit, especially the Sinister Origin Story Series and X-Men / Age of Apocalypse storylines. Comics Lane Truth stays 100% real comic panels; hybrid channels blend those animated clips where they fit.
+5. **Description hashtags (all studio YouTube channels, Shorts and long-form).** Every video includes **3 to 5 targeted, niche-relevant hashtags at the bottom of the video description**. Never stuff hashtags into the video title. YouTube surfaces the first 3 description hashtags as clickable topic/discovery tags right above or below the title, helping classify new channels and capture niche search/browse traffic without cluttering titles. Keep it strictly between **3 and 5 hashtags** per video: never fewer than 3, never spammy.
+
+## 6. Real What-If twist and market check
+
+Whenever Multiverse What Ifs, and its Spanish mirror Multiverso ¿Qué Pasaría Si?, reuses Comics Lane Truth's real comic-panel footage for a paired long-form episode, Script & Story must verify **both**:
+
+1. the exact comic canon, and
+2. what is currently out in the market: MCU movies in theaters, trailers, and current news.
+
+Then build the script around a **genuine, unmistakable What-If twist / divergence point**. Never ship a thin canon retelling with MCU characters swapped in.
+
+Every What-If pitch carries a one-line **"Canon vs. Twist"** check at the top before production starts.
+
+## 7. 1-to-1 beat-to-visual sync lock
+
+Locked for every active YouTube channel, every production station, every channel bot, and Content Creation Lead. These gates fail the build:
+
+1. **`beats.json` schema and sync validator.** Reject any video build that lacks a valid `beats.json` or has any spoken beat missing an explicit visual mapping (`page` + `panel`/`region` for comic panels, or `clip_path` + `start_sec`/`end_sec` + `visual_subject` + `frames_verified: true` for movie/animated clips). Paragraph-weight splitting is banned. Every 1-3 sentence spoken beat maps 1-to-1 to its own per-beat TTS audio and matching visual beat.
+2. **`sync_qa_sheet.png` contact sheet.** Generate a timestamped QA contact sheet with the exact spoken sentence rendered under each timestamped frame. Block shippable status if `sync_qa_sheet.png` is missing, out of date, or fails QA sign-off (`sync_qa_verified: true`).
+3. **Assembly and QA hard blocker.** Refuse to finalize or mark shippable any video where narration and visuals do not match, or where a banned failure mode occurs: blind MCU trailer timestamp slicing without verified frame inspection (`frames_verified: true`); unnarrated blank/text-only comic pages (memorial pages, white section-title/void cards unless explicitly narrated in that beat); audio-only closer tack-ons without a dedicated visual beat in `beats.json` (never freeze-hold the last frame through a new closer).
+
+Run `python3 scripts/validate_beats.py`, `python3 scripts/sync_qa_sheet.py`, and `python3 scripts/shippable_gate.py` before approval.
+
+## Related docs
+
+- Channel index and closer table: [`channels/README.md`](../channels/README.md)
+- Channel configs: each active channel's `channel.json`
+- Personas: [`personas/README.md`](../personas/README.md)
+- Secret Wars canon: [`docs/SECRET_WARS_2015_BIBLE.md`](SECRET_WARS_2015_BIBLE.md)
+- Doctor Doom saga roadmap: [`docs/DOCTOR_DOOM_SAGA_PLAN.md`](DOCTOR_DOOM_SAGA_PLAN.md)
+- Doctor Doom research bank: [`docs/research/doctor-doom/README.md`](research/doctor-doom/README.md)
+- Mister Sinister saga study: [`docs/MISTER_SINISTER_SAGA_STUDY.md`](MISTER_SINISTER_SAGA_STUDY.md)
+- Preflight validator: [`scripts/preflight_check.py`](../scripts/preflight_check.py)
+- Beat sync validator: [`scripts/validate_beats.py`](../scripts/validate_beats.py)
+- Sync QA sheet: [`scripts/sync_qa_sheet.py`](../scripts/sync_qa_sheet.py)
+- Shippable gate: [`scripts/shippable_gate.py`](../scripts/shippable_gate.py)

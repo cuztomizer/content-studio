@@ -4,18 +4,67 @@
   "handle": "@CrossoverClashes",
   "language": "en",
   "status": "active",
+  "production": {
+    "mode": "self_contained",
+    "channel_bot_owns": [
+      "channel_strategy",
+      "script",
+      "visuals",
+      "audio",
+      "assembly",
+      "final_qc",
+      "metadata",
+      "publishing"
+    ],
+    "notes": "Crossover Clash stays the self-contained channel. Its channel bot owns the full production path end to end. It is not on the shared 4-station production line."
+  },
   "closer": {
-    "text": "Subscribe to Crossover Clash... for the next clash.",
-    "require_explicit_winner": true
+    "type": "story_specific",
+    "required": true,
+    "subscribe_cta": false,
+    "require_explicit_winner": true,
+    "notes": "Every Short ends with a tight story-specific closer that explains the stakes and names the winner. Never a Subscribe CTA. Never Doctor Doom's Multiverse line."
   },
   "require_explicit_winner": true,
-  "allow_cta": true,
+  "allow_cta": false,
   "forbidden_phrases": [
     "face my displeasure",
     "Subscribe... or face my displeasure",
     "enfrenta mi ira",
-    "Suscríbete... o enfrenta mi ira."
+    "Suscríbete... o enfrenta mi ira.",
+    "Subscribe to Crossover Clash... for the next clash."
   ],
+  "cadence": {
+    "shorts_per_day": 2,
+    "short_slots_et": ["07:00", "17:00"],
+    "min_hours_between_shorts": 8,
+    "long_form_per_day_min": 1,
+    "long_form_per_day_ramp": [1, 2]
+  },
+  "long_form": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "aspect": "16:9",
+    "burned_in_captions": false,
+    "require_srt": true,
+    "chapter_micro_payoffs": true
+  },
+  "face_safe_comic_panels": true,
+  "packaging": {
+    "max_title_chars": 40,
+    "short_punchy_titles": true,
+    "shorts_thumbnail_desktop_safe_margin_pct": 18,
+    "paired_shorts_pump_same_episode": true,
+    "description_hashtags_min": 3,
+    "description_hashtags_max": 5,
+    "forbid_title_hashtags": true,
+    "notes": "Short punchy titles <= 40 characters. Never put hashtags in the title. Every video includes 3 to 5 targeted, niche-relevant hashtags at the bottom of the description. Shorts thumbnails keep title words, badges, and key faces inside the desktop-safe center zone with at least 18% margin from top and bottom. Paired Shorts pump their own full long-form episode."
+  },
+  "clip_sources": {
+    "allow_xmen_tas_92": true,
+    "allow_xmen_97": true,
+    "prefer_for": ["Sinister Origin Story Series", "X-Men", "Age of Apocalypse"]
+  },
   "voices": {
     "require_distinct_character_voices": true,
     "narrator_cannot_read_character_dialogue": true,
@@ -54,7 +103,9 @@
   },
   "approval": {
     "require_owner_prepublish_approval": true,
-    "min_hours_between_posts": 8,
-    "max_posts_per_day": 2
+    "max_shorts_per_day": 2,
+    "min_hours_between_shorts": 8,
+    "target_longform_per_day": 1,
+    "longform_per_day_ramp": [1, 2]
   }
 }
