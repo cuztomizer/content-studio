@@ -353,6 +353,9 @@ class MonetizationMathTests(unittest.TestCase):
         )
         comics = next(row for row in updated["channels"] if row["slug"] == "comics-lane-truth")
         self.assertEqual(comics["production_mode"], "four_station_production_line")
+        stillwater = next(row for row in updated["channels"] if row["slug"] == "stillwater-after-dark")
+        self.assertEqual(stillwater["id"], "UCfhaFhBVjcTti-7Pk5tx9VQ")
+        self.assertEqual(stillwater["handle"], "@StillWaterAfterDark")
         youtube_slugs = [row["slug"] for row in updated["channels"] if row.get("id")]
         board = updated["monetization"]
         self.assertEqual([row["slug"] for row in board["channels"]], youtube_slugs)

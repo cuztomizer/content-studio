@@ -260,8 +260,36 @@ class RevenueBenchmarkTests(unittest.TestCase):
         self.assertEqual(flagship["projected_revenue_usd"]["label"], "Lifetime cumulative (benchmark)")
         self.assertEqual(flagship["projected_daily_revenue_usd"]["label"], "Per day (projected)")
         self.assertIsNotNone(flagship["projected_daily_revenue_usd"]["window_days"])
+        stillwater = next(row for row in board["channels"] if row["slug"] == "stillwater-after-dark")
+        self.assertEqual(stillwater["sector"], "other")
+        self.assertEqual(stillwater["handle"], "@StillWaterAfterDark")
+        self.assertEqual(stillwater["projected_daily_revenue_usd"]["label"], "Per day (projected)")
+        self.assertEqual(stillwater["projected_monthly_revenue_usd"]["label"], "30-day run-rate (projected)")
+        self.assertIsNone(stillwater["actual_youtube_studio"]["revenue_usd"])
         self.assertEqual(updated["skills"], snapshot["skills"])
         self.assertEqual(updated["routines"], snapshot["routines"])
+
+    def test_stillwater_after_dark_maps_to_other_music_fallback(self):
+        self.assertEqual(refresh.CHANNEL_SECTORS["stillwater-after-dark"], "other")
+        row = refresh.compute_channel_revenue(
+            channel(
+                slug="stillwater-after-dark",
+                name="StillWaterAfterDark",
+                handle="@StillWaterAfterDark",
+                id="UCfhaFhBVjcTti-7Pk5tx9VQ",
+            ),
+            [],
+        )
+        self.assertEqual(row["sector"], "other")
+        self.assertEqual(row["sector_name"], "Other")
+        self.assertEqual(row["benchmark"]["air_niche"], "Music")
+        self.assertEqual(row["projected_revenue_usd"]["label"], "Lifetime cumulative (benchmark)")
+        self.assertEqual(row["projected_daily_revenue_usd"]["label"], "Per day (projected)")
+        self.assertEqual(row["projected_monthly_revenue_usd"]["label"], "30-day run-rate (projected)")
+        self.assertEqual(row["projected_daily_revenue_usd"]["low"], 0.0)
+        self.assertEqual(row["projected_monthly_revenue_usd"]["low"], 0.0)
+        self.assertIsNone(row["actual_youtube_studio"]["revenue_usd"])
+        self.assertEqual(row["monetization_status"], "Pre-monetization")
 
 
 class DailyProjectedRevenueTests(unittest.TestCase):

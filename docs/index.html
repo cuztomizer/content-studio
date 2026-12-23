@@ -634,7 +634,7 @@ const etParts = iso => { const m=String(iso).match(/^(\d{4})-(\d{2})-(\d{2})(?:T
 const etLabel = iso => { const p=etParts(iso); return p?MON[p.mo-1]+' '+p.d:''; };
 const etFull = iso => { const p=etParts(iso); return p?MON[p.mo-1]+' '+p.d+', '+p.y+' '+p.h+':'+p.mi+' ET':''; };
 const shortTitle = (t,n=34) => { t=String(t||'').replace(/\s*#shorts\s*/ig,' ').trim(); return t.length>n?t.slice(0,n-1)+'…':t; };
-const SHORT_CH={'multiverse-what-ifs':'MWI','crossover-clash':'CC','multiverso-que-pasaria-si':'MQPS','nuvo-cuts':'Nuvo','history-after-dark':'HAD'};
+const SHORT_CH={'multiverse-what-ifs':'MWI','crossover-clash':'CC','multiverso-que-pasaria-si':'MQPS','nuvo-cuts':'Nuvo','history-after-dark':'HAD','stillwater-after-dark':'SWAD','comics-lane-truth':'CLT'};
 const shortChan=slug=>SHORT_CH[slug]||chName(slug);
 const wrapLabel=(t,n=24)=>{t=String(t||''); if(t.length<=n) return t; const cut=t.lastIndexOf(' ',n); const a=cut>8?t.slice(0,cut):t.slice(0,n); let b=t.slice(a.length).trim(); if(b.length>n) b=b.slice(0,n-1)+'…'; return [a,b];};
 const ts = iso => new Date(iso).getTime();
@@ -670,7 +670,7 @@ function renderAnalytics(){
   }
   empty.hidden=true; chartsBox.hidden=false;
   const s=info.summary, T=themeCols();
-  const scope = anSel==='all'?'all 5 YouTube channels':chName(anSel);
+  const scope = anSel==='all'?('all '+D.channels.filter(c=>c.id).length+' YouTube channels'):chName(anSel);
   const rv=s.recent_vs_earlier_pct;
   document.getElementById('anKpis').innerHTML=[
     ['Uploads', fmt(s.uploads), s.shorts+' Shorts · '+s.long_form+' long-form'],
