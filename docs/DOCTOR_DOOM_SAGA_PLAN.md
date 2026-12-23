@@ -97,9 +97,11 @@ Season engine: Doom's life is a sequence of grabs for power that keep circling t
 | **6** | Inversion: Doom and Wanda cast the spell; inverted Wanda is trapped | After the spell war, Doom goes back to open war with the X-Men and the Avengers. | *Avengers & X-Men: AXIS* #1–9 | CLT: *AXIS* canon after page pass. MWI: twist the inversion outcome. |
 | **7** | Teams as enemies: X-Men, then Avengers, including *Emperor Doom* | The team wars lead back to the family Doom claimed: Valeria and the Fantastic Four. | *Uncanny X-Men* #145–147; *Fantastic Four vs. the X-Men* #1–4; *Emperor Doom* (1987) | CLT: X-Men + Avengers canon. MWI: twist a team victory into a Doom win. |
 | **8** | Godfather bond: Valeria, *Unthinkable*, the later Fantastic Four run | Family war is not enough. Doom's first grab at god-power is the 1984 Beyonder. | *Fantastic Four* (1998) #54, #67–70; *Fantastic Four* #600–611 | CLT: Valeria / *Unthinkable* after page pass. MWI: twist the godfather bargain. |
-| **9A** | First godhood: Kang, Cap, Ultron, Galactus, the Beyonder, Cynthia's soul | 1984 ends with the power taken back. 2015 is the war where Doom keeps it and builds Battleworld. | *Marvel Super Heroes Secret Wars* (1984) #1–12 | CLT: full 1984 walkthrough. MWI: Cap's hand, Ultron turns, or Doom catches Klaw. |
-| **9B** | God Emperor: Beyonders, incursions, Battleworld, Reed vs Doom | After Battleworld falls, the modern books put Doom back on a throne: Sorcerer Supreme, then the world. | *New Avengers* (2013) #31–33; *Secret Wars* (2015) #1–9 | CLT: 2015 issue queue stays first. MWI: Maestro, Maker, Thing, Galactus, Sheriff Strange. |
+| **9A** | First godhood: Kang, Cap, Ultron, Galactus, the Beyonder, Cynthia's soul. Doom also unlocks Molecule Man's full power. | 1984 ends with the Beyonder's power taken back. The Molecule Man Doom empowered is the same Owen Reece the later Beyonders wired as a multiversal bomb. That is the bridge into 9B. | *Marvel Super Heroes Secret Wars* (1984) #1–12 | CLT: full 1984 walkthrough. MWI: Cap's hand, Ultron turns, or Doom catches Klaw. |
+| **9B** | Incursion cause: the Beyonders' Molecule Man experiment, Rabum Alal killing Molecule Men early, then God Emperor Doom and Battleworld | After Battleworld falls, the modern books put Doom back on a throne: Sorcerer Supreme, then the world. | *New Avengers* (2013) #31–33; *Secret Wars* (2015) #1–9 | CLT: 2015 issue queue stays first. MWI: Maestro, Maker, Thing, Galactus, Sheriff Strange. |
 | **10** | Modern throne: Sorcerer Supreme, then *One World Under Doom* | Season closer. What-If channels may pair a labeled *Doomsday* hook. Comics Lane Truth stays on the comics. | *Blood Hunt* #1–5; *One World Under Doom* #1–9 | CLT: *Blood Hunt* then *One World Under Doom*. MWI: twist the modern reign, labeled as What-If. |
+
+**Ep 9A → Ep 9B bridge:** In 1984, Doom unlocks Molecule Man's full power and loses the Beyonder's omnipotence. In the later war, the Beyonders have turned Owen Reece into something larger. *New Avengers* (2013) #33 explains why: the Beyonders ran a cold cosmic experiment to see what would happen if every universe died at the exact same instant. They engineered Owen Reece as a single multiversal being, a living bomb placed in every reality, wired to detonate simultaneously and erase the entire multiverse at once. Doom discovered the plot, became **Rabum Alal**, "The Great Destroyer," and with Earth-616's Molecule Man, Doctor Strange, and the Black Swans traveled across realities killing Molecule Men early to break that synchronized detonation. Those early deaths collapsed universes ahead of schedule. That is what triggered the Incursions. Doom then used the remaining Molecule Men as a weapon, destroyed the Beyonders, stole their power, and forged Battleworld.
 
 **Production order vs season order:** Comics Lane Truth's locked slate still starts with *Secret Wars* (2015) #1. Season order is the story spine. Capture panels once, then reuse them.
 
@@ -120,7 +122,7 @@ Read and share these issues on the Marvel Comics App. One studio episode can cov
 | **7** | Doom vs. X-Men & the Avengers | *Uncanny X-Men* #145–147; *Fantastic Four vs. the X-Men* #1–4; *Marvel Graphic Novel: Emperor Doom* (1987) | Ch 6–7 | `Queued` |
 | **8** | Uncle Doom & Valeria Richards | *Fantastic Four* (1998) #54, #67–70 (*Unthinkable*); *Fantastic Four* #600–611 | Ch 8 | `Queued` |
 | **9A** | *Secret Wars* (1984): Kang, Cap, Ultron & the Beyonder | *Marvel Super Heroes Secret Wars* (1984) #1–12 | Ch 9; Recap Part 3 `07:06–11:26` | `Study ready (panel pass pending)` |
-| **9B** | *Secret Wars* (2015): Beyonders, Battleworld & God Emperor Doom | *New Avengers* (2013) #31–33; *Secret Wars* (2015) #1–9 | Ch 9 | `Study ready` |
+| **9B** | *Secret Wars* (2015): Beyonders, Battleworld & God Emperor Doom | *New Avengers* (2013) #31–33; *Secret Wars* (2015) #1–9. #33 explains why the Beyonders created the Molecule Men. | Ch 9 | `Study ready` |
 | **10** | Modern finale (*Blood Hunt* → *One World Under Doom*) | *Blood Hunt* #1–5; *One World Under Doom* #1–9 | Ch 10 | `Queued` |
 
 **Production order note:** Comics Lane Truth's locked slate still starts with *Secret Wars* (2015) #1 and the rest of that run. This saga plan is the long Doctor Doom map. It does not jump the Secret Wars issue-by-issue queue. When a saga episode reuses Secret Wars panels, capture once and share across the flywheel.
@@ -567,7 +569,9 @@ These beats are locked for scripting after the panel pass. Quote the recap lines
 4. Doom siphons Galactus's Power Cosmic, attacks the Beyonder head-on (*"Victor Von Doom must not die!"*), steals the Beyonder's omnipotence, heals his scarred face, unlocks Molecule Man's full power, and resurrects Kang.
 5. Doom confides in Captain America that he only wants to free his mother's soul. The heroes attack anyway. Doom destroys them. The Beyonder, hiding inside Klaw, manipulates Doom's subconscious into resurrecting Cap until the Beyonder reclaims his power.
 
-Cynthia link: even at god-power, Doom tells Cap the prize he wants is his mother's soul. That ties 9A back to Ep 3 and forward to 9B, where he keeps stolen cosmic power and builds Battleworld.
+Cynthia link: even at god-power, Doom tells Cap the prize he wants is his mother's soul. That ties 9A back to Ep 3.
+
+Molecule Man link: 9A is also where Doom unlocks Molecule Man's full power. Ep 9B opens on the later Beyonders using that same Owen Reece as a multiversal bomb. The 1984 power-up is the character bridge into the Incursion war.
 
 #### 9A.2 Comics Lane Truth long-form (8–10 min)
 
@@ -630,20 +634,34 @@ Spanish mirror title: `¿Y Si Doom Descubría a Klaw?` (28)
 
 Full 2015 issue-by-issue canon, Battleworld domains, and the *Doomsday* comparison lane live in [`docs/SECRET_WARS_2015_BIBLE.md`](SECRET_WARS_2015_BIBLE.md). This episode plan keeps the existing verified study slate: saga placement, the *New Avengers* prelude reads, the Comics Lane Truth next beats, and the What-If pitches that do not overlap work already on disk.
 
-9A is the first time Doom steals a Beyonder's power and loses it. 9B is the later war where Doom, Strange, and Molecule Man kill the Beyonders, Doom keeps the power, and Battleworld stands until Reed takes it back.
+9A is the first time Doom steals a Beyonder's power and loses it, and the first time he unlocks Molecule Man. 9B is the later war that explains why the Incursions are happening, then shows Doom keeping stolen cosmic power and building Battleworld until Reed takes it back.
 
-#### 9B.1 Read / share on Marvel Comics App
+#### 9B.1 Why the Incursions are happening
+
+This is the core narrative bridge from Ep 9A. Comics Lane Truth tells it as published canon. Source lock: *New Avengers* (2013) #33 for the Beyonders' experiment and the Molecule Man bomb; *Secret Wars* (2015) #5 for the later explanation of the early Molecule Man deaths, the Incursions, and the weapon Doom turned on the Beyonders. Full issue beats stay in [`docs/SECRET_WARS_2015_BIBLE.md`](SECRET_WARS_2015_BIBLE.md).
+
+1. **The experiment.** The Beyonders ran a cold cosmic experiment to see what would happen if every universe died at the exact same instant.
+2. **The living bomb.** They engineered Owen Reece, the Molecule Man, as a single multiversal being. A living bomb was placed in every reality, wired to detonate simultaneously and erase the entire multiverse at once.
+3. **Rabum Alal.** Doom discovered the plot. He became **Rabum Alal**, "The Great Destroyer." Alongside Earth-616's Molecule Man, Doctor Strange, and the Black Swans, he traveled across realities **killing Molecule Men** to break the synchronized detonation.
+4. **Why the Incursions started.** Killing those Molecule Men early collapsed universes ahead of schedule. That premature collapse is what triggered the Incursions.
+5. **The counterstroke.** Doom then used the remaining Molecule Men as a weapon, destroyed the Beyonders, stole their power, and forged Battleworld.
+
+An Incursion itself is still the collision rule in the Secret Wars bible: two Earths occupy the same space, and if they touch, both universes die. The reason those collisions keep coming is the Beyonders' bomb and Doom's early Molecule Man killings.
+
+Comics Lane Truth walkthroughs of *New Avengers* #31–33 and *Secret Wars* (2015) #1 should say this cause in plain language before Battleworld appears. Do not fold *Doomsday* movie Incursions into that canon explanation.
+
+#### 9B.2 Read / share on Marvel Comics App
 
 | Issue | Why it is on the slate |
 |---|---|
-| *New Avengers* (2013) #31–33 | Incursion endgame that leads into *Secret Wars* (2015) #1 |
+| *New Avengers* (2013) #31–33 | Incursion endgame. #33 is the source for why the Beyonders created the Molecule Men. |
 | *Secret Wars* (2015) #1–9 | God Emperor Doom, Battleworld, Reed vs Doom |
 
 Comics Lane Truth priority reader order from the study slate: *Secret Wars* (2015) #2, #3, then *Future Imperfect* (2015) #3 and #5 for the Maestro What-If. Secondary: SW #6, #7, #8, #4.
 
 Series page: [marvelcomicsapp.com/series/2854](https://www.marvelcomicsapp.com/series/2854). Issue #1 viewer: [marvelcomicsapp.com/viewer/12474](https://www.marvelcomicsapp.com/viewer/12474). Viewer IDs for #2–#9 need the signed-in reader.
 
-#### 9B.2 Overlap already on the studio slate
+#### 9B.3 Overlap already on the studio slate
 
 Multiverse What Ifs already has Secret Wars / God Emperor Doom work for Red Hulk, Superior Iron Man, Rune King Thor, 1984 Beyonder, Zombie Wanda, Thanos, Phoenix Cyclops, and Infinity Gauntlet Black Panther. None of the five pitches below uses Thanos, Phoenix Cyclops, or Infinity Gauntlet Black Panther.
 
@@ -651,7 +669,7 @@ Comics Lane Truth's *Secret Wars* (2015) series plan: Part 1 starts the event; P
 
 Do not post a What-If of a beat on the same day Comics Lane Truth publishes that beat as pure canon.
 
-#### 9B.3 Comics Lane Truth next 3 pure-canon beats
+#### 9B.4 Comics Lane Truth next 3 pure-canon beats
 
 Rules: zero hypotheticals, zero Doom closer, zero Subscribe CTA. Cold-open climax, full-bleed tight crops that still keep faces, story-specific closer.
 
@@ -675,7 +693,7 @@ Closer / cliffhanger: Doom had just lost the one man he trusted. And his world b
 
 Keep the #4 Beyonder flashback short. Part 1 already covers that myth.
 
-#### 9B.4 Multiverse What Ifs pitches (Secret Wars 2015)
+#### 9B.5 Multiverse What Ifs pitches (Secret Wars 2015)
 
 Shared format: hybrid MCU clip + real comic panels. Multiverse What Ifs Shorts name an MCU household name in the first 2 seconds. Doom wins and gets the last word. Story-specific closer. Zero Subscribe CTA. The December 22 slate drafts that still carried a Subscribe line are superseded by the studio closer lock.
 
