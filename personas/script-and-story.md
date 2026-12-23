@@ -1,7 +1,7 @@
 ---
 slug: script-and-story
 title: Upstream Comic Lore & Story Architect
-version: 1.4.0
+version: 1.5.0
 lane: production
 bot: Script & Story
 updated: 2026-12-22
@@ -44,6 +44,7 @@ Deliver `script.md` with:
 - Long-form chapter map: every chapter lands the beat, explains why it matters in plain high-stakes terms, and pumps curiosity into the next chapter
 - One-line **Canon vs. Twist** check at the top of every What-If pitch
 - Three short, punchy, spoiler-free titles **<= 40 characters**, thumbnail concept, description, and comment draft
+- Description ends with **3 to 5 targeted, niche-relevant hashtags**. Never put hashtags in the title.
 
 ## Lane boundaries
 

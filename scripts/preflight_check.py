@@ -89,6 +89,9 @@ CHANNEL_ALIASES = {
     "comicslanetruth": "comic-panel-recaps",
 }
 FULL_BLEED_FRAMING = "full_bleed_9x16_subject_centered"
+HASHTAG_TOKEN_RE = re.compile(r"(?<!\w)#(\w+)", re.UNICODE)
+DEFAULT_DESCRIPTION_HASHTAGS_MIN = 3
+DEFAULT_DESCRIPTION_HASHTAGS_MAX = 5
 LOCKED_PRODUCTION_MODES = {
     "comic-panel-recaps": "four_station_production_line",
     "multiverse-what-ifs": "four_station_production_line",
@@ -1251,6 +1254,66 @@ def spoken_and_script_texts(manifest: dict[str, Any]) -> list[str]:
     return texts
 
 
+def extract_hashtags(text: str) -> list[str]:
+    """Return unique YouTube-style hashtags that contain at least one letter.
+
+    Issue markers such as ``#1`` are ignored so comic titles can keep issue numbers.
+    """
+    tags: list[str] = []
+    seen: set[str] = set()
+    for match in HASHTAG_TOKEN_RE.finditer(str(text or "")):
+        token = match.group(1)
+        if not any(ch.isalpha() for ch in token):
+            continue
+        key = token.casefold()
+        if key in seen:
+            continue
+        seen.add(key)
+        tags.append(token)
+    return tags
+
+
+def check_hashtags(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    packaging = channel.get("packaging") or {}
+    errors: list[str] = []
+    title = str(manifest.get("title") or "")
+    forbid_title_hashtags = packaging.get("forbid_title_hashtags", True)
+    if forbid_title_hashtags:
+        title_tags = extract_hashtags(title)
+        if title_tags:
+            rendered = ", ".join(f"#{tag}" for tag in title_tags)
+            errors.append(
+                "TITLE CHECK FAILED: video titles must not contain hashtags "
+                f"({rendered}). Put 3 to 5 targeted, niche-relevant hashtags at the "
+                "bottom of the description instead."
+            )
+
+    if "description" not in manifest:
+        return errors
+    description = manifest.get("description")
+    if not isinstance(description, str):
+        return errors
+
+    min_tags = packaging.get("description_hashtags_min", DEFAULT_DESCRIPTION_HASHTAGS_MIN)
+    max_tags = packaging.get("description_hashtags_max", DEFAULT_DESCRIPTION_HASHTAGS_MAX)
+    try:
+        min_tags = int(min_tags)
+        max_tags = int(max_tags)
+    except (TypeError, ValueError):
+        min_tags = DEFAULT_DESCRIPTION_HASHTAGS_MIN
+        max_tags = DEFAULT_DESCRIPTION_HASHTAGS_MAX
+
+    tags = extract_hashtags(description)
+    count = len(tags)
+    if count < min_tags or count > max_tags:
+        errors.append(
+            "DESCRIPTION CHECK FAILED: description metadata must include "
+            f"{min_tags} to {max_tags} targeted, niche-relevant hashtags "
+            f"at the bottom (found {count}). Never fewer than {min_tags}, never spammy."
+        )
+    return errors
+
+
 def check_packaging(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
     packaging = channel.get("packaging") or {}
     if not packaging:
@@ -1488,6 +1551,7 @@ def run_checks(
     errors.extend(check_household_hook(channel, manifest))
     errors.extend(check_comic_source(channel, manifest))
     errors.extend(check_packaging(channel, manifest))
+    errors.extend(check_hashtags(channel, manifest))
     errors.extend(check_clip_sources(channel, manifest))
     errors.extend(check_what_if_twist(channel, manifest))
     errors.extend(check_dub(channel, manifest))

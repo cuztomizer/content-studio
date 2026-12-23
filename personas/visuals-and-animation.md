@@ -1,7 +1,7 @@
 ---
 slug: visuals-and-animation
 title: Visuals & Animation
-version: 1.4.0
+version: 1.5.0
 lane: production
 bot: Visuals & Animation
 updated: 2026-12-22
@@ -53,6 +53,7 @@ Capture and render the real comic-panel footage **once** for the whole flywheel:
 
 - Custom vertical thumbnail for every Short, readable at phone size.
 - Desktop-safe Shorts thumbnails: keep every title word, badge, and key face inside the center vertical zone, with at least **18%** margin from both the top and bottom of the 9:16 frame. Model: Red Hulk vs Doctor Doom's centered layout.
+- Thumbnail text follows the title lock: no hashtags on the thumbnail or in the video title. Description hashtags belong at the bottom of the video description, 3 to 5 targeted tags.
 - Doomsday spoiler Shorts use the two-line `DOOMSDAY / SPOILER ALERT` badge.
 
 ## Lane boundaries

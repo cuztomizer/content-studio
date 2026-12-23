@@ -58,8 +58,8 @@ Hooks: myth-bust or news hooks. Avoid question hooks (a question-hook test lost 
 - Mandatory audible-audio QA pass (`scripts/audio_qa.py`).
 
 ## Titles, descriptions, captions
-- Title: "<myth statement> <1 emoji> | History After Dark with Scarlett #Shorts", short and clear.
-- YouTube description ends with the TikTok link line for the channel; lists sources and the AI disclosure.
+- Title: "<myth statement> <1 emoji> | History After Dark with Scarlett", short and clear. Never put hashtags in the title.
+- YouTube description lists sources and the AI disclosure, then ends with **3 to 5 targeted, niche-relevant hashtags**. Never fewer than 3, never spammy. The TikTok link line may sit above those hashtags.
 - Instagram / TikTok / X captions: no YouTube plug, no links, end with "Follow @scarlettafterdk for more".
 
 ## Do's

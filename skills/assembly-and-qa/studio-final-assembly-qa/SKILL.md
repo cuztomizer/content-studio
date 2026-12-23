@@ -36,7 +36,7 @@ python3 ../../audio-and-lip-sync/studio-audible-audio-qa/scripts/audio_qa.py fin
 - Long-form check: 1920×1080 30 fps, no burned-in captions, matching `.srt` present.
 
 ## 4. Metadata
-- Title short and spoiler-free; description and comment tease without revealing the twist.
+- Title short and spoiler-free; never put hashtags in the title. Description and comment tease without revealing the twist. Every video description ends with **3 to 5 targeted, niche-relevant hashtags**.
 - Custom thumbnail attached.
 - Comment posted from the correct channel identity.
 

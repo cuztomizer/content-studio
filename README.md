@@ -31,6 +31,8 @@ On the 4-station line, every video moves through four stations, orchestrated by 
 
 **Packaging lock (Gabriel, Dec 22, 2026):** Keep YouTube titles short, punchy, and <= 40 characters on every channel, for Shorts and long-form. Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, with at least 18% margin from the top and bottom of the 9:16 frame. Hybrid channels blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially for the Sinister Origin Story Series and X-Men / Age of Apocalypse storylines.
 
+**Description hashtags lock (Gabriel, Dec 22, 2026):** Every video, Shorts and long-form, on every studio YouTube channel includes **3 to 5 targeted, niche-relevant hashtags at the bottom of the video description**. Never stuff hashtags into the video title. YouTube surfaces the first 3 description hashtags as clickable topic/discovery tags right above or below the title, which helps classify new channels and capture niche search/browse traffic without cluttering titles. Keep the count strictly between 3 and 5: never fewer than 3, never spammy.
+
 ## Repository layout
 
 ```

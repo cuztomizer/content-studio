@@ -59,7 +59,7 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 - Title: one named character, present-tense verb, the event. **<= 40 characters**, short and punchy, fully readable without truncating. Same rule for long-form. No hashtag or emoji. State the event, not how it happens.
 - Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame.
 - If a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
-- Description: the title alone is enough (the benchmark uses nothing else, and no tags).
+- Description ends with **3 to 5 targeted, niche-relevant hashtags**. Never fewer than 3, never spammy. Never put hashtags in the title. If the film name does not fit the title, a film hashtag such as #AvengersDoomsday may sit in that bottom hashtag line.
 
 ## Summary variant: "What is X?" (pilot)
 From handoff `bench-2026-12-19-iora-lab-battleworld-summary` and its answer [`ans-2026-12-20-iora-lab-battleworld-study`](../../handoffs/from-arbiter/2026-12-20-iora-lab-battleworld-study.md). The model is Iora Lab's "What is Battleworld?" (66 s; 5.3M views on Instagram and 616K on YouTube at 2 days old). It stays a pilot until the summary pass line in the [Runbook](RUNBOOK.md) (step 0) says go. For summary Shorts, the lines below replace the matching rules above; every other rule stands.

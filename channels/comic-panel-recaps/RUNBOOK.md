@@ -29,7 +29,7 @@
 - Checked: the main answer comes after **70%** of the runtime; the Short ends on a story-specific closer that explains the stakes or pumps the next part; **no Subscribe CTA and no Doom closer**.
 - Long-form scripts map every chapter: land the canon beat, explain why it matters in plain high-stakes terms, pump curiosity into the next chapter.
 - Write one line per panel: about 8 words, with the page and panel it sits on.
-- Draft 3 titles (one named character, present-tense verb, the event; <= 40 characters), a thumbnail concept and a description.
+- Draft 3 titles (one named character, present-tense verb, the event; <= 40 characters, no hashtags), a thumbnail concept, and a description ending with 3 to 5 targeted niche hashtags.
 - **Summary Short:** about **200-270 words** for 60-80 s; if the two disagree, the time wins. Default outline (a starting point, not a gate): the title question and a one-line "In the comics," answer with the strangest fact; how X came to be, naming the one character; up to three concrete examples, one line and one panel each; what the character wants; the turn after 70% of the runtime; one line that says what X really was; stop. Present tense is allowed for what X is. Titles: "What is X?" (Style Guide, Summary variant).
 
 ## 3. Narration (Station 3: Audio), before the panels are timed
@@ -54,7 +54,7 @@
 
 ## 6. Channel bot final QC, metadata, and pre-publish approval
 - The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing.
-- Confirm titles stay short, punchy, and **<= 40 characters**. Confirm Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center zone with at least **18%** margin from top and bottom.
+- Confirm titles stay short, punchy, and **<= 40 characters**, with no hashtags in the title. Confirm the description ends with **3 to 5 targeted, niche-relevant hashtags**. Confirm Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center zone with at least **18%** margin from top and bottom.
 - Send the owner in chat: final video, custom thumbnail, title (+ alternates), description, QA results.
 - Wait for an explicit OK. Never auto-publish.
 

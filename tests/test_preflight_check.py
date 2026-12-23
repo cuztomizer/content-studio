@@ -109,6 +109,9 @@ class ChannelConfigTests(unittest.TestCase):
                 self.assertEqual(data["packaging"]["max_title_chars"], 40)
                 self.assertEqual(data["packaging"]["shorts_thumbnail_desktop_safe_margin_pct"], 18)
                 self.assertTrue(data["packaging"]["paired_shorts_pump_same_episode"])
+                self.assertEqual(data["packaging"]["description_hashtags_min"], 3)
+                self.assertEqual(data["packaging"]["description_hashtags_max"], 5)
+                self.assertTrue(data["packaging"]["forbid_title_hashtags"])
             if "speaker_only" in want:
                 self.assertEqual(data["closer"]["speaker_only"], want["speaker_only"])
 
@@ -145,6 +148,10 @@ class ChannelConfigTests(unittest.TestCase):
             en["voices"]["speakers"]["Doctor Doom"],
             en["voices"]["narrator"]["voice_id"],
         )
+        nuvo = json.loads((CHANNELS_DIR / "nuvo-cuts" / "channel.json").read_text(encoding="utf-8"))
+        self.assertEqual(nuvo["packaging"]["description_hashtags_min"], 3)
+        self.assertEqual(nuvo["packaging"]["description_hashtags_max"], 5)
+        self.assertTrue(nuvo["packaging"]["forbid_title_hashtags"])
 
     def test_stillwater_after_dark_config_locks_ambient_rules(self):
         path = CHANNELS_DIR / "stillwater-after-dark" / "channel.json"
@@ -185,6 +192,9 @@ class ChannelConfigTests(unittest.TestCase):
         self.assertEqual(data["packaging"]["max_title_chars"], 40)
         self.assertEqual(data["packaging"]["shorts_thumbnail_desktop_safe_margin_pct"], 18)
         self.assertTrue(data["packaging"]["dark_screen_tv_thumbnails"])
+        self.assertEqual(data["packaging"]["description_hashtags_min"], 3)
+        self.assertEqual(data["packaging"]["description_hashtags_max"], 5)
+        self.assertTrue(data["packaging"]["forbid_title_hashtags"])
 
 
 class PreflightPassTests(unittest.TestCase):
@@ -432,6 +442,109 @@ class PreflightFailTests(unittest.TestCase):
         manifest_path = VALID_DIR / "multiverse-what-ifs-long-form-narrator-end.json"
         result = run_cli("multiverse-what-ifs", manifest_path)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_title_hashtags_are_rejected(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "title-hashtag.json",
+            "must not contain hashtags",
+        )
+
+    def test_description_with_too_few_hashtags_fails(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "description-too-few-hashtags.json",
+            "3 to 5 targeted, niche-relevant hashtags",
+        )
+
+    def test_description_with_too_many_hashtags_fails(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "description-too-many-hashtags.json",
+            "3 to 5 targeted, niche-relevant hashtags",
+        )
+
+    def test_description_with_three_to_five_hashtags_passes(self):
+        manifest_path = VALID_DIR / "multiverse-what-ifs.json"
+        for tags in (
+            "#DoctorDoom #WhatIf #Marvel",
+            "#DoctorDoom #WhatIf #Marvel #SecretWars",
+            "#DoctorDoom #WhatIf #Marvel #SecretWars #Multiverse",
+        ):
+            manifest = load_manifest(manifest_path)
+            manifest["description"] = f"Doom takes the counter.\n\n{tags}"
+            errors = preflight_check.run_checks(
+                "multiverse-what-ifs",
+                manifest,
+                channels_dir=CHANNELS_DIR,
+                manifest_path=manifest_path,
+            )
+            self.assertEqual(errors, [], tags)
+
+    def test_missing_description_skips_hashtag_count(self):
+        manifest_path = VALID_DIR / "multiverse-what-ifs.json"
+        manifest = load_manifest(manifest_path)
+        self.assertNotIn("description", manifest)
+        errors = preflight_check.run_checks(
+            "multiverse-what-ifs",
+            manifest,
+            channels_dir=CHANNELS_DIR,
+            manifest_path=manifest_path,
+        )
+        self.assertEqual(errors, [])
+
+    def test_issue_number_in_title_is_not_treated_as_a_hashtag(self):
+        manifest_path = VALID_DIR / "comic-panel-recaps.json"
+        manifest = load_manifest(manifest_path)
+        manifest["title"] = "Secret Wars #1 Begins"
+        errors = preflight_check.run_checks(
+            "comic-panel-recaps",
+            manifest,
+            channels_dir=CHANNELS_DIR,
+            manifest_path=manifest_path,
+        )
+        self.assertEqual(errors, [])
+
+    def test_duplicate_description_hashtags_do_not_pad_the_count(self):
+        manifest_path = VALID_DIR / "multiverse-what-ifs.json"
+        manifest = load_manifest(manifest_path)
+        manifest["description"] = "Doom takes the counter.\n\n#Doom #Doom #Doom"
+        errors = preflight_check.run_checks(
+            "multiverse-what-ifs",
+            manifest,
+            channels_dir=CHANNELS_DIR,
+            manifest_path=manifest_path,
+        )
+        self.assertTrue(any("3 to 5 targeted, niche-relevant hashtags" in error for error in errors))
+
+    def test_long_form_description_hashtags_are_checked(self):
+        manifest_path = VALID_DIR / "multiverse-what-ifs-long-form.json"
+        manifest = load_manifest(manifest_path)
+        manifest["description"] = "A paired What-If episode.\n\n#DoctorDoom #SecretWars"
+        errors = preflight_check.run_checks(
+            "multiverse-what-ifs",
+            manifest,
+            channels_dir=CHANNELS_DIR,
+            manifest_path=manifest_path,
+        )
+        self.assertTrue(any("DESCRIPTION CHECK FAILED" in error for error in errors))
+
+        manifest["description"] = (
+            "A paired What-If episode.\n\n#DoctorDoom #SecretWars #WhatIf #Marvel"
+        )
+        errors = preflight_check.run_checks(
+            "multiverse-what-ifs",
+            manifest,
+            channels_dir=CHANNELS_DIR,
+            manifest_path=manifest_path,
+        )
+        self.assertEqual(errors, [])
+
+    def test_extract_hashtags_keeps_unicode_and_skips_issue_numbers(self):
+        self.assertEqual(
+            preflight_check.extract_hashtags("Mira #QuéPasaríaSi y #1 ahora #Shorts"),
+            ["QuéPasaríaSi", "Shorts"],
+        )
 
     def test_forty_character_title_is_allowed(self):
         manifest_path = VALID_DIR / "multiverse-what-ifs.json"

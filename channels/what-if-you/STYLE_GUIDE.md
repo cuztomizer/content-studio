@@ -67,7 +67,7 @@ For 10 or 20 minutes, scale the stages and keep the first minute.
   2. Chapters from 0:00.
   3. "Sources", numbered; then image credits.
   4. "Made with AI: the narrator's voice and many images are AI-generated. Every fact was checked against two independent sources, listed above."
-  5. 3 hashtags.
+  5. **3 to 5 targeted, niche-relevant hashtags** at the bottom. Never put hashtags in the title.
 
 ## Fact-check rule
 Check every claim (number, name, date, cause) against **two independent sources** (different publishers, neither citing the other) and list both in the description. Prefer NASA, NIH, peer-reviewed papers and university pages; Wikipedia only leads to sources. Cut a claim with one source; say the hypothetical part as an estimate ("Nobody has tested this, but…"). Why: AI-written facts drew corrections in comments ([Kapwing](https://kapwing.com/resources/we-grew-a-faceless-youtube-channel-to-1000-subscribers)), and 4 of 5 breakouts list their facts or sources (measured).

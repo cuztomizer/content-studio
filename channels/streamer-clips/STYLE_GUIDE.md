@@ -30,7 +30,7 @@ One clip is the single strongest moment from one stream or new video of a stream
 
 ## Title and description
 - Title: the streamer's name, then what happens; sentence case, **<= 40 characters** (40 chars max), at most one emoji, at the end, e.g. Kai Cenat gets GTA 6 early 😭 (format example only, as above). Studio-wide lock: short, punchy titles that stay fully readable without truncating.
-- Description: "From <Streamer>'s <platform> stream, <Mon D, YYYY>."; the brief's link or handle; 3-5 hashtags (streamer, game or event, the brief's). YouTube ignores all hashtags on a video with more than 60 ([YouTube Help](https://support.google.com/youtube/answer/6390658)). Same text on all three apps.
+- Description: "From <Streamer>'s <platform> stream, <Mon D, YYYY>."; the brief's link or handle; then **3 to 5 targeted, niche-relevant hashtags** at the bottom (streamer, game or event, the brief's). Never put hashtags in the title. YouTube ignores all hashtags on a video with more than 60 ([YouTube Help](https://support.google.com/youtube/answer/6390658)). Same text on all three apps.
 
 ## Campaign briefs
 - A brief may require a handle tag, a link, hashtags, a length, a posting window, an audience-country share or disclosure. **The brief wins over this guide**, never over the studio rules in [channels/README.md](../README.md).

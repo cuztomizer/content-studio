@@ -1,7 +1,7 @@
 ---
 slug: assembly-and-qa
 title: Assembly & QA
-version: 1.4.0
+version: 1.5.0
 lane: production
 bot: Assembly & QA
 updated: 2026-12-22
@@ -29,7 +29,8 @@ A Short is not ready for approval until every gate below passes:
 3. **Speaker verification:** each line is on the correct locked voice; Doom lines are on the Doom voice.
 4. **Frame-by-frame contact sheet:** full-bleed 9:16, subject-centered, no blurred or letterbox bars, on-model characters, still Doom mask with eye glow on spoken words.
 5. **Custom 1080x1920 thumbnail verification:** readable at phone size, on-model, spoiler-safe unless the channel requires a spoiler badge. Confirm desktop-safe center-zone placement: at least **18%** margin from top and bottom so the desktop Shorts shelf crop cannot slice off title text.
-6. **Title check:** Shorts and long-form titles stay short, punchy, and **<= 40 characters**.
+6. **Title check:** Shorts and long-form titles stay short, punchy, and **<= 40 characters**. Never put hashtags in the title.
+7. **Description hashtags:** every video includes **3 to 5 targeted, niche-relevant hashtags at the bottom of the description**. Never fewer than 3, never spammy.
 
 ## Doomsday spoiler thumbnails
 

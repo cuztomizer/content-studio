@@ -21,7 +21,8 @@ Defaults from the Super Geek Verso study ([`ans-2026-12-19-super-geek-verso-stud
 - Characters fighting are together in the same shots.
 - Calm, readable motion; bridge cuts between shots.
 - **Strong custom thumbnail** for every Short.
-- Titles stay short, punchy, and **<= 40 characters** for Shorts and long-form.
+- Titles stay short, punchy, and **<= 40 characters** for Shorts and long-form. Never put hashtags in the title.
+- Every video description ends with **3 to 5 targeted, niche-relevant hashtags**. Never fewer than 3, never spammy.
 - Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame.
 - If a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
 - Blend X-Men '92 / X-Men '97 clips where they fit.

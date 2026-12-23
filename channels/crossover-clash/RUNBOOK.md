@@ -5,7 +5,7 @@ Crossover Clash stays **self-contained**. The Crossover Clash channel bot owns s
 ## 1. Idea & script (channel bot)
 - Pick the Marvel vs DC matchup and decide the winner using the Thanos rule (with Stones = Thanos wins; without Stones = closer fight or opponent can win).
 - Script the battle beats, the turning point, the winner, and end with a story-specific closer that names the winner and explains the stakes. Zero Subscribe CTA. Never use Doctor Doom's Multiverse line.
-- Draft short titles, thumbnail concept, description, comment.
+- Draft short titles (<= 40 characters, no hashtags), thumbnail concept, description ending with 3 to 5 targeted niche hashtags, comment.
 - Hook and verdict (Style Guide): the first line starts by 0.3 s and asks the matchup, naming both fighters; cut to each fighter alone as it is named, by about 4 s. The last spoken line before the closer names the one winner in plain words.
 - List every power or feat the script states, with its source (film, comic or series), and check each one. On the benchmark, a disputed point or fact drew the top comment on its two best Shorts of the day. The Thanos rule and the locked outcome are not facts to check.
 

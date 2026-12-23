@@ -36,6 +36,7 @@ REQUIRED_PHRASES = {
         "Canon vs. Twist",
         "straight-canon full-issue walkthroughs",
         "genuine-twist What-If scripts",
+        "3 to 5 targeted, niche-relevant hashtags",
     ],
     "visuals-and-animation": [
         "100% full-bleed 9:16",
@@ -69,6 +70,7 @@ REQUIRED_PHRASES = {
         ".srt",
         "story-specific closer",
         "Never** put a Doom Subscribe closer on Comics Lane Truth",
+        "3 to 5 targeted, niche-relevant hashtags",
     ],
     "multiverse-what-ifs": [
         "What If [variant/twist] vs Doctor Doom",
@@ -83,6 +85,7 @@ REQUIRED_PHRASES = {
         "<= 40 characters",
         "18%",
         "X-Men '97",
+        "3 to 5 targeted, niche-relevant hashtags",
         "4-station production line",
     ],
     "comics-lane-truth": [
@@ -101,6 +104,7 @@ REQUIRED_PHRASES = {
         "Face-safe framing",
         "<= 40 characters",
         "18%",
+        "3 to 5 targeted, niche-relevant hashtags",
         "4-station production line",
         "channel strategy, final QC, metadata, and publishing",
     ],
@@ -110,6 +114,7 @@ REQUIRED_PHRASES = {
         "Never post a later part before Part 1",
         "Zero Subscribe CTA",
         "Spanish VO, captions, and thumbnail only",
+        "3 to 5 targeted, niche-relevant hashtags",
         "4-station production line",
     ],
     "crossover-clash": [
@@ -119,6 +124,7 @@ REQUIRED_PHRASES = {
         "Zero Subscribe CTA",
         "self-contained",
         "not on the shared 4-station production line",
+        "3 to 5 targeted, niche-relevant hashtags",
     ],
     "pr-reviewer": [
         "never author feature PRs",
@@ -146,6 +152,8 @@ REQUIRED_PHRASES = {
         "check_privacy.py",
         "<= 40 characters",
         "18% margin",
+        "3 to 5 targeted, niche-relevant hashtags",
+        "Never stuff hashtags into the video title",
         "paired long-form episode",
         "X-Men '97",
         "4-station production line",
@@ -170,7 +178,7 @@ class LoadPersonaTests(unittest.TestCase):
         slugs = [item["slug"] for item in catalog]
         self.assertEqual(slugs, EXPECTED_SLUGS)
         for item in catalog:
-            self.assertEqual(item["version"], "1.4.0")
+            self.assertEqual(item["version"], "1.5.0")
             self.assertIn(item["lane"], {"production", "channel", "review"})
 
     def test_load_each_persona_includes_locked_rules(self):
@@ -191,7 +199,7 @@ class LoadPersonaTests(unittest.TestCase):
         loaded = run_cli("--slug", "script-and-story")
         self.assertEqual(loaded.returncode, 0, loaded.stderr)
         self.assertIn("Upstream Comic Lore & Story Architect", loaded.stdout)
-        self.assertIn("version: 1.4.0", loaded.stdout)
+        self.assertIn("version: 1.5.0", loaded.stdout)
 
         payload = run_cli("--slug", "comics-lane-truth", "--json")
         self.assertEqual(payload.returncode, 0, payload.stderr)

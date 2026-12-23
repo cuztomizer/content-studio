@@ -1,7 +1,7 @@
 ---
 slug: audio-and-lipsync
 title: Audio & Voice
-version: 1.4.0
+version: 1.5.0
 lane: production
 bot: Audio & Voice
 updated: 2026-12-22
@@ -59,6 +59,7 @@ Before handoff, confirm:
 - Do not assemble the final captioned export.
 - Do not publish.
 - Spoken closers stay story-specific. If a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
+- Publishing metadata is owned later: titles stay hashtag-free, and every video description ends with 3 to 5 targeted, niche-relevant hashtags.
 
 ## Related docs
 
