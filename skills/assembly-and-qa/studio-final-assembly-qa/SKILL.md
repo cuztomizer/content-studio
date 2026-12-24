@@ -23,7 +23,7 @@ Custom studio skill. Pair with vendored `ffmpeg`, `ffmpeg-skill`, `vertical-shor
 ## 2. Technical QA
 ```bash
 ffprobe -v error -show_entries stream=codec_type,width,height,r_frame_rate -of json final.mp4
-python3 ../../audio-and-lip-sync/studio-audible-audio-qa/scripts/audio_qa.py final.mp4 --json audio_qa.json --timeline beats.json
+python3 ../../audio-and-lip-sync/studio-audible-audio-qa/scripts/audio_qa.py final.mp4 --json audio_qa.json --timeline tts_timeline.json
 # Spanish dubs also pass --expected-lang es
 ```
 - Resolution, frame rate and audio stream are correct. The final MP4 has **exactly one** audio stream.

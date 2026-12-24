@@ -20,9 +20,9 @@ Full write-up: [`docs/AUDIO_DUB_QA_GATE.md`](../../../docs/AUDIO_DUB_QA_GATE.md)
 ```bash
 python3 scripts/audio_qa.py final.mp4 --json audio_qa.json
 # dubs / Spanish mirrors:
-python3 scripts/audio_qa.py final.mp4 --json audio_qa.json --timeline beats.json --expected-lang es
+python3 scripts/audio_qa.py final.mp4 --json audio_qa.json --timeline tts_timeline.json --expected-lang es
 # options: --target-lufs -14 --tolerance 1.0 --max-true-peak -1.0 --max-silence 2.5
-#          --max-duration-delta 0.15 --timeline beats.json --expected-lang en|es --asr
+#          --max-duration-delta 0.15 --timeline tts_timeline.json --expected-lang en|es --asr
 ```
 Exit code 0 = PASS, 1 = FAIL. It checks:
 1. An audio stream exists (fails with `NO AUDIO STREAM`).
@@ -38,8 +38,8 @@ Exit code 0 = PASS, 1 = FAIL. It checks:
    - Run it on the final MP4. Two inputs measure wrong: MPEG-TS parts joined with `cat` whose clocks each restart, and MPEG-PS (`.mpg`), whose lengths are estimates.
 8. Picture length and audio length match within 0.15 s (fails with `VIDEO/AUDIO DURATION MISMATCH`). Audio more than 0.5 s longer than the picture still records the older `AUDIO LONGER THAN PICTURE` warning, and the 0.15 s gate fails the file.
 9. The `0:00–0:20` cold open has no abrupt splice click or short dropout (fails with `COLD-OPEN SPLICE DISCONTINUITY`).
-10. Optional `--timeline`: voice beats must not overlap (fails with `TTS BEATS OVERLAP`). Touching beats (`end == next start`) pass. Common shapes: `beats.json` with `start_sec`/`end_sec`, `start`/`end`, `start_time`/`end_time`, millisecond fields, or a bare list.
-11. Cold-open ASR runs when `faster-whisper` is installed, or when `--asr` / `--expected-lang` is passed. It fails with `DOUBLED OPENING PHRASE` when the opening repeats, and with `WRONG-LANGUAGE BLEED` when `--expected-lang es` hears English function words (or `--expected-lang en` hears Spanish ones). If ASR is requested and `faster-whisper` is missing, the gate fails closed.
+10. Optional `--timeline`: pass an explicit TTS timeline artifact such as `tts_timeline.json` with `tts_start_sec`/`tts_end_sec` (or `start`/`end`). Voice beats must not overlap (fails with `TTS BEATS OVERLAP`). Touching beats (`end == next start`) pass. Do not treat visual `beats.json` clip `start_sec`/`end_sec` as the TTS timeline: those fields are optional and, on clip visuals, are source-clip times. If `--timeline` is a visual `beats.json` with no complete output TTS times, the overlap check is skipped with a warning instead of failing the file.
+11. Cold-open ASR runs when `faster-whisper` is installed, or when `--asr` / `--expected-lang` is passed. Whisper auto-detects language (`language=None`); the gate compares the detected language to `--expected-lang` and also flags wrong-language tokens. It fails with `DOUBLED OPENING PHRASE` when a 4+ word opening repeats immediately, and ignores short rhetorical hook repetition. If ASR is requested and `faster-whisper` is missing, the gate fails closed.
 
 The `--json` report is overwritten with `passed: false` before the first check, so a run that stops part way (for example with ffmpeg missing) never leaves an older PASS behind. If ffprobe cannot read the file, the report also has an `error` field.
 

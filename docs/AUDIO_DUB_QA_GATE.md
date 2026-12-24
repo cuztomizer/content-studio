@@ -17,7 +17,7 @@ Every Station 3 mix, Station 4 export, and channel-bot final QC must pass all fo
 
 ```bash
 python3 scripts/audio_qa.py final.mp4 --json audio_qa.json \
-  --timeline beats.json --expected-lang es
+  --timeline tts_timeline.json --expected-lang es
 ```
 
 `audio_qa.py` keeps the original checks (audio stream present, integrated LUFS, true peak, silence gaps, picture coverage) and adds:
@@ -30,7 +30,7 @@ python3 scripts/audio_qa.py final.mp4 --json audio_qa.json \
 | TTS timeline (`--timeline`) | any two voice beats overlap, or slack is negative |
 | Cold-open ASR (`--expected-lang` / `--asr`, or when `faster-whisper` is installed) | wrong-language bleed, or a doubled opening phrase |
 
-`--timeline` accepts studio `beats.json` (`start_sec` / `end_sec`) and common timeline shapes (`start`/`end`, `start_time`/`end_time`, `start_ms`/`end_ms`, or a bare list of beats).
+`--timeline` takes an explicit TTS timeline artifact such as `tts_timeline.json` (`tts_start_sec` / `tts_end_sec`, or `start` / `end`). Visual `beats.json` clip times are source-clip times, not the output TTS timeline. A visual `beats.json` with no complete TTS times is skipped with a warning rather than failed.
 
 A video that fails this gate is never sent for approval or published. Fix the audio, re-export, and run the gate again on the new final MP4.
 

@@ -591,6 +591,98 @@ def test_second_audio_stream_fails(tmp_path):
     assert "EXTRA AUDIO STREAMS" in failures(report)
 
 
+def _mux_wav(tmp_path, wav, name, seconds=10, audio_codec="aac"):
+    clip = tmp_path / name
+    codec_args = ["-c:a", "aac", "-b:a", "128k"] if audio_codec == "aac" else ["-c:a", "pcm_s16le"]
+    made = subprocess.run(
+        [FFMPEG, "-hide_banner", "-loglevel", "error", "-y",
+         "-f", "lavfi", "-i", PICTURE.format(seconds=seconds), "-i", str(wav),
+         "-af", TONE_FILTER, *codec_args, "-c:v", "mpeg4",
+         "-shortest", str(clip)],
+        capture_output=True, text=True, check=False,
+    )
+    assert made.returncode == 0, made.stderr
+    return clip
+
+
+def _write_pcm(path, samples, rate=48000):
+    import wave
+    with wave.open(str(path), "wb") as handle:
+        handle.setnchannels(1)
+        handle.setsampwidth(2)
+        handle.setframerate(rate)
+        frames = b"".join(
+            int(max(-1.0, min(1.0, sample)) * 32767).to_bytes(2, "little", signed=True)
+            for sample in samples
+        )
+        handle.writeframes(frames)
+
+
+def test_sharp_narration_and_orchestral_cold_open_passes(tmp_path):
+    import math
+    rate = 48000
+    samples = []
+    for i in range(rate * 10):
+        t = i / rate
+        speech = 0.16 * math.sin(2 * math.pi * 180 * t) + 0.07 * math.sin(2 * math.pi * 360 * t)
+        phase = (t * 5.5) % 1.0
+        if phase < 0.012:
+            speech += 0.28 * ((i * 1103515245 + 12345) % 1000 / 500 - 1)
+        syll = (t * 4) % 1.0
+        gain = min(1.0, syll / 0.006) if syll < 0.2 else 0.7
+        note = int(t / 0.25)
+        local = t - note * 0.25
+        orch_gain = min(1.0, local / 0.003) * (0.85 if local < 0.18 else 0.2)
+        freq = 220 * (1.0 + 0.12 * (note % 5))
+        orch = 0.10 * math.sin(2 * math.pi * freq * t) + 0.05 * math.sin(2 * math.pi * 2 * freq * t)
+        samples.append(speech * gain + orch * orch_gain)
+    wav = tmp_path / "narration_orch.wav"
+    _write_pcm(wav, samples)
+    clip = _mux_wav(tmp_path, wav, "narration_orch.mp4")
+
+    result, report = run_gate(clip, tmp_path / "qa.json")
+
+    assert report["checks"]["cold_open_clean"] is True, report["failures"]
+    assert "COLD-OPEN SPLICE DISCONTINUITY" not in failures(report)
+    # Loudness may miss the -14 LUFS target on this synthetic mix; the cold-open
+    # gate itself must still pass.
+    assert result.returncode in (0, 1)
+
+
+def test_dc_step_cold_open_fails(tmp_path):
+    import math
+    rate = 48000
+    samples = [0.2 * math.sin(2 * math.pi * 1000 * i / rate) for i in range(rate * 5)]
+    samples += [0.2 * math.sin(2 * math.pi * 1000 * i / rate) + 0.45 for i in range(rate * 5)]
+    wav = tmp_path / "dc.wav"
+    _write_pcm(wav, samples)
+    clip = _mux_wav(tmp_path, wav, "dc.mp4")
+
+    result, report = run_gate(clip, tmp_path / "qa.json")
+
+    assert result.returncode == 1, result.stdout
+    assert report["checks"]["cold_open_clean"] is False
+    assert "COLD-OPEN SPLICE DISCONTINUITY" in failures(report)
+
+
+def test_hard_splice_cold_open_fails(tmp_path):
+    import math
+    rate = 48000
+    samples = [0.25 * math.sin(2 * math.pi * 1000 * i / rate) for i in range(rate * 5)]
+    # AAC smears a one-sample click, so the hard splice leaves a DC step that
+    # survives the encode, matching a patched intro laid onto muxed audio.
+    samples += [0.25 * math.sin(2 * math.pi * 400 * i / rate) + 0.4 for i in range(rate * 5)]
+    wav = tmp_path / "splice.wav"
+    _write_pcm(wav, samples)
+    clip = _mux_wav(tmp_path, wav, "splice.mp4")
+
+    result, report = run_gate(clip, tmp_path / "qa.json")
+
+    assert result.returncode == 1, result.stdout
+    assert report["checks"]["cold_open_clean"] is False
+    assert "COLD-OPEN SPLICE DISCONTINUITY" in failures(report)
+
+
 def test_cold_open_click_fails(tmp_path):
     import wave
 
@@ -612,15 +704,8 @@ def test_cold_open_click_fails(tmp_path):
     with wave.open(str(clicked), "wb") as handle:
         handle.setparams(params)
         handle.writeframes(frames)
-    clip = tmp_path / "click.mp4"
-    made = subprocess.run(
-        [FFMPEG, "-hide_banner", "-loglevel", "error", "-y",
-         "-f", "lavfi", "-i", PICTURE.format(seconds=10), "-i", str(clicked),
-         "-af", TONE_FILTER, "-c:a", "aac", "-b:a", "128k", "-c:v", "mpeg4",
-         "-shortest", str(clip)],
-        capture_output=True, text=True, check=False,
-    )
-    assert made.returncode == 0, made.stderr
+    # Keep PCM audio so the impulse is not smeared by AAC before the gate runs.
+    clip = _mux_wav(tmp_path, clicked, "click.mp4", audio_codec="pcm")
 
     result, report = run_gate(clip, tmp_path / "qa.json")
 

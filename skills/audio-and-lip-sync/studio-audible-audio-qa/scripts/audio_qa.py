@@ -20,7 +20,7 @@ Uses ffprobe + ffmpeg. ASR uses faster-whisper when installed.
 Usage:
   python3 audio_qa.py final.mp4 [--target-lufs -14] [--tolerance 1.0]
         [--max-true-peak -1.0] [--max-silence 2.5] [--json report.json]
-        [--timeline beats.json] [--expected-lang en|es] [--asr]
+        [--timeline tts_timeline.json] [--expected-lang en|es] [--asr]
 """
 import argparse, json, os, re, struct, subprocess, sys, tempfile
 
@@ -28,17 +28,33 @@ import argparse, json, os, re, struct, subprocess, sys, tempfile
 MAX_AUDIO_GAP_S = 0.5
 # Hard duration-match gate: fail when picture and audio lengths differ by more.
 MAX_DURATION_DELTA_S = 0.15
+DURATION_EPSILON_S = 1e-6
 # The coverage check resamples to this rate before astats counts samples.
 COUNT_RATE = 48000
 COLD_OPEN_S = 20.0
 CLICK_RATE = 48000
-CLICK_DELTA = 0.18
-CLICK_RATIO = 8.0
+# Isolated high-frequency impulse: splice click, not a speech/music attack.
+CLICK_IMPULSE = 0.25
+CLICK_RMS_RATIO = 6.0
+CLICK_NEIGHBOR_RATIO = 10.0
+CLICK_DEDUPE_S = 0.008
+# Persistent DC / hard-cut step that stays offset after the jump.
+DC_STEP_JUMP = 0.22
+DC_STEP_DELTA = 0.18
 DROPOUT_MIN_S = 0.030
 DROPOUT_MAX_S = 0.120
 DROPOUT_RMS = 0.008
 AUDIBLE_RMS = 0.02
+LANG_PROB_MIN = 0.55
 
+TTS_START_KEYS = (
+    "tts_start_sec", "tts_start", "voice_start_sec", "voice_start",
+    "audio_start_sec", "audio_start",
+)
+TTS_END_KEYS = (
+    "tts_end_sec", "tts_end", "voice_end_sec", "voice_end",
+    "audio_end_sec", "audio_end",
+)
 START_KEYS = (
     "start_sec", "start", "start_s", "start_time", "startTime", "t_start",
     "begin", "from", "offset",
@@ -49,8 +65,8 @@ END_KEYS = (
 START_MS_KEYS = ("start_ms", "startMs", "t_start_ms")
 END_MS_KEYS = ("end_ms", "endMs", "t_end_ms")
 BEAT_LIST_KEYS = (
-    "beats", "timeline", "voice_beats", "voiceBeats", "tts_beats", "ttsBeats",
-    "segments", "cues", "lines", "items", "tracks",
+    "tts_timeline", "tts_beats", "ttsBeats", "voice_beats", "voiceBeats",
+    "timeline", "beats", "segments", "cues", "lines", "items", "tracks",
 )
 
 ENGLISH_MARKERS = {
@@ -281,7 +297,9 @@ def check_duration_match(report, path, audio, video, max_delta):
     report["audio_duration_s"] = round(audio_length, 3)
     delta = abs(picture - audio_length)
     report["duration_delta_s"] = round(delta, 3)
-    ok = delta <= max_delta
+    # Round to milliseconds so an exact 0.15 s mismatch is not lost to binary
+    # float noise such as 0.15000000000000036.
+    ok = round(delta, 3) <= max_delta + DURATION_EPSILON_S
     report["checks"]["duration_match"] = ok
     if not ok:
         report["failures"].append(
@@ -304,18 +322,105 @@ def decode_cold_open_samples(path, seconds_limit=COLD_OPEN_S):
     return [s / 32768.0 for s in samples]
 
 
+def _rms(chunk):
+    if not chunk:
+        return 0.0
+    return (sum(x * x for x in chunk) / len(chunk)) ** 0.5
+
+
+def _mean(chunk):
+    if not chunk:
+        return 0.0
+    return sum(chunk) / len(chunk)
+
+
 def find_clicks(samples):
-    deltas = [abs(samples[i] - samples[i - 1]) for i in range(1, len(samples))]
-    if not deltas:
+    """Flag isolated splice clicks, not speech consonants or music attacks.
+
+    A real click is a brief high-frequency impulse: the second difference
+    spikes far above the local RMS and the surrounding neighborhood, then the
+    waveform returns. A plosive or orchestral attack stays loud after the
+    onset, so it does not return and is ignored. Detections inside one 8 ms
+    window collapse to a single hit.
+    """
+    if len(samples) < 8:
         return []
-    ordered = sorted(deltas)
-    median = ordered[len(ordered) // 2] or 1e-9
+    rms_win = max(int(0.008 * CLICK_RATE), 1)
+    neigh = max(int(0.012 * CLICK_RATE), 1)
+    local = max(int(0.0005 * CLICK_RATE), 1)
+    pre_n = max(int(0.002 * CLICK_RATE), 1)
+    post_a = max(int(0.0015 * CLICK_RATE), 1)
+    post_b = max(int(0.004 * CLICK_RATE), 1)
+    dedupe = max(int(CLICK_DEDUPE_S * CLICK_RATE), 1)
+    d2 = [0.0, 0.0]
+    for i in range(2, len(samples)):
+        d2.append(abs(samples[i] - 2 * samples[i - 1] + samples[i - 2]))
     hits = []
-    for i, delta in enumerate(deltas, start=1):
-        if delta >= CLICK_DELTA and delta >= CLICK_RATIO * median:
-            hits.append({"time_s": round(i / CLICK_RATE, 3), "delta": round(delta, 4)})
-            if len(hits) >= 8:
-                break
+    last_hit = -dedupe
+    i = 2
+    while i < len(samples) - 2:
+        impulse = d2[i]
+        # Peak-pick first so a multi-sample transient is one candidate.
+        if impulse < CLICK_IMPULSE or impulse < d2[i - 1] or impulse < d2[i + 1]:
+            i += 1
+            continue
+        rms = _rms(samples[max(0, i - rms_win): min(len(samples), i + rms_win)]) + 1e-6
+        if impulse < CLICK_RMS_RATIO * rms:
+            i += 1
+            continue
+        left = d2[max(2, i - neigh): max(2, i - local)]
+        right = d2[min(len(d2), i + local): min(len(d2), i + neigh)]
+        neighbor = left + right
+        neighbor_med = sorted(neighbor)[len(neighbor) // 2] if neighbor else 1e-6
+        isolated = impulse >= CLICK_NEIGHBOR_RATIO * max(neighbor_med, 1e-6)
+        pre = samples[max(0, i - pre_n): max(0, i - 2)]
+        post = samples[min(len(samples), i + post_a): min(len(samples), i + post_b)]
+        pre_rms = _rms(pre)
+        post_rms = _rms(post)
+        returns = abs(post_rms - pre_rms) < 0.08 or post_rms < pre_rms * 1.8
+        if isolated and returns and i - last_hit >= dedupe:
+            hits.append({
+                "time_s": round(i / CLICK_RATE, 3),
+                "impulse": round(impulse, 4),
+                "kind": "click",
+            })
+            last_hit = i
+            i += dedupe
+            continue
+        i += 1
+    return hits
+
+
+def find_dc_steps(samples):
+    """Flag a hard DC / splice step that stays offset after the jump."""
+    pre = max(int(0.020 * CLICK_RATE), 1)
+    guard = max(int(0.002 * CLICK_RATE), 1)
+    hop = max(int(0.002 * CLICK_RATE), 1)
+    hits = []
+    i = pre
+    last_hit = -pre
+    while i < len(samples) - pre:
+        before = samples[i - pre: i - guard]
+        after = samples[i + guard: i + pre]
+        jump = abs(_mean(after) - _mean(before))
+        if jump >= DC_STEP_JUMP:
+            earlier = samples[i - pre - pre: i - pre] if i >= pre + pre else before
+            later = samples[i + pre: i + pre + pre] if i + pre + pre <= len(samples) else after
+            persist = abs(_mean(earlier) - _mean(before)) < 0.08 and abs(_mean(later) - _mean(after)) < 0.08
+            local = max(
+                abs(samples[j] - samples[j - 1])
+                for j in range(max(1, i - guard), min(len(samples), i + guard))
+            )
+            if persist and local >= DC_STEP_DELTA and i - last_hit >= pre:
+                hits.append({
+                    "time_s": round(i / CLICK_RATE, 3),
+                    "jump": round(jump, 4),
+                    "kind": "dc_step",
+                })
+                last_hit = i
+                i += pre
+                continue
+        i += hop
     return hits
 
 
@@ -353,15 +458,22 @@ def check_cold_open(report, path):
         report["failures"].append(f"COULD NOT SCAN THE COLD OPEN: {e}")
         return
     clicks = find_clicks(samples)
+    steps = find_dc_steps(samples)
     dropouts = find_dropouts(samples)
     report["cold_open_clicks"] = clicks
+    report["cold_open_dc_steps"] = steps
     report["cold_open_dropouts"] = dropouts
-    ok = not clicks and not dropouts
+    ok = not clicks and not steps and not dropouts
     report["checks"]["cold_open_clean"] = ok
     if clicks:
         times = ", ".join(f"{c['time_s']}s" for c in clicks)
         report["failures"].append(
             f"COLD-OPEN SPLICE DISCONTINUITY: abrupt click(s) in 0:00-0:20 at {times}. "
+            "Rebuild the intro from clean stems; do not splice a patched intro onto muxed audio.")
+    if steps:
+        times = ", ".join(f"{c['time_s']}s" for c in steps)
+        report["failures"].append(
+            f"COLD-OPEN SPLICE DISCONTINUITY: DC/hard-cut step(s) in 0:00-0:20 at {times}. "
             "Rebuild the intro from clean stems; do not splice a patched intro onto muxed audio.")
     if dropouts:
         spans = ", ".join(f"{d['start_s']}+{d['dur_s']}s" for d in dropouts)
@@ -389,20 +501,51 @@ def numeric(value):
     return None
 
 
-def beat_bounds(beat):
+def is_visual_beats_document(payload):
+    if not isinstance(payload, dict):
+        return False
+    beats = payload.get("beats")
+    if not isinstance(beats, list) or not beats:
+        return False
+    sample = next((b for b in beats if isinstance(b, dict)), None)
+    if sample is None:
+        return False
+    return bool(
+        payload.get("schema_version")
+        or sample.get("visual")
+        or sample.get("tts_audio")
+        or sample.get("spoken")
+    )
+
+
+def beat_bounds(beat, visual_beats=False):
     if not isinstance(beat, dict):
         return None
     start = end = None
-    for key in START_KEYS:
+    for key in TTS_START_KEYS:
         if key in beat:
             start = numeric(beat.get(key))
             if start is not None:
                 break
-    for key in END_KEYS:
+    for key in TTS_END_KEYS:
         if key in beat:
             end = numeric(beat.get(key))
             if end is not None:
                 break
+    # Visual beats.json may carry output times on the beat itself. Never read
+    # visual.start_sec / visual.end_sec: those are source-clip times.
+    if start is None:
+        for key in START_KEYS:
+            if key in beat:
+                start = numeric(beat.get(key))
+                if start is not None:
+                    break
+    if end is None:
+        for key in END_KEYS:
+            if key in beat:
+                end = numeric(beat.get(key))
+                if end is not None:
+                    break
     if start is None:
         for key in START_MS_KEYS:
             if key in beat:
@@ -454,28 +597,46 @@ def load_timeline_beats(path):
     beats = extract_beats(payload)
     if not beats:
         raise RuntimeError(
-            "timeline JSON has no beat list (expected beats, timeline, segments, or a list).")
+            "timeline JSON has no beat list (expected tts_timeline, beats, timeline, segments, or a list).")
+    visual_beats = is_visual_beats_document(payload)
     parsed = []
+    missing = 0
     for i, beat in enumerate(beats):
-        bounds = beat_bounds(beat if isinstance(beat, dict) else {})
+        bounds = beat_bounds(beat if isinstance(beat, dict) else {}, visual_beats=visual_beats)
         if bounds is None:
-            raise RuntimeError(f"timeline beat {i} is missing start/end times.")
+            missing += 1
+            continue
         start, end = bounds
         label = ""
         if isinstance(beat, dict):
             label = str(beat.get("beat_id") or beat.get("id") or beat.get("spoken") or "")[:40]
         parsed.append({"index": i, "start": start, "end": end, "label": label})
+    if visual_beats and missing:
+        # Valid visual beats.json may omit output times. Skip rather than fail.
+        return {"skipped": True, "reason": "visual beats.json has no complete TTS timeline",
+                "beats": parsed}
+    if missing:
+        raise RuntimeError(f"timeline beat is missing start/end times ({missing} incomplete).")
+    if not parsed:
+        raise RuntimeError("timeline JSON has no usable TTS start/end times.")
     parsed.sort(key=lambda b: (b["start"], b["end"], b["index"]))
     return parsed
 
 
 def check_timeline_overlap(report, path):
     try:
-        beats = load_timeline_beats(path)
+        loaded = load_timeline_beats(path)
     except RuntimeError as e:
         report["checks"]["tts_timeline_clear"] = False
         report["failures"].append(f"TTS TIMELINE UNREADABLE: {e}")
         return
+    if isinstance(loaded, dict) and loaded.get("skipped"):
+        report["checks"]["tts_timeline_clear"] = None
+        report["warnings"].append(
+            "TTS TIMELINE SKIPPED: visual beats.json has no complete output TTS times. "
+            "Pass an explicit tts_timeline.json with tts_start_sec/tts_end_sec.")
+        return
+    beats = loaded
     report["timeline_beats"] = len(beats)
     overlaps = []
     for beat in beats:
@@ -513,18 +674,25 @@ def language_bleed(transcript, expected_lang):
     return []
 
 
-def repeated_opening_phrase(transcript, n=4):
+def repeated_opening_phrase(transcript):
+    """Flag doubled intro speech, not short rhetorical hook repetition.
+
+    Immediate repeats of 1-3 words ("No. No.") and non-adjacent callbacks
+    ("Doom wins. Doom always wins.") pass. An opening phrase of 4+ words that
+    repeats immediately, or a 5+ word phrase that repeats back-to-back later
+    in the cold open, fails.
+    """
     words = [w.lower() for w in tokenize(transcript)]
-    if len(words) < n * 2:
+    if len(words) < 8:
         return None
-    if words[:n] == words[n:n * 2]:
-        return " ".join(words[:n])
-    seen = {}
-    for i in range(0, len(words) - n + 1):
-        gram = tuple(words[i:i + n])
-        if gram in seen and i - seen[gram] >= n:
-            return " ".join(gram)
-        seen.setdefault(gram, i)
+    max_n = min(12, len(words) // 2)
+    for n in range(max_n, 3, -1):
+        if words[:n] == words[n:n * 2]:
+            return " ".join(words[:n])
+    for n in range(max_n, 4, -1):
+        for i in range(0, len(words) - 2 * n + 1):
+            if words[i:i + n] == words[i + n:i + 2 * n]:
+                return " ".join(words[i:i + n])
     return None
 
 
@@ -537,6 +705,11 @@ def faster_whisper_available():
 
 
 def transcribe_cold_open(path, expected_lang=None):
+    """Transcribe the cold open with language auto-detect.
+
+    Forcing language=expected_lang would push Whisper to hallucinate the
+    expected language during wrong-language bleed, so language stays None.
+    """
     from faster_whisper import WhisperModel
     wav = tempfile.NamedTemporaryFile(suffix=".wav", delete=False)
     wav.close()
@@ -546,11 +719,15 @@ def transcribe_cold_open(path, expected_lang=None):
         if p.returncode != 0:
             raise RuntimeError("could not extract cold-open WAV for ASR")
         model = WhisperModel("tiny", device="cpu", compute_type="int8")
-        kwargs = {}
-        if expected_lang in {"en", "es"}:
-            kwargs["language"] = expected_lang
-        segments, _info = model.transcribe(wav.name, **kwargs)
-        return " ".join(seg.text.strip() for seg in segments if seg.text).strip()
+        segments, info = model.transcribe(wav.name, language=None)
+        text = " ".join(seg.text.strip() for seg in segments if seg.text).strip()
+        detected = getattr(info, "language", None)
+        probability = getattr(info, "language_probability", None)
+        return {
+            "text": text,
+            "language": detected,
+            "language_probability": probability,
+        }
     finally:
         try:
             os.unlink(wav.name)
@@ -565,6 +742,8 @@ def check_asr(report, path, expected_lang, force_asr, fixture_text):
         report["checks"]["cold_open_asr"] = None
         return
     transcript = fixture_text
+    detected_lang = None
+    detected_prob = None
     if transcript is None:
         if not faster_whisper_available():
             report["checks"]["cold_open_asr"] = False
@@ -572,12 +751,18 @@ def check_asr(report, path, expected_lang, force_asr, fixture_text):
                 "ASR REQUESTED BUT UNAVAILABLE: install faster-whisper or pass --asr-fixture.")
             return
         try:
-            transcript = transcribe_cold_open(path, expected_lang)
+            asr = transcribe_cold_open(path, expected_lang)
         except Exception as e:
             report["checks"]["cold_open_asr"] = False
             report["failures"].append(f"COULD NOT RUN COLD-OPEN ASR: {e}")
             return
+        transcript = asr.get("text") or ""
+        detected_lang = asr.get("language")
+        detected_prob = asr.get("language_probability")
     report["cold_open_transcript"] = transcript
+    if detected_lang:
+        report["cold_open_language"] = detected_lang
+        report["cold_open_language_probability"] = detected_prob
     failures_before = len(report["failures"])
     repeated = repeated_opening_phrase(transcript)
     if repeated:
@@ -590,6 +775,11 @@ def check_asr(report, path, expected_lang, force_asr, fixture_text):
             shown = ", ".join(sorted(set(bleed))[:12])
             report["failures"].append(
                 f"WRONG-LANGUAGE BLEED: expected {expected_lang}, heard {shown}.")
+        if (detected_lang and detected_lang != expected_lang
+                and (detected_prob is None or float(detected_prob) >= LANG_PROB_MIN)):
+            report["failures"].append(
+                f"WRONG-LANGUAGE BLEED: expected {expected_lang}, ASR detected "
+                f"{detected_lang} (p={detected_prob}).")
     report["checks"]["cold_open_asr"] = len(report["failures"]) == failures_before
 
 
@@ -609,7 +799,8 @@ def main():
     ap.add_argument("--silence-db", type=float, default=-45.0)
     ap.add_argument("--max-duration-delta", type=float, default=MAX_DURATION_DELTA_S,
                     help="max allowed abs(video_duration - audio_duration) in seconds")
-    ap.add_argument("--timeline", help="beats/timeline JSON; overlapping TTS beats fail")
+    ap.add_argument("--timeline",
+                    help="explicit TTS timeline JSON (tts_timeline.json); overlapping beats fail")
     ap.add_argument("--expected-lang", choices=("en", "es"),
                     help="expected spoken language for the cold-open ASR check")
     ap.add_argument("--asr", action="store_true",
