@@ -35,7 +35,7 @@
 ## 3. Narration (Station 3: Audio), before the panels are timed
 - One narrator at **190-230 words per minute**. Make a pronunciation list for every proper name and check each one by ear.
 - No silence of 0.3 s or more. Dramatic narration over a **sweeping orchestral music bed** from the **YouTube Audio Library only** (no Pixabay, no code-generated scores). **Zero SFX**: no explosions, lasers, footsteps or other sound-effect clutter.
-- Mix to **-14 LUFS**, true peak <= -1 dBTP. Run `studio-audible-audio-qa`; it must PASS. Its script only fails gaps over 2.5 s, so also test the final mix for silence of 0.3 s at -30 dB.
+- Mix to **-14 LUFS**, true peak <= -1 dBTP. Run `studio-audible-audio-qa` on the exact final upload MP4; it must PASS. Never splice a patched intro on top of muxed audio. Its script only fails gaps over 2.5 s, so also test the final mix for silence of 0.3 s at -30 dB.
 - Save word timings for the captions.
 
 ## 4. Panels (Station 2: Visuals)
@@ -49,7 +49,7 @@
 - Shorts: final 1080x1920, 30 fps. Captions from the word timings.
 - Long-form: final 1920×1080, 30 fps, clean 16:9, **NO burned-in captions**, matching `.srt` upload.
 - QA against the Style Guide: 0 bars, 0 blurred borders, 0 full pages, 0 static panels; face-safe crops; no caption gap over 0.5 s; first word within 0.1 s; ends within 0.5 s of the last story word; **no Subscribe CTA and no Doom closer**.
-- `studio-final-assembly-qa`: confirm the Short ends on the story-specific closer with no Subscribe CTA. Skip lip-sync checks. Re-run audible-audio QA on the final file.
+- `studio-final-assembly-qa`: confirm the Short ends on the story-specific closer with no Subscribe CTA. Skip lip-sync checks. Re-run audible-audio QA on the exact final upload MP4. Long-form review handoffs include a `0:00–0:20` cold-open clip.
 - Run `python3 scripts/preflight_check.py --channel comic-panel-recaps --manifest <episode_manifest.json>` against [channel.json](channel.json).
 
 ## 6. Channel bot final QC, metadata, and pre-publish approval

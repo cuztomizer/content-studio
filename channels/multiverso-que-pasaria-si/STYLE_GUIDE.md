@@ -23,7 +23,8 @@ The Spanish-language home for Multiverse What Ifs Shorts: same stories, same cha
 
 ## Audio standards
 - Spanish voice tracks matched to each character; same music bed as the source unless it causes a claim.
-- Final mix around -14 LUFS; mandatory audible-audio QA pass.
+- Final mix around -14 LUFS; mandatory audible-audio QA pass on the exact final upload MP4 (`--expected-lang es`).
+- Strip the English source video audio with `-an` before muxing Spanish VO. Never splice a patched intro on top of muxed audio.
 - Every Short ends with the Spanish story-specific closer. **Doctor Doom gets the win or the final cold word.** Zero Subscribe CTA.
 
 ## Closer rule (Gabriel, Dec 22, 2026)

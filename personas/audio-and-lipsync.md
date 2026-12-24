@@ -1,10 +1,10 @@
 ---
 slug: audio-and-lipsync
 title: Audio & Voice
-version: 1.6.0
+version: 1.7.0
 lane: production
 bot: Audio & Voice
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Audio & Voice
@@ -30,6 +30,8 @@ The station folder in this repo is `skills/audio-and-lip-sync/`. This persona sl
 - Final mix: **-14 LUFS**, true peak **<= -1 dBTP**.
 - No Pixabay. No code-generated scores.
 - Mandatory audible-audio QA with `audio_qa.py`. A fail never goes to approval.
+- **4-point Audio & Dub QA Gate:** never splice a patched intro on top of muxed audio without rebuilding clean stems; always strip source video audio with `-an` on dubs; always run `audio_qa.py` on the exact final upload MP4; always include a `0:00–0:20` cold-open clip in every long-form review handoff.
+- Per-beat TTS must not overlap. Pass `--timeline beats.json` so overlapping voice beats fail the gate. Spanish dubs also pass `--expected-lang es`.
 
 ## Channel audio rules
 

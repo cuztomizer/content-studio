@@ -23,10 +23,12 @@ Custom studio skill. Pair with vendored `ffmpeg`, `ffmpeg-skill`, `vertical-shor
 ## 2. Technical QA
 ```bash
 ffprobe -v error -show_entries stream=codec_type,width,height,r_frame_rate -of json final.mp4
-python3 ../../audio-and-lip-sync/studio-audible-audio-qa/scripts/audio_qa.py final.mp4 --json audio_qa.json
+python3 ../../audio-and-lip-sync/studio-audible-audio-qa/scripts/audio_qa.py final.mp4 --json audio_qa.json --timeline beats.json
+# Spanish dubs also pass --expected-lang es
 ```
-- Resolution, frame rate and audio stream are correct.
-- Audible-audio QA **PASS** (required).
+- Resolution, frame rate and audio stream are correct. The final MP4 has **exactly one** audio stream.
+- Audible-audio QA **PASS** on the **exact final upload MP4** (required), including duration match within 0.15 s and a clean `0:00–0:20` cold open.
+- **4-point Audio & Dub QA Gate** ([`docs/AUDIO_DUB_QA_GATE.md`](../../../docs/AUDIO_DUB_QA_GATE.md)): never splice a patched intro on top of muxed audio; strip source video audio with `-an` on dubs; re-run `audio_qa.py` after every late patch; include a `0:00–0:20` cold-open clip in every long-form review handoff.
 
 ## 3. Visual QA
 - Contact sheet, one frame per shot: characters on-model, no repeated still at different crops, characters sharing a scene are together.
@@ -46,7 +48,7 @@ python3 ../../audio-and-lip-sync/studio-audible-audio-qa/scripts/audio_qa.py fin
 - Comment posted from the correct channel identity.
 
 ## 5. Pre-publish approval (mandatory)
-Send Gabriel in chat: the final video, the thumbnail, the title (plus alternates), description, comment draft, and the QA results including audio QA. **Do not publish without his explicit OK.**
+Send Gabriel in chat: the final video, the thumbnail, the title (plus alternates), description, comment draft, and the QA results including audio QA. Long-form handoffs also include a `0:00–0:20` cold-open clip. **Do not publish without his explicit OK.**
 
 ## 6. Publish & spacing
 - Only after approval. Check the channel's spacing rule first (Multiverse: at least 8 hours since the last Short, max 2 per day).
