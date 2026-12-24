@@ -31,11 +31,12 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 - Third-person narration only. No "you", no questions to the viewer, no quoted dialogue. (A summary Short opens with its title question; see "Summary variant" below.)
 
 ## Visual standards
-- Shorts: **1080x1920, 30 fps**, vertical. Full-bleed: **0 bars, 0 blurred borders, 0 full pages**.
+- Shorts: **1080x1920, 30 fps**, vertical. Full-bleed: **0 bars, 0 blurred borders**.
+- **Vertical 9:16 framing (Gabriel, Dec 23, 2026):** fit the **full comic page width** (1080 px) so wide hero panels are never cropped horizontally. Center the active moment-in-time panel vertically in the middle of the frame. Surrounding comic panels from the same page fill the top and bottom naturally. This replaces the legacy horizontal-crop / tight single-panel rule. Ban raw un-centered or un-synced full-page dumps: the centered panel must be the narrated beat panel, mapped 1-to-1.
 - Long-form: **1920×1080, 30 fps**, clean 16:9, **NO burned-in captions**, matching `.srt` closed-caption track.
 - Capture untouched real comic panels from `https://www.marvelcomicsapp.com`. Never AI-generated comic art. Never legacy `read.marvel.com`.
 - Face-safe framing: never over-zoom so heads or faces are cropped. Zoom out so faces stay clearly visible. Tight zoom-ins stay selective for key dramatic beats.
-- One cropped panel at a time. The comic's own lettering stays: balloons, caption boxes, sound effects. Nothing is drawn onto the art. No watermark or logo.
+- One active beat panel at a time, centered in the 9:16 frame at full page width. The comic's own lettering stays: balloons, caption boxes, sound effects. Nothing is drawn onto the art. No watermark or logo.
 - **3.5-4.5 panel changes per 10 s** (A: 45 panels in 125 s; B: 46 in 102 s). No panel held longer than about 4 s.
 - Every panel moves. Pan across it; zoom rarely (A zooms on 8 of 45 panels, B on 1 of 46). Hard cuts by default.
 - The panel shows what the narrator is saying: about one clause (8 words) per panel.
@@ -69,7 +70,7 @@ From handoff `bench-2026-12-19-iora-lab-battleworld-summary` and its answer [`an
 - **The script still tells one story: one named character's peak event inside X.** Score the story checklist on the story, not the title, before scripting, and check point 1 again on the script; point 1 is met when that character is named by the end of the sentence after line 1 (the target names Doom in its third sentence, at 9 s). Why: the target is the story of Doom becoming a god, told through a question. Evidence: it names Doom at 9 s and holds its turn ("But Doom missed someone") until 76% of the speech; in the comic study, titles centred on one named character's peak event had a median of 429K views against 79K for the rest. That test scored titles: "What is Battleworld?" scores 0 on point 1 there, and scoring the script instead is untested (the pilot tests it).
 - **Title: "What is X?"** ("Who is X?" or "How does X end?" for a person or an event). <= 40 characters, no hashtag or emoji. Add the film's name if it still fits; otherwise put #AvengersDoomsday in the description. Why: the title is the viewer's own question. Evidence: Iora's best YouTube Short is titled "What is Battleworld in Avengers Doomsday?"; 5 of its 7 explainers are titled with a "What is", "Who is" or "How does X end" question. (Its "Who would win?" matchups are questions too and stayed near its median, so the question shape alone is not the lever; 10 of Iora's weak Shorts also named the film, so the name alone is not the lever either.)
 - **Line 1, from 0.0 s: the title question, then a one-line answer that starts "In the comics," and gives the strangest fact** ("What is Battleworld? In the comics, it's what's left after every universe dies."). This is the only question allowed. For "How does X end?", the answer line gives the strangest fact about the ending, not who wins or how (not "Doom loses everything to Reed Richards"); the outcome stays after 70% of the runtime (Runbook, step 2). Why: the viewer gets the answer at once and knows it comes from the comics. Evidence: the target opens this way, and the caption of Iora's second-best reel has the same shape ("How does Secret Wars end? In the comics, Doom loses everything to Reed Richards."); Super Geek Verso's best same-day Short opened on its title question.
-- **Frame 1: the comic's clearest panel of X, cropped to 9:16. The last line plays over the same panel.** The 0.5 s stop still holds: no tail. Why: the Short ends where it began, so the automatic replay starts on the hook. Evidence (weak): the target ends on its opening picture and caption; the best of Super Geek Verso's four same-day Shorts was the only one to return to its opening image.
+- **Frame 1: the comic's clearest panel of X, framed with the Dec 23, 2026 full-page-width 9:16 rule. The last line plays over the same panel.** The 0.5 s stop still holds: no tail. Why: the Short ends where it began, so the automatic replay starts on the hook. Evidence (weak): the target ends on its opening picture and caption; the best of Super Geek Verso's four same-day Shorts was the only one to return to its opening image.
 - **Last line: one sentence that says what X really was** ("...so Battleworld was a whole planet, built on one man's grudge."). Then stop: it is the story's final beat, with no call to action. Why: it closes the title's question. Evidence: the target ends this way; Super Geek Verso's target ends on its verdict.
 - **60-80 s: about 200-270 words** at the channel's 190-230 words per minute; if the two disagree, the time wins. Why: the model's length; no benchmark shows that length itself matters. Evidence: Iora's 7 explainers run 57-76 s; the target is 66 s and 215 words at 202 words per minute.
 - **Present tense is allowed for what X is; the story stays in past tense.** Evidence: the target uses present tense for what Battleworld is and for most of its story ("Doom steals their power"); this channel keeps past tense for the story, as A and B do.
@@ -83,7 +84,8 @@ From handoff `bench-2026-12-19-iora-lab-battleworld-summary` and its answer [`an
 - Judge the format on 14-20 Shorts.
 
 ## Don'ts
-- Don't add bars, blur fills, full pages, title cards, logos or watermarks.
+- Don't add bars, blur fills, title cards, logos or watermarks.
+- Don't dump a raw full page that is un-centered or out of sync with the spoken beat.
 - Don't add sound effects, and don't use music from outside the YouTube Audio Library.
 - Don't add a Subscribe CTA, outro, or Doctor Doom closer.
 - Don't over-zoom comic panels so heads or faces are cropped.

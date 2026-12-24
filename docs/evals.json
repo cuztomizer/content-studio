@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0.0",
- "updated_at_et": "2026-12-23",
+ "updated_at_et": "2026-12-24",
  "docs": "docs/tests-and-evals.md",
  "dashboard": "https://cuztomizer.github.io/content-studio/#evals",
  "metric_windows": [
@@ -152,6 +152,152 @@
    },
    "verdict": null,
    "verdict_note": "Pending. Score after Test #1 publishes and the 24h, 72h, and 7d windows are read."
+  },
+  {
+   "id": "EVAL-002",
+   "title": "Comics Lane Truth OP Upgrade Canon Short",
+   "channel": "Comics Lane Truth",
+   "channel_slug": "comics-lane-truth",
+   "handle": "@comicslanetruth",
+   "format": "Short",
+   "status": "planned",
+   "status_note": "Planned. Pilot Short queued on the 4-station production line. Production has not started.",
+   "opened_on": "2026-12-24",
+   "hypothesis": "A 60–90s standalone canon OP Upgrade Short using strict 1-to-1 beat-to-panel cuts every 1.5–2.5s, continuous Ken Burns pan/zoom, impact camera shakes on heavy hits, and 1–2 word all-caps pop-in captions in the center third will outperform Comics Lane Truth baseline Shorts and EVAL-001 on retention, average % viewed, and 48h/7d views. Framing follows Gabriel's Dec 23, 2026 standing rule: full comic page width (1080 px), active beat panel centered vertically, surrounding page panels filling top and bottom, no horizontal crop, no black bars.",
+   "story_arc": "Weird/high-curiosity 0.0s premise -> rapid 3-hero power test montage -> twist/threat -> payoff armor/power reveal. Strictly straight Marvel comic canon, real comic panels, $0 AI video cost.",
+   "audio_variable": {
+    "bed": "Driving orchestral bed matching Comics Lane Truth's locked YouTube Audio Library style.",
+    "impact_sfx": "Held constant OFF for this pilot. Impact SFX are a named follow-up controlled variable, not mixed into EVAL-002. The dry orchestral baseline is music with zero SFX, matching the channel Style Guide. EVAL-001 used dry narration with zero music and zero SFX, so EVAL-002 audio matches the live channel baseline rather than EVAL-001.",
+    "sfx_tested_in_this_eval": false
+   },
+   "success_metrics": [
+    "Swipe-away / stayed-to-watch % (YouTube Studio; stays null in this public registry)",
+    "Average view duration and average % viewed (YouTube Studio; stays null here)",
+    "Public likes and comments",
+    "Public views at 48h and 7d, plus the locked 24h / 72h / 7d registry windows"
+   ],
+   "variables_tested": [
+    "60–90s standalone canon OP Upgrade Short",
+    "Strict 1-to-1 beat-to-panel cuts every 1.5–2.5s",
+    "Continuous Ken Burns pan/zoom on every panel",
+    "Impact camera shakes on heavy hits",
+    "1–2 word all-caps pop-in captions in the center third",
+    "Story arc: weird/high-curiosity 0.0s premise, rapid 3-hero power test montage, twist/threat, payoff armor/power reveal",
+    "Driving orchestral bed matching Comics Lane Truth style, with impact SFX held off as a later controlled variable"
+   ],
+   "held_constant": [
+    "Same channel: Comics Lane Truth (@comicslanetruth)",
+    "Gabriel Dec 23, 2026 full-page-width 9:16 framing: 1080 px page width, active beat panel centered vertically, surrounding page panels fill top/bottom, no horizontal crop, no black bars",
+    "Real comic panels from marvelcomicsapp.com, face-safe where a face is on screen",
+    "Straight-canon Marvel incident, no What-If twist, $0 AI video generation",
+    "Gabriel approval before the Short goes Public",
+    "Impact SFX stay off; orchestral bed only",
+    "Compared with current Comics Lane Truth baseline Shorts and EVAL-001, not a different channel"
+   ],
+   "reference": {
+    "url": "https://www.instagram.com/reel/DeSDMQRPRkC/",
+    "channel": "@marvelxdc01",
+    "title": "Iron man made his greatest suit ever",
+    "platform": "Instagram",
+    "duration_s": 94.2,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "comments": 55,
+    "snapshot_note": "Public snapshot recorded when EVAL-002 opened on 2026-12-24: Instagram Reel, 94.2s, 1080x1920, 60 fps, caption 'Iron man made his greatest suit ever'. Instagram did not expose a public view count on the signed-out pull. Wiki breakdown: wiki/references/marvelxdc01-mysterium-reel.md."
+   },
+   "baseline": {
+    "label": "Current @comicslanetruth Shorts plus EVAL-001",
+    "videos": [
+     {
+      "label": "Part 1",
+      "title": "What Really Started Secret Wars?",
+      "url": "https://youtube.com/shorts/zFbQQkJUWTM",
+      "video_id": "zFbQQkJUWTM",
+      "note": "Comics Lane Truth Secret Wars baseline Short also used by EVAL-001."
+     },
+     {
+      "label": "Part 2",
+      "title": "Welcome to Battleworld (Part 2)",
+      "url": "https://youtube.com/shorts/pTj6FBYPHDQ",
+      "video_id": "pTj6FBYPHDQ"
+     },
+     {
+      "label": "EVAL-001",
+      "title": "Did Sinister Really Win?",
+      "url": "https://youtube.com/shorts/TuOx6i7xtXc",
+      "video_id": "TuOx6i7xtXc",
+      "note": "EVAL-001 test Short, live on the public channel. Compared as a second format baseline."
+     }
+    ]
+   },
+   "test_video": {
+    "label": "Test #2",
+    "title": null,
+    "url": null,
+    "video_id": null,
+    "published_at_et": null,
+    "note": "Pilot Short queued on the 4-station production line. Title, URL, and publish time stay null until Gabriel approves a Public upload."
+   },
+   "metrics": {
+    "24h": {
+     "test": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     },
+     "baseline": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     }
+    },
+    "72h": {
+     "test": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     },
+     "baseline": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     }
+    },
+    "7d": {
+     "test": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     },
+     "baseline": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     }
+    }
+   },
+   "verdict": null,
+   "verdict_note": "Pending. Score after the pilot Short publishes and the 24h, 72h, and 7d windows are read. Also compare public 48h views in the verdict note. Studio-only retention stays with Gabriel.",
+   "framing_directive": "Gabriel, Dec 23, 2026: vertical 9:16 comic-panel Shorts fit the full comic page width (1080 px), center the active moment-in-time panel vertically, and let surrounding page panels fill top and bottom instead of black letterbox bars. Raw un-centered or un-synced full-page dumps stay banned."
   }
  ]
 }

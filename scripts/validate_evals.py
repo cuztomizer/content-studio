@@ -34,6 +34,9 @@ EVAL_ID_RE = re.compile(r"^EVAL-[0-9]{3}$")
 YOUTUBE_URL_RE = re.compile(
     r"^https://(?:www\.)?youtube\.com/(?:shorts/|watch\?v=)[A-Za-z0-9_-]{11}$"
 )
+INSTAGRAM_REEL_URL_RE = re.compile(
+    r"^https://(?:www\.)?instagram\.com/reel/[A-Za-z0-9_-]+/?$"
+)
 REQUIRED_TOP = (
     "schema_version",
     "updated_at_et",
@@ -72,6 +75,18 @@ def _is_nonempty_str(value: Any) -> bool:
     return isinstance(value, str) and bool(value.strip())
 
 
+def is_public_youtube_url(value: Any) -> bool:
+    return _is_nonempty_str(value) and bool(YOUTUBE_URL_RE.match(str(value)))
+
+
+def is_public_reference_url(value: Any) -> bool:
+    """YouTube Short/watch URLs or public Instagram Reel URLs."""
+    if not _is_nonempty_str(value):
+        return False
+    text = str(value)
+    return bool(YOUTUBE_URL_RE.match(text) or INSTAGRAM_REEL_URL_RE.match(text))
+
+
 def _check_snapshot(errors: list[str], prefix: str, snapshot: Any) -> None:
     if not isinstance(snapshot, dict):
         errors.append(f"{prefix} must be an object")
@@ -104,12 +119,12 @@ def _check_video_ref(errors: list[str], prefix: str, video: Any, *, url_required
     if url_required:
         if not _is_nonempty_str(title):
             errors.append(f"{prefix}.title is required")
-        if not _is_nonempty_str(url) or not YOUTUBE_URL_RE.match(url):
+        if not is_public_youtube_url(url):
             errors.append(f"{prefix}.url must be a public YouTube Short or watch URL")
     else:
         if title is not None and not _is_nonempty_str(title):
             errors.append(f"{prefix}.title must be a string or null")
-        if url is not None and (not _is_nonempty_str(url) or not YOUTUBE_URL_RE.match(url)):
+        if url is not None and not is_public_youtube_url(url):
             errors.append(f"{prefix}.url must be a public YouTube Short or watch URL or null")
 
 
@@ -182,10 +197,10 @@ def validate_registry(data: Any) -> list[str]:
         if not isinstance(reference, dict):
             errors.append(f"{prefix}.reference must be an object")
         else:
-            if not _is_nonempty_str(reference.get("url")) or not YOUTUBE_URL_RE.match(
-                str(reference.get("url") or "")
-            ):
-                errors.append(f"{prefix}.reference.url must be a public YouTube URL")
+            if not is_public_reference_url(reference.get("url")):
+                errors.append(
+                    f"{prefix}.reference.url must be a public YouTube URL or Instagram Reel URL"
+                )
             if not _is_nonempty_str(reference.get("channel")):
                 errors.append(f"{prefix}.reference.channel is required")
             if not _is_nonempty_str(reference.get("title")):

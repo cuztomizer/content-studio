@@ -32,6 +32,7 @@ Before any verdict, verify all of the following yourself. Do not trust the autho
 REQUEST CHANGES if a PR weakens or contradicts any of these:
 
 - Picture is **100% full-bleed 9:16 subject-centered** framing. Zero letterbox, pillarbox, or blurred bars.
+- **Vertical 9:16 comic-panel framing (Gabriel, Dec 23, 2026):** fit the full comic page width (1080 px) so wide hero panels are never cropped horizontally. Center the active moment-in-time panel vertically. Surrounding comic panels from the page fill the top and bottom naturally. This replaces the legacy horizontal-crop rule. REQUEST CHANGES if a PR restores tight horizontal panel crops, black bars, or blur fills, or if it ships a raw un-centered / un-synced full-page dump.
 - Face-safe comic-panel framing: never over-zoom so heads or faces are cropped. Zoom out so faces stay clearly visible.
 - Publishing Shorts is twice daily at **7:00 AM ET** and **5:00 PM ET**, with an **8+ hour gap** and **max 2 Shorts/day**, covering **Multiverse What Ifs, Multiverso, Comics Lane Truth, and Crossover Clash**.
 - Daily long-form cadence: at least **1 long-form video per day**, ramping to **1–2/day**, on every active YouTube channel. Per channel, 1,000 subscribers plus: 4,000 public long-form hours (12 months) or 10M Shorts views (90 days); from Feb 1, 2027, 8,000 hours (365 days) or 20M (90 days).

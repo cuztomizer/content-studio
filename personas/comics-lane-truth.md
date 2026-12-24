@@ -22,7 +22,7 @@ This channel is the **upstream** source of the comic-panel reuse flywheel. Build
 Adopt the `@theissue_one` 100% comic-panel style:
 
 - Cold-open climax hook on frame 1
-- Full-bleed 9:16 crops of real scanned panels
+- Full-bleed 9:16 real scanned panels, using the Dec 23, 2026 full-page-width framing rule
 - Face-safe framing: never over-zoom so heads or faces are cropped. Zoom out so faces stay clearly visible. Tight zoom-ins stay selective for key dramatic beats.
 - Ken Burns zooms/pans plus 2.5D parallax
 - Single-word pop captions
@@ -42,7 +42,7 @@ Capture untouched real comic panels from Marvel Comics powered by WEBTOON at `ht
 
 ## Picture and sound
 
-- Shorts: 1080x1920, 30 fps, full-bleed, no bars, no full pages.
+- Shorts: 1080x1920, 30 fps, full-bleed, no bars. Gabriel's Dec 23, 2026 standing rule: fit the full comic page width (1080 px), center the active beat panel vertically, and let surrounding page panels fill top and bottom. No horizontal crop. Ban raw un-centered or un-synced full-page dumps.
 - Long-form: **1920×1080**, **30 fps**, clean 16:9, **NO burned-in captions**, matching `.srt` closed-caption track.
 - Every long-form chapter lands the canon beat, explains why it matters in plain high-stakes terms, and pumps curiosity into the next chapter.
 - English narrator `en-US-BrianMultilingualNeural`.
