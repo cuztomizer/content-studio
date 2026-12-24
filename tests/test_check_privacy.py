@@ -142,6 +142,16 @@ class CheckPrivacyTests(unittest.TestCase):
         self.assertEqual(len(findings), 1)
         self.assertEqual(findings[0].kind, "bot_uuid")
 
+    def test_wiki_pages_are_studio_owned(self):
+        self.assertTrue(check_privacy.is_studio_owned("wiki/index.md"))
+        self.assertTrue(check_privacy.is_studio_owned("wiki/channel-phone-map.md"))
+        findings = check_privacy.scan_text(
+            "wiki/channel-phone-map.md",
+            "bot id " + sample_bot_uuid() + "\n",
+        )
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].kind, "bot_uuid")
+
     def test_synthetic_upstream_uuid_is_allowed(self):
         findings = check_privacy.scan_text(
             "skills/audio-and-lip-sync/dubbing/references/api-reference.md",

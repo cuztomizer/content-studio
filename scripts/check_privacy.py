@@ -169,6 +169,7 @@ STUDIO_OWNED_PREFIXES = (
     "channels/",
     "docs/",
     "handoffs/",
+    "wiki/",
     "scripts/",
     "tests/",
     "brainstorms/",

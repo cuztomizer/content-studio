@@ -48,4 +48,4 @@ Both channels lived on one shared Google account. When Google terminated that ac
 
 **Experimental, new or higher-risk channels must never share a Google account with flagship active channels.** A Google account termination takes down every channel on that account at once, as the Terminated Legacy Account above shows. New studios (Music, News) and unproven channels start on their own dedicated account, so a strike or termination on one account cannot reach the flagship hub.
 
-See also: [ARCHITECTURE.md](ARCHITECTURE.md).
+See also: [ARCHITECTURE.md](ARCHITECTURE.md) and the label-only [channel phone-verification map](../wiki/channel-phone-map.md).
