@@ -4,12 +4,13 @@ Shared skills, workflows, and production-line tooling for Gabriel Jimenez's cont
 
 ## Canonical rulebook (read this first)
 
-[`RULES.md`](RULES.md) is the single source of truth for standing studio rules, per-channel standards, format specs, and checks-and-balances. If another doc disagrees, `RULES.md` wins until a pull request updates both.
+[`RULES.md`](RULES.md) consolidates standing studio rules, per-channel standards, format specs, and checks-and-balances. Locked [`personas/`](personas/README.md) invariants remain authoritative; `RULES.md` stays consistent with them.
 
 Before any video is sent for owner approval or published, run the mandatory pre-ship gate:
 
 ```bash
-python3 scripts/pre_publish_check.py --manifest <release_manifest.json>
+python3 scripts/pre_publish_check.py --stage pre-approval --manifest <release_manifest.json>
+python3 scripts/pre_publish_check.py --stage pre-publish --manifest <release_manifest.json>
 ```
 
 That gate hard-fails title, hashtag, cadence, voice, audio-QA, visual-sync, thumbnail, multipart, dub, and owner-approval violations. Channel preflight, beat-sync, and `scripts/audio_qa.py` still run as their own gates.
@@ -224,8 +225,9 @@ GitHub Actions CI (`.github/workflows/ci.yml`) runs on pull requests targeting `
 5. Run the audible-audio QA gate on the final export.
 6. Run the pre-flight validator: `python3 scripts/preflight_check.py --channel <slug> --manifest <episode_manifest.json>`.
 7. Enforce 1-to-1 beat-to-visual sync: `python3 scripts/validate_beats.py --build-dir <build>`, generate `sync_qa_sheet.png` with `python3 scripts/sync_qa_sheet.py --build-dir <build>`, then run `python3 scripts/shippable_gate.py --build-dir <build>`. A missing `beats.json`, stale contact sheet, or banned sync failure mode fails the build.
-8. Run the mandatory pre-ship gate: `python3 scripts/pre_publish_check.py --manifest <release_manifest.json>`.
+8. Run the pre-approval gate: `python3 scripts/pre_publish_check.py --stage pre-approval --manifest <release_manifest.json>`.
 9. Send the finished video, thumbnail and title to Gabriel for approval before publishing. Never auto-publish.
+10. Right before publishing Public, run `python3 scripts/pre_publish_check.py --stage pre-publish --manifest <release_manifest.json>`.
 
 ## Licenses
 Vendored skills keep their upstream license (MIT or Apache-2.0; see each `LICENSE.upstream.txt`). The Remotion skills repo declares no license, so only its SKILL.md/reference files are kept for internal reference.

@@ -33,12 +33,11 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 - Third-person narration only. No "you", no questions to the viewer, no quoted dialogue. (A summary Short opens with its title question; see "Summary variant" below.)
 
 ## Visual standards
-- Shorts: **1080x1920, 30 fps**, vertical. Full-bleed: **0 bars, 0 blurred borders**.
-- Vertical 9:16 framing fits the full comic page width to **1080px**, centers the active panel vertically, and lets surrounding panels fill top and bottom with **no black bars**.
+- Shorts: **1080x1920, 30 fps**, vertical. Full-bleed: **0 bars, 0 blurred borders, 0 full pages**.
 - Long-form: **1920×1080, 30 fps**, clean 16:9, **NO burned-in captions**, matching `.srt` closed-caption track.
 - Capture untouched real comic panels from `https://www.marvelcomicsapp.com`. Never AI-generated comic art. Never legacy `read.marvel.com`.
 - Face-safe framing: never over-zoom so heads or faces are cropped. Zoom out so faces stay clearly visible. Tight zoom-ins stay selective for key dramatic beats.
-- Keep the active panel readable. The comic's own lettering stays: balloons, caption boxes, sound effects. Nothing is drawn onto the art. No watermark or logo. Surrounding panels may fill the top and bottom of the 9:16 frame when the full page width is fitted to 1080px.
+- One cropped panel at a time. The comic's own lettering stays: balloons, caption boxes, sound effects. Nothing is drawn onto the art. No watermark or logo.
 - **3.5-4.5 panel changes per 10 s** (A: 45 panels in 125 s; B: 46 in 102 s). No panel held longer than about 4 s.
 - Every panel moves. Pan across it; zoom rarely (A zooms on 8 of 45 panels, B on 1 of 46). Hard cuts by default.
 - The panel shows what the narrator is saying: about one clause (8 words) per panel.

@@ -5,8 +5,8 @@ Reads RULES.md checks that can be decided from a release JSON or YAML
 manifest and exits 1 with clear reasons when any rule is violated.
 
 Usage:
-  python3 scripts/pre_publish_check.py --manifest <release.json>
-  python3 scripts/pre_publish_check.py --manifest <release.yaml>
+  python3 scripts/pre_publish_check.py --stage pre-approval --manifest <release.json>
+  python3 scripts/pre_publish_check.py --stage pre-publish --manifest <release.yaml>
 """
 from __future__ import annotations
 
@@ -34,13 +34,14 @@ SUBSCRIBE_CTA_MARKERS = (
     "suscríbete al canal",
     "suscribete al canal",
 )
-CTA_CHANNELS = {
-    "multiverse-what-ifs",
-    "multiverso-que-pasaria-si",
-    "comic-panel-recaps",
-    "comics-lane-truth",
-    "comicslanetruth",
-}
+DOOM_CLOSER_MARKERS = (
+    "face my displeasure",
+    "kneel before doom",
+    "doom wills it",
+    "doctor doom approves",
+    "subscribe... or face my displeasure",
+    "enfrenta mi ira",
+)
 CHANNEL_ALIASES = {
     "multiversewhatifs": "multiverse-what-ifs",
     "@multiversewhatifs": "multiverse-what-ifs",
@@ -54,7 +55,7 @@ CHANNEL_ALIASES = {
 }
 HASHTAG_TOKEN_RE = re.compile(r"(?<!\w)#(\w+)", re.UNICODE)
 PART_RE = re.compile(r"\bPART\s+(\d+)\b", re.IGNORECASE)
-DOOMSDAY_BADGE_RE = re.compile(r"DOOMSDAY\s+SPOILER\s+ALERT", re.IGNORECASE)
+SPANISH_VOICE_RE = re.compile(r"^es-", re.IGNORECASE)
 LATAM_VOICE_RE = re.compile(
     r"^es-(MX|US|CO|AR|CL|PE|VE|DO|PR|UY|BO|CR|EC|GT|HN|NI|PA|PY|SV)-",
     re.IGNORECASE,
@@ -179,15 +180,81 @@ def collect_voices(manifest: dict[str, Any]) -> list[str]:
     return unique
 
 
+def field_text(value: Any) -> str:
+    if isinstance(value, dict):
+        return " ".join(field_text(item) for item in value.values())
+    if isinstance(value, list):
+        return " ".join(field_text(item) for item in value)
+    return str(value or "")
+
+
 def spoken_blob(manifest: dict[str, Any]) -> str:
     parts = [
-        str(manifest.get("title") or ""),
-        str(manifest.get("description") or ""),
-        str(manifest.get("closer") or ""),
-        str(manifest.get("script") or ""),
-        str(manifest.get("narration") or ""),
+        field_text(manifest.get("title")),
+        field_text(manifest.get("description")),
+        field_text(manifest.get("closer")),
+        field_text(manifest.get("script")),
+        field_text(manifest.get("narration")),
+        field_text(manifest.get("outro")),
     ]
     return "\n".join(parts)
+
+
+def comics_lane_closer_blob(manifest: dict[str, Any]) -> str:
+    return "\n".join(
+        [
+            field_text(manifest.get("closer")),
+            field_text(manifest.get("script")),
+            field_text(manifest.get("description")),
+            field_text(manifest.get("outro")),
+        ]
+    )
+
+
+def contains_doom_closer(text: str) -> bool:
+    lowered = normalize(text)
+    return any(marker in lowered for marker in DOOM_CLOSER_MARKERS)
+
+
+def normalize_badge_text(text: Any) -> str:
+    raw = str(text or "").replace("/", " ").replace("\n", " ")
+    return " ".join(raw.split()).casefold()
+
+
+def badge_text_candidates(manifest: dict[str, Any]) -> list[str]:
+    candidates: list[str] = []
+    spoiler_badge = manifest.get("spoiler_badge")
+    if isinstance(spoiler_badge, str) and spoiler_badge.strip() and normalize(spoiler_badge) not in {
+        "true",
+        "yes",
+        "y",
+        "1",
+    }:
+        candidates.append(spoiler_badge)
+    for key in ("thumbnail_badge", "thumbnail_text"):
+        value = manifest.get(key)
+        if isinstance(value, str) and value.strip():
+            candidates.append(value)
+    thumb = thumbnail_text(manifest)
+    if thumb.strip():
+        candidates.append(thumb)
+    unique: list[str] = []
+    seen: set[str] = set()
+    for item in candidates:
+        key = item.casefold()
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append(item)
+    return unique
+
+
+def has_allowed_doomsday_badge(manifest: dict[str, Any]) -> bool:
+    for item in badge_text_candidates(manifest):
+        normalized = normalize_badge_text(item)
+        if normalized == "doomsday spoiler alert" or "doomsday spoiler alert" in normalized:
+            return True
+    return False
 
 
 def contains_subscribe_cta(text: str) -> bool:
@@ -195,11 +262,24 @@ def contains_subscribe_cta(text: str) -> bool:
     return any(marker in lowered for marker in SUBSCRIBE_CTA_MARKERS)
 
 
+SHORT_FORMATS = {"short", "shorts", "short_form", "short-form"}
+LONG_FORM_FORMATS = {"long_form", "long-form", "longform", "widescreen"}
+
+
+def declared_format(manifest: dict[str, Any]) -> str:
+    return normalize(manifest.get("format") or manifest.get("episode_type") or "")
+
+
+def has_format_declaration(manifest: dict[str, Any]) -> bool:
+    if "is_short" in manifest and isinstance(manifest.get("is_short"), bool):
+        return True
+    return declared_format(manifest) in SHORT_FORMATS | LONG_FORM_FORMATS
+
+
 def is_short(manifest: dict[str, Any]) -> bool:
     if "is_short" in manifest:
         return truthy(manifest.get("is_short"))
-    fmt = normalize(manifest.get("format") or manifest.get("episode_type") or "")
-    return fmt in {"short", "shorts", "short_form", "short-form"}
+    return declared_format(manifest) in SHORT_FORMATS
 
 
 def is_long_form(manifest: dict[str, Any]) -> bool:
@@ -207,8 +287,7 @@ def is_long_form(manifest: dict[str, Any]) -> bool:
         return True
     if "is_short" in manifest:
         return not truthy(manifest.get("is_short"))
-    fmt = normalize(manifest.get("format") or manifest.get("episode_type") or "")
-    return fmt in {"long_form", "long-form", "longform", "widescreen"}
+    return declared_format(manifest) in LONG_FORM_FORMATS
 
 
 def is_multipart(manifest: dict[str, Any]) -> bool:
@@ -340,10 +419,14 @@ def load_simple_yaml(text: str) -> Any:
 
 
 def load_manifest(path: Path) -> dict[str, Any]:
+    if path.is_dir():
+        raise ManifestError(f"Manifest path is a directory, not a file: {path}")
     try:
         text = path.read_text(encoding="utf-8")
     except FileNotFoundError as exc:
         raise ManifestError(f"File not found: {path}") from exc
+    except OSError as exc:
+        raise ManifestError(f"Could not read manifest {path}: {exc}") from exc
     suffix = path.suffix.lower()
     try:
         if suffix in {".yaml", ".yml"}:
@@ -408,6 +491,38 @@ def check_description(manifest: dict[str, Any]) -> list[str]:
     return errors
 
 
+def check_required_fields(manifest: dict[str, Any]) -> list[str]:
+    errors: list[str] = []
+    if not has_format_declaration(manifest):
+        errors.append(
+            'FORMAT CHECK FAILED: declare format ("short" or "long_form") or an explicit boolean is_short.'
+        )
+    if is_short(manifest):
+        if "shorts_posted_today" not in manifest or as_int(manifest.get("shorts_posted_today")) is None:
+            errors.append(
+                "CADENCE CHECK FAILED: Shorts require shorts_posted_today as an integer."
+            )
+        posted = as_int(manifest.get("shorts_posted_today"))
+        hours_present = "last_short_hours_ago" in manifest or "hours_since_last_short" in manifest
+        hours_value = manifest.get("last_short_hours_ago", manifest.get("hours_since_last_short"))
+        if not hours_present:
+            errors.append(
+                "CADENCE CHECK FAILED: Shorts require last_short_hours_ago."
+            )
+        elif hours_value is None:
+            if posted != 0:
+                errors.append(
+                    "CADENCE CHECK FAILED: last_short_hours_ago may be null only when "
+                    "shorts_posted_today is 0 and this is the first Short ever/today."
+                )
+        elif as_float(hours_value) is None:
+            errors.append(
+                "CADENCE CHECK FAILED: last_short_hours_ago must be numeric, or null only "
+                "when shorts_posted_today is 0."
+            )
+    return errors
+
+
 def check_owner_approval(manifest: dict[str, Any]) -> list[str]:
     if truthy(manifest.get("owner_approved")):
         return []
@@ -451,20 +566,14 @@ def check_cadence(manifest: dict[str, Any]) -> list[str]:
     if not is_short(manifest):
         return []
     errors: list[str] = []
-    hours = as_float(
-        manifest.get("last_short_hours_ago", manifest.get("hours_since_last_short"))
-    )
-    if hours is None:
-        errors.append(
-            "CADENCE CHECK FAILED: last_short_hours_ago is missing. "
-            "Shorts need at least 8 hours between posts."
-        )
-    elif hours < MIN_HOURS_BETWEEN_SHORTS:
+    hours_value = manifest.get("last_short_hours_ago", manifest.get("hours_since_last_short"))
+    hours = as_float(hours_value)
+    posted = as_int(manifest.get("shorts_posted_today"))
+    if hours is not None and hours < MIN_HOURS_BETWEEN_SHORTS:
         errors.append(
             "CADENCE CHECK FAILED: Shorts need at least "
             f"{MIN_HOURS_BETWEEN_SHORTS:g} hours between posts; only {hours:g} hours have passed."
         )
-    posted = as_int(manifest.get("shorts_posted_today"))
     if posted is not None and posted >= MAX_SHORTS_PER_DAY:
         errors.append(
             "CADENCE CHECK FAILED: max 2 Shorts/day per channel; "
@@ -517,9 +626,7 @@ def check_voices(manifest: dict[str, Any]) -> list[str]:
                 f"VOICE CHECK FAILED: ElevenLabs is not allowed ({voice}). Use free TTS voices."
             )
         if channel == "multiverso-que-pasaria-si":
-            if SPAIN_VOICE_RE.search(voice) or (
-                voice.lower().startswith("es-") and not LATAM_VOICE_RE.search(voice)
-            ):
+            if not SPANISH_VOICE_RE.search(voice) or not LATAM_VOICE_RE.search(voice):
                 errors.append(
                     "VOICE CHECK FAILED: Multiverso uses Latin American Spanish free voices only, "
                     f"not {voice}."
@@ -555,21 +662,10 @@ def check_voices(manifest: dict[str, Any]) -> list[str]:
 
 
 def check_cta(manifest: dict[str, Any]) -> list[str]:
-    channel = canonical_channel(manifest.get("channel") or manifest.get("channel_slug"))
-    if channel not in CTA_CHANNELS and channel not in {
-        "multiverse-what-ifs",
-        "multiverso-que-pasaria-si",
-        "comic-panel-recaps",
-    }:
-        # Still enforce when the closer/script explicitly asks to subscribe on any channel
-        # that set subscribe_cta true, plus the named drop-CTA channels above.
-        if not truthy(manifest.get("subscribe_cta")):
-            return []
     blob = spoken_blob(manifest)
     if truthy(manifest.get("subscribe_cta")) or contains_subscribe_cta(blob):
         return [
-            "CTA CHECK FAILED: Subscribe CTA is dropped on Multiverse What Ifs, "
-            "Multiverso, and Comics Lane Truth."
+            "CTA CHECK FAILED: Subscribe CTA is dropped studio-wide on every channel."
         ]
     return []
 
@@ -595,31 +691,23 @@ def check_thumbnails(manifest: dict[str, Any]) -> list[str]:
                 f">= {MIN_THUMBNAIL_MARGIN_PCT:g}% top/bottom margin "
                 f"(top={top:g}, bottom={bottom:g})."
             )
-    spoiler = truthy(manifest.get("is_doomsday_spoiler")) or truthy(
-        manifest.get("doomsday_spoiler")
+    spoiler = (
+        truthy(manifest.get("is_doomsday_spoiler"))
+        or truthy(manifest.get("doomsday_spoiler"))
+        or truthy(manifest.get("spoiler_badge"))
     )
     if spoiler:
-        badge_blob = " ".join(
-            [
-                str(manifest.get("spoiler_badge") or ""),
-                thumbnail_text(manifest),
-                str(manifest.get("thumbnail_badge") or ""),
-            ]
-        )
-        if not DOOMSDAY_BADGE_RE.search(badge_blob) and not truthy(manifest.get("spoiler_badge")):
+        candidates = badge_text_candidates(manifest)
+        if not candidates:
             errors.append(
-                "THUMBNAIL CHECK FAILED: Avengers: Doomsday spoiler Shorts carry a prominent "
-                "DOOMSDAY SPOILER ALERT badge."
+                "THUMBNAIL CHECK FAILED: Avengers: Doomsday spoiler Shorts require non-empty "
+                "badge text matching DOOMSDAY / SPOILER ALERT or DOOMSDAY SPOILER ALERT."
             )
-        elif truthy(manifest.get("spoiler_badge")) and str(manifest.get("spoiler_badge")).strip() not in {
-            "true",
-            "True",
-            "1",
-        }:
-            if not DOOMSDAY_BADGE_RE.search(str(manifest.get("spoiler_badge"))):
-                errors.append(
-                    "THUMBNAIL CHECK FAILED: spoiler badge must read DOOMSDAY SPOILER ALERT."
-                )
+        elif not has_allowed_doomsday_badge(manifest):
+            errors.append(
+                "THUMBNAIL CHECK FAILED: spoiler badge must read DOOMSDAY / SPOILER ALERT "
+                "or DOOMSDAY SPOILER ALERT."
+            )
     return errors
 
 
@@ -678,9 +766,20 @@ def check_dub(manifest: dict[str, Any]) -> list[str]:
     if not is_dub:
         return []
     errors: list[str] = []
-    if "source_audio_stripped" in manifest and not truthy(manifest.get("source_audio_stripped")):
+    if manifest.get("source_audio_stripped") is not True:
         errors.append(
-            "DUB CHECK FAILED: strip source audio (-an) and mix only clean music stem + new TTS."
+            "DUB CHECK FAILED: source_audio_stripped must be true. "
+            "Strip source audio (-an) and mix only clean music stem + new TTS."
+        )
+    if manifest.get("tts_no_overlap_verified") is not True:
+        errors.append(
+            "DUB CHECK FAILED: tts_no_overlap_verified must be true "
+            "(beat[i].end <= beat[i+1].start)."
+        )
+    if manifest.get("asr_cold_open_verified") is not True:
+        errors.append(
+            "DUB CHECK FAILED: asr_cold_open_verified must be true. "
+            "Whisper ASR on 0:00-0:20 and full audio must block language bleed or doubled speech."
         )
     if truthy(manifest.get("overlapping_tts")):
         errors.append(
@@ -734,7 +833,7 @@ def check_comics_lane(manifest: dict[str, Any]) -> list[str]:
         errors.append(
             "COMICS LANE CHECK FAILED: use real Marvel Comics panels, never generated comic-style art."
         )
-    if truthy(manifest.get("doom_closer")):
+    if truthy(manifest.get("doom_closer")) or contains_doom_closer(comics_lane_closer_blob(manifest)):
         errors.append("COMICS LANE CHECK FAILED: Comics Lane Truth has no Doom closer.")
     if truthy(manifest.get("sfx_enabled")) or truthy(manifest.get("has_sfx")):
         errors.append("COMICS LANE CHECK FAILED: Comics Lane Truth uses zero SFX.")
@@ -754,9 +853,10 @@ def check_stillwater(manifest: dict[str, Any]) -> list[str]:
     errors: list[str] = []
     if is_long_form(manifest):
         duration_hours = as_float(manifest.get("duration_hours"))
-        if duration_hours is not None and abs(duration_hours - 3.0) > 0.05:
+        if duration_hours is not None and not (3.0 <= duration_hours <= 8.0):
             errors.append(
-                "STILLWATER CHECK FAILED: daily long-form ambience is 3 hours."
+                "STILLWATER CHECK FAILED: long-form ambience is a 3-hour daily default "
+                "(3-8 hour overnight long-form)."
             )
         resolution = str(manifest.get("resolution") or "").replace(" ", "").lower()
         if resolution and resolution not in {"1920x1080", "1080p"}:
@@ -785,12 +885,14 @@ def check_channel_present(manifest: dict[str, Any]) -> list[str]:
     return ["CHANNEL CHECK FAILED: channel is missing from the release manifest."]
 
 
-def run_checks(manifest: dict[str, Any]) -> list[str]:
+def run_checks(manifest: dict[str, Any], stage: str = "pre-publish") -> list[str]:
     errors: list[str] = []
     errors.extend(check_channel_present(manifest))
+    errors.extend(check_required_fields(manifest))
     errors.extend(check_title(manifest))
     errors.extend(check_description(manifest))
-    errors.extend(check_owner_approval(manifest))
+    if stage == "pre-publish":
+        errors.extend(check_owner_approval(manifest))
     errors.extend(check_audio_qa(manifest))
     errors.extend(check_visual_sync(manifest))
     errors.extend(check_preview(manifest))
@@ -825,6 +927,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         required=True,
         help="Path to a release JSON or YAML manifest",
     )
+    parser.add_argument(
+        "--stage",
+        choices=("pre-approval", "pre-publish"),
+        default="pre-publish",
+        help="pre-approval skips owner_approved; pre-publish requires it (default)",
+    )
     return parser.parse_args(argv)
 
 
@@ -833,7 +941,7 @@ def main(argv: list[str] | None = None) -> int:
     manifest_path = Path(args.manifest)
     try:
         manifest = load_manifest(manifest_path)
-        errors = run_checks(manifest)
+        errors = run_checks(manifest, stage=args.stage)
     except ManifestError as exc:
         print(f"PRE-PUBLISH FAIL: {exc}", file=sys.stderr)
         return 2

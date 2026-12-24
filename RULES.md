@@ -1,18 +1,19 @@
 # Studio Rules
 
-Canonical single source of truth for standing studio rules, per-channel standards, format specs, and checks-and-balances.
+Canonical consolidation of standing studio rules, per-channel standards, format specs, and checks-and-balances.
 
-If a channel folder, persona, skill, runbook, or older studio doc disagrees with this file, **this file wins** until a pull request updates both. Channel docs stay in sync with this rulebook. Machine checks live in [`scripts/pre_publish_check.py`](scripts/pre_publish_check.py), [`scripts/preflight_check.py`](scripts/preflight_check.py), and the beat-sync gates.
+Locked [`personas/`](personas/README.md) invariants remain authoritative. This file consolidates studio-wide rules consistent with those personas. If a channel folder, skill, runbook, or older studio doc disagrees with a locked persona, the persona wins until a pull request updates both. Channel docs stay in sync with this rulebook. Machine checks live in [`scripts/pre_publish_check.py`](scripts/pre_publish_check.py), [`scripts/preflight_check.py`](scripts/preflight_check.py), and the beat-sync gates.
 
 This file is public-safe. It names channels, handles, and production rules only. Never write private emails, phone numbers, vault IDs, API tokens, or internal bot IDs here.
 
 Mandatory pre-ship gate:
 
 ```bash
-python3 scripts/pre_publish_check.py --manifest <release_manifest.json>
+python3 scripts/pre_publish_check.py --stage pre-approval --manifest <release_manifest.json>
+python3 scripts/pre_publish_check.py --stage pre-publish --manifest <release_manifest.json>
 ```
 
-The gate accepts JSON or YAML. Exit code `1` means a studio rule failed. Do not publish.
+The gate accepts JSON or YAML. `--stage pre-approval` runs content, audio, sync, metadata, cadence, and channel gates before owner review and does not require `owner_approved`. `--stage pre-publish` (the default) requires everything in pre-approval plus `owner_approved: true`. Exit code `1` means a studio rule failed. Do not publish.
 
 ---
 
@@ -35,9 +36,9 @@ The gate accepts JSON or YAML. Exit code `1` means a studio rule failed. Do not 
 1. The authoring bot opens the PR.
 2. The independent **PR Reviewer** reviews it. The reviewer never authors the change under review.
 3. The author fixes requested changes.
-4. Once the PR Reviewer approves **and** CI is green, squash-merge automatically. Do not pull the owner into the merge loop.
+4. Merge only after the PR Reviewer approves **and** CI is green.
 
-The PR Reviewer returns **APPROVE** or **REQUEST CHANGES**. The reviewer does not merge.
+The PR Reviewer returns **APPROVE** or **REQUEST CHANGES**. The reviewer does not merge. Automatic merge after approval is pending owner confirmation.
 
 ### Public-repo privacy
 
@@ -47,7 +48,7 @@ Zero private emails, phone numbers, vault IDs, tokens, or bot UUIDs are committe
 
 | Workstream | Builder | Automated QA gate | Independent reviewer / owner approval |
 |---|---|---|---|
-| **(a) Code and rules PRs** | Authoring bot writes the change and opens the PR | GitHub Actions: `pytest`, JSON parse, [`scripts/check_privacy.py`](scripts/check_privacy.py) | Independent PR Reviewer. After APPROVE + green CI, squash-merge. Owner is not in the merge loop. |
+| **(a) Code and rules PRs** | Authoring bot writes the change and opens the PR | GitHub Actions: `pytest`, JSON parse, [`scripts/check_privacy.py`](scripts/check_privacy.py) | Independent PR Reviewer. Merge only after APPROVE and green CI. |
 | **(b) Shorts and long-form video production** | Channel bot + 4-station line (or the self-contained channel bot) | `preflight_check.py`, `audio_qa.py`, beat-sync gates, then [`scripts/pre_publish_check.py`](scripts/pre_publish_check.py) | Owner sees video/preview, thumbnail, and title in chat. Public only after explicit OK. |
 | **(c) Dubbing and localization** | Multiverso bot mirrors the finished English master | Dub audio gate in `scripts/audio_qa.py` (contract below) plus `pre_publish_check.py` | Owner approval on the Spanish cut. Chronological mirror order, including backfill. |
 | **(d) Publishing and scheduling** | Channel bot prepares metadata and the slot | Cadence, title, hashtag, thumbnail, PART N, and owner-approval checks in `pre_publish_check.py` | Owner OK required. Max 2 Shorts/day, 8 hours apart. Never delete a live video without an explicit order. |
@@ -97,18 +98,18 @@ Unmasked mouth movement is animated natively at generation time. Masked characte
 - Custom thumbnails on all phone-verified channels.
 - Desktop-safe Shorts thumbnails keep text and faces inside **`>= 18%`** top and bottom margin.
 - Multi-part series show **`PART N`** on thumbnails and titles.
-- Avengers: Doomsday spoiler Shorts carry a prominent **`DOOMSDAY SPOILER ALERT`** badge.
+- Avengers: Doomsday spoiler Shorts carry a prominent spoiler badge. Allowed badge text, case-insensitive after normalizing whitespace and slashes: the locked two-line form `DOOMSDAY / SPOILER ALERT` and the single-line form `DOOMSDAY SPOILER ALERT`. Empty or missing badge text fails.
 - Paired Shorts link to their long-form video via **Related Video** where the channel is verified.
 
 Long-form 16:9 videos stay **1920×1080**, **30 fps**, clean widescreen, **no burned-in captions**, with a matching `.srt` track, except StillWaterAfterDark ambience which follows its own encode spec below.
 
-Spoken Subscribe CTAs stay dropped on Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, Comics Lane Truth, and Crossover Clash.
+Spoken Subscribe CTAs stay dropped studio-wide, on every current and future channel.
 
 ### Evals and observability
 
 - New format experiments run as structured evals (hypothesis, baseline comparison, results) in observability. Playbook: [`docs/tests-and-evals.md`](docs/tests-and-evals.md).
 - Track Style Type: `Comedy Skit`, `Deadpan Loop`, `VS Battle`, `Comic Breakdown`, `Clip + Comic`, `Sleep Ambience`.
-- Track Like Rate % and per-video subscriber acquisitions.
+- Track Like Rate %. Per-video subscriber acquisitions stay in private / studio-only storage and are never published in public `docs/data.json` unless the owner confirms otherwise.
 - Prefer the cheapest zero-daily-token automation, for example GitHub Actions.
 
 ---
@@ -152,7 +153,7 @@ Channel docs: [`channels/multiverso-que-pasaria-si/`](channels/multiverso-que-pa
 - Narrator: Brian (`en-US-BrianMultilingualNeural`).
 - Orchestral YouTube Audio Library music. Zero SFX.
 - No Subscribe CTA. No Doom closer.
-- Vertical 9:16 framing fits the full comic page width to **1080px**, centers the active panel vertically, and lets surrounding panels fill top and bottom with **no black bars**.
+- Shorts stay full-bleed 9:16 with **0 bars, 0 blurred borders, 0 full pages**. One cropped panel at a time.
 - **FULL STORY** dramatic reading + mega-cut format for full arcs: cold open straight into page 1, theatrical panel-by-panel narration plus brief transformative commentary, dedicated post-reading closer.
 - Fast-cut eval formats must keep narration and cuts at a watchable pace. No **+45%** speedup.
 
@@ -161,7 +162,7 @@ Channel docs: [`channels/comic-panel-recaps/`](channels/comic-panel-recaps/READM
 ### StillWaterAfterDark (`@StillWaterAfterDark`)
 
 - Daily tranquil nature ambience rotating world nature scenes with **non-repeating** visual compositions.
-- **3-hour** **1080p** **30 fps** encoded at **4–5 Mbps**, plus a paired vertical Short.
+- **3-hour daily default** (**3–8 hour** overnight long-form), **1080p** **30 fps**, encoded at **4–5 Mbps**, plus a paired vertical Short.
 - Gentle ambient motion. No jump scares, no host voice, zero Subscribe CTA.
 
 Channel docs: [`channels/stillwater-after-dark/`](channels/stillwater-after-dark/README.md).
@@ -172,7 +173,8 @@ Channel docs: [`channels/stillwater-after-dark/`](channels/stillwater-after-dark
 
 | Check | Command |
 |---|---|
-| Canonical pre-ship gate | `python3 scripts/pre_publish_check.py --manifest <release.json>` |
+| Pre-approval gate | `python3 scripts/pre_publish_check.py --stage pre-approval --manifest <release.json>` |
+| Pre-publish gate | `python3 scripts/pre_publish_check.py --stage pre-publish --manifest <release.json>` |
 | Channel preflight | `python3 scripts/preflight_check.py --channel <slug> --manifest <episode_manifest.json>` |
 | Audio QA | `python3 scripts/audio_qa.py final.mp4 --json audio_qa.json` |
 | Beat sync | `python3 scripts/validate_beats.py --build-dir <build>` |

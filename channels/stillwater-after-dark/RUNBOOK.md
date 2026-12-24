@@ -33,7 +33,7 @@
 - No spoken Subscribe CTA.
 
 ## 5. Assembly and QA
-- Daily standing encode: 3-hour 1080p 30 fps at 4–5 Mbps, plus a paired vertical Short. Rotate world nature scenes with non-repeating visual compositions and gentle ambient motion.
+- Daily standing encode: 3-hour daily default (3–8 hour overnight long-form), 1080p 30 fps at 4–5 Mbps, plus a paired vertical Short. Rotate world nature scenes with non-repeating visual compositions and gentle ambient motion.
 - Export the long-form, the paired Short, or the Live program file.
 - Check living-scene evolution, dark-screen grade, TV readability, loop seams, loudness, and title length.
 - Re-run audible-audio QA on the final file.

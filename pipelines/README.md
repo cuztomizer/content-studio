@@ -2,7 +2,7 @@
 
 Studio pipelines that sit beside the 4-station production line. Each pipeline is a runbook the named bot follows every time the job is spun up or refreshed.
 
-Canonical standing rules live in [`RULES.md`](../RULES.md). Before any release goes to owner approval or Public, run `python3 scripts/pre_publish_check.py --manifest <release_manifest.json>`.
+Canonical standing rules live in [`RULES.md`](../RULES.md). Locked personas remain authoritative. Before owner review, run `python3 scripts/pre_publish_check.py --stage pre-approval --manifest <release_manifest.json>`. Right before publishing Public, run `python3 scripts/pre_publish_check.py --stage pre-publish --manifest <release_manifest.json>`.
 
 | Pipeline | Bot | What it does |
 |---|---|---|

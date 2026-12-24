@@ -22,9 +22,21 @@ import check_privacy  # noqa: E402
 import pre_publish_check  # noqa: E402
 
 
+def dub_ok(**overrides):
+    payload = {
+        "is_dub": True,
+        "source_audio_stripped": True,
+        "tts_no_overlap_verified": True,
+        "asr_cold_open_verified": True,
+    }
+    payload.update(overrides)
+    return payload
+
+
 def valid_short(**overrides):
     manifest = {
         "channel": "multiverse-what-ifs",
+        "format": "short",
         "title": "Doom Wins the Rematch",
         "description": "Doom stays standing.\n\n#DoctorDoom #MarvelWhatIf #MCU",
         "is_short": True,
@@ -49,6 +61,7 @@ def valid_short(**overrides):
 
 def valid_long_form(**overrides):
     manifest = valid_short(
+        format="long_form",
         title="Doctor Doom Origin Part 1",
         is_short=False,
         is_multipart=True,
@@ -62,9 +75,9 @@ def valid_long_form(**overrides):
     return manifest
 
 
-def run_cli(manifest_path: Path) -> subprocess.CompletedProcess[str]:
+def run_cli(manifest_path: Path, *extra: str) -> subprocess.CompletedProcess[str]:
     return subprocess.run(
-        [sys.executable, str(SCRIPT), "--manifest", str(manifest_path)],
+        [sys.executable, str(SCRIPT), "--manifest", str(manifest_path), *extra],
         capture_output=True,
         text=True,
         check=False,
@@ -98,6 +111,12 @@ class CanonicalDocsTests(unittest.TestCase):
         pipelines = PIPELINES.read_text(encoding="utf-8")
         self.assertIn("RULES.md", pipelines)
         self.assertIn("pre_publish_check.py", pipelines)
+        self.assertIn("--stage pre-approval", readme)
+        self.assertIn("--stage pre-publish", readme)
+        self.assertIn("--stage pre-approval", pipelines)
+        self.assertIn("--stage pre-publish", pipelines)
+        self.assertNotIn("squash-merge automatically", RULES.read_text(encoding="utf-8"))
+        self.assertNotIn("this file wins", RULES.read_text(encoding="utf-8"))
 
     def test_rules_md_codifies_standing_gates(self):
         text = RULES.read_text(encoding="utf-8")
@@ -105,7 +124,7 @@ class CanonicalDocsTests(unittest.TestCase):
             "Explicit owner OK",
             "Never auto-publish",
             "Paid generation credits",
-            "squash-merge automatically",
+            "Locked [`personas/`](personas/README.md) invariants remain authoritative",
             "Checks-and-balances matrix",
             "scripts/audio_qa.py",
             "beat[i].end <= beat[i+1].start",
@@ -128,9 +147,13 @@ class CanonicalDocsTests(unittest.TestCase):
             "@MultiverseWhatIfs",
             "es-CU-ManuelNeural",
             "@comicslanetruth",
-            "1080px",
+            "0 full pages",
+            "One cropped panel at a time",
             "@StillWaterAfterDark",
             "4–5 Mbps",
+            "private / studio-only storage",
+            "--stage pre-approval",
+            "--stage pre-publish",
             "House of M",
             "Triumph and Torment",
         ):
@@ -160,8 +183,8 @@ class PrivacyGuardrailTests(unittest.TestCase):
 
 
 class PrePublishCheckTests(unittest.TestCase):
-    def assert_fails_with(self, manifest: dict, needle: str):
-        errors = pre_publish_check.run_checks(manifest)
+    def assert_fails_with(self, manifest: dict, needle: str, stage: str = "pre-publish"):
+        errors = pre_publish_check.run_checks(manifest, stage=stage)
         self.assertTrue(errors, f"expected a failure containing {needle!r}")
         joined = "\n".join(errors)
         self.assertIn(needle, joined)
@@ -225,6 +248,7 @@ class PrePublishCheckTests(unittest.TestCase):
                 voice="es-CU-ManuelNeural",
                 title="Doom gana otra vez",
                 description="Doom sigue en pie.\n\n#DoctorDoom #QuePasariaSi #Marvel",
+                **dub_ok(),
             ),
             "es-CU-ManuelNeural",
         )
@@ -236,6 +260,7 @@ class PrePublishCheckTests(unittest.TestCase):
                 voice="es-ES-AlvaroNeural",
                 title="Doom gana otra vez",
                 description="Doom sigue en pie.\n\n#DoctorDoom #QuePasariaSi #Marvel",
+                **dub_ok(),
             ),
             "Latin American Spanish",
         )
@@ -247,8 +272,7 @@ class PrePublishCheckTests(unittest.TestCase):
                 voice="es-MX-JorgeNeural",
                 title="Doom gana otra vez",
                 description="Doom sigue en pie.\n\n#DoctorDoom #QuePasariaSi #Marvel",
-                is_dub=True,
-                source_audio_stripped=True,
+                **dub_ok(),
             )
         )
         self.assertEqual(errors, [])
@@ -267,8 +291,7 @@ class PrePublishCheckTests(unittest.TestCase):
                 closer="Suscríbete ahora.",
                 title="Doom gana otra vez",
                 description="Doom sigue en pie.\n\n#DoctorDoom #QuePasariaSi #Marvel",
-                is_dub=True,
-                source_audio_stripped=True,
+                **dub_ok(),
             ),
             "Subscribe CTA",
         )
@@ -365,21 +388,20 @@ class PrePublishCheckTests(unittest.TestCase):
                 voice="es-MX-JorgeNeural",
                 title="Doom gana otra vez",
                 description="Doom sigue en pie.\n\n#DoctorDoom #QuePasariaSi #Marvel",
-                is_dub=True,
-                source_audio_stripped=False,
+                **dub_ok(source_audio_stripped=False),
             ),
-            "strip source audio",
+            "source_audio_stripped",
         )
 
     def test_overlapping_tts_fails(self):
         self.assert_fails_with(
-            valid_short(is_dub=True, overlapping_tts=True, source_audio_stripped=True),
-            "overlapping TTS",
+            valid_short(**dub_ok(overlapping_tts=True, tts_no_overlap_verified=False)),
+            "tts_no_overlap_verified",
         )
 
     def test_duration_mismatch_fails(self):
         self.assert_fails_with(
-            valid_short(is_dub=True, duration_delta_seconds=0.2, source_audio_stripped=True),
+            valid_short(**dub_ok(duration_delta_seconds=0.2)),
             "0.15s",
         )
 
@@ -451,18 +473,141 @@ class PrePublishCheckTests(unittest.TestCase):
                 title="Rain on Cedar Lake",
                 description="Night rain and cedar.\n\n#SleepAmbience #RainSounds #Nature",
                 is_multipart=False,
-                duration_hours=8,
+                duration_hours=9,
                 resolution="1920x1080",
                 fps=30,
                 video_bitrate_mbps=4.5,
                 paired_short=True,
             ),
-            "3 hours",
+            "3-8 hour",
         )
 
     def test_missing_manifest_exits_2(self):
         result = run_cli(Path("/tmp/does-not-exist-studio-rules.json"))
         self.assertEqual(result.returncode, 2)
+
+    def test_directory_manifest_exits_2(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            result = run_cli(Path(tmp))
+            self.assertEqual(result.returncode, 2, result.stdout + result.stderr)
+            self.assertIn("directory", result.stderr.lower())
+            self.assertNotIn("Traceback", result.stderr)
+
+    def test_pre_approval_does_not_require_owner_ok(self):
+        manifest = valid_short(owner_approved=False)
+        self.assertEqual(pre_publish_check.run_checks(manifest, stage="pre-approval"), [])
+        self.assert_fails_with(manifest, "owner_approved", stage="pre-publish")
+
+    def test_cli_pre_approval_and_pre_publish_stages(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = write_manifest(Path(tmp), "pending.json", valid_short(owner_approved=False))
+            pre_approval = run_cli(path, "--stage", "pre-approval")
+            pre_publish = run_cli(path, "--stage", "pre-publish")
+            self.assertEqual(pre_approval.returncode, 0, pre_approval.stdout + pre_approval.stderr)
+            self.assertEqual(pre_publish.returncode, 1, pre_publish.stdout + pre_publish.stderr)
+
+    def test_omitted_format_and_is_short_fails_closed(self):
+        manifest = valid_short()
+        manifest.pop("is_short")
+        manifest.pop("format")
+        self.assert_fails_with(manifest, "format")
+
+    def test_omitted_shorts_posted_today_fails_closed(self):
+        manifest = valid_short()
+        manifest.pop("shorts_posted_today")
+        self.assert_fails_with(manifest, "shorts_posted_today")
+
+    def test_null_hours_allowed_only_for_first_short(self):
+        self.assertEqual(
+            pre_publish_check.run_checks(
+                valid_short(shorts_posted_today=0, last_short_hours_ago=None)
+            ),
+            [],
+        )
+        self.assert_fails_with(
+            valid_short(shorts_posted_today=1, last_short_hours_ago=None),
+            "last_short_hours_ago",
+        )
+
+    def test_multiverso_english_voice_fails(self):
+        self.assert_fails_with(
+            valid_short(
+                channel="multiverso-que-pasaria-si",
+                voice="en-US-BrianMultilingualNeural",
+                title="Doom gana otra vez",
+                description="Doom sigue en pie.\n\n#DoctorDoom #QuePasariaSi #Marvel",
+                **dub_ok(),
+            ),
+            "Latin American Spanish",
+        )
+
+    def test_multiverso_omitted_voice_fails(self):
+        manifest = valid_short(
+            channel="multiverso-que-pasaria-si",
+            title="Doom gana otra vez",
+            description="Doom sigue en pie.\n\n#DoctorDoom #QuePasariaSi #Marvel",
+            **dub_ok(),
+        )
+        manifest.pop("voice")
+        self.assert_fails_with(manifest, "Latin American Spanish free voice")
+
+    def test_dub_omitted_verification_fields_fail_closed(self):
+        self.assert_fails_with(
+            valid_short(is_dub=True, source_audio_stripped=True),
+            "tts_no_overlap_verified",
+        )
+        self.assert_fails_with(
+            valid_short(**dub_ok(asr_cold_open_verified=False)),
+            "asr_cold_open_verified",
+        )
+
+    def test_two_line_doomsday_badge_passes(self):
+        for badge in ("DOOMSDAY / SPOILER ALERT", "DOOMSDAY\nSPOILER ALERT", "doomsday spoiler alert"):
+            errors = pre_publish_check.run_checks(
+                valid_short(is_doomsday_spoiler=True, thumbnail_text=badge)
+            )
+            self.assertEqual(errors, [], badge)
+
+    def test_spoiler_badge_true_without_text_fails(self):
+        self.assert_fails_with(
+            valid_short(spoiler_badge=True, thumbnail_text=""),
+            "non-empty",
+        )
+
+    def test_subscribe_cta_fails_studio_wide(self):
+        self.assert_fails_with(
+            valid_short(
+                channel="crossover-clash",
+                closer="Subscribe to Crossover Clash.",
+            ),
+            "Subscribe CTA",
+        )
+        self.assert_fails_with(
+            valid_short(
+                channel="stillwater-after-dark",
+                title="Rain on Cedar Lake",
+                description="Night rain and cedar.\n\n#SleepAmbience #RainSounds #Subscribe",
+            ),
+            "Subscribe CTA",
+        )
+
+    def test_comics_lane_doom_closer_text_scan(self):
+        self.assert_fails_with(
+            valid_short(
+                channel="comic-panel-recaps",
+                voice="en-US-BrianMultilingualNeural",
+                closer="Kneel before Doom.",
+            ),
+            "Doom closer",
+        )
+        self.assert_fails_with(
+            valid_short(
+                channel="comic-panel-recaps",
+                voice="en-US-BrianMultilingualNeural",
+                outro="Doctor Doom approves.",
+            ),
+            "Doom closer",
+        )
 
 
 if __name__ == "__main__":

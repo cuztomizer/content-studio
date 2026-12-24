@@ -3,7 +3,7 @@
 Canonical standing rules: [`RULES.md`](../../RULES.md). Pre-ship gate: `python3 scripts/pre_publish_check.py --manifest <release_manifest.json>`.
 
 ## Feel and identity
-StillWaterAfterDark (`@StillWaterAfterDark`) is a tranquil music, deep-sleep, and luxury ambient scenery channel. Daily output is tranquil nature ambience rotating world nature scenes with non-repeating visual compositions: a 3-hour 1080p 30 fps encode at 4–5 Mbps plus a paired vertical Short, with gentle ambient motion. Viewers leave a 3–8 hour dark-screen video, a 24/7 Live, or a 15-second cozy Short running on a bedroom TV or phone while they rest. The picture is a living luxury scene. The sound is a spatial, multi-layer soundscape. Everything on screen and in the mix is 100% original or royalty-free, with zero copyright / Content ID risk.
+StillWaterAfterDark (`@StillWaterAfterDark`) is a tranquil music, deep-sleep, and luxury ambient scenery channel. Daily output is tranquil nature ambience rotating world nature scenes with non-repeating visual compositions: a 3-hour daily default (3–8 hour overnight long-form) at 1080p 30 fps, encoded at 4–5 Mbps, plus a paired vertical Short, with gentle ambient motion. Viewers leave a 3–8 hour dark-screen video, a 24/7 Live, or a 15-second cozy Short running on a bedroom TV or phone while they rest. The picture is a living luxury scene. The sound is a spatial, multi-layer soundscape. Everything on screen and in the mix is 100% original or royalty-free, with zero copyright / Content ID risk.
 
 Account placement: **Studio Account B (Isolated — History & Experimental)**. This channel stays completely separate from flagship Marvel Studio Account A.
 
@@ -43,7 +43,7 @@ Launch #1 Luxury Alpine Christmas Chalet (fireplace + tree + falling snow), foll
 - No real-person likeness and no stolen trademarked logos.
 
 ## Visual standards
-- Long-form and Live: 16:9, **1920×1080** minimum, **3840×2160** preferred for TV, **30 fps**, clean widescreen, **no burned-in captions**. Dark-screen grade so a bedroom TV stays comfortable at night.
+- Long-form and Live: 16:9, **1920×1080** minimum, **3840×2160** preferred for TV, **30 fps**, clean widescreen, **no burned-in captions**. Daily default is **3-hour** (**3–8 hour** overnight long-form), encoded at **4–5 Mbps**. Dark-screen grade so a bedroom TV stays comfortable at night.
 - Shorts: **1080×1920**, 30 fps, 15 seconds, full-bleed 9:16, cozy crop of the same living scene.
 - Living motion only: fire, embers, snow, rain, water, lantern glow, tree lights. No hard smash cuts.
 - Thumbnails: clean, dark-screen, cozy, readable on TVs. Shorts thumbnails keep every title word and key visual inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame.
