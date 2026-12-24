@@ -2,7 +2,7 @@
 
 Lightweight Markdown wiki for studio bots. Plain pages in git are the single source of truth. Update them through pull requests. No vector database is required to read or maintain this wiki.
 
-This folder is public-safe. Pages name channels, handles, Studio Account labels, and Vault labels only. Actual phone numbers, emails, vault IDs, tokens, and internal bot IDs stay in the owner's private Vault.
+This folder is public-safe. Pages name channels, handles, Studio Account labels, and neutral phone labels only. Actual phone numbers, personal labels, emails, vault IDs, tokens, and internal bot IDs stay in the owner's private Vault.
 
 ## How this wiki works
 
@@ -10,7 +10,7 @@ This folder is public-safe. Pages name channels, handles, Studio Account labels,
 2. Treat git as the source of truth. If a wiki page and a locked studio doc disagree, the locked doc wins until a PR updates both.
 3. Change a page by opening a PR. Do not keep a private copy of slot counts, verification dates, or other operating facts.
 4. Link to existing docs, evals, and playbooks. Do not copy those files into `wiki/`.
-5. Keep every page public-safe. Use Vault labels such as `Gabriel mobile`, `Sheyla's phone`, and `Business`. Never paste a raw phone number into this repo.
+5. Keep every page public-safe. Use neutral labels such as `Phone A` (Primary Personal), `Phone B` (Secondary Personal), and `Phone C` (Business). Never paste a raw phone number or a personal phone label into this repo.
 
 Arbiter's Mongo + Qdrant layer remains the learning store for metrics and retrieval. This wiki is the Markdown map studio bots can open without that layer. Architecture: [`docs/ARCHITECTURE.md`](../docs/ARCHITECTURE.md).
 

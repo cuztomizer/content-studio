@@ -4,6 +4,7 @@
 The scanner looks for:
 - private mailbox addresses (gmail, hotmail, and similar), except synthetic
   example.com fixtures and GitHub noreply addresses
+- raw US / E.164 phone numbers
 - vault IDs
 - API keys and tokens
 - bot UUIDs
@@ -72,6 +73,34 @@ UUID_RE = re.compile(
     r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b",
     re.IGNORECASE,
 )
+# E.164 (+ and 8-15 digits) plus formatted or bare US/NANP numbers.
+# Separators are required for most US matches so channel IDs, SHAs, epochs,
+# and ordinary numeric IDs do not trip the scanner.
+E164_PHONE_RE = re.compile(r"(?<!\w)\+[1-9]\d{7,14}(?!\w)")
+US_FORMATTED_PHONE_RE = re.compile(
+    r"""(?x)
+    (?<![0-9A-Za-z])
+    (?:\+?1[\s.-]?)?
+    (?:
+        \(\s*[2-9]\d{2}\s*\)
+        |
+        [2-9]\d{2}
+    )
+    [\s.-]
+    [2-9]\d{2}
+    [\s.-]
+    \d{4}
+    (?![0-9A-Za-z])
+    """
+)
+US_BARE_PHONE_RE = re.compile(
+    r"(?<![0-9A-Za-z+])(?:1)?([2-9]\d{2}[2-9]\d{6})(?![0-9A-Za-z])"
+)
+# Reserved NANP fiction range (555-0100 through 555-0199) and INT_MAX, which
+# appears in vendored API docs as a seed bound rather than a phone number.
+ALLOWED_PHONE_DIGIT_VALUES = {
+    "2147483647",
+}
 VAULT_ASSIGN_RE = re.compile(
     r"(?i)\b(?:vault[_-]?id|1password[_-]?vault(?:[_-]?id)?)\b\s*[:=]\s*['\"]?([A-Za-z0-9._-]{8,})"
 )
@@ -264,6 +293,30 @@ def is_synthetic_uuid(value: str) -> bool:
     return any(marker in lowered for marker in SYNTHETIC_UUID_MARKERS)
 
 
+def phone_digits(value: str) -> str:
+    return re.sub(r"\D", "", value)
+
+
+def is_allowed_phone_number(value: str) -> bool:
+    digits = phone_digits(value)
+    if digits in ALLOWED_PHONE_DIGIT_VALUES:
+        return True
+    national = digits[1:] if len(digits) == 11 and digits.startswith("1") else digits
+    # NANP reserves 555-0100 through 555-0199 for fiction and documentation.
+    return len(national) == 10 and national[3:6] == "555" and national[6:8] == "01"
+
+
+def iter_phone_matches(line: str) -> Iterable[str]:
+    seen: set[tuple[int, int]] = set()
+    for pattern in (E164_PHONE_RE, US_FORMATTED_PHONE_RE, US_BARE_PHONE_RE):
+        for match in pattern.finditer(line):
+            span = match.span()
+            if span in seen:
+                continue
+            seen.add(span)
+            yield match.group(0)
+
+
 def redact(value: str) -> str:
     if len(value) <= 8:
         return "***"
@@ -284,6 +337,13 @@ def scan_text(path: str, text: str) -> list[Finding]:
                 findings.append(
                     Finding(path, line_no, "private_email", f"mailbox address {redact(email)}")
                 )
+
+        for phone in iter_phone_matches(line):
+            if is_allowed_phone_number(phone):
+                continue
+            findings.append(
+                Finding(path, line_no, "phone_number", f"phone number {redact(phone)}")
+            )
 
         vault_match = VAULT_ASSIGN_RE.search(line)
         if vault_match and not is_placeholder(vault_match.group(1)):
@@ -517,9 +577,9 @@ def scan_diff(root: Path, base_ref: str) -> list[Finding]:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description=(
-            "Scan tracked files and optional PR diffs for private emails, vault IDs, "
-            "tokens, bot UUIDs, revenue, and earnings. Channel-level watch-hour "
-            "totals in docs/data.json are allowed."
+            "Scan tracked files and optional PR diffs for private emails, phone "
+            "numbers, vault IDs, tokens, bot UUIDs, revenue, and earnings. "
+            "Channel-level watch-hour totals in docs/data.json are allowed."
         )
     )
     parser.add_argument(

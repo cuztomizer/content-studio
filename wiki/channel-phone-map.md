@@ -1,10 +1,10 @@
 # Channel phone-verification map
 
-Label-only map of YouTube phone verification for studio channels. This file tracks **Vault labels and slot counts only**.
+Label-only map of YouTube phone verification for studio channels. This file tracks **neutral Vault labels and slot counts only**.
 
 Last updated: Dec 23, 2026.
 
-This file is public-safe. It names channels, handles, and Vault labels. It contains **no raw phone numbers, emails, vault IDs, tokens, or internal bot IDs**.
+This file is public-safe. It names channels, handles, and neutral phone labels. It contains **no raw phone numbers, personal or family phone labels, emails, vault IDs, tokens, or internal bot IDs**.
 
 ## YouTube Intermediate Features rule
 
@@ -22,34 +22,34 @@ Account placement is a separate map: [`docs/ACCOUNT_GROUPINGS.md`](../docs/ACCOU
 
 ## Privacy rule
 
-Actual phone numbers live strictly in the owner's private Vault. This public repo records:
+Actual phone numbers and personal labels live strictly in the owner's private Vault. This public repo records:
 
-- the Vault label (`Gabriel mobile`, `Sheyla's phone`, `Business`)
+- the neutral label (`Phone A`, `Phone B`, `Phone C`)
 - which channels used a slot on that label
 - slots left
 - verification dates when they are known
 
-Never write a phone number, recovery email, vault ID, or SMS code into this file, a PR, a commit message, or a review comment.
+Never write a phone number, personal or family phone label, recovery email, vault ID, or SMS code into this file, a PR, a commit message, or a review comment.
 
 ## Current Phone-to-Channel Slot Map
 
 As of Dec 23, 2026.
 
-| Vault label | Verified channels | Slots left | Notes |
+| Neutral label | Verified channels | Slots left | Notes |
 |---|---|---|---|
-| `Gabriel mobile` (Vault) | `Multiverse What Ifs` (`@MultiverseWhatIfs`) | `1` | Confirm whether `Nuvo Cuts` used the second slot before assigning the remaining slot |
-| `Sheyla's phone` | `StillWaterAfterDark` (`@StillWaterAfterDark`, verified Dec 22, 2026) | `1` | One slot remains on this label |
-| `Business` (Vault, added Dec 22, 2026) | None logged yet | `2` | Recommended for `Comics Lane Truth` (slot 1) and `Multiverso ¿Qué Pasaría Si?` (slot 2) |
+| `Phone A` (Primary Personal) | `Multiverse What Ifs` (`@MultiverseWhatIfs`) | `1` | Confirm whether `Nuvo Cuts` used slot 2 |
+| `Phone B` (Secondary Personal) | `StillWaterAfterDark` (`@StillWaterAfterDark`, verified Dec 22, 2026) | `1` | One slot remains on this label |
+| `Phone C` (Business, added Dec 22, 2026) | None logged yet | `2` | Recommended for `Comics Lane Truth` (slot 1) and `Multiverso ¿Qué Pasaría Si?` (slot 2) |
 
 ## Current Channel Verification Status
 
 | Channel | Handle | Status | Notes |
 |---|---|---|---|
-| [Multiverse What Ifs](../channels/multiverse-what-ifs/README.md) | `@MultiverseWhatIfs` | Verified (`Gabriel mobile`) | Custom thumbnails and >15 min enabled |
-| [StillWaterAfterDark](../channels/stillwater-after-dark/README.md) | `@StillWaterAfterDark` | Verified (`Sheyla's phone`, Dec 22, 2026) | Custom thumbnails and >15 min enabled |
-| [Comics Lane Truth](../channels/comic-panel-recaps/README.md) | `@comicslanetruth` | **Not verified** | Blocked on custom thumbnails and >15 min (needed for FULL STORY mega-cuts). Assign `Business` slot 1 |
-| [Multiverso ¿Qué Pasaría Si?](../channels/multiverso-que-pasaria-si/README.md) | `@MultiversoQuePasariaSi` | **Not verified** | Blocked on custom thumbnails and pinned comments. Assign `Business` slot 2 |
-| [Crossover Clash](../channels/crossover-clash/README.md) | `@CrossoverClashes` | **Not verified** | Channel halted Dec 23, 2026 |
+| [Multiverse What Ifs](../channels/multiverse-what-ifs/README.md) | `@MultiverseWhatIfs` | Verified (`Phone A`) | Custom thumbnails and >15 min enabled |
+| [StillWaterAfterDark](../channels/stillwater-after-dark/README.md) | `@StillWaterAfterDark` | Verified (`Phone B`, Dec 22, 2026) | Custom thumbnails and >15 min enabled |
+| [Comics Lane Truth](../channels/comic-panel-recaps/README.md) | `@comicslanetruth` | **Not verified** | Blocked on custom thumbnails and >15 min (needed for FULL STORY mega-cuts). Assign `Phone C` slot 1 |
+| [Multiverso ¿Qué Pasaría Si?](../channels/multiverso-que-pasaria-si/README.md) | `@MultiversoQuePasariaSi` | **Not verified** | Blocked on custom thumbnails and pinned comments. Assign `Phone C` slot 2 |
+| [Crossover Clash](../channels/crossover-clash/README.md) | `@CrossoverClashes` | **Not verified** | Halted (Dec 23, 2026 — format overhaul pending) |
 | [Nuvo Cuts](../channels/nuvo-cuts/README.md) | `@Nuvocuts` | On hold | Verification phone unconfirmed |
 | [History After Dark with Scarlett](../channels/history-after-dark/README.md) | `@scarlettafterdk` | Paused | Verification phone unconfirmed |
 
@@ -57,13 +57,13 @@ As of Dec 23, 2026.
 
 Whenever a channel is phone-verified:
 
-1. Confirm the Vault label used. Do not record the phone number.
+1. Confirm the neutral Vault label used (`Phone A`, `Phone B`, or `Phone C`). Do not record the phone number or a personal label.
 2. Open a PR that updates [`wiki/channel-phone-map.md`](channel-phone-map.md):
    - add the channel to that label's verified list
    - decrement **Slots left**
-   - set the channel row to **Verified**, with the Vault label and verification date
+   - set the channel row to **Verified**, with the neutral label and verification date
    - clear any "assign slot" recommendation that the new verification consumed
 3. Keep the PR public-safe. The independent [PR Reviewer](../personas/pr-reviewer.md) checks CI and the privacy gate before merge.
-4. If a slot count is uncertain (for example whether `Nuvo Cuts` used `Gabriel mobile`'s second slot), leave the open question in **Notes** until it is confirmed.
+4. If a slot count is uncertain (for example whether `Nuvo Cuts` used `Phone A` slot 2), leave the open question in **Notes** until it is confirmed.
 
 Wiki home: [`wiki/index.md`](index.md).

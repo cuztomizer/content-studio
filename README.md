@@ -45,7 +45,7 @@ scripts/
   validate_beats.py    fail a video build without valid 1-to-1 beats.json sync
   sync_qa_sheet.py     generate sync_qa_sheet.png with the spoken sentence under each frame
   shippable_gate.py    refuse shippable status unless all three beat-sync gates pass
-  check_privacy.py     fail CI on private emails, vault IDs, tokens, or bot UUIDs
+  check_privacy.py     fail CI on private emails, phone numbers, vault IDs, tokens, or bot UUIDs
   validate_evals.py    validate the Tests & Evals registry (`docs/evals.json`)
   refresh_references.py  re-read public numbers for the reference library and re-rank it
 tests/
