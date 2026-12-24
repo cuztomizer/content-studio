@@ -40,6 +40,18 @@ def sample_vault_id() -> str:
     return "vaultid" + "fixture01"
 
 
+def sample_us_phone() -> str:
+    return "-".join(("305", "201", "2345"))
+
+
+def sample_e164_phone() -> str:
+    return "+" + "1" + "305" + "201" + "2345"
+
+
+def sample_bare_us_phone() -> str:
+    return "305" + "201" + "2345"
+
+
 def sample_password() -> str:
     return "fixture" + "Pass99"
 
@@ -99,6 +111,52 @@ class CheckPrivacyTests(unittest.TestCase):
         self.assertEqual(findings[0].kind, "private_email")
         self.assertNotIn(private_mailbox(), findings[0].render())
 
+    def test_formatted_us_phone_is_rejected(self):
+        findings = check_privacy.scan_text(
+            "wiki/channel-phone-map.md",
+            "owner phone " + sample_us_phone() + "\n",
+        )
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].kind, "phone_number")
+        self.assertNotIn(sample_us_phone(), findings[0].render())
+
+    def test_e164_phone_is_rejected(self):
+        findings = check_privacy.scan_text(
+            "wiki/index.md",
+            "call " + sample_e164_phone() + "\n",
+        )
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].kind, "phone_number")
+        self.assertNotIn(sample_e164_phone(), findings[0].render())
+        plus_one = check_privacy.scan_text(
+            "wiki/index.md",
+            "call +1 " + sample_us_phone() + "\n",
+        )
+        self.assertEqual(len(plus_one), 1)
+        self.assertEqual(plus_one[0].kind, "phone_number")
+
+    def test_bare_us_phone_is_rejected(self):
+        findings = check_privacy.scan_text(
+            "docs/leak.md",
+            "number " + sample_bare_us_phone() + "\n",
+        )
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].kind, "phone_number")
+
+    def test_phone_false_positives_are_allowed(self):
+        samples = (
+            "Channel ID `UC0sx8Nhw-RDfvFj2TK7yDmg`",
+            "commit b1393a4fba8f45cf6d769021510ba047d10c14eb",
+            "uploaded_epoch: 1796163678",
+            "refreshed Dec 23, 2026 6:48 PM ET",
+            "seed maximum 2147483647",
+            "video id dQw4w9WgXcQ",
+            'text="Call 1-800-555-0123 on 01/15/2026"',
+        )
+        for line in samples:
+            findings = check_privacy.scan_text("docs/ACCOUNT_GROUPINGS.md", line + "\n")
+            self.assertEqual(findings, [], line)
+
     def test_vault_id_assignment_is_rejected(self):
         findings = check_privacy.scan_text(
             "docs/leak.md",
@@ -137,6 +195,16 @@ class CheckPrivacyTests(unittest.TestCase):
     def test_bot_uuid_in_studio_file_is_rejected(self):
         findings = check_privacy.scan_text(
             "personas/pr-reviewer.md",
+            "bot id " + sample_bot_uuid() + "\n",
+        )
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0].kind, "bot_uuid")
+
+    def test_wiki_pages_are_studio_owned(self):
+        self.assertTrue(check_privacy.is_studio_owned("wiki/index.md"))
+        self.assertTrue(check_privacy.is_studio_owned("wiki/channel-phone-map.md"))
+        findings = check_privacy.scan_text(
+            "wiki/channel-phone-map.md",
             "bot id " + sample_bot_uuid() + "\n",
         )
         self.assertEqual(len(findings), 1)

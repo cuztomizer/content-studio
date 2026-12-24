@@ -5,7 +5,7 @@
 | Handle | [@scarlettafterdk](https://www.youtube.com/channel/UCOeJJOUjCIfP3jWyQg1xHig) |
 | Channel ID | `UCOeJJOUjCIfP3jWyQg1xHig` |
 | Platforms | YouTube Shorts · Instagram @scarlettafterdk · X @scarlettafterdk · TikTok @scarlettvale439 |
-| Status | Active |
+| Status | Paused |
 | Studio | History Studio |
 | Focus | Educational history and geography myth-busting Shorts hosted by **Scarlett Vale**, an original adult AI presenter (about 28, not based on any real person) |
 | Joined YouTube | Nov 28, 2026 |

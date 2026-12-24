@@ -13,12 +13,12 @@ Each channel (or studio brand) gets its own folder with the same core files:
 | Folder | Channel | Status |
 |---|---|---|
 | [multiverse-what-ifs](multiverse-what-ifs/README.md) | Multiverse What Ifs (@MultiverseWhatIfs) | Active |
-| [crossover-clash](crossover-clash/README.md) | Crossover Clash (@CrossoverClashes) | Active, self-contained channel bot; posts need Gabriel's OK |
+| [crossover-clash](crossover-clash/README.md) | Crossover Clash (@CrossoverClashes) | Halted (Dec 23, 2026 — format overhaul pending) |
 | [multiverso-que-pasaria-si](multiverso-que-pasaria-si/README.md) | Multiverso ¿Qué Pasaría Si? (@MultiversoQuePasariaSi) | Active, Spanish dubs on the 4-station line |
 | [nuvo-cuts](nuvo-cuts/README.md) | Nuvo Cuts (@Nuvocuts) | On hold |
 | [comic-panel-recaps](comic-panel-recaps/README.md) | Comics Lane Truth (@comicslanetruth) | Live: real-comic-panel Shorts on the 4-station line |
 | [miami-moms](miami-moms/README.md) | Miami Moms (Sheyla's local parenting brand) | Active brand |
-| [history-after-dark](history-after-dark/README.md) | History After Dark with Scarlett (@scarlettafterdk) | Active |
+| [history-after-dark](history-after-dark/README.md) | History After Dark with Scarlett (@scarlettafterdk) | Paused |
 | [stillwater-after-dark](stillwater-after-dark/README.md) | StillWaterAfterDark (@StillWaterAfterDark) | Active (Launching). Isolated on Studio Account B (Isolated — History & Experimental) |
 | [flipped-classics](flipped-classics/README.md) | Flipped Classics (@FlippedClassics) | Terminated on YouTube |
 | [untold-files](untold-files/README.md) | Untold Files (Instagram & X @getuntoldfiles) | Active brand, no YouTube yet |

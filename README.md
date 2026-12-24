@@ -45,7 +45,7 @@ scripts/
   validate_beats.py    fail a video build without valid 1-to-1 beats.json sync
   sync_qa_sheet.py     generate sync_qa_sheet.png with the spoken sentence under each frame
   shippable_gate.py    refuse shippable status unless all three beat-sync gates pass
-  check_privacy.py     fail CI on private emails, vault IDs, tokens, or bot UUIDs
+  check_privacy.py     fail CI on private emails, phone numbers, vault IDs, tokens, or bot UUIDs
   validate_evals.py    validate the Tests & Evals registry (`docs/evals.json`)
   refresh_references.py  re-read public numbers for the reference library and re-rank it
 tests/
@@ -86,6 +86,9 @@ channels/
   untold-files/
 handoffs/              async notes between Content Creation Lead and Claude/Arbiter
   README.md, to-arbiter/, from-arbiter/
+wiki/                  Markdown LLM wiki for studio bots (git as source of truth)
+  index.md             wiki entry point
+  channel-phone-map.md label-only YouTube phone-verification slot map
 docs/                  GitHub Pages observability dashboard + studio docs
   index.html, data.json, evals.json
   tests-and-evals.md   format-experiment workflow, metric windows, and verdicts
@@ -105,6 +108,7 @@ scripts/
 Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity, tone, visual/audio standards, Do's and Don'ts) and `RUNBOOK.md` (step-by-step production through approval and publishing). Production channels also lock machine-readable rules in `channel.json` (closer, voices, video, audio, dub, approval).
 
 ## Studio docs
+- [Studio wiki](wiki/index.md): Markdown LLM wiki entry point for studio bots. Label-only YouTube phone-verification map: [wiki/channel-phone-map.md](wiki/channel-phone-map.md).
 - [Channel & Account Groupings](docs/ACCOUNT_GROUPINGS.md): which channels share a Google account (non-PII labels only), the terminated-account case study, and the Account Isolation Rule.
 - [Studio Strategy Lock (Dec 22, 2026)](docs/STUDIO_STRATEGY.md): daily long-form cadence, per-channel 1,000 subscribers plus the 4,000/8,000 watch-hour and Shorts-view bars, comic-panel reuse flywheel, chapter retention, story-specific Shorts closers, dropped Subscribe CTAs, short titles, desktop-safe thumbnails, paired-episode pumps, and X-Men '92 / '97 clips.
 - [YouTube Growth & Monetization Playbook](docs/YOUTUBE_GROWTH_PLAYBOOK.md): combined 3-video study of packaging, hooks, retention, cadence, and per-channel scriptwriting application. Standing reference for Script & Story.

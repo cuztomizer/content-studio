@@ -5,7 +5,7 @@
 | Handle | @CrossoverClashes |
 | Channel ID | `UCp8SHsP4AfOUDWulrz1nRyQ` |
 | Platform | YouTube Shorts and long-form |
-| Status | Active |
+| Status | Halted (Dec 23, 2026 — format overhaul pending) |
 | Production | Self-contained channel bot. Crossover Clash is the remaining self-contained channel and is not on the shared 4-station production line |
 | Focus | Marvel vs DC "Who Wins?" battle Shorts and long-form, separate from Multiverse What Ifs |
 | Schedule | 2 Shorts/day at 7:00 AM ET and 5:00 PM ET; at least 8 hours between Shorts; at least 1 long-form/day, ramping to 1–2/day |

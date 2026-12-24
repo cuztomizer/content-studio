@@ -10,7 +10,7 @@ Last updated: Dec 23, 2026.
 |---|---|---|---|
 | [Multiverse What Ifs](../channels/multiverse-what-ifs/README.md) | @MultiverseWhatIfs | Active | Flagship; Marvel what-if battles, recaps and stories |
 | [Multiverso ¿Qué Pasaría Si?](../channels/multiverso-que-pasaria-si/README.md) | @MultiversoQuePasariaSi | Active | Spanish dubs of Multiverse What Ifs |
-| [Crossover Clash](../channels/crossover-clash/README.md) | @CrossoverClashes | Active | Crossover battles; posts need Gabriel's OK |
+| [Crossover Clash](../channels/crossover-clash/README.md) | @CrossoverClashes | Halted (Dec 23, 2026 — format overhaul pending) | Crossover battles; posts need Gabriel's OK |
 | [Nuvo Cuts](../channels/nuvo-cuts/README.md) | @Nuvocuts | On hold | Clips and original story series |
 | [Untold Files](../channels/untold-files/README.md) | @getuntoldfiles (Instagram & X) | Active brand | Hollywood Studio; shares this account by choice; no YouTube channel yet |
 | [Comics Lane Truth](../channels/comic-panel-recaps/README.md) | [@comicslanetruth](https://www.youtube.com/@comicslanetruth) | Live | Real-comic-panel Shorts and daily long-form. Channel ID `UC0sx8Nhw-RDfvFj2TK7yDmg`. Upstream source of the comic-panel reuse flywheel. Shorts end with a story-specific closer, no Subscribe CTA, and no Doom closer |
@@ -48,4 +48,4 @@ Both channels lived on one shared Google account. When Google terminated that ac
 
 **Experimental, new or higher-risk channels must never share a Google account with flagship active channels.** A Google account termination takes down every channel on that account at once, as the Terminated Legacy Account above shows. New studios (Music, News) and unproven channels start on their own dedicated account, so a strike or termination on one account cannot reach the flagship hub.
 
-See also: [ARCHITECTURE.md](ARCHITECTURE.md).
+See also: [ARCHITECTURE.md](ARCHITECTURE.md) and the label-only [channel phone-verification map](../wiki/channel-phone-map.md).
