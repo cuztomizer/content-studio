@@ -23,7 +23,7 @@ Comics Lane Truth stays on real `marvelcomicsapp.com` panels, face-safe framing,
 2. Name the channel, handle, and format (`Short` or `Long-form`).
 3. Write one **hypothesis**: what changes, and which public result should move.
 4. Name the **control / baseline**: the current live videos the test is judged against, with public URLs.
-5. If a reference video inspired the format, log its public URL, title, channel, and the public snapshot used when the test opened.
+5. If a reference video inspired the format, log its public URL, title, channel, and the public snapshot used when the test opened. Reference URLs may be a public YouTube Short/watch link or a public Instagram Reel.
 6. List **variables tested**. Change only those variables on the test video.
 7. List **held constant** so the comparison stays fair: same channel, same canon source, same approval gate, same cadence window.
 8. Set `status` to `planned` or `in_progress`. Leave `verdict` as `null`.
@@ -129,13 +129,25 @@ Pending numbers render as `—`. Studio-only fields stay `—` on the public pag
 - Public view and like counts are allowed.
 - Reference snapshots use public titles, URLs, durations, and view counts only.
 
-## Current seed
+## Current tests
 
 **EVAL-001** is open on Comics Lane Truth (`@comicslanetruth`): a ComicsThe1ne-style rapid real-panel Short. Status is `in_progress` while Test #1 is built for review. Metric windows stay `null` until that Short publishes.
+
+**EVAL-002** is planned on Comics Lane Truth (`@comicslanetruth`): a 60–90s standalone canon **OP Upgrade** Short modeled on `@marvelxdc01`'s Instagram Reel [*Iron man made his greatest suit ever*](https://www.instagram.com/reel/DeSDMQRPRkC/) (94s, 1080×1920, 60 fps). Status is `planned`. The pilot Short is queued on the 4-station production line.
+
+Hypothesis: strict 1-to-1 beat-to-panel cuts every 1.5–2.5s, continuous Ken Burns pan/zoom, impact camera shakes on heavy hits, 1–2 word all-caps pop-in captions in the center third, and full-page-width vertical comic framing (no horizontal cropping; surrounding page panels fill top/bottom instead of blur or black bars) will outperform Comics Lane Truth baseline Shorts and `EVAL-001` on retention, average % viewed, and 48h/7d views.
+
+Story arc: weird/high-curiosity 0.0s premise → rapid 3-hero power test montage → twist/threat → payoff armor/power reveal. Straight Marvel comic canon, real comic panels, $0 AI video cost.
+
+Audio: driving orchestral bed matching Comics Lane Truth's style. Impact SFX stay **off** for this pilot and remain a named follow-up controlled variable against that dry orchestral baseline. `EVAL-001` used dry narration with zero music and zero SFX, so `EVAL-002` audio matches the live channel bed rather than `EVAL-001`.
+
+Success metrics: swipe-away / stayed-to-watch %, average view duration and average % viewed (Studio-only, stay `null` here), public likes and comments, and public 48h/7d views. The registry still logs the locked 24h / 72h / 7d windows. Reference breakdown: [`wiki/references/marvelxdc01-mysterium-reel.md`](../wiki/references/marvelxdc01-mysterium-reel.md).
 
 ## Related docs
 
 - [Studio Strategy Lock](STUDIO_STRATEGY.md)
 - [Comics Lane Truth Runbook](../channels/comic-panel-recaps/RUNBOOK.md)
 - [Observability dashboard](https://cuztomizer.github.io/content-studio/)
+- [Studio wiki](../wiki/index.md)
+- [marvelxdc01 Mysterium Reel reference](../wiki/references/marvelxdc01-mysterium-reel.md)
 - [Interim Architecture](ARCHITECTURE.md)

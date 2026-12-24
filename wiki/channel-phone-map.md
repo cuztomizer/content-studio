@@ -1,3 +1,8 @@
+---
+title: Channel phone-verification map
+tags: [wiki, youtube, phone-verification, operations]
+---
+
 # Channel phone-verification map
 
 Label-only map of YouTube phone verification for studio channels. This file tracks **neutral Vault labels and slot counts only**.

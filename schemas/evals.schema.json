@@ -148,7 +148,15 @@
         "reference": {
           "type": "object",
           "required": ["url", "channel", "title"],
-          "additionalProperties": true
+          "additionalProperties": true,
+          "properties": {
+            "url": {
+              "type": "string",
+              "description": "Public YouTube Short/watch URL or public Instagram Reel URL."
+            },
+            "channel": { "type": "string" },
+            "title": { "type": "string" }
+          }
         },
         "baseline": {
           "type": "object",

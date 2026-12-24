@@ -50,6 +50,7 @@ class EvalRegistryTests(unittest.TestCase):
         registry = load_registry()
         tests = {row["id"]: row for row in registry["tests"]}
         self.assertIn("EVAL-001", tests)
+        self.assertIn("EVAL-002", tests)
         seed = tests["EVAL-001"]
         self.assertEqual(seed["title"], "ComicsThe1ne-Style Rapid Real-Panel Short")
         self.assertEqual(seed["channel"], "Comics Lane Truth")
@@ -86,6 +87,50 @@ class EvalRegistryTests(unittest.TestCase):
                 ):
                     self.assertIsNone(snapshot[field], f"{window}.{side}.{field}")
 
+    def test_eval_002_planned_op_upgrade(self):
+        registry = load_registry()
+        tests = {row["id"]: row for row in registry["tests"]}
+        seed = tests["EVAL-002"]
+        self.assertEqual(seed["title"], "Comics Lane Truth OP Upgrade Canon Short")
+        self.assertEqual(seed["channel"], "Comics Lane Truth")
+        self.assertEqual(seed["handle"], "@comicslanetruth")
+        self.assertEqual(seed["status"], "planned")
+        self.assertIn("4-station production line", seed["status_note"])
+        self.assertIsNone(seed["verdict"])
+        self.assertEqual(seed["reference"]["url"], "https://www.instagram.com/reel/DeSDMQRPRkC/")
+        self.assertEqual(seed["reference"]["channel"], "@marvelxdc01")
+        self.assertEqual(seed["reference"]["title"], "Iron man made his greatest suit ever")
+        self.assertEqual(seed["reference"]["duration_s"], 94.2)
+        self.assertIn("1.5–2.5s", seed["hypothesis"])
+        self.assertIn("full-page-width", seed["hypothesis"])
+        self.assertGreaterEqual(len(seed["variables_tested"]), 6)
+        self.assertFalse(seed["audio_variable"]["sfx_tested_in_this_eval"])
+        self.assertIn("zero SFX", seed["audio_variable"]["impact_sfx"])
+        baseline_urls = [video["url"] for video in seed["baseline"]["videos"]]
+        self.assertIn("https://youtube.com/shorts/pTj6FBYPHDQ", baseline_urls)
+        self.assertIn("https://youtube.com/shorts/TuOx6i7xtXc", baseline_urls)
+        self.assertTrue(any(video["label"] == "EVAL-001" for video in seed["baseline"]["videos"]))
+        self.assertIsNone(seed["test_video"]["url"])
+        for window in ("24h", "72h", "7d"):
+            for side in ("test", "baseline"):
+                snapshot = seed["metrics"][window][side]
+                for field in (
+                    "captured_at_et",
+                    "views",
+                    "likes",
+                    "stayed_to_watch_pct",
+                    "avg_pct_viewed",
+                    "subs_gained",
+                ):
+                    self.assertIsNone(snapshot[field], f"{window}.{side}.{field}")
+
+    def test_instagram_reference_url_is_accepted(self):
+        data = load_registry()
+        eval_002 = next(row for row in data["tests"] if row["id"] == "EVAL-002")
+        eval_002["reference"]["url"] = "https://www.instagram.com/reel/DeSDMQRPRkC/"
+        errors = validate_evals.validate_registry(data)
+        self.assertEqual(errors, [])
+
     def test_docs_explain_the_eval_workflow(self):
         text = DOCS_PATH.read_text(encoding="utf-8")
         for phrase in (
@@ -101,6 +146,8 @@ class EvalRegistryTests(unittest.TestCase):
             "iterate",
             "drop",
             "EVAL-001",
+            "EVAL-002",
+            "OP Upgrade",
             "Studio-only",
         ):
             self.assertIn(phrase, text)

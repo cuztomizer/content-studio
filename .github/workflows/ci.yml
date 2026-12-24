@@ -39,6 +39,11 @@ jobs:
       - name: Validate Tests & Evals registry
         run: python3 scripts/validate_evals.py
 
+      - name: Check wiki RAG index freshness
+        run: |
+          python3 scripts/wiki_rag.py check
+          python3 scripts/wiki_rag.py query "mysterium framing eval" --top-k 5 --json >/dev/null
+
       - name: Beat-sync validator CLIs expose failing exits
         run: |
           python3 scripts/validate_beats.py --help >/dev/null
