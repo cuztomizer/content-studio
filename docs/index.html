@@ -237,12 +237,24 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 .b-drop{background:rgba(239,68,68,.15);color:var(--bad)}
 @media(max-width:1000px){.eval-sum,.eval-split{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.eval-sum,.eval-split{grid-template-columns:1fr}}
+a.card-link{color:inherit;text-decoration:none;display:block}
+a.card-link:hover{text-decoration:none}
+a.card-link .card{height:100%;transition:border-color .15s,transform .15s}
+a.card-link:hover .card,a.card-link:focus-visible .card{border-color:var(--accent2)}
+.chan-nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.chan-nav a{border:1px solid var(--line);background:var(--panel2);border-radius:999px;padding:5px 12px;font-size:.82rem;color:var(--text)}
+.chan-nav a:hover,.chan-nav a.on{background:var(--accent);border-color:var(--accent);color:#fff;text-decoration:none}
+.style-sum{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 14px}
+.b-style{background:rgba(124,92,255,.16);color:#c4b5fd}
+[data-theme=light] .b-style{background:rgba(91,61,245,.12);color:#4c1d95}
+@media(max-width:1000px){.style-sum{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.style-sum{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="bar">
   <div class="logo"><span>Content Studio</span> · Observability</div>
-  <nav><a href="#monetization">Monetization</a><a href="#revenue">RPM &amp; Revenue</a><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#competition">3-vs-1 Eval</a><a href="#evals">Tests &amp; Evals</a><a href="#skills">Skills</a></nav>
+  <nav><a href="#monetization">Monetization</a><a href="#revenue">RPM &amp; Revenue</a><a href="#channels">Channels</a><a href="#styles">Style Types</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#competition">3-vs-1 Eval</a><a href="#evals">Tests &amp; Evals</a><a href="#skills">Skills</a></nav>
   <div class="spacer"></div>
   <a href="https://github.com/cuztomizer/content-studio" target="_blank" rel="noopener">Repo ↗</a>
   <button id="themeBtn" aria-label="Toggle theme">☀ Light</button>
@@ -272,6 +284,8 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
   </table></div>
 
   <h2 id="channels">Channel Performance &amp; Observability</h2>
+  <div class="note" id="channelNavNote"><b>Dedicated channel pages:</b> click a channel card or chip to open that channel's observability page, with style-type comparison, like rate, and per-video subscriber acquisitions.</div>
+  <div class="chan-nav" id="channelNav"></div>
   <div class="grid" id="channelCards"></div>
   <div class="charts">
     <div class="chart"><h4>Subscribers by channel</h4><canvas id="cSubs"></canvas></div>
@@ -302,21 +316,36 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
   </div>
 
 
+  <h2 id="styles">Style Type Comparison <small>studio-wide · which styles drive engagement vs breakout views</small></h2>
+  <div class="note" id="styleBasis"></div>
+  <div class="style-sum" id="styleSummary"></div>
+  <div class="tablewrap"><table id="styleTable">
+    <thead><tr>
+      <th>Style Type</th><th class="num">Videos</th><th class="num">Avg views</th>
+      <th class="num">Avg like rate %</th><th class="num">Avg net subs / launch</th>
+    </tr></thead><tbody></tbody>
+  </table></div>
+
   <h2 id="videos">Video Performance <small id="videoCount"></small></h2>
   <div class="toolbar">
     <input id="q" type="search" placeholder="Search titles…" style="min-width:220px">
     <select id="chFilter"><option value="">All channels</option></select>
+    <select id="styleFilter"><option value="">All style types</option></select>
     <select id="sortSel">
       <option value="published:desc">Newest first</option>
       <option value="views:desc">Most views</option>
       <option value="likes:desc">Most likes</option>
+      <option value="like_rate_pct:desc">Highest like rate</option>
+      <option value="net_subscribers:desc">Most net subscribers</option>
       <option value="comments:desc">Most comments</option>
     </select>
   </div>
   <div class="tablewrap"><table id="vtable">
     <thead><tr>
-      <th data-k="title">Title</th><th data-k="channel">Channel</th><th data-k="published">Published (ET)</th>
-      <th data-k="views" class="num">Views</th><th data-k="likes" class="num">Likes</th><th data-k="comments" class="num">Comments</th><th>Link</th>
+      <th data-k="title">Title</th><th data-k="channel">Channel</th><th data-k="style_type">Style Type</th><th data-k="published">Published (ET)</th>
+      <th data-k="views" class="num">Views</th><th data-k="likes" class="num">Likes</th><th data-k="like_rate_pct" class="num">Like Rate %</th>
+      <th data-k="subscribers_gained" class="num">Subs gained</th><th data-k="subscribers_lost" class="num">Subs lost</th><th data-k="net_subscribers" class="num">Net subs</th>
+      <th data-k="comments" class="num">Comments</th><th>Link</th>
     </tr></thead><tbody></tbody>
   </table></div>
 
@@ -344,6 +373,17 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 <footer id="foot"></footer>
 <script>
 const fmt = n => (n===null||n===undefined) ? '—' : Number(n).toLocaleString('en-US');
+const likeRate = (likes, views, stored) => {
+  if(stored!==null && stored!==undefined) return Number(stored).toFixed(2)+'%';
+  if(likes===null||likes===undefined||views===null||views===undefined||!Number(views)) return '—';
+  return (100*Number(likes)/Number(views)).toFixed(2)+'%';
+};
+const subMetric = (video, key) => {
+  const status = video && video.subscriber_metrics_status;
+  if(status==='oauth_pending' || video[key]===null || video[key]===undefined) return status==='oauth_pending' ? 'OAuth pending' : '—';
+  return fmt(video[key]);
+};
+const channelPage = slug => 'channel.html?slug='+encodeURIComponent(slug);
 const esc = s => String(s??'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const STATIONS = {'channel-and-profile-setup':'Channel & Profile Setup','script-and-story':'1 · Script & Story','visuals-and-animation':'2 · Visuals & Animation','audio-and-lip-sync':'3 · Audio & Lip-Sync','assembly-and-qa':'4 · Assembly & QA'};
 const COLORS = ['#7c5cff','#22d3ee','#f59e0b','#64748b','#ec4899','#10b981','#f43f5e','#a3e635'];
@@ -554,23 +594,28 @@ function render(){
   renderMonetization();
   renderRevenue();
 
+  document.getElementById('channelNav').innerHTML = D.channels.map(c=>'<a href="'+channelPage(c.slug)+'">'+esc(c.name)+'</a>').join('');
   document.getElementById('channelCards').innerHTML = D.channels.map(c=>{
     const b = (c.status==='Active'||c.status==='Live')?'b-active':((c.status==='On hold'||c.status==='Terminated')?'b-hold':'b-onboard');
     const mode = c.production_mode==='four_station_production_line' ? ['b-line','4-station line'] : (c.production_mode==='self_contained' ? ['b-solo','Self-contained'] : null);
-    return '<div class="card"><div class="card-head"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||c.platform)+'</div>'+(mode?'<span class="badge '+mode[0]+'">'+mode[1]+'</span>':'')+'</div><span class="badge '+b+'">'+esc(c.status)+'</span></div>'
+    return '<a class="card-link" href="'+channelPage(c.slug)+'"><div class="card"><div class="card-head"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||c.platform)+'</div>'+(mode?'<span class="badge '+mode[0]+'">'+mode[1]+'</span>':'')+'</div><span class="badge '+b+'">'+esc(c.status)+'</span></div>'
       +'<div class="stats"><div><b>'+fmt(c.subscribers)+'</b><span>Subscribers</span></div><div><b>'+fmt(c.total_views)+'</b><span>Total views</span></div><div><b>'+fmt(c.video_count)+'</b><span>Videos</span></div></div>'
       +'<div class="meta"><b>Platform:</b> '+esc(c.platform)+(c.joined?' · <b>Joined:</b> '+esc(c.joined):'')+'</div>'
       +'<div class="meta"><b>Schedule:</b> '+esc(c.schedule)+'</div>'
       +'<div class="meta"><b>Approval:</b> '+esc(c.approval)+'</div>'
       +(c.note?'<div class="meta">'+esc(c.note)+'</div>':'')
-      +'<div class="links">'+(c.url?'<a href="'+c.url+'" target="_blank" rel="noopener">YouTube ↗</a>':'')+'<a href="'+c.style_guide+'" target="_blank" rel="noopener">Style Guide</a><a href="'+c.runbook+'" target="_blank" rel="noopener">Runbook</a></div></div>';
+      +'<div class="links"><span>Open channel observability →</span>'+(c.url?'<span class="muted">YouTube on the channel page</span>':'')+'</div></div></a>';
   }).join('');
+
+  renderStyleSummary((D.analytics&&D.analytics.all&&D.analytics.all.style_breakdown)||[]);
 
   const sel=document.getElementById('chFilter');
   [...new Set(D.videos.map(v=>v.channel))].forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;sel.appendChild(o);});
-  ['q','chFilter'].forEach(id=>document.getElementById(id).addEventListener('input',renderVideos));
+  const styleSel=document.getElementById('styleFilter');
+  [...new Set(D.videos.map(v=>v.style_type).filter(Boolean))].forEach(s=>{const o=document.createElement('option');o.value=s;o.textContent=s;styleSel.appendChild(o);});
+  ['q','chFilter','styleFilter'].forEach(id=>document.getElementById(id).addEventListener('input',renderVideos));
   document.getElementById('sortSel').addEventListener('change',e=>{[sortKey,sortDir]=e.target.value.split(':');renderVideos();});
-  document.querySelectorAll('#vtable th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k; if(sortKey===k) sortDir = sortDir==='asc'?'desc':'asc'; else {sortKey=k; sortDir = (k==='title'||k==='channel')?'asc':'desc';} renderVideos();});
+  document.querySelectorAll('#vtable th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k; if(sortKey===k) sortDir = sortDir==='asc'?'desc':'asc'; else {sortKey=k; sortDir = (k==='title'||k==='channel'||k==='style_type')?'asc':'desc';} renderVideos();});
   renderVideos();
 
   const cls={'Gate':'gate','Publish':'pub'};
@@ -707,15 +752,38 @@ function renderEvals(){
   }).join('') || '<div class="empty">No tests match this filter.</div>';
 }
 
+function renderStyleSummary(rows){
+  const note=document.getElementById('styleBasis');
+  const summary=document.getElementById('styleSummary');
+  const body=document.querySelector('#styleTable tbody');
+  if(!note||!summary||!body) return;
+  const A=D.analytics||{};
+  note.innerHTML='<b>How to read Style Types:</b> '+esc(A.style_type_note||'Style Type is classified from title, channel, and format.')+' '+esc(A.subscriber_metrics_note||'Per-video subscriber acquisitions show OAuth pending until YouTube Analytics is authorized.');
+  if(!rows.length){
+    summary.innerHTML='';
+    body.innerHTML='<tr><td colspan="5">Style Type comparison fills in after the next observability refresh.</td></tr>';
+    return;
+  }
+  const comedy=rows.find(r=>r.style_type==='Comedy Skit');
+  const vs=rows.find(r=>r.style_type==='VS Battle');
+  summary.innerHTML=[
+    ['Comedy Skit avg views', comedy?fmt(Math.round(comedy.avg_views)):'—', comedy?comedy.video_count+' videos · like rate '+(comedy.avg_like_rate_pct==null?'—':Number(comedy.avg_like_rate_pct).toFixed(2)+'%'):'no Comedy Skit uploads yet'],
+    ['VS Battle avg views', vs?fmt(Math.round(vs.avg_views)):'—', vs?vs.video_count+' videos · like rate '+(vs.avg_like_rate_pct==null?'—':Number(vs.avg_like_rate_pct).toFixed(2)+'%'):'no VS Battle uploads yet'],
+    ['Highest avg like rate', (()=>{const ranked=[...rows].filter(r=>r.style_type!=='Other'&&r.avg_like_rate_pct!=null).sort((a,b)=>b.avg_like_rate_pct-a.avg_like_rate_pct)[0]; return ranked?esc(ranked.style_type):'—';})(), 'engagement, not just views'],
+    ['Highest avg views', (()=>{const ranked=[...rows].filter(r=>r.style_type!=='Other'&&r.avg_views!=null).sort((a,b)=>b.avg_views-a.avg_views)[0]; return ranked?esc(ranked.style_type):'—';})(), 'breakout reach'],
+  ].map(([l,v,s])=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
+  body.innerHTML=rows.map(r=>'<tr><td><span class="badge b-style">'+esc(r.style_type)+'</span></td><td class="num">'+fmt(r.video_count)+'</td><td class="num">'+fmt(r.avg_views===null||r.avg_views===undefined?null:Math.round(r.avg_views))+'</td><td class="num">'+(r.avg_like_rate_pct===null||r.avg_like_rate_pct===undefined?'—':Number(r.avg_like_rate_pct).toFixed(2)+'%')+'</td><td class="num">'+(r.avg_net_subscribers===null||r.avg_net_subscribers===undefined?(r.subscriber_metrics_status==='oauth_pending'?'OAuth pending':'—'):Number(r.avg_net_subscribers).toFixed(2))+'</td></tr>').join('');
+}
+
 function renderVideos(){
-  const q=document.getElementById('q').value.trim().toLowerCase(), ch=document.getElementById('chFilter').value;
-  let rows=D.videos.filter(v=>(!ch||v.channel===ch)&&(!q||v.title.toLowerCase().includes(q)));
+  const q=document.getElementById('q').value.trim().toLowerCase(), ch=document.getElementById('chFilter').value, st=document.getElementById('styleFilter').value;
+  let rows=D.videos.filter(v=>(!ch||v.channel===ch)&&(!st||v.style_type===st)&&(!q||v.title.toLowerCase().includes(q)));
   rows.sort((a,b)=>{let x=a[sortKey],y=b[sortKey];
     if(sortKey==='published'){x=(a.published||'')+(a.published_time||'');y=(b.published||'')+(b.published_time||'');}
     if(x===null||x===undefined) return 1; if(y===null||y===undefined) return -1;
     const r = (typeof x==='number')? x-y : String(x).localeCompare(String(y));
     return sortDir==='asc'? r : -r;});
-  document.querySelector('#vtable tbody').innerHTML = rows.map(v=>'<tr><td class="t">'+esc(v.title)+(v.type==='Video'?' <span class="badge b-hold">Video</span>':'')+'</td><td>'+esc(v.channel)+'</td><td>'+esc(v.published)+' '+esc(v.published_time||'')+'</td><td class="num">'+fmt(v.views)+'</td><td class="num">'+fmt(v.likes)+'</td><td class="num">'+fmt(v.comments)+'</td><td><a href="'+v.url+'" target="_blank" rel="noopener">Watch ↗</a></td></tr>').join('') || '<tr><td colspan="7">No videos match.</td></tr>';
+  document.querySelector('#vtable tbody').innerHTML = rows.map(v=>'<tr><td class="t">'+esc(v.title)+(v.type==='Video'?' <span class="badge b-hold">Video</span>':'')+'</td><td><a href="'+channelPage(v.channel_slug)+'">'+esc(v.channel)+'</a></td><td><span class="badge b-style">'+esc(v.style_type||'Other')+'</span></td><td>'+esc(v.published)+' '+esc(v.published_time||'')+'</td><td class="num">'+fmt(v.views)+'</td><td class="num">'+fmt(v.likes)+'</td><td class="num">'+likeRate(v.likes,v.views,v.like_rate_pct)+'</td><td class="num">'+subMetric(v,'subscribers_gained')+'</td><td class="num">'+subMetric(v,'subscribers_lost')+'</td><td class="num">'+subMetric(v,'net_subscribers')+'</td><td class="num">'+fmt(v.comments)+'</td><td><a href="'+v.url+'" target="_blank" rel="noopener">Watch ↗</a></td></tr>').join('') || '<tr><td colspan="12">No videos match.</td></tr>';
   document.getElementById('videoCount').textContent = rows.length+' of '+D.videos.length+' live videos';
 }
 

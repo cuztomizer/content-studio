@@ -59,7 +59,7 @@ Read the same fields at **24 hours**, **72 hours**, and **7 days** after the tes
 | Avg % viewed | YouTube Studio | Stays `null` here. Record with Gabriel in chat / the private store |
 | Subscribers gained | YouTube Studio | Stays `null` here. Record with Gabriel in chat / the private store |
 
-Public views and likes are enough for the dashboard table. Studio-only retention and subscriber-gain numbers stay out of this public repository, matching the Comics Lane Truth Runbook and the architecture lock.
+Public views and likes are enough for the format-experiment table. Studio-only retention stays out of this public registry. Per-video subscriber gained / lost for live uploads belong on the observability channel pages when YouTube Analytics OAuth is active; experiment-window subscriber gains in this registry stay `null`.
 
 Each window object looks like this until the read happens:
 
@@ -125,7 +125,7 @@ Pending numbers render as `—`. Studio-only fields stay `—` on the public pag
 ## Public-repo rules
 
 - No private emails, phone numbers, vault IDs, API tokens, or bot UUIDs.
-- No YouTube Studio revenue, earnings, per-video watch time, stayed-to-watch %, average percentage viewed, or subscribers gained.
+- No YouTube Studio revenue, earnings, per-video watch time, stayed-to-watch %, or average percentage viewed. Experiment-window subscribers gained stay `null` in this registry.
 - Public view and like counts are allowed.
 - Reference snapshots use public titles, URLs, durations, and view counts only.
 

@@ -1,0 +1,4 @@
+{
+  "note": "Optional explicit Style Type per YouTube video id. Allowed values: Comedy Skit, Deadpan Loop, VS Battle, Comic Breakdown, Clip + Comic, Sleep Ambience, Other. Overrides win over automatic classification from title, channel, and format.",
+  "overrides": {}
+}

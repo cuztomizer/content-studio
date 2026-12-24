@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Channel Observability · Content Studio</title>
+<style>
+:root{--bg:#0b0f17;--panel:#121826;--panel2:#182033;--text:#e6eaf2;--muted:#8b95a8;--line:#243049;--accent:#7c5cff;--accent2:#22d3ee;--good:#22c55e;--warn:#f59e0b;--bad:#ef4444;--hold:#64748b}
+[data-theme=light]{--bg:#f5f7fb;--panel:#ffffff;--panel2:#eef2f9;--text:#0f172a;--muted:#5b6678;--line:#dde3ee;--accent:#5b3df5}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.45}
+a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 85%,transparent);border-bottom:1px solid var(--line)}
+.bar{max-width:1280px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.2px}
+.logo span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.86rem}
+nav a{color:var(--muted)}
+.spacer{flex:1}
+button,select,input{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font:inherit;font-size:.9rem}
+button{cursor:pointer}
+main{max-width:1280px;margin:auto;padding:20px}
+h2{font-size:1.15rem;margin:28px 0 12px;display:flex;align-items:center;gap:8px}
+h2 small{color:var(--muted);font-weight:400;font-size:.85rem}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi .l{color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+.kpi .v{font-size:1.45rem;font-weight:800;margin-top:4px}
+.kpi .s{color:var(--muted);font-size:.78rem;margin-top:2px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.03em;white-space:nowrap}
+.b-active{background:rgba(34,197,94,.15);color:var(--good)}
+.b-hold{background:rgba(100,116,139,.2);color:var(--hold)}
+.b-onboard{background:rgba(245,158,11,.15);color:var(--warn)}
+.b-style{background:rgba(124,92,255,.16);color:#c4b5fd}
+.b-pre{background:rgba(245,158,11,.15);color:var(--warn)}
+[data-theme=light] .b-style{background:rgba(91,61,245,.12);color:#4c1d95}
+.tablewrap{overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:.88rem}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{position:sticky;top:0;background:var(--panel2);font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+th.num,td.num{text-align:right;font-variant-numeric:tabular-nums}
+td.t{white-space:normal;min-width:240px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.chan-nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.chan-nav a{border:1px solid var(--line);background:var(--panel2);border-radius:999px;padding:5px 12px;font-size:.82rem;color:var(--text)}
+.chan-nav a:hover,.chan-nav a.on{background:var(--accent);border-color:var(--accent);color:#fff;text-decoration:none}
+.note{color:var(--muted);font-size:.84rem;margin:10px 0 12px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent2);border-radius:10px;padding:9px 12px}
+.note b{color:var(--text)}
+.meta{font-size:.86rem;color:var(--muted);margin:4px 0}
+.meta b{color:var(--text);font-weight:600}
+.links{display:flex;gap:10px;flex-wrap:wrap;font-size:.82rem;margin-top:8px}
+.empty{background:var(--panel);border:1px dashed var(--line);border-radius:14px;padding:26px;text-align:center;color:var(--muted)}
+footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);font-size:.8rem;border-top:1px solid var(--line)}
+@media(max-width:1000px){.kpis{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.kpis{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <div class="logo"><span>Content Studio</span> · Channel Observability</div>
+  <nav>
+    <a href="index.html">← Studio Observability</a>
+    <a href="index.html#channels">All channels</a>
+    <a href="index.html#styles">Studio Style Types</a>
+  </nav>
+  <div class="spacer"></div>
+  <button id="themeBtn" aria-label="Toggle theme">☀ Light</button>
+</div></header>
+<main>
+  <div class="chan-nav" id="channelNav" aria-label="Switch channel"></div>
+  <div id="missing" class="empty" hidden></div>
+  <div id="page" hidden>
+    <div class="card" id="channelHead"></div>
+    <section class="kpis" id="kpis" style="margin-top:14px"></section>
+    <div class="note" id="oauthNote"></div>
+
+    <h2 id="styles">Style Type Comparison <small>this channel · engagement vs breakout views</small></h2>
+    <div class="note" id="styleBasis"></div>
+    <div class="tablewrap"><table id="styleTable">
+      <thead><tr>
+        <th>Style Type</th><th class="num">Videos</th><th class="num">Avg views</th>
+        <th class="num">Avg like rate %</th><th class="num">Avg net subs / launch</th>
+      </tr></thead><tbody></tbody>
+    </table></div>
+
+    <h2 id="videos">Per-video metrics <small id="videoCount"></small></h2>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="Search titles…" style="min-width:220px">
+      <select id="styleFilter"><option value="">All style types</option></select>
+      <select id="sortSel">
+        <option value="published:desc">Newest first</option>
+        <option value="views:desc">Most views</option>
+        <option value="like_rate_pct:desc">Highest like rate</option>
+        <option value="net_subscribers:desc">Most net subscribers</option>
+      </select>
+    </div>
+    <div class="tablewrap"><table id="vtable">
+      <thead><tr>
+        <th>Title</th><th>Style Type</th><th>Published (ET)</th>
+        <th class="num">Views</th><th class="num">Likes</th><th class="num">Like Rate %</th>
+        <th class="num">Subs gained</th><th class="num">Subs lost</th><th class="num">Net subs</th>
+        <th>Link</th>
+      </tr></thead><tbody></tbody>
+    </table></div>
+  </div>
+</main>
+<footer id="foot"></footer>
+<script>
+const fmt = n => (n===null||n===undefined) ? '—' : Number(n).toLocaleString('en-US');
+const esc = s => String(s??'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const likeRate = (likes, views, stored) => {
+  if(stored!==null && stored!==undefined) return Number(stored).toFixed(2)+'%';
+  if(likes===null||likes===undefined||views===null||views===undefined||!Number(views)) return '—';
+  return (100*Number(likes)/Number(views)).toFixed(2)+'%';
+};
+const subMetric = (video, key) => {
+  const status = video && video.subscriber_metrics_status;
+  if(status==='oauth_pending' || video[key]===null || video[key]===undefined) return status==='oauth_pending' ? 'OAuth pending' : '—';
+  return fmt(video[key]);
+};
+const money = n => {
+  if(n===null||n===undefined) return '—';
+  const v=Number(n);
+  const digits = Math.abs(v)>0 && Math.abs(v)<0.01 ? 4 : 2;
+  return '$'+v.toLocaleString('en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits});
+};
+const rangeUsd = band => {
+  if(!band || band.low===null || band.low===undefined) return '—';
+  const hi=Math.max(Math.abs(Number(band.low)||0), Math.abs(Number(band.high)||0));
+  const digits = hi>0 && hi<1 ? 4 : 2;
+  const fmtBand = n => '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits});
+  return fmtBand(band.low)+'–'+fmtBand(band.high);
+};
+const params = new URLSearchParams(location.search);
+const slug = params.get('slug') || '';
+let D=null, sortKey='published', sortDir='desc';
+
+const themeBtn = document.getElementById('themeBtn');
+function applyTheme(t){document.documentElement.dataset.theme=t;themeBtn.textContent = t==='dark'?'☀ Light':'🌙 Dark';try{localStorage.setItem('cs-theme',t)}catch(e){}}
+themeBtn.onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+try{applyTheme(localStorage.getItem('cs-theme')||'dark')}catch(e){applyTheme('dark')}
+
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;render();}).catch(()=>{
+  document.getElementById('missing').hidden=false;
+  document.getElementById('missing').textContent='Could not load data.json';
+});
+
+function channelVideos(){return (D.videos||[]).filter(v=>v.channel_slug===slug);}
+function renderNav(){
+  document.getElementById('channelNav').innerHTML = (D.channels||[]).map(c=>
+    '<a class="'+(c.slug===slug?'on':'')+'" href="channel.html?slug='+encodeURIComponent(c.slug)+'">'+esc(c.name)+'</a>'
+  ).join('');
+}
+function render(){
+  renderNav();
+  const channel=(D.channels||[]).find(c=>c.slug===slug);
+  const missing=document.getElementById('missing');
+  const page=document.getElementById('page');
+  if(!channel){
+    missing.hidden=false; page.hidden=true;
+    missing.innerHTML='<b style="color:var(--text)">Channel not found</b><br>Pick a channel above or return to the <a href="index.html">studio Observability overview</a>.';
+    document.title='Channel Observability · Content Studio';
+    return;
+  }
+  missing.hidden=true; page.hidden=false;
+  document.title=channel.name+' · Channel Observability';
+  const badge=(channel.status==='Active'||channel.status==='Live')?'b-active':((channel.status==='On hold'||channel.status==='Terminated')?'b-hold':'b-onboard');
+  document.getElementById('channelHead').innerHTML='<div style="display:flex;justify-content:space-between;gap:8px;align-items:start;flex-wrap:wrap"><div><h2 style="margin:0">'+esc(channel.name)+'</h2><div class="meta">'+esc(channel.handle||channel.platform||'')+(channel.joined?' · joined '+esc(channel.joined):'')+'</div></div><span class="badge '+badge+'">'+esc(channel.status||'')+'</span></div>'
+    +'<div class="meta"><b>Schedule:</b> '+esc(channel.schedule||'—')+'</div>'
+    +(channel.note?'<div class="meta">'+esc(channel.note)+'</div>':'')
+    +'<div class="links"><a href="index.html">← Studio Observability overview</a>'
+    +(channel.url?'<a href="'+esc(channel.url)+'" target="_blank" rel="noopener">YouTube ↗</a>':'')
+    +(channel.style_guide?'<a href="'+esc(channel.style_guide)+'" target="_blank" rel="noopener">Style Guide</a>':'')
+    +(channel.runbook?'<a href="'+esc(channel.runbook)+'" target="_blank" rel="noopener">Runbook</a>':'')
+    +'</div>';
+
+  const mon=((D.monetization||{}).channels||[]).find(c=>c.slug===slug)||{};
+  const rev=((D.revenue||{}).channels||[]).find(c=>c.slug===slug)||{};
+  const daily=rev.projected_daily_revenue_usd||{};
+  const lifetime=rev.projected_revenue_usd||{};
+  const wh=mon.watch_hours||{};
+  const videos=channelVideos();
+  const likes=videos.reduce((n,v)=>n+(Number(v.likes)||0),0);
+  const views=videos.reduce((n,v)=>n+(Number(v.views)||0),0);
+  const like=views? (100*likes/views).toFixed(2)+'%' : '—';
+  const dailyViews = (daily.daily_views_shorts===null||daily.daily_views_shorts===undefined) && (daily.daily_views_long_form===null||daily.daily_views_long_form===undefined)
+    ? mon.avg_views_per_day
+    : (Number(daily.daily_views_shorts)||0)+(Number(daily.daily_views_long_form)||0);
+  document.getElementById('kpis').innerHTML=[
+    ['Total views', fmt(channel.total_views), fmt(channel.sum_video_views)+' tracked upload views'],
+    ['Daily views', dailyViews===null||dailyViews===undefined?'—':fmt(Math.round(dailyViews)), (daily.window_days||mon.active_window_days||'—')+'-day window'],
+    ['Watch hours', esc(wh.display||'—'), wh.source==='YouTube Analytics API'?'YouTube Analytics API · rolling 365-day long-form':'Public pages do not expose watch hours'],
+    ['Projected revenue / day', rangeUsd(daily), daily.label||'Per day (projected)'],
+    ['Lifetime projected revenue', rangeUsd(lifetime.total||lifetime), lifetime.label||'Lifetime cumulative (benchmark)'],
+    ['Subscribers', fmt(channel.subscribers), channel.subscribers_text||'YouTube public count'],
+    ['Like Rate %', like, likes+' likes / '+fmt(views)+' tracked views'],
+    ['Uploads', fmt(videos.length), (mon.shorts_uploads||0)+' Shorts · '+(mon.long_form_uploads||0)+' long-form'],
+  ].map(([l,v,s])=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
+
+  const an=((D.analytics||{}).channels||{})[slug]||{};
+  const subStatus=an.subscriber_metrics_status || (videos[0]&&videos[0].subscriber_metrics_status) || 'oauth_pending';
+  document.getElementById('oauthNote').innerHTML = subStatus==='youtube_analytics'
+    ? '<b>Subscriber acquisitions:</b> YouTube Analytics is active for this channel. Per-video subscribers gained, lost, and net are lifetime launch totals.'
+    : '<b>Subscriber acquisitions:</b> OAuth pending. Per-video subscribers gained, lost, and net stay blank until YouTube Analytics OAuth is configured for this channel. Public views, likes, and like rate still update.';
+  document.getElementById('styleBasis').innerHTML='<b>How to read Style Types:</b> '+esc((D.analytics||{}).style_type_note||'')+' '+esc((D.analytics||{}).subscriber_metrics_note||'');
+  const styles=an.style_breakdown||[];
+  document.querySelector('#styleTable tbody').innerHTML = styles.map(r=>'<tr><td><span class="badge b-style">'+esc(r.style_type)+'</span></td><td class="num">'+fmt(r.video_count)+'</td><td class="num">'+fmt(r.avg_views===null||r.avg_views===undefined?null:Math.round(r.avg_views))+'</td><td class="num">'+(r.avg_like_rate_pct===null||r.avg_like_rate_pct===undefined?'—':Number(r.avg_like_rate_pct).toFixed(2)+'%')+'</td><td class="num">'+(r.avg_net_subscribers===null||r.avg_net_subscribers===undefined?(r.subscriber_metrics_status==='oauth_pending'?'OAuth pending':'—'):Number(r.avg_net_subscribers).toFixed(2))+'</td></tr>').join('')
+    || '<tr><td colspan="5">No public uploads to compare yet.</td></tr>';
+
+  const styleSel=document.getElementById('styleFilter');
+  styleSel.innerHTML='<option value="">All style types</option>';
+  [...new Set(videos.map(v=>v.style_type).filter(Boolean))].forEach(s=>{const o=document.createElement('option');o.value=s;o.textContent=s;styleSel.appendChild(o);});
+  ['q','styleFilter'].forEach(id=>document.getElementById(id).oninput=renderVideos);
+  document.getElementById('sortSel').onchange=e=>{[sortKey,sortDir]=e.target.value.split(':');renderVideos();};
+  renderVideos();
+  document.getElementById('foot').textContent='Source: '+(D.source||'')+' Snapshot: '+(D.refreshed||'')+'.';
+}
+function renderVideos(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const st=document.getElementById('styleFilter').value;
+  let rows=channelVideos().filter(v=>(!st||v.style_type===st)&&(!q||String(v.title||'').toLowerCase().includes(q)));
+  rows.sort((a,b)=>{
+    let x=a[sortKey], y=b[sortKey];
+    if(sortKey==='published'){x=(a.published||'')+(a.published_time||''); y=(b.published||'')+(b.published_time||'');}
+    if(x===null||x===undefined) return 1; if(y===null||y===undefined) return -1;
+    const r=(typeof x==='number')?x-y:String(x).localeCompare(String(y));
+    return sortDir==='asc'?r:-r;
+  });
+  document.querySelector('#vtable tbody').innerHTML = rows.map(v=>'<tr><td class="t">'+esc(v.title)+(v.type==='Video'?' <span class="badge b-hold">Video</span>':'')+'</td><td><span class="badge b-style">'+esc(v.style_type||'Other')+'</span></td><td>'+esc(v.published)+' '+esc(v.published_time||'')+'</td><td class="num">'+fmt(v.views)+'</td><td class="num">'+fmt(v.likes)+'</td><td class="num">'+likeRate(v.likes,v.views,v.like_rate_pct)+'</td><td class="num">'+subMetric(v,'subscribers_gained')+'</td><td class="num">'+subMetric(v,'subscribers_lost')+'</td><td class="num">'+subMetric(v,'net_subscribers')+'</td><td><a href="'+esc(v.url)+'" target="_blank" rel="noopener">Watch ↗</a></td></tr>').join('')
+    || '<tr><td colspan="10">No videos match.</td></tr>';
+  document.getElementById('videoCount').textContent=rows.length+' of '+channelVideos().length+' live videos';
+}
+</script>
+</body>
+</html>
