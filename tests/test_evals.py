@@ -102,7 +102,9 @@ class EvalRegistryTests(unittest.TestCase):
         self.assertEqual(seed["reference"]["title"], "Iron man made his greatest suit ever")
         self.assertEqual(seed["reference"]["duration_s"], 94.2)
         self.assertIn("1.5–2.5s", seed["hypothesis"])
-        self.assertIn("full-page-width", seed["hypothesis"])
+        self.assertIn("Dec 23, 2026", seed["hypothesis"])
+        self.assertIn("Dec 23, 2026", seed["framing_directive"])
+        self.assertTrue(any("Dec 23, 2026" in item for item in seed["held_constant"]))
         self.assertGreaterEqual(len(seed["variables_tested"]), 6)
         self.assertFalse(seed["audio_variable"]["sfx_tested_in_this_eval"])
         self.assertIn("zero SFX", seed["audio_variable"]["impact_sfx"])
@@ -148,6 +150,7 @@ class EvalRegistryTests(unittest.TestCase):
             "EVAL-001",
             "EVAL-002",
             "OP Upgrade",
+            "Dec 23, 2026",
             "Studio-only",
         ):
             self.assertIn(phrase, text)

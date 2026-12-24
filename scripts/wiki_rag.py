@@ -16,7 +16,9 @@ import hashlib
 import json
 import math
 import re
+import subprocess
 import sys
+import unicodedata
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -50,8 +52,13 @@ def sha256_text(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
+def fold_accents(text: str) -> str:
+    normalized = unicodedata.normalize("NFKD", text)
+    return "".join(ch for ch in normalized if not unicodedata.combining(ch))
+
+
 def tokenize(text: str) -> list[str]:
-    return TOKEN_RE.findall(text.lower())
+    return TOKEN_RE.findall(fold_accents(text).lower())
 
 
 def parse_frontmatter(text: str) -> tuple[dict[str, Any], str]:
@@ -207,15 +214,55 @@ def chunk_json(path: str, text: str) -> list[dict[str, Any]]:
     return chunks
 
 
+def matches_source_path(relative: str) -> bool:
+    path = Path(relative)
+    if path.name in SKIP_NAMES:
+        return False
+    posix = path.as_posix()
+    if posix == "docs/evals.json":
+        return True
+    if posix.startswith("wiki/") and posix.endswith(".md"):
+        return True
+    if posix.startswith("docs/") and posix.count("/") == 1 and posix.endswith(".md"):
+        return True
+    if posix.startswith("channels/") and (posix.endswith(".md") or posix.endswith("/channel.json")):
+        return True
+    if posix.startswith("pipelines/") and posix.endswith(".md"):
+        return True
+    if posix.startswith("personas/") and posix.endswith(".md"):
+        return True
+    return False
+
+
+def git_tracked_files(root: Path) -> list[str] | None:
+    try:
+        result = subprocess.run(
+            ["git", "ls-files", "-z"],
+            cwd=root,
+            check=True,
+            capture_output=True,
+        )
+    except (subprocess.CalledProcessError, FileNotFoundError, OSError):
+        return None
+    return [item.decode("utf-8") for item in result.stdout.split(b"\0") if item]
+
+
 def iter_source_files(root: Path) -> list[Path]:
     found: dict[str, Path] = {}
-    for pattern in SOURCE_GLOBS:
-        for path in root.glob(pattern):
-            if not path.is_file():
-                continue
-            if path.name in SKIP_NAMES:
-                continue
-            relative = path.relative_to(root).as_posix()
+    tracked = git_tracked_files(root)
+    if tracked is not None:
+        candidates = tracked
+    else:
+        candidates = []
+        for pattern in SOURCE_GLOBS:
+            for path in root.glob(pattern):
+                if path.is_file():
+                    candidates.append(path.relative_to(root).as_posix())
+    for relative in candidates:
+        if not matches_source_path(relative):
+            continue
+        path = root / relative
+        if path.is_file():
             found[relative] = path
     return [found[key] for key in sorted(found)]
 

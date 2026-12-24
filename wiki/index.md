@@ -46,7 +46,7 @@ Rebuild the index in the same PR that edits those files. `python3 scripts/wiki_r
 | Page | What it holds |
 |---|---|
 | [Channel phone-verification map](channel-phone-map.md) | Label-only YouTube Intermediate Features slot map, per-channel verification status, and the PR checklist for updating the map |
-| [@marvelxdc01 Mysterium Reel](references/marvelxdc01-mysterium-reel.md) | Shot pacing, framing, captions, audio/SFX, and OP Upgrade story-arc blueprint, plus the studio full-page-width and 1-to-1 beat-to-panel adaptation |
+| [@marvelxdc01 Mysterium Reel](references/marvelxdc01-mysterium-reel.md) | Shot pacing, framing, captions, audio/SFX, and OP Upgrade story-arc blueprint, plus the Dec 23, 2026 full-page-width and 1-to-1 beat-to-panel adaptation |
 
 ## Channel playbooks
 
@@ -66,7 +66,7 @@ Rebuild the index in the same PR that edits those files. `python3 scripts/wiki_r
 - YouTube Growth & Monetization Playbook: [`docs/YOUTUBE_GROWTH_PLAYBOOK.md`](../docs/YOUTUBE_GROWTH_PLAYBOOK.md)
 - Comics Lane Truth visual/audio standards: [`channels/comic-panel-recaps/STYLE_GUIDE.md`](../channels/comic-panel-recaps/STYLE_GUIDE.md)
 - 1-to-1 beat-to-visual sync: [`docs/STUDIO_STRATEGY.md`](../docs/STUDIO_STRATEGY.md) §7, validators `scripts/validate_beats.py`, `scripts/sync_qa_sheet.py`, `scripts/shippable_gate.py`
-- Full-page-width framing under test: [`wiki/references/marvelxdc01-mysterium-reel.md`](references/marvelxdc01-mysterium-reel.md)
+- Full-page-width 9:16 framing (Gabriel, Dec 23, 2026): [`wiki/references/marvelxdc01-mysterium-reel.md`](references/marvelxdc01-mysterium-reel.md)
 
 ## Tests and evals
 

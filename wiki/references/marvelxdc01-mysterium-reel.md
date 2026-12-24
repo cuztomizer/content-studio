@@ -46,15 +46,16 @@ What the reference actually does:
 - Some shots stack **two panels** from the same page so the 9:16 frame stays full.
 - Captions and the comic's own balloons share the frame. Nothing is drawn onto the art except the burned-in word captions.
 
-Studio adaptation, the **full-page-width vertical comic framing rule** tested in `EVAL-002`:
+Studio standard, Gabriel's **Dec 23, 2026** vertical 9:16 framing directive:
 
 - Scale the source page so the **full page width** fits the 1080 px Shorts width. **No horizontal cropping.**
-- The active panel sits in the vertical middle.
-- Surrounding panels from the same page fill the top and bottom of the 9:16 frame.
+- Center the active moment-in-time panel vertically in the middle of the frame.
+- Surrounding panels from the same page fill the top and bottom naturally.
 - Do not fill leftover space with blur, black bars, or a stretched crop.
 - Keep faces intact. Do not over-zoom a head out of frame.
+- Ban raw un-centered or un-synced full-page dumps.
 
-This framing is an `EVAL-002` variable. It does not rewrite the locked Comics Lane Truth Style Guide until Gabriel records **adopt**.
+This is the approved studio standard for 9:16 comic Shorts. It replaces the legacy horizontal-crop rule. `EVAL-002` holds this framing constant and tests pacing, motion, captions, and the OP Upgrade story arc.
 
 ## Motion
 

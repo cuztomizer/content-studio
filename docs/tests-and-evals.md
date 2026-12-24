@@ -17,6 +17,8 @@ A Short can look right and still lose views or retention. The studio runs one is
 
 Comics Lane Truth stays on real `marvelcomicsapp.com` panels, face-safe framing, a story-specific closer, and zero Subscribe CTA while a test is open. A test may change packaging, pacing, captions, narration, or music for that one Short. It does not rewrite the locked channel rules until Gabriel records **adopt**.
 
+**Vertical 9:16 framing lock (Gabriel, Dec 23, 2026):** fit the full comic page width (1080 px) so wide hero panels are never cropped horizontally. Center the active moment-in-time panel vertically. Surrounding comic panels from the page fill the top and bottom naturally instead of black letterbox bars. This is the approved studio standard for 9:16 comic Shorts. Raw un-centered or un-synced full-page dumps stay banned.
+
 ## Open a test
 
 1. Assign the next ID: `EVAL-001`, `EVAL-002`, and so on. Never reuse an ID.
@@ -135,7 +137,7 @@ Pending numbers render as `—`. Studio-only fields stay `—` on the public pag
 
 **EVAL-002** is planned on Comics Lane Truth (`@comicslanetruth`): a 60–90s standalone canon **OP Upgrade** Short modeled on `@marvelxdc01`'s Instagram Reel [*Iron man made his greatest suit ever*](https://www.instagram.com/reel/DeSDMQRPRkC/) (94s, 1080×1920, 60 fps). Status is `planned`. The pilot Short is queued on the 4-station production line.
 
-Hypothesis: strict 1-to-1 beat-to-panel cuts every 1.5–2.5s, continuous Ken Burns pan/zoom, impact camera shakes on heavy hits, 1–2 word all-caps pop-in captions in the center third, and full-page-width vertical comic framing (no horizontal cropping; surrounding page panels fill top/bottom instead of blur or black bars) will outperform Comics Lane Truth baseline Shorts and `EVAL-001` on retention, average % viewed, and 48h/7d views.
+Hypothesis: strict 1-to-1 beat-to-panel cuts every 1.5–2.5s, continuous Ken Burns pan/zoom, impact camera shakes on heavy hits, and 1–2 word all-caps pop-in captions in the center third will outperform Comics Lane Truth baseline Shorts and `EVAL-001` on retention, average % viewed, and 48h/7d views. Framing follows Gabriel's Dec 23, 2026 standing rule: full comic page width (1080 px), active beat panel centered vertically, surrounding page panels filling top and bottom, no horizontal crop, no black bars.
 
 Story arc: weird/high-curiosity 0.0s premise → rapid 3-hero power test montage → twist/threat → payoff armor/power reveal. Straight Marvel comic canon, real comic panels, $0 AI video cost.
 

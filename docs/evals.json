@@ -163,7 +163,7 @@
    "status": "planned",
    "status_note": "Planned. Pilot Short queued on the 4-station production line. Production has not started.",
    "opened_on": "2026-12-24",
-   "hypothesis": "A 60–90s standalone canon OP Upgrade Short using strict 1-to-1 beat-to-panel cuts every 1.5–2.5s, continuous Ken Burns pan/zoom, impact camera shakes on heavy hits, 1–2 word all-caps pop-in captions in the center third, and full-page-width vertical comic framing (no horizontal cropping; surrounding page panels fill top/bottom instead of blur or black bars) will outperform Comics Lane Truth baseline Shorts and EVAL-001 on retention, average % viewed, and 48h/7d views.",
+   "hypothesis": "A 60–90s standalone canon OP Upgrade Short using strict 1-to-1 beat-to-panel cuts every 1.5–2.5s, continuous Ken Burns pan/zoom, impact camera shakes on heavy hits, and 1–2 word all-caps pop-in captions in the center third will outperform Comics Lane Truth baseline Shorts and EVAL-001 on retention, average % viewed, and 48h/7d views. Framing follows Gabriel's Dec 23, 2026 standing rule: full comic page width (1080 px), active beat panel centered vertically, surrounding page panels filling top and bottom, no horizontal crop, no black bars.",
    "story_arc": "Weird/high-curiosity 0.0s premise -> rapid 3-hero power test montage -> twist/threat -> payoff armor/power reveal. Strictly straight Marvel comic canon, real comic panels, $0 AI video cost.",
    "audio_variable": {
     "bed": "Driving orchestral bed matching Comics Lane Truth's locked YouTube Audio Library style.",
@@ -182,12 +182,12 @@
     "Continuous Ken Burns pan/zoom on every panel",
     "Impact camera shakes on heavy hits",
     "1–2 word all-caps pop-in captions in the center third",
-    "Full-page-width vertical comic framing: no horizontal cropping; surrounding page panels fill top/bottom instead of blur or black bars",
     "Story arc: weird/high-curiosity 0.0s premise, rapid 3-hero power test montage, twist/threat, payoff armor/power reveal",
     "Driving orchestral bed matching Comics Lane Truth style, with impact SFX held off as a later controlled variable"
    ],
    "held_constant": [
     "Same channel: Comics Lane Truth (@comicslanetruth)",
+    "Gabriel Dec 23, 2026 full-page-width 9:16 framing: 1080 px page width, active beat panel centered vertically, surrounding page panels fill top/bottom, no horizontal crop, no black bars",
     "Real comic panels from marvelcomicsapp.com, face-safe where a face is on screen",
     "Straight-canon Marvel incident, no What-If twist, $0 AI video generation",
     "Gabriel approval before the Short goes Public",
@@ -296,7 +296,8 @@
     }
    },
    "verdict": null,
-   "verdict_note": "Pending. Score after the pilot Short publishes and the 24h, 72h, and 7d windows are read. Also compare public 48h views in the verdict note. Studio-only retention stays with Gabriel."
+   "verdict_note": "Pending. Score after the pilot Short publishes and the 24h, 72h, and 7d windows are read. Also compare public 48h views in the verdict note. Studio-only retention stays with Gabriel.",
+   "framing_directive": "Gabriel, Dec 23, 2026: vertical 9:16 comic-panel Shorts fit the full comic page width (1080 px), center the active moment-in-time panel vertically, and let surrounding page panels fill top and bottom instead of black letterbox bars. Raw un-centered or un-synced full-page dumps stay banned."
   }
  ]
 }

@@ -46,7 +46,7 @@ Capture and render the real comic-panel footage **once** for the whole flywheel:
 ## Channel picture rules
 
 - **Multiverse What Ifs / Multiverso:** hybrid MCU clips + real comic panels, fast and readable. Reuse Comics Lane Truth face-safe panel footage. Do not recapture or regenerate that comic-panel picture.
-- **Comics Lane Truth:** 9:16 face-safe crops of real panels, Ken Burns zooms/pans, 2.5D parallax. Never show full comic pages. Never crop heads or faces. This capture is the flywheel master.
+- **Comics Lane Truth:** 9:16 real panels, Ken Burns zooms/pans, 2.5D parallax. Gabriel's Dec 23, 2026 rule: fit the full comic page width (1080 px), center the active beat panel vertically, and let surrounding page panels fill top and bottom. No horizontal crop. Never crop heads or faces. Ban raw un-centered or un-synced full-page dumps. This capture is the flywheel master.
 - **Crossover Clash:** that channel stays self-contained. Do not take over Crossover Clash picture work on this shared station.
 
 ## Thumbnail

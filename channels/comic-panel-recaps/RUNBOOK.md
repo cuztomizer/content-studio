@@ -3,7 +3,7 @@
 **Status: channel live** at [@comicslanetruth](https://www.youtube.com/@comicslanetruth) (`UC0sx8Nhw-RDfvFj2TK7yDmg`). Comics Lane Truth now runs on the shared **4-station production line** with Multiverse What Ifs and Multiverso ¿Qué Pasaría Si?. Script & Story writes the straight-canon full-issue walkthroughs and Shorts scripts. Visuals & Animation captures the real comic-panel footage once for the flywheel. The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing. Profile refresh follows the [Channel & Profile Setup Pipeline](../../pipelines/channel-setup-pipeline.md).
 
 ## 0. Before the first upload
-- **Page source (locked Dec 22, 2026).** Capture untouched real comic panels from Marvel Comics powered by WEBTOON at `https://www.marvelcomicsapp.com`. Never AI-generated comic art. Never legacy `read.marvel.com`. No page image goes in this repo. Face-safe crops only: never crop heads or faces.
+- **Page source (locked Dec 22, 2026).** Capture untouched real comic panels from Marvel Comics powered by WEBTOON at `https://www.marvelcomicsapp.com`. Never AI-generated comic art. Never legacy `read.marvel.com`. No page image goes in this repo. Use the Dec 23, 2026 full-page-width 9:16 framing. Face-safe: never crop heads or faces.
 - **Channel.** Comics Lane Truth is live at `@comicslanetruth`. Account placement: [Channel & Account Groupings](../../docs/ACCOUNT_GROUPINGS.md).
 - **Channel profile.** Banner, avatar, bio and display-name changes go through the Channel & Profile Setup bot: owner review in chat, then YouTube Studio, then a live check of `youtube.com/@comicslanetruth`.
 - **Pass line, written before upload 1.** Suggested: after 14 Shorts, **go** if median day-7 views reach 3x the flagship's at the same age. **Stop** if they are below the flagship's, at any copyright strike, or at two blocked uploads. Otherwise make 10 more and read it again. The owner sets the final numbers.
@@ -40,15 +40,15 @@
 
 ## 4. Panels (Station 2: Visuals)
 - Visuals & Animation captures and renders the real comic-panel footage once for the whole flywheel. Comics Lane Truth canon comes first; Multiverse What Ifs reuses those face-safe panels; Multiverso mirrors the finished English What-If picture with zero duplicate video generation.
-- One cropped panel per line of narration. Pick the 9:16 window and the move (pan; zoom rarely) for each.
+- One active beat panel per line of narration. Follow the Dec 23, 2026 full-page-width rule: fit the full page width to 1080 px, center the active panel vertically, and let surrounding page panels fill top and bottom. No horizontal crop, no black bars, no blur fill.
 - Nothing is generated or animated, so there is no lip sync on this channel. **No post-hoc lip sync** (studio rule).
 - Make a labelled contact sheet for review, and the custom vertical thumbnail.
-- **Summary Short:** frame 1 and the panel under the last line are the same panel: the comic's clearest image of X, cropped to 9:16.
+- **Summary Short:** frame 1 and the panel under the last line are the same panel: the comic's clearest image of X, framed with the Dec 23, 2026 full-page-width 9:16 rule.
 
 ## 5. Assembly & QA (Station 4)
 - Shorts: final 1080x1920, 30 fps. Captions from the word timings.
 - Long-form: final 1920×1080, 30 fps, clean 16:9, **NO burned-in captions**, matching `.srt` upload.
-- QA against the Style Guide: 0 bars, 0 blurred borders, 0 full pages, 0 static panels; face-safe crops; no caption gap over 0.5 s; first word within 0.1 s; ends within 0.5 s of the last story word; **no Subscribe CTA and no Doom closer**.
+- QA against the Style Guide: 0 bars, 0 blurred borders, 0 static panels; full-page-width 9:16 framing with the active beat panel centered and surrounding page panels filling top/bottom; no raw un-centered or un-synced full-page dumps; faces stay intact; no caption gap over 0.5 s; first word within 0.1 s; ends within 0.5 s of the last story word; **no Subscribe CTA and no Doom closer**.
 - `studio-final-assembly-qa`: confirm the Short ends on the story-specific closer with no Subscribe CTA. Skip lip-sync checks. Re-run audible-audio QA on the final file.
 - Run `python3 scripts/preflight_check.py --channel comic-panel-recaps --manifest <episode_manifest.json>` against [channel.json](channel.json).
 

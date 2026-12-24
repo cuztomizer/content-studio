@@ -58,6 +58,11 @@ class ChunkerTests(unittest.TestCase):
         self.assertEqual(len(chunks), 1)
         self.assertIn("captions", chunks[0]["text"])
 
+    def test_spanish_and_accented_queries_fold_cleanly(self):
+        self.assertEqual(wiki_rag.tokenize("¿Qué Pasaría?"), ["que", "pasaria"])
+        self.assertEqual(wiki_rag.tokenize("Multiverso"), ["multiverso"])
+        self.assertEqual(wiki_rag.tokenize("Qué"), wiki_rag.tokenize("Que"))
+
     def test_evals_json_chunks_each_test(self):
         payload = {
             "schema_version": "1.0.0",
@@ -157,6 +162,17 @@ class Bm25Tests(unittest.TestCase):
         hits = wiki_rag.query_index(index, "mysterium", top_k=3)
         self.assertEqual(hits[0]["path"], "wiki/rare.md")
 
+    def test_spanish_query_ranks_accented_chunk(self):
+        index = self._index_from_docs(
+            [
+                ("wiki/es.md", "# Multiverso\n\n¿Qué Pasaría Si? es el canal en español.\n"),
+                ("wiki/en.md", "# Comics\n\nSecret Wars panel framing notes.\n"),
+            ]
+        )
+        hits = wiki_rag.query_index(index, "¿Qué Pasaría?", top_k=2)
+        self.assertGreaterEqual(len(hits), 1)
+        self.assertEqual(hits[0]["path"], "wiki/es.md")
+
 
 class LiveIndexAndCliTests(unittest.TestCase):
     def test_live_index_is_fresh(self):
@@ -231,6 +247,38 @@ class LiveIndexAndCliTests(unittest.TestCase):
         self.assertEqual(help_result.returncode, 0, help_result.stderr)
         self.assertIn("index output path", help_result.stdout.lower())
         self.assertIn(result.returncode, (0, 2))
+
+    def test_untracked_markdown_does_not_stale_index(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            wiki = root / "wiki"
+            wiki.mkdir()
+            (wiki / "index.md").write_text("# Studio wiki\n\nTracked page.\n", encoding="utf-8")
+            subprocess.run(["git", "init"], cwd=root, check=True, capture_output=True)
+            subprocess.run(["git", "add", "wiki/index.md"], cwd=root, check=True, capture_output=True)
+            subprocess.run(
+                ["git", "-c", "user.email=dev@example.com", "-c", "user.name=Dev", "commit", "-m", "seed"],
+                cwd=root,
+                check=True,
+                capture_output=True,
+            )
+            index = wiki_rag.build_index(root)
+            index_path = wiki / "search-index.json"
+            wiki_rag.write_index(index, index_path)
+            (wiki / "scratch.md").write_text("# Scratch\n\nUntracked local note.\n", encoding="utf-8")
+            errors = wiki_rag.check_index(root, index_path)
+            self.assertEqual(errors, [])
+            sources = [row["path"] for row in wiki_rag.build_index(root)["sources"]]
+            self.assertEqual(sources, ["wiki/index.md"])
+
+    def test_filesystem_fallback_when_git_is_unavailable(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            wiki = root / "wiki"
+            wiki.mkdir()
+            (wiki / "index.md").write_text("# Studio wiki\n\nLoose page.\n", encoding="utf-8")
+            files = wiki_rag.iter_source_files(root)
+            self.assertEqual([path.name for path in files], ["index.md"])
 
 
 class WikiPrivacyTests(unittest.TestCase):
