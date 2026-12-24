@@ -16,6 +16,7 @@
 | Closer | None spoken. Zero Subscribe CTA. Shorts end on the living scene and point at the matching full 3-hour upload or Live |
 | Comments | Posted from the StillWaterAfterDark channel |
 
+- Canonical rules: [RULES.md](../../RULES.md)
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)
 - Runbook: [RUNBOOK.md](RUNBOOK.md)
 - Machine config: [channel.json](channel.json)

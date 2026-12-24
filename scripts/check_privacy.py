@@ -206,6 +206,7 @@ STUDIO_OWNED_PREFIXES = (
 )
 STUDIO_OWNED_FILES = {
     "README.md",
+    "RULES.md",
 }
 
 SKIP_SUFFIXES = {

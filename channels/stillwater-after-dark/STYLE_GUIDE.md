@@ -1,7 +1,9 @@
 # StillWaterAfterDark Style Guide
 
+Canonical standing rules: [`RULES.md`](../../RULES.md). Pre-ship gate: `python3 scripts/pre_publish_check.py --manifest <release_manifest.json>`.
+
 ## Feel and identity
-StillWaterAfterDark (`@StillWaterAfterDark`) is a tranquil music, deep-sleep, and luxury ambient scenery channel. Viewers leave a 3–8 hour dark-screen video, a 24/7 Live, or a 15-second cozy Short running on a bedroom TV or phone while they rest. The picture is a living luxury scene. The sound is a spatial, multi-layer soundscape. Everything on screen and in the mix is 100% original or royalty-free, with zero copyright / Content ID risk.
+StillWaterAfterDark (`@StillWaterAfterDark`) is a tranquil music, deep-sleep, and luxury ambient scenery channel. Daily output is tranquil nature ambience rotating world nature scenes with non-repeating visual compositions: a 3-hour 1080p 30 fps encode at 4–5 Mbps plus a paired vertical Short, with gentle ambient motion. Viewers leave a 3–8 hour dark-screen video, a 24/7 Live, or a 15-second cozy Short running on a bedroom TV or phone while they rest. The picture is a living luxury scene. The sound is a spatial, multi-layer soundscape. Everything on screen and in the mix is 100% original or royalty-free, with zero copyright / Content ID risk.
 
 Account placement: **Studio Account B (Isolated — History & Experimental)**. This channel stays completely separate from flagship Marvel Studio Account A.
 

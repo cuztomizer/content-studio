@@ -107,6 +107,8 @@ Run `python3 scripts/validate_beats.py`, `python3 scripts/sync_qa_sheet.py`, and
 
 ## Related docs
 
+- Canonical studio rulebook: [`RULES.md`](../RULES.md)
+- Pre-ship gate: [`scripts/pre_publish_check.py`](../scripts/pre_publish_check.py)
 - Channel index and closer table: [`channels/README.md`](../channels/README.md)
 - Channel configs: each active channel's `channel.json`
 - Personas: [`personas/README.md`](../personas/README.md)

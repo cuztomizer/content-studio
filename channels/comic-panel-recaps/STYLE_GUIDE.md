@@ -4,8 +4,10 @@ Draft Style Guide for **Comics Lane Truth** (`@comicslanetruth`), the real-comic
 
 **This is a format, not a hit formula.** On the benchmark channel a Short with the same look, voice and pace got 41K views. The look gets a Short into the game; the story decides the rest.
 
+Canonical standing rules: [`RULES.md`](../../RULES.md). Pre-ship gate: `python3 scripts/pre_publish_check.py --manifest <release_manifest.json>`.
+
 ## Feel and identity
-One complete comic-book story per Short, told fast by one narrator over the comic's own panels. No host, no recurring character of ours, no closer line. The story is the star.
+One complete comic-book story per Short, told fast by one narrator over the comic's own panels. No host, no recurring character of ours, no closer line. The story is the star. Narrator: Brian (`en-US-BrianMultilingualNeural`).
 
 ## Ending (Gabriel, Dec 22, 2026)
 - Every Short ends with a tight, **story-specific closer** that explains the stakes and either lands the final story beat or pumps the exact next part.
@@ -31,11 +33,12 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 - Third-person narration only. No "you", no questions to the viewer, no quoted dialogue. (A summary Short opens with its title question; see "Summary variant" below.)
 
 ## Visual standards
-- Shorts: **1080x1920, 30 fps**, vertical. Full-bleed: **0 bars, 0 blurred borders, 0 full pages**.
+- Shorts: **1080x1920, 30 fps**, vertical. Full-bleed: **0 bars, 0 blurred borders**.
+- Vertical 9:16 framing fits the full comic page width to **1080px**, centers the active panel vertically, and lets surrounding panels fill top and bottom with **no black bars**.
 - Long-form: **1920×1080, 30 fps**, clean 16:9, **NO burned-in captions**, matching `.srt` closed-caption track.
 - Capture untouched real comic panels from `https://www.marvelcomicsapp.com`. Never AI-generated comic art. Never legacy `read.marvel.com`.
 - Face-safe framing: never over-zoom so heads or faces are cropped. Zoom out so faces stay clearly visible. Tight zoom-ins stay selective for key dramatic beats.
-- One cropped panel at a time. The comic's own lettering stays: balloons, caption boxes, sound effects. Nothing is drawn onto the art. No watermark or logo.
+- Keep the active panel readable. The comic's own lettering stays: balloons, caption boxes, sound effects. Nothing is drawn onto the art. No watermark or logo. Surrounding panels may fill the top and bottom of the 9:16 frame when the full page width is fitted to 1080px.
 - **3.5-4.5 panel changes per 10 s** (A: 45 panels in 125 s; B: 46 in 102 s). No panel held longer than about 4 s.
 - Every panel moves. Pan across it; zoom rarely (A zooms on 8 of 45 panels, B on 1 of 46). Hard cuts by default.
 - The panel shows what the narrator is saying: about one clause (8 words) per panel.
@@ -49,6 +52,8 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 - **No silence of 0.3 s or more** (test the final mix at -30 dB).
 - **Sweeping orchestral music bed** under the dramatic narration (@theissue_one style, locked Dec 21, 2026). The track must come **only from the YouTube Audio Library** (no Pixabay, no code-generated scores).
 - **Zero SFX**: no explosions, lasers, footsteps or other sound-effect clutter.
+- FULL STORY dramatic reading + mega-cut format for full arcs: cold open straight into page 1, theatrical panel-by-panel narration plus brief transformative commentary, dedicated post-reading closer.
+- Fast-cut eval formats keep narration and cuts at a watchable pace. No +45% speedup.
 - Check every proper name by ear before the render. The benchmark's mispronounced villain name drew dozens of mocking comments.
 - Final mix at **-14 LUFS**, true peak <= -1 dBTP. The benchmarks sit near -25 LUFS; do not copy that.
 - Mandatory audible-audio QA pass.

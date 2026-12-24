@@ -33,10 +33,12 @@
 - No spoken Subscribe CTA.
 
 ## 5. Assembly and QA
-- Export the 3–8 hour long-form, the 15-second Short, or the Live program file.
+- Daily standing encode: 3-hour 1080p 30 fps at 4–5 Mbps, plus a paired vertical Short. Rotate world nature scenes with non-repeating visual compositions and gentle ambient motion.
+- Export the long-form, the paired Short, or the Live program file.
 - Check living-scene evolution, dark-screen grade, TV readability, loop seams, loudness, and title length.
 - Re-run audible-audio QA on the final file.
 - Run `python3 scripts/preflight_check.py --channel stillwater-after-dark --manifest <episode_manifest.json>` against [channel.json](channel.json).
+- Run `python3 scripts/pre_publish_check.py --manifest <release_manifest.json>` before approval.
 
 ## 6. Pre-publish approval (mandatory)
 - Send Gabriel in chat: final video, thumbnail, title, description, and QA results including audio QA.

@@ -14,6 +14,7 @@
 | Closer | Story-specific closer that explains the stakes or pumps the exact next part. Zero Subscribe CTA. Never use Doctor Doom's Multiverse line |
 | Public bio | Comics Lane Truth brings you fast-paced Shorts built from real comic panels, breaking down the wildest moments, hidden lore, and untold battles straight from the pages. Every story dives into what really happened in the comics, with twists you won't see coming. |
 
+- Canonical rules: [RULES.md](../../RULES.md)
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)
 - Runbook: [RUNBOOK.md](RUNBOOK.md)
 - Canon bible: [Secret Wars (2015) Master Bible](../../docs/SECRET_WARS_2015_BIBLE.md)
