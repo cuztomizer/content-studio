@@ -26,6 +26,7 @@ These files already live in the repo. Read them in place.
 
 ### Observability
 - [Observability dashboard](https://cuztomizer.github.io/content-studio/) — public YouTube metrics, monetization bars, and Tests & Evals
+- Dedicated channel pages: `docs/channel.html?slug=<channel-slug>`
 - Data feed: [`docs/data.json`](../docs/data.json)
 - Eval feed: [`docs/evals.json`](../docs/evals.json)
 - Watch-hour setup: [`docs/YT_ANALYTICS_SETUP.md`](../docs/YT_ANALYTICS_SETUP.md)

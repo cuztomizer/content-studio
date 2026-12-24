@@ -3,7 +3,9 @@
 
 Uses only the Python standard library. Public metrics need no secrets.
 Optional YouTube Analytics OAuth secrets, when present, fill rolling 365-day
-long-form watch hours. Existing metadata that is not scraped from YouTube is
+long-form watch hours and per-video subscribers gained / lost. Per-video watch
+time is queried only as part of that Analytics report and is never written to
+docs/data.json. Existing metadata that is not scraped from YouTube is
 preserved. A failed fetch for one channel or video keeps the last known values.
 Analytics failures never abort the refresh.
 """
@@ -91,6 +93,21 @@ MONTHLY_RUN_RATE_DAYS = 30
 LIFETIME_PROJECTED_LABEL = "Lifetime cumulative (benchmark)"
 DAILY_PROJECTED_LABEL = "Per day (projected)"
 MONTHLY_PROJECTED_LABEL = "30-day run-rate (projected)"
+STYLE_TYPE_OVERRIDES_PATH = ROOT / "docs" / "style_type_overrides.json"
+STYLE_TYPES = (
+    "Comedy Skit",
+    "Deadpan Loop",
+    "VS Battle",
+    "Comic Breakdown",
+    "Clip + Comic",
+    "Sleep Ambience",
+    "Other",
+)
+SUBSCRIBER_METRICS_OAUTH_PENDING = "oauth_pending"
+SUBSCRIBER_METRICS_ANALYTICS = "youtube_analytics"
+SUBSCRIBER_METRICS_UNAVAILABLE = "unavailable"
+YT_ANALYTICS_LIFETIME_START = "2005-02-14"
+YT_ANALYTICS_VIDEO_METRICS = "subscribersGained,subscribersLost,estimatedMinutesWatched"
 
 # Industry benchmarks only. These are not this studio's YouTube Studio numbers.
 # Long-form RPM P25–P75 and advertiser CPM come from AIR Media-Tech's 2026
@@ -910,6 +927,17 @@ def merge_video_record(
     video.setdefault("likes", existing.get("likes") if existing else None)
     video.setdefault("comments", existing.get("comments") if existing else None)
     video.setdefault("duration", existing.get("duration") if existing else None)
+    for key in (
+        "subscribers_gained",
+        "subscribers_lost",
+        "net_subscribers",
+        "subscriber_metrics_status",
+        "style_type",
+        "style_type_source",
+        "like_rate_pct",
+    ):
+        if existing and existing.get(key) is not None:
+            video[key] = existing[key]
     return video
 
 
@@ -935,6 +963,13 @@ def rebuild_analytics_upload(video: dict[str, Any], previous: dict[str, Any] | N
         "comments": video.get("comments"),
         "duration_s": video.get("duration"),
         "url": video.get("url"),
+        "style_type": video.get("style_type"),
+        "style_type_source": video.get("style_type_source"),
+        "like_rate_pct": video.get("like_rate_pct"),
+        "subscribers_gained": video.get("subscribers_gained"),
+        "subscribers_lost": video.get("subscribers_lost"),
+        "net_subscribers": video.get("net_subscribers"),
+        "subscriber_metrics_status": video.get("subscriber_metrics_status"),
     }
 
 
@@ -1069,6 +1104,194 @@ def is_long_form_video(video: dict[str, Any]) -> bool:
 
 def is_short_video(video: dict[str, Any]) -> bool:
     return not is_long_form_video(video)
+
+
+def like_rate_pct(likes: Any, views: Any) -> float | None:
+    if likes is None or views is None:
+        return None
+    try:
+        likes_n = float(likes)
+        views_n = float(views)
+    except (TypeError, ValueError):
+        return None
+    if views_n <= 0:
+        return None
+    return pct(likes_n, views_n, 2)
+
+
+def net_subscribers(gained: Any, lost: Any) -> int | None:
+    if gained is None or lost is None:
+        return None
+    try:
+        return int(gained) - int(lost)
+    except (TypeError, ValueError):
+        return None
+
+
+def load_style_type_overrides(path: Path | None = None) -> dict[str, str]:
+    override_path = path or STYLE_TYPE_OVERRIDES_PATH
+    if not override_path.exists():
+        return {}
+    try:
+        payload = json.loads(override_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        log(f"Style type overrides skipped: {override_path.name} is not valid JSON")
+        return {}
+    raw = payload.get("overrides") if isinstance(payload, dict) else None
+    if not isinstance(raw, dict):
+        return {}
+    overrides: dict[str, str] = {}
+    allowed = set(STYLE_TYPES)
+    for video_id, style in raw.items():
+        if isinstance(video_id, str) and isinstance(style, str) and style in allowed:
+            overrides[video_id.strip()] = style
+    return overrides
+
+
+def _title_matches(title: str, patterns: tuple[str, ...]) -> bool:
+    return any(re.search(pattern, title, re.I) for pattern in patterns)
+
+
+COMEDY_TITLE_PATTERNS = (
+    r"open house",
+    r"elf on the shelf|vs the elf|vs el elfo|elfo en el estante",
+    r"coffee shop",
+    r"dating app",
+    r"mall santa",
+    r"\bdmv\b",
+    r"self-checkout",
+    r"hr rep",
+    r"roommate",
+    r"as his generator",
+    r"brought doom a goat",
+    r"stuck in doom",
+    r"watches avengers|ve avengers",
+    r"vive con thor",
+    r"superman tested",
+)
+DEADPAN_TITLE_PATTERNS = (
+    r"don'?t blink",
+    r"\(night\s*\d+\)",
+    r"i kneel to no god",
+)
+SLEEP_TITLE_PATTERNS = (
+    r"fireplace",
+    r"chalet",
+    r"\bsleep\b",
+    r"ambien(?:ce|t)",
+    r"\d+\s*hours?",
+    r"rainy",
+    r"ocean villa",
+)
+VS_TITLE_PATTERNS = (
+    r"\bvs\.?\b",
+    r"\bversus\b",
+    r"who wins",
+    r"who rules",
+)
+COMIC_TITLE_PATTERNS = (
+    r"secret wars",
+    r"battleworld",
+    r"issue\s*#?\d",
+    r"\bexplained\b",
+    r"sinister",
+)
+CLIP_COMIC_TITLE_PATTERNS = (
+    r"what if",
+    r"¿y si\b",
+    r"\bmcu\b",
+    r"avengers:\s*doomsday",
+)
+
+
+def classify_style_type(
+    video: dict[str, Any],
+    overrides: dict[str, str] | None = None,
+) -> tuple[str, str]:
+    """Return (style_type, source) where source is override or auto."""
+    video_id = str(video.get("id") or "")
+    override_map = overrides if overrides is not None else load_style_type_overrides()
+    if video_id and video_id in override_map:
+        return override_map[video_id], "override"
+
+    title = str(video.get("title") or "")
+    slug = str(video.get("channel_slug") or "")
+    if slug == "stillwater-after-dark" or _title_matches(title, SLEEP_TITLE_PATTERNS):
+        return "Sleep Ambience", "auto"
+    if _title_matches(title, COMEDY_TITLE_PATTERNS):
+        return "Comedy Skit", "auto"
+    if _title_matches(title, DEADPAN_TITLE_PATTERNS):
+        return "Deadpan Loop", "auto"
+    if slug == "crossover-clash" or _title_matches(title, VS_TITLE_PATTERNS):
+        return "VS Battle", "auto"
+    if slug == "comics-lane-truth" or (
+        slug in {"multiverse-what-ifs", "multiverso-que-pasaria-si"}
+        and _title_matches(title, COMIC_TITLE_PATTERNS)
+        and not _title_matches(title, CLIP_COMIC_TITLE_PATTERNS)
+    ):
+        return "Comic Breakdown", "auto"
+    if _title_matches(title, CLIP_COMIC_TITLE_PATTERNS) or slug in {
+        "multiverse-what-ifs",
+        "multiverso-que-pasaria-si",
+    }:
+        return "Clip + Comic", "auto"
+    if slug == "comics-lane-truth":
+        return "Comic Breakdown", "auto"
+    return "Other", "auto"
+
+
+def apply_style_and_like_rate(
+    video: dict[str, Any],
+    overrides: dict[str, str] | None = None,
+) -> dict[str, Any]:
+    style, source = classify_style_type(video, overrides)
+    video["style_type"] = style
+    video["style_type_source"] = source
+    video["like_rate_pct"] = like_rate_pct(video.get("likes"), video.get("views"))
+    return video
+
+
+def summarize_style_types(videos: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    grouped: dict[str, list[dict[str, Any]]] = {style: [] for style in STYLE_TYPES}
+    for video in videos:
+        style = video.get("style_type") if video.get("style_type") in STYLE_TYPES else "Other"
+        grouped[str(style)].append(video)
+    rows: list[dict[str, Any]] = []
+    for style in STYLE_TYPES:
+        items = grouped[style]
+        if not items:
+            continue
+        views = [float(item["views"]) for item in items if isinstance(item.get("views"), (int, float))]
+        like_rates = [
+            float(item["like_rate_pct"])
+            for item in items
+            if isinstance(item.get("like_rate_pct"), (int, float))
+        ]
+        nets = [
+            float(item["net_subscribers"])
+            for item in items
+            if isinstance(item.get("net_subscribers"), (int, float))
+        ]
+        pending = all(
+            item.get("subscriber_metrics_status") != SUBSCRIBER_METRICS_ANALYTICS for item in items
+        )
+        rows.append(
+            {
+                "style_type": style,
+                "video_count": len(items),
+                "avg_views": round(sum(views) / len(views) + 1e-12, 1) if views else None,
+                "avg_like_rate_pct": (
+                    round(sum(like_rates) / len(like_rates) + 1e-12, 2) if like_rates else None
+                ),
+                "avg_net_subscribers": (
+                    None if pending or not nets else round(sum(nets) / len(nets) + 1e-12, 2)
+                ),
+                "subscriber_metrics_status": (
+                    SUBSCRIBER_METRICS_OAUTH_PENDING if pending else SUBSCRIBER_METRICS_ANALYTICS
+                ),
+            }
+        )
+    return rows
 
 
 def first_upload_at(videos: list[dict[str, Any]]) -> datetime | None:
@@ -1499,6 +1722,178 @@ def watch_hours_slot(
         slot["start_date"] = analytics["start_date"]
         slot["end_date"] = analytics["end_date"]
     return slot
+
+
+def subscriber_metrics_from_analytics_payload(payload: Any) -> dict[str, dict[str, int]] | None:
+    """Parse per-video subscriber rows. Per-video watch minutes are ignored."""
+    if not isinstance(payload, dict):
+        return None
+    headers = payload.get("columnHeaders") or []
+    indexes = {"video": None, "subscribersGained": None, "subscribersLost": None}
+    if isinstance(headers, list):
+        for index, header in enumerate(headers):
+            if isinstance(header, dict) and header.get("name") in indexes:
+                indexes[str(header.get("name"))] = index
+    rows = payload.get("rows")
+    if rows is None:
+        return {}
+    if not isinstance(rows, list):
+        return None
+    parsed: dict[str, dict[str, int]] = {}
+    for row in rows:
+        if not isinstance(row, list) or not row:
+            continue
+        video_index = indexes["video"] if indexes["video"] is not None else 0
+        if video_index >= len(row):
+            continue
+        video_id = row[video_index]
+        if not isinstance(video_id, str) or not video_id:
+            continue
+        gained_index = indexes["subscribersGained"]
+        lost_index = indexes["subscribersLost"]
+        try:
+            gained = int(row[gained_index] if gained_index is not None else row[1])
+            lost = int(row[lost_index] if lost_index is not None else row[2])
+        except (TypeError, ValueError, IndexError):
+            return None
+        parsed[video_id] = {
+            "subscribers_gained": gained,
+            "subscribers_lost": lost,
+        }
+    return parsed
+
+
+def query_video_subscriber_metrics(
+    bearer: str,
+    video_ids: list[str],
+    start_date: str,
+    end_date: str,
+) -> dict[str, dict[str, int]] | None:
+    if not video_ids:
+        return {}
+    collected: dict[str, dict[str, int]] = {}
+    for offset in range(0, len(video_ids), YT_ANALYTICS_VIDEO_FILTER_LIMIT):
+        batch = video_ids[offset : offset + YT_ANALYTICS_VIDEO_FILTER_LIMIT]
+        start_index = 1
+        while True:
+            status, payload = query_analytics_report(
+                bearer,
+                {
+                    "ids": "channel==MINE",
+                    "startDate": start_date,
+                    "endDate": end_date,
+                    "metrics": YT_ANALYTICS_VIDEO_METRICS,
+                    "dimensions": "video",
+                    "filters": "video==" + ",".join(batch),
+                    "maxResults": "200",
+                    "startIndex": str(start_index),
+                },
+            )
+            if status != 200:
+                return None
+            parsed = subscriber_metrics_from_analytics_payload(payload)
+            if parsed is None:
+                return None
+            collected.update(parsed)
+            if len(parsed) < 200:
+                break
+            start_index += 200
+    return collected
+
+
+def fetch_channel_video_subscriber_metrics(
+    channel: dict[str, Any],
+    videos: list[dict[str, Any]],
+    as_of: datetime,
+) -> dict[str, Any]:
+    """Return per-video subscriber acquisitions when Analytics OAuth is active."""
+    slug = str(channel.get("slug") or "")
+    pending = {
+        "status": SUBSCRIBER_METRICS_OAUTH_PENDING,
+        "videos": {},
+    }
+    credentials = load_analytics_credentials()
+    if credentials is None:
+        return pending
+    client_id, oauth_secret, tokens = credentials
+    refresh_token = tokens.get(slug)
+    if not refresh_token:
+        log(f"YouTube Analytics subscriber metrics skipped for {slug}: no refresh token configured")
+        return pending
+    bearer = exchange_refresh_token(client_id, oauth_secret, refresh_token, slug)
+    if not bearer:
+        return {
+            "status": SUBSCRIBER_METRICS_UNAVAILABLE,
+            "videos": {},
+        }
+    video_ids = [
+        str(video.get("id"))
+        for video in videos
+        if isinstance(video.get("id"), str) and video.get("id")
+    ]
+    end_date = to_et(as_of).date().isoformat()
+    parsed = query_video_subscriber_metrics(
+        bearer,
+        video_ids,
+        YT_ANALYTICS_LIFETIME_START,
+        end_date,
+    )
+    if parsed is None:
+        log(f"YouTube Analytics subscriber metrics unavailable for {slug}: report query failed")
+        return {
+            "status": SUBSCRIBER_METRICS_UNAVAILABLE,
+            "videos": {},
+        }
+    filled: dict[str, dict[str, int]] = {}
+    for video_id in video_ids:
+        row = parsed.get(video_id) or {"subscribers_gained": 0, "subscribers_lost": 0}
+        filled[video_id] = row
+    return {
+        "status": SUBSCRIBER_METRICS_ANALYTICS,
+        "videos": filled,
+        "start_date": YT_ANALYTICS_LIFETIME_START,
+        "end_date": end_date,
+    }
+
+
+def apply_subscriber_metrics(
+    video: dict[str, Any],
+    fetched: dict[str, Any] | None,
+    previous: dict[str, Any] | None = None,
+) -> dict[str, Any]:
+    previous = previous or {}
+    status = (fetched or {}).get("status") or SUBSCRIBER_METRICS_OAUTH_PENDING
+    video_id = str(video.get("id") or "")
+    if status == SUBSCRIBER_METRICS_ANALYTICS:
+        row = ((fetched or {}).get("videos") or {}).get(video_id) or {}
+        gained = row.get("subscribers_gained")
+        lost = row.get("subscribers_lost")
+        video["subscribers_gained"] = gained
+        video["subscribers_lost"] = lost
+        video["net_subscribers"] = net_subscribers(gained, lost)
+        video["subscriber_metrics_status"] = SUBSCRIBER_METRICS_ANALYTICS
+        return video
+    if previous.get("subscriber_metrics_status") == SUBSCRIBER_METRICS_ANALYTICS and previous.get(
+        "subscribers_gained"
+    ) is not None:
+        video["subscribers_gained"] = previous.get("subscribers_gained")
+        video["subscribers_lost"] = previous.get("subscribers_lost")
+        video["net_subscribers"] = previous.get("net_subscribers")
+        if video["net_subscribers"] is None:
+            video["net_subscribers"] = net_subscribers(
+                video.get("subscribers_gained"), video.get("subscribers_lost")
+            )
+        video["subscriber_metrics_status"] = SUBSCRIBER_METRICS_ANALYTICS
+        return video
+    video["subscribers_gained"] = None
+    video["subscribers_lost"] = None
+    video["net_subscribers"] = None
+    video["subscriber_metrics_status"] = (
+        SUBSCRIBER_METRICS_UNAVAILABLE
+        if status == SUBSCRIBER_METRICS_UNAVAILABLE
+        else SUBSCRIBER_METRICS_OAUTH_PENDING
+    )
+    return video
 
 
 def countdown_to_threshold(as_of: datetime) -> dict[str, Any]:
@@ -2305,9 +2700,28 @@ def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
             channel["video_count"] = 0
 
     videos = sorted(refreshed_videos.values(), key=video_sort_key, reverse=True)
+    overrides = load_style_type_overrides()
+    subscriber_fetch_by_slug: dict[str, dict[str, Any]] = {}
+    for channel in data.get("channels") or []:
+        slug = channel.get("slug")
+        if not slug or not channel.get("id"):
+            continue
+        channel_videos = [
+            video for video in videos if video.get("channel_slug") == slug
+        ]
+        subscriber_fetch_by_slug[str(slug)] = fetch_channel_video_subscriber_metrics(
+            channel, channel_videos, pulled_at
+        )
     # Drop helper field used only while merging.
     public_videos = []
     for video in videos:
+        previous = existing_videos.get(video["id"]) or {}
+        apply_style_and_like_rate(video, overrides)
+        apply_subscriber_metrics(
+            video,
+            subscriber_fetch_by_slug.get(str(video.get("channel_slug") or "")),
+            previous,
+        )
         public = {
             "id": video["id"],
             "title": video.get("title"),
@@ -2321,8 +2735,16 @@ def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
             "comments": video.get("comments"),
             "duration": video.get("duration"),
             "url": video.get("url"),
+            "style_type": video.get("style_type"),
+            "style_type_source": video.get("style_type_source"),
+            "like_rate_pct": video.get("like_rate_pct"),
+            "subscribers_gained": video.get("subscribers_gained"),
+            "subscribers_lost": video.get("subscribers_lost"),
+            "net_subscribers": video.get("net_subscribers"),
+            "subscriber_metrics_status": video.get("subscriber_metrics_status"),
         }
         public_videos.append(public)
+        refreshed_videos[video["id"]] = video
     data["videos"] = public_videos
 
     analytics = data.setdefault("analytics", {})
@@ -2343,19 +2765,45 @@ def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
         slug = channel["slug"]
         channel_uploads = [upload for upload in uploads if upload.get("channel_slug") == slug]
         previous_meta = analytics_channels.get(slug) or {}
+        channel_public_videos = [
+            video for video in public_videos if video.get("channel_slug") == slug
+        ]
+        fetch_status = (subscriber_fetch_by_slug.get(slug) or {}).get("status")
+        if not fetch_status:
+            fetch_status = (
+                SUBSCRIBER_METRICS_OAUTH_PENDING
+                if channel.get("id")
+                else SUBSCRIBER_METRICS_UNAVAILABLE
+            )
         if channel_uploads:
             analytics_channels[slug] = {
                 "has_data": True,
                 "platform": previous_meta.get("platform") or "YouTube",
                 "summary": summarize_uploads(channel_uploads, pulled_at),
+                "style_breakdown": summarize_style_types(channel_public_videos),
+                "subscriber_metrics_status": fetch_status,
             }
         else:
             analytics_channels[slug] = {
                 "has_data": False,
                 "platform": previous_meta.get("platform") or channel.get("platform"),
                 "summary": None,
+                "style_breakdown": [],
+                "subscriber_metrics_status": fetch_status,
             }
-    analytics["all"] = {"summary": summarize_uploads(uploads, pulled_at)}
+    analytics["all"] = {
+        "summary": summarize_uploads(uploads, pulled_at),
+        "style_breakdown": summarize_style_types(public_videos),
+    }
+    analytics["style_types"] = list(STYLE_TYPES)
+    analytics["style_type_note"] = (
+        "Style Type is classified from title, channel, and format. "
+        "Explicit overrides in docs/style_type_overrides.json win over automatic classification."
+    )
+    analytics["subscriber_metrics_note"] = (
+        "Per-video subscribers gained, lost, and net use YouTube Analytics when OAuth is configured. "
+        "Until then the dashboard shows OAuth pending instead of zeros."
+    )
 
     youtube_channels = [channel for channel in data.get("channels") or [] if channel.get("id")]
     data["kpis"] = {

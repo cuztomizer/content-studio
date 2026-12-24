@@ -260,7 +260,14 @@
    "likes": 3,
    "comments": 0,
    "duration": null,
-   "url": "https://www.youtube.com/shorts/TuOx6i7xtXc"
+   "url": "https://www.youtube.com/shorts/TuOx6i7xtXc",
+   "style_type": "Comic Breakdown",
+   "style_type_source": "auto",
+   "like_rate_pct": 8.11,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "fsWdso-eUqg",
@@ -274,7 +281,14 @@
    "likes": 23,
    "comments": 1,
    "duration": null,
-   "url": "https://www.youtube.com/shorts/fsWdso-eUqg"
+   "url": "https://www.youtube.com/shorts/fsWdso-eUqg",
+   "style_type": "Clip + Comic",
+   "style_type_source": "auto",
+   "like_rate_pct": 2.0,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "nvObMpmIJRE",
@@ -288,7 +302,14 @@
    "likes": 0,
    "comments": 0,
    "duration": 10801,
-   "url": "https://www.youtube.com/watch?v=nvObMpmIJRE"
+   "url": "https://www.youtube.com/watch?v=nvObMpmIJRE",
+   "style_type": "Sleep Ambience",
+   "style_type_source": "auto",
+   "like_rate_pct": 0.0,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "il5y8u9Pekw",
@@ -302,7 +323,14 @@
    "likes": 26,
    "comments": 0,
    "duration": null,
-   "url": "https://www.youtube.com/shorts/il5y8u9Pekw"
+   "url": "https://www.youtube.com/shorts/il5y8u9Pekw",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 3.44,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "VPfkfL6b7q4",
@@ -316,7 +344,14 @@
    "likes": 0,
    "comments": 0,
    "duration": 659,
-   "url": "https://www.youtube.com/watch?v=VPfkfL6b7q4"
+   "url": "https://www.youtube.com/watch?v=VPfkfL6b7q4",
+   "style_type": "Comic Breakdown",
+   "style_type_source": "auto",
+   "like_rate_pct": 0.0,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "jSgvLiWqn_k",
@@ -330,7 +365,14 @@
    "likes": 12,
    "comments": 0,
    "duration": null,
-   "url": "https://www.youtube.com/shorts/jSgvLiWqn_k"
+   "url": "https://www.youtube.com/shorts/jSgvLiWqn_k",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 0.94,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "pTj6FBYPHDQ",
@@ -344,7 +386,14 @@
    "likes": 35,
    "comments": 0,
    "duration": null,
-   "url": "https://www.youtube.com/shorts/pTj6FBYPHDQ"
+   "url": "https://www.youtube.com/shorts/pTj6FBYPHDQ",
+   "style_type": "Comic Breakdown",
+   "style_type_source": "auto",
+   "like_rate_pct": 2.13,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "pNtQjploTr8",
@@ -358,7 +407,14 @@
    "likes": 17,
    "comments": 0,
    "duration": null,
-   "url": "https://www.youtube.com/shorts/pNtQjploTr8"
+   "url": "https://www.youtube.com/shorts/pNtQjploTr8",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 0.96,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "e-4wco5E0cY",
@@ -372,7 +428,14 @@
    "likes": 37,
    "comments": 0,
    "duration": null,
-   "url": "https://www.youtube.com/shorts/e-4wco5E0cY"
+   "url": "https://www.youtube.com/shorts/e-4wco5E0cY",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 2.12,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "boRrz0CGaPA",
@@ -386,7 +449,14 @@
    "likes": 0,
    "comments": 0,
    "duration": 564,
-   "url": "https://www.youtube.com/watch?v=boRrz0CGaPA"
+   "url": "https://www.youtube.com/watch?v=boRrz0CGaPA",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 0.0,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "6eD2a4290ZE",
@@ -400,7 +470,14 @@
    "likes": 1,
    "comments": 0,
    "duration": 599,
-   "url": "https://www.youtube.com/watch?v=6eD2a4290ZE"
+   "url": "https://www.youtube.com/watch?v=6eD2a4290ZE",
+   "style_type": "Comic Breakdown",
+   "style_type_source": "auto",
+   "like_rate_pct": 1.72,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "ijpb-8zcG0I",
@@ -414,7 +491,14 @@
    "likes": 3,
    "comments": 1,
    "duration": 599,
-   "url": "https://www.youtube.com/watch?v=ijpb-8zcG0I"
+   "url": "https://www.youtube.com/watch?v=ijpb-8zcG0I",
+   "style_type": "Comic Breakdown",
+   "style_type_source": "auto",
+   "like_rate_pct": 1.42,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "zFbQQkJUWTM",
@@ -428,7 +512,14 @@
    "likes": 38,
    "comments": 0,
    "duration": null,
-   "url": "https://www.youtube.com/shorts/zFbQQkJUWTM"
+   "url": "https://www.youtube.com/shorts/zFbQQkJUWTM",
+   "style_type": "Comic Breakdown",
+   "style_type_source": "auto",
+   "like_rate_pct": 1.81,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "6GRAs-Bbb94",
@@ -442,7 +533,14 @@
    "likes": 1,
    "comments": 0,
    "duration": 619,
-   "url": "https://www.youtube.com/watch?v=6GRAs-Bbb94"
+   "url": "https://www.youtube.com/watch?v=6GRAs-Bbb94",
+   "style_type": "Comic Breakdown",
+   "style_type_source": "auto",
+   "like_rate_pct": 0.82,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "elgpE_srxo4",
@@ -456,7 +554,14 @@
    "likes": 0,
    "comments": 0,
    "duration": 586,
-   "url": "https://www.youtube.com/watch?v=elgpE_srxo4"
+   "url": "https://www.youtube.com/watch?v=elgpE_srxo4",
+   "style_type": "Clip + Comic",
+   "style_type_source": "auto",
+   "like_rate_pct": 0.0,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "2tOZDvqZtlM",
@@ -470,7 +575,14 @@
    "likes": 3,
    "comments": 0,
    "duration": null,
-   "url": "https://www.youtube.com/shorts/2tOZDvqZtlM"
+   "url": "https://www.youtube.com/shorts/2tOZDvqZtlM",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 9.68,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "kWJa6bBO7WM",
@@ -484,7 +596,14 @@
    "likes": 57,
    "comments": 2,
    "duration": null,
-   "url": "https://www.youtube.com/shorts/kWJa6bBO7WM"
+   "url": "https://www.youtube.com/shorts/kWJa6bBO7WM",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 2.1,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "Yru_FGKSw0I",
@@ -498,7 +617,14 @@
    "likes": 23,
    "comments": 0,
    "duration": null,
-   "url": "https://www.youtube.com/shorts/Yru_FGKSw0I"
+   "url": "https://www.youtube.com/shorts/Yru_FGKSw0I",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 1.8,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "5bUdCvK4R2w",
@@ -512,7 +638,14 @@
    "likes": 36,
    "comments": 0,
    "duration": 59,
-   "url": "https://www.youtube.com/shorts/5bUdCvK4R2w"
+   "url": "https://www.youtube.com/shorts/5bUdCvK4R2w",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 1.64,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "gal9mz0FYYo",
@@ -526,7 +659,14 @@
    "likes": 128,
    "comments": 3,
    "duration": 61,
-   "url": "https://www.youtube.com/shorts/gal9mz0FYYo"
+   "url": "https://www.youtube.com/shorts/gal9mz0FYYo",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 3.06,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "5M6tQriS3LQ",
@@ -540,7 +680,14 @@
    "likes": 3,
    "comments": 1,
    "duration": 45,
-   "url": "https://www.youtube.com/shorts/5M6tQriS3LQ"
+   "url": "https://www.youtube.com/shorts/5M6tQriS3LQ",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 2.86,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "n15KaDiZT8M",
@@ -554,7 +701,14 @@
    "likes": 70,
    "comments": 1,
    "duration": 66,
-   "url": "https://www.youtube.com/shorts/n15KaDiZT8M"
+   "url": "https://www.youtube.com/shorts/n15KaDiZT8M",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 3.11,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "b_y4Vr-v3ek",
@@ -568,7 +722,14 @@
    "likes": 326,
    "comments": 0,
    "duration": 66,
-   "url": "https://www.youtube.com/shorts/b_y4Vr-v3ek"
+   "url": "https://www.youtube.com/shorts/b_y4Vr-v3ek",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 1.66,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "ciHaUrV5S-w",
@@ -582,7 +743,14 @@
    "likes": 167,
    "comments": 4,
    "duration": 70,
-   "url": "https://www.youtube.com/shorts/ciHaUrV5S-w"
+   "url": "https://www.youtube.com/shorts/ciHaUrV5S-w",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 1.61,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "5pZ3k595zVM",
@@ -596,7 +764,14 @@
    "likes": 49,
    "comments": 1,
    "duration": 35,
-   "url": "https://www.youtube.com/shorts/5pZ3k595zVM"
+   "url": "https://www.youtube.com/shorts/5pZ3k595zVM",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 4.74,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "hAXPR-GgDHE",
@@ -610,7 +785,14 @@
    "likes": 11,
    "comments": 1,
    "duration": 30,
-   "url": "https://www.youtube.com/shorts/hAXPR-GgDHE"
+   "url": "https://www.youtube.com/shorts/hAXPR-GgDHE",
+   "style_type": "Clip + Comic",
+   "style_type_source": "auto",
+   "like_rate_pct": 2.44,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "eLfI0Lh2VZI",
@@ -624,7 +806,14 @@
    "likes": 53,
    "comments": 1,
    "duration": 46,
-   "url": "https://www.youtube.com/shorts/eLfI0Lh2VZI"
+   "url": "https://www.youtube.com/shorts/eLfI0Lh2VZI",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 3.4,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "AYiLL7sJlVk",
@@ -638,7 +827,14 @@
    "likes": 44,
    "comments": 2,
    "duration": 48,
-   "url": "https://www.youtube.com/shorts/AYiLL7sJlVk"
+   "url": "https://www.youtube.com/shorts/AYiLL7sJlVk",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 4.0,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "rlXtd_5igxU",
@@ -652,7 +848,14 @@
    "likes": 1,
    "comments": 1,
    "duration": 34,
-   "url": "https://www.youtube.com/shorts/rlXtd_5igxU"
+   "url": "https://www.youtube.com/shorts/rlXtd_5igxU",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 1.03,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "lzwO3avHadw",
@@ -666,7 +869,14 @@
    "likes": 1,
    "comments": 0,
    "duration": 528,
-   "url": "https://www.youtube.com/watch?v=lzwO3avHadw"
+   "url": "https://www.youtube.com/watch?v=lzwO3avHadw",
+   "style_type": "Comic Breakdown",
+   "style_type_source": "auto",
+   "like_rate_pct": 1.09,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "0ORXEo84NmE",
@@ -680,7 +890,14 @@
    "likes": 69,
    "comments": 1,
    "duration": 34,
-   "url": "https://www.youtube.com/shorts/0ORXEo84NmE"
+   "url": "https://www.youtube.com/shorts/0ORXEo84NmE",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 5.26,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "VyQD1NWI8AY",
@@ -694,7 +911,14 @@
    "likes": 46,
    "comments": 1,
    "duration": 34,
-   "url": "https://www.youtube.com/shorts/VyQD1NWI8AY"
+   "url": "https://www.youtube.com/shorts/VyQD1NWI8AY",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 4.42,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "j-EJjRBHHMs",
@@ -708,7 +932,14 @@
    "likes": 40,
    "comments": 1,
    "duration": 31,
-   "url": "https://www.youtube.com/shorts/j-EJjRBHHMs"
+   "url": "https://www.youtube.com/shorts/j-EJjRBHHMs",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 3.96,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "LxgsTWnu-uk",
@@ -722,7 +953,14 @@
    "likes": 10,
    "comments": 1,
    "duration": 43,
-   "url": "https://www.youtube.com/shorts/LxgsTWnu-uk"
+   "url": "https://www.youtube.com/shorts/LxgsTWnu-uk",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 5.26,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "0_Pkayt9W1o",
@@ -736,7 +974,14 @@
    "likes": 7,
    "comments": 1,
    "duration": 43,
-   "url": "https://www.youtube.com/shorts/0_Pkayt9W1o"
+   "url": "https://www.youtube.com/shorts/0_Pkayt9W1o",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 14.29,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "F3ZU7bJy8SA",
@@ -750,7 +995,14 @@
    "likes": 14,
    "comments": 1,
    "duration": 45,
-   "url": "https://www.youtube.com/shorts/F3ZU7bJy8SA"
+   "url": "https://www.youtube.com/shorts/F3ZU7bJy8SA",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 7.91,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "G8L7P8tcu34",
@@ -764,7 +1016,14 @@
    "likes": 69,
    "comments": 3,
    "duration": 35,
-   "url": "https://www.youtube.com/shorts/G8L7P8tcu34"
+   "url": "https://www.youtube.com/shorts/G8L7P8tcu34",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 5.5,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "3ow8mBJZ9SU",
@@ -778,7 +1037,14 @@
    "likes": 1,
    "comments": 1,
    "duration": 30,
-   "url": "https://www.youtube.com/shorts/3ow8mBJZ9SU"
+   "url": "https://www.youtube.com/shorts/3ow8mBJZ9SU",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 3.45,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "CFq9aAe6YH8",
@@ -792,7 +1058,14 @@
    "likes": 6,
    "comments": 3,
    "duration": 37,
-   "url": "https://www.youtube.com/shorts/CFq9aAe6YH8"
+   "url": "https://www.youtube.com/shorts/CFq9aAe6YH8",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 2.99,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "tV4nGrZAunE",
@@ -806,7 +1079,14 @@
    "likes": 34,
    "comments": 1,
    "duration": 42,
-   "url": "https://www.youtube.com/shorts/tV4nGrZAunE"
+   "url": "https://www.youtube.com/shorts/tV4nGrZAunE",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 5.96,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "TB1JfvY0zw8",
@@ -820,7 +1100,14 @@
    "likes": 0,
    "comments": 1,
    "duration": 33,
-   "url": "https://www.youtube.com/shorts/TB1JfvY0zw8"
+   "url": "https://www.youtube.com/shorts/TB1JfvY0zw8",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 0.0,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "hhQ29iErBw8",
@@ -834,7 +1121,14 @@
    "likes": 6,
    "comments": 1,
    "duration": 38,
-   "url": "https://www.youtube.com/shorts/hhQ29iErBw8"
+   "url": "https://www.youtube.com/shorts/hhQ29iErBw8",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 9.68,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "pAheIKyhLcY",
@@ -848,7 +1142,14 @@
    "likes": 21,
    "comments": 1,
    "duration": 40,
-   "url": "https://www.youtube.com/shorts/pAheIKyhLcY"
+   "url": "https://www.youtube.com/shorts/pAheIKyhLcY",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 4.74,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "4pQkJhFUY7g",
@@ -862,7 +1163,14 @@
    "likes": 28,
    "comments": 2,
    "duration": 96,
-   "url": "https://www.youtube.com/shorts/4pQkJhFUY7g"
+   "url": "https://www.youtube.com/shorts/4pQkJhFUY7g",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 4.87,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "jqxwEusu4OY",
@@ -876,7 +1184,14 @@
    "likes": 55,
    "comments": 1,
    "duration": 37,
-   "url": "https://www.youtube.com/shorts/jqxwEusu4OY"
+   "url": "https://www.youtube.com/shorts/jqxwEusu4OY",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 3.59,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "QwBKpf8254M",
@@ -890,7 +1205,14 @@
    "likes": 15,
    "comments": 1,
    "duration": 55,
-   "url": "https://www.youtube.com/shorts/QwBKpf8254M"
+   "url": "https://www.youtube.com/shorts/QwBKpf8254M",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 3.69,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "4Qa-MSRZpkA",
@@ -904,7 +1226,14 @@
    "likes": 64,
    "comments": 4,
    "duration": 39,
-   "url": "https://www.youtube.com/shorts/4Qa-MSRZpkA"
+   "url": "https://www.youtube.com/shorts/4Qa-MSRZpkA",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 5.08,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "nLPOYHD0g78",
@@ -918,7 +1247,14 @@
    "likes": 53,
    "comments": 3,
    "duration": 35,
-   "url": "https://www.youtube.com/shorts/nLPOYHD0g78"
+   "url": "https://www.youtube.com/shorts/nLPOYHD0g78",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 4.77,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "340OoHzteFY",
@@ -932,7 +1268,14 @@
    "likes": 68,
    "comments": 0,
    "duration": 39,
-   "url": "https://www.youtube.com/shorts/340OoHzteFY"
+   "url": "https://www.youtube.com/shorts/340OoHzteFY",
+   "style_type": "Comedy Skit",
+   "style_type_source": "auto",
+   "like_rate_pct": 5.88,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "Ddh9TXTNwzU",
@@ -946,7 +1289,14 @@
    "likes": 50,
    "comments": 1,
    "duration": 26,
-   "url": "https://www.youtube.com/shorts/Ddh9TXTNwzU"
+   "url": "https://www.youtube.com/shorts/Ddh9TXTNwzU",
+   "style_type": "Clip + Comic",
+   "style_type_source": "auto",
+   "like_rate_pct": 3.3,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "dMRJzTll7wQ",
@@ -960,7 +1310,14 @@
    "likes": 10,
    "comments": 1,
    "duration": 28,
-   "url": "https://www.youtube.com/shorts/dMRJzTll7wQ"
+   "url": "https://www.youtube.com/shorts/dMRJzTll7wQ",
+   "style_type": "Clip + Comic",
+   "style_type_source": "auto",
+   "like_rate_pct": 1.09,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "JCEVauI-jC8",
@@ -974,7 +1331,14 @@
    "likes": 1,
    "comments": 1,
    "duration": 59,
-   "url": "https://www.youtube.com/shorts/JCEVauI-jC8"
+   "url": "https://www.youtube.com/shorts/JCEVauI-jC8",
+   "style_type": "Other",
+   "style_type_source": "auto",
+   "like_rate_pct": 20.0,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "q8fMym5Fbhw",
@@ -988,7 +1352,14 @@
    "likes": 41,
    "comments": 1,
    "duration": 29,
-   "url": "https://www.youtube.com/shorts/q8fMym5Fbhw"
+   "url": "https://www.youtube.com/shorts/q8fMym5Fbhw",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 3.37,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "4RNubemczgw",
@@ -1002,7 +1373,14 @@
    "likes": 0,
    "comments": 1,
    "duration": 50,
-   "url": "https://www.youtube.com/shorts/4RNubemczgw"
+   "url": "https://www.youtube.com/shorts/4RNubemczgw",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 0.0,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "HAyftFIdJ8g",
@@ -1016,7 +1394,14 @@
    "likes": 1,
    "comments": 1,
    "duration": 52,
-   "url": "https://www.youtube.com/shorts/HAyftFIdJ8g"
+   "url": "https://www.youtube.com/shorts/HAyftFIdJ8g",
+   "style_type": "Other",
+   "style_type_source": "auto",
+   "like_rate_pct": 5.0,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "LCNdJ0pIF4U",
@@ -1030,7 +1415,14 @@
    "likes": 1,
    "comments": 1,
    "duration": 57,
-   "url": "https://www.youtube.com/shorts/LCNdJ0pIF4U"
+   "url": "https://www.youtube.com/shorts/LCNdJ0pIF4U",
+   "style_type": "Other",
+   "style_type_source": "auto",
+   "like_rate_pct": 5.88,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "fKUaV9pl7NI",
@@ -1044,7 +1436,14 @@
    "likes": 2,
    "comments": 1,
    "duration": 66,
-   "url": "https://www.youtube.com/shorts/fKUaV9pl7NI"
+   "url": "https://www.youtube.com/shorts/fKUaV9pl7NI",
+   "style_type": "Other",
+   "style_type_source": "auto",
+   "like_rate_pct": 8.7,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "6dh_IazMWb4",
@@ -1058,7 +1457,14 @@
    "likes": 0,
    "comments": 1,
    "duration": 27,
-   "url": "https://www.youtube.com/shorts/6dh_IazMWb4"
+   "url": "https://www.youtube.com/shorts/6dh_IazMWb4",
+   "style_type": "Other",
+   "style_type_source": "auto",
+   "like_rate_pct": 0.0,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "fe1JEwnkUMA",
@@ -1072,7 +1478,14 @@
    "likes": 0,
    "comments": 1,
    "duration": 41,
-   "url": "https://www.youtube.com/shorts/fe1JEwnkUMA"
+   "url": "https://www.youtube.com/shorts/fe1JEwnkUMA",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 0.0,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "h8lVc9yaj7E",
@@ -1086,7 +1499,14 @@
    "likes": 4,
    "comments": 1,
    "duration": 48,
-   "url": "https://www.youtube.com/shorts/h8lVc9yaj7E"
+   "url": "https://www.youtube.com/shorts/h8lVc9yaj7E",
+   "style_type": "Other",
+   "style_type_source": "auto",
+   "like_rate_pct": 13.79,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "1za2MLump4U",
@@ -1100,7 +1520,14 @@
    "likes": 0,
    "comments": 1,
    "duration": 61,
-   "url": "https://www.youtube.com/shorts/1za2MLump4U"
+   "url": "https://www.youtube.com/shorts/1za2MLump4U",
+   "style_type": "Deadpan Loop",
+   "style_type_source": "auto",
+   "like_rate_pct": 0.0,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "e8GnK1_utu4",
@@ -1114,7 +1541,14 @@
    "likes": 2,
    "comments": 1,
    "duration": 54,
-   "url": "https://www.youtube.com/shorts/e8GnK1_utu4"
+   "url": "https://www.youtube.com/shorts/e8GnK1_utu4",
+   "style_type": "Other",
+   "style_type_source": "auto",
+   "like_rate_pct": 11.11,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "FmJK6LEpt08",
@@ -1128,7 +1562,14 @@
    "likes": 3,
    "comments": 0,
    "duration": 38,
-   "url": "https://www.youtube.com/shorts/FmJK6LEpt08"
+   "url": "https://www.youtube.com/shorts/FmJK6LEpt08",
+   "style_type": "Deadpan Loop",
+   "style_type_source": "auto",
+   "like_rate_pct": 6.67,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "-Z_rwoN2NMc",
@@ -1142,7 +1583,14 @@
    "likes": 3,
    "comments": 1,
    "duration": 54,
-   "url": "https://www.youtube.com/shorts/-Z_rwoN2NMc"
+   "url": "https://www.youtube.com/shorts/-Z_rwoN2NMc",
+   "style_type": "Other",
+   "style_type_source": "auto",
+   "like_rate_pct": 8.57,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "06RWU-LK8JQ",
@@ -1156,7 +1604,14 @@
    "likes": 1,
    "comments": 0,
    "duration": 56,
-   "url": "https://www.youtube.com/shorts/06RWU-LK8JQ"
+   "url": "https://www.youtube.com/shorts/06RWU-LK8JQ",
+   "style_type": "Deadpan Loop",
+   "style_type_source": "auto",
+   "like_rate_pct": 4.17,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "jBHAQ9L9OW0",
@@ -1170,7 +1625,14 @@
    "likes": 5,
    "comments": 1,
    "duration": 58,
-   "url": "https://www.youtube.com/shorts/jBHAQ9L9OW0"
+   "url": "https://www.youtube.com/shorts/jBHAQ9L9OW0",
+   "style_type": "Other",
+   "style_type_source": "auto",
+   "like_rate_pct": 7.04,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "etfxOt-NEUQ",
@@ -1184,7 +1646,14 @@
    "likes": 1,
    "comments": 1,
    "duration": 59,
-   "url": "https://www.youtube.com/shorts/etfxOt-NEUQ"
+   "url": "https://www.youtube.com/shorts/etfxOt-NEUQ",
+   "style_type": "Other",
+   "style_type_source": "auto",
+   "like_rate_pct": 2.13,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "nc4pjHr-21E",
@@ -1198,7 +1667,14 @@
    "likes": 2,
    "comments": 1,
    "duration": 56,
-   "url": "https://www.youtube.com/shorts/nc4pjHr-21E"
+   "url": "https://www.youtube.com/shorts/nc4pjHr-21E",
+   "style_type": "Other",
+   "style_type_source": "auto",
+   "like_rate_pct": 3.77,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "UAAHJgFTqqE",
@@ -1212,7 +1688,14 @@
    "likes": 2,
    "comments": 0,
    "duration": 58,
-   "url": "https://www.youtube.com/shorts/UAAHJgFTqqE"
+   "url": "https://www.youtube.com/shorts/UAAHJgFTqqE",
+   "style_type": "Other",
+   "style_type_source": "auto",
+   "like_rate_pct": 1.11,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "C5unSO4krn4",
@@ -1226,7 +1709,14 @@
    "likes": 3,
    "comments": 1,
    "duration": 56,
-   "url": "https://www.youtube.com/shorts/C5unSO4krn4"
+   "url": "https://www.youtube.com/shorts/C5unSO4krn4",
+   "style_type": "Other",
+   "style_type_source": "auto",
+   "like_rate_pct": 2.68,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   },
   {
    "id": "ne7q3PgWBQg",
@@ -1240,7 +1730,14 @@
    "likes": 5,
    "comments": 0,
    "duration": 55,
-   "url": "https://www.youtube.com/shorts/ne7q3PgWBQg"
+   "url": "https://www.youtube.com/shorts/ne7q3PgWBQg",
+   "style_type": "VS Battle",
+   "style_type_source": "auto",
+   "like_rate_pct": 5.05,
+   "subscribers_gained": null,
+   "subscribers_lost": null,
+   "net_subscribers": null,
+   "subscriber_metrics_status": "oauth_pending"
   }
  ],
  "skills": [
@@ -1857,7 +2354,14 @@
     "likes": 5,
     "comments": 0,
     "duration_s": 55,
-    "url": "https://www.youtube.com/shorts/ne7q3PgWBQg"
+    "url": "https://www.youtube.com/shorts/ne7q3PgWBQg",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 5.05,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "C5unSO4krn4",
@@ -1869,7 +2373,14 @@
     "likes": 3,
     "comments": 1,
     "duration_s": 56,
-    "url": "https://www.youtube.com/shorts/C5unSO4krn4"
+    "url": "https://www.youtube.com/shorts/C5unSO4krn4",
+    "style_type": "Other",
+    "style_type_source": "auto",
+    "like_rate_pct": 2.68,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "UAAHJgFTqqE",
@@ -1881,7 +2392,14 @@
     "likes": 2,
     "comments": 0,
     "duration_s": 58,
-    "url": "https://www.youtube.com/shorts/UAAHJgFTqqE"
+    "url": "https://www.youtube.com/shorts/UAAHJgFTqqE",
+    "style_type": "Other",
+    "style_type_source": "auto",
+    "like_rate_pct": 1.11,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "nc4pjHr-21E",
@@ -1893,7 +2411,14 @@
     "likes": 2,
     "comments": 1,
     "duration_s": 56,
-    "url": "https://www.youtube.com/shorts/nc4pjHr-21E"
+    "url": "https://www.youtube.com/shorts/nc4pjHr-21E",
+    "style_type": "Other",
+    "style_type_source": "auto",
+    "like_rate_pct": 3.77,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "etfxOt-NEUQ",
@@ -1905,7 +2430,14 @@
     "likes": 1,
     "comments": 1,
     "duration_s": 59,
-    "url": "https://www.youtube.com/shorts/etfxOt-NEUQ"
+    "url": "https://www.youtube.com/shorts/etfxOt-NEUQ",
+    "style_type": "Other",
+    "style_type_source": "auto",
+    "like_rate_pct": 2.13,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "jBHAQ9L9OW0",
@@ -1917,7 +2449,14 @@
     "likes": 5,
     "comments": 1,
     "duration_s": 58,
-    "url": "https://www.youtube.com/shorts/jBHAQ9L9OW0"
+    "url": "https://www.youtube.com/shorts/jBHAQ9L9OW0",
+    "style_type": "Other",
+    "style_type_source": "auto",
+    "like_rate_pct": 7.04,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "06RWU-LK8JQ",
@@ -1929,7 +2468,14 @@
     "likes": 1,
     "comments": 0,
     "duration_s": 56,
-    "url": "https://www.youtube.com/shorts/06RWU-LK8JQ"
+    "url": "https://www.youtube.com/shorts/06RWU-LK8JQ",
+    "style_type": "Deadpan Loop",
+    "style_type_source": "auto",
+    "like_rate_pct": 4.17,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "-Z_rwoN2NMc",
@@ -1941,7 +2487,14 @@
     "likes": 3,
     "comments": 1,
     "duration_s": 54,
-    "url": "https://www.youtube.com/shorts/-Z_rwoN2NMc"
+    "url": "https://www.youtube.com/shorts/-Z_rwoN2NMc",
+    "style_type": "Other",
+    "style_type_source": "auto",
+    "like_rate_pct": 8.57,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "FmJK6LEpt08",
@@ -1953,7 +2506,14 @@
     "likes": 3,
     "comments": 0,
     "duration_s": 38,
-    "url": "https://www.youtube.com/shorts/FmJK6LEpt08"
+    "url": "https://www.youtube.com/shorts/FmJK6LEpt08",
+    "style_type": "Deadpan Loop",
+    "style_type_source": "auto",
+    "like_rate_pct": 6.67,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "e8GnK1_utu4",
@@ -1965,7 +2525,14 @@
     "likes": 2,
     "comments": 1,
     "duration_s": 54,
-    "url": "https://www.youtube.com/shorts/e8GnK1_utu4"
+    "url": "https://www.youtube.com/shorts/e8GnK1_utu4",
+    "style_type": "Other",
+    "style_type_source": "auto",
+    "like_rate_pct": 11.11,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "1za2MLump4U",
@@ -1977,7 +2544,14 @@
     "likes": 0,
     "comments": 1,
     "duration_s": 61,
-    "url": "https://www.youtube.com/shorts/1za2MLump4U"
+    "url": "https://www.youtube.com/shorts/1za2MLump4U",
+    "style_type": "Deadpan Loop",
+    "style_type_source": "auto",
+    "like_rate_pct": 0.0,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "h8lVc9yaj7E",
@@ -1989,7 +2563,14 @@
     "likes": 4,
     "comments": 1,
     "duration_s": 48,
-    "url": "https://www.youtube.com/shorts/h8lVc9yaj7E"
+    "url": "https://www.youtube.com/shorts/h8lVc9yaj7E",
+    "style_type": "Other",
+    "style_type_source": "auto",
+    "like_rate_pct": 13.79,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "fe1JEwnkUMA",
@@ -2001,7 +2582,14 @@
     "likes": 0,
     "comments": 1,
     "duration_s": 41,
-    "url": "https://www.youtube.com/shorts/fe1JEwnkUMA"
+    "url": "https://www.youtube.com/shorts/fe1JEwnkUMA",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 0.0,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "6dh_IazMWb4",
@@ -2013,7 +2601,14 @@
     "likes": 0,
     "comments": 1,
     "duration_s": 27,
-    "url": "https://www.youtube.com/shorts/6dh_IazMWb4"
+    "url": "https://www.youtube.com/shorts/6dh_IazMWb4",
+    "style_type": "Other",
+    "style_type_source": "auto",
+    "like_rate_pct": 0.0,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "fKUaV9pl7NI",
@@ -2025,7 +2620,14 @@
     "likes": 2,
     "comments": 1,
     "duration_s": 66,
-    "url": "https://www.youtube.com/shorts/fKUaV9pl7NI"
+    "url": "https://www.youtube.com/shorts/fKUaV9pl7NI",
+    "style_type": "Other",
+    "style_type_source": "auto",
+    "like_rate_pct": 8.7,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "LCNdJ0pIF4U",
@@ -2037,7 +2639,14 @@
     "likes": 1,
     "comments": 1,
     "duration_s": 57,
-    "url": "https://www.youtube.com/shorts/LCNdJ0pIF4U"
+    "url": "https://www.youtube.com/shorts/LCNdJ0pIF4U",
+    "style_type": "Other",
+    "style_type_source": "auto",
+    "like_rate_pct": 5.88,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "HAyftFIdJ8g",
@@ -2049,7 +2658,14 @@
     "likes": 1,
     "comments": 1,
     "duration_s": 52,
-    "url": "https://www.youtube.com/shorts/HAyftFIdJ8g"
+    "url": "https://www.youtube.com/shorts/HAyftFIdJ8g",
+    "style_type": "Other",
+    "style_type_source": "auto",
+    "like_rate_pct": 5.0,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "4RNubemczgw",
@@ -2061,7 +2677,14 @@
     "likes": 0,
     "comments": 1,
     "duration_s": 50,
-    "url": "https://www.youtube.com/shorts/4RNubemczgw"
+    "url": "https://www.youtube.com/shorts/4RNubemczgw",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 0.0,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "q8fMym5Fbhw",
@@ -2073,7 +2696,14 @@
     "likes": 41,
     "comments": 1,
     "duration_s": 29,
-    "url": "https://www.youtube.com/shorts/q8fMym5Fbhw"
+    "url": "https://www.youtube.com/shorts/q8fMym5Fbhw",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 3.37,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "JCEVauI-jC8",
@@ -2085,7 +2715,14 @@
     "likes": 1,
     "comments": 1,
     "duration_s": 59,
-    "url": "https://www.youtube.com/shorts/JCEVauI-jC8"
+    "url": "https://www.youtube.com/shorts/JCEVauI-jC8",
+    "style_type": "Other",
+    "style_type_source": "auto",
+    "like_rate_pct": 20.0,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "dMRJzTll7wQ",
@@ -2097,7 +2734,14 @@
     "likes": 10,
     "comments": 1,
     "duration_s": 28,
-    "url": "https://www.youtube.com/shorts/dMRJzTll7wQ"
+    "url": "https://www.youtube.com/shorts/dMRJzTll7wQ",
+    "style_type": "Clip + Comic",
+    "style_type_source": "auto",
+    "like_rate_pct": 1.09,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "Ddh9TXTNwzU",
@@ -2109,7 +2753,14 @@
     "likes": 50,
     "comments": 1,
     "duration_s": 26,
-    "url": "https://www.youtube.com/shorts/Ddh9TXTNwzU"
+    "url": "https://www.youtube.com/shorts/Ddh9TXTNwzU",
+    "style_type": "Clip + Comic",
+    "style_type_source": "auto",
+    "like_rate_pct": 3.3,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "340OoHzteFY",
@@ -2121,7 +2772,14 @@
     "likes": 68,
     "comments": 0,
     "duration_s": 39,
-    "url": "https://www.youtube.com/shorts/340OoHzteFY"
+    "url": "https://www.youtube.com/shorts/340OoHzteFY",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 5.88,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "nLPOYHD0g78",
@@ -2133,7 +2791,14 @@
     "likes": 53,
     "comments": 3,
     "duration_s": 35,
-    "url": "https://www.youtube.com/shorts/nLPOYHD0g78"
+    "url": "https://www.youtube.com/shorts/nLPOYHD0g78",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 4.77,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "4Qa-MSRZpkA",
@@ -2145,7 +2810,14 @@
     "likes": 64,
     "comments": 4,
     "duration_s": 39,
-    "url": "https://www.youtube.com/shorts/4Qa-MSRZpkA"
+    "url": "https://www.youtube.com/shorts/4Qa-MSRZpkA",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 5.08,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "QwBKpf8254M",
@@ -2157,7 +2829,14 @@
     "likes": 15,
     "comments": 1,
     "duration_s": 55,
-    "url": "https://www.youtube.com/shorts/QwBKpf8254M"
+    "url": "https://www.youtube.com/shorts/QwBKpf8254M",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 3.69,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "jqxwEusu4OY",
@@ -2169,7 +2848,14 @@
     "likes": 55,
     "comments": 1,
     "duration_s": 37,
-    "url": "https://www.youtube.com/shorts/jqxwEusu4OY"
+    "url": "https://www.youtube.com/shorts/jqxwEusu4OY",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 3.59,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "4pQkJhFUY7g",
@@ -2181,7 +2867,14 @@
     "likes": 28,
     "comments": 2,
     "duration_s": 96,
-    "url": "https://www.youtube.com/shorts/4pQkJhFUY7g"
+    "url": "https://www.youtube.com/shorts/4pQkJhFUY7g",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 4.87,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "pAheIKyhLcY",
@@ -2193,7 +2886,14 @@
     "likes": 21,
     "comments": 1,
     "duration_s": 40,
-    "url": "https://www.youtube.com/shorts/pAheIKyhLcY"
+    "url": "https://www.youtube.com/shorts/pAheIKyhLcY",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 4.74,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "hhQ29iErBw8",
@@ -2205,7 +2905,14 @@
     "likes": 6,
     "comments": 1,
     "duration_s": 38,
-    "url": "https://www.youtube.com/shorts/hhQ29iErBw8"
+    "url": "https://www.youtube.com/shorts/hhQ29iErBw8",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 9.68,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "TB1JfvY0zw8",
@@ -2217,7 +2924,14 @@
     "likes": 0,
     "comments": 1,
     "duration_s": 33,
-    "url": "https://www.youtube.com/shorts/TB1JfvY0zw8"
+    "url": "https://www.youtube.com/shorts/TB1JfvY0zw8",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 0.0,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "tV4nGrZAunE",
@@ -2229,7 +2943,14 @@
     "likes": 34,
     "comments": 1,
     "duration_s": 42,
-    "url": "https://www.youtube.com/shorts/tV4nGrZAunE"
+    "url": "https://www.youtube.com/shorts/tV4nGrZAunE",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 5.96,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "CFq9aAe6YH8",
@@ -2241,7 +2962,14 @@
     "likes": 6,
     "comments": 3,
     "duration_s": 37,
-    "url": "https://www.youtube.com/shorts/CFq9aAe6YH8"
+    "url": "https://www.youtube.com/shorts/CFq9aAe6YH8",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 2.99,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "3ow8mBJZ9SU",
@@ -2253,7 +2981,14 @@
     "likes": 1,
     "comments": 1,
     "duration_s": 30,
-    "url": "https://www.youtube.com/shorts/3ow8mBJZ9SU"
+    "url": "https://www.youtube.com/shorts/3ow8mBJZ9SU",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 3.45,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "G8L7P8tcu34",
@@ -2265,7 +3000,14 @@
     "likes": 69,
     "comments": 3,
     "duration_s": 35,
-    "url": "https://www.youtube.com/shorts/G8L7P8tcu34"
+    "url": "https://www.youtube.com/shorts/G8L7P8tcu34",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 5.5,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "F3ZU7bJy8SA",
@@ -2277,7 +3019,14 @@
     "likes": 14,
     "comments": 1,
     "duration_s": 45,
-    "url": "https://www.youtube.com/shorts/F3ZU7bJy8SA"
+    "url": "https://www.youtube.com/shorts/F3ZU7bJy8SA",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 7.91,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "0_Pkayt9W1o",
@@ -2289,7 +3038,14 @@
     "likes": 7,
     "comments": 1,
     "duration_s": 43,
-    "url": "https://www.youtube.com/shorts/0_Pkayt9W1o"
+    "url": "https://www.youtube.com/shorts/0_Pkayt9W1o",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 14.29,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "LxgsTWnu-uk",
@@ -2301,7 +3057,14 @@
     "likes": 10,
     "comments": 1,
     "duration_s": 43,
-    "url": "https://www.youtube.com/shorts/LxgsTWnu-uk"
+    "url": "https://www.youtube.com/shorts/LxgsTWnu-uk",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 5.26,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "j-EJjRBHHMs",
@@ -2313,7 +3076,14 @@
     "likes": 40,
     "comments": 1,
     "duration_s": 31,
-    "url": "https://www.youtube.com/shorts/j-EJjRBHHMs"
+    "url": "https://www.youtube.com/shorts/j-EJjRBHHMs",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 3.96,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "VyQD1NWI8AY",
@@ -2325,7 +3095,14 @@
     "likes": 46,
     "comments": 1,
     "duration_s": 34,
-    "url": "https://www.youtube.com/shorts/VyQD1NWI8AY"
+    "url": "https://www.youtube.com/shorts/VyQD1NWI8AY",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 4.42,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "0ORXEo84NmE",
@@ -2337,7 +3114,14 @@
     "likes": 69,
     "comments": 1,
     "duration_s": 34,
-    "url": "https://www.youtube.com/shorts/0ORXEo84NmE"
+    "url": "https://www.youtube.com/shorts/0ORXEo84NmE",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 5.26,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "lzwO3avHadw",
@@ -2349,7 +3133,14 @@
     "likes": 1,
     "comments": 0,
     "duration_s": 528,
-    "url": "https://www.youtube.com/watch?v=lzwO3avHadw"
+    "url": "https://www.youtube.com/watch?v=lzwO3avHadw",
+    "style_type": "Comic Breakdown",
+    "style_type_source": "auto",
+    "like_rate_pct": 1.09,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "rlXtd_5igxU",
@@ -2361,7 +3152,14 @@
     "likes": 1,
     "comments": 1,
     "duration_s": 34,
-    "url": "https://www.youtube.com/shorts/rlXtd_5igxU"
+    "url": "https://www.youtube.com/shorts/rlXtd_5igxU",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 1.03,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "AYiLL7sJlVk",
@@ -2373,7 +3171,14 @@
     "likes": 44,
     "comments": 2,
     "duration_s": 48,
-    "url": "https://www.youtube.com/shorts/AYiLL7sJlVk"
+    "url": "https://www.youtube.com/shorts/AYiLL7sJlVk",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 4.0,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "eLfI0Lh2VZI",
@@ -2385,7 +3190,14 @@
     "likes": 53,
     "comments": 1,
     "duration_s": 46,
-    "url": "https://www.youtube.com/shorts/eLfI0Lh2VZI"
+    "url": "https://www.youtube.com/shorts/eLfI0Lh2VZI",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 3.4,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "hAXPR-GgDHE",
@@ -2397,7 +3209,14 @@
     "likes": 11,
     "comments": 1,
     "duration_s": 30,
-    "url": "https://www.youtube.com/shorts/hAXPR-GgDHE"
+    "url": "https://www.youtube.com/shorts/hAXPR-GgDHE",
+    "style_type": "Clip + Comic",
+    "style_type_source": "auto",
+    "like_rate_pct": 2.44,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "5pZ3k595zVM",
@@ -2409,7 +3228,14 @@
     "likes": 49,
     "comments": 1,
     "duration_s": 35,
-    "url": "https://www.youtube.com/shorts/5pZ3k595zVM"
+    "url": "https://www.youtube.com/shorts/5pZ3k595zVM",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 4.74,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "ciHaUrV5S-w",
@@ -2421,7 +3247,14 @@
     "likes": 167,
     "comments": 4,
     "duration_s": 70,
-    "url": "https://www.youtube.com/shorts/ciHaUrV5S-w"
+    "url": "https://www.youtube.com/shorts/ciHaUrV5S-w",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 1.61,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "b_y4Vr-v3ek",
@@ -2433,7 +3266,14 @@
     "likes": 326,
     "comments": 0,
     "duration_s": 66,
-    "url": "https://www.youtube.com/shorts/b_y4Vr-v3ek"
+    "url": "https://www.youtube.com/shorts/b_y4Vr-v3ek",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 1.66,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "n15KaDiZT8M",
@@ -2445,7 +3285,14 @@
     "likes": 70,
     "comments": 1,
     "duration_s": 66,
-    "url": "https://www.youtube.com/shorts/n15KaDiZT8M"
+    "url": "https://www.youtube.com/shorts/n15KaDiZT8M",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 3.11,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "5M6tQriS3LQ",
@@ -2457,7 +3304,14 @@
     "likes": 3,
     "comments": 1,
     "duration_s": 45,
-    "url": "https://www.youtube.com/shorts/5M6tQriS3LQ"
+    "url": "https://www.youtube.com/shorts/5M6tQriS3LQ",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 2.86,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "gal9mz0FYYo",
@@ -2469,7 +3323,14 @@
     "likes": 128,
     "comments": 3,
     "duration_s": 61,
-    "url": "https://www.youtube.com/shorts/gal9mz0FYYo"
+    "url": "https://www.youtube.com/shorts/gal9mz0FYYo",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 3.06,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "5bUdCvK4R2w",
@@ -2481,7 +3342,14 @@
     "likes": 36,
     "comments": 0,
     "duration_s": 59,
-    "url": "https://www.youtube.com/shorts/5bUdCvK4R2w"
+    "url": "https://www.youtube.com/shorts/5bUdCvK4R2w",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 1.64,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "Yru_FGKSw0I",
@@ -2493,7 +3361,14 @@
     "likes": 23,
     "comments": 0,
     "duration_s": null,
-    "url": "https://www.youtube.com/shorts/Yru_FGKSw0I"
+    "url": "https://www.youtube.com/shorts/Yru_FGKSw0I",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 1.8,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "kWJa6bBO7WM",
@@ -2505,7 +3380,14 @@
     "likes": 57,
     "comments": 2,
     "duration_s": null,
-    "url": "https://www.youtube.com/shorts/kWJa6bBO7WM"
+    "url": "https://www.youtube.com/shorts/kWJa6bBO7WM",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 2.1,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "2tOZDvqZtlM",
@@ -2517,7 +3399,14 @@
     "likes": 3,
     "comments": 0,
     "duration_s": null,
-    "url": "https://www.youtube.com/shorts/2tOZDvqZtlM"
+    "url": "https://www.youtube.com/shorts/2tOZDvqZtlM",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 9.68,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "elgpE_srxo4",
@@ -2529,7 +3418,14 @@
     "likes": 0,
     "comments": 0,
     "duration_s": 586,
-    "url": "https://www.youtube.com/watch?v=elgpE_srxo4"
+    "url": "https://www.youtube.com/watch?v=elgpE_srxo4",
+    "style_type": "Clip + Comic",
+    "style_type_source": "auto",
+    "like_rate_pct": 0.0,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "6GRAs-Bbb94",
@@ -2541,7 +3437,14 @@
     "likes": 1,
     "comments": 0,
     "duration_s": 619,
-    "url": "https://www.youtube.com/watch?v=6GRAs-Bbb94"
+    "url": "https://www.youtube.com/watch?v=6GRAs-Bbb94",
+    "style_type": "Comic Breakdown",
+    "style_type_source": "auto",
+    "like_rate_pct": 0.82,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "zFbQQkJUWTM",
@@ -2553,7 +3456,14 @@
     "likes": 38,
     "comments": 0,
     "duration_s": null,
-    "url": "https://www.youtube.com/shorts/zFbQQkJUWTM"
+    "url": "https://www.youtube.com/shorts/zFbQQkJUWTM",
+    "style_type": "Comic Breakdown",
+    "style_type_source": "auto",
+    "like_rate_pct": 1.81,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "ijpb-8zcG0I",
@@ -2565,7 +3475,14 @@
     "likes": 3,
     "comments": 1,
     "duration_s": 599,
-    "url": "https://www.youtube.com/watch?v=ijpb-8zcG0I"
+    "url": "https://www.youtube.com/watch?v=ijpb-8zcG0I",
+    "style_type": "Comic Breakdown",
+    "style_type_source": "auto",
+    "like_rate_pct": 1.42,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "6eD2a4290ZE",
@@ -2577,7 +3494,14 @@
     "likes": 1,
     "comments": 0,
     "duration_s": 599,
-    "url": "https://www.youtube.com/watch?v=6eD2a4290ZE"
+    "url": "https://www.youtube.com/watch?v=6eD2a4290ZE",
+    "style_type": "Comic Breakdown",
+    "style_type_source": "auto",
+    "like_rate_pct": 1.72,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "boRrz0CGaPA",
@@ -2589,7 +3513,14 @@
     "likes": 0,
     "comments": 0,
     "duration_s": 564,
-    "url": "https://www.youtube.com/watch?v=boRrz0CGaPA"
+    "url": "https://www.youtube.com/watch?v=boRrz0CGaPA",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 0.0,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "pNtQjploTr8",
@@ -2601,7 +3532,14 @@
     "likes": 17,
     "comments": 0,
     "duration_s": null,
-    "url": "https://www.youtube.com/shorts/pNtQjploTr8"
+    "url": "https://www.youtube.com/shorts/pNtQjploTr8",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 0.96,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "e-4wco5E0cY",
@@ -2613,7 +3551,14 @@
     "likes": 37,
     "comments": 0,
     "duration_s": null,
-    "url": "https://www.youtube.com/shorts/e-4wco5E0cY"
+    "url": "https://www.youtube.com/shorts/e-4wco5E0cY",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 2.12,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "pTj6FBYPHDQ",
@@ -2625,7 +3570,14 @@
     "likes": 35,
     "comments": 0,
     "duration_s": null,
-    "url": "https://www.youtube.com/shorts/pTj6FBYPHDQ"
+    "url": "https://www.youtube.com/shorts/pTj6FBYPHDQ",
+    "style_type": "Comic Breakdown",
+    "style_type_source": "auto",
+    "like_rate_pct": 2.13,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "jSgvLiWqn_k",
@@ -2637,7 +3589,14 @@
     "likes": 12,
     "comments": 0,
     "duration_s": null,
-    "url": "https://www.youtube.com/shorts/jSgvLiWqn_k"
+    "url": "https://www.youtube.com/shorts/jSgvLiWqn_k",
+    "style_type": "VS Battle",
+    "style_type_source": "auto",
+    "like_rate_pct": 0.94,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "VPfkfL6b7q4",
@@ -2649,7 +3608,14 @@
     "likes": 0,
     "comments": 0,
     "duration_s": 659,
-    "url": "https://www.youtube.com/watch?v=VPfkfL6b7q4"
+    "url": "https://www.youtube.com/watch?v=VPfkfL6b7q4",
+    "style_type": "Comic Breakdown",
+    "style_type_source": "auto",
+    "like_rate_pct": 0.0,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "il5y8u9Pekw",
@@ -2661,7 +3627,14 @@
     "likes": 26,
     "comments": 0,
     "duration_s": null,
-    "url": "https://www.youtube.com/shorts/il5y8u9Pekw"
+    "url": "https://www.youtube.com/shorts/il5y8u9Pekw",
+    "style_type": "Comedy Skit",
+    "style_type_source": "auto",
+    "like_rate_pct": 3.44,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "nvObMpmIJRE",
@@ -2673,7 +3646,14 @@
     "likes": 0,
     "comments": 0,
     "duration_s": 10801,
-    "url": "https://www.youtube.com/watch?v=nvObMpmIJRE"
+    "url": "https://www.youtube.com/watch?v=nvObMpmIJRE",
+    "style_type": "Sleep Ambience",
+    "style_type_source": "auto",
+    "like_rate_pct": 0.0,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "fsWdso-eUqg",
@@ -2685,7 +3665,14 @@
     "likes": 23,
     "comments": 1,
     "duration_s": null,
-    "url": "https://www.youtube.com/shorts/fsWdso-eUqg"
+    "url": "https://www.youtube.com/shorts/fsWdso-eUqg",
+    "style_type": "Clip + Comic",
+    "style_type_source": "auto",
+    "like_rate_pct": 2.0,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    },
    {
     "id": "TuOx6i7xtXc",
@@ -2697,7 +3684,14 @@
     "likes": 3,
     "comments": 0,
     "duration_s": null,
-    "url": "https://www.youtube.com/shorts/TuOx6i7xtXc"
+    "url": "https://www.youtube.com/shorts/TuOx6i7xtXc",
+    "style_type": "Comic Breakdown",
+    "style_type_source": "auto",
+    "like_rate_pct": 8.11,
+    "subscribers_gained": null,
+    "subscribers_lost": null,
+    "net_subscribers": null,
+    "subscriber_metrics_status": "oauth_pending"
    }
   ],
   "channels": {
@@ -2820,7 +3814,42 @@
       "avg_views": 3018.5
      },
      "recent_vs_earlier_pct": 269.1
-    }
+    },
+    "style_breakdown": [
+     {
+      "style_type": "Comedy Skit",
+      "video_count": 14,
+      "avg_views": 775.1,
+      "avg_like_rate_pct": 5.57,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     },
+     {
+      "style_type": "VS Battle",
+      "video_count": 9,
+      "avg_views": 4705.4,
+      "avg_like_rate_pct": 2.55,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     },
+     {
+      "style_type": "Comic Breakdown",
+      "video_count": 2,
+      "avg_views": 152.0,
+      "avg_like_rate_pct": 1.26,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     },
+     {
+      "style_type": "Clip + Comic",
+      "video_count": 5,
+      "avg_views": 807.8,
+      "avg_like_rate_pct": 1.77,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     }
+    ],
+    "subscriber_metrics_status": "oauth_pending"
    },
    "crossover-clash": {
     "has_data": true,
@@ -2941,7 +3970,26 @@
       "avg_views": 46.3
      },
      "recent_vs_earlier_pct": -38.3
-    }
+    },
+    "style_breakdown": [
+     {
+      "style_type": "Comedy Skit",
+      "video_count": 1,
+      "avg_views": 19.0,
+      "avg_like_rate_pct": 0.0,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     },
+     {
+      "style_type": "VS Battle",
+      "video_count": 6,
+      "avg_views": 73.7,
+      "avg_like_rate_pct": 4.16,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     }
+    ],
+    "subscriber_metrics_status": "oauth_pending"
    },
    "multiverso-que-pasaria-si": {
     "has_data": true,
@@ -3062,7 +4110,34 @@
       "avg_views": 1450.8
      },
      "recent_vs_earlier_pct": 41.7
-    }
+    },
+    "style_breakdown": [
+     {
+      "style_type": "Comedy Skit",
+      "video_count": 3,
+      "avg_views": 845.0,
+      "avg_like_rate_pct": 5.09,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     },
+     {
+      "style_type": "VS Battle",
+      "video_count": 5,
+      "avg_views": 1910.6,
+      "avg_like_rate_pct": 2.33,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     },
+     {
+      "style_type": "Comic Breakdown",
+      "video_count": 1,
+      "avg_views": 58.0,
+      "avg_like_rate_pct": 1.72,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     }
+    ],
+    "subscriber_metrics_status": "oauth_pending"
    },
    "nuvo-cuts": {
     "has_data": true,
@@ -3183,12 +4258,41 @@
       "avg_views": 14.6
      },
      "recent_vs_earlier_pct": -85.1
-    }
+    },
+    "style_breakdown": [
+     {
+      "style_type": "Deadpan Loop",
+      "video_count": 3,
+      "avg_views": 26.3,
+      "avg_like_rate_pct": 3.61,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     },
+     {
+      "style_type": "VS Battle",
+      "video_count": 3,
+      "avg_views": 38.0,
+      "avg_like_rate_pct": 1.68,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     },
+     {
+      "style_type": "Other",
+      "video_count": 5,
+      "avg_views": 79.0,
+      "avg_like_rate_pct": 1.94,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     }
+    ],
+    "subscriber_metrics_status": "oauth_pending"
    },
    "miami-moms": {
     "has_data": false,
     "platform": "Instagram, blog, short-form",
-    "summary": null
+    "summary": null,
+    "style_breakdown": [],
+    "subscriber_metrics_status": "unavailable"
    },
    "history-after-dark": {
     "has_data": true,
@@ -3309,7 +4413,18 @@
       "avg_views": 16.3
      },
      "recent_vs_earlier_pct": -57.4
-    }
+    },
+    "style_breakdown": [
+     {
+      "style_type": "Other",
+      "video_count": 8,
+      "avg_views": 27.3,
+      "avg_like_rate_pct": 10.01,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     }
+    ],
+    "subscriber_metrics_status": "oauth_pending"
    },
    "stillwater-after-dark": {
     "has_data": true,
@@ -3357,17 +4472,32 @@
        "channel_slug": "stillwater-after-dark"
       }
      ]
-    }
+    },
+    "style_breakdown": [
+     {
+      "style_type": "Sleep Ambience",
+      "video_count": 1,
+      "avg_views": 14.0,
+      "avg_like_rate_pct": 0.0,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     }
+    ],
+    "subscriber_metrics_status": "oauth_pending"
    },
    "flipped-classics": {
     "has_data": false,
     "platform": "YouTube (Music Studio)",
-    "summary": null
+    "summary": null,
+    "style_breakdown": [],
+    "subscriber_metrics_status": "oauth_pending"
    },
    "untold-files": {
     "has_data": false,
     "platform": "Instagram & X (Hollywood Studio)",
-    "summary": null
+    "summary": null,
+    "style_breakdown": [],
+    "subscriber_metrics_status": "unavailable"
    },
    "comics-lane-truth": {
     "has_data": true,
@@ -3488,7 +4618,18 @@
       "avg_views": 26.5
      },
      "recent_vs_earlier_pct": -97.6
-    }
+    },
+    "style_breakdown": [
+     {
+      "style_type": "Comic Breakdown",
+      "video_count": 5,
+      "avg_views": 784.2,
+      "avg_like_rate_pct": 2.57,
+      "avg_net_subscribers": null,
+      "subscriber_metrics_status": "oauth_pending"
+     }
+    ],
+    "subscriber_metrics_status": "oauth_pending"
    }
   },
   "all": {
@@ -3608,8 +4749,77 @@
      "avg_views": 1761.2
     },
     "recent_vs_earlier_pct": 371.5
-   }
-  }
+   },
+   "style_breakdown": [
+    {
+     "style_type": "Comedy Skit",
+     "video_count": 18,
+     "avg_views": 744.8,
+     "avg_like_rate_pct": 5.18,
+     "avg_net_subscribers": null,
+     "subscriber_metrics_status": "oauth_pending"
+    },
+    {
+     "style_type": "Deadpan Loop",
+     "video_count": 3,
+     "avg_views": 26.3,
+     "avg_like_rate_pct": 3.61,
+     "avg_net_subscribers": null,
+     "subscriber_metrics_status": "oauth_pending"
+    },
+    {
+     "style_type": "VS Battle",
+     "video_count": 23,
+     "avg_views": 2280.8,
+     "avg_like_rate_pct": 2.81,
+     "avg_net_subscribers": null,
+     "subscriber_metrics_status": "oauth_pending"
+    },
+    {
+     "style_type": "Comic Breakdown",
+     "video_count": 8,
+     "avg_views": 535.4,
+     "avg_like_rate_pct": 2.14,
+     "avg_net_subscribers": null,
+     "subscriber_metrics_status": "oauth_pending"
+    },
+    {
+     "style_type": "Clip + Comic",
+     "video_count": 5,
+     "avg_views": 807.8,
+     "avg_like_rate_pct": 1.77,
+     "avg_net_subscribers": null,
+     "subscriber_metrics_status": "oauth_pending"
+    },
+    {
+     "style_type": "Sleep Ambience",
+     "video_count": 1,
+     "avg_views": 14.0,
+     "avg_like_rate_pct": 0.0,
+     "avg_net_subscribers": null,
+     "subscriber_metrics_status": "oauth_pending"
+    },
+    {
+     "style_type": "Other",
+     "video_count": 13,
+     "avg_views": 47.2,
+     "avg_like_rate_pct": 6.91,
+     "avg_net_subscribers": null,
+     "subscriber_metrics_status": "oauth_pending"
+    }
+   ]
+  },
+  "style_types": [
+   "Comedy Skit",
+   "Deadpan Loop",
+   "VS Battle",
+   "Comic Breakdown",
+   "Clip + Comic",
+   "Sleep Ambience",
+   "Other"
+  ],
+  "style_type_note": "Style Type is classified from title, channel, and format. Explicit overrides in docs/style_type_overrides.json win over automatic classification.",
+  "subscriber_metrics_note": "Per-video subscribers gained, lost, and net use YouTube Analytics when OAuth is configured. Until then the dashboard shows OAuth pending instead of zeros."
  },
  "production_competition": {
   "as_of_et": "2026-12-24T10:00:02-05:00",

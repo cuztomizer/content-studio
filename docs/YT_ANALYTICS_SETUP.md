@@ -1,10 +1,10 @@
-# YouTube Analytics watch hours
+# YouTube Analytics watch hours and subscriber acquisitions
 
-The observability refresh can fill rolling 365-day **long-form** watch hours from the YouTube Analytics API. The GitHub Actions job does this with no daily AI token cost. Public scrapes still run when Analytics secrets are missing.
+The observability refresh can fill rolling 365-day **long-form** watch hours and per-video **subscribers gained / lost** from the YouTube Analytics API. The GitHub Actions job does this with no daily AI token cost. Public scrapes still run when Analytics secrets are missing.
 
-Gabriel approved publishing those **channel-level** watch-hour totals in public `docs/data.json` and on the observability dashboard. Per-video watch time, revenue, and earnings stay out of this repo.
+Gabriel approved publishing those **channel-level** watch-hour totals in public `docs/data.json` and on the observability dashboard. Per-video subscriber acquisitions (`subscribersGained`, `subscribersLost`, and net subs) may also be published so each channel page can compare launches. Per-video watch time, revenue, and earnings stay out of this repo. The subscriber report may request `estimatedMinutesWatched` in the same Analytics query; those per-video minutes are discarded and never written.
 
-Shorts never count. The refresh queries `estimatedMinutesWatched` with a long-form content-type filter and converts minutes to hours.
+Shorts never count toward watch hours. The refresh queries `estimatedMinutesWatched` with a long-form content-type filter and converts minutes to hours. When OAuth is not configured, per-video subscriber cells stay empty and the dashboard shows **OAuth pending** instead of zeros.
 
 ## One-time Google Cloud setup
 
@@ -46,7 +46,7 @@ In the `content-studio` repository, add:
 | `YT_OAUTH_CLIENT_SECRET` | Desktop OAuth client secret |
 | `YT_ANALYTICS_REFRESH_TOKENS_JSON` | JSON object of channel slug → refresh token |
 
-The scheduled **Refresh observability dashboard** workflow already passes those secrets into `scripts/refresh_observability.py`. If a secret is missing, a channel has no token, or Google returns `invalid_grant`, that channel falls back to the public-page behavior: `0h` with no long-form uploads, otherwise `N/A — public API`.
+The scheduled **Refresh observability dashboard** workflow already passes those secrets into `scripts/refresh_observability.py`. If a secret is missing, a channel has no token, or Google returns `invalid_grant`, that channel falls back to the public-page behavior: `0h` with no long-form uploads, otherwise `N/A — public API`. Per-video subscriber gained / lost stay `null` and the channel page shows **OAuth pending**.
 
 ## Local refresh
 

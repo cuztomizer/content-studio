@@ -31,6 +31,9 @@ jobs:
           YT_OAUTH_CLIENT_SECRET: ${{ secrets.YT_OAUTH_CLIENT_SECRET }}
           YT_ANALYTICS_REFRESH_TOKENS_JSON: ${{ secrets.YT_ANALYTICS_REFRESH_TOKENS_JSON }}
         run: python3 scripts/refresh_observability.py
+        # When those OAuth secrets are set, the same refresh also fills rolling
+        # 365-day long-form watch hours and per-video subscribersGained /
+        # subscribersLost. Missing secrets leave subscriber cells as OAuth pending.
 
       - name: Commit and push when metrics changed
         id: commit
