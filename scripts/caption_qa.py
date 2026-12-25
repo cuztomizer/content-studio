@@ -2,9 +2,9 @@
 """Hard Shorts caption safe-margin QA gate.
 
 Fails closed (exit 1) when burned-in or sidecar captions would overflow the
-10% left/right safe zone on a 1080x1920 Short, when ASS Style margins are
-tighter than that zone, or when sampled video frames show caption-colored
-pixels touching the side edges.
+studio 90 px left/right safe zone on a 1080x1920 Short, when ASS Style margins
+are tighter than that zone, or when sampled video frames show stroked caption
+glyphs touching the side edges.
 
 Usage:
   python3 scripts/caption_qa.py --ass captions.ass --width 1080 --font FONT --font-size 76
@@ -30,8 +30,8 @@ from typing import Any, Iterable, Sequence
 
 DEFAULT_WIDTH = 1080
 DEFAULT_HEIGHT = 1920
-MIN_SIDE_MARGIN_RATIO = 0.10
-MAX_SAFE_TEXT_WIDTH_PX = 864  # 1080 - 2 * 108
+MIN_SIDE_MARGIN_PX = 90
+MAX_SAFE_TEXT_WIDTH_PX = 900  # 1080 - 2 * 90
 MAX_LINES = 2
 DEFAULT_MAX_FONT_SIZE = 76
 DEFAULT_MIN_FONT_SIZE = 36
@@ -42,6 +42,10 @@ DANGER_STRIP_RATIO = 0.06
 OUTER_EDGE_RATIO = 0.08
 FRAME_BORDER_PX = 4
 MIN_CAPTION_COMPONENT_PIXELS = 18
+MAX_GLYPH_FILL_RATIO = 0.82
+MIN_DARK_RING_FRACTION = 0.15
+DARK_LUMA_MAX = 55
+STROKE_SEARCH_RADIUS = 3
 
 EXIT_OK = 0
 EXIT_FAIL = 1
@@ -57,13 +61,27 @@ FONT_CANDIDATES = (
     Path("/System/Library/Fonts/Supplemental/Arial Bold.ttf"),
     Path("C:/Windows/Fonts/arialbd.ttf"),
 )
+FONT_SEARCH_DIRS = (
+    Path("/usr/share/fonts"),
+    Path("/usr/local/share/fonts"),
+    Path.home() / ".fonts",
+    Path.home() / ".local/share/fonts",
+    Path("/Library/Fonts"),
+    Path("/System/Library/Fonts"),
+    Path("C:/Windows/Fonts"),
+)
 
 ASS_OVERRIDE_RE = re.compile(r"\{[^}]*\}")
+ASS_BLOCK_RE = re.compile(r"\{([^}]*)\}")
 HTML_TAG_RE = re.compile(r"</?[^>]+>")
 SRT_TS_RE = re.compile(
     r"(\d{2}:\d{2}:\d{2}[,.]\d{3})\s*-->\s*(\d{2}:\d{2}:\d{2}[,.]\d{3})"
 )
 ASS_TIME_RE = re.compile(r"(\d+):(\d{2}):(\d{2})[.](\d{2})")
+ASS_TAG_RE = re.compile(
+    r"\\(fscx|fscy|fs|bord|xbord|ybord|r|b|i|u|s|fn|an|pos|move|fad|fade|c|1c|2c|3c|4c|alpha)([^\\]*)"
+)
+ASS_T_RE = re.compile(r"\\t\((.*)\)", re.DOTALL)
 
 
 class CaptionQAError(Exception):
@@ -94,12 +112,22 @@ class Finding:
         return payload
 
 
-def side_margin_px(width: int = DEFAULT_WIDTH) -> int:
-    return int(math.ceil(width * MIN_SIDE_MARGIN_RATIO))
+@dataclass
+class AssLayout:
+    font_size: float
+    scale_x: float
+    scale_y: float
+    outline: float
 
 
-def max_safe_text_width_px(width: int = DEFAULT_WIDTH) -> int:
-    margin = side_margin_px(width)
+def default_min_margin_px(width: int = DEFAULT_WIDTH) -> int:
+    if width == DEFAULT_WIDTH:
+        return MIN_SIDE_MARGIN_PX
+    return max(1, int(round(MIN_SIDE_MARGIN_PX * width / DEFAULT_WIDTH)))
+
+
+def max_safe_text_width_px(width: int = DEFAULT_WIDTH, min_margin_px: int | None = None) -> int:
+    margin = default_min_margin_px(width) if min_margin_px is None else int(min_margin_px)
     return max(1, width - (2 * margin))
 
 
@@ -111,6 +139,82 @@ def find_font(explicit: str | Path | None = None) -> Path | None:
         if candidate.is_file():
             return candidate
     return None
+
+
+def _normalize_font_name(value: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", value.lower())
+
+
+def resolve_ass_font(
+    fontname: str | None,
+    *,
+    bold: bool = False,
+    italic: bool = False,
+    explicit: str | Path | None = None,
+) -> tuple[Path | None, str | None]:
+    """Resolve an ASS Fontname to a font file.
+
+    Returns ``(path, fallback_note)``. ``fallback_note`` is set when the
+    requested family is unavailable and a substitute is used.
+    """
+    if explicit:
+        path = Path(explicit)
+        if not path.is_file():
+            raise FileNotFoundError(f"font not found: {explicit}")
+        return path, None
+    requested = (fontname or "").strip()
+    if requested:
+        query = requested
+        if bold:
+            query += ":bold"
+        if italic:
+            query += ":italic"
+        fc_match = shutil.which("fc-match")
+        if fc_match:
+            result = subprocess.run(
+                [fc_match, "-f", "%{file}\\n%{family}\\n", query],
+                capture_output=True,
+                text=True,
+                stdin=subprocess.DEVNULL,
+                check=False,
+            )
+            lines = [line.strip() for line in result.stdout.splitlines() if line.strip()]
+            if result.returncode == 0 and lines:
+                matched = Path(lines[0])
+                family = lines[1] if len(lines) > 1 else ""
+                if matched.is_file():
+                    requested_key = _normalize_font_name(requested)
+                    family_key = _normalize_font_name(family.split(",")[0] if family else "")
+                    file_key = _normalize_font_name(matched.stem)
+                    if requested_key and (
+                        requested_key in family_key
+                        or family_key in requested_key
+                        or requested_key in file_key
+                    ):
+                        return matched, None
+                    fallback = find_font()
+                    note = (
+                        f"ASS Fontname {requested!r} unavailable; "
+                        f"fc-match substituted {family or matched.name}"
+                    )
+                    return (matched if matched.is_file() else fallback), note
+        needle = _normalize_font_name(requested)
+        bold_needle = needle + ("bold" if bold else "")
+        for directory in FONT_SEARCH_DIRS:
+            if not directory.is_dir():
+                continue
+            for path in directory.rglob("*"):
+                if path.suffix.lower() not in {".ttf", ".otf", ".ttc"}:
+                    continue
+                stem = _normalize_font_name(path.stem)
+                if bold and bold_needle in stem:
+                    return path, None
+                if needle and needle in stem:
+                    return path, None
+        fallback = find_font()
+        note = f"ASS Fontname {requested!r} unavailable; using fallback {fallback}"
+        return fallback, note
+    return find_font(), None
 
 
 def _pillow_font(font_path: Path, font_size: int):
@@ -274,20 +378,23 @@ def measure_line_width(
     font_path: str | Path | None = None,
     font_size: int = DEFAULT_MAX_FONT_SIZE,
     stroke_width: int = DEFAULT_STROKE_WIDTH,
+    scale_x: float = 100.0,
 ) -> int:
     """Return rendered pixel width of one caption line, including stroke."""
     cleaned = text.replace("\t", " ")
     if cleaned == "":
         return 0
+    if font_path is not None and not Path(font_path).is_file():
+        raise FileNotFoundError(f"font not found: {font_path}")
     resolved = find_font(font_path)
+    raw = None
     if resolved is not None:
-        pillow_width = _measure_pillow(cleaned, resolved, font_size, stroke_width)
-        if pillow_width is not None:
-            return pillow_width
-        ttf_width = _measure_ttf(cleaned, resolved, font_size, stroke_width)
-        if ttf_width is not None:
-            return ttf_width
-    return _measure_fallback(cleaned, font_size, stroke_width)
+        raw = _measure_pillow(cleaned, resolved, int(round(font_size)), stroke_width)
+        if raw is None:
+            raw = _measure_ttf(cleaned, resolved, int(round(font_size)), stroke_width)
+    if raw is None:
+        raw = _measure_fallback(cleaned, int(round(font_size)), stroke_width)
+    return max(0, int(math.ceil(raw * (float(scale_x) / 100.0))))
 
 
 def _wrap_words(
@@ -312,7 +419,10 @@ def _wrap_words(
             stroke_width=stroke_width,
         )
 
-    # dp[k][i] = best max-line-width wrapping first i words into k lines.
+    one_line = " ".join(words)
+    if line_width(0, n) <= max_width_px:
+        return [one_line]
+
     inf = 10**9
     dp = [[inf] * (n + 1) for _ in range(max_lines + 1)]
     prev = [[-1] * (n + 1) for _ in range(max_lines + 1)]
@@ -329,7 +439,7 @@ def _wrap_words(
                     prev[k][i] = j
     best_k = None
     best_score = inf
-    for k in range(1, max_lines + 1):
+    for k in range(2, max_lines + 1):
         if dp[k][n] < best_score:
             best_score = dp[k][n]
             best_k = k
@@ -360,7 +470,10 @@ def fit_caption_lines(
 
     Returns ``(lines, font_size)``. Raises ``ValueError`` if a single
     unbreakable token is still wider than ``max_width_px`` at ``min_font_size``.
+    Raises ``FileNotFoundError`` if ``font_path`` is given but missing.
     """
+    if font_path is not None and not Path(font_path).is_file():
+        raise FileNotFoundError(f"font not found: {font_path}")
     cleaned = " ".join(strip_caption_markup(text).replace("\\N", " ").replace("\n", " ").split())
     if not cleaned:
         return [""], max_font_size
@@ -417,6 +530,26 @@ def _parse_ass_time(value: str) -> str:
         return value.strip()
     hours, minutes, seconds, centis = match.groups()
     return f"{int(hours):02d}:{minutes}:{seconds}.{centis}0"
+
+
+def timestamp_to_seconds(value: str | float | int | None) -> float | None:
+    if value is None or value == "":
+        return None
+    if isinstance(value, (int, float)):
+        return float(value)
+    raw = str(value).strip()
+    ass = ASS_TIME_RE.fullmatch(raw)
+    if ass:
+        hours, minutes, seconds, centis = ass.groups()
+        return int(hours) * 3600 + int(minutes) * 60 + int(seconds) + int(centis) / 100.0
+    srt = re.fullmatch(r"(\d{2}):(\d{2}):(\d{2})[,.](\d{3})", raw)
+    if srt:
+        hours, minutes, seconds, millis = srt.groups()
+        return int(hours) * 3600 + int(minutes) * 60 + int(seconds) + int(millis) / 1000.0
+    try:
+        return float(raw)
+    except ValueError:
+        return None
 
 
 def parse_ass(path: Path) -> dict[str, Any]:
@@ -499,7 +632,6 @@ def parse_ass(path: Path) -> dict[str, Any]:
                         "Effect",
                         "Text",
                     ]
-                # Text is the last field and may contain commas.
                 parts = payload.split(",", len(event_format) - 1)
                 row = dict(zip(event_format, [part.strip() for part in parts]))
                 events.append(row)
@@ -513,6 +645,8 @@ def parse_ass(path: Path) -> dict[str, Any]:
 
 def parse_srt(path: Path) -> list[dict[str, Any]]:
     raw = path.read_text(encoding="utf-8-sig")
+    if not raw.strip():
+        return []
     blocks = re.split(r"\n\s*\n", raw.replace("\r\n", "\n").replace("\r", "\n").strip())
     cues: list[dict[str, Any]] = []
     for block in blocks:
@@ -528,7 +662,13 @@ def parse_srt(path: Path) -> list[dict[str, Any]]:
         if not match:
             continue
         text = "\n".join(lines[ts_index + 1 :])
-        cues.append({"start": match.group(1).replace(".", ","), "end": match.group(2), "text": text})
+        cues.append(
+            {
+                "start": match.group(1).replace(".", ","),
+                "end": match.group(2).replace(".", ","),
+                "text": text,
+            }
+        )
     return cues
 
 
@@ -546,9 +686,20 @@ def parse_captions_json(path: Path) -> list[dict[str, Any]]:
             raise CaptionQAError(f"caption JSON entry {index} is not an object")
         text = item.get("text") or item.get("line") or item.get("caption") or ""
         start = item.get("timestamp") or item.get("start") or item.get("startMs") or item.get("start_ms")
+        end = item.get("end") or item.get("endMs") or item.get("end_ms")
         if isinstance(start, (int, float)):
-            start = _ms_to_timestamp(float(start) if "startMs" in item or "start_ms" in item else float(start) * 1000.0)
-        cues.append({"start": str(start) if start is not None else f"cue-{index + 1}", "text": str(text)})
+            start_s = float(start) / 1000.0 if ("startMs" in item or "start_ms" in item) else float(start)
+            start = _ms_to_timestamp(start_s * 1000.0)
+        if isinstance(end, (int, float)):
+            end_s = float(end) / 1000.0 if ("endMs" in item or "end_ms" in item) else float(end)
+            end = _ms_to_timestamp(end_s * 1000.0)
+        cues.append(
+            {
+                "start": str(start) if start is not None else f"cue-{index + 1}",
+                "end": str(end) if end is not None else None,
+                "text": str(text),
+            }
+        )
     return cues
 
 
@@ -565,6 +716,126 @@ def _int_field(row: dict[str, Any], key: str, default: int = 0) -> int:
         return int(float(row.get(key, default)))
     except (TypeError, ValueError):
         return default
+
+
+def _float_field(row: dict[str, Any], key: str, default: float = 0.0) -> float:
+    try:
+        return float(row.get(key, default))
+    except (TypeError, ValueError):
+        return default
+
+
+def _parse_number(raw: str) -> float | None:
+    text = raw.strip()
+    if not text:
+        return None
+    try:
+        return float(text)
+    except ValueError:
+        return None
+
+
+def _apply_ass_modifiers(layout: AssLayout, modifiers: str, style_layout: AssLayout) -> str | None:
+    """Apply ASS override tags. Returns an error string if a size/scale tag is unreadable."""
+    if "\\t(" in modifiers:
+        for match in ASS_T_RE.finditer(modifiers):
+            inner = match.group(1)
+            inner_tags = inner
+            parts = [part.strip() for part in inner.split(",")]
+            tag_parts = [part for part in parts if "\\" in part]
+            if tag_parts:
+                inner_tags = "".join(tag_parts)
+            peak = AssLayout(layout.font_size, layout.scale_x, layout.scale_y, layout.outline)
+            error = _apply_ass_modifiers(peak, inner_tags, style_layout)
+            if error:
+                return error
+            layout.font_size = max(layout.font_size, peak.font_size)
+            layout.scale_x = max(layout.scale_x, peak.scale_x)
+            layout.scale_y = max(layout.scale_y, peak.scale_y)
+            layout.outline = max(layout.outline, peak.outline)
+        modifiers = ASS_T_RE.sub("", modifiers)
+    for match in ASS_TAG_RE.finditer(modifiers):
+        tag = match.group(1)
+        value = match.group(2).strip()
+        if tag == "r":
+            layout.font_size = style_layout.font_size
+            layout.scale_x = style_layout.scale_x
+            layout.scale_y = style_layout.scale_y
+            layout.outline = style_layout.outline
+            continue
+        if tag in {"fs", "fscx", "fscy", "bord"}:
+            number = _parse_number(value)
+            if number is None:
+                return f"uninterpretable ASS override \\{tag}{value}"
+            if tag == "fs":
+                layout.font_size = number
+            elif tag == "fscx":
+                layout.scale_x = number
+            elif tag == "fscy":
+                layout.scale_y = number
+            else:
+                layout.outline = number
+    return None
+
+
+def iter_ass_segments(text: str, style_layout: AssLayout) -> tuple[list[tuple[str, AssLayout]], str | None]:
+    """Split ASS text into measured segments with the active size/scale."""
+    layout = AssLayout(
+        style_layout.font_size, style_layout.scale_x, style_layout.scale_y, style_layout.outline
+    )
+    segments: list[tuple[str, AssLayout]] = []
+    cursor = 0
+    for match in ASS_BLOCK_RE.finditer(text):
+        if match.start() > cursor:
+            chunk = text[cursor : match.start()]
+            segments.append((chunk, AssLayout(layout.font_size, layout.scale_x, layout.scale_y, layout.outline)))
+        error = _apply_ass_modifiers(layout, match.group(1), style_layout)
+        if error:
+            return [], error
+        cursor = match.end()
+    if cursor < len(text):
+        segments.append(
+            (text[cursor:], AssLayout(layout.font_size, layout.scale_x, layout.scale_y, layout.outline))
+        )
+    if not segments:
+        segments.append(("", AssLayout(layout.font_size, layout.scale_x, layout.scale_y, layout.outline)))
+    return segments, None
+
+
+def measure_ass_line(
+    text: str,
+    *,
+    font_path: str | Path | None,
+    style_layout: AssLayout,
+) -> tuple[list[tuple[str, int]], str | None]:
+    segments, error = iter_ass_segments(text, style_layout)
+    if error:
+        return [], error
+    lines: list[list[tuple[str, AssLayout]]] = [[]]
+    for chunk, layout in segments:
+        cleaned = HTML_TAG_RE.sub("", chunk).replace("\\h", " ")
+        parts = cleaned.replace("\\n", "\n").replace("\\N", "\n").split("\n")
+        for index, part in enumerate(parts):
+            if index:
+                lines.append([])
+            if part:
+                lines[-1].append((part, layout))
+    measured: list[tuple[str, int]] = []
+    for line in lines:
+        visible = "".join(part for part, _layout in line).strip()
+        if not visible:
+            continue
+        width = 0
+        for part, layout in line:
+            width += measure_line_width(
+                part,
+                font_path=font_path,
+                font_size=int(round(layout.font_size)),
+                stroke_width=int(round(layout.outline)),
+                scale_x=layout.scale_x,
+            )
+        measured.append((visible, width))
+    return measured, None
 
 
 def check_caption_lines(
@@ -616,21 +887,26 @@ def check_ass_file(
     width: int,
     font_path: str | Path | None,
     font_size: int | None,
-    stroke_width: int,
+    stroke_width: int | None,
     max_lines: int,
+    min_margin_px: int,
 ) -> tuple[list[Finding], dict[str, Any]]:
     parsed = parse_ass(path)
     findings: list[Finding] = []
     play_res_x = parsed["play_res_x"] or width
-    min_margin = side_margin_px(play_res_x)
-    safe_width = max_safe_text_width_px(play_res_x)
-    meta = {
+    min_margin = min_margin_px if play_res_x == width else max(
+        1, int(round(min_margin_px * play_res_x / width))
+    )
+    safe_width = max(1, play_res_x - (2 * min_margin))
+    meta: dict[str, Any] = {
         "play_res_x": parsed["play_res_x"],
         "play_res_y": parsed["play_res_y"],
         "min_margin_px": min_margin,
         "max_safe_text_width_px": safe_width,
         "styles": {},
         "events_checked": 0,
+        "font_fallbacks": [],
+        "windows": [],
     }
     if parsed["play_res_x"] is None:
         findings.append(
@@ -653,20 +929,32 @@ def check_ass_file(
         margin_l = _int_field(style, "MarginL")
         margin_r = _int_field(style, "MarginR")
         style_size = _int_field(style, "Fontsize", font_size or DEFAULT_MAX_FONT_SIZE)
-        outline = _int_field(style, "Outline", stroke_width)
+        outline = _int_field(style, "Outline", DEFAULT_STROKE_WIDTH)
+        scale_x = _float_field(style, "ScaleX", 100.0) or 100.0
+        fontname = style.get("Fontname") or ""
+        bold = _int_field(style, "Bold") not in {0}
+        italic = _int_field(style, "Italic") not in {0}
+        resolved, fallback_note = resolve_ass_font(
+            fontname, bold=bold, italic=italic, explicit=font_path
+        )
         meta["styles"][name] = {
             "MarginL": margin_l,
             "MarginR": margin_r,
             "Fontsize": style_size,
+            "Fontname": fontname,
+            "ScaleX": scale_x,
             "Outline": outline,
+            "font_path": str(resolved) if resolved else None,
         }
+        if fallback_note:
+            meta["font_fallbacks"].append(fallback_note)
         if margin_l < min_margin:
             findings.append(
                 Finding(
                     kind="margin_l",
                     message=(
                         f"ASS Style {name!r} MarginL is {margin_l}px; "
-                        f"must be >= {min_margin}px (10% of PlayResX {play_res_x})"
+                        f"must be >= {min_margin}px"
                     ),
                     measured_px=margin_l,
                     max_allowed_px=min_margin,
@@ -679,7 +967,7 @@ def check_ass_file(
                     kind="margin_r",
                     message=(
                         f"ASS Style {name!r} MarginR is {margin_r}px; "
-                        f"must be >= {min_margin}px (10% of PlayResX {play_res_x})"
+                        f"must be >= {min_margin}px"
                     ),
                     measured_px=margin_r,
                     max_allowed_px=min_margin,
@@ -693,15 +981,20 @@ def check_ass_file(
         style = parsed["styles"].get(style_name, default_style)
         event_margin_l = _int_field(event, "MarginL")
         event_margin_r = _int_field(event, "MarginR")
+        timestamp = _parse_ass_time(event.get("Start", "0:00:00.00"))
+        start_s = timestamp_to_seconds(event.get("Start"))
+        end_s = timestamp_to_seconds(event.get("End"))
+        if start_s is not None and end_s is not None:
+            meta["windows"].append((start_s, end_s))
         if event_margin_l and event_margin_l < min_margin:
             findings.append(
                 Finding(
                     kind="event_margin_l",
                     message=(
-                        f"{_parse_ass_time(event.get('Start', ''))}: Dialogue MarginL "
+                        f"{timestamp}: Dialogue MarginL "
                         f"is {event_margin_l}px; must be >= {min_margin}px"
                     ),
-                    timestamp=_parse_ass_time(event.get("Start", "")),
+                    timestamp=timestamp,
                     measured_px=event_margin_l,
                     max_allowed_px=min_margin,
                 )
@@ -711,28 +1004,70 @@ def check_ass_file(
                 Finding(
                     kind="event_margin_r",
                     message=(
-                        f"{_parse_ass_time(event.get('Start', ''))}: Dialogue MarginR "
+                        f"{timestamp}: Dialogue MarginR "
                         f"is {event_margin_r}px; must be >= {min_margin}px"
                     ),
-                    timestamp=_parse_ass_time(event.get("Start", "")),
+                    timestamp=timestamp,
                     measured_px=event_margin_r,
                     max_allowed_px=min_margin,
                 )
             )
         size = font_size or _int_field(style, "Fontsize", DEFAULT_MAX_FONT_SIZE)
-        outline = stroke_width if stroke_width is not None else _int_field(style, "Outline", DEFAULT_STROKE_WIDTH)
-        timestamp = _parse_ass_time(event.get("Start", "0:00:00.00"))
-        findings.extend(
-            check_caption_lines(
-                timestamp=timestamp,
-                text=event.get("Text", ""),
-                font_path=font_path,
-                font_size=size,
-                stroke_width=outline,
-                max_width_px=safe_width,
-                max_lines=max_lines,
-            )
+        outline = (
+            stroke_width
+            if stroke_width is not None
+            else _int_field(style, "Outline", DEFAULT_STROKE_WIDTH)
         )
+        scale_x = _float_field(style, "ScaleX", 100.0) or 100.0
+        fontname = style.get("Fontname") or ""
+        bold = _int_field(style, "Bold") not in {0}
+        italic = _int_field(style, "Italic") not in {0}
+        resolved, _note = resolve_ass_font(
+            fontname, bold=bold, italic=italic, explicit=font_path
+        )
+        style_layout = AssLayout(float(size), float(scale_x), 100.0, float(outline))
+        measured_lines, error = measure_ass_line(
+            event.get("Text", ""),
+            font_path=resolved,
+            style_layout=style_layout,
+        )
+        if error:
+            findings.append(
+                Finding(
+                    kind="uninterpretable_override",
+                    message=f"{timestamp}: {error}",
+                    timestamp=timestamp,
+                    line=event.get("Text", ""),
+                )
+            )
+            continue
+        if len(measured_lines) > max_lines:
+            findings.append(
+                Finding(
+                    kind="too_many_lines",
+                    message=(
+                        f"{timestamp}: caption has {len(measured_lines)} lines; "
+                        f"Shorts captions may use at most {max_lines}"
+                    ),
+                    timestamp=timestamp,
+                    line=" / ".join(line for line, _width in measured_lines),
+                )
+            )
+        for line, measured in measured_lines:
+            if measured > safe_width:
+                findings.append(
+                    Finding(
+                        kind="line_overflow",
+                        message=(
+                            f"{timestamp}: line {line!r} measured {measured}px; "
+                            f"max allowed {safe_width}px"
+                        ),
+                        timestamp=timestamp,
+                        line=line,
+                        measured_px=measured,
+                        max_allowed_px=safe_width,
+                    )
+                )
     return findings, meta
 
 
@@ -744,12 +1079,18 @@ def check_cue_file(
     font_size: int,
     stroke_width: int,
     max_lines: int,
+    min_margin_px: int,
 ) -> tuple[list[Finding], dict[str, Any]]:
-    safe_width = max_safe_text_width_px(width)
+    safe_width = max_safe_text_width_px(width, min_margin_px)
     findings: list[Finding] = []
+    windows: list[tuple[float, float]] = []
     count = 0
     for cue in cues:
         count += 1
+        start_s = timestamp_to_seconds(cue.get("start"))
+        end_s = timestamp_to_seconds(cue.get("end"))
+        if start_s is not None:
+            windows.append((start_s, end_s if end_s is not None else start_s + 2.0))
         findings.extend(
             check_caption_lines(
                 timestamp=str(cue.get("start") or f"cue-{count}"),
@@ -761,7 +1102,22 @@ def check_cue_file(
                 max_lines=max_lines,
             )
         )
-    return findings, {"cues_checked": count, "max_safe_text_width_px": safe_width}
+    return findings, {
+        "cues_checked": count,
+        "max_safe_text_width_px": safe_width,
+        "windows": windows,
+    }
+
+
+def empty_sidecar_finding(kind: str, path: Path) -> Finding:
+    return Finding(
+        kind="empty_captions",
+        message=(
+            f"{kind} {path} has no parseable caption cues; "
+            "pass --allow-empty-captions to override"
+        ),
+        extra={"path": str(path)},
+    )
 
 
 def _run(cmd: list[str]) -> subprocess.CompletedProcess[bytes]:
@@ -848,23 +1204,29 @@ def iter_sampled_frames(
             raise CaptionQAError(stderr.decode("utf-8", "replace").strip() or "ffmpeg frame sample failed")
 
 
-def is_caption_pixel(r: int, g: int, b: int) -> bool:
-    # High-contrast yellow (typical Shorts caption fill).
+def _luma(r: int, g: int, b: int) -> float:
+    return (0.2126 * r) + (0.7152 * g) + (0.0722 * b)
+
+
+def is_caption_fill_pixel(r: int, g: int, b: int) -> bool:
     if r >= 180 and g >= 150 and b <= 140 and (r + g) >= (2 * b + 90):
         return True
-    # High-contrast white.
     if r >= 210 and g >= 210 and b >= 210 and min(r, g, b) >= 200:
         return True
     return False
 
 
-def _connected_components(mask: list[list[bool]]) -> list[tuple[int, int, int, int, int]]:
+def is_dark_pixel(r: int, g: int, b: int) -> bool:
+    return _luma(r, g, b) <= DARK_LUMA_MAX
+
+
+def _connected_components(mask: list[list[bool]]) -> list[tuple[int, int, int, int, int, list[tuple[int, int]]]]:
     if not mask or not mask[0]:
         return []
     height = len(mask)
     width = len(mask[0])
     seen = [[False] * width for _ in range(height)]
-    components: list[tuple[int, int, int, int, int]] = []
+    components: list[tuple[int, int, int, int, int, list[tuple[int, int]]]] = []
     for y in range(height):
         for x in range(width):
             if not mask[y][x] or seen[y][x]:
@@ -873,10 +1235,10 @@ def _connected_components(mask: list[list[bool]]) -> list[tuple[int, int, int, i
             seen[y][x] = True
             min_x = max_x = x
             min_y = max_y = y
-            count = 0
+            pixels: list[tuple[int, int]] = []
             while stack:
                 cx, cy = stack.pop()
-                count += 1
+                pixels.append((cx, cy))
                 min_x = min(min_x, cx)
                 max_x = max(max_x, cx)
                 min_y = min(min_y, cy)
@@ -885,8 +1247,26 @@ def _connected_components(mask: list[list[bool]]) -> list[tuple[int, int, int, i
                     if 0 <= nx < width and 0 <= ny < height and mask[ny][nx] and not seen[ny][nx]:
                         seen[ny][nx] = True
                         stack.append((nx, ny))
-            components.append((min_x, min_y, max_x, max_y, count))
+            components.append((min_x, min_y, max_x, max_y, len(pixels), pixels))
     return components
+
+
+def _pixel(frame: bytes, width: int, x: int, y: int) -> tuple[int, int, int]:
+    i = ((y * width) + x) * 3
+    return frame[i], frame[i + 1], frame[i + 2]
+
+
+def _has_dark_neighbor(frame: bytes, width: int, height: int, x: int, y: int) -> bool:
+    for dy in range(-STROKE_SEARCH_RADIUS, STROKE_SEARCH_RADIUS + 1):
+        for dx in range(-STROKE_SEARCH_RADIUS, STROKE_SEARCH_RADIUS + 1):
+            if dx == 0 and dy == 0:
+                continue
+            nx, ny = x + dx, y + dy
+            if 0 <= nx < width and 0 <= ny < height:
+                r, g, b = _pixel(frame, width, nx, ny)
+                if is_dark_pixel(r, g, b):
+                    return True
+    return False
 
 
 def inspect_frame_edges(
@@ -905,32 +1285,34 @@ def inspect_frame_edges(
     danger_right = int(width * (1.0 - DANGER_STRIP_RATIO))
     outer_left = int(width * OUTER_EDGE_RATIO)
     outer_right = int(width * (1.0 - OUTER_EDGE_RATIO))
-    danger_hits = 0
     for row, y in enumerate(range(y0, y1)):
-        row_off = y * width * 3
         for x in range(width):
-            i = row_off + (x * 3)
-            if is_caption_pixel(frame[i], frame[i + 1], frame[i + 2]):
+            r, g, b = _pixel(frame, width, x, y)
+            if is_caption_fill_pixel(r, g, b):
                 mask[row][x] = True
-                if x < danger_left or x > danger_right:
-                    danger_hits += 1
     findings: list[Finding] = []
     stamp = f"{timestamp_s:.2f}s"
-    if danger_hits:
-        findings.append(
-            Finding(
-                kind="danger_strip",
-                message=(
-                    f"{stamp}: {danger_hits} caption-colored pixels sit in the outer "
-                    f"danger strips x < {danger_left} or x > {danger_right}"
-                ),
-                timestamp=stamp,
-                extra={"danger_hits": danger_hits, "frame_width": width},
-            )
-        )
-    for min_x, min_y, max_x, max_y, count in _connected_components(mask):
+    stroked_mask = [[False] * width for _ in range(band_h)]
+    danger_hits = 0
+    for min_x, min_y, max_x, max_y, count, pixels in _connected_components(mask):
         if count < MIN_CAPTION_COMPONENT_PIXELS:
             continue
+        bbox_w = max_x - min_x + 1
+        bbox_h = max_y - min_y + 1
+        fill_ratio = count / float(bbox_w * bbox_h)
+        dark_hits = 0
+        for px, py in pixels:
+            if _has_dark_neighbor(frame, width, height, px, y0 + py):
+                dark_hits += 1
+        dark_fraction = dark_hits / float(count)
+        # Solid comic panels, speech bubbles, and explosions fill their box.
+        # Stroked caption glyphs are thinner and sit against a dark outline.
+        if fill_ratio > MAX_GLYPH_FILL_RATIO or dark_fraction < MIN_DARK_RING_FRACTION:
+            continue
+        for px, py in pixels:
+            stroked_mask[py][px] = True
+            if px < danger_left or px > danger_right:
+                danger_hits += 1
         touches_border = min_x <= FRAME_BORDER_PX or max_x >= (width - 1 - FRAME_BORDER_PX)
         touches_outer = min_x < outer_left or max_x > outer_right
         if touches_border or touches_outer:
@@ -938,18 +1320,41 @@ def inspect_frame_edges(
                 Finding(
                     kind="clipped_caption_edge",
                     message=(
-                        f"{stamp}: caption-colored component x={min_x}..{max_x} "
-                        f"touches the outer edge (safe interior starts at x={outer_left})"
+                        f"{stamp}: stroked caption glyph x={min_x}..{max_x} "
+                        f"touches the outer edge (outer 8% starts at x={outer_left})"
                     ),
                     timestamp=stamp,
                     extra={
                         "bbox": [min_x, y0 + min_y, max_x, y0 + max_y],
                         "pixels": count,
+                        "fill_ratio": round(fill_ratio, 3),
+                        "dark_fraction": round(dark_fraction, 3),
                         "touches_border": touches_border,
                     },
                 )
             )
+    if danger_hits:
+        findings.append(
+            Finding(
+                kind="danger_strip",
+                message=(
+                    f"{stamp}: {danger_hits} stroked caption pixels sit in the outer "
+                    f"danger strips x < {danger_left} or x > {danger_right}"
+                ),
+                timestamp=stamp,
+                extra={"danger_hits": danger_hits, "frame_width": width},
+            )
+        )
     return findings
+
+
+def _frame_in_windows(timestamp_s: float, windows: Sequence[tuple[float, float]] | None) -> bool:
+    if not windows:
+        return True
+    for start, end in windows:
+        if start - 0.05 <= timestamp_s <= end + 0.05:
+            return True
+    return False
 
 
 def check_video_file(
@@ -957,13 +1362,18 @@ def check_video_file(
     *,
     sample_fps: float,
     band_y: tuple[float, float],
+    windows: Sequence[tuple[float, float]] | None = None,
 ) -> tuple[list[Finding], dict[str, Any]]:
     info = probe_video(path)
     findings: list[Finding] = []
     frames = 0
+    inspected = 0
     for index, frame in iter_sampled_frames(path, sample_fps, info["width"], info["height"]):
         frames += 1
         timestamp_s = index / sample_fps if sample_fps else 0.0
+        if not _frame_in_windows(timestamp_s, windows):
+            continue
+        inspected += 1
         findings.extend(
             inspect_frame_edges(
                 frame,
@@ -980,8 +1390,10 @@ def check_video_file(
         "video_height": info["height"],
         "duration_s": info["duration"],
         "frames_sampled": frames,
+        "frames_inspected": inspected,
         "sample_fps": sample_fps,
         "band_y": list(band_y),
+        "caption_windows": [list(window) for window in windows] if windows else None,
     }
 
 
@@ -998,7 +1410,7 @@ def parse_band_y(value: str) -> tuple[float, float]:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description=(
-            "Hard-fail Shorts captions that overflow the 10% left/right safe zone "
+            "Hard-fail Shorts captions that overflow the 90 px left/right safe zone "
             "or touch the frame edges."
         )
     )
@@ -1011,10 +1423,26 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--height", type=int, default=DEFAULT_HEIGHT, help="Frame height (default 1920)")
     parser.add_argument("--font", type=Path, help="TrueType/OpenType font used to measure lines")
     parser.add_argument("--font-size", type=int, default=None, help="Caption font size in pixels")
-    parser.add_argument("--stroke-width", type=int, default=DEFAULT_STROKE_WIDTH)
+    parser.add_argument(
+        "--stroke-width",
+        type=int,
+        default=None,
+        help="Override caption outline width; ASS files otherwise use Style Outline",
+    )
     parser.add_argument("--max-lines", type=int, default=MAX_LINES)
+    parser.add_argument(
+        "--min-margin-px",
+        type=int,
+        default=None,
+        help="Minimum left/right margin in pixels (default 90 on 1080-wide frames)",
+    )
     parser.add_argument("--sample-fps", type=float, default=DEFAULT_SAMPLE_FPS)
     parser.add_argument("--band-y", type=parse_band_y, default=DEFAULT_BAND_Y)
+    parser.add_argument(
+        "--allow-empty-captions",
+        action="store_true",
+        help="Allow empty or unparseable caption sidecars",
+    )
     parser.add_argument("--json", action="store_true", help="Print a structured JSON report")
     return parser
 
@@ -1029,6 +1457,8 @@ def render_human(report: dict[str, Any]) -> str:
     )
     if report.get("font"):
         lines.append(f"font: {report['font']} size={report.get('font_size')}")
+    for note in report.get("font_fallbacks") or []:
+        lines.append(f"font fallback: {note}")
     for finding in report["failures"]:
         lines.append(f"- {finding['message']}")
     if report["passed"]:
@@ -1040,48 +1470,76 @@ def run_qa(args: argparse.Namespace) -> dict[str, Any]:
     if not any([args.ass, args.srt, args.captions_json, args.video]):
         raise CaptionQAError("pass --ass, --srt, --captions-json, and/or --video")
     width = args.width
-    font_path = find_font(args.font) if args.font else find_font()
-    if args.font and font_path is None:
-        raise CaptionQAError(f"font not found: {args.font}")
+    min_margin = (
+        args.min_margin_px if args.min_margin_px is not None else default_min_margin_px(width)
+    )
+    font_path = None
+    if args.font:
+        font_path = find_font(args.font)
+        if font_path is None:
+            raise CaptionQAError(f"font not found: {args.font}")
+    else:
+        font_path = find_font()
     font_size = args.font_size or DEFAULT_MAX_FONT_SIZE
+    stroke_width = args.stroke_width if args.stroke_width is not None else DEFAULT_STROKE_WIDTH
     findings: list[Finding] = []
     checks: dict[str, Any] = {}
+    windows: list[tuple[float, float]] = []
+    font_fallbacks: list[str] = []
     if args.ass:
         ass_findings, ass_meta = check_ass_file(
             args.ass,
             width=width,
-            font_path=font_path,
+            font_path=args.font,
             font_size=args.font_size,
             stroke_width=args.stroke_width,
             max_lines=args.max_lines,
+            min_margin_px=min_margin,
         )
         findings.extend(ass_findings)
         checks["ass"] = ass_meta
+        windows.extend(tuple(window) for window in ass_meta.get("windows") or [])
+        font_fallbacks.extend(ass_meta.get("font_fallbacks") or [])
+        if ass_meta.get("events_checked", 0) == 0 and not args.allow_empty_captions:
+            findings.append(empty_sidecar_finding("ASS", args.ass))
     if args.srt:
+        cues = parse_srt(args.srt)
+        if not cues and not args.allow_empty_captions:
+            findings.append(empty_sidecar_finding("SRT", args.srt))
         srt_findings, srt_meta = check_cue_file(
-            parse_srt(args.srt),
+            cues,
             width=width,
             font_path=font_path,
             font_size=font_size,
-            stroke_width=args.stroke_width,
+            stroke_width=stroke_width,
             max_lines=args.max_lines,
+            min_margin_px=min_margin,
         )
         findings.extend(srt_findings)
         checks["srt"] = srt_meta
+        windows.extend(tuple(window) for window in srt_meta.get("windows") or [])
     if args.captions_json:
+        cues = parse_captions_json(args.captions_json)
+        if not cues and not args.allow_empty_captions:
+            findings.append(empty_sidecar_finding("captions JSON", args.captions_json))
         json_findings, json_meta = check_cue_file(
-            parse_captions_json(args.captions_json),
+            cues,
             width=width,
             font_path=font_path,
             font_size=font_size,
-            stroke_width=args.stroke_width,
+            stroke_width=stroke_width,
             max_lines=args.max_lines,
+            min_margin_px=min_margin,
         )
         findings.extend(json_findings)
         checks["captions_json"] = json_meta
+        windows.extend(tuple(window) for window in json_meta.get("windows") or [])
     if args.video:
         video_findings, video_meta = check_video_file(
-            args.video, sample_fps=args.sample_fps, band_y=args.band_y
+            args.video,
+            sample_fps=args.sample_fps,
+            band_y=args.band_y,
+            windows=windows or None,
         )
         findings.extend(video_findings)
         checks["video"] = video_meta
@@ -1089,13 +1547,14 @@ def run_qa(args: argparse.Namespace) -> dict[str, Any]:
         "passed": not findings,
         "width": width,
         "height": args.height,
-        "side_margin_px": side_margin_px(width),
-        "max_safe_text_width_px": max_safe_text_width_px(width),
-        "min_side_margin_ratio": MIN_SIDE_MARGIN_RATIO,
+        "side_margin_px": min_margin,
+        "max_safe_text_width_px": max_safe_text_width_px(width, min_margin),
+        "min_side_margin_px": min_margin,
         "max_lines": args.max_lines,
         "font": str(font_path) if font_path else None,
         "font_size": font_size,
-        "stroke_width": args.stroke_width,
+        "stroke_width": stroke_width,
+        "font_fallbacks": font_fallbacks,
         "failures": [finding.as_dict() for finding in findings],
         "checks": checks,
     }
