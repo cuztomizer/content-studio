@@ -228,6 +228,63 @@ def test_ass_per_word_shrink_overrides_pass(tmp_path, text):
     assert report["passed"] is True
 
 
+def test_ass_pop_in_transform_tags_parse_cleanly(tmp_path):
+    ass = write_ass(
+        tmp_path / "pop.ass",
+        r"{\t(0,80,\fscx108\fscy108)}DOOM WINS",
+        size=76,
+    )
+    result = run_cli(["--ass", str(ass), "--width", "1080", "--json"])
+    report = json.loads(result.stdout)
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert report["passed"] is True
+    assert not any(item["kind"] == "uninterpretable_override" for item in report["failures"])
+
+
+def test_ass_transform_peak_is_not_overwritten_by_earlier_fscx(tmp_path):
+    ass = write_ass(
+        tmp_path / "peak.ass",
+        r"{\fscx100\t(0,100,\fscx250)}DOOM WINS",
+        size=76,
+    )
+    result = run_cli(["--ass", str(ass), "--width", "1080", "--json"])
+    report = json.loads(result.stdout)
+    assert result.returncode == 1, result.stdout + result.stderr
+    overflow = [item for item in report["failures"] if item["kind"] == "line_overflow"]
+    assert overflow, report
+    assert overflow[0]["measured_px"] > 900
+
+
+@pytest.mark.parametrize(
+    "fontname, family, weight, slant, pattern",
+    [
+        (
+            "Poppins Black Italic",
+            "Poppins",
+            "black",
+            "italic",
+            "Poppins:weight=black:slant=italic",
+        ),
+        (
+            "Montserrat ExtraBold",
+            "Montserrat",
+            "extrabold",
+            None,
+            "Montserrat:weight=extrabold",
+        ),
+    ],
+)
+def test_ass_fontname_pattern_parsing(fontname, family, weight, slant, pattern):
+    parsed = caption_qa.parse_ass_fontname(fontname)
+    assert parsed["family"] == family
+    assert parsed["weight"] == weight
+    assert parsed["slant"] == slant
+    assert caption_qa.fontconfig_pattern(fontname) == pattern
+    _path, note = caption_qa.resolve_ass_font(fontname)
+    if note:
+        assert "unavailable" in note
+
+
 def test_ass_uninterpretable_scale_fails_closed(tmp_path):
     ass = write_ass(tmp_path / "bad.ass", r"{\fscxwide}DOOM WINS", size=48)
     result = run_cli(["--ass", str(ass), "--width", "1080", "--json"])
@@ -328,11 +385,11 @@ def _render_video(path: Path, vf: str) -> Path:
     return path
 
 
-def _drawtext(text: str, x: str, color: str = "yellow") -> str:
+def _drawtext(text: str, x: str, color: str = "yellow", y: str = "1200", size: int = 72) -> str:
     assert BOLD_FONT
     return (
-        f"drawtext=fontfile={BOLD_FONT}:text='{text}':fontsize=72:"
-        f"fontcolor={color}:borderw=6:bordercolor=black:x={x}:y=1200"
+        f"drawtext=fontfile={BOLD_FONT}:text='{text}':fontsize={size}:"
+        f"fontcolor={color}:borderw=6:bordercolor=black:x={x}:y={y}"
     )
 
 
@@ -389,6 +446,38 @@ def test_video_unstroked_artwork_extending_to_edges_passes(tmp_path, name, vf):
     report = json.loads(result.stdout)
     assert result.returncode == 0, result.stdout + result.stderr
     assert report["passed"] is True
+
+
+@pytest.mark.skipif(not FFMPEG, reason="ffmpeg is not installed")
+def test_video_busy_comic_panel_with_centered_caption_passes(tmp_path):
+    vf = ",".join(
+        [
+            "drawbox=x=0:y=960:w=1080:h=860:color=0x2244AA:t=fill",
+            "drawbox=x=0:y=1040:w=80:h=70:color=yellow:t=fill",
+            "drawbox=x=1000:y=1040:w=80:h=70:color=white:t=fill",
+            _drawtext("HI", "8", size=14, y="1050"),
+            _drawtext("OK", "1010", size=14, y="1050"),
+            _drawtext("DOOM WINS", "294", y="1200"),
+        ]
+    )
+    video = _render_video(tmp_path / "busy.mp4", vf)
+    result = run_cli(["--video", str(video), "--sample-fps", "2", "--json"])
+    report = json.loads(result.stdout)
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert report["passed"] is True
+
+
+@pytest.mark.skipif(not FFMPEG, reason="ffmpeg is not installed")
+def test_video_bottom_clipped_caption_fails_by_default(tmp_path):
+    video = _render_video(
+        tmp_path / "bottom.mp4",
+        _drawtext("EMPEROR DOOM BEYONDER", "0", y="1775"),
+    )
+    result = run_cli(["--video", str(video), "--sample-fps", "2", "--json"])
+    report = json.loads(result.stdout)
+    assert result.returncode == 1, result.stdout + result.stderr
+    assert report["passed"] is False
+    assert report["checks"]["video"]["band_y"] == [0.50, 0.96]
 
 
 @pytest.mark.skipif(not FFMPEG, reason="ffmpeg is not installed")

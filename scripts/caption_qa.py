@@ -10,7 +10,7 @@ Usage:
   python3 scripts/caption_qa.py --ass captions.ass --width 1080 --font FONT --font-size 76
   python3 scripts/caption_qa.py --srt captions.srt --width 1080 --font-size 76
   python3 scripts/caption_qa.py --captions-json captions.json --width 1080
-  python3 scripts/caption_qa.py --video final.mp4 --sample-fps 2 --band-y 0.50:0.86
+  python3 scripts/caption_qa.py --video final.mp4 --sample-fps 2 --band-y 0.50:0.96
   python3 scripts/caption_qa.py --ass captions.ass --video final.mp4 --json
 """
 from __future__ import annotations
@@ -37,7 +37,7 @@ DEFAULT_MAX_FONT_SIZE = 76
 DEFAULT_MIN_FONT_SIZE = 36
 DEFAULT_STROKE_WIDTH = 6
 DEFAULT_SAMPLE_FPS = 2.0
-DEFAULT_BAND_Y = (0.50, 0.86)
+DEFAULT_BAND_Y = (0.50, 0.96)
 DANGER_STRIP_RATIO = 0.06
 OUTER_EDGE_RATIO = 0.08
 FRAME_BORDER_PX = 4
@@ -46,6 +46,11 @@ MAX_GLYPH_FILL_RATIO = 0.82
 MIN_DARK_RING_FRACTION = 0.15
 DARK_LUMA_MAX = 55
 STROKE_SEARCH_RADIUS = 3
+MIN_CAPTION_GLYPH_HEIGHT_PX = 28
+CENTER_BAND_START = 0.30
+CENTER_BAND_END = 0.70
+LINE_Y_OVERLAP_PX = 8
+ASS_BAND_PADDING_PX = 24
 
 EXIT_OK = 0
 EXIT_FAIL = 1
@@ -79,9 +84,29 @@ SRT_TS_RE = re.compile(
 )
 ASS_TIME_RE = re.compile(r"(\d+):(\d{2}):(\d{2})[.](\d{2})")
 ASS_TAG_RE = re.compile(
-    r"\\(fscx|fscy|fs|bord|xbord|ybord|r|b|i|u|s|fn|an|pos|move|fad|fade|c|1c|2c|3c|4c|alpha)([^\\]*)"
+    r"\\(fscx|fscy|fsp|fs|bord|xbord|ybord|blur|be|r|b|i|u|s|fn|an|pos|move|fad|fade|c|1c|2c|3c|4c|alpha|1a|2a|3a|4a)([^\\]*)"
 )
-ASS_T_RE = re.compile(r"\\t\((.*)\)", re.DOTALL)
+ASS_POS_RE = re.compile(r"\\pos\(\s*([-\d.]+)\s*,\s*([-\d.]+)\s*\)")
+ASS_AN_RE = re.compile(r"\\an(\d)")
+FONT_WEIGHT_SUFFIXES = (
+    ("extrabold", "extrabold"),
+    ("ultrabold", "ultrabold"),
+    ("semibold", "semibold"),
+    ("demibold", "semibold"),
+    ("extralight", "ultralight"),
+    ("ultralight", "ultralight"),
+    ("black", "black"),
+    ("heavy", "black"),
+    ("bold", "bold"),
+    ("medium", "medium"),
+    ("light", "light"),
+    ("thin", "thin"),
+    ("regular", "regular"),
+)
+FONT_SLANT_SUFFIXES = (
+    ("italic", "italic"),
+    ("oblique", "oblique"),
+)
 
 
 class CaptionQAError(Exception):
@@ -118,6 +143,24 @@ class AssLayout:
     scale_x: float
     scale_y: float
     outline: float
+    peak_font_size: float = 0.0
+    peak_scale_x: float = 0.0
+
+    def __post_init__(self) -> None:
+        if not self.peak_font_size:
+            self.peak_font_size = self.font_size
+        if not self.peak_scale_x:
+            self.peak_scale_x = self.scale_x
+
+    def copy(self) -> "AssLayout":
+        return AssLayout(
+            self.font_size,
+            self.scale_x,
+            self.scale_y,
+            self.outline,
+            self.peak_font_size,
+            self.peak_scale_x,
+        )
 
 
 def default_min_margin_px(width: int = DEFAULT_WIDTH) -> int:
@@ -145,6 +188,53 @@ def _normalize_font_name(value: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", value.lower())
 
 
+def parse_ass_fontname(fontname: str | None) -> dict[str, str | None]:
+    """Split an ASS Fontname into family plus optional weight/slant suffixes."""
+    raw = (fontname or "").strip()
+    tokens = raw.replace("-", " ").split()
+    weight = None
+    slant = None
+    while tokens:
+        tail = tokens[-1].lower()
+        matched = False
+        for suffix, value in FONT_SLANT_SUFFIXES:
+            if tail == suffix:
+                slant = value
+                tokens.pop()
+                matched = True
+                break
+        if matched:
+            continue
+        for suffix, value in FONT_WEIGHT_SUFFIXES:
+            if tail == suffix:
+                weight = value
+                tokens.pop()
+                matched = True
+                break
+        if not matched:
+            break
+    family = " ".join(tokens).strip() or raw
+    return {"family": family, "weight": weight, "slant": slant, "requested": raw}
+
+
+def fontconfig_pattern(
+    fontname: str | None,
+    *,
+    bold: bool = False,
+    italic: bool = False,
+) -> str:
+    parsed = parse_ass_fontname(fontname)
+    family = parsed["family"] or (fontname or "").strip() or "sans-serif"
+    parts = [family]
+    weight = parsed["weight"] or ("bold" if bold else None)
+    slant = parsed["slant"] or ("italic" if italic else None)
+    if weight:
+        parts.append(f"weight={weight}")
+    if slant:
+        parts.append(f"slant={slant}")
+    return ":".join(parts)
+
+
 def resolve_ass_font(
     fontname: str | None,
     *,
@@ -164,11 +254,9 @@ def resolve_ass_font(
         return path, None
     requested = (fontname or "").strip()
     if requested:
-        query = requested
-        if bold:
-            query += ":bold"
-        if italic:
-            query += ":italic"
+        parsed = parse_ass_fontname(requested)
+        family = parsed["family"] or requested
+        query = fontconfig_pattern(requested, bold=bold, italic=italic)
         fc_match = shutil.which("fc-match")
         if fc_match:
             result = subprocess.run(
@@ -181,25 +269,25 @@ def resolve_ass_font(
             lines = [line.strip() for line in result.stdout.splitlines() if line.strip()]
             if result.returncode == 0 and lines:
                 matched = Path(lines[0])
-                family = lines[1] if len(lines) > 1 else ""
-                if matched.is_file():
-                    requested_key = _normalize_font_name(requested)
-                    family_key = _normalize_font_name(family.split(",")[0] if family else "")
-                    file_key = _normalize_font_name(matched.stem)
-                    if requested_key and (
-                        requested_key in family_key
-                        or family_key in requested_key
-                        or requested_key in file_key
-                    ):
-                        return matched, None
-                    fallback = find_font()
-                    note = (
-                        f"ASS Fontname {requested!r} unavailable; "
-                        f"fc-match substituted {family or matched.name}"
-                    )
-                    return (matched if matched.is_file() else fallback), note
-        needle = _normalize_font_name(requested)
-        bold_needle = needle + ("bold" if bold else "")
+                matched_family = lines[1] if len(lines) > 1 else ""
+                family_key = _normalize_font_name(family)
+                matched_key = _normalize_font_name(
+                    matched_family.split(",")[0] if matched_family else ""
+                )
+                if matched.is_file() and family_key and (
+                    family_key == matched_key
+                    or family_key in matched_key
+                    or matched_key in family_key
+                ):
+                    return matched, None
+                fallback = find_font()
+                note = (
+                    f"ASS Fontname {requested!r} unavailable; "
+                    f"fc-match substituted {matched_family or matched.name}"
+                )
+                return fallback, note
+        needle = _normalize_font_name(family)
+        weight = parsed["weight"] or ("bold" if bold else "")
         for directory in FONT_SEARCH_DIRS:
             if not directory.is_dir():
                 continue
@@ -207,9 +295,7 @@ def resolve_ass_font(
                 if path.suffix.lower() not in {".ttf", ".otf", ".ttc"}:
                     continue
                 stem = _normalize_font_name(path.stem)
-                if bold and bold_needle in stem:
-                    return path, None
-                if needle and needle in stem:
+                if needle and needle in stem and (not weight or weight in stem or weight == "regular"):
                     return path, None
         fallback = find_font()
         note = f"ASS Fontname {requested!r} unavailable; using fallback {fallback}"
@@ -735,70 +821,156 @@ def _parse_number(raw: str) -> float | None:
         return None
 
 
+def _extract_t_blocks(modifiers: str) -> tuple[list[tuple[int, int, str]], str | None]:
+    """Return (start, end, inner) for each balanced \\t(...) block."""
+    blocks: list[tuple[int, int, str]] = []
+    i = 0
+    while True:
+        start = modifiers.find("\\t(", i)
+        if start < 0:
+            break
+        depth = 0
+        j = start + 2
+        inner_start = None
+        while j < len(modifiers):
+            char = modifiers[j]
+            if char == "(":
+                if depth == 0:
+                    inner_start = j + 1
+                depth += 1
+            elif char == ")":
+                depth -= 1
+                if depth == 0 and inner_start is not None:
+                    blocks.append((start, j + 1, modifiers[inner_start:j]))
+                    i = j + 1
+                    break
+            j += 1
+        else:
+            return [], "uninterpretable ASS override \\t(...)"
+        if depth != 0:
+            return [], "uninterpretable ASS override \\t(...)"
+    return blocks, None
+
+
+def _t_inner_tags(inner: str) -> str:
+    tags = []
+    for part in inner.split(","):
+        piece = part.strip()
+        slash = piece.find("\\")
+        if slash >= 0:
+            tags.append(piece[slash:])
+    return "".join(tags)
+
+
+def _apply_tag(
+    layout: AssLayout,
+    tag: str,
+    value: str,
+    style_layout: AssLayout,
+    *,
+    inside_transform: bool,
+) -> str | None:
+    value = value.strip().rstrip(")")
+    if tag == "r":
+        layout.font_size = style_layout.font_size
+        layout.scale_x = style_layout.scale_x
+        layout.scale_y = style_layout.scale_y
+        layout.outline = style_layout.outline
+        layout.peak_font_size = layout.font_size
+        layout.peak_scale_x = layout.scale_x
+        return None
+    if tag in {"fs", "fscx"}:
+        number = _parse_number(value)
+        if number is None:
+            return f"uninterpretable ASS override \\{tag}{value}"
+        if tag == "fs":
+            layout.font_size = number
+            layout.peak_font_size = number
+        else:
+            layout.scale_x = number
+            layout.peak_scale_x = number
+        return None
+    if tag in {"fscy", "bord"}:
+        number = _parse_number(value)
+        if number is None:
+            if inside_transform:
+                return None
+            return f"uninterpretable ASS override \\{tag}{value}"
+        if tag == "fscy":
+            layout.scale_y = number
+        else:
+            layout.outline = number
+        return None
+    return None
+
+
 def _apply_ass_modifiers(layout: AssLayout, modifiers: str, style_layout: AssLayout) -> str | None:
-    """Apply ASS override tags. Returns an error string if a size/scale tag is unreadable."""
-    if "\\t(" in modifiers:
-        for match in ASS_T_RE.finditer(modifiers):
-            inner = match.group(1)
-            inner_tags = inner
-            parts = [part.strip() for part in inner.split(",")]
-            tag_parts = [part for part in parts if "\\" in part]
-            if tag_parts:
-                inner_tags = "".join(tag_parts)
-            peak = AssLayout(layout.font_size, layout.scale_x, layout.scale_y, layout.outline)
-            error = _apply_ass_modifiers(peak, inner_tags, style_layout)
-            if error:
-                return error
-            layout.font_size = max(layout.font_size, peak.font_size)
-            layout.scale_x = max(layout.scale_x, peak.scale_x)
-            layout.scale_y = max(layout.scale_y, peak.scale_y)
-            layout.outline = max(layout.outline, peak.outline)
-        modifiers = ASS_T_RE.sub("", modifiers)
-    for match in ASS_TAG_RE.finditer(modifiers):
-        tag = match.group(1)
-        value = match.group(2).strip()
-        if tag == "r":
-            layout.font_size = style_layout.font_size
-            layout.scale_x = style_layout.scale_x
-            layout.scale_y = style_layout.scale_y
-            layout.outline = style_layout.outline
+    """Apply ASS override tags left to right, tracking peak size/scale."""
+    blocks, error = _extract_t_blocks(modifiers)
+    if error:
+        return error
+    cursor = 0
+    spans: list[tuple[str, str]] = []
+    for start, end, inner in blocks:
+        if start > cursor:
+            spans.append(("tags", modifiers[cursor:start]))
+        spans.append(("t", inner))
+        cursor = end
+    if cursor < len(modifiers):
+        spans.append(("tags", modifiers[cursor:]))
+    if not spans:
+        spans.append(("tags", modifiers))
+    for kind, payload in spans:
+        if kind == "t":
+            target = layout.copy()
+            inner_tags = _t_inner_tags(payload)
+            for match in ASS_TAG_RE.finditer(inner_tags):
+                tag_error = _apply_tag(
+                    target,
+                    match.group(1),
+                    match.group(2),
+                    style_layout,
+                    inside_transform=True,
+                )
+                if tag_error:
+                    return tag_error
+            layout.peak_font_size = max(layout.font_size, target.font_size, target.peak_font_size)
+            layout.peak_scale_x = max(layout.scale_x, target.scale_x, target.peak_scale_x)
+            layout.font_size = target.font_size
+            layout.scale_x = target.scale_x
+            layout.scale_y = target.scale_y
+            layout.outline = target.outline
             continue
-        if tag in {"fs", "fscx", "fscy", "bord"}:
-            number = _parse_number(value)
-            if number is None:
-                return f"uninterpretable ASS override \\{tag}{value}"
-            if tag == "fs":
-                layout.font_size = number
-            elif tag == "fscx":
-                layout.scale_x = number
-            elif tag == "fscy":
-                layout.scale_y = number
-            else:
-                layout.outline = number
+        for match in ASS_TAG_RE.finditer(payload):
+            tag_error = _apply_tag(
+                layout,
+                match.group(1),
+                match.group(2),
+                style_layout,
+                inside_transform=False,
+            )
+            if tag_error:
+                return tag_error
     return None
 
 
 def iter_ass_segments(text: str, style_layout: AssLayout) -> tuple[list[tuple[str, AssLayout]], str | None]:
     """Split ASS text into measured segments with the active size/scale."""
-    layout = AssLayout(
-        style_layout.font_size, style_layout.scale_x, style_layout.scale_y, style_layout.outline
-    )
+    layout = style_layout.copy()
     segments: list[tuple[str, AssLayout]] = []
     cursor = 0
     for match in ASS_BLOCK_RE.finditer(text):
         if match.start() > cursor:
             chunk = text[cursor : match.start()]
-            segments.append((chunk, AssLayout(layout.font_size, layout.scale_x, layout.scale_y, layout.outline)))
+            segments.append((chunk, layout.copy()))
         error = _apply_ass_modifiers(layout, match.group(1), style_layout)
         if error:
             return [], error
         cursor = match.end()
     if cursor < len(text):
-        segments.append(
-            (text[cursor:], AssLayout(layout.font_size, layout.scale_x, layout.scale_y, layout.outline))
-        )
+        segments.append((text[cursor:], layout.copy()))
     if not segments:
-        segments.append(("", AssLayout(layout.font_size, layout.scale_x, layout.scale_y, layout.outline)))
+        segments.append(("", layout.copy()))
     return segments, None
 
 
@@ -830,9 +1002,9 @@ def measure_ass_line(
             width += measure_line_width(
                 part,
                 font_path=font_path,
-                font_size=int(round(layout.font_size)),
+                font_size=int(round(layout.peak_font_size or layout.font_size)),
                 stroke_width=int(round(layout.outline)),
-                scale_x=layout.scale_x,
+                scale_x=layout.peak_scale_x or layout.scale_x,
             )
         measured.append((visible, width))
     return measured, None
@@ -907,6 +1079,7 @@ def check_ass_file(
         "events_checked": 0,
         "font_fallbacks": [],
         "windows": [],
+        "bands": [],
     }
     if parsed["play_res_x"] is None:
         findings.append(
@@ -986,6 +1159,20 @@ def check_ass_file(
         end_s = timestamp_to_seconds(event.get("End"))
         if start_s is not None and end_s is not None:
             meta["windows"].append((start_s, end_s))
+            meta.setdefault("bands", []).append(
+                {
+                    "start": start_s,
+                    "end": end_s,
+                    "band_y": list(
+                        ass_event_band_y(
+                            style,
+                            event.get("Text", ""),
+                            play_res_y=parsed["play_res_y"] or DEFAULT_HEIGHT,
+                            font_size=font_size or _int_field(style, "Fontsize", DEFAULT_MAX_FONT_SIZE),
+                        )
+                    ),
+                }
+            )
         if event_margin_l and event_margin_l < min_margin:
             findings.append(
                 Finding(
@@ -1269,6 +1456,60 @@ def _has_dark_neighbor(frame: bytes, width: int, height: int, x: int, y: int) ->
     return False
 
 
+def ass_event_band_y(
+    style: dict[str, Any],
+    text: str,
+    *,
+    play_res_y: int,
+    font_size: int,
+) -> tuple[float, float]:
+    """Return a padded vertical band for one ASS event."""
+    alignment = _int_field(style, "Alignment", 2) or 2
+    an_match = ASS_AN_RE.search(text or "")
+    if an_match:
+        alignment = int(an_match.group(1))
+    margin_v = _int_field(style, "MarginV", 0)
+    outline = _int_field(style, "Outline", DEFAULT_STROKE_WIDTH)
+    pos_match = ASS_POS_RE.search(text or "")
+    pad = font_size + (2 * outline) + ASS_BAND_PADDING_PX
+    if pos_match:
+        y = float(pos_match.group(2))
+        y0 = y - pad
+        y1 = y + pad
+    elif alignment in {1, 2, 3}:
+        y1 = play_res_y - margin_v + ASS_BAND_PADDING_PX
+        y0 = y1 - pad - ASS_BAND_PADDING_PX
+    elif alignment in {7, 8, 9}:
+        y0 = margin_v - ASS_BAND_PADDING_PX
+        y1 = y0 + pad + ASS_BAND_PADDING_PX
+    else:
+        mid = play_res_y / 2.0
+        y0 = mid - pad
+        y1 = mid + pad
+    y0 = max(0.0, y0)
+    y1 = min(float(play_res_y), max(y0 + 1.0, y1))
+    return (y0 / float(play_res_y), y1 / float(play_res_y))
+
+
+def _cluster_caption_lines(
+    glyphs: list[tuple[int, int, int, int]],
+) -> list[list[tuple[int, int, int, int]]]:
+    lines: list[list[tuple[int, int, int, int]]] = []
+    for glyph in sorted(glyphs, key=lambda item: (item[1], item[0])):
+        placed = False
+        for line in lines:
+            line_top = min(item[1] for item in line)
+            line_bot = max(item[3] for item in line)
+            overlap = min(line_bot, glyph[3]) - max(line_top, glyph[1])
+            if overlap >= -LINE_Y_OVERLAP_PX:
+                line.append(glyph)
+                placed = True
+                break
+        if not placed:
+            lines.append([glyph])
+    return lines
+
+
 def inspect_frame_edges(
     frame: bytes,
     *,
@@ -1276,75 +1517,76 @@ def inspect_frame_edges(
     height: int,
     band_y: tuple[float, float],
     timestamp_s: float,
+    min_margin_px: int | None = None,
 ) -> list[Finding]:
     y0 = max(0, min(height - 1, int(height * band_y[0])))
     y1 = max(y0 + 1, min(height, int(height * band_y[1])))
     band_h = y1 - y0
     mask = [[False] * width for _ in range(band_h)]
-    danger_left = int(width * DANGER_STRIP_RATIO)
-    danger_right = int(width * (1.0 - DANGER_STRIP_RATIO))
-    outer_left = int(width * OUTER_EDGE_RATIO)
-    outer_right = int(width * (1.0 - OUTER_EDGE_RATIO))
+    margin = default_min_margin_px(width) if min_margin_px is None else int(min_margin_px)
+    min_glyph_h = max(1, int(round(MIN_CAPTION_GLYPH_HEIGHT_PX * height / DEFAULT_HEIGHT)))
+    center_left = int(width * CENTER_BAND_START)
+    center_right = int(width * CENTER_BAND_END)
     for row, y in enumerate(range(y0, y1)):
         for x in range(width):
             r, g, b = _pixel(frame, width, x, y)
             if is_caption_fill_pixel(r, g, b):
                 mask[row][x] = True
-    findings: list[Finding] = []
-    stamp = f"{timestamp_s:.2f}s"
-    stroked_mask = [[False] * width for _ in range(band_h)]
-    danger_hits = 0
+    glyphs: list[tuple[int, int, int, int]] = []
     for min_x, min_y, max_x, max_y, count, pixels in _connected_components(mask):
         if count < MIN_CAPTION_COMPONENT_PIXELS:
             continue
         bbox_w = max_x - min_x + 1
         bbox_h = max_y - min_y + 1
+        if bbox_h < min_glyph_h:
+            continue
         fill_ratio = count / float(bbox_w * bbox_h)
         dark_hits = 0
         for px, py in pixels:
             if _has_dark_neighbor(frame, width, height, px, y0 + py):
                 dark_hits += 1
         dark_fraction = dark_hits / float(count)
-        # Solid comic panels, speech bubbles, and explosions fill their box.
-        # Stroked caption glyphs are thinner and sit against a dark outline.
         if fill_ratio > MAX_GLYPH_FILL_RATIO or dark_fraction < MIN_DARK_RING_FRACTION:
             continue
-        for px, py in pixels:
-            stroked_mask[py][px] = True
-            if px < danger_left or px > danger_right:
-                danger_hits += 1
-        touches_border = min_x <= FRAME_BORDER_PX or max_x >= (width - 1 - FRAME_BORDER_PX)
-        touches_outer = min_x < outer_left or max_x > outer_right
-        if touches_border or touches_outer:
+        glyphs.append((min_x, y0 + min_y, max_x, y0 + max_y))
+    findings: list[Finding] = []
+    stamp = f"{timestamp_s:.2f}s"
+    for line in _cluster_caption_lines(glyphs):
+        line_left = min(item[0] for item in line)
+        line_right = max(item[2] for item in line)
+        line_top = min(item[1] for item in line)
+        line_bot = max(item[3] for item in line)
+        overlaps_center = line_right >= center_left and line_left <= center_right
+        overflows_margin = line_left < margin or line_right > (width - margin)
+        if overlaps_center and overflows_margin:
             findings.append(
                 Finding(
                     kind="clipped_caption_edge",
                     message=(
-                        f"{stamp}: stroked caption glyph x={min_x}..{max_x} "
-                        f"touches the outer edge (outer 8% starts at x={outer_left})"
+                        f"{stamp}: caption-scale stroked line x={line_left}..{line_right} "
+                        f"overflows the {margin}px side margin"
                     ),
                     timestamp=stamp,
                     extra={
-                        "bbox": [min_x, y0 + min_y, max_x, y0 + max_y],
-                        "pixels": count,
-                        "fill_ratio": round(fill_ratio, 3),
-                        "dark_fraction": round(dark_fraction, 3),
-                        "touches_border": touches_border,
+                        "bbox": [line_left, line_top, line_right, line_bot],
+                        "margin_px": margin,
                     },
                 )
             )
-    if danger_hits:
-        findings.append(
-            Finding(
-                kind="danger_strip",
-                message=(
-                    f"{stamp}: {danger_hits} stroked caption pixels sit in the outer "
-                    f"danger strips x < {danger_left} or x > {danger_right}"
-                ),
-                timestamp=stamp,
-                extra={"danger_hits": danger_hits, "frame_width": width},
-            )
-        )
+            if line_left < int(width * DANGER_STRIP_RATIO) or line_right > int(
+                width * (1.0 - DANGER_STRIP_RATIO)
+            ):
+                findings.append(
+                    Finding(
+                        kind="danger_strip",
+                        message=(
+                            f"{stamp}: caption-scale stroked line enters the outer "
+                            f"danger strips at x={line_left}..{line_right}"
+                        ),
+                        timestamp=stamp,
+                        extra={"bbox": [line_left, line_top, line_right, line_bot]},
+                    )
+                )
     return findings
 
 
@@ -1357,12 +1599,31 @@ def _frame_in_windows(timestamp_s: float, windows: Sequence[tuple[float, float]]
     return False
 
 
+def _band_for_timestamp(
+    timestamp_s: float,
+    default_band: tuple[float, float],
+    bands: Sequence[dict[str, Any]] | None,
+) -> tuple[float, float]:
+    if not bands:
+        return default_band
+    active = [
+        tuple(item["band_y"])
+        for item in bands
+        if item["start"] - 0.05 <= timestamp_s <= item["end"] + 0.05
+    ]
+    if not active:
+        return default_band
+    return (min(band[0] for band in active), max(band[1] for band in active))
+
+
 def check_video_file(
     path: Path,
     *,
     sample_fps: float,
     band_y: tuple[float, float],
     windows: Sequence[tuple[float, float]] | None = None,
+    bands: Sequence[dict[str, Any]] | None = None,
+    min_margin_px: int | None = None,
 ) -> tuple[list[Finding], dict[str, Any]]:
     info = probe_video(path)
     findings: list[Finding] = []
@@ -1379,8 +1640,9 @@ def check_video_file(
                 frame,
                 width=info["width"],
                 height=info["height"],
-                band_y=band_y,
+                band_y=_band_for_timestamp(timestamp_s, band_y, bands),
                 timestamp_s=timestamp_s,
+                min_margin_px=min_margin_px,
             )
         )
     if frames == 0:
@@ -1394,13 +1656,14 @@ def check_video_file(
         "sample_fps": sample_fps,
         "band_y": list(band_y),
         "caption_windows": [list(window) for window in windows] if windows else None,
+        "ass_bands": list(bands) if bands else None,
     }
 
 
 def parse_band_y(value: str) -> tuple[float, float]:
     parts = value.split(":")
     if len(parts) != 2:
-        raise argparse.ArgumentTypeError("band-y must look like 0.50:0.86")
+        raise argparse.ArgumentTypeError("band-y must look like 0.50:0.96")
     start, end = float(parts[0]), float(parts[1])
     if not (0.0 <= start < end <= 1.0):
         raise argparse.ArgumentTypeError("band-y values must satisfy 0 <= start < end <= 1")
@@ -1535,11 +1798,16 @@ def run_qa(args: argparse.Namespace) -> dict[str, Any]:
         checks["captions_json"] = json_meta
         windows.extend(tuple(window) for window in json_meta.get("windows") or [])
     if args.video:
+        ass_bands = None
+        if args.ass:
+            ass_bands = (checks.get("ass") or {}).get("bands")
         video_findings, video_meta = check_video_file(
             args.video,
             sample_fps=args.sample_fps,
             band_y=args.band_y,
             windows=windows or None,
+            bands=ass_bands,
+            min_margin_px=min_margin,
         )
         findings.extend(video_findings)
         checks["video"] = video_meta

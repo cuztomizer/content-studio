@@ -11,13 +11,9 @@ Hard studio rule: burned-in Shorts captions stay inside the **90 px left/right s
 
 Pass `--min-margin-px 108` to tighten the gate to a 10% / 864 px inset. ASS styles must declare `MarginL` and `MarginR` at least as large as the active minimum (90 px by default on 1080-wide frames). Shorts captions use at most **2 lines**.
 
-The post-render frame gate looks for **stroked caption glyphs**: bright yellow/white glyph pixels with a dark outline ring and a glyph-like fill ratio. Solid comic panels, speech bubbles, explosions, and other unstroked bright artwork are ignored. A stroked glyph fails when it enters:
+The post-render frame gate looks for **caption-scale stroked glyphs**: bright yellow/white text at least 28 px tall on a 1080×1920 frame, with a dark outline and a glyph-like fill ratio. Small speech-bubble lettering and isolated edge artwork are ignored. A line fails only when those large glyphs overlap the center 30%–70% of the frame **and** the same horizontal line continues into `x < 90` or `x > 990`.
 
-- the outer **6%** danger strips (`x < int(width × 0.06)` or `x > int(width × 0.94)`)
-- the outer **8%** edge (`x < int(width × 0.08)` or `x > int(width × 0.92)`)
-- the frame border (`x <= 4` or `x >= width − 5`)
-
-When `--ass`, `--srt`, or `--captions-json` is passed with `--video`, frames are sampled only during active caption timestamps.
+Default inspection covers `y = 0.50..0.96` so bottom-placed Shorts captions are included. When `--ass` is passed with `--video`, the vertical band is anchored to the style `Alignment` / `MarginV` or a `\pos` tag, plus padding, and frames are sampled only during active dialogue timestamps. SRT/JSON sidecars still restrict sampling to cue timestamps.
 
 ## Fit lines while rendering
 
@@ -54,7 +50,7 @@ python3 scripts/caption_qa.py \
 
 python3 scripts/caption_qa.py --srt captions.srt --width 1080 --font-size 76
 python3 scripts/caption_qa.py --captions-json captions.json --width 1080
-python3 scripts/caption_qa.py --video final.mp4 --sample-fps 2 --band-y 0.50:0.86 --json
+python3 scripts/caption_qa.py --video final.mp4 --sample-fps 2 --band-y 0.50:0.96 --json
 python3 scripts/caption_qa.py --ass captions.ass --min-margin-px 108
 ```
 
