@@ -54,6 +54,8 @@ python3 scripts/caption_qa.py --video final.mp4 --sample-fps 2 --band-y 0.50:0.9
 python3 scripts/caption_qa.py --ass captions.ass --min-margin-px 108
 ```
 
-The pre-render check parses every cue, applies ASS `\fs` / `\fscx` / `\t(...)` overrides and style `ScaleX`, resolves the style `Fontname`, splits on `\N` / `\n`, and reports the offending timestamp, line text, measured pixel width, and max allowed width. Unreadable size or scale overrides fail closed.
+The pre-render ASS check defaults to `--ass-engine auto`: when ffmpeg's `ass`/libass filter is available, each cue is rendered onto a black `PlayResX×PlayResY` canvas at the cue midpoint and at `\t(...)` peak times, then the non-black pixel bounds are compared with the 90 px side margins. Pillow metrics remain the fallback (`--ass-engine pillow`). Font lookup always requests `:slant=roman` unless the Fontname is italic or oblique. Unreadable size or scale overrides fail closed.
+
+Standalone `--video` scans flag a burned-in caption only when a uniform yellow or white stroked line at least 32 px tall spans the center of the frame and reaches `x <= 12` or `x >= width - 13`. When `--ass` is passed with `--video`, the 90 px margin gate uses the libass blank-canvas bounds instead of comic-frame pixels.
 
 `--json` prints a structured PASS/FAIL report. Without `--json` the same result is a human-readable report.

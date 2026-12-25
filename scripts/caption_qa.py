@@ -46,11 +46,28 @@ MAX_GLYPH_FILL_RATIO = 0.82
 MIN_DARK_RING_FRACTION = 0.15
 DARK_LUMA_MAX = 55
 STROKE_SEARCH_RADIUS = 3
-MIN_CAPTION_GLYPH_HEIGHT_PX = 28
+MIN_CAPTION_GLYPH_HEIGHT_PX = 32
 CENTER_BAND_START = 0.30
 CENTER_BAND_END = 0.70
 LINE_Y_OVERLAP_PX = 8
+LINE_X_GAP_PX = 48
+LINE_BASELINE_SLACK_PX = 10
+CLIP_ZONE_LEFT_PX = 12
+CLIP_ZONE_RIGHT_INSET_PX = 13
 ASS_BAND_PADDING_PX = 24
+NONBLACK_THRESHOLD = 8
+FONT_WEIGHT_TO_AXIS = {
+    "thin": 100,
+    "ultralight": 200,
+    "light": 300,
+    "regular": 400,
+    "medium": 500,
+    "semibold": 600,
+    "bold": 700,
+    "extrabold": 800,
+    "ultrabold": 900,
+    "black": 900,
+}
 
 EXIT_OK = 0
 EXIT_FAIL = 1
@@ -227,11 +244,10 @@ def fontconfig_pattern(
     family = parsed["family"] or (fontname or "").strip() or "sans-serif"
     parts = [family]
     weight = parsed["weight"] or ("bold" if bold else None)
-    slant = parsed["slant"] or ("italic" if italic else None)
+    slant = parsed["slant"] or ("italic" if italic else "roman")
     if weight:
         parts.append(f"weight={weight}")
-    if slant:
-        parts.append(f"slant={slant}")
+    parts.append(f"slant={slant}")
     return ":".join(parts)
 
 
@@ -303,19 +319,33 @@ def resolve_ass_font(
     return find_font(), None
 
 
-def _pillow_font(font_path: Path, font_size: int):
+def _pillow_font(font_path: Path, font_size: int, weight: str | None = None):
     try:
         from PIL import ImageFont
     except ImportError:
         return None
     try:
-        return ImageFont.truetype(str(font_path), font_size)
+        font = ImageFont.truetype(str(font_path), font_size)
     except OSError:
         return None
+    axis = FONT_WEIGHT_TO_AXIS.get((weight or "").lower())
+    setter = getattr(font, "set_variation_by_axes", None)
+    if axis and callable(setter):
+        try:
+            setter([axis])
+        except Exception:
+            pass
+    return font
 
 
 def _measure_pillow(text: str, font_path: Path, font_size: int, stroke_width: int) -> int | None:
-    font = _pillow_font(font_path, font_size)
+    weight = None
+    stem = font_path.stem.lower()
+    for name in FONT_WEIGHT_TO_AXIS:
+        if name in stem:
+            weight = name
+            break
+    font = _pillow_font(font_path, font_size, weight=weight)
     if font is None:
         return None
     try:
@@ -1053,6 +1083,180 @@ def check_caption_lines(
     return findings
 
 
+def ffmpeg_ass_available() -> bool:
+    ffmpeg = shutil.which("ffmpeg")
+    if not ffmpeg:
+        return False
+    result = subprocess.run(
+        [ffmpeg, "-hide_banner", "-filters"],
+        capture_output=True,
+        text=True,
+        stdin=subprocess.DEVNULL,
+        check=False,
+    )
+    return any(line.split()[1:2] == ["ass"] for line in result.stdout.splitlines() if line.strip())
+
+
+def escape_ffmpeg_filter_path(path: Path) -> str:
+    value = str(path.resolve()).replace("\\", "/")
+    for char in ("\\", ":", "'", "[", "]", ","):
+        value = value.replace(char, "\\" + char)
+    return value
+
+
+def _ass_transform_peak_times(text: str, start_s: float) -> list[float]:
+    times: list[float] = []
+    blocks, error = _extract_t_blocks(text or "")
+    if error:
+        return times
+    for _start, _end, inner in blocks:
+        parts = [part.strip() for part in inner.split(",")]
+        numeric = []
+        for part in parts:
+            if "\\" in part:
+                break
+            number = _parse_number(part)
+            if number is None:
+                break
+            numeric.append(number)
+        # ASS \t times are milliseconds relative to the event start.
+        if len(numeric) >= 2:
+            times.append(start_s + (numeric[1] / 1000.0))
+        elif len(numeric) == 1:
+            times.append(start_s + (numeric[0] / 1000.0))
+        else:
+            times.append(start_s)
+    return times
+
+
+def cue_sample_times(start_s: float, end_s: float, text: str) -> list[float]:
+    midpoint = (start_s + end_s) / 2.0
+    times = [midpoint, *_ass_transform_peak_times(text, start_s)]
+    unique: list[float] = []
+    for value in times:
+        clamped = min(max(value, start_s + 0.001), max(start_s + 0.001, end_s - 0.001))
+        if all(abs(clamped - seen) > 0.001 for seen in unique):
+            unique.append(clamped)
+    return unique
+
+
+def render_ass_frame(
+    ass_path: Path,
+    timestamp_s: float,
+    play_res_x: int,
+    play_res_y: int,
+) -> bytes:
+    ffmpeg = shutil.which("ffmpeg")
+    if not ffmpeg:
+        raise CaptionQAError("ffmpeg is required for libass ASS measurement")
+    duration = max(timestamp_s + 0.5, 1.0)
+    cmd = [
+        ffmpeg,
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-f",
+        "lavfi",
+        "-i",
+        f"color=c=black:s={play_res_x}x{play_res_y}:d={duration}:r=20",
+        "-vf",
+        f"ass={escape_ffmpeg_filter_path(ass_path)}",
+        "-ss",
+        f"{timestamp_s:.3f}",
+        "-frames:v",
+        "1",
+        "-f",
+        "rawvideo",
+        "-pix_fmt",
+        "rgb24",
+        "pipe:1",
+    ]
+    result = subprocess.run(cmd, capture_output=True, stdin=subprocess.DEVNULL, check=False)
+    expected = play_res_x * play_res_y * 3
+    if result.returncode != 0 or len(result.stdout) < expected:
+        raise CaptionQAError(
+            result.stderr.decode("utf-8", "replace").strip() or "libass blank-canvas render failed"
+        )
+    return result.stdout[:expected]
+
+
+def nonblack_bbox(frame: bytes, width: int, height: int) -> tuple[int, int, int, int] | None:
+    min_x, max_x = width, -1
+    min_y, max_y = height, -1
+    for y in range(height):
+        row = y * width * 3
+        for x in range(width):
+            i = row + (x * 3)
+            if (
+                frame[i] > NONBLACK_THRESHOLD
+                or frame[i + 1] > NONBLACK_THRESHOLD
+                or frame[i + 2] > NONBLACK_THRESHOLD
+            ):
+                min_x = min(min_x, x)
+                max_x = max(max_x, x)
+                min_y = min(min_y, y)
+                max_y = max(max_y, y)
+    if max_x < 0:
+        return None
+    return min_x, min_y, max_x, max_y
+
+
+def measure_ass_event_libass(
+    source_path: Path,
+    parsed: dict[str, Any],
+    event: dict[str, Any],
+    play_res_x: int,
+    play_res_y: int,
+) -> tuple[int, int, int] | None:
+    """Render one dialogue event on a black canvas and return (min_x, max_x, width)."""
+    start_s = timestamp_to_seconds(event.get("Start")) or 0.0
+    end_s = timestamp_to_seconds(event.get("End")) or (start_s + 1.0)
+    header = source_path.read_text(encoding="utf-8-sig")
+    # Keep Script Info/Styles, replace Events with this single cue.
+    prefix = header.split("[Events]", 1)[0]
+    event_format = (
+        "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"
+    )
+    dialogue = (
+        "Dialogue: {Layer},{Start},{End},{Style},{Name},{MarginL},{MarginR},{MarginV},{Effect},{Text}"
+    ).format(
+        Layer=event.get("Layer", "0"),
+        Start=event.get("Start", "0:00:00.00"),
+        End=event.get("End", "0:00:02.00"),
+        Style=event.get("Style", "Default"),
+        Name=event.get("Name", ""),
+        MarginL=event.get("MarginL", "0"),
+        MarginR=event.get("MarginR", "0"),
+        MarginV=event.get("MarginV", "0"),
+        Effect=event.get("Effect", ""),
+        Text=event.get("Text", ""),
+    )
+    tmp = source_path.with_suffix(source_path.suffix + ".qa-event.ass")
+    tmp.write_text(prefix + "[Events]\n" + event_format + "\n" + dialogue + "\n", encoding="utf-8")
+    try:
+        union: tuple[int, int, int, int] | None = None
+        for sample_t in cue_sample_times(start_s, end_s, event.get("Text", "")):
+            frame = render_ass_frame(tmp, sample_t, play_res_x, play_res_y)
+            bbox = nonblack_bbox(frame, play_res_x, play_res_y)
+            if bbox is None:
+                continue
+            if union is None:
+                union = bbox
+            else:
+                union = (
+                    min(union[0], bbox[0]),
+                    min(union[1], bbox[1]),
+                    max(union[2], bbox[2]),
+                    max(union[3], bbox[3]),
+                )
+        if union is None:
+            return None
+        return union[0], union[2], union[2] - union[0] + 1
+    finally:
+        if tmp.exists():
+            tmp.unlink()
+
+
 def check_ass_file(
     path: Path,
     *,
@@ -1062,6 +1266,7 @@ def check_ass_file(
     stroke_width: int | None,
     max_lines: int,
     min_margin_px: int,
+    ass_engine: str = "auto",
 ) -> tuple[list[Finding], dict[str, Any]]:
     parsed = parse_ass(path)
     findings: list[Finding] = []
@@ -1240,6 +1445,42 @@ def check_ass_file(
                     line=" / ".join(line for line, _width in measured_lines),
                 )
             )
+        use_libass = ass_engine == "libass" or (ass_engine == "auto" and ffmpeg_ass_available())
+        libass_bounds = None
+        if use_libass:
+            try:
+                libass_bounds = measure_ass_event_libass(
+                    path,
+                    parsed,
+                    event,
+                    play_res_x,
+                    parsed["play_res_y"] or DEFAULT_HEIGHT,
+                )
+                meta["ass_engine"] = "libass"
+            except CaptionQAError:
+                if ass_engine == "libass":
+                    raise
+                libass_bounds = None
+        if libass_bounds is not None:
+            min_x, max_x, measured = libass_bounds
+            visible = strip_caption_markup(event.get("Text", "")).replace("\n", " / ")
+            if min_x < min_margin or max_x > (play_res_x - min_margin):
+                findings.append(
+                    Finding(
+                        kind="line_overflow",
+                        message=(
+                            f"{timestamp}: line {visible!r} rendered at x={min_x}..{max_x} "
+                            f"({measured}px); safe zone is x={min_margin}..{play_res_x - min_margin}"
+                        ),
+                        timestamp=timestamp,
+                        line=visible,
+                        measured_px=measured,
+                        max_allowed_px=safe_width,
+                        extra={"min_x": min_x, "max_x": max_x, "engine": "libass"},
+                    )
+                )
+            continue
+        meta["ass_engine"] = "pillow"
         for line, measured in measured_lines:
             if measured > safe_width:
                 findings.append(
@@ -1491,6 +1732,47 @@ def ass_event_band_y(
     return (y0 / float(play_res_y), y1 / float(play_res_y))
 
 
+def _caption_line_is_continuous(line: list[tuple[int, int, int, int]]) -> bool:
+    ordered = sorted(line, key=lambda item: item[0])
+    baselines = [item[3] for item in ordered]
+    if max(baselines) - min(baselines) > LINE_BASELINE_SLACK_PX:
+        return False
+    for prev, current in zip(ordered, ordered[1:]):
+        if current[0] - prev[2] > LINE_X_GAP_PX:
+            return False
+    return True
+
+
+def _caption_line_is_uniform(
+    frame: bytes,
+    width: int,
+    height: int,
+    line: list[tuple[int, int, int, int]],
+) -> bool:
+    yellow = 0
+    white = 0
+    other = 0
+    for min_x, min_y, max_x, max_y in line:
+        for y in range(min_y, max_y + 1):
+            if y < 0 or y >= height:
+                continue
+            for x in range(min_x, max_x + 1):
+                r, g, b = _pixel(frame, width, x, y)
+                if not is_caption_fill_pixel(r, g, b):
+                    continue
+                if r >= 180 and g >= 150 and b <= 140:
+                    yellow += 1
+                elif min(r, g, b) >= 200:
+                    white += 1
+                else:
+                    other += 1
+    total = yellow + white + other
+    if total < MIN_CAPTION_COMPONENT_PIXELS:
+        return False
+    dominant = max(yellow, white)
+    return dominant / float(total) >= 0.85 and other / float(total) <= 0.10
+
+
 def _cluster_caption_lines(
     glyphs: list[tuple[int, int, int, int]],
 ) -> list[list[tuple[int, int, int, int]]]:
@@ -1527,6 +1809,7 @@ def inspect_frame_edges(
     min_glyph_h = max(1, int(round(MIN_CAPTION_GLYPH_HEIGHT_PX * height / DEFAULT_HEIGHT)))
     center_left = int(width * CENTER_BAND_START)
     center_right = int(width * CENTER_BAND_END)
+    clip_right = width - CLIP_ZONE_RIGHT_INSET_PX
     for row, y in enumerate(range(y0, y1)):
         for x in range(width):
             r, g, b = _pixel(frame, width, x, y)
@@ -1552,19 +1835,23 @@ def inspect_frame_edges(
     findings: list[Finding] = []
     stamp = f"{timestamp_s:.2f}s"
     for line in _cluster_caption_lines(glyphs):
+        if not _caption_line_is_uniform(frame, width, height, line):
+            continue
+        if not _caption_line_is_continuous(line):
+            continue
         line_left = min(item[0] for item in line)
         line_right = max(item[2] for item in line)
         line_top = min(item[1] for item in line)
         line_bot = max(item[3] for item in line)
         overlaps_center = line_right >= center_left and line_left <= center_right
-        overflows_margin = line_left < margin or line_right > (width - margin)
-        if overlaps_center and overflows_margin:
+        clips_edge = line_left <= CLIP_ZONE_LEFT_PX or line_right >= clip_right
+        if overlaps_center and clips_edge:
             findings.append(
                 Finding(
                     kind="clipped_caption_edge",
                     message=(
                         f"{stamp}: caption-scale stroked line x={line_left}..{line_right} "
-                        f"overflows the {margin}px side margin"
+                        f"enters the outer clip zone"
                     ),
                     timestamp=stamp,
                     extra={
@@ -1706,6 +1993,12 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="Allow empty or unparseable caption sidecars",
     )
+    parser.add_argument(
+        "--ass-engine",
+        choices=("auto", "libass", "pillow"),
+        default="auto",
+        help="ASS measurement engine: libass blank-canvas render, Pillow metrics, or auto",
+    )
     parser.add_argument("--json", action="store_true", help="Print a structured JSON report")
     return parser
 
@@ -1758,6 +2051,7 @@ def run_qa(args: argparse.Namespace) -> dict[str, Any]:
             stroke_width=args.stroke_width,
             max_lines=args.max_lines,
             min_margin_px=min_margin,
+            ass_engine=args.ass_engine,
         )
         findings.extend(ass_findings)
         checks["ass"] = ass_meta
@@ -1797,10 +2091,8 @@ def run_qa(args: argparse.Namespace) -> dict[str, Any]:
         findings.extend(json_findings)
         checks["captions_json"] = json_meta
         windows.extend(tuple(window) for window in json_meta.get("windows") or [])
-    if args.video:
+    if args.video and not args.ass:
         ass_bands = None
-        if args.ass:
-            ass_bands = (checks.get("ass") or {}).get("bands")
         video_findings, video_meta = check_video_file(
             args.video,
             sample_fps=args.sample_fps,

@@ -39,11 +39,13 @@ def write_ass(
     outline: int = 6,
     fontname: str = "DejaVu Sans",
     dialogue: bool = True,
+    wrap_style: int | None = None,
 ) -> Path:
     lines = [
         "[Script Info]",
         "PlayResX: 1080",
         "PlayResY: 1920",
+        *([f"WrapStyle: {wrap_style}"] if wrap_style is not None else []),
         "",
         "[V4+ Styles]",
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, "
@@ -209,7 +211,7 @@ def test_min_margin_px_108_tightens_safe_width(tmp_path):
     ],
 )
 def test_ass_scale_and_size_overrides_fail(tmp_path, text, extra):
-    ass = write_ass(tmp_path / "scaled.ass", text, size=76, **extra)
+    ass = write_ass(tmp_path / "scaled.ass", text, size=76, wrap_style=2, **extra)
     result = run_cli(["--ass", str(ass), "--width", "1080", "--json"])
     report = json.loads(result.stdout)
     assert result.returncode == 1, result.stdout + result.stderr
@@ -246,6 +248,7 @@ def test_ass_transform_peak_is_not_overwritten_by_earlier_fscx(tmp_path):
         tmp_path / "peak.ass",
         r"{\fscx100\t(0,100,\fscx250)}DOOM WINS",
         size=76,
+        wrap_style=2,
     )
     result = run_cli(["--ass", str(ass), "--width", "1080", "--json"])
     report = json.loads(result.stdout)
@@ -270,7 +273,7 @@ def test_ass_transform_peak_is_not_overwritten_by_earlier_fscx(tmp_path):
             "Montserrat",
             "extrabold",
             None,
-            "Montserrat:weight=extrabold",
+            "Montserrat:weight=extrabold:slant=roman",
         ),
     ],
 )
@@ -283,6 +286,34 @@ def test_ass_fontname_pattern_parsing(fontname, family, weight, slant, pattern):
     _path, note = caption_qa.resolve_ass_font(fontname)
     if note:
         assert "unavailable" in note
+    if fontname == "Montserrat ExtraBold":
+        assert caption_qa.fontconfig_pattern(fontname).endswith("slant=roman")
+        assert "italic" not in caption_qa.fontconfig_pattern(fontname)
+
+
+@pytest.mark.skipif(not caption_qa.ffmpeg_ass_available(), reason="ffmpeg ass filter is not available")
+@pytest.mark.parametrize(
+    "text, wrap_style, expect_pass",
+    [
+        (r"{\t(0,80,\fscx108\fscy108)}DOOM WINS", None, True),
+        (r"{\fscx61}MULTIVERSE", None, True),
+        (r"{\fscx100\t(0,100,\fscx250)}DOOM WINS", 2, False),
+        ("EMPEROR DOOM'S BEYONDER", 2, False),
+    ],
+)
+def test_libass_blank_canvas_ass_bounds(tmp_path, text, wrap_style, expect_pass):
+    ass = write_ass(tmp_path / "libass.ass", text, size=76, wrap_style=wrap_style)
+    result = run_cli(["--ass", str(ass), "--width", "1080", "--ass-engine", "libass", "--json"])
+    report = json.loads(result.stdout)
+    assert report["checks"]["ass"]["ass_engine"] == "libass"
+    if expect_pass:
+        assert result.returncode == 0, result.stdout + result.stderr
+        assert report["passed"] is True
+    else:
+        assert result.returncode == 1, result.stdout + result.stderr
+        overflow = [item for item in report["failures"] if item["kind"] == "line_overflow"]
+        assert overflow, report
+        assert "min_x" in overflow[0] and "max_x" in overflow[0]
 
 
 def test_ass_uninterpretable_scale_fails_closed(tmp_path):
