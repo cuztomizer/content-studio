@@ -2,7 +2,7 @@
 
 Non-PII map of which channels share a Google account. Accounts are named by safe labels only. This file intentionally contains **no email addresses, vault IDs, tokens or internal bot IDs**.
 
-Last updated: Dec 23, 2026.
+Last updated: Dec 25, 2026.
 
 ## Studio Account A: Primary Multiverse & Hollywood Brand Hub
 
@@ -41,7 +41,8 @@ Both channels lived on one shared Google account. When Google terminated that ac
 | Channel / studio | Status | Notes |
 |---|---|---|
 | [Miami Moms](../channels/miami-moms/README.md) | Onboarding | Local parenting brand (Instagram, blog) |
-| Music Studio | Planned | Future dedicated Google account for a full Music Studio. StillWaterAfterDark is already live as an experimental ambient channel on Studio Account B (Isolated — History & Experimental), not on flagship Studio Account A |
+| [Melodic](../channels/melodic/README.md) | Active (Launching) | Pure instrumental playlists (`@melodic950`, channel ID `UC33k1iLxb9SgtxaCc4vufpg`). Classical Piano & Deep Focus, Late-Night Jazz / Café Lounge, Seasonal Classics. 100% public-domain / CC0. Keep isolated from flagship Marvel Studio Account A |
+| Music Studio | Planned | Dedicated Google account for a full Music Studio. StillWaterAfterDark stays on Studio Account B (Isolated — History & Experimental). Melodic is the launching instrumental channel. Copyrighted modern song flips never share studio or personal Google accounts |
 | News Studio | Planned | Gets its own dedicated Google account; no channels are created until that account exists |
 
 ## Account Isolation Rule
