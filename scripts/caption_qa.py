@@ -50,10 +50,11 @@ MIN_CAPTION_GLYPH_HEIGHT_PX = 32
 CENTER_BAND_START = 0.30
 CENTER_BAND_END = 0.70
 LINE_Y_OVERLAP_PX = 8
-LINE_X_GAP_PX = 48
+LINE_X_GAP_PX = 120
 LINE_BASELINE_SLACK_PX = 10
-CLIP_ZONE_LEFT_PX = 12
-CLIP_ZONE_RIGHT_INSET_PX = 13
+CLIP_ZONE_LEFT_PX = 24
+CLIP_ZONE_RIGHT_INSET_PX = 25
+LIBASS_BATCH_FPS = 25
 ASS_BAND_PADDING_PX = 24
 NONBLACK_THRESHOLD = 8
 FONT_WEIGHT_TO_AXIS = {
@@ -1140,16 +1141,136 @@ def cue_sample_times(start_s: float, end_s: float, text: str) -> list[float]:
     return unique
 
 
-def render_ass_frame(
-    ass_path: Path,
-    timestamp_s: float,
+def gray_bbox(frame: bytes, width: int, height: int) -> tuple[int, int, int, int] | None:
+    """Return the non-black bounding box of a grayscale frame."""
+    expected = width * height
+    if len(frame) < expected:
+        return None
+    data = frame[:expected]
+    try:
+        from PIL import Image
+    except ImportError:
+        Image = None  # type: ignore[assignment]
+    if Image is not None:
+        image = Image.frombytes("L", (width, height), data)
+        if NONBLACK_THRESHOLD:
+            image = image.point(lambda value: 255 if value > NONBLACK_THRESHOLD else 0)
+        box = image.getbbox()
+        if not box:
+            return None
+        return box[0], box[1], box[2] - 1, box[3] - 1
+    try:
+        import numpy as np
+    except ImportError:
+        np = None  # type: ignore[assignment]
+    if np is not None:
+        array = np.frombuffer(data, dtype=np.uint8).reshape((height, width))
+        rows = np.any(array > NONBLACK_THRESHOLD, axis=1)
+        cols = np.any(array > NONBLACK_THRESHOLD, axis=0)
+        if not rows.any():
+            return None
+        ys = np.flatnonzero(rows)
+        xs = np.flatnonzero(cols)
+        return int(xs[0]), int(ys[0]), int(xs[-1]), int(ys[-1])
+    min_y = None
+    max_y = None
+    min_x = width
+    max_x = -1
+    for y in range(height):
+        row = data[y * width : (y + 1) * width]
+        if max(row) <= NONBLACK_THRESHOLD:
+            continue
+        if min_y is None:
+            min_y = y
+        max_y = y
+        for x, value in enumerate(row):
+            if value > NONBLACK_THRESHOLD:
+                if x < min_x:
+                    min_x = x
+                if x > max_x:
+                    max_x = x
+    if min_y is None or max_x < 0:
+        return None
+    return min_x, min_y, max_x, max_y
+
+
+def _seconds_to_ass_time(seconds: float) -> str:
+    total_cs = max(0, int(round(seconds * 100)))
+    hours, rem = divmod(total_cs, 360000)
+    minutes, rem = divmod(rem, 6000)
+    secs, cs = divmod(rem, 100)
+    return f"{hours}:{minutes:02d}:{secs:02d}.{cs:02d}"
+
+
+def bake_peak_ass_text(text: str, style_layout: AssLayout) -> str:
+    segments, error = iter_ass_segments(text, style_layout)
+    if error:
+        return text
+    parts: list[str] = []
+    for chunk, layout in segments:
+        parts.append(
+            f"{{\\fs{layout.peak_font_size:g}\\fscx{layout.peak_scale_x:g}}}{chunk}"
+        )
+    return "".join(parts) if parts else text
+
+
+def measure_ass_events_libass(
+    source_path: Path,
+    parsed: dict[str, Any],
     play_res_x: int,
     play_res_y: int,
-) -> bytes:
+    *,
+    font_size: int | None,
+    stroke_width: int | None,
+) -> dict[int, tuple[int, int, int] | None]:
+    """Render every cue in one ffmpeg/libass pass and return per-event bounds."""
     ffmpeg = shutil.which("ffmpeg")
     if not ffmpeg:
         raise CaptionQAError("ffmpeg is required for libass ASS measurement")
-    duration = max(timestamp_s + 0.5, 1.0)
+    events = parsed.get("events") or []
+    if not events:
+        return {}
+    prefix = source_path.read_text(encoding="utf-8-sig").split("[Events]", 1)[0]
+    default_style = next(iter((parsed.get("styles") or {}).values()), {})
+    lines = [
+        prefix.rstrip(),
+        "[Events]",
+        "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
+    ]
+    slot = 1.0 / LIBASS_BATCH_FPS
+    for index, event in enumerate(events):
+        style_name = event.get("Style") or next(iter(parsed.get("styles") or {}), "Default")
+        style = (parsed.get("styles") or {}).get(style_name, default_style)
+        size = font_size or _int_field(style, "Fontsize", DEFAULT_MAX_FONT_SIZE)
+        outline = (
+            stroke_width
+            if stroke_width is not None
+            else _int_field(style, "Outline", DEFAULT_STROKE_WIDTH)
+        )
+        scale_x = _float_field(style, "ScaleX", 100.0) or 100.0
+        baked = bake_peak_ass_text(
+            event.get("Text", ""),
+            AssLayout(float(size), float(scale_x), 100.0, float(outline)),
+        )
+        start = index * slot
+        end = start + slot
+        lines.append(
+            "Dialogue: {Layer},{Start},{End},{Style},{Name},{MarginL},{MarginR},{MarginV},{Effect},{Text}".format(
+                Layer=event.get("Layer", "0"),
+                Start=_seconds_to_ass_time(start),
+                End=_seconds_to_ass_time(end),
+                Style=style_name,
+                Name=event.get("Name", ""),
+                MarginL=event.get("MarginL", "0"),
+                MarginR=event.get("MarginR", "0"),
+                MarginV=event.get("MarginV", "0"),
+                Effect=event.get("Effect", ""),
+                Text=baked,
+            )
+        )
+    tmp = source_path.with_suffix(source_path.suffix + ".qa-batch.ass")
+    tmp.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    duration = max(len(events) * slot, slot)
     cmd = [
         ffmpeg,
         "-hide_banner",
@@ -1158,100 +1279,34 @@ def render_ass_frame(
         "-f",
         "lavfi",
         "-i",
-        f"color=c=black:s={play_res_x}x{play_res_y}:d={duration}:r=20",
+        f"color=c=black:s={play_res_x}x{play_res_y}:d={duration:.3f}:r={LIBASS_BATCH_FPS}",
         "-vf",
-        f"ass={escape_ffmpeg_filter_path(ass_path)}",
-        "-ss",
-        f"{timestamp_s:.3f}",
+        f"ass={escape_ffmpeg_filter_path(tmp)}",
         "-frames:v",
-        "1",
+        str(len(events)),
         "-f",
         "rawvideo",
         "-pix_fmt",
-        "rgb24",
+        "gray",
         "pipe:1",
     ]
-    result = subprocess.run(cmd, capture_output=True, stdin=subprocess.DEVNULL, check=False)
-    expected = play_res_x * play_res_y * 3
-    if result.returncode != 0 or len(result.stdout) < expected:
-        raise CaptionQAError(
-            result.stderr.decode("utf-8", "replace").strip() or "libass blank-canvas render failed"
-        )
-    return result.stdout[:expected]
-
-
-def nonblack_bbox(frame: bytes, width: int, height: int) -> tuple[int, int, int, int] | None:
-    min_x, max_x = width, -1
-    min_y, max_y = height, -1
-    for y in range(height):
-        row = y * width * 3
-        for x in range(width):
-            i = row + (x * 3)
-            if (
-                frame[i] > NONBLACK_THRESHOLD
-                or frame[i + 1] > NONBLACK_THRESHOLD
-                or frame[i + 2] > NONBLACK_THRESHOLD
-            ):
-                min_x = min(min_x, x)
-                max_x = max(max_x, x)
-                min_y = min(min_y, y)
-                max_y = max(max_y, y)
-    if max_x < 0:
-        return None
-    return min_x, min_y, max_x, max_y
-
-
-def measure_ass_event_libass(
-    source_path: Path,
-    parsed: dict[str, Any],
-    event: dict[str, Any],
-    play_res_x: int,
-    play_res_y: int,
-) -> tuple[int, int, int] | None:
-    """Render one dialogue event on a black canvas and return (min_x, max_x, width)."""
-    start_s = timestamp_to_seconds(event.get("Start")) or 0.0
-    end_s = timestamp_to_seconds(event.get("End")) or (start_s + 1.0)
-    header = source_path.read_text(encoding="utf-8-sig")
-    # Keep Script Info/Styles, replace Events with this single cue.
-    prefix = header.split("[Events]", 1)[0]
-    event_format = (
-        "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"
-    )
-    dialogue = (
-        "Dialogue: {Layer},{Start},{End},{Style},{Name},{MarginL},{MarginR},{MarginV},{Effect},{Text}"
-    ).format(
-        Layer=event.get("Layer", "0"),
-        Start=event.get("Start", "0:00:00.00"),
-        End=event.get("End", "0:00:02.00"),
-        Style=event.get("Style", "Default"),
-        Name=event.get("Name", ""),
-        MarginL=event.get("MarginL", "0"),
-        MarginR=event.get("MarginR", "0"),
-        MarginV=event.get("MarginV", "0"),
-        Effect=event.get("Effect", ""),
-        Text=event.get("Text", ""),
-    )
-    tmp = source_path.with_suffix(source_path.suffix + ".qa-event.ass")
-    tmp.write_text(prefix + "[Events]\n" + event_format + "\n" + dialogue + "\n", encoding="utf-8")
     try:
-        union: tuple[int, int, int, int] | None = None
-        for sample_t in cue_sample_times(start_s, end_s, event.get("Text", "")):
-            frame = render_ass_frame(tmp, sample_t, play_res_x, play_res_y)
-            bbox = nonblack_bbox(frame, play_res_x, play_res_y)
+        result = subprocess.run(cmd, capture_output=True, stdin=subprocess.DEVNULL, check=False)
+        frame_size = play_res_x * play_res_y
+        expected = frame_size * len(events)
+        if result.returncode != 0 or len(result.stdout) < expected:
+            raise CaptionQAError(
+                result.stderr.decode("utf-8", "replace").strip() or "libass batch render failed"
+            )
+        bounds: dict[int, tuple[int, int, int] | None] = {}
+        for index in range(len(events)):
+            frame = result.stdout[index * frame_size : (index + 1) * frame_size]
+            bbox = gray_bbox(frame, play_res_x, play_res_y)
             if bbox is None:
-                continue
-            if union is None:
-                union = bbox
+                bounds[index] = None
             else:
-                union = (
-                    min(union[0], bbox[0]),
-                    min(union[1], bbox[1]),
-                    max(union[2], bbox[2]),
-                    max(union[3], bbox[3]),
-                )
-        if union is None:
-            return None
-        return union[0], union[2], union[2] - union[0] + 1
+                bounds[index] = (bbox[0], bbox[2], bbox[2] - bbox[0] + 1)
+        return bounds
     finally:
         if tmp.exists():
             tmp.unlink()
@@ -1353,7 +1408,27 @@ def check_ass_file(
                 )
             )
     default_style = next(iter(parsed["styles"].values()), {})
-    for event in parsed["events"]:
+    use_libass = ass_engine == "libass" or (ass_engine == "auto" and ffmpeg_ass_available())
+    libass_bounds: dict[int, tuple[int, int, int] | None] = {}
+    if use_libass:
+        try:
+            libass_bounds = measure_ass_events_libass(
+                path,
+                parsed,
+                play_res_x,
+                parsed["play_res_y"] or DEFAULT_HEIGHT,
+                font_size=font_size,
+                stroke_width=stroke_width,
+            )
+            meta["ass_engine"] = "libass"
+        except CaptionQAError:
+            if ass_engine == "libass":
+                raise
+            use_libass = False
+            meta["ass_engine"] = "pillow"
+    elif ass_engine == "pillow" or not use_libass:
+        meta["ass_engine"] = "pillow"
+    for event_index, event in enumerate(parsed["events"]):
         meta["events_checked"] += 1
         style_name = event.get("Style") or next(iter(parsed["styles"]), "Default")
         style = parsed["styles"].get(style_name, default_style)
@@ -1445,24 +1520,9 @@ def check_ass_file(
                     line=" / ".join(line for line, _width in measured_lines),
                 )
             )
-        use_libass = ass_engine == "libass" or (ass_engine == "auto" and ffmpeg_ass_available())
-        libass_bounds = None
-        if use_libass:
-            try:
-                libass_bounds = measure_ass_event_libass(
-                    path,
-                    parsed,
-                    event,
-                    play_res_x,
-                    parsed["play_res_y"] or DEFAULT_HEIGHT,
-                )
-                meta["ass_engine"] = "libass"
-            except CaptionQAError:
-                if ass_engine == "libass":
-                    raise
-                libass_bounds = None
-        if libass_bounds is not None:
-            min_x, max_x, measured = libass_bounds
+        event_bounds = libass_bounds.get(event_index) if use_libass else None
+        if event_bounds is not None:
+            min_x, max_x, measured = event_bounds
             visible = strip_caption_markup(event.get("Text", "")).replace("\n", " / ")
             if min_x < min_margin or max_x > (play_res_x - min_margin):
                 findings.append(
@@ -1816,13 +1876,12 @@ def inspect_frame_edges(
             if is_caption_fill_pixel(r, g, b):
                 mask[row][x] = True
     glyphs: list[tuple[int, int, int, int]] = []
+    fragments: list[tuple[int, int, int, int]] = []
     for min_x, min_y, max_x, max_y, count, pixels in _connected_components(mask):
         if count < MIN_CAPTION_COMPONENT_PIXELS:
             continue
         bbox_w = max_x - min_x + 1
         bbox_h = max_y - min_y + 1
-        if bbox_h < min_glyph_h:
-            continue
         fill_ratio = count / float(bbox_w * bbox_h)
         dark_hits = 0
         for px, py in pixels:
@@ -1831,7 +1890,11 @@ def inspect_frame_edges(
         dark_fraction = dark_hits / float(count)
         if fill_ratio > MAX_GLYPH_FILL_RATIO or dark_fraction < MIN_DARK_RING_FRACTION:
             continue
-        glyphs.append((min_x, y0 + min_y, max_x, y0 + max_y))
+        box = (min_x, y0 + min_y, max_x, y0 + max_y)
+        if bbox_h < min_glyph_h:
+            fragments.append(box)
+            continue
+        glyphs.append(box)
     findings: list[Finding] = []
     stamp = f"{timestamp_s:.2f}s"
     for line in _cluster_caption_lines(glyphs):
@@ -1839,10 +1902,25 @@ def inspect_frame_edges(
             continue
         if not _caption_line_is_continuous(line):
             continue
-        line_left = min(item[0] for item in line)
-        line_right = max(item[2] for item in line)
         line_top = min(item[1] for item in line)
         line_bot = max(item[3] for item in line)
+        grown = list(line)
+        changed = True
+        while changed:
+            changed = False
+            left = min(item[0] for item in grown)
+            right = max(item[2] for item in grown)
+            for frag in fragments:
+                if frag in grown:
+                    continue
+                overlap = min(line_bot, frag[3]) - max(line_top, frag[1])
+                if overlap < -LINE_Y_OVERLAP_PX:
+                    continue
+                if frag[2] >= left - LINE_X_GAP_PX and frag[0] <= right + LINE_X_GAP_PX:
+                    grown.append(frag)
+                    changed = True
+        line_left = max(0, min(item[0] for item in grown) - STROKE_SEARCH_RADIUS)
+        line_right = min(width - 1, max(item[2] for item in grown) + STROKE_SEARCH_RADIUS)
         overlaps_center = line_right >= center_left and line_left <= center_right
         clips_edge = line_left <= CLIP_ZONE_LEFT_PX or line_right >= clip_right
         if overlaps_center and clips_edge:

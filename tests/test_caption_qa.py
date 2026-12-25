@@ -5,6 +5,7 @@ import json
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 import pytest
@@ -496,6 +497,82 @@ def test_video_busy_comic_panel_with_centered_caption_passes(tmp_path):
     report = json.loads(result.stdout)
     assert result.returncode == 0, result.stdout + result.stderr
     assert report["passed"] is True
+
+
+@pytest.mark.skipif(
+    not caption_qa.ffmpeg_ass_available(), reason="ffmpeg ass filter is not available"
+)
+def test_video_libass_fscx300_doom_wins_fails_standalone(tmp_path):
+    ass = write_ass(
+        tmp_path / "fscx300.ass",
+        r"{\fscx300}DOOM WINS",
+        size=76,
+        wrap_style=2,
+    )
+    video = tmp_path / "fscx300.mp4"
+    made = subprocess.run(
+        [
+            FFMPEG,
+            "-hide_banner",
+            "-loglevel",
+            "error",
+            "-y",
+            "-f",
+            "lavfi",
+            "-i",
+            "color=c=black:s=1080x1920:d=1:r=2",
+            "-vf",
+            f"ass={ass}",
+            "-c:v",
+            "mpeg4",
+            str(video),
+        ],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert made.returncode == 0, made.stderr
+    result = run_cli(["--video", str(video), "--sample-fps", "2", "--json"])
+    report = json.loads(result.stdout)
+    assert result.returncode == 1, result.stdout + result.stderr
+    assert report["passed"] is False
+
+
+@pytest.mark.skipif(not caption_qa.ffmpeg_ass_available(), reason="ffmpeg ass filter is not available")
+def test_libass_200_cues_finish_under_five_seconds(tmp_path):
+    ass = tmp_path / "many.ass"
+    lines = [
+        "[Script Info]",
+        "PlayResX: 1080",
+        "PlayResY: 1920",
+        "",
+        "[V4+ Styles]",
+        "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, "
+        "OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, "
+        "ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, "
+        "MarginL, MarginR, MarginV, Encoding",
+        "Style: Default,DejaVu Sans,76,&H0000FFFF,&H000000FF,&H00000000,"
+        "&H00000000,-1,0,0,0,100,100,0,0,1,6,0,2,90,90,80,1",
+        "",
+        "[Events]",
+        "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
+    ]
+    for index in range(200):
+        start = index * 0.2
+        end = start + 0.18
+        lines.append(
+            f"Dialogue: 0,{caption_qa._seconds_to_ass_time(start)},"
+            f"{caption_qa._seconds_to_ass_time(end)},Default,,0,0,0,,DOOM WINS"
+        )
+    ass.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    started = time.perf_counter()
+    result = run_cli(["--ass", str(ass), "--width", "1080", "--ass-engine", "auto", "--json"])
+    elapsed = time.perf_counter() - started
+    report = json.loads(result.stdout)
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert report["passed"] is True
+    assert report["checks"]["ass"]["events_checked"] == 200
+    assert elapsed < 5.0, f"200-cue libass check took {elapsed:.2f}s"
 
 
 @pytest.mark.skipif(not FFMPEG, reason="ffmpeg is not installed")
