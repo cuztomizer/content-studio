@@ -1,7 +1,8 @@
 {
   "channel_slug": "melodic",
-  "channel_name": "Melodic",
-  "handle": "@melodic950",
+  "channel_name": "Melodic Sessions",
+  "handle": "@melodic-session",
+  "former_handle": "@melodic950",
   "channel_id": "UC33k1iLxb9SgtxaCc4vufpg",
   "language": "en",
   "status": "active",
@@ -17,7 +18,7 @@
       "metadata",
       "publishing"
     ],
-    "notes": "Melodic is a pure instrumental music-playlist channel. It is not on the Marvel 4-station production line. Keep it visually and sonically distinct from StillWaterAfterDark: no rain beds, no fireplace beds, no choir-vocal carol mixes."
+    "notes": "Melodic Sessions is a pure instrumental music-playlist channel. It is not on the Marvel 4-station production line. Keep it visually and sonically distinct from StillWaterAfterDark: no rain beds, no fireplace beds, no choir-vocal carol mixes. Full expressive piano dynamics stay on this channel; StillWaterAfterDark sleep mixes use a gentler sleep-safe loudness and EQ."
   },
   "closer": {
     "type": "none",
@@ -38,7 +39,7 @@
   "cadence": {
     "shorts_per_day": 0,
     "long_form_per_day_min": 1,
-    "notes": "Melodic ships instrumental long-form playlists. Shorts are optional and never carry a Subscribe CTA."
+    "notes": "Melodic Sessions ships no Shorts. Long-form mix is 1-hour sessions and 3-hour sessions in the 3:00:00-3:20:00 band."
   },
   "playlists": {
     "allowed": [
@@ -61,6 +62,8 @@
     "burned_in_captions": false,
     "require_srt": false,
     "chapter_micro_payoffs": false,
+    "duration_targets": ["1:00:00", "3:00:00", "3:20:00"],
+    "three_hour_band": "3:00:00-3:20:00",
     "living_scene": true,
     "forbid_flat_loop": true
   },
@@ -71,7 +74,9 @@
     "description_hashtags_min": 3,
     "description_hashtags_max": 5,
     "forbid_title_hashtags": true,
-    "notes": "Concise punchy titles <= 40 characters. Never put hashtags in the title. Every video includes 3 to 5 targeted, niche-relevant hashtags at the bottom of the description. Zero Subscribe CTA."
+    "require_instrumental_keyword": true,
+    "instrumental_keyword": "Instrumental",
+    "notes": "Concise punchy titles <= 40 characters. On instrumental music sessions, use Instrumental as a core title and tag keyword. Never put hashtags in the title. Every video includes 3 to 5 targeted, niche-relevant hashtags at the bottom of the description. Zero Subscribe CTA."
   },
   "voices": {
     "require_spoken_voices": false,
@@ -96,7 +101,9 @@
     "music_source": "public_domain_or_cc0_only",
     "require_audio_qa_pass": true,
     "require_wikimedia_commons_pd_or_cc0_verification": true,
-    "forbid_copyrighted_modern_song_flips": true
+    "forbid_copyrighted_modern_song_flips": true,
+    "piano_dynamics": "full_expressive",
+    "notes": "Melodic Sessions keeps full expressive piano dynamics at -14.0 LUFS. Do not apply StillWaterAfterDark's gentler felt-piano sleep loudness or EQ on this channel."
   },
   "copyright": {
     "allowed_licenses": ["public_domain", "cc0"],

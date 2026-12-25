@@ -8,7 +8,7 @@ Last updated: Dec 25, 2026.
 
 Related:
 - Channel index: [`channels/README.md`](../channels/README.md)
-- Melodic profile: [`channels/melodic/`](../channels/melodic/README.md)
+- Melodic Sessions profile: [`channels/melodic/`](../channels/melodic/README.md)
 - StillWaterAfterDark live and music playbook: [`channels/stillwater-after-dark/LIVE_AND_MUSIC_PLAYBOOK.md`](../channels/stillwater-after-dark/LIVE_AND_MUSIC_PLAYBOOK.md)
 - Account isolation: [`ACCOUNT_GROUPINGS.md`](ACCOUNT_GROUPINGS.md)
 - Strategy lock: [`STUDIO_STRATEGY.md`](STUDIO_STRATEGY.md)
@@ -23,13 +23,13 @@ Related:
 | Multiverso ¿Qué Pasaría Si? | `@MultiversoQuePasariaSi` | Active | Spanish mirror of Multiverse What Ifs. Swap VO, captions, and thumbnail only. |
 | Comics Lane Truth | `@comicslanetruth` | Active | Straight-canon real comic-panel walkthroughs. Upstream of the flywheel. |
 | StillWaterAfterDark | `@StillWaterAfterDark` | Active (Launching) | Fireplace, snowfall, rain, and tranquil sleep ambience. Isolated on Studio Account B. |
-| Melodic | `@melodic950` | Active (Launching) | Pure instrumental playlists: Classical Piano & Deep Focus, Late-Night Jazz / Café Lounge, Seasonal Classics. Warm study / piano keys / brass lamp. Zero rain or fireplace beds. Channel ID `UC33k1iLxb9SgtxaCc4vufpg`. |
+| Melodic Sessions | `@melodic-session` | Active (Launching) | Pure instrumental playlists: Classical Piano & Deep Focus, Late-Night Jazz / Café Lounge, Seasonal Classics. Warm study / piano keys / brass lamp. Zero rain or fireplace beds. No Shorts. 1-hour and 3:00:00–3:20:00 sessions. Channel ID `UC33k1iLxb9SgtxaCc4vufpg`. Renamed Dec 25, 2026 from Melodic / `@melodic950`. |
 | Crossover Clash | `@CrossoverClashes` | Halted (Dec 23, 2026 — format overhaul pending) | Cross-universe battle Shorts. Do not resume the old format without a new lock. |
 | Nuvo Cuts | `@Nuvocuts` | On hold | Clips and original story series. |
 | History After Dark with Scarlett | `@scarlettafterdk` | Paused | History storytelling. Conserving credits. |
 | Flipped Classics | `@FlippedClassics` | Terminated | Genre flips of classic songs. Terminated for Terms of Service violations. Do not revive this format on studio or personal Google accounts. |
 
-Keep Melodic and StillWaterAfterDark visually separate. Fireplace + snow + cabin jazz is StillWaterAfterDark. Piano keys + brass lamp + dry instrumental mix is Melodic.
+Keep Melodic Sessions and StillWaterAfterDark visually separate. Fireplace + snow + cabin jazz is StillWaterAfterDark. Piano keys + brass lamp + dry instrumental mix is Melodic Sessions. Melodic Sessions keeps full expressive piano dynamics. StillWaterAfterDark felt-piano sleep mixes use a gentler sleep-safe loudness and EQ.
 
 ---
 
@@ -113,11 +113,11 @@ Each row is **what broke → how we fixed it permanently**.
 
 ### Content ID flags on public-domain tracks
 
-- **What broke:** *A Winter Prelude* on StillWaterAfterDark Ep 3 drew a Content ID flag. *Open Goldberg Variations* on Melodic Ep 1 drew a false classical match.
+- **What broke:** *A Winter Prelude* on StillWaterAfterDark Ep 3 drew a Content ID flag. *Open Goldberg Variations* on Melodic Sessions Ep 1 drew a false classical match.
 - **Permanent fix:**
   - Exclude *A Winter Prelude* from Live streams.
   - Prefer Studio trim/swap, or verify claim-free tracks, before 24/7 Live loops.
-  - On Melodic, always verify Wikimedia Commons PD/CC0 and treat Kimiko Ishizaka *Open Goldberg Variations* vs Stadtfeld as a known false-match trap.
+  - On Melodic Sessions, always verify Wikimedia Commons PD/CC0 and treat Kimiko Ishizaka *Open Goldberg Variations* vs Stadtfeld as a known false-match trap.
 
 ### Encoding and speed optimization
 
@@ -139,7 +139,7 @@ Each row is **what broke → how we fixed it permanently**.
 | Holiday Live | StillWaterAfterDark | `sBJW3l6D4-8` | Under 12 hours. Unique scenes. Public replay VOD. |
 | Cabin jazz + fireplace | StillWaterAfterDark | `054dTslzqt0` | High 24h upside even on a small channel. |
 | Deadpan MCU loop Short | Multiverse What Ifs | `KMhb_-0QJd8` | 25–30s, 0.0s hook, 75–80 words, single narrator, rule of three, seamless loop, zero CTA. |
-| Classical piano deep-focus hour | Melodic | [`TOPxBDfY3Nw`](https://www.youtube.com/watch?v=TOPxBDfY3Nw) | Warm study, PD/CC0 credits, no ambience beds. |
+| Classical piano deep-focus hour | Melodic Sessions | [`TOPxBDfY3Nw`](https://www.youtube.com/watch?v=TOPxBDfY3Nw) | Warm study, PD/CC0 credits, no ambience beds. Use **Instrumental** as a core title and tag keyword. |
 
 ---
 

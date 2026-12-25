@@ -41,8 +41,8 @@ Both channels lived on one shared Google account. When Google terminated that ac
 | Channel / studio | Status | Notes |
 |---|---|---|
 | [Miami Moms](../channels/miami-moms/README.md) | Onboarding | Local parenting brand (Instagram, blog) |
-| [Melodic](../channels/melodic/README.md) | Active (Launching) | Pure instrumental playlists (`@melodic950`, channel ID `UC33k1iLxb9SgtxaCc4vufpg`). Classical Piano & Deep Focus, Late-Night Jazz / Café Lounge, Seasonal Classics. 100% public-domain / CC0. Keep isolated from flagship Marvel Studio Account A |
-| Music Studio | Planned | Dedicated Google account for a full Music Studio. StillWaterAfterDark stays on Studio Account B (Isolated — History & Experimental). Melodic is the launching instrumental channel. Copyrighted modern song flips never share studio or personal Google accounts |
+| [Melodic Sessions](../channels/melodic/README.md) | Active (Launching) | Pure instrumental playlists (`@melodic-session`, channel ID `UC33k1iLxb9SgtxaCc4vufpg`). Renamed Dec 25, 2026 from Melodic / `@melodic950`. Classical Piano & Deep Focus, Late-Night Jazz / Café Lounge, Seasonal Classics. 100% public-domain / CC0. Keep isolated from flagship Marvel Studio Account A |
+| Music Studio | Planned | Dedicated Google account for a full Music Studio. StillWaterAfterDark stays on Studio Account B (Isolated — History & Experimental). Melodic Sessions is the launching instrumental channel. Copyrighted modern song flips never share studio or personal Google accounts |
 | News Studio | Planned | Gets its own dedicated Google account; no channels are created until that account exists |
 
 ## Account Isolation Rule

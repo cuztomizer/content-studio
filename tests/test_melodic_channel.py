@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Locked Melodic channel config, docs, and preflight checks."""
+"""Locked Melodic Sessions channel config, docs, and preflight checks."""
 from __future__ import annotations
 
 import json
@@ -33,7 +33,9 @@ class MelodicChannelTests(unittest.TestCase):
         self.assertTrue(path.exists(), f"missing {path}")
         data = json.loads(path.read_text(encoding="utf-8"))
         self.assertEqual(data["channel_slug"], "melodic")
-        self.assertEqual(data["handle"], "@melodic950")
+        self.assertEqual(data["channel_name"], "Melodic Sessions")
+        self.assertEqual(data["handle"], "@melodic-session")
+        self.assertEqual(data["former_handle"], "@melodic950")
         self.assertEqual(data["channel_id"], "UC33k1iLxb9SgtxaCc4vufpg")
         self.assertEqual(data["language"], "en")
         self.assertEqual(data["status"], "active")
@@ -57,6 +59,12 @@ class MelodicChannelTests(unittest.TestCase):
         self.assertEqual(data["packaging"]["description_hashtags_min"], 3)
         self.assertEqual(data["packaging"]["description_hashtags_max"], 5)
         self.assertTrue(data["packaging"]["forbid_title_hashtags"])
+        self.assertTrue(data["packaging"]["require_instrumental_keyword"])
+        self.assertEqual(data["packaging"]["instrumental_keyword"], "Instrumental")
+        self.assertEqual(data["cadence"]["shorts_per_day"], 0)
+        self.assertIn("no Shorts", data["cadence"]["notes"])
+        self.assertEqual(data["long_form"]["three_hour_band"], "3:00:00-3:20:00")
+        self.assertEqual(data["audio"]["piano_dynamics"], "full_expressive")
         self.assertFalse(data["voices"]["require_spoken_voices"])
         self.assertTrue(data["approval"]["require_owner_prepublish_approval"])
 
@@ -72,14 +80,18 @@ class MelodicChannelTests(unittest.TestCase):
             "Stadtfeld",
             "brass lamp",
             "Zero Subscribe CTA",
+            "Melodic Sessions",
+            "@melodic-session",
+            "Instrumental",
+            "No Shorts",
         ):
             self.assertIn(phrase, style)
 
     def test_studio_learnings_and_stillwater_playbook_exist(self):
         learnings = (REPO_ROOT / "docs" / "STUDIO_LEARNINGS.md").read_text(encoding="utf-8")
         for phrase in (
-            "Melodic",
-            "@melodic950",
+            "Melodic Sessions",
+            "@melodic-session",
             "4.7%–11.8%",
             "sBJW3l6D4-8",
             "054dTslzqt0",
@@ -97,6 +109,10 @@ class MelodicChannelTests(unittest.TestCase):
         self.assertIn("under 12 hours", playbook)
         self.assertIn("A Winter Prelude", playbook)
         self.assertIn("4.5 Mbps", playbook)
+        self.assertIn("Melodic Sessions", playbook)
+        self.assertIn("@melodic-session", playbook)
+        self.assertIn("gentler sleep-safe loudness and EQ", playbook)
+        self.assertIn("full expressive piano dynamics", playbook)
 
     def test_valid_melodic_manifests_pass_preflight(self):
         for name in ("melodic.json", "melodic-long-form.json"):
