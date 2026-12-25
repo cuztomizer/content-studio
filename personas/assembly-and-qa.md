@@ -1,10 +1,10 @@
 ---
 slug: assembly-and-qa
 title: Assembly & QA
-version: 1.6.0
+version: 1.7.0
 lane: production
 bot: Assembly & QA
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Assembly & QA
@@ -25,7 +25,7 @@ This shared station serves Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, 
 A Short is not ready for approval until every gate below passes:
 
 1. **Preflight** against the channel persona and locked studio rules.
-2. **`audio_qa.py`** on the final file. Must PASS (`-14 LUFS`, true peak `<= -1 dBTP`, audible audio).
+2. **`audio_qa.py`** on the exact final upload MP4. Must PASS (`-14 LUFS`, true peak `<= -1 dBTP`, audible audio, picture/audio duration match within 0.15 s, one audio stream, clean `0:00–0:20` cold open).
 3. **Speaker verification:** each line is on the correct locked voice; Doom lines are on the Doom voice.
 4. **Frame-by-frame contact sheet:** full-bleed 9:16, subject-centered, no blurred or letterbox bars, on-model characters, still Doom mask with eye glow on spoken words.
 5. **Custom 1080x1920 thumbnail verification:** readable at phone size, on-model, spoiler-safe unless the channel requires a spoiler badge. Confirm desktop-safe center-zone placement: at least **18%** margin from top and bottom so the desktop Shorts shelf crop cannot slice off title text.
@@ -37,6 +37,7 @@ A Short is not ready for approval until every gate below passes:
     - Blind MCU trailer timestamp slicing without verified frame inspection (`frames_verified: true`).
     - Unnarrated blank/text-only comic pages (memorial pages, white section-title/void cards unless explicitly narrated in that beat).
     - Audio-only closer tack-ons without a dedicated visual beat in `beats.json` (never freeze-hold the last frame through a new closer).
+11. **4-point Audio & Dub QA Gate:** never splice a patched intro on top of muxed audio without rebuilding clean stems; always strip source video audio with `-an` on dubs; always run `audio_qa.py` on the exact final upload MP4 after every late patch; always include a `0:00–0:20` cold-open clip in every long-form review handoff.
 
 ## Doomsday spoiler thumbnails
 
@@ -59,7 +60,7 @@ SPOILER ALERT
 
 ## Approval
 
-- Send the owner the finished video, custom thumbnail, title, and QA results.
+- Send the owner the finished video, custom thumbnail, title, and QA results. Long-form handoffs also include a `0:00–0:20` cold-open clip.
 - Nothing publishes without explicit owner approval.
 - Never auto-publish.
 

@@ -99,9 +99,9 @@ def make_mkv(path, picture_seconds, audio_tracks, cue=None):
     return path
 
 
-def run_gate(media, report_path, env=None):
+def run_gate(media, report_path, env=None, extra_args=()):
     result = subprocess.run(
-        [sys.executable, str(SCRIPT), str(media), "--json", str(report_path)],
+        [sys.executable, str(SCRIPT), str(media), "--json", str(report_path), *extra_args],
         capture_output=True,
         text=True,
         check=False,
@@ -182,17 +182,18 @@ def test_video_without_audio_stream_fails(tmp_path):
 @pytest.mark.parametrize(
     "name, warns", [("long.mp4", True), ("long.mov", True), ("long.mkv", False)]
 )
-def test_audio_longer_than_the_picture_passes(tmp_path, name, warns):
-    # No part of the picture is silent, so the gate passes. The extra 1.5 s
-    # plays after the last frame, which can mean the picture was cut short,
-    # so an MP4 or MOV report says so without failing. MKV gives no audio
-    # length, so it gets no warning; SKILL.md says the warning is MP4 and
-    # MOV only.
+def test_audio_longer_than_the_picture_fails_duration_match(tmp_path, name, warns):
+    # Coverage still passes: every picture frame has audio under it. The extra
+    # 1.5 s is a duration mismatch, so the hard 0.15 s gate fails the file.
+    # MP4/MOV still warn that audio is longer than the picture. MKV gives no
+    # recorded audio length, so it gets no warning.
     result, report = run_gate(make_clip(tmp_path / name, audio_seconds=11.5), tmp_path / "qa.json")
 
-    assert result.returncode == 0, result.stdout + result.stderr
-    assert report["passed"] is True
+    assert result.returncode == 1, result.stdout + result.stderr
+    assert report["passed"] is False
     assert report["checks"]["audio_covers_picture"] is True
+    assert report["checks"]["duration_match"] is False
+    assert "VIDEO/AUDIO DURATION MISMATCH" in failures(report)
     assert report["video_duration_s"] == pytest.approx(10.0, abs=0.05)
     assert any("AUDIO LONGER THAN PICTURE" in warning for warning in report["warnings"]) is warns
 
@@ -264,6 +265,7 @@ def test_file_without_any_duration_is_measured_from_its_frames(tmp_path, audio_s
         ("good.ts", 10, 0, 10, ("-f", "mpegts")),
         # Audio at 0-11 s covers a picture at 1-10 s. The MKV file lasts
         # 11 s, which must not be read as 11 s of picture starting at 1 s.
+        # Duration match still fails: 9 s of picture vs 11 s of audio.
         ("covered.mkv", 9, 1, 11, ()),
     ],
     ids=["mkv", "mpegts", "mkv-picture-inside-audio"],
@@ -275,8 +277,12 @@ def test_covered_picture_passes_in_other_containers(
                      picture_delay=picture_delay, extra_args=extra_args)
     result, report = run_gate(clip, tmp_path / "qa.json")
 
-    assert result.returncode == 0, report["failures"]
     assert report["checks"]["audio_covers_picture"] is True
+    if name == "covered.mkv":
+        assert result.returncode == 1, report["failures"]
+        assert "VIDEO/AUDIO DURATION MISMATCH" in failures(report)
+        return
+    assert result.returncode == 0, report["failures"]
 
 
 def test_gate_fails_closed_when_the_picture_length_cannot_be_read(monkeypatch):
@@ -379,8 +385,15 @@ def test_matroska_picture_length_comes_from_the_picture(tmp_path, picture_second
     result, report = run_gate(clip, tmp_path / "qa.json")
 
     assert report["video_duration_s"] == pytest.approx(picture_seconds, abs=0.05)
-    assert result.returncode == 0, report["failures"]
-    assert report["checks"]["audio_covers_picture"] is True
+    if len(audio_tracks) == 1 and audio_tracks[0] == picture_seconds:
+        assert result.returncode == 0, report["failures"]
+        assert report["checks"]["audio_covers_picture"] is True
+        return
+    assert result.returncode == 1, report["failures"]
+    if len(audio_tracks) > 1:
+        assert "EXTRA AUDIO STREAMS" in failures(report)
+    if audio_tracks and abs(audio_tracks[0] - picture_seconds) > 0.15:
+        assert "VIDEO/AUDIO DURATION MISMATCH" in failures(report)
 
 
 def test_ffmpeg_never_reads_the_callers_stdin(tmp_path):
@@ -552,3 +565,236 @@ def test_gate_fails_when_the_silence_check_cannot_run(tmp_path):
 
     assert result.returncode == 1, result.stdout
     assert "COULD NOT RUN THE SILENCE CHECK" in failures(report)
+
+
+def test_duration_mismatch_of_three_tenths_fails_even_when_coverage_passes(tmp_path):
+    # 9.7 s of audio under a 10 s picture is inside the 0.5 s coverage gap,
+    # but outside the 0.15 s duration-match gate. This is the class of miss
+    # that let a 60.4 s mix sit under a 69.8 s preview.
+    clip = make_clip(tmp_path / "short_tail.mp4", audio_seconds=9.7)
+    result, report = run_gate(clip, tmp_path / "qa.json")
+
+    assert result.returncode == 1, result.stdout
+    assert report["checks"]["audio_covers_picture"] is True
+    assert report["checks"]["duration_match"] is False
+    assert "VIDEO/AUDIO DURATION MISMATCH" in failures(report)
+    assert report["duration_delta_s"] == pytest.approx(0.3, abs=0.05)
+
+
+def test_second_audio_stream_fails(tmp_path):
+    clip = make_mkv(tmp_path / "dual.mkv", 10, [10, 10])
+    result, report = run_gate(clip, tmp_path / "qa.json")
+
+    assert result.returncode == 1, result.stdout
+    assert report["checks"]["single_audio_stream"] is False
+    assert report["audio_stream_count"] == 2
+    assert "EXTRA AUDIO STREAMS" in failures(report)
+
+
+def _mux_wav(tmp_path, wav, name, seconds=10, audio_codec="aac"):
+    clip = tmp_path / name
+    codec_args = ["-c:a", "aac", "-b:a", "128k"] if audio_codec == "aac" else ["-c:a", "pcm_s16le"]
+    made = subprocess.run(
+        [FFMPEG, "-hide_banner", "-loglevel", "error", "-y",
+         "-f", "lavfi", "-i", PICTURE.format(seconds=seconds), "-i", str(wav),
+         "-af", TONE_FILTER, *codec_args, "-c:v", "mpeg4",
+         "-shortest", str(clip)],
+        capture_output=True, text=True, check=False,
+    )
+    assert made.returncode == 0, made.stderr
+    return clip
+
+
+def _write_pcm(path, samples, rate=48000):
+    import wave
+    with wave.open(str(path), "wb") as handle:
+        handle.setnchannels(1)
+        handle.setsampwidth(2)
+        handle.setframerate(rate)
+        frames = b"".join(
+            int(max(-1.0, min(1.0, sample)) * 32767).to_bytes(2, "little", signed=True)
+            for sample in samples
+        )
+        handle.writeframes(frames)
+
+
+def test_sharp_narration_and_orchestral_cold_open_passes(tmp_path):
+    import math
+    rate = 48000
+    samples = []
+    for i in range(rate * 10):
+        t = i / rate
+        speech = 0.16 * math.sin(2 * math.pi * 180 * t) + 0.07 * math.sin(2 * math.pi * 360 * t)
+        phase = (t * 5.5) % 1.0
+        if phase < 0.012:
+            speech += 0.28 * ((i * 1103515245 + 12345) % 1000 / 500 - 1)
+        syll = (t * 4) % 1.0
+        gain = min(1.0, syll / 0.006) if syll < 0.2 else 0.7
+        note = int(t / 0.25)
+        local = t - note * 0.25
+        orch_gain = min(1.0, local / 0.003) * (0.85 if local < 0.18 else 0.2)
+        freq = 220 * (1.0 + 0.12 * (note % 5))
+        orch = 0.10 * math.sin(2 * math.pi * freq * t) + 0.05 * math.sin(2 * math.pi * 2 * freq * t)
+        samples.append(speech * gain + orch * orch_gain)
+    wav = tmp_path / "narration_orch.wav"
+    _write_pcm(wav, samples)
+    clip = _mux_wav(tmp_path, wav, "narration_orch.mp4")
+
+    result, report = run_gate(clip, tmp_path / "qa.json")
+
+    assert report["checks"]["cold_open_clean"] is True, report["failures"]
+    assert "COLD-OPEN SPLICE DISCONTINUITY" not in failures(report)
+    # Loudness may miss the -14 LUFS target on this synthetic mix; the cold-open
+    # gate itself must still pass.
+    assert result.returncode in (0, 1)
+
+
+def test_dc_step_cold_open_fails(tmp_path):
+    import math
+    rate = 48000
+    samples = [0.2 * math.sin(2 * math.pi * 1000 * i / rate) for i in range(rate * 5)]
+    samples += [0.2 * math.sin(2 * math.pi * 1000 * i / rate) + 0.45 for i in range(rate * 5)]
+    wav = tmp_path / "dc.wav"
+    _write_pcm(wav, samples)
+    clip = _mux_wav(tmp_path, wav, "dc.mp4")
+
+    result, report = run_gate(clip, tmp_path / "qa.json")
+
+    assert result.returncode == 1, result.stdout
+    assert report["checks"]["cold_open_clean"] is False
+    assert "COLD-OPEN SPLICE DISCONTINUITY" in failures(report)
+
+
+def test_hard_splice_cold_open_fails(tmp_path):
+    import math
+    rate = 48000
+    samples = [0.25 * math.sin(2 * math.pi * 1000 * i / rate) for i in range(rate * 5)]
+    # AAC smears a one-sample click, so the hard splice leaves a DC step that
+    # survives the encode, matching a patched intro laid onto muxed audio.
+    samples += [0.25 * math.sin(2 * math.pi * 400 * i / rate) + 0.4 for i in range(rate * 5)]
+    wav = tmp_path / "splice.wav"
+    _write_pcm(wav, samples)
+    clip = _mux_wav(tmp_path, wav, "splice.mp4")
+
+    result, report = run_gate(clip, tmp_path / "qa.json")
+
+    assert result.returncode == 1, result.stdout
+    assert report["checks"]["cold_open_clean"] is False
+    assert "COLD-OPEN SPLICE DISCONTINUITY" in failures(report)
+
+
+def test_cold_open_click_fails(tmp_path):
+    import wave
+
+    wav = tmp_path / "tone.wav"
+    made = subprocess.run(
+        [FFMPEG, "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi",
+         "-i", "sine=frequency=1000:sample_rate=48000:duration=10", "-ac", "1", str(wav)],
+        capture_output=True, text=True, check=False,
+    )
+    assert made.returncode == 0, made.stderr
+    with wave.open(str(wav), "rb") as handle:
+        params = handle.getparams()
+        frames = bytearray(handle.readframes(handle.getnframes()))
+        sample_rate = handle.getframerate()
+        sample_width = handle.getsampwidth()
+    index = 5 * sample_rate * sample_width
+    frames[index:index + 2] = (30000).to_bytes(2, "little", signed=True)
+    clicked = tmp_path / "clicked.wav"
+    with wave.open(str(clicked), "wb") as handle:
+        handle.setparams(params)
+        handle.writeframes(frames)
+    # Keep PCM audio so the impulse is not smeared by AAC before the gate runs.
+    clip = _mux_wav(tmp_path, clicked, "click.mp4", audio_codec="pcm")
+
+    result, report = run_gate(clip, tmp_path / "qa.json")
+
+    assert result.returncode == 1, result.stdout
+    assert report["checks"]["cold_open_clean"] is False
+    assert "COLD-OPEN SPLICE DISCONTINUITY" in failures(report)
+
+
+def test_timeline_overlap_fails_on_studio_beats_json(tmp_path):
+    clip = make_clip(tmp_path / "good.mp4", audio_seconds=10)
+    timeline = tmp_path / "beats.json"
+    timeline.write_text(json.dumps({
+        "schema_version": "1.0.0",
+        "beats": [
+            {"beat_id": "b01", "start_sec": 0.0, "end_sec": 1.2, "spoken": "One."},
+            {"beat_id": "b02", "start_sec": 1.0, "end_sec": 2.0, "spoken": "Two."},
+        ],
+    }), encoding="utf-8")
+
+    result, report = run_gate(
+        clip, tmp_path / "qa.json", extra_args=("--timeline", str(timeline))
+    )
+
+    assert result.returncode == 1, result.stdout
+    assert report["checks"]["tts_timeline_clear"] is False
+    assert "TTS BEATS OVERLAP" in failures(report)
+
+
+def test_timeline_touching_beats_pass(tmp_path):
+    clip = make_clip(tmp_path / "good.mp4", audio_seconds=10)
+    timeline = tmp_path / "timeline.json"
+    timeline.write_text(json.dumps({
+        "segments": [
+            {"start": 0.0, "end": 1.0},
+            {"start_time": "00:00:01.000", "end_time": "00:00:02.000"},
+        ],
+    }), encoding="utf-8")
+
+    result, report = run_gate(
+        clip, tmp_path / "qa.json", extra_args=("--timeline", str(timeline))
+    )
+
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert report["checks"]["tts_timeline_clear"] is True
+
+
+def test_spanish_cold_open_english_bleed_fails(tmp_path):
+    clip = make_clip(tmp_path / "good.mp4", audio_seconds=10)
+    fixture = tmp_path / "asr.txt"
+    fixture.write_text("El prólogo empieza and then the heroes cruzan el umbral.", encoding="utf-8")
+
+    result, report = run_gate(
+        clip, tmp_path / "qa.json",
+        extra_args=("--expected-lang", "es", "--asr-fixture", str(fixture)),
+    )
+
+    assert result.returncode == 1, result.stdout
+    assert "WRONG-LANGUAGE BLEED" in failures(report)
+
+
+def test_doubled_opening_phrase_fails(tmp_path):
+    clip = make_clip(tmp_path / "good.mp4", audio_seconds=10)
+    fixture = tmp_path / "asr.txt"
+    fixture.write_text(
+        "Secret Wars begins now Secret Wars begins now on Battleworld.",
+        encoding="utf-8",
+    )
+
+    result, report = run_gate(
+        clip, tmp_path / "qa.json",
+        extra_args=("--asr", "--asr-fixture", str(fixture)),
+    )
+
+    assert result.returncode == 1, result.stdout
+    assert "DOUBLED OPENING PHRASE" in failures(report)
+
+
+def test_repo_root_wrapper_runs_the_same_gate(tmp_path):
+    clip = make_clip(tmp_path / "good.mp4", audio_seconds=10)
+    report_path = tmp_path / "qa.json"
+    wrapper = REPO_ROOT / "scripts" / "audio_qa.py"
+    result = subprocess.run(
+        [sys.executable, str(wrapper), str(clip), "--json", str(report_path)],
+        capture_output=True, text=True, check=False,
+    )
+    report = json.loads(report_path.read_text(encoding="utf-8"))
+
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert report["passed"] is True
+    assert report["checks"]["duration_match"] is True
+    assert report["checks"]["single_audio_stream"] is True
+    assert report["checks"]["cold_open_clean"] is True

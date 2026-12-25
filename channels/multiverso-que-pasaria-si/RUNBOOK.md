@@ -17,10 +17,11 @@
 - Generate Spanish voices per character (see vendored `elevenlabs/dubbing` or TTS skills).
 - Time Doom's voice-driven eye glow to the Spanish lines (mask stays still).
 - Keep the English picture. Do not regenerate shots for the Spanish mirror.
-- Mix to about -14 LUFS; run audible-audio QA. Must PASS.
+- Strip the English source picture audio with `-an` before muxing the Spanish mix. Never splice a patched intro on top of muxed audio; rebuild clean stems.
+- Mix to about -14 LUFS; run audible-audio QA on the exact final upload MP4 with `--expected-lang es`. Must PASS.
 
 ## 5. Assembly & QA (Station 4)
-- Shorts: final 1080x1920 30 fps export. Long-form: 1920×1080 30 fps, no burned-in captions, matching Spanish `.srt`. Check Spanish audio and captions; Doom's Spanish story-specific closer last; re-run audio QA.
+- Shorts: final 1080x1920 30 fps export. Long-form: 1920×1080 30 fps, no burned-in captions, matching Spanish `.srt`. Check Spanish audio and captions; Doom's Spanish story-specific closer last; re-run audio QA on the exact final upload MP4. Long-form review handoffs include a `0:00–0:20` cold-open clip.
 - Pin the original published English source footage path and run `python3 scripts/preflight_check.py --channel multiverso-que-pasaria-si --manifest <episode_manifest.json>`.
 
 ## 6. Pre-publish approval (mandatory)

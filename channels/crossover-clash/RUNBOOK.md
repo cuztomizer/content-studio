@@ -22,10 +22,10 @@ Crossover Clash stays **self-contained**. The Crossover Clash channel bot owns s
 ## 4. Audio & lip-sync (channel bot)
 - Voices, battle SFX, music, -14 LUFS mix.
 - Check that every speaking unmasked character has native mouth movement from the visuals step; masked characters follow the still-mask rule with voice-driven eye glow timed during audio. **No post-hoc lip sync**; bad shots go back to visuals to regenerate.
-- Run audible-audio QA. Must PASS.
+- Run audible-audio QA on the exact final upload MP4. Must PASS. Never splice a patched intro on top of muxed audio.
 
 ## 5. Assembly & QA (channel bot)
-- Shorts: final 1080x1920 30 fps export. Long-form: 1920×1080 30 fps, no burned-in captions, matching `.srt`. ffprobe check; contact sheet for on-model characters; lip-sync check; re-run audio QA.
+- Shorts: final 1080x1920 30 fps export. Long-form: 1920×1080 30 fps, no burned-in captions, matching `.srt`. ffprobe check; contact sheet for on-model characters; lip-sync check; re-run audio QA on the exact final upload MP4. Long-form review handoffs include a `0:00–0:20` cold-open clip.
 - Declare the winner in the episode manifest and run `python3 scripts/preflight_check.py --channel crossover-clash --manifest <episode_manifest.json>`.
 
 ## 6. Pre-publish approval (mandatory)

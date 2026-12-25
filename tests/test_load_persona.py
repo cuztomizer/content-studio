@@ -69,12 +69,16 @@ REQUIRED_PHRASES = {
         "per-beat TTS audio",
         "Paragraph-weight splitting is banned",
         "beats.json",
+        "4-point Audio & Dub QA Gate",
+        "--expected-lang es",
     ],
     "assembly-and-qa": [
         "1080x1920, 30 fps",
         "MarginL=90",
         "MarginR=90",
         "audio_qa.py",
+        "4-point Audio & Dub QA Gate",
+        "-an",
         "DOOMSDAY",
         "SPOILER ALERT",
         "NO burned-in captions",
@@ -88,6 +92,7 @@ REQUIRED_PHRASES = {
         "shippable_gate.py",
         "Paragraph-weight splitting is banned",
         "Audio-only closer tack-ons",
+        "0:00–0:20",
     ],
     "multiverse-what-ifs": [
         "What If [variant/twist] vs Doctor Doom",
@@ -144,6 +149,8 @@ REQUIRED_PHRASES = {
         "beats.json",
         "sync_qa_verified: true",
         "Paragraph-weight splitting is banned",
+        "-an",
+        "--expected-lang es",
     ],
     "crossover-clash": [
         "clear spoken winner declaration",
@@ -193,6 +200,7 @@ REQUIRED_PHRASES = {
         "sync_qa_sheet.png",
         "sync_qa_verified: true",
         "Content Creation Lead",
+        "4-point Audio & Dub QA Gate",
     ],
 }
 
@@ -212,8 +220,15 @@ class LoadPersonaTests(unittest.TestCase):
         catalog = load_persona.list_personas(REPO_ROOT)
         slugs = [item["slug"] for item in catalog]
         self.assertEqual(slugs, EXPECTED_SLUGS)
+        bumped = {
+            "assembly-and-qa",
+            "audio-and-lipsync",
+            "multiverso-que-pasaria-si",
+            "pr-reviewer",
+        }
         for item in catalog:
-            self.assertEqual(item["version"], "1.6.0")
+            expected = "1.7.0" if item["slug"] in bumped else "1.6.0"
+            self.assertEqual(item["version"], expected)
             self.assertIn(item["lane"], {"production", "channel", "review"})
 
     def test_load_each_persona_includes_locked_rules(self):

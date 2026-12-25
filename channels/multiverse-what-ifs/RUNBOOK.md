@@ -25,12 +25,12 @@ Orchestrated by Multiverse Studio through the 4-station line. No History Studio 
 - Generate voices; mix YouTube Audio Library music to -14 LUFS.
 - Doom/Doombots: still mask + voice-driven eye glow on words (Station 3 sets the eye-glow timing).
 - Unmasked: confirm the native mouth/chin sync from Station 2 is visible at phone size. **No post-hoc lip sync**; if it's bad, send the shot back to Station 2 to regenerate.
-- Run `studio-audible-audio-qa` (`scripts/audio_qa.py`). Must PASS.
+- Run `studio-audible-audio-qa` (`scripts/audio_qa.py`) on the exact final upload MP4. Must PASS. Never splice a patched intro on top of muxed audio; rebuild clean stems.
 
 ## 5. Assembly & QA (Station 4)
 - Shorts: final 1080x1920 30 fps export, captions if used, story-specific closer last, spoken by Doctor Doom.
 - Long-form: final 1920×1080 30 fps clean widescreen, **NO burned-in captions**, matching `.srt` upload.
-- `studio-final-assembly-qa`: ffprobe checks, contact sheet, lip-sync check at phone size, re-run audible-audio QA on the final file.
+- `studio-final-assembly-qa`: ffprobe checks, contact sheet, lip-sync check at phone size, re-run audible-audio QA on the exact final upload MP4. Long-form review handoffs include a `0:00–0:20` cold-open clip.
 - Run `python3 scripts/preflight_check.py --channel multiverse-what-ifs --manifest <episode_manifest.json>` against [channel.json](channel.json).
 
 ## 6. Pre-publish approval (mandatory)

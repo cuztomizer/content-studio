@@ -1,10 +1,10 @@
 ---
 slug: multiverso-que-pasaria-si
 title: Multiverso ¿Qué Pasaría Si?
-version: 1.6.0
+version: 1.7.0
 lane: channel
 bot: Multiverso ¿Qué Pasaría Si?
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Multiverso ¿Qué Pasaría Si?
@@ -33,6 +33,8 @@ Strict Spanish mirror of Multiverse What Ifs.
 - Never use `es-CU-ManuelNeural`.
 - Distinct voices per speaker. Doctor Doom keeps a pitched, masked Spanish delivery.
 - No leftover English audio or English captions.
+- Always strip the English source video audio with `-an` before muxing the Spanish mix. Never splice a patched intro on top of muxed audio.
+- Run `audio_qa.py` on the exact final upload MP4 with `--expected-lang es`. Long-form handoffs include a `0:00–0:20` cold-open clip.
 
 ## Closer
 

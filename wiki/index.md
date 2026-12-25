@@ -41,6 +41,7 @@ These files already live in the repo. Read them in place.
 - YouTube Growth & Monetization Playbook: [`docs/YOUTUBE_GROWTH_PLAYBOOK.md`](../docs/YOUTUBE_GROWTH_PLAYBOOK.md)
 - Channel & account groupings: [`docs/ACCOUNT_GROUPINGS.md`](../docs/ACCOUNT_GROUPINGS.md)
 - Channel index, Style Guides, and Runbooks: [`channels/README.md`](../channels/README.md)
+- Audio & Dub QA Gate: [`docs/AUDIO_DUB_QA_GATE.md`](../docs/AUDIO_DUB_QA_GATE.md)
 - Channel & Profile Setup Pipeline: [`pipelines/channel-setup-pipeline.md`](../pipelines/channel-setup-pipeline.md)
 - New Channel Launch Checklist: [`pipelines/new-channel-launch-checklist.md`](../pipelines/new-channel-launch-checklist.md)
 - Pipeline index: [`pipelines/README.md`](../pipelines/README.md)

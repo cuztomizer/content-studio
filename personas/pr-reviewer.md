@@ -1,10 +1,10 @@
 ---
 slug: pr-reviewer
 title: PR Reviewer
-version: 1.6.0
+version: 1.7.0
 lane: review
 bot: PR Reviewer
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # PR Reviewer
@@ -49,6 +49,7 @@ REQUEST CHANGES if a PR weakens or contradicts any of these:
 - Hybrid channels blend X-Men: The Animated Series ('92) and **X-Men '97** clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines. Comics Lane Truth stays 100% real comic panels.
 - **Production assignment:** Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, and Comics Lane Truth run on the shared **4-station production line**. Comics Lane Truth keeps its strict lane rules. Crossover Clash stays the **self-contained** channel. Script & Story writes Comics Lane Truth canon scripts and Multiverse What Ifs What-If scripts. Visuals & Animation captures comic-panel footage once for the flywheel.
 - **1-to-1 beat-to-visual sync:** every 1-3 sentence spoken beat maps 1-to-1 to its own per-beat TTS audio and matching visual. Paragraph-weight splitting is banned. REQUEST CHANGES if a PR weakens any of the three hard gates: valid `beats.json` with explicit visual mappings; current `sync_qa_sheet.png` plus `sync_qa_verified: true`; assembly refusal of narration/visual mismatches, blind MCU trailer timestamp slicing without `frames_verified: true`, unnarrated blank/text-only comic pages, and audio-only closer tack-ons. Content Creation Lead, channel bots, and production stations all keep these gates.
+- **4-point Audio & Dub QA Gate:** REQUEST CHANGES if a PR weakens `audio_qa.py` hard gates (duration match within 0.15 s, one audio stream, cold-open splice scan, optional timeline overlap and `--expected-lang` ASR) or drops the process rules: never splice a patched intro on top of muxed audio without rebuilding clean stems; always strip source video audio with `-an` on dubs; always run `audio_qa.py` on the exact final upload MP4; always include a `0:00–0:20` cold-open clip in every long-form review handoff.
 
 ## Verdict
 
