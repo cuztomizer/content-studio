@@ -2,6 +2,19 @@
 
 Shared skills, workflows, and production-line tooling for Gabriel Jimenez's content studios (Multiverse, History, Comedy, Hollywood, Music, News) and channel brands.
 
+## Canonical rulebook (read this first)
+
+[`RULES.md`](RULES.md) consolidates standing studio rules, per-channel standards, format specs, and checks-and-balances. Locked [`personas/`](personas/README.md) invariants remain authoritative; `RULES.md` stays consistent with them.
+
+Before any video is sent for owner approval or published, run the mandatory pre-ship gate:
+
+```bash
+python3 scripts/pre_publish_check.py --stage pre-approval --manifest <release_manifest.json>
+python3 scripts/pre_publish_check.py --stage pre-publish --manifest <release_manifest.json>
+```
+
+That gate hard-fails title, hashtag, cadence, voice, audio-QA, visual-sync, thumbnail, multipart, dub, and owner-approval violations. Channel preflight, beat-sync, and `scripts/audio_qa.py` still run as their own gates.
+
 ## Channel & Profile Setup
 
 Before a channel enters the production line, the **Channel & Profile Setup** bot runs the [7-stage Channel & Profile Setup Pipeline](pipelines/channel-setup-pipeline.md): concept brief, OneDrive and repo provisioning, banner and avatar QA, bio and schedule, owner review, YouTube Studio rollout, and handoff. It reports to Content Creation Lead, alongside the four production stations. Reusable checklist: [New Channel Launch Checklist](pipelines/new-channel-launch-checklist.md). Skill: [`studio-channel-profile-setup`](skills/channel-and-profile-setup/studio-channel-profile-setup).
@@ -37,11 +50,13 @@ On the 4-station line, every video moves through four stations, orchestrated by 
 
 ```
 README.md
+RULES.md               canonical studio rulebook and checks-and-balances
 personas/              versioned per-bot persona files, loaded at execution time
   README.md            runtime injection workflow, catalog, and lane boundaries
 scripts/
   load_persona.py      fetch a persona by slug (`--list` / `--slug <slug>`)
   preflight_check.py   validates an episode manifest against a channel's channel.json
+  pre_publish_check.py hard-fail pre-ship gate for a release JSON/YAML manifest
   validate_beats.py    fail a video build without valid 1-to-1 beats.json sync
   sync_qa_sheet.py     generate sync_qa_sheet.png with the spoken sentence under each frame
   shippable_gate.py    refuse shippable status unless all three beat-sync gates pass
@@ -55,6 +70,7 @@ tests/
   test_json_files.py   tracked JSON parse checks
   test_refresh_references.py  reference-library ranking, validation and catalog checks
   test_audio_qa.py     audible-audio gate on tiny clips built with ffmpeg (skipped without it)
+  test_studio_rules.py RULES.md links, pre_publish_check.py gates, and privacy guardrail
 skills/
   skills.json          catalog: every skills.sh source, URL, install command, license, notes
   install-skills.sh    prints the install commands (add --run to install)
@@ -108,6 +124,7 @@ scripts/
 Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity, tone, visual/audio standards, Do's and Don'ts) and `RUNBOOK.md` (step-by-step production through approval and publishing). Production channels also lock machine-readable rules in `channel.json` (closer, voices, video, audio, dub, approval).
 
 ## Studio docs
+- [Studio rules](RULES.md): canonical standing rules, checks-and-balances matrix, production QA gates, and per-channel standards.
 - [Studio wiki](wiki/index.md): Markdown LLM wiki entry point for studio bots. Label-only YouTube phone-verification map: [wiki/channel-phone-map.md](wiki/channel-phone-map.md).
 - [Channel & Account Groupings](docs/ACCOUNT_GROUPINGS.md): which channels share a Google account (non-PII labels only), the terminated-account case study, and the Account Isolation Rule.
 - [Studio Strategy Lock (Dec 22, 2026)](docs/STUDIO_STRATEGY.md): daily long-form cadence, per-channel 1,000 subscribers plus the 4,000/8,000 watch-hour and Shorts-view bars, comic-panel reuse flywheel, chapter retention, story-specific Shorts closers, dropped Subscribe CTAs, short titles, desktop-safe thumbnails, paired-episode pumps, and X-Men '92 / '97 clips.
@@ -208,7 +225,9 @@ GitHub Actions CI (`.github/workflows/ci.yml`) runs on pull requests targeting `
 5. Run the audible-audio QA gate on the final export.
 6. Run the pre-flight validator: `python3 scripts/preflight_check.py --channel <slug> --manifest <episode_manifest.json>`.
 7. Enforce 1-to-1 beat-to-visual sync: `python3 scripts/validate_beats.py --build-dir <build>`, generate `sync_qa_sheet.png` with `python3 scripts/sync_qa_sheet.py --build-dir <build>`, then run `python3 scripts/shippable_gate.py --build-dir <build>`. A missing `beats.json`, stale contact sheet, or banned sync failure mode fails the build.
-8. Send the finished video, thumbnail and title to Gabriel for approval before publishing.
+8. Run the pre-approval gate: `python3 scripts/pre_publish_check.py --stage pre-approval --manifest <release_manifest.json>`.
+9. Send the finished video, thumbnail and title to Gabriel for approval before publishing. Never auto-publish.
+10. Right before publishing Public, run `python3 scripts/pre_publish_check.py --stage pre-publish --manifest <release_manifest.json>`.
 
 ## Licenses
 Vendored skills keep their upstream license (MIT or Apache-2.0; see each `LICENSE.upstream.txt`). The Remotion skills repo declares no license, so only its SKILL.md/reference files are kept for internal reference.

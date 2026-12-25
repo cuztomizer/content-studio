@@ -1,10 +1,15 @@
 # Multiverse What Ifs Style Guide
 
+Canonical standing rules: [`RULES.md`](../../RULES.md). Pre-ship gate: `python3 scripts/pre_publish_check.py --manifest <release_manifest.json>`.
+
 ## Feel and identity
-Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the central character**: stories keep Doom central and he comes out on top or gets the last word. Doom's cockiness is *oblivious arrogance*: stern, deadpan, zero self-awareness, never winking. Other characters carry the reaction.
+Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the central character**: stories keep Doom central and he comes out on top or gets the last word. Doom's cockiness is *oblivious arrogance*: stern, deadpan, zero self-awareness, never winking. Other characters carry the reaction. Thanos with the Infinity Stones must win; run without Stones for closer fights.
 
 ## Content
 - Mix formats: straight Marvel comics recaps and explanations first, then What If scenarios based on them. Don't get stuck on only "What If".
+- Movie-clip + comic Shorts use a single clean narrator voice (no separate Doom character voice) and smooth natural scripts. No forced lines, no repeated transitions such as "just like", and no confusing closing asides.
+- Approved 25–30s Deadpan Loop Shorts: 0.0s hook, ~75–80 words, single clean narrator, rule-of-three escalation, seamless loop payoff, zero CTA.
+- Locked Marvel long-form roadmap: 1. Doctor Doom Origin 3-part + mega-cut including *Triumph and Torment*; 2. Mister Sinister rebuilt with X-Men '92/'97 overlays; 3. Apocalypse standalone; 4. Age of Apocalypse; 5. Onslaught; 6. House of M. Skip Gambit, Sentry, and Xavier/Magneto as series leads.
 - Real What-If twist and market check: when a paired long-form episode reuses Comics Lane Truth comic-panel footage, verify exact comic canon and what is currently out in the market (MCU movies in theaters, trailers, current news). Build a genuine, unmistakable What-If twist / divergence point. Never a thin canon retelling with MCU characters swapped in. Every What-If pitch starts with a one-line **Canon vs. Twist** check.
 - A Short runs as long as the story needs; no fixed 45-second cap.
 

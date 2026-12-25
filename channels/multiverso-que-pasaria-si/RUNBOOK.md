@@ -14,7 +14,7 @@
 - Make the custom Spanish thumbnail.
 
 ## 4. Audio & lip-sync (Station 3)
-- Generate Spanish voices per character (see vendored `elevenlabs/dubbing` or TTS skills).
+- Generate Spanish voices per character with free Edge-TTS or another non-ElevenLabs Spanish dubbing workflow. Never use ElevenLabs. Never use `es-CU-ManuelNeural`.
 - Time Doom's voice-driven eye glow to the Spanish lines (mask stays still).
 - Keep the English picture. Do not regenerate shots for the Spanish mirror.
 - Mix to about -14 LUFS; run audible-audio QA. Must PASS.
