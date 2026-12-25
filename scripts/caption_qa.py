@@ -50,10 +50,11 @@ MIN_CAPTION_GLYPH_HEIGHT_PX = 32
 CENTER_BAND_START = 0.30
 CENTER_BAND_END = 0.70
 LINE_Y_OVERLAP_PX = 8
-LINE_X_GAP_PX = 120
+LINE_X_GAP_PX = 104
 LINE_BASELINE_SLACK_PX = 10
 CLIP_ZONE_LEFT_PX = 24
 CLIP_ZONE_RIGHT_INSET_PX = 25
+ASYMMETRIC_JOIN_INSET_PX = 120
 LIBASS_BATCH_FPS = 25
 ASS_BAND_PADDING_PX = 24
 NONBLACK_THRESHOLD = 8
@@ -1784,6 +1785,22 @@ def ass_event_band_y(
     return (y0 / float(play_res_y), y1 / float(play_res_y))
 
 
+def _asymmetric_comic_art_join(line_left: int, line_right: int, width: int) -> bool:
+    """True when one-sided edge art joined a centered line that stays inset."""
+    clip_right = width - CLIP_ZONE_RIGHT_INSET_PX
+    clips_left = line_left <= CLIP_ZONE_LEFT_PX
+    clips_right = line_right >= clip_right
+    left_inset = line_left
+    right_inset = (width - 1) - line_right
+    if clips_right and not clips_left and left_inset > ASYMMETRIC_JOIN_INSET_PX:
+        return True
+    if clips_left and not clips_right and right_inset > ASYMMETRIC_JOIN_INSET_PX:
+        # Mirror case: left-edge art joined a centered caption. A real left clip
+        # that ends well short of the far side still fails.
+        return line_right >= int(width * CENTER_BAND_END)
+    return False
+
+
 def _caption_line_is_continuous(line: list[tuple[int, int, int, int]]) -> bool:
     ordered = sorted(line, key=lambda item: item[0])
     baselines = [item[3] for item in ordered]
@@ -1915,6 +1932,10 @@ def inspect_frame_edges(
         line_right = min(width - 1, max(item[2] for item in grown) + STROKE_SEARCH_RADIUS)
         overlaps_center = line_right >= center_left and line_left <= center_right
         clips_edge = line_left <= CLIP_ZONE_LEFT_PX or line_right >= clip_right
+        if overlaps_center and clips_edge and _asymmetric_comic_art_join(
+            line_left, line_right, width
+        ):
+            continue
         if overlaps_center and clips_edge:
             findings.append(
                 Finding(

@@ -11,7 +11,7 @@ Hard studio rule: burned-in Shorts captions stay inside the **90 px left/right s
 
 Pass `--min-margin-px 108` to tighten the gate to a 10% / 864 px inset. ASS styles must declare `MarginL` and `MarginR` at least as large as the active minimum (90 px by default on 1080-wide frames). Shorts captions use at most **2 lines**.
 
-The post-render frame gate looks for **caption-scale stroked glyphs**: bright yellow/white text at least 32 px tall on a 1080×1920 frame, with a dark outline and a glyph-like fill ratio. Small speech-bubble lettering and isolated edge artwork are ignored. A line fails only when those large glyphs overlap the center 30%–70% of the frame **and** the same horizontal line, including adjacent stroke pixels, reaches `x <= 24` or `x >= width - 25`.
+The post-render frame gate looks for **caption-scale stroked glyphs**: bright yellow/white text at least 32 px tall on a 1080×1920 frame, with a dark outline and a glyph-like fill ratio. Small speech-bubble lettering and isolated edge artwork are ignored. A line fails only when those large glyphs overlap the center 30%–70% of the frame **and** the same horizontal line, including adjacent stroke pixels, reaches `x <= 24` or `x >= width - 25`. Glyphs join a line only across gaps of at most 104 px. A one-sided edge hit is ignored when the opposite side stays more than 120 px inside the frame, because that pattern is comic art joined onto a centered caption rather than a centered overflow.
 
 Default inspection covers `y = 0.50..0.96` so bottom-placed Shorts captions are included. When `--ass` is passed with `--video`, the vertical band is anchored to the style `Alignment` / `MarginV` or a `\pos` tag, plus padding, and frames are sampled only during active dialogue timestamps. SRT/JSON sidecars still restrict sampling to cue timestamps.
 
@@ -56,6 +56,6 @@ python3 scripts/caption_qa.py --ass captions.ass --min-margin-px 108
 
 The pre-render ASS check defaults to `--ass-engine auto`: when ffmpeg's `ass`/libass filter is available, every cue is baked to its peak `\fs`/`\fscx` and rendered in **one** black-canvas ffmpeg pass, then the non-black pixel bounds are compared with the 90 px side margins. Pillow metrics remain the fallback (`--ass-engine pillow`). Font lookup always requests `:slant=roman` unless the Fontname is italic or oblique. Unreadable size or scale overrides fail closed.
 
-Standalone `--video` scans flag a burned-in caption only when a uniform yellow or white stroked line at least 32 px tall spans the center of the frame and reaches `x <= 24` or `x >= width - 25`. When `--ass` is passed with `--video`, the 90 px margin gate uses the libass blank-canvas bounds instead of comic-frame pixels.
+Standalone `--video` scans flag a burned-in caption only when a uniform yellow or white stroked line at least 32 px tall spans the center of the frame and reaches `x <= 24` or `x >= width - 25`. A wildly asymmetric one-sided join, such as a centered word more than 120 px inside the opposite edge, is treated as comic art and does not fail. When `--ass` is passed with `--video`, the 90 px margin gate uses the libass blank-canvas bounds instead of comic-frame pixels.
 
 `--json` prints a structured PASS/FAIL report. Without `--json` the same result is a human-readable report.
