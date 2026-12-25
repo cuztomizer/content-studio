@@ -57,6 +57,7 @@ CLIP_ZONE_RIGHT_INSET_PX = 25
 LIBASS_BATCH_FPS = 25
 ASS_BAND_PADDING_PX = 24
 NONBLACK_THRESHOLD = 8
+_INK_TABLE = bytes(0 if value <= NONBLACK_THRESHOLD else 255 for value in range(256))
 FONT_WEIGHT_TO_AXIS = {
     "thin": 100,
     "ultralight": 200,
@@ -1159,37 +1160,28 @@ def gray_bbox(frame: bytes, width: int, height: int) -> tuple[int, int, int, int
         if not box:
             return None
         return box[0], box[1], box[2] - 1, box[3] - 1
-    try:
-        import numpy as np
-    except ImportError:
-        np = None  # type: ignore[assignment]
-    if np is not None:
-        array = np.frombuffer(data, dtype=np.uint8).reshape((height, width))
-        rows = np.any(array > NONBLACK_THRESHOLD, axis=1)
-        cols = np.any(array > NONBLACK_THRESHOLD, axis=0)
-        if not rows.any():
-            return None
-        ys = np.flatnonzero(rows)
-        xs = np.flatnonzero(cols)
-        return int(xs[0]), int(ys[0]), int(xs[-1]), int(ys[-1])
-    min_y = None
-    max_y = None
+    ink = data.translate(_INK_TABLE)
+    first = ink.find(b"\xff")
+    if first < 0:
+        return None
+    last = ink.rfind(b"\xff")
+    min_y = first // width
+    max_y = last // width
     min_x = width
     max_x = -1
-    for y in range(height):
-        row = data[y * width : (y + 1) * width]
-        if max(row) <= NONBLACK_THRESHOLD:
+    zero = b"\x00"
+    for y in range(min_y, max_y + 1):
+        row = ink[y * width : (y + 1) * width]
+        left_stripped = row.lstrip(zero)
+        if not left_stripped:
             continue
-        if min_y is None:
-            min_y = y
-        max_y = y
-        for x, value in enumerate(row):
-            if value > NONBLACK_THRESHOLD:
-                if x < min_x:
-                    min_x = x
-                if x > max_x:
-                    max_x = x
-    if min_y is None or max_x < 0:
+        left = width - len(left_stripped)
+        right = len(row.rstrip(zero)) - 1
+        if left < min_x:
+            min_x = left
+        if right > max_x:
+            max_x = right
+    if max_x < 0:
         return None
     return min_x, min_y, max_x, max_y
 

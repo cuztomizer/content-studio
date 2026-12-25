@@ -317,6 +317,16 @@ def test_libass_blank_canvas_ass_bounds(tmp_path, text, wrap_style, expect_pass)
         assert "min_x" in overflow[0] and "max_x" in overflow[0]
 
 
+def test_gray_bbox_reads_thresholded_extents():
+    width, height = 32, 8
+    frame = bytearray(width * height)
+    frame[3 * width + 4] = 9
+    frame[5 * width + 27] = 200
+    frame[5 * width + 3] = 8
+    assert caption_qa.gray_bbox(bytes(frame), width, height) == (4, 3, 27, 5)
+    assert caption_qa.gray_bbox(bytes(width * height), width, height) is None
+
+
 def test_ass_uninterpretable_scale_fails_closed(tmp_path):
     ass = write_ass(tmp_path / "bad.ass", r"{\fscxwide}DOOM WINS", size=48)
     result = run_cli(["--ass", str(ass), "--width", "1080", "--json"])
