@@ -13,12 +13,11 @@ Custom studio skill. Pair it with the vendored craft skills in this folder:
 Read `channels/<channel>/README.md`, `STYLE_GUIDE.md` and `RUNBOOK.md`. Channel rules win over any generic advice in vendored skills.
 
 ## 2. Pick the format
-- **Comics Lane Truth:** straight-canon full-issue walkthroughs and Shorts scripts. Stay inside published continuity.
-- **Multiverse What Ifs:** genuine-twist What-If scripts. Every paired pitch starts with a one-line Canon vs. Twist check.
-- **Recap / explanation** of the source material (for Multiverse: straight Marvel comics recaps and explanations).
-- **What If / scenario** built on a recap that already exists.
-- **Sitcom / comedy sketch**, **battle / "who wins"**, **dub / localization**, or **local roundup**.
-Do not default to "What If" every time when the channel asks for a mix.
+- **Comics Lane Truth:** straight-canon full-issue walkthroughs and Shorts scripts. Stay inside published continuity. Cover issues strictly in sequential order. Never jump ahead before earlier parts are produced and published.
+- **Multiverse What Ifs:** genuine-twist What-If scripts only. Every pitch starts with a one-line Canon vs. Twist check. Never a straight Marvel comics recap or a fight that already happened in the comics.
+- **What If / scenario** built on a Comics Lane Truth canon story that already exists, with an unmistakable divergence.
+- **Sitcom / comedy sketch**, **battle / "who wins"**, **dub / localization**, or **local roundup** only when that channel's Style Guide asks for them.
+Do not put a Comics Lane Truth canon recap on Multiverse What Ifs or Multiverso.
 
 ## 3. Write the script
 Deliver `script.md` with:

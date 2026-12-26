@@ -73,5 +73,9 @@
     "desktop_safe_center_zone": true,
     "top_margin_pct": 18,
     "bottom_margin_pct": 18
-  }
+  },
+  "is_what_if": true,
+  "what_if_divergence": true,
+  "canon_vs_twist": "Canon: Doom rules Latveria. Twist: Doom takes over the DMV and makes every hero wait.",
+  "market_check": "MCU movies, trailers, and current news checked."
 }

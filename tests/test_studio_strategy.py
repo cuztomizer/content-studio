@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Consistency checks for the Dec 22, 2026 studio strategy lock."""
+"""Consistency checks for the Dec 22 and Dec 25, 2026 studio strategy locks."""
 from __future__ import annotations
 
 import json
@@ -76,8 +76,36 @@ class StudioStrategyLockTests(unittest.TestCase):
             "sync_qa_verified: true",
             "Paragraph-weight splitting is banned",
             "frames_verified: true",
+            "December 25, 2026",
+            "issue-by-issue sequential order",
+            "Never jump ahead to a later issue",
+            "unmistakable What-If divergence",
+            "straight canon comic recaps",
+            "Avengers: Earth's Mightiest Heroes",
+            "100% real Marvel Comics / WEBTOON panels",
+            "UC0sx8Nhw-RDfvFj2TK7yDmg",
+            "UCRbYHjbJT5u35Bpfda4BSUA",
+            "UCXJit2g4C45BTTIlIadGiVQ",
         ):
             self.assertIn(phrase, text)
+
+    def test_marvel_channel_docs_lock_dec_25_workflow(self):
+        comics = (REPO_ROOT / "channels" / "comic-panel-recaps" / "STYLE_GUIDE.md").read_text(
+            encoding="utf-8"
+        )
+        what_if = (REPO_ROOT / "channels" / "multiverse-what-ifs" / "STYLE_GUIDE.md").read_text(
+            encoding="utf-8"
+        )
+        spanish = (
+            REPO_ROOT / "channels" / "multiverso-que-pasaria-si" / "STYLE_GUIDE.md"
+        ).read_text(encoding="utf-8")
+        self.assertIn("issue-by-issue sequential order", comics)
+        self.assertIn("100% real Marvel Comics / WEBTOON panels", comics)
+        self.assertIn("No cartoon/animated clips, no MCU clips", comics)
+        self.assertNotIn("straight Marvel comics recaps and explanations first", what_if)
+        self.assertIn("Never publish a straight canon comic recap", what_if)
+        self.assertIn("Avengers: Earth's Mightiest Heroes", what_if)
+        self.assertIn("unmistakable What-If divergence", spanish)
 
     def test_living_docs_do_not_require_dropped_subscribe_closers(self):
         for path in living_files():

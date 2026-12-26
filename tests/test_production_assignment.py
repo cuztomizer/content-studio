@@ -84,7 +84,9 @@ class ProductionAssignmentTests(unittest.TestCase):
         for phrase in (
             "4-station production line",
             "straight-canon",
+            "issue-by-issue sequential order",
             "marvelcomicsapp.com",
+            "100% real Marvel Comics / WEBTOON panels",
             "Face-safe framing",
             "<= 40 characters",
             "18%",

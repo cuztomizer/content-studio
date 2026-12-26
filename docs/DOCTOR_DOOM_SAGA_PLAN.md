@@ -15,9 +15,9 @@ Companion canon file for the 2015 event: [`docs/SECRET_WARS_2015_BIBLE.md`](SECR
 
 | Lane | Channel | What this file authorizes |
 |---|---|---|
-| **Comics Lane Truth** | `@comicslanetruth` | Straight published continuity. Real comic panels. Zero hypotheticals. Zero Subscribe CTA. Zero Doom closer. Story-specific closer. 8–10 min long-form plus paired Shorts. Titles **<= 40 characters**. |
-| **Multiverse What Ifs** | `@MultiverseWhatIfs` | Genuine What-If twists grounded in the cited comic beats, checked against live MCU news. Reuse Comics Lane Truth face-safe panels plus HD MCU clips. Doom stays central and gets the win or the last word. |
-| **Multiverso ¿Qué Pasaría Si?** | `@MultiversoQuePasariaSi` | Strict Spanish mirror of the finished Multiverse What Ifs English video. Swap only Spanish VO, captions, and thumbnail. Zero duplicate video generation. |
+| **Comics Lane Truth** | `@comicslanetruth` | Straight published continuity, strictly issue-by-issue. Real comic panels only. Zero hypotheticals. Zero cartoon/MCU clips. Zero Subscribe CTA. Zero Doom closer. Story-specific closer. 8–10 min long-form plus paired Shorts. Titles **<= 40 characters**. |
+| **Multiverse What Ifs** | `@MultiverseWhatIfs` | Genuine What-If twists grounded in the cited comic beats, checked against live MCU news. Never a straight canon recap. Reuse Comics Lane Truth face-safe panels plus HD MCU clips and Marvel cartoon/animated clips. Doom stays central and gets the win or the last word. |
+| **Multiverso ¿Qué Pasaría Si?** | `@MultiversoQuePasariaSi` | Strict Spanish mirror of the finished Multiverse What Ifs English What-If video. Swap only Spanish VO, captions, and thumbnail. Zero duplicate video generation. |
 
 **Hard split:** Comics Lane Truth tells what the cited issues actually show. Multiverse What Ifs may twist an outcome. A What-If may not invent a fake published event and present it as canon. A movie beat may not be narrated on Comics Lane Truth as if it happened in the comics.
 
@@ -718,7 +718,7 @@ Comics Lane Truth Part 9 of the 2015 queue is this finale. Do not preview *Dooms
 |---|---|
 | *Secret Wars* (2015) #1–9 | God Emperor Doom, Battleworld, the stolen Richards family, Reed vs Doom |
 
-Comics Lane Truth priority reader order from the study slate: *Secret Wars* (2015) #2, #3, then *Future Imperfect* (2015) #3 and #5 for the Maestro What-If. Secondary: SW #6, #7, #8, #4.
+Comics Lane Truth production stays issue-by-issue: after #1, publish #2, then #3, then #4, then #5, and so on. Never jump ahead to a later Secret Wars issue before the earlier parts are produced and published. Study-slate reading notes do not override that production order. *Future Imperfect* (2015) #3 and #5 stay What-If research for Multiverse What Ifs, not a Comics Lane Truth skip-ahead.
 
 Series page: [marvelcomicsapp.com/series/2854](https://www.marvelcomicsapp.com/series/2854). Issue #1 viewer: [marvelcomicsapp.com/viewer/12474](https://www.marvelcomicsapp.com/viewer/12474). Viewer IDs for #2–#9 need the signed-in reader.
 

@@ -1,0 +1,40 @@
+{
+  "channel_slug": "comic-panel-recaps",
+  "episode_id": "bad-mcu-clips-on-canon-lane",
+  "language": "en",
+  "format": "comic_recap",
+  "title": "Secret Wars #1 Begins",
+  "thumbnail": {
+    "desktop_safe_center_zone": true,
+    "top_margin_pct": 18,
+    "bottom_margin_pct": 18
+  },
+  "comic_source": "https://www.marvelcomicsapp.com",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "The last two Earths collided and the Multiverse ended."},
+    {"speaker": "Narrator", "text": "Doctor Doom built Battleworld from the wreckage because the heroes failed."}
+  ],
+  "closer": {
+    "text": "Doctor Doom built Battleworld from the wreckage because the heroes failed.",
+    "speaker": "Narrator"
+  },
+  "video": {
+    "caption_margins": {"left": 90, "right": 90},
+    "clips": [
+      {
+        "id": "mcu-01",
+        "source_aspect": "9:16",
+        "framing": "comic_panel",
+        "clip_source": "MCU clip from Avengers: Endgame",
+        "clip_kind": "mcu_clip",
+        "face_safe": true
+      }
+    ]
+  },
+  "audio": {
+    "qa_report": {"passed": true, "integrated_lufs": -14.0, "true_peak_dbtp": -1.2}
+  }
+}

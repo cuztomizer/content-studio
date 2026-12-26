@@ -70,6 +70,7 @@
     }
   },
   "is_what_if": true,
+  "what_if_divergence": true,
   "canon_vs_twist": "Canon: Doom rules Battleworld. Twist: Doom refuses the throne and the last Earth burns.",
   "market_check": "Avengers: Doomsday is in theaters; trailers and current news checked."
 }

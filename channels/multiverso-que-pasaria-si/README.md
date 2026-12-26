@@ -7,7 +7,7 @@
 | Platform | YouTube Shorts and long-form |
 | Status | Active |
 | Production | Shared 4-station production line. Spanish mirror of Multiverse What Ifs with zero duplicate video generation |
-| Focus | Strict Spanish mirrors of finished Multiverse What Ifs videos |
+| Focus | Strict Spanish mirrors of finished Multiverse What Ifs What-If videos. Never a straight canon comic recap or a fight that already happened in Marvel comics |
 | Schedule | 2 Shorts/day at 7:00 AM ET and 5:00 PM ET; at least 8 hours between Shorts; at least 1 long-form/day, ramping to 1–2/day |
 | Publishing | Send to Gabriel in chat for approval before publishing |
 | Closer | Spanish story-specific last line. Doctor Doom gets the win or the final cold word. Zero Subscribe CTA. Never use `"Suscríbete... o enfrenta mi ira."` |

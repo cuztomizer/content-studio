@@ -19,7 +19,7 @@
       "assembly-and-qa"
     ],
     "flywheel_role": "downstream_what_if_reuse",
-    "notes": "Multiverse What Ifs runs on the shared 4-station production line. Script & Story writes genuine-twist What-If scripts. Visuals & Animation reuses Comics Lane Truth face-safe comic-panel footage plus HD MCU clips. The channel bot owns strategy, final QC, metadata, and publishing."
+    "notes": "Multiverse What Ifs runs on the shared 4-station production line. Script & Story writes genuine-twist What-If scripts only. Visuals & Animation reuses Comics Lane Truth face-safe comic-panel footage plus HD MCU clips and Marvel cartoon/animated clips. The channel bot owns strategy, final QC, metadata, and publishing."
   },
   "closer": {
     "type": "story_specific",
@@ -98,7 +98,9 @@
   "what_if_rules": {
     "require_canon_vs_twist": true,
     "require_market_check": true,
-    "notes": "Paired What-If long-form that reuses Comics Lane Truth panels must verify exact comic canon and the current market, then diverge at a genuine twist. Every pitch starts with a one-line Canon vs. Twist check."
+    "require_what_if_divergence": true,
+    "forbid_straight_canon_recaps": true,
+    "notes": "Every Multiverse What Ifs video must be a genuine alternate-timeline What-If twist off Comics Lane Truth canon. Never a straight canon comic recap or a fight that already happened in Marvel comics. Verify exact comic canon and the current market. Every pitch starts with a one-line Canon vs. Twist check."
   },
   "face_safe_comic_panels": true,
   "packaging": {
@@ -114,7 +116,18 @@
   "clip_sources": {
     "allow_xmen_tas_92": true,
     "allow_xmen_97": true,
-    "prefer_for": ["Sinister Origin Story Series", "X-Men", "Age of Apocalypse"]
+    "allow_mcu_clips": true,
+    "allow_marvel_cartoon_clips": true,
+    "allow_animated_clips": true,
+    "search_and_blend_cartoon_clips": true,
+    "prefer_for": ["Sinister Origin Story Series", "X-Men", "Age of Apocalypse"],
+    "cartoon_series_examples": [
+      "Avengers: Earth's Mightiest Heroes",
+      "X-Men",
+      "Fantastic Four",
+      "Spider-Man"
+    ],
+    "notes": "Multiverse What Ifs searches for and blends short transformative Marvel cartoon/animated clips with stylized custom visuals, reused comic panels, and HD MCU clips."
   },
   "voices": {
     "require_distinct_character_voices": true,

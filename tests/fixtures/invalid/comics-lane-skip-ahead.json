@@ -1,0 +1,43 @@
+{
+  "channel_slug": "comic-panel-recaps",
+  "episode_id": "bad-secret-wars-skip-ahead",
+  "language": "en",
+  "format": "comic_recap",
+  "title": "Secret Wars #5 Opens",
+  "series": "Secret Wars (2015)",
+  "issue_number": 5,
+  "published_through_issue": 2,
+  "skip_ahead": true,
+  "thumbnail": {
+    "desktop_safe_center_zone": true,
+    "top_margin_pct": 18,
+    "bottom_margin_pct": 18
+  },
+  "comic_source": "https://www.marvelcomicsapp.com",
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "en-US-BrianMultilingualNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "Doom sat the throne while Battleworld held its breath."},
+    {"speaker": "Narrator", "text": "The later issue cannot ship before Secret Wars #3 and #4 are live."}
+  ],
+  "closer": {
+    "text": "The later issue cannot ship before Secret Wars #3 and #4 are live.",
+    "speaker": "Narrator"
+  },
+  "video": {
+    "caption_margins": {"left": 90, "right": 90},
+    "clips": [
+      {
+        "id": "panel-01",
+        "source_aspect": "9:16",
+        "framing": "comic_panel",
+        "comic_source": "https://www.marvelcomicsapp.com",
+        "face_safe": true
+      }
+    ]
+  },
+  "audio": {
+    "qa_report": {"passed": true, "integrated_lufs": -14.0, "true_peak_dbtp": -1.2}
+  }
+}

@@ -4,8 +4,8 @@
 Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the central character**: stories keep Doom central and he comes out on top or gets the last word. Doom's cockiness is *oblivious arrogance*: stern, deadpan, zero self-awareness, never winking. Other characters carry the reaction.
 
 ## Content
-- Mix formats: straight Marvel comics recaps and explanations first, then What If scenarios based on them. Don't get stuck on only "What If".
-- Real What-If twist and market check: when a paired long-form episode reuses Comics Lane Truth comic-panel footage, verify exact comic canon and what is currently out in the market (MCU movies in theaters, trailers, current news). Build a genuine, unmistakable What-If twist / divergence point. Never a thin canon retelling with MCU characters swapped in. Every What-If pitch starts with a one-line **Canon vs. Twist** check.
+- This channel publishes genuine alternate-timeline What-If twists off Comics Lane Truth canon. Funny Doom stories stay What-Ifs. Never publish a straight canon comic recap, or a fight that already happened in Marvel comics.
+- Real What-If twist and market check: verify exact comic canon and what is currently out in the market (MCU movies in theaters, trailers, current news). Build a genuine, unmistakable What-If twist / divergence point on every video. Never a thin canon retelling with MCU characters swapped in. Every What-If pitch starts with a one-line **Canon vs. Twist** check.
 - A Short runs as long as the story needs; no fixed 45-second cap.
 
 ## Tone boundaries
@@ -35,6 +35,7 @@ Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the
 ## Hook, long-form, and framing (Gabriel, Dec 22, 2026)
 - First 2 seconds of every Short name an **MCU household name**. Analytics: 70–71% Stayed-to-Watch for household names vs 49–60% for obscure comic names.
 - Reuse Comics Lane Truth face-safe comic panels from the same issue, plus HD MCU clips.
+- Search for and blend short, transformative Marvel cartoon/animated clips into the storytelling alongside stylized custom visuals. Examples: *Avengers: Earth's Mightiest Heroes*, *X-Men*, *Fantastic Four*, *Spider-Man*.
 - Face-safe comic-panel framing: never over-zoom so heads or faces are cropped. Zoom out so faces stay clearly visible. Tight zoom-ins stay selective for key dramatic beats.
 - Long-form is **1920×1080**, **30 fps**, clean 16:9, **NO burned-in captions**, with a matching `.srt` track.
 - Every long-form chapter lands the story beat, explains why it matters in plain high-stakes terms, and pumps curiosity into the next chapter.
@@ -55,7 +56,7 @@ Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the
 - Every video description ends with **3 to 5 targeted, niche-relevant hashtags**. Never fewer than 3, never spammy.
 - Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame. Model: Red Hulk vs Doctor Doom.
 - If a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
-- Blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially Sinister Origin Story and X-Men / Age of Apocalypse storylines.
+- Search for and blend short, transformative Marvel cartoon/animated clips, including *Avengers: Earth's Mightiest Heroes*, *X-Men: The Animated Series* ('92), *X-Men '97*, *Fantastic Four*, and *Spider-Man*, where they make the What-If more dynamic.
 - Make a strong custom thumbnail.
 
 ## Don'ts
@@ -70,3 +71,4 @@ Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the
 - Don't add a Subscribe CTA, including `"Subscribe... or face my displeasure."`
 - Don't let a narrator steal Doom's final cold word.
 - Don't over-zoom comic panels so faces are cropped.
+- Don't publish a straight canon comic recap or a fight that already happened in Marvel comics. Those stay on Comics Lane Truth.

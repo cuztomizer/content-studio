@@ -1410,15 +1410,97 @@ def check_packaging(channel: dict[str, Any], manifest: dict[str, Any]) -> list[s
     return errors
 
 
+XMEN_CLIP_MARKERS = (
+    "x-men: the animated series",
+    "x-men the animated series",
+    "x-men animated series",
+    "x-men: tas",
+    "x-men tas",
+    "xmen tas",
+    "x-men '92",
+    "x-men 92",
+    "xmen 92",
+    "x-men '97",
+    "x-men 97",
+    "xmen 97",
+    "x-men97",
+)
+MCU_CLIP_MARKERS = (
+    "mcu clip",
+    "mcu clips",
+    "marvel cinematic",
+    "marvel studios",
+    "avengers: infinity war",
+    "avengers infinity war",
+    "avengers: endgame",
+    "avengers endgame",
+    "captain america: civil war",
+)
+CARTOON_CLIP_MARKERS = (
+    "earth's mightiest heroes",
+    "earths mightiest heroes",
+    "avengers: earth's mightiest heroes",
+    "avengers earths mightiest heroes",
+    "fantastic four animated",
+    "fantastic four cartoon",
+    "spider-man: the animated series",
+    "spider-man animated",
+    "spectacular spider-man",
+    "ultimate spider-man",
+    "cartoon clip",
+    "cartoon clips",
+    "animated clip",
+    "animated clips",
+    "animated series",
+    "marvel cartoon",
+)
+FORBIDDEN_CLIP_KINDS = {
+    "mcu",
+    "mcu_clip",
+    "movie",
+    "movie_clip",
+    "cartoon",
+    "cartoon_clip",
+    "animated",
+    "animated_clip",
+    "animation",
+}
+CANON_RECAP_FORMATS = {
+    "comic_recap",
+    "canon_recap",
+    "straight_canon",
+    "straight-canon",
+    "canon_explainer",
+    "canon_fight",
+    "straight recap",
+    "straight_recap",
+}
+
+
 def clip_source_blob(manifest: dict[str, Any]) -> str:
     blobs = [
         str(manifest.get("clip_source") or ""),
         str(manifest.get("footage_source") or ""),
+        str(manifest.get("clip_kind") or ""),
     ]
     for clip in iter_clips(manifest):
         blobs.append(str(clip.get("clip_source") or clip.get("source") or clip.get("footage_source") or ""))
         blobs.append(str(clip.get("series") or ""))
+        blobs.append(str(clip.get("clip_kind") or clip.get("visual_kind") or clip.get("media_type") or ""))
     return normalize(" ".join(blobs))
+
+
+def clip_declares_mcu_or_cartoon(clip: dict[str, Any]) -> bool:
+    kind = normalize(clip.get("clip_kind") or clip.get("visual_kind") or clip.get("media_type") or "")
+    if kind in FORBIDDEN_CLIP_KINDS:
+        return True
+    return bool(
+        clip.get("mcu_clip")
+        or clip.get("cartoon_clip")
+        or clip.get("animated_clip")
+        or clip.get("uses_mcu_clips")
+        or clip.get("uses_cartoon_clips")
+    )
 
 
 def check_clip_sources(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
@@ -1426,25 +1508,8 @@ def check_clip_sources(channel: dict[str, Any], manifest: dict[str, Any]) -> lis
     if not source_cfg:
         return []
     haystack = normalize(fold_apostrophes(clip_source_blob(manifest)))
-    if not haystack:
-        return []
     errors: list[str] = []
-    xmen_markers = (
-        "x-men: the animated series",
-        "x-men the animated series",
-        "x-men animated series",
-        "x-men: tas",
-        "x-men tas",
-        "xmen tas",
-        "x-men '92",
-        "x-men 92",
-        "xmen 92",
-        "x-men '97",
-        "x-men 97",
-        "xmen 97",
-        "x-men97",
-    )
-    uses_xmen = any(marker in haystack for marker in xmen_markers)
+    uses_xmen = any(marker in haystack for marker in XMEN_CLIP_MARKERS)
     if uses_xmen and not (
         source_cfg.get("allow_xmen_tas_92") or source_cfg.get("allow_xmen_97")
     ):
@@ -1452,15 +1517,103 @@ def check_clip_sources(channel: dict[str, Any], manifest: dict[str, Any]) -> lis
             "CLIP SOURCE CHECK FAILED: X-Men '92 / X-Men '97 animated clips are not "
             f"allowed on {channel.get('channel_slug')}."
         )
+
+    forbid_mcu = source_cfg.get("allow_mcu_clips") is False
+    forbid_cartoon = (
+        source_cfg.get("allow_marvel_cartoon_clips") is False
+        or source_cfg.get("allow_animated_clips") is False
+    )
+    if not (forbid_mcu or forbid_cartoon):
+        return errors
+
+    declared = bool(
+        manifest.get("uses_mcu_clips")
+        or manifest.get("uses_cartoon_clips")
+        or manifest.get("uses_animated_clips")
+        or manifest.get("mcu_clip")
+        or manifest.get("cartoon_clip")
+    )
+    clip_flagged = any(clip_declares_mcu_or_cartoon(clip) for clip in iter_clips(manifest))
+    uses_mcu = forbid_mcu and (
+        declared or clip_flagged or any(marker in haystack for marker in MCU_CLIP_MARKERS)
+    )
+    uses_cartoon = forbid_cartoon and (
+        declared
+        or clip_flagged
+        or uses_xmen
+        or any(marker in haystack for marker in CARTOON_CLIP_MARKERS)
+    )
+    if uses_mcu or uses_cartoon:
+        errors.append(
+            "CLIP SOURCE CHECK FAILED: Comics Lane Truth stays 100% real Marvel Comics / "
+            "WEBTOON panels. Cartoon/animated clips and MCU clips are not allowed on "
+            f"{channel.get('channel_slug')}."
+        )
+    return errors
+
+
+def _as_int(value: Any) -> int | None:
+    try:
+        if value is None or value is False:
+            return None
+        return int(value)
+    except (TypeError, ValueError):
+        return None
+
+
+def check_canon_sequence(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
+    workflow = channel.get("canon_workflow") or {}
+    if not workflow.get("issue_by_issue_sequential"):
+        return []
+    errors: list[str] = []
+    if manifest.get("skip_ahead") is True or manifest.get("jumped_ahead") is True:
+        errors.append(
+            "CANON SEQUENCE CHECK FAILED: Comics Lane Truth covers canon issue-by-issue. "
+            "Never jump ahead to a later issue before earlier parts are produced and published."
+        )
+    unpublished = manifest.get("unpublished_prior_issues") or manifest.get("prior_issues_unpublished")
+    if unpublished:
+        errors.append(
+            "CANON SEQUENCE CHECK FAILED: earlier issues are still unpublished. "
+            "Produce and publish those parts before a later issue."
+        )
+    issue_number = _as_int(manifest.get("issue_number") or manifest.get("issue"))
+    published_through = _as_int(
+        manifest.get("published_through_issue") or manifest.get("published_through")
+    )
+    if (
+        workflow.get("forbid_skipping_ahead", True)
+        and issue_number is not None
+        and published_through is not None
+        and issue_number > published_through + 1
+    ):
+        errors.append(
+            "CANON SEQUENCE CHECK FAILED: issue "
+            f"{issue_number} jumps ahead of published-through issue {published_through}. "
+            "Comics Lane Truth stays strictly issue-by-issue."
+        )
     return errors
 
 
 def check_what_if_twist(channel: dict[str, Any], manifest: dict[str, Any]) -> list[str]:
     rules = channel.get("what_if_rules") or {}
-    if not rules.get("require_canon_vs_twist"):
+    if not rules.get("require_canon_vs_twist") and not rules.get("require_what_if_divergence"):
         return []
-    fmt = normalize(manifest.get("format") or "")
-    needs_check = (
+    errors: list[str] = []
+    fmt = normalize(manifest.get("format") or manifest.get("episode_type") or "")
+    if rules.get("forbid_straight_canon_recaps") or rules.get("require_what_if_divergence"):
+        if (
+            manifest.get("is_canon_recap") is True
+            or manifest.get("straight_canon_recap") is True
+            or manifest.get("is_what_if") is False
+            or fmt in CANON_RECAP_FORMATS
+        ):
+            errors.append(
+                "WHAT-IF CHECK FAILED: Multiverse What Ifs and Multiverso never publish "
+                "straight canon comic recaps or fights that already happened in Marvel comics. "
+                "Every video needs an unmistakable What-If divergence."
+            )
+    needs_check = bool(rules.get("require_what_if_divergence")) or (
         manifest.get("is_what_if") is True
         or "what if" in fmt
         or "what-if" in fmt
@@ -1469,24 +1622,30 @@ def check_what_if_twist(channel: dict[str, Any], manifest: dict[str, Any]) -> li
         or is_long_form(manifest)
     )
     if not needs_check:
-        return []
+        return errors
     pitch = manifest.get("canon_vs_twist") or manifest.get("canon_vs_twist_check")
     if isinstance(pitch, dict):
         pitch = pitch.get("line") or pitch.get("text")
     text = str(pitch or "").strip()
     if not text:
-        return [
+        errors.append(
             "WHAT-IF CHECK FAILED: What-If pitch is missing the one-line "
             "Canon vs. Twist check."
-        ]
+        )
+        return errors
     if rules.get("require_market_check") and not (
         manifest.get("market_check") or manifest.get("market_checked") is True
     ):
-        return [
+        errors.append(
             "WHAT-IF CHECK FAILED: What-If pitch is missing the current-market check "
             "(MCU movies, trailers, current news)."
-        ]
-    return []
+        )
+    if rules.get("require_what_if_divergence") and manifest.get("what_if_divergence") is False:
+        errors.append(
+            "WHAT-IF CHECK FAILED: every What-If video must declare an unmistakable "
+            "alternate-timeline divergence."
+        )
+    return errors
 
 
 def check_production(channel: dict[str, Any], manifest: dict[str, Any], channel_slug: str) -> list[str]:
@@ -1553,6 +1712,7 @@ def run_checks(
     errors.extend(check_packaging(channel, manifest))
     errors.extend(check_hashtags(channel, manifest))
     errors.extend(check_clip_sources(channel, manifest))
+    errors.extend(check_canon_sequence(channel, manifest))
     errors.extend(check_what_if_twist(channel, manifest))
     errors.extend(check_dub(channel, manifest))
     errors.extend(check_audio(channel, manifest, manifest_path))

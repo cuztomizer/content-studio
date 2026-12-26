@@ -12,8 +12,9 @@
 | Publishing | Never auto-publish. Every video goes to Gabriel in chat for approval first |
 | Closer | Story-specific last line. Doctor Doom gets the win or the final cold word. Zero Subscribe CTA. Never use `"Subscribe... or face my displeasure."` |
 | Comments | Posted from the Multiverse What Ifs channel, never Nuvo Cuts. Thumbnails matter more than pinned comments |
-| Content mix | Straight Marvel comics recaps/explanations first, then What If scenarios built on them, plus funny Doom stories |
-| What-If twist | Paired long-form that reuses Comics Lane Truth panels needs a real canon-vs-market What-If twist. Every pitch starts with a one-line **Canon vs. Twist** check. Never a thin canon retelling with MCU characters swapped in |
+| Content mix | Genuine alternate-timeline What-If twists off Comics Lane Truth canon, plus funny Doom What-If stories. Never straight canon comic recaps or fights that already happened in Marvel comics |
+| What-If twist | Every video needs an unmistakable What-If divergence. Every pitch starts with a one-line **Canon vs. Twist** check. Never a thin canon retelling with MCU characters swapped in |
+| Picture mix | Reuse Comics Lane Truth face-safe panels, plus HD MCU clips and short transformative Marvel cartoon/animated clips blended with stylized custom visuals |
 
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)
 - Runbook: [RUNBOOK.md](RUNBOOK.md)

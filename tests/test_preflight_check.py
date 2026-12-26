@@ -136,11 +136,24 @@ class ChannelConfigTests(unittest.TestCase):
         self.assertTrue(doom["clip_sources"]["allow_xmen_97"])
         self.assertFalse(comics["clip_sources"]["allow_xmen_tas_92"])
         self.assertFalse(comics["clip_sources"]["allow_xmen_97"])
+        self.assertFalse(comics["clip_sources"]["allow_mcu_clips"])
+        self.assertFalse(comics["clip_sources"]["allow_marvel_cartoon_clips"])
+        self.assertFalse(comics["clip_sources"]["allow_animated_clips"])
+        self.assertTrue(comics["canon_workflow"]["issue_by_issue_sequential"])
+        self.assertTrue(comics["canon_workflow"]["forbid_skipping_ahead"])
+        self.assertTrue(doom["what_if_rules"]["require_what_if_divergence"])
+        self.assertTrue(doom["what_if_rules"]["forbid_straight_canon_recaps"])
+        self.assertTrue(doom["clip_sources"]["allow_marvel_cartoon_clips"])
+        self.assertTrue(doom["clip_sources"]["search_and_blend_cartoon_clips"])
         self.assertNotIn("Subscribe... or face my displeasure.", json.dumps(doom["closer"]))
         dub = json.loads(
             (CHANNELS_DIR / "multiverso-que-pasaria-si" / "channel.json").read_text(encoding="utf-8")
         )
         self.assertTrue(dub["dub_rules"]["require_pinned_source_video"])
+        self.assertTrue(dub["what_if_rules"]["require_what_if_divergence"])
+        self.assertTrue(dub["what_if_rules"]["forbid_straight_canon_recaps"])
+        self.assertTrue(dub["clip_sources"]["allow_marvel_cartoon_clips"])
+        self.assertFalse(dub["clip_sources"]["search_and_blend_cartoon_clips"])
         self.assertEqual(dub["voices"]["narrator"]["voice_id"], "es-DO-EmilioNeural")
         en = json.loads((CHANNELS_DIR / "multiverse-what-ifs" / "channel.json").read_text(encoding="utf-8"))
         self.assertEqual(en["voices"]["narrator"]["voice_id"], "en-US-BrianMultilingualNeural")
@@ -410,6 +423,27 @@ class PreflightFailTests(unittest.TestCase):
             "X-Men '92 / X-Men '97",
         )
 
+    def test_comics_lane_truth_rejects_mcu_clips(self):
+        self.assert_fails(
+            "comic-panel-recaps",
+            "comics-lane-mcu-clips.json",
+            "Cartoon/animated clips and MCU clips are not allowed",
+        )
+
+    def test_comics_lane_truth_rejects_marvel_cartoon_clips(self):
+        self.assert_fails(
+            "comic-panel-recaps",
+            "comics-lane-cartoon-clips.json",
+            "Cartoon/animated clips and MCU clips are not allowed",
+        )
+
+    def test_comics_lane_truth_rejects_issue_skip_ahead(self):
+        self.assert_fails(
+            "comic-panel-recaps",
+            "comics-lane-skip-ahead.json",
+            "issue-by-issue",
+        )
+
     def test_paired_short_dialogue_cannot_tease_unposted_next_part(self):
         self.assert_fails(
             "comic-panel-recaps",
@@ -423,6 +457,32 @@ class PreflightFailTests(unittest.TestCase):
             "what-if-missing-canon-vs-twist.json",
             "Canon vs. Twist",
         )
+
+    def test_multiverse_rejects_straight_canon_recap(self):
+        self.assert_fails(
+            "multiverse-what-ifs",
+            "what-if-straight-canon-recap.json",
+            "straight canon comic recaps",
+        )
+
+    def test_multiverso_rejects_straight_canon_recap(self):
+        self.assert_fails(
+            "multiverso-que-pasaria-si",
+            "multiverso-straight-canon-recap.json",
+            "straight canon comic recaps",
+        )
+
+    def test_multiverse_short_requires_canon_vs_twist(self):
+        manifest_path = VALID_DIR / "multiverse-what-ifs.json"
+        manifest = load_manifest(manifest_path)
+        manifest.pop("canon_vs_twist", None)
+        errors = preflight_check.run_checks(
+            "multiverse-what-ifs",
+            manifest,
+            channels_dir=CHANNELS_DIR,
+            manifest_path=manifest_path,
+        )
+        self.assertTrue(any("Canon vs. Twist" in error for error in errors), errors)
 
     def test_comics_closer_only_manifest_fails(self):
         self.assert_fails(

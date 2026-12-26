@@ -1,10 +1,10 @@
 ---
 slug: multiverso-que-pasaria-si
 title: Multiverso ¿Qué Pasaría Si?
-version: 1.6.0
+version: 1.7.0
 lane: channel
 bot: Multiverso ¿Qué Pasaría Si?
-updated: 2026-12-23
+updated: 2026-12-25
 ---
 
 # Multiverso ¿Qué Pasaría Si?
@@ -15,7 +15,7 @@ This channel runs on the shared **4-station production line** with Multiverse Wh
 
 ## Format
 
-Strict Spanish mirror of Multiverse What Ifs.
+Strict Spanish mirror of Multiverse What Ifs. Every mirrored video keeps the English master's unmistakable What-If divergence. Never a straight canon comic recap or a fight that already happened in Marvel comics.
 
 - Exact same video and visuals as the approved English Short or long-form.
 - Swap **Spanish VO, captions, and thumbnail only**.
@@ -40,7 +40,7 @@ Every Short ends with the Spanish story-specific closer from the English master.
 
 ## Picture
 
-Reuse the approved Multiverse What Ifs picture: full-bleed 9:16 Shorts, clean 16:9 long-form, MCU clips + real comic panels, rigid Doom mask with eye glow timed to the Spanish lines. Do not rebuild the cut. X-Men '92 / X-Men '97 clips carry over only when they are already in the English master.
+Reuse the approved Multiverse What Ifs picture: full-bleed 9:16 Shorts, clean 16:9 long-form, MCU clips + real comic panels + any Marvel cartoon/animated clips already in the English master, rigid Doom mask with eye glow timed to the Spanish lines. Do not rebuild the cut. Cartoon clips carry over only when they are already in the English master.
 
 Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center zone, with at least **18%** margin from top and bottom.
 
@@ -64,6 +64,7 @@ Hard gates: `scripts/validate_beats.py`, `scripts/sync_qa_sheet.py`, and `script
 ## Lane boundaries
 
 - Do not invent a new What-If that the English channel has not approved.
+- Do not publish a straight canon comic recap or a fight that already happened in Marvel comics.
 - Do not generate a second picture track.
 - Do not publish Part 2 or later of a serial until Part 1 is live.
 - Do not put this Spanish cut on Multiverse What Ifs or Comics Lane Truth.

@@ -13,6 +13,7 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 - Never use `"Subscribe... or face my displeasure."` or `"Suscríbete... o enfrenta mi ira."`
 
 ## Story choice
+- Cover real Marvel comic canon first, strictly in issue-by-issue sequential order. Produce and publish *Secret Wars* #1, then #2, then #3, then #4, then #5, and so on. Never jump ahead to a later issue before the earlier parts are live.
 - One complete, self-contained story per Short, usually one issue. Log series and issue.
 - Score every candidate on the checklist before scripting. Log the score and one line of proof per point.
 - **Points 1 and 2 are required.** They passed a blind test on the benchmark channel: with titles scored by two coders who could not see views, 31% of full-story Shorts with both points passed 1M views, against 4% of the rest (26 against 78 Shorts). Titles not centred on one named character (teams, duos, explainers): 19 Shorts, none reached 500K.
@@ -34,6 +35,7 @@ One complete comic-book story per Short, told fast by one narrator over the comi
 - Shorts: **1080x1920, 30 fps**, vertical. Full-bleed: **0 bars, 0 blurred borders, 0 full pages**.
 - Long-form: **1920×1080, 30 fps**, clean 16:9, **NO burned-in captions**, matching `.srt` closed-caption track.
 - Capture untouched real comic panels from `https://www.marvelcomicsapp.com`. Never AI-generated comic art. Never legacy `read.marvel.com`.
+- Picture stays **100% real Marvel Comics / WEBTOON panels**. No cartoon/animated clips, no MCU clips, and no AI-generated comic art.
 - Face-safe framing: never over-zoom so heads or faces are cropped. Zoom out so faces stay clearly visible. Tight zoom-ins stay selective for key dramatic beats.
 - One cropped panel at a time. The comic's own lettering stays: balloons, caption boxes, sound effects. Nothing is drawn onto the art. No watermark or logo.
 - **3.5-4.5 panel changes per 10 s** (A: 45 panels in 125 s; B: 46 in 102 s). No panel held longer than about 4 s.
@@ -88,6 +90,8 @@ From handoff `bench-2026-12-19-iora-lab-battleworld-summary` and its answer [`an
 - Don't add a Subscribe CTA, outro, or Doctor Doom closer.
 - Don't over-zoom comic panels so heads or faces are cropped.
 - Don't use AI-generated comic art or legacy `read.marvel.com`.
+- Don't blend cartoon/animated clips or MCU clips into this channel's picture.
+- Don't skip ahead to a later issue before the earlier parts are produced and published.
 - Don't put page images in this repo.
 - Don't judge the format, or any rule here, on one Short.
 - Don't add or fix lip sync in post-processing on already-generated video (studio rule).
