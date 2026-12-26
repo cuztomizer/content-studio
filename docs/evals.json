@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0.0",
- "updated_at_et": "2026-12-23",
+ "updated_at_et": "2026-12-26",
  "docs": "docs/tests-and-evals.md",
  "dashboard": "https://cuztomizer.github.io/content-studio/#evals",
  "metric_windows": [
@@ -152,6 +152,230 @@
    },
    "verdict": null,
    "verdict_note": "Pending. Score after Test #1 publishes and the 24h, 72h, and 7d windows are read."
+  },
+  {
+   "id": "EVAL-003",
+   "title": "Nuvo Cuts 2D lane",
+   "channel": "Nuvo Cuts",
+   "channel_slug": "nuvo-cuts",
+   "handle": "@Nuvocuts",
+   "format": "Short",
+   "status": "planned",
+   "status_note": "Planned. Six new-style 2D Shorts after the first one (Dec 26), posted ABABAB. Production has not started, and the Nuvo Cuts channel files still say on hold. Every Short needs Gabriel's OK before it goes Public.",
+   "opened_on": "2026-12-26",
+   "hypothesis": "Nuvo Cuts 2D animated 'why' Shorts about household heroes, made to the pre-publish craft gates in docs/MEASURES_OF_SUCCESS.md, beat the studio's stall pattern: at least 2 of 6 pass (10,000 or more public views at 72h and at least 4 times their own 2-hour read). Supporting read: the six Shorts' median 72h-to-2h ratio, against about 2.3 for the studio's stalled Shorts. Inside the six, Avengers: Doomsday-tied questions (arm A) are compared with evergreen household-hero questions (arm B); that comparison gives a direction, not proof. This is a go/no-go check for the lane, not proof of what caused a result.",
+   "variables_tested": [
+    "Arm A (3 Shorts): a 'why' question tied to Avengers: Doomsday (a loss, a skipped scene or an unexplained choice viewers just saw), posted on day 9 or later of the film's run",
+    "Arm B (3 Shorts): an evergreen 'why' question about a household Marvel or DC hero, with no film tie",
+    "Upgraded 2D craft on all six, against the first 2D Short: a push-in or move on every shot, close-ups or inserts in at least 25% of one-per-second frames, at least 4.5 picture changes per 10 s, at least 3 impact frames with one on every hit, lit sets in 3 to 4 parallax layers",
+    "Hook line of 10 words or fewer that parses on one hearing, finished by 3 s, with the on-screen headline gone by about 4 s"
+   ],
+   "held_constant": [
+    "Same channel: Nuvo Cuts (@Nuvocuts) as it is now. Any rename, unlisting or profile change happens only at a pair boundary (after a B Short, before the next A), never inside a Short's first 48 hours, only with Gabriel's yes, and is logged",
+    "Same narrator voice and engine, caption style and band, and the counter device in our own styling",
+    "60 to 75 s at the current pace (about 170 to 185 words a minute)",
+    "Posted alternately ABABAB between 10:00 and 13:00 ET, with no other Nuvo Cuts upload within 24 hours either side",
+    "Packaging: the channel's title rule (40 characters or fewer, the viewer's question with the household name early, no hashtags), 3 to 5 description hashtags, an 'unofficial fan-made animation' line, and a pinned either-or question",
+    "Original animation only: no film clips and no comic pages; the same 'Made with AI' disclosure; no paid promotion",
+    "Every fact cited from the storyline bank (storylines/*.json), with theories labelled as theories",
+    "The pre-publish craft gates in docs/MEASURES_OF_SUCCESS.md, measured the same way on every Short",
+    "Gabriel's approval before each Short goes Public"
+   ],
+   "reference": {
+    "url": "https://youtube.com/shorts/U-VzYdDpxJ8",
+    "channel": "@MationMan082",
+    "title": "(Doomsday Spoilers) Why Did Thor Have to Die in Doomsday !?",
+    "views": 586045,
+    "views_label": "586K",
+    "duration_s": 56.6,
+    "channel_median_views": 43118,
+    "channel_shorts_count": 8,
+    "snapshot_note": "Public snapshot from Claude's reference study, Dec 26, 2026, about 13:23 ET: 586,045 views at 22.9 hours, 56.6 s, 2D cut-out animation; channel median 43,118 across 8 Shorts (first upload Dec 22). The craft gates are set at this Short's level so they never reject a proven 2D hit. Copy its grammar (push-ins, close-ups, impact frames, a progress counter), never its characters, script, scenes, overlays or title. Second reference: Book Reader, 'Why Loki Never Fought Back' (https://youtube.com/shorts/B_y6NJYZidw), 1,721,802 views at 90 hours."
+   },
+   "baseline": {
+    "label": "Nuvo Cuts' first 2D Short, plus the studio's stall and breakout curves",
+    "videos": [
+     {
+      "label": "First 2D Short",
+      "title": "Why Villains Fear a Quiet Spider-Man",
+      "url": "https://youtube.com/shorts/LDEqDmSlBOw",
+      "video_id": "LDEqDmSlBOw",
+      "note": "Published Dec 26, 2026, 11:57 ET, before the craft gates (locked camera, no close-ups, no impact frames). 2-hour read: 2,309 public views at 1.95 h (the 14:00 ET data.json refresh read 2,357 at 2.04 h). Its 24h, 72h and 7d reads fill the baseline column: Sun Dec 27, Tue Dec 29 and Sat Jan 2, each at 11:57 ET."
+     },
+     {
+      "label": "Studio stall curve",
+      "title": "The Maker vs Doctor Doom (Part 1)",
+      "url": "https://youtube.com/shorts/pNtQjploTr8",
+      "video_id": "pNtQjploTr8",
+      "note": "Multiverse What Ifs, Dec 22. About 826 views at 2 h, 1,581 at 24 h and 1,894 at 72 h: 2.3 times its 2-hour read, the studio's usual stall."
+     },
+     {
+      "label": "Studio breakout curve",
+      "title": "Superior Iron Man vs Doom?! #Shorts",
+      "url": "https://youtube.com/shorts/ciHaUrV5S-w",
+      "video_id": "ciHaUrV5S-w",
+      "note": "Multiverse What Ifs, Dec 19. About 900 views at 1.9 h and 9,428 at 72 h: 10.5 times its 2-hour read."
+     }
+    ]
+   },
+   "test_video": {
+    "label": "Test set: 6 Shorts (A1, B1, A2, B2, A3, B3)",
+    "title": null,
+    "url": null,
+    "video_id": null,
+    "published_at_et": null,
+    "note": "None made yet. Each Short's arm, 2-hour read and 24h, 72h and 7d public views go in test_videos. The metrics table holds the six Shorts' median at each window (test) against the first 2D Short at the same age (baseline)."
+   },
+   "test_videos": [
+    {
+     "label": "A1",
+     "arm": "A",
+     "title": null,
+     "url": null,
+     "video_id": null,
+     "published_at_et": null,
+     "views": {
+      "2h": null,
+      "24h": null,
+      "72h": null,
+      "7d": null
+     },
+     "passed": null
+    },
+    {
+     "label": "B1",
+     "arm": "B",
+     "title": null,
+     "url": null,
+     "video_id": null,
+     "published_at_et": null,
+     "views": {
+      "2h": null,
+      "24h": null,
+      "72h": null,
+      "7d": null
+     },
+     "passed": null
+    },
+    {
+     "label": "A2",
+     "arm": "A",
+     "title": null,
+     "url": null,
+     "video_id": null,
+     "published_at_et": null,
+     "views": {
+      "2h": null,
+      "24h": null,
+      "72h": null,
+      "7d": null
+     },
+     "passed": null
+    },
+    {
+     "label": "B2",
+     "arm": "B",
+     "title": null,
+     "url": null,
+     "video_id": null,
+     "published_at_et": null,
+     "views": {
+      "2h": null,
+      "24h": null,
+      "72h": null,
+      "7d": null
+     },
+     "passed": null
+    },
+    {
+     "label": "A3",
+     "arm": "A",
+     "title": null,
+     "url": null,
+     "video_id": null,
+     "published_at_et": null,
+     "views": {
+      "2h": null,
+      "24h": null,
+      "72h": null,
+      "7d": null
+     },
+     "passed": null
+    },
+    {
+     "label": "B3",
+     "arm": "B",
+     "title": null,
+     "url": null,
+     "video_id": null,
+     "published_at_et": null,
+     "views": {
+      "2h": null,
+      "24h": null,
+      "72h": null,
+      "7d": null
+     },
+     "passed": null
+    }
+   ],
+   "metrics": {
+    "24h": {
+     "test": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     },
+     "baseline": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     }
+    },
+    "72h": {
+     "test": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     },
+     "baseline": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     }
+    },
+    "7d": {
+     "test": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     },
+     "baseline": {
+      "captured_at_et": null,
+      "views": null,
+      "likes": null,
+      "stayed_to_watch_pct": null,
+      "avg_pct_viewed": null,
+      "subs_gained": null
+     }
+    }
+   },
+   "verdict": null,
+   "verdict_note": "Pending. Decide when the sixth Short is 72 hours old. Pass per Short: 10,000 or more public views at 72h and at least 4 times its own 2-hour read (stalled: under 3,000 or under 2.5 times; strong: 30,000 or more). Go (adopt): 2 or more of 6 pass; keep the lane and ask Gabriel about the rename. Unclear (iterate): exactly 1 passes, or none pass but the six Shorts' median 72h-to-2h ratio is above 2.3; keep the style and change one thing per A/B pair. No-go (drop): none pass and the median ratio is 2.3 or less; Gabriel compares Studio's stayed-to-watch for the six and the first 2D Short privately before the style changes. Film tie: if arm A clearly beats arm B (more passes and a 72h median at least twice B's), film-tied questions become the default while a film is in cinemas. Log public views hourly for each Short's first 72 hours. Lines and method: docs/MEASURES_OF_SUCCESS.md."
   }
  ]
 }
