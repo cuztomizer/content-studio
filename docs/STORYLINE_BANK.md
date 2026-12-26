@@ -49,7 +49,7 @@ python3 scripts/storylines.py search "neck" --kind caution
 python3 scripts/storylines.py ideas --channel comics-lane-truth
 ```
 
-Read the part's canon cautions before writing. The validator refuses a part whose beats come from a later issue, so a script built from a part's `short_beats` never spoils ahead.
+Read the part's canon cautions before writing. On the wiki page each part lists the cautions for its issue and the idea cards that package it or spin off it (from any record), so read those cards' notes too: a card may say a published Short already covers part of the issue. The validator refuses a part whose beats come from a later issue, so a script built from a part's `short_beats` never spoils ahead.
 
 ### Multiverse What Ifs
 
@@ -62,11 +62,11 @@ python3 scripts/storylines.py search "reed" --character "Reed Richards" --verifi
 python3 scripts/storylines.py ideas --channel multiverse-what-ifs
 ```
 
-Every Multiverse What Ifs What-If spins off one Comics Lane Truth Short and publishes after it, so it names that Short (`source_clt_episode`), and its canon beat must come from that part's issue. If Doom's name is the only household name in the opening line, validate warns: Doom passes the hook gate on every pitch, so name the challenger or its `household_bridge` too.
+Every Multiverse What Ifs What-If spins off one Comics Lane Truth Short and publishes after it, so it names that Short (`source_clt_episode`), and its canon beat must come from that part's issue. `ideas` prints the pairing on each card, and the wiki index has a Pairs with column. When two cards pair with the same part, pick one. If Doom's name is the only household name in the opening line, validate warns: Doom passes the hook gate on every pitch, so name the challenger or its `household_bridge` too.
 
 ### Multiverso ¿Qué Pasaría Si?
 
-Multiverso mirrors finished Multiverse What Ifs videos in Spanish. Its list is the English cards that carry `title_es`:
+Multiverso mirrors finished Multiverse What Ifs videos in Spanish. Its list is the English cards that carry `title_es`. A mirror keeps the English card's pass line on the card, but the Spanish upload is judged on Multiverso's own line in [`MEASURES_OF_SUCCESS.md`](MEASURES_OF_SUCCESS.md). Spanish titles use the subjunctive after si (¿Y Si Doom Salvara...?), as the channel's published titles do.
 
 ```
 python3 scripts/storylines.py ideas --channel multiverso-que-pasaria-si
@@ -92,7 +92,7 @@ python3 scripts/storylines.py search "doomsday" --kind film
 python3 scripts/storylines.py ideas --channel nuvo-cuts --frame film_question
 ```
 
-A card that uses a film fact marked `spoiler` from *Avengers: Doomsday* must set `doomsday_spoiler`, so the thumbnail carries the spoiler badge.
+A card that uses a film fact marked `spoiler` from *Avengers: Doomsday* must set `doomsday_spoiler`, so the thumbnail carries the spoiler badge. Nuvo Cuts cards link [EVAL-003](evals.json) with `eval_id`, because the lane's 72-hour pass also needs at least 4 times the 2-hour read.
 
 ## The rules every record follows
 
@@ -288,7 +288,7 @@ The closer itself is written at script time, from what is live then.
 | `title_es` | MWI and Multiverso: **req** | Spanish title, at most 40 characters. |
 | `opening_line` | **req** | The spoken first line, at most 12 words (rules below). |
 | `hero_threat_stakes` | **req** | One line: hero must goal before threat acts, or loss. |
-| `set_pieces` | **req** | One to three big moments: `set_piece` beat ids from this record, or, on `what_if` and `film_gap_story` cards only, invented ones (`picture`, plus `invented` set to `true`). Nuvo Cuts cards need two or three, the 2D recipe's escalating steps. |
+| `set_pieces` | **req** | One to three big moments: `set_piece` beat ids from this record, or, on `what_if` and `film_gap_story` cards only, invented ones (`picture`, plus `invented` set to `true`). Nuvo Cuts cards need two or three: the biggest of the 2D recipe's 3 to 4 escalating steps. List the full set of steps in `notes`. |
 | `twist` | **req** | The one late turn: `beat` (the canon beat it comes from) or `invented: true` (`what_if` and `film_gap_story` only), and `flip` (what it flips). |
 | `closer` | **req** | `type` and `line`, the story-specific last line. Never a Subscribe CTA or a channel's forbidden phrase. |
 | `facts_used` | **req** | Every beat, rule or film link the script states as fact, from any record; all `verified` or `panel_checked`. Canon set pieces, the twist beat and the canon beat are checked too, so they need not be repeated here. |
@@ -322,7 +322,7 @@ Opening lines: Multiverse What Ifs says a household name from the channel's hook
 
 ### Success (`success`)
 
-Set before publishing, in public views only. Copy the channel's pass line from the measures-of-success doc rather than inventing one per card, so the bank never becomes a third, competing measure. A format experiment (a rule like "at least 4 times the 2-hour read") lives in [`docs/evals.json`](evals.json), and the card links it with `eval_id`.
+Set before publishing, in public views only. Copy the channel's pass and strong lines from [`MEASURES_OF_SUCCESS.md`](MEASURES_OF_SUCCESS.md) rather than inventing one per card, so the bank never becomes a third, competing measure. A format experiment (a rule like "at least 4 times the 2-hour read") lives in [`docs/evals.json`](evals.json), and the card links it with `eval_id`.
 
 | Field | | What goes in it |
 |---|---|---|
@@ -416,3 +416,7 @@ Declined from the critiques, and why:
 - `preflight_check.py` compares integer issue numbers to stop skip-ahead. Arcs that cross series need `reading_order` positions there; Grok to confirm.
 - Facts from earlier research that rest on wikis alone, or on one site, are `single-source` until a second, non-wiki source is added.
 - The 8-word overlap check runs outside this repo, against saved copies of the sources, so CI does not run it.
+- Validate does not yet apply the Nuvo Cuts hook gate in [`MEASURES_OF_SUCCESS.md`](MEASURES_OF_SUCCESS.md) section 4 (two household names spoken by 2 s, one sentence of 10 words or fewer). Four opening lines miss it: `bod-nuvo-01`, `dos92-nuvo-03` and `fp2011-nuvo-01` name one household name, and `fp2011-nuvo-04` is two sentences.
+- Nuvo Cuts cards link EVAL-003 but do not say which arm (A, tied to *Avengers: Doomsday*, or B, evergreen) they would fill.
+- The Avengers: Doomsday roots record keeps its own copies of Secret Wars (2015) beats (`adroots-sw01-b01` and on) instead of citing `sw2015-*` beats, so the two can drift apart. When they disagree, the Secret Wars (2015) record and its cautions are the fuller check.
+- Comics Lane Truth cards exist for Secret Wars (2015) Part 5 only. Parts 6 to 9 have part inputs but no card (title, opening line, pass line) yet, and Parts 1 to 4 are published, so they have no `clt_parts` entry.

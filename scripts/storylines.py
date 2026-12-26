@@ -1585,6 +1585,8 @@ def render_idea(lines: list[str], rec: dict[str, Any], idea: dict[str, Any], map
     if success.get("eval_id"):
         text += f" Eval: {success['eval_id']}."
     lines.append(text)
+    if mirrors:
+        lines.append(f"- **{CHANNELS[mirrors[0]]['name']} mirror:** a separate upload, judged on that lane's own line in `docs/MEASURES_OF_SUCCESS.md`, not on the pass line above.")
     result = success.get("result")
     if result and result.get("video_id"):
         views = f"{windows_text(result['views'])}; " if result.get("views") else ""
@@ -1599,7 +1601,8 @@ def render_idea(lines: list[str], rec: dict[str, Any], idea: dict[str, Any], map
     lines.append("")
 
 
-def render_page(rec: dict[str, Any], known_ids: frozenset[str] = frozenset()) -> str:
+def render_page(rec: dict[str, Any], known_ids: frozenset[str] = frozenset(), spinoffs: dict[str, list[dict[str, Any]]] | None = None) -> str:
+    """One storyline's wiki page. `spinoffs` maps a Comics Lane Truth ledger id to the What-If cards (from any record) that spin off it."""
     maps = record_maps(rec)
     issues = maps["issues"]
     beats = maps["beats"]
@@ -1663,12 +1666,13 @@ def render_page(rec: dict[str, Any], known_ids: frozenset[str] = frozenset()) ->
         for issue in credits:
             parts = []
             if issue.get("writers"):
-                parts.append("writers " + ", ".join(issue["writers"]))
+                parts.append(("writer " if len(issue["writers"]) == 1 else "writers ") + ", ".join(issue["writers"]))
             if issue.get("artists"):
-                parts.append("artists " + ", ".join(issue["artists"]))
+                parts.append(("artist " if len(issue["artists"]) == 1 else "artists ") + ", ".join(issue["artists"]))
             if issue.get("note"):
                 parts.append(md_escape(issue["note"]))
-            lines.append(f"- {md_escape(labels[str(issue['key'])])}: {'; '.join(parts)}. Sources: {md_sources(issue['sources'])}")
+            joined = "; ".join(parts).rstrip(".")
+            lines.append(f"- {md_escape(labels[str(issue['key'])])}: {joined}. Sources: {md_sources(issue['sources'])}")
         lines.append("")
 
     if rec.get("world_rules"):
@@ -1712,7 +1716,7 @@ def render_page(rec: dict[str, Any], known_ids: frozenset[str] = frozenset()) ->
         if first_seen.get(member["id"]):
             extras.append(f"First beat: {md_escape(first_seen[member['id']])}.")
         if member.get("note"):
-            extras.append(md_escape(member["note"]))
+            extras.append(f"Note: {md_escape(member['note'])}")
         lines.append(text + (" " + " ".join(extras) if extras else ""))
     lines.append("")
 
@@ -1813,19 +1817,36 @@ def render_page(rec: dict[str, Any], known_ids: frozenset[str] = frozenset()) ->
             lines += [f"### Part {part['part']}: {md_escape(label)}", ""]
             if part.get("ledger_id"):
                 lines.append(f"- **Ledger:** {part['ledger_id']} (status and YouTube id live in `docs/marvel_paired_pipeline.json`)")
+            key = str(part["issue"])
+            cards = [i for i in ideas if i.get("clt_part") == part["part"]]
+            cards += (spinoffs or {}).get(part.get("ledger_id") or "", [])
+            if cards:
+                lines.append("- **Idea cards for this part:** " + "; ".join(f"{i['idea_id']} ({md_escape(i['title_en'])})" for i in cards) + ". Read their notes before scripting.")
+            warn = [c for c in rec["canon_cautions"]["items"] if key in [str(k) for k in c.get("issues", [])]]
+            if warn:
+                lines.append("- **Canon cautions for this issue** (details under Canon cautions):")
+                for c in warn:
+                    lines.append(f"  - {md_escape(c['risk'])}" + (f" Do not say: {md_escape(c['do_not_say'])}" if c.get("do_not_say") else ""))
+            short_pos = {bid: n for n, bid in enumerate(part["short_beats"], start=1)}
+
+            def checklist_beat(bid: str) -> str:
+                if bid in short_pos:
+                    return f"{bid} (short beat {short_pos[bid]} below)"
+                return f"{bid}: {md_escape(beats[bid]['text'])}"
+
             cl = part["checklist"]
             title_char = cast.get(cl["title_character"], {}).get("on_air_name", cl["title_character"])
             lines.append(f"- **1. Title character:** {md_escape(title_char)}")
-            lines.append(f"- **2. Peak event:** {cl['peak_event']}: {md_escape(beats[cl['peak_event']]['text'])}")
+            lines.append(f"- **2. Peak event:** {checklist_beat(cl['peak_event'])}")
             if cl.get("stakes_aloud"):
                 lines.append(f"- **3. Stakes said aloud:** {md_escape(cl['stakes_aloud'])}")
             if cl.get("rule_break"):
                 rule = next((r for r in rec.get("world_rules", []) if r["id"] == cl["rule_break"]), None)
                 lines.append(f"- **4. Rule break:** {cl['rule_break']}" + (f": {md_escape(rule['rule'])}" if rule else ""))
             if cl.get("idea_panel"):
-                lines.append(f"- **5. Idea panel:** {cl['idea_panel']}: {md_escape(beats[cl['idea_panel']]['text'])}")
+                lines.append(f"- **5. Idea panel:** {checklist_beat(cl['idea_panel'])}")
             if cl.get("late_turn"):
-                lines.append(f"- **6. Late turn:** {cl['late_turn']}: {md_escape(beats[cl['late_turn']]['text'])}")
+                lines.append(f"- **6. Late turn:** {checklist_beat(cl['late_turn'])}")
             cold = part["cold_open"]
             lines.append(f"- **Cold open:** {cold['beat']}: {md_escape(cold['why_strangest'])}")
             lines.append("- **Short beats:**")
@@ -1922,11 +1943,17 @@ def render_index(records: list[dict[str, Any]]) -> str:
         mirrored = [(r, i) for r, i in pairs if slug in mirror_channels(i)]
         if not rows and not mirrored:
             continue
-        lines += [f"### {info['name']} (`{slug}`)", "", "| Idea | Title | Frame | Storyline |", "|---|---|---|---|"]
+        lines += [f"### {info['name']} (`{slug}`)", "", "| Idea | Title | Frame | Pairs with | Storyline |", "|---|---|---|---|---|"]
+
+        def pairs_with(idea: dict[str, Any]) -> str:
+            if idea.get("source_clt_episode"):
+                return idea["source_clt_episode"]
+            return f"part {idea['clt_part']}" if idea.get("clt_part") is not None else "-"
+
         for rec, idea in rows:
-            lines.append(f"| {idea['idea_id']} | {md_escape(idea['title_en'])} | {idea['frame']} | [{md_escape(rec['title'])}]({rec['id']}.md) |")
+            lines.append(f"| {idea['idea_id']} | {md_escape(idea['title_en'])} | {idea['frame']} | {pairs_with(idea)} | [{md_escape(rec['title'])}]({rec['id']}.md) |")
         for rec, idea in mirrored:
-            lines.append(f"| {idea['idea_id']} (mirror) | {md_escape(idea['title_es'])} | {idea['frame']} | [{md_escape(rec['title'])}]({rec['id']}.md) |")
+            lines.append(f"| {idea['idea_id']} (mirror) | {md_escape(idea['title_es'])} | {idea['frame']} | {pairs_with(idea)} | [{md_escape(rec['title'])}]({rec['id']}.md) |")
         lines.append("")
     return "\n".join(lines)
 
@@ -1939,8 +1966,12 @@ def render_outputs(records: list[dict[str, Any]]) -> dict[str, str]:
         f"{WIKI_DIR}/index.md": render_index(records),
     }
     known = frozenset(rec["id"] for rec in records)
+    spinoffs: dict[str, list[dict[str, Any]]] = {}
+    for _, idea in ordered_ideas(records):
+        if idea.get("source_clt_episode"):
+            spinoffs.setdefault(idea["source_clt_episode"], []).append(idea)
     for rec in records:
-        outputs[f"{WIKI_DIR}/{rec['id']}.md"] = render_page(rec, known)
+        outputs[f"{WIKI_DIR}/{rec['id']}.md"] = render_page(rec, known, spinoffs)
     return outputs
 
 
@@ -2045,7 +2076,7 @@ def make_docs(records: list[dict[str, Any]]) -> list[Doc]:
         for rule in rec.get("world_rules", []):
             docs.append(Doc("rule", rule["id"], rec, labels.get(str(rule["issue"]), ""), rule["rule"] + " " + labels.get(str(rule["issue"]), ""), rule["verification"]))
         for n, item in enumerate(rec["canon_cautions"]["items"], start=1):
-            text = " ".join([item["risk"], item["what_the_issues_show"], item.get("do_not_say", "")])
+            text = " ".join([item["risk"], item["what_the_issues_show"], item.get("do_not_say", "")] + [labels.get(str(k), "") for k in item.get("issues", [])])
             docs.append(Doc("caution", f"{rec['id']}:caution-{n}", rec, "Canon caution", text, item["verification"]))
         for link in rec.get("screen_links", []):
             docs.append(Doc("film", link["id"], rec, link["film"], link["film"] + " " + link["fact"], link["verification"]))
@@ -2228,6 +2259,10 @@ def list_ideas(records: list[dict[str, Any]], *, channel: str | None = None, fra
         card["storyline_title"] = rec["title"]
         card["publisher"] = rec["publisher"]
         card["mirror"] = bool(channel) and channel in mirrors
+        beats = {b["id"]: b for b in rec["story_beats"]}
+        card["set_piece_pictures"] = [
+            p["picture"] if isinstance(p, dict) else beats.get(p, {}).get("picture") or beats.get(p, {}).get("text", p) for p in idea["set_pieces"]
+        ]
         cards.append(card)
     return cards
 
@@ -2238,18 +2273,31 @@ def format_card(card: dict[str, Any]) -> str:
     if card.get("title_es"):
         titles += f"   ES: {card['title_es']} ({len(card['title_es'])})"
     lines.append(titles)
+    if card.get("source_clt_episode"):
+        lines.append(f"  Spins off: {card['source_clt_episode']} (publishes after it)")
+    elif card.get("clt_part") is not None:
+        lines.append(f"  Comics Lane Truth part: {card['clt_part']}")
     lines.append(f"  Open: {card['opening_line']}")
     lines.append(f"  Stakes: {card['hero_threat_stakes']}")
     if card.get("canon_vs_twist"):
         lines.append(f"  {card['canon_vs_twist']}")
+    pictures = card.get("set_piece_pictures") or [None] * len(card["set_pieces"])
+    pieces = [f"invented: {p['picture']}" if isinstance(p, dict) else f"{p} ({pic})" if pic else p for p, pic in zip(card["set_pieces"], pictures)]
+    lines.append(f"  Set pieces: {'; '.join(pieces)}")
     lines.append(f"  Twist: {card['twist']['flip']}")
     if card.get("doom_ending"):
         lines.append(f"  Doom ending ({card['doom_ending']['kind']}): {card['doom_ending']['how']}")
     lines.append(f"  Closer ({card['closer']['type']}): {card['closer']['line']}")
     lines.append(
         f"  Pass ({card['success']['format']}, public views): {windows_text(card['success']['pass_views'])}"
+        + (f"   plus {card['success']['eval_id']} in docs/evals.json" if card["success"].get("eval_id") else "")
         + ("   DOOMSDAY SPOILER" if card["doomsday_spoiler"] else "")
     )
+    if card.get("mirror"):
+        lines.append("  Mirror: a separate upload, judged on its own lane's line in docs/MEASURES_OF_SUCCESS.md, not the pass line above")
+    if card.get("notes"):
+        lines.append(f"  Notes: {card['notes']}")
+    lines.append(f"  Full card: {WIKI_DIR}/{card['storyline_id']}.md")
     return "\n".join(lines)
 
 

@@ -769,6 +769,27 @@ class BuildTests(unittest.TestCase):
         self.assertIn("[Secret Wars (2015), issues 4-5 (test fixture)](fixture-secret-wars-2015.md)", index)
         self.assertIn("fxsw15-mwi-04 (mirror)", index)
 
+    def test_part_lists_its_cards_and_issue_cautions_without_repeating_beats(self):
+        rec = load_valid()
+        spin = {"clt-sw2015-part-4": [idea(rec, "fxsw15-mwi-04")]}
+        page = storylines.render_page(rec, frozenset(), spin)
+        part = page.split("### Part 4: Secret Wars (2015) #4", 1)[1].split("\n### ", 1)[0]
+        self.assertIn("**Idea cards for this part:** fxsw15-clt-04 (", part)
+        self.assertIn("fxsw15-mwi-04 (What If Strange Bent the Knee?)", part)
+        self.assertIn("**Canon cautions for this issue**", part)
+        self.assertIn("**2. Peak event:** fxsw15-04-b05 (short beat 5 below)", part)
+        text = beat(rec, "fxsw15-04-b05")["text"]
+        self.assertEqual(part.count(text), 1, "a short beat's text is printed once per part")
+        index = storylines.render_index([rec])
+        self.assertIn("| Idea | Title | Frame | Pairs with | Storyline |", index)
+        self.assertIn("| fxsw15-mwi-04 | What If Strange Bent the Knee? | what_if | clt-sw2015-part-4 |", index)
+
+    def test_issue_notes_do_not_double_the_full_stop(self):
+        rec = load_valid()
+        rec["issues"][0]["note"] = "Check the printed title in the app."
+        page = storylines.render_page(rec)
+        self.assertNotIn("..", page.split("Credits and notes:", 1)[1].split("\n\n", 2)[1])
+
     def test_frontmatter_quotes_values_yaml_would_misread(self):
         rec = load_valid()
         rec["title"] = "Avengers: Doomsday comic roots"
@@ -897,6 +918,15 @@ class SearchAndIdeasTests(unittest.TestCase):
         self.assertIn("fxsw15-clash-01", result.stdout)
         self.assertIn("Closer (names_winner)", result.stdout)
         self.assertIn("1 idea card(s)", result.stdout)
+        mirror = subprocess.run(
+            [sys.executable, str(SCRIPT), "--root", str(self.bank.root), "ideas", "--channel", "multiverso-que-pasaria-si"],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertIn("Spins off: clt-sw2015-part-4", mirror.stdout)
+        self.assertIn("Set pieces: ", mirror.stdout)
+        self.assertIn("Mirror: a separate upload", mirror.stdout)
         as_json = subprocess.run(
             [sys.executable, str(SCRIPT), "--root", str(self.bank.root), "ideas", "--json"],
             capture_output=True,
