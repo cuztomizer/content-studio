@@ -1,0 +1,39 @@
+{
+  "channel_slug": "multiverso-que-pasaria-si",
+  "episode_id": "bad-spanish-canon-recap",
+  "language": "es",
+  "format": "dub",
+  "is_dub": true,
+  "is_canon_recap": true,
+  "is_what_if": false,
+  "pinned_source_video": "published/multiverse-what-ifs/secret-wars-1-canon/final.mp4",
+  "title": "Secret Wars resumen",
+  "thumbnail": {
+    "desktop_safe_center_zone": true,
+    "top_margin_pct": 18,
+    "bottom_margin_pct": 18
+  },
+  "speakers": [
+    {"speaker": "Narrator", "role": "narrator", "voice_id": "es-DO-EmilioNeural"},
+    {"speaker": "Doctor Doom", "role": "character", "voice_id": "es-MX-JorgeNeural"}
+  ],
+  "dialogue": [
+    {"speaker": "Narrator", "text": "El Doctor Doom vio chocar las dos últimas Tierras."},
+    {"speaker": "Doctor Doom", "text": "Doom gana. Battleworld queda como ya ocurrió en el cómic."}
+  ],
+  "closer": {
+    "text": "Doom gana. Battleworld queda como ya ocurrió en el cómic.",
+    "speaker": "Doctor Doom"
+  },
+  "video": {
+    "caption_margins": {"left": 90, "right": 90},
+    "clips": [
+      {"id": "wide-01", "source_aspect": "16:9", "framing": "full_bleed_9x16_subject_centered"}
+    ]
+  },
+  "audio": {
+    "qa_report": {"passed": true, "integrated_lufs": -14.0, "true_peak_dbtp": -1.2}
+  },
+  "canon_vs_twist": "Canon: Doom rules Battleworld. Twist: none.",
+  "market_check": "MCU movies, trailers, and current news checked."
+}

@@ -1,7 +1,7 @@
 # Multiverso ¿Qué Pasaría Si? Runbook
 
 ## 1. Source & script (Station 1: Script & Story)
-- Pick a Multiverse What Ifs Short or daily long-form video that Gabriel approved/published.
+- Pick a Multiverse What Ifs Short or daily long-form What-If video that Gabriel approved/published. Confirm the English master has an unmistakable What-If divergence, not a straight canon recap.
 - Translate and adapt the dialogue into natural Spanish; adapt title, description and comment into Spanish. Keep the title hashtag-free and end the Spanish description with 3 to 5 targeted niche hashtags.
 - Mirror the English story-specific closer in Spanish. Doctor Doom gets the win or the final cold word. Zero Subscribe CTA. Never copy a dropped Subscribe line onto another channel.
 

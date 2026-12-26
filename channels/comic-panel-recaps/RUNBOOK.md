@@ -18,7 +18,7 @@
 
 ## 1. Pick and score the story (Station 1: Script & Story)
 - One complete, self-contained story, usually one issue. Log series and issue.
-- Slate: start with *Secret Wars (2015) #1*, then the rest of *Secret Wars (2015)*, Battleworld domains, then 1990s *Age of Apocalypse* starting with *Legion Quest* and Professor X. This channel builds the walkthrough first so Multiverse What Ifs can reuse the face-safe panels.
+- Slate: start with *Secret Wars (2015) #1*, then #2, #3, #4, #5, and the rest of *Secret Wars (2015)* in issue-by-issue order. Never jump ahead to a later issue before the earlier parts are produced and published. After that run: Battleworld domains, then 1990s *Age of Apocalypse* starting with *Legion Quest* and Professor X. This channel builds the walkthrough first so Multiverse What Ifs can reuse the face-safe panels.
 - Score it on the six-point checklist in the [Style Guide](STYLE_GUIDE.md). Points 1 and 2 are required. Log the full score and one line of proof per point.
 - During the summary pilot, a full story's title character appears in Avengers: Doomsday (step 0), confirmed from a published plot summary or review (log the link).
 - **Summary Short:** pick X from what Avengers: Doomsday has just shown or named, confirmed from a published plot summary or review (log the link). First open YouTube's Shorts search for "what is X" (or "who is X" for a person), signed out, look at the first 20 Shorts, and keep those whose titles ask about X. Open each one from a channel under 10K subscribers that was uploaded in the last 7 days (any age within that) and note its views. If there are at least 4 such Shorts and half or more sit under 1,000 views, pick another X; with fewer than 4, keep X. Why: in December, small channels' incursion Shorts had a median of 750 views (10 Shorts, 5 under 1,000, none at 10K), against 3.6K for their Battleworld Shorts (16, 4 under 1,000). Then log X, the film tie and the story inside X (series, issue), and score the checklist on that story before scripting (Style Guide, Summary variant); check point 1 again on the finished script in step 2.
@@ -40,6 +40,7 @@
 
 ## 4. Panels (Station 2: Visuals)
 - Visuals & Animation captures and renders the real comic-panel footage once for the whole flywheel. Comics Lane Truth canon comes first; Multiverse What Ifs reuses those face-safe panels; Multiverso mirrors the finished English What-If picture with zero duplicate video generation.
+- This channel's picture stays 100% real Marvel Comics / WEBTOON panels. Do not add cartoon/animated clips, MCU clips, or AI-generated comic art.
 - One cropped panel per line of narration. Pick the 9:16 window and the move (pan; zoom rarely) for each.
 - Nothing is generated or animated, so there is no lip sync on this channel. **No post-hoc lip sync** (studio rule).
 - Make a labelled contact sheet for review, and the custom vertical thumbnail.

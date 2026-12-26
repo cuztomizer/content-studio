@@ -22,7 +22,7 @@
       "assembly-and-qa"
     ],
     "flywheel_role": "upstream_canon_panels",
-    "notes": "Comics Lane Truth runs on the shared 4-station production line with Multiverse What Ifs and Multiverso ¿Qué Pasaría Si?. Script & Story writes straight-canon full-issue walkthroughs and Shorts scripts. Visuals & Animation captures real comic-panel footage once for the flywheel. The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing. Strict lane rules stay locked: straight comic canon only, real marvelcomicsapp.com panels, face-safe framing, desktop-safe Shorts thumbnails, titles <= 40 characters, 3 to 5 description hashtags, story-specific closer, zero Doctor Doom closer, zero Subscribe CTA, daily long-form full-issue walkthroughs plus daily Shorts."
+    "notes": "Comics Lane Truth runs on the shared 4-station production line with Multiverse What Ifs and Multiverso ¿Qué Pasaría Si?. Script & Story writes straight-canon full-issue walkthroughs and Shorts scripts. Visuals & Animation captures real comic-panel footage once for the flywheel. The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing. Strict lane rules stay locked: straight comic canon only, issue-by-issue sequential order, real marvelcomicsapp.com panels, no cartoon/animated clips, no MCU clips, no AI-generated comic art, face-safe framing, desktop-safe Shorts thumbnails, titles <= 40 characters, 3 to 5 description hashtags, story-specific closer, zero Doctor Doom closer, zero Subscribe CTA, daily long-form full-issue walkthroughs plus daily Shorts."
   },
   "closer": {
     "type": "story_specific",
@@ -73,7 +73,16 @@
   "clip_sources": {
     "allow_xmen_tas_92": false,
     "allow_xmen_97": false,
-    "notes": "Comics Lane Truth stays 100% real comic panels. X-Men '92 and X-Men '97 clips belong on hybrid channels where they fit."
+    "allow_mcu_clips": false,
+    "allow_marvel_cartoon_clips": false,
+    "allow_animated_clips": false,
+    "notes": "Comics Lane Truth stays 100% real Marvel Comics / WEBTOON panels. No cartoon/animated clips, no MCU clips, and no AI-generated comic art. Marvel cartoon clips belong on Multiverse What Ifs."
+  },
+  "canon_workflow": {
+    "cover_real_marvel_canon_first": true,
+    "issue_by_issue_sequential": true,
+    "forbid_skipping_ahead": true,
+    "notes": "Cover real Marvel comic canon first, strictly issue-by-issue. Produce and publish Secret Wars #1, then #2, #3, #4, #5, and so on. Never jump ahead to a later issue before the earlier parts are produced and published."
   },
   "slate": [
     "Secret Wars (2015) #1",

@@ -1,6 +1,6 @@
-# Studio Strategy Lock (December 22, 2026)
+# Studio Strategy Lock (December 22, 2026; Marvel workflow update December 25, 2026)
 
-Gabriel locked the studio-wide cadence, monetization target, comic-panel reuse flywheel, long-form retention structure, Shorts closer, and visual-framing rules on **December 22, 2026**. These rules apply to every active YouTube channel and override older closer or cadence notes in channel docs.
+Gabriel locked the studio-wide cadence, monetization target, comic-panel reuse flywheel, long-form retention structure, Shorts closer, and visual-framing rules on **December 22, 2026**. On **December 25, 2026**, he locked the cross-channel Marvel workflow and the channel-specific animated-clip storytelling mix in section 8. These rules apply to every active YouTube channel and override older closer, cadence, recap-mix, or clip notes in channel docs.
 
 This file is public-safe. It names channels, handles, and production rules only.
 
@@ -8,9 +8,9 @@ This file is public-safe. It names channels, handles, and production rules only.
 
 | Channel | Handle | Production | Role in the flywheel |
 |---|---|---|---|
-| Comics Lane Truth | `@comicslanetruth` | Shared 4-station production line | Upstream straight-canon full-issue comic walkthroughs. Visuals & Animation captures untouched real comic panels once for the flywheel. The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing. |
-| Multiverse What Ifs | `@MultiverseWhatIfs` | Shared 4-station production line | Downstream What-If long-form and Shorts. Reuses Comics Lane Truth face-safe panels plus HD MCU clips. |
-| Multiverso ¿Qué Pasaría Si? | `@MultiversoQuePasariaSi` | Shared 4-station production line | Strict Spanish mirror of the finished Multiverse What Ifs English video. Zero duplicate video generation. |
+| Comics Lane Truth | `@comicslanetruth` (`UC0sx8Nhw-RDfvFj2TK7yDmg`) | Shared 4-station production line | Upstream straight-canon full-issue comic walkthroughs, strictly issue-by-issue. Visuals & Animation captures untouched real comic panels once for the flywheel. Picture stays 100% real Marvel Comics / WEBTOON panels. The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing. |
+| Multiverse What Ifs | `@MultiverseWhatIfs` (`UCRbYHjbJT5u35Bpfda4BSUA`) | Shared 4-station production line | Downstream What-If long-form and Shorts. Spins genuine alternate-timeline twists off Comics Lane Truth canon. Reuses face-safe panels plus HD MCU clips and Marvel cartoon/animated clips. |
+| Multiverso ¿Qué Pasaría Si? | `@MultiversoQuePasariaSi` (`UCXJit2g4C45BTTIlIadGiVQ`) | Shared 4-station production line | Strict Spanish mirror of the finished Multiverse What Ifs English What-If video. Zero duplicate video generation. |
 | Crossover Clash | `@CrossoverClashes` | Self-contained channel bot | Cross-universe battle Shorts and long-form, on the same daily cadence. |
 
 ## 1. Daily long-form cadence and monetization target
@@ -36,10 +36,10 @@ YouTube stays the **#1 priority** across the 7 horizontal sectors:
 
 Comics Lane Truth, Multiverse What Ifs, and Multiverso ¿Qué Pasaría Si? share the 4-station production line. Crossover Clash stays self-contained.
 
-1. **Script & Story writes Comics Lane Truth's straight-canon full-issue walkthroughs and Shorts scripts**, then writes Multiverse What Ifs' genuine-twist What-If scripts. Start Comics Lane Truth with *Secret Wars (2015) #1*, then the rest of *Secret Wars (2015)*, then Battleworld domains, then the 1990s *Age of Apocalypse* series starting with *Legion Quest* and Professor X.
+1. **Script & Story writes Comics Lane Truth's straight-canon full-issue walkthroughs and Shorts scripts**, then writes Multiverse What Ifs' genuine-twist What-If scripts. Comics Lane Truth covers real Marvel comic canon **first**, strictly in **issue-by-issue sequential order**. Start with *Secret Wars (2015) #1*, then #2, #3, #4, #5, and the rest of that run in order. Never jump ahead to a later issue before the earlier parts are produced and published. After that run: Battleworld domains, then the 1990s *Age of Apocalypse* series starting with *Legion Quest* and Professor X.
 2. **Visuals & Animation captures and renders the real comic-panel footage once** for the whole flywheel. Capture **untouched real comic panels** from Marvel Comics powered by WEBTOON at [https://www.marvelcomicsapp.com](https://www.marvelcomicsapp.com). Never use AI-generated comic art. Never use legacy `read.marvel.com`. Comics Lane Truth canon comes first.
-3. **Multiverse What Ifs reuses those captured face-safe comic panels** plus HD MCU movie clips to produce a paired What-If long-form episode off the same issue.
-4. **Multiverso ¿Qué Pasaría Si? strictly mirrors the finished Multiverse What Ifs English video.** Swap only Spanish VO, captions, and thumbnail. **Zero duplicate video generation.**
+3. **Comics Lane Truth publishes the real-canon Short first.** **Multiverse What Ifs then publishes a genuine What-If Short spun off that exact Comics Lane Truth Short**, mixing short transformative Marvel movie clips, classic Marvel cartoon/animated clips, reused face-safe comic panels, and custom visuals. Every Multiverse What Ifs video is a genuine alternate-timeline twist. Straight canon comic recaps and fights that already happened in Marvel comics stay on Comics Lane Truth.
+4. **Multiverso ¿Qué Pasaría Si? strictly mirrors the finished Multiverse What Ifs English What-If video.** Swap only Spanish VO, captions, and thumbnail. **Zero duplicate video generation.**
 5. **The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing** for that channel.
 
 ## 3. Standing chapter-by-chapter long-form retention structure
@@ -81,17 +81,17 @@ Locked the same day, December 22, 2026:
 1. **Short, punchy titles** on every channel, for both Shorts and long-form. Keep YouTube titles short, punchy, and concise so they stay fully readable without truncating. Avoid long wordy titles. Studio lock: **<= 40 characters** (40 chars max).
 2. **Desktop-safe Shorts thumbnails** on every channel. Keep every title word, badge, and key face inside the desktop-safe center vertical zone, with at least **18% margin from both the top and bottom edges** of the 9:16 frame, so desktop YouTube's Shorts shelf crop never slices off thumbnail text. Model: Red Hulk vs Doctor Doom's centered layout.
 3. **Paired Shorts pump their own full episode.** When a Short promotes a paired long-form episode, such as the Part 1 Short for *Secret Wars* #1, its closing line must pump that same Part 1 / full long-form episode. Do not tease a future Part 2 that is not live yet.
-4. **X-Men: The Animated Series ('92) and X-Men '97 clips** belong in studio videos where they fit, especially the Sinister Origin Story Series and X-Men / Age of Apocalypse storylines. Comics Lane Truth stays 100% real comic panels; hybrid channels blend those animated clips where they fit.
+4. **Marvel cartoon/animated clips** belong on **Multiverse What Ifs** (and carry into the Multiverso Spanish mirror when they are already in the English master). Search for and blend short, transformative clips from series such as *Avengers: Earth's Mightiest Heroes*, *X-Men*, *Fantastic Four*, and *Spider-Man*, alongside stylized custom visuals. X-Men: The Animated Series ('92) and X-Men '97 clips still fit especially well on Sinister Origin Story and X-Men / Age of Apocalypse storylines. Comics Lane Truth stays **100% real Marvel Comics / WEBTOON panels**: no cartoon/animated clips, no MCU clips, and no AI-generated comic art.
 5. **Description hashtags (all studio YouTube channels, Shorts and long-form).** Every video includes **3 to 5 targeted, niche-relevant hashtags at the bottom of the video description**. Never stuff hashtags into the video title. YouTube surfaces the first 3 description hashtags as clickable topic/discovery tags right above or below the title, helping classify new channels and capture niche search/browse traffic without cluttering titles. Keep it strictly between **3 and 5 hashtags** per video: never fewer than 3, never spammy.
 
 ## 6. Real What-If twist and market check
 
-Whenever Multiverse What Ifs, and its Spanish mirror Multiverso ¿Qué Pasaría Si?, reuses Comics Lane Truth's real comic-panel footage for a paired long-form episode, Script & Story must verify **both**:
+Multiverse What Ifs, and its Spanish mirror Multiverso ¿Qué Pasaría Si?, publish **What-If videos only**. Script & Story must verify **both**:
 
 1. the exact comic canon, and
 2. what is currently out in the market: MCU movies in theaters, trailers, and current news.
 
-Then build the script around a **genuine, unmistakable What-If twist / divergence point**. Never ship a thin canon retelling with MCU characters swapped in.
+Then build the script around a **genuine, unmistakable What-If twist / divergence point**. Never ship a thin canon retelling with MCU characters swapped in. Never ship a straight canon comic recap, or a fight that already happened in Marvel comics, on either What-If channel.
 
 Every What-If pitch carries a one-line **"Canon vs. Twist"** check at the top before production starts.
 
@@ -104,6 +104,28 @@ Locked for every active YouTube channel, every production station, every channel
 3. **Assembly and QA hard blocker.** Refuse to finalize or mark shippable any video where narration and visuals do not match, or where a banned failure mode occurs: blind MCU trailer timestamp slicing without verified frame inspection (`frames_verified: true`); unnarrated blank/text-only comic pages (memorial pages, white section-title/void cards unless explicitly narrated in that beat); audio-only closer tack-ons without a dedicated visual beat in `beats.json` (never freeze-hold the last frame through a new closer).
 
 Run `python3 scripts/validate_beats.py`, `python3 scripts/sync_qa_sheet.py`, and `python3 scripts/shippable_gate.py` before approval.
+
+## 8. Marvel channel workflow and visual storytelling mix (December 25, 2026)
+
+Gabriel locked these Marvel-lane rules on **December 25, 2026**. They sit on top of the December 22 flywheel, closer, title, and hashtag locks.
+
+### Cross-channel workflow: Comics Lane Truth, then Multiverse What Ifs
+
+1. **Comics Lane Truth** (`@comicslanetruth`, `UC0sx8Nhw-RDfvFj2TK7yDmg`) publishes the real-canon **Short first**, strictly in **issue-by-issue sequential order**. Example: *Secret Wars* Issue #1, then #2, then #3, then #4, then #5. Never jump ahead to a later issue before the earlier parts are produced and published. Picture stays **100% real comic panels**.
+2. **Multiverse What Ifs** (`@MultiverseWhatIfs`, `UCRbYHjbJT5u35Bpfda4BSUA`) then publishes a genuine **"What If"** Short spinning directly off that Comics Lane Truth Short. **Multiverso ¿Qué Pasaría Si?** (`@MultiversoQuePasariaSi`, `UCXJit2g4C45BTTIlIadGiVQ`) mirrors the finished English What-If. They never publish straight canon comic recaps or fights that already happened in Marvel comics. Every Multiverse What Ifs video, and every Multiverso mirror of it, must have an unmistakable What-If divergence. A paired What-If Short cannot publish before its source Comics Lane Truth Short.
+
+### Movie / cartoon clip storytelling mix
+
+- **Multiverse What Ifs only** (English master): mix short, transformative Marvel **movie clips** and classic Marvel **cartoon/animated clips** with comic panels and custom visuals. Cartoon examples: *Avengers: Earth's Mightiest Heroes*, *X-Men*, *Fantastic Four*, *Spider-Man*.
+- **Comics Lane Truth:** stays **100% real Marvel Comics / WEBTOON panels**. No movie clips, no cartoon/animated clips, and no AI-generated comic art.
+- **Multiverso ¿Qué Pasaría Si?:** keeps the approved English picture, including any movie or cartoon clips already in that master. Do not rebuild picture or add a second clip search.
+- Sequence and paired spin-offs live in [`docs/marvel_paired_pipeline.json`](marvel_paired_pipeline.json). Validate with `python3 scripts/validate_marvel_pipeline.py`.
+
+### Standing guardrails on these three Marvel channels
+
+- **Zero Subscribe CTA.** Never speak `"Subscribe... or face my displeasure."`, `"Suscríbete... o enfrenta mi ira."`, or a similar subscribe line on Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, or Comics Lane Truth.
+- **Short, punchy titles** of **<= 40 characters** on these Marvel channels, with **zero hashtags in titles**.
+- **3 to 5 targeted niche hashtags** at the bottom of every description.
 
 ## Related docs
 

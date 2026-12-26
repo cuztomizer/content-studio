@@ -33,6 +33,7 @@ python3 ../../audio-and-lip-sync/studio-audible-audio-qa/scripts/audio_qa.py fin
 - Cuts bridged; motion calm; channel-specific bans respected (see the channel STYLE_GUIDE).
 - Lip-sync / masked-character eye glow checked at phone size.
 - Closer check: story-specific closer, zero Subscribe CTA. Comics Lane Truth has no Doom closer. Face-safe comic panels: heads and faces stay visible.
+- Marvel lane check: Comics Lane Truth stays 100% real comic panels, issue-by-issue, with no cartoon or MCU clips. Multiverse What Ifs and Multiverso stay What-If only, with an unmistakable divergence. Titles stay <= 40 characters with no hashtags. Descriptions end with 3 to 5 targeted hashtags.
 - Long-form check: 1920×1080 30 fps, no burned-in captions, matching `.srt` present.
 - **1-to-1 beat-to-visual sync (hard gates, fail the build):**
   - `python3 scripts/validate_beats.py --build-dir <build>` — reject a missing/invalid `beats.json` or any spoken beat without an explicit visual mapping. Paragraph-weight splitting is banned.

@@ -8,7 +8,7 @@
 | Status | Live. Real-comic-panel Shorts and daily long-form walkthroughs. Public page joined Dec 19, 2026 |
 | Studio | Content Creation Lead, through the shared 4-station production line |
 | Production | 4-station production line. Script & Story writes the canon scripts. Visuals & Animation captures the real comic-panel footage once for the flywheel. The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing |
-| Format | Real comic panels from marvelcomicsapp.com. Upstream source of the reuse flywheel |
+| Format | Real comic panels from marvelcomicsapp.com. Upstream source of the reuse flywheel. Canon first, strictly issue-by-issue. 100% real Marvel Comics / WEBTOON panels: no cartoon clips, no MCU clips, no AI-generated comic art |
 | Schedule | 2 Shorts/day at 7:00 AM ET and 5:00 PM ET; at least 8 hours between Shorts; at least 1 long-form/day, ramping to 1–2/day; pre-publish approval before going Public |
 | Publishing | Never auto-publish. Every video goes to Gabriel in chat for approval first |
 | Closer | Story-specific closer that explains the stakes or pumps the exact next part. Zero Subscribe CTA. Never use Doctor Doom's Multiverse line |

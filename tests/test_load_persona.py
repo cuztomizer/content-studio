@@ -36,6 +36,9 @@ REQUIRED_PHRASES = {
         "Canon vs. Twist",
         "straight-canon full-issue walkthroughs",
         "genuine-twist What-If scripts",
+        "issue-by-issue",
+        "Never jump ahead to a later issue",
+        "straight canon comic recap",
         "3 to 5 targeted, niche-relevant hashtags",
         "beats.json",
         "Paragraph-weight splitting is banned",
@@ -46,7 +49,10 @@ REQUIRED_PHRASES = {
         "100% full-bleed 9:16",
         "Zero blurred bars",
         "official 1080p HD MCU clips",
+        "short transformative Marvel movie clips",
         "real scanned Marvel comic panels",
+        "Avengers: Earth's Mightiest Heroes",
+        "Comics Lane Truth stays 100% real Marvel Comics / WEBTOON panels",
         "voice-driven eye glow",
         "Post-hoc lip sync is permanently banned",
         "Zero new paid Runway spend",
@@ -102,6 +108,9 @@ REQUIRED_PHRASES = {
         "<= 40 characters",
         "18%",
         "X-Men '97",
+        "Avengers: Earth's Mightiest Heroes",
+        "straight canon comic recap",
+        "unmistakable What-If twist",
         "3 to 5 targeted, niche-relevant hashtags",
         "4-station production line",
         "beats.json",
@@ -118,6 +127,8 @@ REQUIRED_PHRASES = {
         "Zero CTA",
         "Zero Doom closer",
         "Secret Wars (2015) #1",
+        "issue-by-issue sequential order",
+        "100% real Marvel Comics / WEBTOON panels",
         "Battleworld domains",
         "1990s Age of Apocalypse",
         "Legion Quest",
@@ -135,6 +146,8 @@ REQUIRED_PHRASES = {
     ],
     "multiverso-que-pasaria-si": [
         "Strict Spanish mirror of Multiverse What Ifs",
+        "unmistakable What-If divergence",
+        "straight canon comic recap",
         "Zero duplicate video generation",
         "Never post a later part before Part 1",
         "Zero Subscribe CTA",
@@ -187,6 +200,9 @@ REQUIRED_PHRASES = {
         "Never stuff hashtags into the video title",
         "paired long-form episode",
         "X-Men '97",
+        "Avengers: Earth's Mightiest Heroes",
+        "issue-by-issue",
+        "straight canon comic recap",
         "4-station production line",
         "self-contained",
         "1-to-1 beat-to-visual sync",
@@ -212,8 +228,19 @@ class LoadPersonaTests(unittest.TestCase):
         catalog = load_persona.list_personas(REPO_ROOT)
         slugs = [item["slug"] for item in catalog]
         self.assertEqual(slugs, EXPECTED_SLUGS)
+        expected_versions = {
+            "assembly-and-qa": "1.7.0",
+            "audio-and-lipsync": "1.6.0",
+            "comics-lane-truth": "1.7.0",
+            "crossover-clash": "1.6.0",
+            "multiverse-what-ifs": "1.7.0",
+            "multiverso-que-pasaria-si": "1.7.0",
+            "pr-reviewer": "1.7.0",
+            "script-and-story": "1.7.0",
+            "visuals-and-animation": "1.7.0",
+        }
         for item in catalog:
-            self.assertEqual(item["version"], "1.6.0")
+            self.assertEqual(item["version"], expected_versions[item["slug"]])
             self.assertIn(item["lane"], {"production", "channel", "review"})
 
     def test_load_each_persona_includes_locked_rules(self):
@@ -234,7 +261,7 @@ class LoadPersonaTests(unittest.TestCase):
         loaded = run_cli("--slug", "script-and-story")
         self.assertEqual(loaded.returncode, 0, loaded.stderr)
         self.assertIn("Upstream Comic Lore & Story Architect", loaded.stdout)
-        self.assertIn("version: 1.6.0", loaded.stdout)
+        self.assertIn("version: 1.7.0", loaded.stdout)
 
         payload = run_cli("--slug", "comics-lane-truth", "--json")
         self.assertEqual(payload.returncode, 0, payload.stderr)

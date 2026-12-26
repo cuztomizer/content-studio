@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at_et": "2026-12-26",
+  "pipeline": "paired_short_first",
+  "series": "Secret Wars (2015)",
+  "docs": "docs/MARVEL_PAIRED_PIPELINE.md",
+  "schema": "schemas/marvel_paired_pipeline.schema.json",
+  "notes": "Comics Lane Truth publishes the real-canon Short first, strictly issue-by-issue. Multiverse What Ifs then publishes a genuine What-If Short spun off that exact Comics Lane Truth Short. Public YouTube IDs below come from docs/data.json as of Dec 25, 2026. Part 4 is publishing now and has no public ID in that snapshot. Parts 5-9 stay queued. Paired What-If Shorts are held until a verified spin-off exists; earlier Secret Wars What-If uploads are not treated as paired unless they cite the source Comics Lane Truth Short.",
+  "comics_lane_truth": [
+    {
+      "id": "clt-sw2015-part-1",
+      "part": 1,
+      "issue": 1,
+      "title": "What Really Started Secret Wars?",
+      "format": "Short",
+      "status": "published",
+      "youtube_id": "zFbQQkJUWTM",
+      "url": "https://www.youtube.com/shorts/zFbQQkJUWTM",
+      "published": "2026-12-22",
+      "canon_beat": "Secret Wars (2015) #1: the Final Incursion, the two life rafts, and the first glimpse of God Emperor Doom.",
+      "visual_mix": {
+        "movie_clips": false,
+        "cartoon_clips": false,
+        "comic_panels": true,
+        "custom_visuals": false
+      }
+    },
+    {
+      "id": "clt-sw2015-part-2",
+      "part": 2,
+      "issue": 2,
+      "title": "Welcome to Battleworld (Part 2)",
+      "format": "Short",
+      "status": "published",
+      "youtube_id": "pTj6FBYPHDQ",
+      "url": "https://www.youtube.com/shorts/pTj6FBYPHDQ",
+      "published": "2026-12-23",
+      "canon_beat": "Secret Wars (2015) #2: Battleworld, the buried Cabal raft, and Doom's household.",
+      "visual_mix": {
+        "movie_clips": false,
+        "cartoon_clips": false,
+        "comic_panels": true,
+        "custom_visuals": false
+      }
+    },
+    {
+      "id": "clt-sw2015-part-3",
+      "part": 3,
+      "issue": 3,
+      "title": "SECRET WARS PART 3: The Hidden Raft",
+      "format": "Short",
+      "status": "published",
+      "youtube_id": "j6dBGFlnTmU",
+      "url": "https://www.youtube.com/shorts/j6dBGFlnTmU",
+      "published": "2026-12-24",
+      "canon_beat": "Secret Wars (2015) #3: Strange hides the Earth-616 raft; Reed and Black Panther learn God is Doom.",
+      "visual_mix": {
+        "movie_clips": false,
+        "cartoon_clips": false,
+        "comic_panels": true,
+        "custom_visuals": false
+      }
+    },
+    {
+      "id": "clt-sw2015-part-4",
+      "part": 4,
+      "issue": 4,
+      "title": "Secret Wars #4: Even a Phoenix Can Die",
+      "format": "Short",
+      "status": "in_production",
+      "youtube_id": null,
+      "url": null,
+      "published": null,
+      "canon_beat": "Secret Wars (2015) #4: Cabal vs Thors, Phoenix Cyclops challenges Doom and falls, Doom kills Strange.",
+      "notes": "Publishing now as of Dec 26, 2026. No public YouTube ID in the Dec 25 observability snapshot.",
+      "visual_mix": {
+        "movie_clips": false,
+        "cartoon_clips": false,
+        "comic_panels": true,
+        "custom_visuals": false
+      }
+    },
+    {
+      "id": "clt-sw2015-part-5",
+      "part": 5,
+      "issue": 5,
+      "title": "Secret Wars #5: Owen Reece Died",
+      "format": "Short",
+      "status": "queued",
+      "youtube_id": null,
+      "url": null,
+      "published": null,
+      "canon_beat": "Secret Wars (2015) #5: Molecule Man, the Beyonders' plan, and Doom's stolen power.",
+      "visual_mix": {
+        "movie_clips": false,
+        "cartoon_clips": false,
+        "comic_panels": true,
+        "custom_visuals": false
+      }
+    },
+    {
+      "id": "clt-sw2015-part-6",
+      "part": 6,
+      "issue": 6,
+      "title": "Secret Wars #6",
+      "format": "Short",
+      "status": "queued",
+      "youtube_id": null,
+      "url": null,
+      "published": null,
+      "canon_beat": "Secret Wars (2015) #6.",
+      "visual_mix": {
+        "movie_clips": false,
+        "cartoon_clips": false,
+        "comic_panels": true,
+        "custom_visuals": false
+      }
+    },
+    {
+      "id": "clt-sw2015-part-7",
+      "part": 7,
+      "issue": 7,
+      "title": "Secret Wars #7",
+      "format": "Short",
+      "status": "queued",
+      "youtube_id": null,
+      "url": null,
+      "published": null,
+      "canon_beat": "Secret Wars (2015) #7: Maestro, the Worldbreakers, and Battleworld war fronts.",
+      "visual_mix": {
+        "movie_clips": false,
+        "cartoon_clips": false,
+        "comic_panels": true,
+        "custom_visuals": false
+      }
+    },
+    {
+      "id": "clt-sw2015-part-8",
+      "part": 8,
+      "issue": 8,
+      "title": "Secret Wars #8",
+      "format": "Short",
+      "status": "queued",
+      "youtube_id": null,
+      "url": null,
+      "published": null,
+      "canon_beat": "Secret Wars (2015) #8: the march on Castle Doom.",
+      "visual_mix": {
+        "movie_clips": false,
+        "cartoon_clips": false,
+        "comic_panels": true,
+        "custom_visuals": false
+      }
+    },
+    {
+      "id": "clt-sw2015-part-9",
+      "part": 9,
+      "issue": 9,
+      "title": "Secret Wars #9: Reed Takes the Power",
+      "format": "Short",
+      "status": "queued",
+      "youtube_id": null,
+      "url": null,
+      "published": null,
+      "canon_beat": "Secret Wars (2015) #9: Reed takes the Beyonders' power and restores the Multiverse.",
+      "visual_mix": {
+        "movie_clips": false,
+        "cartoon_clips": false,
+        "comic_panels": true,
+        "custom_visuals": false
+      }
+    }
+  ],
+  "multiverse_what_ifs": [
+    {
+      "id": "mwi-sw2015-part-1",
+      "source_clt_episode": "clt-sw2015-part-1",
+      "title": "What If MCU Heroes Hit Secret Wars?",
+      "what_if_premise": "What if MCU Avengers were dropped into the Final Incursion instead of the comic rafts dying as published?",
+      "divergence_point": "Canon: Earth-616 and Earth-1610 die and only the two comic life rafts survive. Twist: MCU heroes arrive on the dying Earths and the last eight hours break from the published issue.",
+      "visual_mix": {
+        "movie_clips": true,
+        "cartoon_clips": true,
+        "comic_panels": true,
+        "custom_visuals": true
+      },
+      "status": "held_missing_what_if",
+      "youtube_id": null,
+      "url": null,
+      "notes": "A Dec 22 long-form with a similar premise exists, but it is not recorded here as the paired Short spin-off of the Comics Lane Truth Part 1 Short."
+    },
+    {
+      "id": "mwi-sw2015-part-2",
+      "source_clt_episode": "clt-sw2015-part-2",
+      "title": "What If Galactus Turned on Doom?",
+      "what_if_premise": "What if Galactus refused Franklin and turned on God Emperor Doom?",
+      "divergence_point": "Canon: Galactus serves Doom and answers to Franklin. Twist: Galactus turns on Doom, then stops when Doom steps forward.",
+      "visual_mix": {
+        "movie_clips": true,
+        "cartoon_clips": true,
+        "comic_panels": true,
+        "custom_visuals": true
+      },
+      "status": "held_missing_what_if",
+      "youtube_id": null,
+      "url": null
+    },
+    {
+      "id": "mwi-sw2015-part-3",
+      "source_clt_episode": "clt-sw2015-part-3",
+      "title": "What If Strange Led the Survivors?",
+      "what_if_premise": "What if Sheriff Strange led the hidden raft survivors against Doom?",
+      "divergence_point": "Canon: Strange hides the Earth-616 raft, then later dies for disobeying Doom. Twist: Strange leads the survivors against Doom, and Doom closes his fist on every spell.",
+      "visual_mix": {
+        "movie_clips": true,
+        "cartoon_clips": true,
+        "comic_panels": true,
+        "custom_visuals": true
+      },
+      "status": "held_missing_what_if",
+      "youtube_id": null,
+      "url": null
+    },
+    {
+      "id": "mwi-sw2015-part-4",
+      "source_clt_episode": "clt-sw2015-part-4",
+      "title": "What If the Phoenix Unseated Doom?",
+      "what_if_premise": "What if Phoenix Cyclops's challenge actually unseated God Emperor Doom?",
+      "divergence_point": "Canon: Phoenix Cyclops challenges Doom and falls. Twist: the Phoenix Force holds, Doom loses the throne, and Battleworld's chain of command breaks.",
+      "visual_mix": {
+        "movie_clips": true,
+        "cartoon_clips": true,
+        "comic_panels": true,
+        "custom_visuals": true
+      },
+      "status": "planned",
+      "youtube_id": null,
+      "url": null,
+      "notes": "Cannot publish until the paired Comics Lane Truth Part 4 Short is published."
+    },
+    {
+      "id": "mwi-sw2015-part-5",
+      "source_clt_episode": "clt-sw2015-part-5",
+      "title": "What If Molecule Man Switched Sides?",
+      "what_if_premise": "What if Molecule Man switched Doom's power before Reed and Doom fought?",
+      "divergence_point": "Canon: Owen Reece is the battery behind Doom's stolen power. Twist: Owen cuts that power early and the throne fight starts from a different board.",
+      "visual_mix": {
+        "movie_clips": true,
+        "cartoon_clips": true,
+        "comic_panels": true,
+        "custom_visuals": true
+      },
+      "status": "planned",
+      "youtube_id": null,
+      "url": null
+    },
+    {
+      "id": "mwi-sw2015-part-6",
+      "source_clt_episode": "clt-sw2015-part-6",
+      "title": "What If the Maker Reached Doom First?",
+      "what_if_premise": "What if the Maker reached Molecule Man alone and found Doom already waiting?",
+      "divergence_point": "Canon: the Maker betrays Reed and is killed by Molecule Man. Twist: the Maker reaches Molecule Man alone, and Doom is already standing behind him.",
+      "visual_mix": {
+        "movie_clips": true,
+        "cartoon_clips": true,
+        "comic_panels": true,
+        "custom_visuals": true
+      },
+      "status": "planned",
+      "youtube_id": null,
+      "url": null
+    },
+    {
+      "id": "mwi-sw2015-part-7",
+      "source_clt_episode": "clt-sw2015-part-7",
+      "title": "What If Maestro Merged With Destroyer?",
+      "what_if_premise": "What if Maestro really merged with the Destroyer and marched on Castle Doom?",
+      "divergence_point": "Canon: Maestro only imagines merging with the Destroyer and killing Doom. Twist: he really merges with the Destroyer, marches on Castle Doom, and Doom stops the armor with a gesture.",
+      "visual_mix": {
+        "movie_clips": true,
+        "cartoon_clips": true,
+        "comic_panels": true,
+        "custom_visuals": true
+      },
+      "status": "planned",
+      "youtube_id": null,
+      "url": null
+    },
+    {
+      "id": "mwi-sw2015-part-8",
+      "source_clt_episode": "clt-sw2015-part-8",
+      "title": "What If the Thing Reached Doom?",
+      "what_if_premise": "What if giant Ben reached Doom himself before Franklin and Galactus stopped him?",
+      "divergence_point": "Canon: giant Ben never reaches Doom; Franklin and Galactus stop him. Twist: the living Shield marches on Castle Doom and Doom stops him with a word.",
+      "visual_mix": {
+        "movie_clips": true,
+        "cartoon_clips": true,
+        "comic_panels": true,
+        "custom_visuals": true
+      },
+      "status": "planned",
+      "youtube_id": null,
+      "url": null
+    },
+    {
+      "id": "mwi-sw2015-part-9",
+      "source_clt_episode": "clt-sw2015-part-9",
+      "title": "What If Reed Never Took the Power?",
+      "what_if_premise": "What if Reed never took the Beyonders' power back from Doom?",
+      "divergence_point": "Canon: Molecule Man transfers the Beyonders' power to Reed, and Reed restores the Multiverse. Twist: Doom keeps the power, Reed fails the transfer, and Battleworld does not end as published.",
+      "visual_mix": {
+        "movie_clips": true,
+        "cartoon_clips": true,
+        "comic_panels": true,
+        "custom_visuals": true
+      },
+      "status": "planned",
+      "youtube_id": null,
+      "url": null
+    }
+  ]
+}

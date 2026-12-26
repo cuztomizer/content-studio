@@ -19,7 +19,7 @@
       "assembly-and-qa"
     ],
     "flywheel_role": "spanish_mirror",
-    "notes": "Multiverso ¿Qué Pasaría Si? runs on the shared 4-station production line as the Spanish mirror of Multiverse What Ifs. Reuse the finished English picture. Swap Spanish VO, captions, and thumbnail only. Zero duplicate video generation."
+    "notes": "Multiverso ¿Qué Pasaría Si? runs on the shared 4-station production line as the Spanish mirror of Multiverse What Ifs. Reuse the finished English What-If picture. Swap Spanish VO, captions, and thumbnail only. Zero duplicate video generation. Never a straight canon comic recap."
   },
   "closer": {
     "type": "story_specific",
@@ -60,7 +60,9 @@
   "what_if_rules": {
     "require_canon_vs_twist": true,
     "require_market_check": true,
-    "notes": "Spanish mirrors keep the English Canon vs. Twist check. The paired What-If must be a genuine divergence, not a thin canon retelling."
+    "require_what_if_divergence": true,
+    "forbid_straight_canon_recaps": true,
+    "notes": "Spanish mirrors keep the English Canon vs. Twist check. Every mirrored video must be a genuine alternate-timeline What-If divergence, never a straight canon comic recap or a fight that already happened in Marvel comics."
   },
   "face_safe_comic_panels": true,
   "packaging": {
@@ -76,7 +78,12 @@
   "clip_sources": {
     "allow_xmen_tas_92": true,
     "allow_xmen_97": true,
-    "prefer_for": ["Sinister Origin Story Series", "X-Men", "Age of Apocalypse"]
+    "allow_mcu_clips": true,
+    "allow_marvel_cartoon_clips": true,
+    "allow_animated_clips": true,
+    "search_and_blend_cartoon_clips": false,
+    "prefer_for": ["Sinister Origin Story Series", "X-Men", "Age of Apocalypse"],
+    "notes": "Cartoon, animated, and MCU clips carry over only when they are already in the approved Multiverse What Ifs English master. Do not rebuild picture."
   },
   "voices": {
     "require_distinct_character_voices": true,

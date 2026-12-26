@@ -3,9 +3,9 @@
 Orchestrated by Multiverse Studio through the 4-station line. No History Studio check is needed.
 
 ## 1. Idea & script (Station 1: Script & Story)
-- Choose the format: Marvel comics recap/explanation, a What If follow-up to a recap, or a funny Doom story.
+- Choose a genuine What-If: an alternate-timeline twist off a Comics Lane Truth canon Short that is already published, or a funny Doom What-If. Never pick a straight Marvel comics recap or a fight that already happened in the comics. Do not publish a paired What-If Short before its source Comics Lane Truth Short.
 - Use `skills/script-and-story/studio-shorts-script-brief` plus the vendored scripting/hook skills.
-- What-If pitches, especially paired long-form that reuses Comics Lane Truth panels: verify exact comic canon and the current market (MCU movies, trailers, news). Put a one-line **Canon vs. Twist** check at the top. Build a genuine divergence point, never a thin canon retelling with MCU characters swapped in.
+- Every What-If pitch: verify exact comic canon and the current market (MCU movies, trailers, news). Put a one-line **Canon vs. Twist** check at the top. Build a genuine, unmistakable divergence point, never a thin canon retelling with MCU characters swapped in.
 - Script: first-2-second MCU household-name hook, beat table, Doom central with the last word, mark masked vs unmasked speakers, end with a story-specific closer. Doctor Doom gets the win or the final cold word. Zero Subscribe CTA. Never copy a dropped Subscribe line onto another channel.
 - Long-form scripts map every chapter: land the beat, explain why it matters, pump curiosity into the next chapter.
 - Draft 3 titles (short, thrilling, <= 40 characters, spoiler-free, no hashtags), thumbnail concept, description ending with 3 to 5 targeted niche hashtags, comment draft.
@@ -15,6 +15,7 @@ Orchestrated by Multiverse Studio through the 4-station line. No History Studio 
 
 ## 3. Visuals & animation (Station 2)
 - Lock approved character designs (Doom, lean Thor, Apocalypse sheet, Magneto...).
+- Mix short, transformative Marvel movie clips and classic Marvel cartoon/animated clips (*Avengers: Earth's Mightiest Heroes*, *X-Men*, *Fantastic Four*, *Spider-Man*, and similar) with reused Comics Lane Truth panels and custom visuals.
 - If Gabriel asked to review stills, stop and show them before animating.
 - Generate 1080x1920 shots: calm anime motion, 7-11 cuts/10 s, new keyframe per cut, bridged scene changes, characters together in shared scenes.
 - Check character rules: still uncracked Doom mask, Apocalypse one portal and never runs, Magneto levitates, no boot jets or blood.

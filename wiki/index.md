@@ -37,7 +37,8 @@ These files already live in the repo. Read them in place.
 - Validator: `python3 scripts/validate_evals.py`
 
 ### Playbooks and workflows
-- Studio strategy lock: [`docs/STUDIO_STRATEGY.md`](../docs/STUDIO_STRATEGY.md)
+- Studio strategy lock: [`docs/STUDIO_STRATEGY.md`](../docs/STUDIO_STRATEGY.md) (Dec 22 cadence/flywheel plus Dec 25 Marvel issue-by-issue canon, What-If-only channels, and movie/cartoon-clip mix)
+- Marvel paired Short-first ledger: [`docs/MARVEL_PAIRED_PIPELINE.md`](../docs/MARVEL_PAIRED_PIPELINE.md) and [`docs/marvel_paired_pipeline.json`](../docs/marvel_paired_pipeline.json)
 - YouTube Growth & Monetization Playbook: [`docs/YOUTUBE_GROWTH_PLAYBOOK.md`](../docs/YOUTUBE_GROWTH_PLAYBOOK.md)
 - Channel & account groupings: [`docs/ACCOUNT_GROUPINGS.md`](../docs/ACCOUNT_GROUPINGS.md)
 - Channel index, Style Guides, and Runbooks: [`channels/README.md`](../channels/README.md)

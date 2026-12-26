@@ -1,7 +1,7 @@
 # Multiverso ¿Qué Pasaría Si? Style Guide
 
 ## Feel and identity
-The Spanish-language home for Multiverse What Ifs Shorts: same stories, same characters, Spanish voices.
+The Spanish-language home for Multiverse What Ifs Shorts: same What-If stories, same characters, Spanish voices. Every mirrored video keeps the English master's unmistakable What-If divergence. Never a straight canon comic recap.
 
 ## Language
 - Natural, neutral Spanish that sounds spoken, not translated word for word.
@@ -45,3 +45,4 @@ The Spanish-language home for Multiverse What Ifs Shorts: same stories, same cha
 - Don't re-render, regenerate, or rebuild the English picture for the Spanish mirror.
 - Don't add a Subscribe CTA, including `"Suscríbete... o enfrenta mi ira."`
 - Don't generate a second picture track.
+- Don't publish a straight canon comic recap or a fight that already happened in Marvel comics.

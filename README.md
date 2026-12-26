@@ -14,16 +14,16 @@ On the 4-station line, every video moves through four stations, orchestrated by 
 
 | # | Station | Bot | What it does | Folder |
 |---|---|---|---|---|
-| 1 | Script & Story | Script & Story | Comics Lane Truth straight-canon full-issue walkthroughs and Shorts scripts; Multiverse What Ifs genuine-twist What-If scripts; format pick, beat-by-beat script, hook, titles, thumbnail concept, description, comment draft | [`skills/script-and-story`](skills/script-and-story) |
+| 1 | Script & Story | Script & Story | Comics Lane Truth straight-canon full-issue walkthroughs and Shorts scripts, strictly issue-by-issue; Multiverse What Ifs genuine-twist What-If scripts only; format pick, beat-by-beat script, hook, titles, thumbnail concept, description, comment draft | [`skills/script-and-story`](skills/script-and-story) |
 | – | Optional punch-up | Comedy Studio | Punchier lines and hooks | – |
-| 2 | Visuals & Animation | Visuals & Animation | Capture and render real comic-panel footage once for the flywheel (Comics Lane Truth canon first, then reused by Multiverse What Ifs and mirrored in Spanish by Multiverso with zero duplicate video generation). On-model character stills and clips (1080x1920), calm motion, bridged cuts, custom vertical thumbnail, **native generation-time mouth movement for speaking characters** | [`skills/visuals-and-animation`](skills/visuals-and-animation) |
+| 2 | Visuals & Animation | Visuals & Animation | Capture and render real comic-panel footage once for the flywheel (Comics Lane Truth canon first, then reused by Multiverse What Ifs and mirrored in Spanish by Multiverso with zero duplicate video generation). Multiverse What Ifs also blends MCU clips and Marvel cartoon/animated clips. Comics Lane Truth stays panels only. On-model character stills and clips (1080x1920), calm motion, bridged cuts, custom vertical thumbnail, **native generation-time mouth movement for speaking characters** | [`skills/visuals-and-animation`](skills/visuals-and-animation) |
 | 3 | Audio & Lip-Sync | Audio & Lip-Sync | Voiceover/TTS, YouTube Audio Library music, SFX, -14 LUFS mix, voice-driven eye-glow timing for masked characters, **mandatory audible-audio QA**. No post-hoc lip sync | [`skills/audio-and-lip-sync`](skills/audio-and-lip-sync) |
 | 4 | Assembly & QA | Assembly & QA | Final 1080x1920 30 fps export, captions, full video + audio QA | [`skills/assembly-and-qa`](skills/assembly-and-qa) |
 | ✓ | Pre-publish approval | Gabriel | Finished video, thumbnail and title go to Gabriel in chat. Nothing publishes without his OK | – |
 
 **Lip-sync rule (permanent, Dec 18, 2026):** No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing. Masked characters (Doctor Doom, Doombots) keep a completely still metallic mask with voice-driven eye glow on the spoken words.
 
-**Studio strategy lock (Gabriel, Dec 22, 2026):** Every active YouTube channel ships at least **1 long-form video per day** (ramping to 1–2/day) plus **2 daily Shorts** at **7:00 AM ET** and **5:00 PM ET**, with an 8-hour minimum gap. The goal, per channel, is 1,000 subscribers plus: 4,000 public long-form hours (12 months) or 10M Shorts views (90 days); from Feb 1, 2027, 8,000 hours (365 days) or 20M (90 days). Comics Lane Truth builds the straight-canon full-issue walkthrough first from `marvelcomicsapp.com` panels; Multiverse What Ifs reuses those face-safe panels plus HD MCU clips; Multiverso mirrors the finished English video with Spanish VO, captions, and thumbnail only. Comics Lane Truth, Multiverse What Ifs, and Multiverso run on the shared 4-station line. Channel bots on that line own strategy, final QC, metadata, and publishing.
+**Studio strategy lock (Gabriel, Dec 22, 2026):** Every active YouTube channel ships at least **1 long-form video per day** (ramping to 1–2/day) plus **2 daily Shorts** at **7:00 AM ET** and **5:00 PM ET**, with an 8-hour minimum gap. The goal, per channel, is 1,000 subscribers plus: 4,000 public long-form hours (12 months) or 10M Shorts views (90 days); from Feb 1, 2027, 8,000 hours (365 days) or 20M (90 days). Comics Lane Truth builds the straight-canon full-issue walkthrough first from `marvelcomicsapp.com` panels, strictly issue-by-issue; Multiverse What Ifs reuses those face-safe panels plus short transformative movie clips and Marvel cartoon/animated clips for genuine What-If twists; Multiverso mirrors the finished English What-If video with Spanish VO, captions, and thumbnail only. Comics Lane Truth, Multiverse What Ifs, and Multiverso run on the shared 4-station line. Channel bots on that line own strategy, final QC, metadata, and publishing.
 
 **What-If twist lock (Gabriel, Dec 22, 2026):** When Multiverse What Ifs or Multiverso reuses Comics Lane Truth comic-panel footage for a paired long-form episode, Script & Story verifies exact comic canon and the current market (MCU movies, trailers, news) and builds a genuine What-If twist. Every What-If pitch starts with a one-line **Canon vs. Twist** check. Never a thin canon retelling with MCU characters swapped in.
 
@@ -32,6 +32,8 @@ On the 4-station line, every video moves through four stations, orchestrated by 
 **Packaging lock (Gabriel, Dec 22, 2026):** Keep YouTube titles short, punchy, and <= 40 characters on every channel, for Shorts and long-form. Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, with at least 18% margin from the top and bottom of the 9:16 frame. Hybrid channels blend X-Men: The Animated Series ('92) and X-Men '97 clips where they fit, especially for the Sinister Origin Story Series and X-Men / Age of Apocalypse storylines.
 
 **Description hashtags lock (Gabriel, Dec 22, 2026):** Every video, Shorts and long-form, on every studio YouTube channel includes **3 to 5 targeted, niche-relevant hashtags at the bottom of the video description**. Never stuff hashtags into the video title. YouTube surfaces the first 3 description hashtags as clickable topic/discovery tags right above or below the title, which helps classify new channels and capture niche search/browse traffic without cluttering titles. Keep the count strictly between 3 and 5: never fewer than 3, never spammy.
+
+**Marvel workflow lock (Gabriel, Dec 25, 2026):** Comics Lane Truth (`@comicslanetruth`, `UC0sx8Nhw-RDfvFj2TK7yDmg`) covers real Marvel comic canon first, strictly issue-by-issue (Secret Wars #1, then #2, #3, #4, #5…). Never jump ahead before earlier parts are produced and published. Multiverse What Ifs (`@MultiverseWhatIfs`, `UCRbYHjbJT5u35Bpfda4BSUA`) and Multiverso ¿Qué Pasaría Si? (`@MultiversoQuePasariaSi`, `UCXJit2g4C45BTTIlIadGiVQ`) spin genuine alternate-timeline What-If twists off those canon stories. They never publish straight canon comic recaps or fights that already happened in Marvel comics. The paired Short-first pipeline is: Comics Lane Truth publishes the canon Short first, then Multiverse What Ifs publishes a genuine What-If Short spun off that exact Short. Multiverse What Ifs mixes short, transformative Marvel movie clips and classic Marvel cartoon/animated clips (*Avengers: Earth's Mightiest Heroes*, *X-Men*, *Fantastic Four*, *Spider-Man*, and similar) with comic panels and custom visuals. Comics Lane Truth stays 100% real Marvel Comics / WEBTOON panels: no movie clips, no cartoon clips, no AI-generated comic art. Ledger: [`docs/marvel_paired_pipeline.json`](docs/marvel_paired_pipeline.json). Zero Subscribe CTA, titles <= 40 characters with no hashtags, and 3–5 description hashtags stay locked on these three channels.
 
 ## Repository layout
 
@@ -47,6 +49,7 @@ scripts/
   shippable_gate.py    refuse shippable status unless all three beat-sync gates pass
   check_privacy.py     fail CI on private emails, phone numbers, vault IDs, tokens, or bot UUIDs
   validate_evals.py    validate the Tests & Evals registry (`docs/evals.json`)
+  validate_marvel_pipeline.py  validate the Secret Wars paired Short-first ledger
   refresh_references.py  re-read public numbers for the reference library and re-rank it
 tests/
   test_load_persona.py loader and persona-catalog checks
@@ -90,7 +93,7 @@ wiki/                  Markdown LLM wiki for studio bots (git as source of truth
   index.md             wiki entry point
   channel-phone-map.md label-only YouTube phone-verification slot map
 docs/                  GitHub Pages observability dashboard + studio docs
-  index.html, data.json, evals.json
+  index.html, data.json, evals.json, marvel_paired_pipeline.json
   tests-and-evals.md   format-experiment workflow, metric windows, and verdicts
   ACCOUNT_GROUPINGS.md
   ARCHITECTURE.md
@@ -110,7 +113,8 @@ Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity,
 ## Studio docs
 - [Studio wiki](wiki/index.md): Markdown LLM wiki entry point for studio bots. Label-only YouTube phone-verification map: [wiki/channel-phone-map.md](wiki/channel-phone-map.md).
 - [Channel & Account Groupings](docs/ACCOUNT_GROUPINGS.md): which channels share a Google account (non-PII labels only), the terminated-account case study, and the Account Isolation Rule.
-- [Studio Strategy Lock (Dec 22, 2026)](docs/STUDIO_STRATEGY.md): daily long-form cadence, per-channel 1,000 subscribers plus the 4,000/8,000 watch-hour and Shorts-view bars, comic-panel reuse flywheel, chapter retention, story-specific Shorts closers, dropped Subscribe CTAs, short titles, desktop-safe thumbnails, paired-episode pumps, and X-Men '92 / '97 clips.
+- [Studio Strategy Lock (Dec 22, 2026; Marvel workflow Dec 25, 2026)](docs/STUDIO_STRATEGY.md): daily long-form cadence, per-channel 1,000 subscribers plus the 4,000/8,000 watch-hour and Shorts-view bars, comic-panel reuse flywheel, issue-by-issue Comics Lane Truth canon, What-If-only Multiverse channels, movie-clip and cartoon-clip mix on Multiverse What Ifs, chapter retention, story-specific Shorts closers, dropped Subscribe CTAs, short titles, desktop-safe thumbnails, paired-episode pumps, and 3–5 description hashtags.
+- [Marvel paired Short-first pipeline](docs/MARVEL_PAIRED_PIPELINE.md): Secret Wars (2015) Comics Lane Truth Parts 1–9 and the paired Multiverse What Ifs spin-offs. Ledger: [`docs/marvel_paired_pipeline.json`](docs/marvel_paired_pipeline.json). Validator: `python3 scripts/validate_marvel_pipeline.py`.
 - [YouTube Growth & Monetization Playbook](docs/YOUTUBE_GROWTH_PLAYBOOK.md): combined 3-video study of packaging, hooks, retention, cadence, and per-channel scriptwriting application. Standing reference for Script & Story.
 - [Secret Wars (2015) Master Bible](docs/SECRET_WARS_2015_BIBLE.md): verified Hickman/Ribić canon for Comics Lane Truth, plus a separate *Avengers: Doomsday* comparison lane for Multiverse What Ifs.
 - [Doctor Doom Saga: Master Storyline, Curated Comics & Episode Plan](docs/DOCTOR_DOOM_SAGA_PLAN.md): 10-chapter Marvel Recap spine, 12-episode comics roadmap, season plot arc, Station 1 dossiers for *Triumph and Torment*, *Children's Crusade*, and *Secret Wars*, and the two-lane flywheel rules.
