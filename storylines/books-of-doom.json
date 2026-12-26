@@ -2370,6 +2370,11 @@
           "24h": 3000,
           "72h": 5000,
           "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
         }
       },
       "notes": "After the cold open, keep reading order. Say the demon, never Mephisto. Read the cautions on Cynthia's death and Werner's last night before writing. Planned part: the ledger covers Secret Wars (2015) only."
@@ -2415,6 +2420,11 @@
           "24h": 3000,
           "72h": 5000,
           "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
         }
       },
       "notes": "Never say the mask was hot; #4 has no such line. Doom never speaks on this channel."
@@ -2424,7 +2434,7 @@
       "channel": "multiverse-what-ifs",
       "frame": "what_if",
       "title_en": "What If Doom Never Left Latveria?",
-      "title_es": "¿Y Si Doom Nunca Se Iba de Latveria?",
+      "title_es": "¿Y Si Doom Nunca Dejara Latveria?",
       "opening_line": "Doctor Doom turned down America at sixteen. Then what?",
       "hero_threat_stakes": "Teenage Victor must topple the Baron with homemade weapons before the Baron's soldiers wipe out the clan, or he dies in the mountains like his father.",
       "what_if_premise": "What if Victor turned down General Masterson and stayed home to fight the Baron?",
@@ -2496,7 +2506,7 @@
       "channel": "multiverse-what-ifs",
       "frame": "what_if",
       "title_en": "What If Doom Roomed With Reed?",
-      "title_es": "¿Y Si Doom Compartía Cuarto con Reed?",
+      "title_es": "¿Y Si Doom Compartiera Cuarto con Reed?",
       "opening_line": "Doctor Doom's college roommate could have been Reed Richards.",
       "hero_threat_stakes": "Victor and his new roommate must pull Victor back out of Hell before the demon reaches him, or one of them pays with his face.",
       "what_if_premise": "What if Victor accepted Reed Richards's offer to share a dorm at State University?",
@@ -2568,7 +2578,7 @@
       "channel": "multiverse-what-ifs",
       "frame": "what_if",
       "title_en": "What If Doom Refused the Demon's Deal?",
-      "title_es": "¿Y Si Doom Rechazaba al Demonio?",
+      "title_es": "¿Y Si Doom Rechazara al Demonio?",
       "opening_line": "Doctor Doom just took a throne, and a demon came to bargain.",
       "hero_threat_stakes": "King Doom must protect his new country before the demon's yearly contest turns Latveria against him, or he loses his people and his mother both.",
       "what_if_premise": "What if Doom turned down the demon's yearly contest for his mother's soul?",
@@ -2667,7 +2677,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -2680,7 +2690,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Evergreen arm of the Nuvo Cuts eval design (a household-villain why question). Three escalating steps: the blast, the climb, the forge. Never say the mask was hot. Our own chibi designs; no film clips, no comic pages."
     },
@@ -2713,7 +2724,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -2726,7 +2737,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Film-tied arm of the Nuvo Cuts eval design. Name the film fact as a film fact; the link to the comics is our reading, labelled as a theory (Slashfilm draws the same comparison). Doomsday spoilers go on the description's first line. Say Steve Rogers, never Captain America: in the film Sam Wilson carries the Captain America name (Wikipedia cast list, read 2026-12-26) and Doom blames Steve."
     },
@@ -2778,6 +2790,11 @@
           "24h": 1000,
           "72h": 2000,
           "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
         }
       },
       "notes": "Books of Doom Doom only, before any Secret Wars power. Batman's side needs his own cited feats from a DC record before scripting; until then the verdict rests on Doom's cited feats. Use the counterpoints: the monks forged the armor and Larin helped build the robots."

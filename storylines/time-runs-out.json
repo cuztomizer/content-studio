@@ -3385,6 +3385,11 @@
           "24h": 3000,
           "72h": 5000,
           "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
         }
       },
       "clt_part": 1,
@@ -3427,6 +3432,11 @@
           "24h": 3000,
           "72h": 5000,
           "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
         }
       },
       "clt_part": 2,
@@ -3474,6 +3484,11 @@
           "24h": 3000,
           "72h": 5000,
           "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
         }
       },
       "clt_part": 3,
@@ -3743,7 +3758,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Nuvo Cuts is on hold; this card waits for it. Answer first (he was defusing it), then three escalating steps: the Rabum Alal reveal, Thor's last charge, Doom's strike. Say the Loki killing only as a film fact, and put the Doomsday spoiler line in the description."
     },
@@ -3797,6 +3813,11 @@
           "24h": 1000,
           "72h": 2000,
           "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
         }
       },
       "notes": "Counterpoint to say out loud: Doom's strike runs on the Molecule Men, not his own power. New Avengers #33 leaves the result open; Secret Wars (2015) #4 confirms he, Strange and the Molecule Man brought the Beyonders down. The Anti-Monitor's feats come from the Crisis on Infinite Earths record. Never use Doom's Multiverse closer here."

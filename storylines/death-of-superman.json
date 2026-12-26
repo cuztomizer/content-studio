@@ -2579,7 +2579,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short (posted Dec 26), no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -2592,7 +2592,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Film-tied arm of the Nuvo Cuts 2D test. Use the film only as a name check (Marvel's Avengers: Doomsday stars Robert Downey Jr. as Doctor Doom); nothing from its plot. The answer, no motive and a TV ad, is canon from Action #684, not a theory. Steps: the League falls to one free hand, the blasts only free his other arm, the ad, the last punches."
     },
@@ -2629,7 +2630,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short (posted Dec 26), no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -2642,7 +2643,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Evergreen arm of the Nuvo Cuts 2D test: a loss shown in a new light. Rank the three rescues as the escalating steps (a family in a fire, a driver thrown into the sky, Lois's helicopter in the last round). The rescues are canon; the idea that they cost him the fight is our reading, so the script labels it a theory."
     },
@@ -2678,7 +2680,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short (posted Dec 26), no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -2691,7 +2693,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Evergreen arm with a TV tie (My Adventures with Superman season 3 draws on this arc), not a Doomsday tie. The show tells its own version, so never mix its details into the comic answer. Jonathan Kent's vision (Adventures #500) is single-source; leave it out until it has a second source."
     },
@@ -2743,6 +2746,11 @@
           "24h": 1000,
           "72h": 2000,
           "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
         }
       },
       "notes": "Doom's side is not cited yet. Before scripting, add his time platform and armor from a Marvel record in the bank to facts_used (bod-02-b02 in books-of-doom is a verified time-platform beat); the verdict rests on the time platform. Same matchup as adroots-clash-01 (God Emperor Doom vs Doomsday): make one Short from the two cards, not two. Never say the two met in the comics: no official fight was found (see open_questions). Demand: a long-form Dr Doom vs Doomsday matchup on another channel passed 71,000 public views in its first 15 days (audience_demand)."
@@ -2794,6 +2802,11 @@
           "24h": 1000,
           "72h": 2000,
           "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
         }
       },
       "notes": "One condition, with the Stones, so Thanos wins (Crossover Clash style guide). A no-Stones version is a separate card and needs Thanos's feats cited from a Marvel record."

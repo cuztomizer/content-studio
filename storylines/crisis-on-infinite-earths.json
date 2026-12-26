@@ -2591,6 +2591,11 @@
           "24h": 1000,
           "72h": 2000,
           "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
         }
       },
       "notes": "The Thanos rule decides it: with the Stones, Thanos wins. One condition per Short; a no-Stones version is a separate card with its own verdict. The script states comic feats for the Anti-Monitor only."
@@ -2642,6 +2647,11 @@
           "24h": 1000,
           "72h": 2000,
           "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
         }
       },
       "notes": "No Galactus record in the bank yet, so the script states no Galactus feat as fact until one is cited. Answer the counterpoint on screen: in #12 a worn-down Anti-Monitor fell to a team assault and Kal-L's punch, and Galactus fights alone."
@@ -2693,6 +2703,11 @@
           "24h": 1000,
           "72h": 2000,
           "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
         }
       },
       "notes": "No Quicksilver record in the bank yet, so state no Quicksilver feat as fact until one is cited. Counterpoint to answer: the cannon run cost Barry his life, so it was a one-time top speed. Never say he became the lightning that gave him his powers (canon caution). Sources disagree on what threw him through time (CBR: his speed; DC Fandom: the cannon's energy; GCD: the Anti-Monitor), so never say his running broke the time barrier."
@@ -2729,7 +2744,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -2742,7 +2757,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Evergreen arm. Answer plainly by about 10 s: he overloaded the Anti-Monitor's cannon. Tie step 1 to the TV moment viewers remember: the Arrowverse swapped in the Earth-90 Flash. Never say he became the lightning bolt that gave him his powers, or that the Anti-Monitor blasted him (canon cautions). Real-world layer if wanted: Wolfman has said DC management made the call (canon caution, verified)."
     },
@@ -2778,7 +2794,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -2791,7 +2807,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Film-tied arm: the 2026 film made Milly Alcock's Supergirl new to film viewers, and this is the comic death they have not seen. Frame the death with the beat's safe_framing. Never say Doctor Light got her killed, or that Superman left her body adrift in space (canon cautions)."
     },
@@ -2826,7 +2843,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -2839,7 +2856,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Count up from the smallest hit: Supergirl cracks his armor (#7), the Flash destroys his cannon (#8), the Spectre fights him to a standstill at creation (#10), Doctor Light's star blast floors him (#12), Kal-L's punch ends him (#12). Darkseid's strike through Alex lands before the last punch; only DC Fandom says it threw him into the sun (canon caution)."
     }

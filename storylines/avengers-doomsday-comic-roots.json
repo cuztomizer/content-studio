@@ -1447,7 +1447,7 @@
     {
       "id": "adroots-sw08-b01",
       "issue": "sw08",
-      "text": "Thanos defies God Emperor Doom to his face, and Doom kills him on the spot by tearing the bones out of his body.",
+      "text": "Thanos defies God Emperor Doom to his face, and Doom kills him on the spot with his bare hands.",
       "kinds": [
         "fight",
         "feat",
@@ -2198,7 +2198,7 @@
       },
       {
         "risk": "Naming exactly what Doom tears out of Thanos in Secret Wars (2015) #8, or saying Doom first offered him a barony.",
-        "what_the_issues_show": "Sources disagree on the kill: Wikipedia and Marvel.com's Secret Wars recap say Doom pulls out Thanos's skeleton, while Slashfilm and Bam Smack Pow say his spine, as does the studio's Secret Wars bible. The barony offer before the kill appears only in Wikipedia's summary; Slashfilm instead has Thanos mocking Doom as a poor stand-in for a god. Until the panels are checked in the Marvel Comics app, say only that Thanos defied Doom and Doom killed him with his bare hands.",
+        "what_the_issues_show": "Sources disagree on the kill: Wikipedia and Marvel.com's Secret Wars recap say Doom pulls out Thanos's skeleton, while Slashfilm and Bam Smack Pow say his spine, as does the studio's Secret Wars bible. The offer before the kill, to let Thanos rule the wastes with his horde, appears in Wikipedia's summary and the mightyavengers recap (the Secret Wars record states it as sw2015-08-b07); Slashfilm instead has Thanos mocking Doom as a poor stand-in for a god. Until the panels are checked in the Marvel Comics app, say only that Thanos defied Doom and Doom killed him with his bare hands, and check the offer's wording before a script names it.",
         "issues": [
           "sw08"
         ],
@@ -2207,7 +2207,8 @@
           "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
           "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
           "https://www.marvel.com/articles/comics/secret-wars-and-battleworld-explained",
-          "https://bamsmackpow.com/2015/12/12/secret-wars-battle-report-week-thirty-two/"
+          "https://bamsmackpow.com/2015/12/12/secret-wars-battle-report-week-thirty-two/",
+          "https://mightyavengers.net/comics/issue/secret-wars-8"
         ]
       }
     ]
@@ -2959,6 +2960,11 @@
           "24h": 3000,
           "72h": 5000,
           "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
         }
       },
       "notes": "Summary variant of the Style Guide: the title question, then the In the comics answer, told as one named character's story (Steve Rogers). Real comic panels only; the film is named, never shown. Doom never speaks on this channel. Steve first lifting Mjolnir (Thor 1966 #390) is single-source, so leave it out."
@@ -2995,7 +3001,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -3008,7 +3014,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Arm A of the Nuvo 2D test (a Doomsday-tied why question). Say the answer by 10 s: he saw Tony Stark's face, and Doom needed one second. Steps: the guarded mask Magneto could not move (film), Thor ripping it off with the Odinforce (film), Phoenix Cyclops winning the first exchange and Doom the second (Secret Wars 2015 #4), Doom's single blast for his own friend Strange (#4). Late turn, labelled as a theory after The Tab: Battleworld's Thor Corps. Thor's comics death and return in Fear Itself (2011) #7 is single-source here, so do not state it. MationMan already asked what if Thor never hesitated; keep to the why."
     },
@@ -3045,7 +3052,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -3058,7 +3065,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Arm A of the Nuvo 2D test. Say by 10 s that the film never explains it, then give the comics pattern as a labelled theory. Steps: the boast after the unmasking (film); Doom hunting Molecule Man after Molecule Man because each one was a bomb (New Avengers 2013 #33); aiming all of them at the Beyonders (#33); the Molecule Man handing Doom's power to Reed (Secret Wars 2015 #9). Late turn: a surviving Stark has just crashed on Battleworld (film). Kevin Feige denies that Doom is any kind of Tony variant, so never call him one. Infamous Iron Man (2016) is single-source here; leave it out. The studio's Will Iron Man Meet Thanos's Fate? used the escape-craft angle; this card answers the boast instead."
     },
@@ -3095,7 +3103,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -3108,7 +3116,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Arm A of the Nuvo 2D test. Say by 10 s, labelled as our reading, that since the second season of Loki he is the tree holding the timelines, so he could not leave it; the film never shows the attack. Steps: the empty chest in the tree (film); the comics' Molecule Man, whose role the World Heart takes, never fights Doom either: he stands at Doom's side (New Avengers 2013 #31) and pours the Beyonders' power into him (Secret Wars 2015 #5). Late turn: comics Loki, calling himself the God of Stories, outlives every world (Loki: Agent of Asgard 2014 #17). Do not reuse Book Reader's or MationMan's invented ideas (worlds on threads, a dead-son illusion, three saved worlds). Book Reader's Why Loki Never Fought Back already asks this question and answers it with every universe held in Loki's fists, so keep our answer on the tree itself and our own wording."
     },
@@ -3253,7 +3262,7 @@
           "7d": 50000
         }
       },
-      "notes": "Pairs with Comics Lane Truth Part 8 and publishes after it. Five studio Thanos-against-Doom videos are already out (see ruled_out); this is a choice flip, not a fight. Only Wikipedia says Doom offered Thanos a barony before the kill (see canon_cautions), so the script never claims the offer as canon: the barony, the crown and the Doombots are all our invention. Thanos has no Stones in #8, so the Crossover Clash Thanos rule does not come into it."
+      "notes": "Pairs with Comics Lane Truth Part 8 and publishes after it. Five studio Thanos-against-Doom videos are already out (see ruled_out); this is a choice flip, not a fight. Wikipedia and the mightyavengers recap say Doom offered to let Thanos rule the wastes before the kill, but Slashfilm tells the scene differently (see canon_cautions), so the script never claims the offer as canon: the barony, the crown and the Doombots are all our invention. The bank also holds sw2015-mwi-08 paired with Part 8; pick one. Thanos has no Stones in #8, so the Crossover Clash Thanos rule does not come into it."
     },
     {
       "idea_id": "adroots-clash-01",
@@ -3302,6 +3311,11 @@
           "24h": 1000,
           "72h": 2000,
           "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
         }
       },
       "notes": "Same matchup as dos92-clash-01 (Doctor Doom vs Doomsday) in the Death of Superman record: make one Short from the two cards, not two, and pick one Doom (God Emperor here, his time platform there). This record holds only Doom's side. Before scripting, add Doomsday's deciding feats from the Death of Superman record to facts_used; until then the script may state only Doom's feats. Say Thanos had no Stones whenever the #8 kill is used, so the channel's Thanos rule stands. The title rides the film's name, but the fight is comics only. Hulk vs Doomsday is already out on this channel (see ruled_out)."
@@ -3457,7 +3471,7 @@
     "No page or panel references yet; they wait for a signed-in pass in the Marvel Comics app.",
     "These need a second, non-wiki source before a script can state them: Doom's debut and origin (Fantastic Four 1961 #5, Annual #2), Steve first lifting Mjolnir (Thor 1966 #390), Doom naming Valeria and giving her up (Fantastic Four 1998 #54, #67), the Haazareth in full (#69), Thor's death and return (Fear Itself 2011 #7), Strange's report to Doom before the Molecule Man statue (Secret Wars 2015 #3), the Shield as a giant Ben Grimm (#6), Doom hiding Strange's killing (#5) and Reed exposing it (#9), Doom's confession and healed face (#9), and Doom taking the Iron Man name (Infamous Iron Man 2016 #1). Lead: Marvel.com's Secret Wars recap backs the core of the Shield, the confession and the healed face, but not every detail in those beats, and it files the Shield reveal near #5 where Wikipedia has #6.",
     "Why Strange turned down the Beyonders' power in Secret Wars (2015) #4: one review says he ran from it; check the panel before a script gives a reason.",
-    "What exactly Doom tears out of Thanos in Secret Wars (2015) #8, his skeleton or his spine, and whether Doom first offers him a barony, which only Wikipedia reports (see canon_cautions).",
+    "What exactly Doom tears out of Thanos in Secret Wars (2015) #8, his skeleton or his spine, and whether Doom first offers him a barony, which Wikipedia and the mightyavengers recap report and Slashfilm does not (see canon_cautions).",
     "The name of Doom and Reed's college in Fantastic Four Annual (1963) #2: Marvel Database says State University in Hegeman, New York, ComicBookMovie says Empire State University (see canon_cautions).",
     "Where Loki: Agent of Asgard (2014) #17 sits in reading order; Marvel.com's blurb suggests before Battleworld (inferred)."
   ]

@@ -32,7 +32,6 @@
       "sources": [
         "https://www.comics.org/issue/209318/",
         "https://www.comics.org/api/issue/209318/?format=json",
-        "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-1/cec77477-271d-4b84-95d2-76386fe2e782/c",
         "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_1",
         "https://atomicavenue.com/atomic/series/4918/1/Superman-Red-Son",
         "https://www.comics.org/series/11868/",
@@ -65,7 +64,6 @@
       "sources": [
         "https://www.comics.org/issue/209319/",
         "https://web.archive.org/web/20221126225441/https://www.comics.org/issue/209319/",
-        "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-2/687fc8cb-e93c-4732-8f7f-2a3e19d8d359/c",
         "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
         "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
         "https://www.comics.org/series/11868/",
@@ -98,7 +96,6 @@
       "sources": [
         "https://www.comics.org/issue/209320/",
         "https://web.archive.org/web/20251002125617/https://www.comics.org/issue/209320/",
-        "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-3/77a8f3ed-8161-4318-9565-41eabbbf6866/c",
         "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3",
         "https://www.comics.org/series/11868/",
         "https://www.mikesamazingworld.com/mikes/features/series.php?seriesid=2047",
@@ -350,7 +347,6 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Superman:_Red_Son",
         "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
-        "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-2/687fc8cb-e93c-4732-8f7f-2a3e19d8d359/c",
         "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
         "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
       ]
@@ -520,12 +516,11 @@
         "winter-palace",
         "gl-ring"
       ],
-      "verification": "verified",
+      "verification": "single-source",
       "sources": [
         "https://en.wikipedia.org/wiki/Superman:_Red_Son",
         "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
-        "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
-        "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-2/687fc8cb-e93c-4732-8f7f-2a3e19d8d359/c"
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son"
       ],
       "sets_up": [
         "redson-03-b21",
@@ -547,7 +542,6 @@
       "verification": "verified",
       "sources": [
         "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3",
-        "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-3/77a8f3ed-8161-4318-9565-41eabbbf6866/c",
         "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
         "https://en.wikipedia.org/wiki/Superman:_Red_Son",
         "https://fourmilab.ch/documents/reading_list/indices/book_1014.html",
@@ -1107,7 +1101,6 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Superman:_Red_Son",
         "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
-        "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-2/687fc8cb-e93c-4732-8f7f-2a3e19d8d359/c",
         "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
         "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
       ]
@@ -1213,7 +1206,6 @@
         "do_not_say": "His rocket landed in the 1950s.",
         "verification": "verified",
         "sources": [
-          "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-1/cec77477-271d-4b84-95d2-76386fe2e782/c",
           "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
           "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3",
           "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
@@ -1286,7 +1278,6 @@
         ],
         "verification": "verified",
         "sources": [
-          "https://www.dcuniverseinfinite.com/comics/series/superman-red-son/f3388e36-61dd-4187-9cba-a99e1587392e",
           "https://web.archive.org/web/20221126225441/https://www.comics.org/issue/209319/",
           "https://web.archive.org/web/20251002125617/https://www.comics.org/issue/209320/",
           "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
@@ -1312,7 +1303,6 @@
           "https://www.comics.org/api/issue/209318/?format=json",
           "https://web.archive.org/web/20221126225441/https://www.comics.org/issue/209319/",
           "https://web.archive.org/web/20251002125617/https://www.comics.org/issue/209320/",
-          "https://www.dcuniverseinfinite.com/comics/series/superman-red-son/f3388e36-61dd-4187-9cba-a99e1587392e",
           "https://www.sealionpress.co.uk/post/review-superman-red-son",
           "https://www.dc.com/blog/2025/06/06/superman-brandishes-the-hammer-and-sickle-in-superman-red-son",
           "https://theslingsandarrows.com/?p=8806",
@@ -1638,7 +1628,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -1651,7 +1641,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Evergreen arm of the Nuvo Cuts 2D eval: a loss explained in a new light. State the answer plainly by about 10 s (the note pointed at Stalingrad). Paraphrase the note; never quote it. Leave out how Luthor got into the Winter Palace (redson-03-b20 is single-source). End on the note in Superman's hand to match frame 1."
     },
@@ -1689,7 +1680,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -1702,7 +1693,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Evergreen arm of the Nuvo Cuts 2D eval; the 2020 film's version of this scene drew millions of public views (audience_demand). Use the beat's safe framing for the bomb: no blast, no body. Never call him Bruce Wayne, and never say Superman killed him or beat him in a fist fight (canon cautions). If the film comes up, label it a film fact: there his parents die in Stalin's camps."
     },
@@ -1738,7 +1730,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -1751,7 +1743,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Film-tied, but to Man of Tomorrow (July 9, 2027), not Avengers: Doomsday, so it fits neither eval arm cleanly; log it as its own read. Recheck the date and plot before scripting: GamesRadar reports reshoots and a DC Studios leadership change. Say only what the synopsis and casting say, nothing about how the film ends. The 2020 film drops the descendant twist and keeps Krypton. Luthor also sides with Superman in main-continuity comics (not checked in this record), so never call Red Son the only time they teamed up."
     },
@@ -1803,6 +1796,11 @@
           "24h": 1000,
           "72h": 2000,
           "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
         }
       },
       "notes": "The verdict rests on Superman's cited feats. Before scripting, add Captain America's feats from a Marvel record in the bank to facts_used, and state nothing about him that is not cited. Leave out the Pacific Fleet claim (unverified)."
@@ -1854,6 +1852,11 @@
           "24h": 1000,
           "72h": 2000,
           "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
         }
       },
       "notes": "Thanos rule: with the Infinity Stones, Thanos wins, and the Short runs that one condition. A no-Stones rematch needs Thanos's own cited feats from a Marvel record. Thanos vs Darkseid is already out (rlXtd_5igxU), so sell the Soviet Superman's world conquest, not Thanos."
@@ -1904,6 +1907,11 @@
           "24h": 1000,
           "72h": 2000,
           "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
         }
       },
       "notes": "The verdict rests on Batman's cited feats. Before scripting, add Black Widow's feats from a Marvel record in the bank to facts_used. Never call him Bruce Wayne, and never say he beat Superman in a fist fight (that is the 2020 film)."

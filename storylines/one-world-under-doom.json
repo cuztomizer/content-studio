@@ -3004,6 +3004,11 @@
           "24h": 3000,
           "72h": 5000,
           "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
         }
       },
       "notes": "Queued after the Secret Wars (2015) parts. Keep the Blood Hunt beat as a carry-in line only: the emperor claim belongs to #1, not Blood Hunt (canon cautions)."
@@ -3049,6 +3054,11 @@
           "24h": 3000,
           "72h": 5000,
           "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
         }
       },
       "notes": "Valeria's death is implied, never shown (beat safe_framing; the last panel is flagged gore). Call Stormbreaker Bill's hammer, not Thor's axe. The title names the teams so it does not echo sw1984-clt-11, Doom Kills Every Hero at Once."
@@ -3310,6 +3320,11 @@
           "24h": 1000,
           "72h": 2000,
           "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
         }
       },
       "notes": "Doom's side is cited from this record. Superman's side is not in the bank yet: before scripting, cite his strongest feat and any weakness to magic from a verified DC record. Counterpoint to say aloud: Doom's power here is the Sorcerer Supreme's, fuelled by drained Latverians."
@@ -3347,7 +3362,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -3360,7 +3375,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "Film-tied arm of the 2D test. Strange gave the title on a promise; never say Doom stole it (canon cautions)."
     },
@@ -3395,7 +3411,7 @@
       "success": {
         "format": "Short",
         "baseline": {
-          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
           "views_72h": null,
           "source": "docs/MEASURES_OF_SUCCESS.md"
         },
@@ -3408,7 +3424,8 @@
           "24h": 25000,
           "72h": 30000,
           "7d": 50000
-        }
+        },
+        "eval_id": "EVAL-003"
       },
       "notes": "A loss explained in a new light. The title already gives away his death, so the death is the answer stated early and the late turn is the price he keeps from her. Put the spoiler line first in the description. Imply Valeria's death; never show it. Say goddaughter, and keep the film's Valeria (his wife) clearly separate."
     }
