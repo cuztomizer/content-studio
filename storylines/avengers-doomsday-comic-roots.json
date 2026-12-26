@@ -1,0 +1,3464 @@
+{
+  "schema_version": "1.0.0",
+  "id": "avengers-doomsday-comic-roots",
+  "prefix": "adroots",
+  "title": "Avengers: Doomsday (2026 film) and the comics behind each beat",
+  "publisher": "Marvel",
+  "continuity": "Film: the MCU's last three Earths (616, 828 and 10005). Comics: Earth-616 and Earth-1610 in Time Runs Out and Secret Wars (2015), plus older Earth-616 Doom, Fantastic Four, Captain America, Thor and Iron Man issues.",
+  "logline": "Doctor Doom poses as an ally to three dying universes, then uses Loki's stolen heart and a child's sacrifice to fuse the last two into Battleworld, his own world.",
+  "researched_on": "2026-12-26",
+  "updated_on": "2026-12-26",
+  "issues": [
+    {
+      "key": "ff5",
+      "series": "Fantastic Four",
+      "volume_year": 1961,
+      "number": "5",
+      "issue_title": "Prisoners of Doctor Doom!",
+      "on_sale": "1962-04-10",
+      "cover_date": "1962-07",
+      "writers": [
+        "Stan Lee"
+      ],
+      "artists": [
+        "Jack Kirby",
+        "Joe Sinnott"
+      ],
+      "role": "prelude",
+      "reading_order": 1,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_1_5",
+        "https://en.wikipedia.org/wiki/Doctor_Doom",
+        "https://www.comics.org/issue/17043/",
+        "https://www.marvel.com/comics/issue/121876"
+      ],
+      "note": "Doom's first appearance. Marvel.com has no page for the 1962 printing; its page for the 2025 facsimile reprint lists the same creators. GCD's on-sale day comes from US Copyright Office records."
+    },
+    {
+      "key": "ffa2",
+      "series": "Fantastic Four Annual",
+      "volume_year": 1963,
+      "number": "2",
+      "issue_title": "The Fantastic Origin of Doctor Doom!",
+      "on_sale": "1964-07-02",
+      "cover_date": "1964-09",
+      "writers": [
+        "Stan Lee"
+      ],
+      "artists": [
+        "Jack Kirby",
+        "Chic Stone"
+      ],
+      "role": "prelude",
+      "reading_order": 2,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2",
+        "https://www.marvel.com/comics/issue/8698/fantastic_four_annual_1963_2",
+        "https://en.wikipedia.org/wiki/Doctor_Doom",
+        "https://www.comics.org/issue/18070/",
+        "https://comicvine.gamespot.com/fantastic-four-annual-the-fantastic-origin-of-doctor-doom/4000-6838/"
+      ],
+      "note": "The cover month is soft: Marvel.com and Marvel Database give September 1964, while GCD brackets [October] 1964 because the issue prints no date. GCD's July 2, 1964 on-sale day comes from Copyright Office records. Marvel.com's issue page (read 2026-12-26) lists it as readable in the Marvel Comics app; not yet confirmed in the app."
+    },
+    {
+      "key": "cap180",
+      "series": "Captain America",
+      "volume_year": 1968,
+      "number": "180",
+      "issue_title": "The Coming of the Nomad!",
+      "on_sale": "1974-09-10",
+      "cover_date": "1974-12",
+      "writers": [
+        "Steve Englehart"
+      ],
+      "artists": [
+        "Sal Buscema",
+        "Vince Colletta"
+      ],
+      "role": "prelude",
+      "reading_order": 3,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Captain_America_Vol_1_180",
+        "https://en.wikipedia.org/wiki/Nomad_(comics)",
+        "https://www.comics.org/issue/28009/",
+        "https://www.marvel.com/comics/issue/7561/captain_america_1968_180"
+      ]
+    },
+    {
+      "key": "ff280",
+      "series": "Fantastic Four",
+      "volume_year": 1961,
+      "number": "280",
+      "issue_title": "Tell Them All They Love Must Die",
+      "on_sale": "1985-04-16",
+      "cover_date": "1985-07",
+      "writers": [
+        "John Byrne"
+      ],
+      "artists": [
+        "John Byrne",
+        "Jerry Ordway"
+      ],
+      "role": "prelude",
+      "reading_order": 4,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_1_280",
+        "https://www.looper.com/2348773/avengers-doomsday-easter-eggs-marvel/",
+        "https://en.wikipedia.org/wiki/Invisible_Woman",
+        "https://www.comics.org/issue/40220/",
+        "https://www.marvel.com/comics/issue/13095/fantastic_four_1961_280",
+        "https://www.comics.org/issue/868065/"
+      ],
+      "note": "on_sale is the newsstand day, where GCD's newsstand edition and Marvel Database agree. GCD's direct edition, citing Amazing Heroes #68, puts it in comic shops on March 26, 1985. GCD ends the title with an ellipsis."
+    },
+    {
+      "key": "ff281",
+      "series": "Fantastic Four",
+      "volume_year": 1961,
+      "number": "281",
+      "issue_title": "With Malice Towards All!",
+      "on_sale": "1985-05-10",
+      "cover_date": "1985-08",
+      "writers": [
+        "John Byrne"
+      ],
+      "artists": [
+        "John Byrne",
+        "Jerry Ordway"
+      ],
+      "role": "prelude",
+      "reading_order": 5,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_1_281",
+        "https://www.comics.org/issue/40329/",
+        "https://www.marvel.com/comics/issue/13096/fantastic_four_1961_281",
+        "https://www.comics.org/issue/1032627/"
+      ],
+      "note": "The newsstand day is disputed and counts as unverified: GCD says May 10, 1985 and Marvel Database May 14. Comic shops had it on April 23, 1985 (GCD direct edition, from Amazing Heroes #70). GCD also credits Al Vey with background inks."
+    },
+    {
+      "key": "thor390",
+      "series": "Thor",
+      "volume_year": 1966,
+      "number": "390",
+      "issue_title": "The Hero and the Hammer!",
+      "on_sale": "1987-12-29",
+      "cover_date": "1988-04",
+      "writers": [
+        "Tom DeFalco"
+      ],
+      "artists": [
+        "Ron Frenz",
+        "Brett Breeding"
+      ],
+      "role": "prelude",
+      "reading_order": 6,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Thor_Vol_1_390",
+        "https://www.comics.org/issue/44351/",
+        "https://www.marvel.com/comics/issue/11718/thor_1966_390"
+      ]
+    },
+    {
+      "key": "im1",
+      "series": "Iron Man",
+      "volume_year": 1998,
+      "number": "1",
+      "issue_title": "Looking Forward.",
+      "on_sale": "1997-12-10",
+      "cover_date": "1998-02",
+      "writers": [
+        "Kurt Busiek"
+      ],
+      "artists": [
+        "Sean Chen",
+        "Eric Cannon"
+      ],
+      "role": "prelude",
+      "reading_order": 7,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Iron_Man_Vol_3_1",
+        "https://marvel.fandom.com/wiki/Stark_Solutions_(Earth-616)",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-stark-solutions-pod-challenges-the-superior-iron-man-theory---spoilers-a231656",
+        "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/",
+        "https://www.comics.org/issue/63574/",
+        "https://www.marvel.com/comics/issue/37769/iron_man_1998_1"
+      ]
+    },
+    {
+      "key": "ff54",
+      "series": "Fantastic Four",
+      "volume_year": 1998,
+      "number": "54",
+      "issue_title": "A Choice of Dooms!",
+      "on_sale": "2002-04-10",
+      "cover_date": "2002-06",
+      "writers": [
+        "Rafael Marín (plot)",
+        "Carlos Pacheco (plot)",
+        "Karl Kesel (dialogue)"
+      ],
+      "artists": [
+        "Mark Bagley",
+        "Al Vey",
+        "Scott Koblish"
+      ],
+      "role": "prelude",
+      "reading_order": 8,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_3_54",
+        "https://marvel.fandom.com/wiki/Valeria_Richards_(Earth-616)",
+        "https://www.comics.org/issue/97916/",
+        "https://www.marvel.com/comics/issue/15576/fantastic_four_1998_54"
+      ],
+      "note": "GCD prints the title without the exclamation mark."
+    },
+    {
+      "key": "ff67",
+      "series": "Fantastic Four",
+      "volume_year": 1998,
+      "number": "67",
+      "issue_title": "Under Her Skin",
+      "on_sale": "2003-03-26",
+      "cover_date": "2003-05",
+      "writers": [
+        "Mark Waid"
+      ],
+      "artists": [
+        "Mike Wieringo",
+        "Karl Kesel"
+      ],
+      "role": "prelude",
+      "reading_order": 9,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_3_67",
+        "https://en.wikipedia.org/wiki/Doctor_Doom",
+        "https://www.comics.org/issue/128649/",
+        "https://www.marvel.com/comics/issue/15590/fantastic_four_1998_67"
+      ]
+    },
+    {
+      "key": "ff68",
+      "series": "Fantastic Four",
+      "volume_year": 1998,
+      "number": "68",
+      "issue_title": "Unthinkable: Part One",
+      "on_sale": "2003-04-23",
+      "cover_date": "2003-06",
+      "writers": [
+        "Mark Waid"
+      ],
+      "artists": [
+        "Mike Wieringo",
+        "Karl Kesel"
+      ],
+      "role": "prelude",
+      "reading_order": 10,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/128650/",
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_3_68"
+      ]
+    },
+    {
+      "key": "ff69",
+      "series": "Fantastic Four",
+      "volume_year": 1998,
+      "number": "69",
+      "issue_title": "Unthinkable: Part Two",
+      "on_sale": "2003-05-28",
+      "cover_date": "2003-07",
+      "writers": [
+        "Mark Waid"
+      ],
+      "artists": [
+        "Mike Wieringo",
+        "Karl Kesel"
+      ],
+      "role": "prelude",
+      "reading_order": 11,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_3_69",
+        "https://marvel.fandom.com/wiki/Haazareth_Three_(Earth-616)",
+        "https://www.comics.org/issue/128651/",
+        "https://www.marvel.com/comics/issue/15592/fantastic_four_1998_69"
+      ]
+    },
+    {
+      "key": "ff70",
+      "series": "Fantastic Four",
+      "volume_year": 1998,
+      "number": "70",
+      "issue_title": "Unthinkable: Part Three",
+      "on_sale": "2003-06-25",
+      "cover_date": "2003-08",
+      "writers": [
+        "Mark Waid"
+      ],
+      "artists": [
+        "Mike Wieringo",
+        "Lary Stucker"
+      ],
+      "role": "prelude",
+      "reading_order": 12,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/128652/",
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_3_70"
+      ]
+    },
+    {
+      "key": "ff500",
+      "series": "Fantastic Four",
+      "volume_year": 1998,
+      "number": "500",
+      "issue_title": "Unthinkable: Part Four",
+      "on_sale": "2003-07-09",
+      "cover_date": "2003-09",
+      "writers": [
+        "Mark Waid"
+      ],
+      "artists": [
+        "Mike Wieringo",
+        "Karl Kesel"
+      ],
+      "role": "prelude",
+      "reading_order": 13,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_3_500",
+        "https://en.wikipedia.org/wiki/Doctor_Doom",
+        "https://www.comics.org/issue/165593/",
+        "https://www.marvel.com/comics/issue/12854/fantastic_four_1998_500"
+      ],
+      "note": "Marvel.com also lists Lary Stucker (spelled Larry there) as an inker; GCD and Marvel Database credit only Karl Kesel. Stucker inked #70."
+    },
+    {
+      "key": "mthor1",
+      "series": "The Mighty Thor",
+      "volume_year": 2011,
+      "number": "1",
+      "issue_title": "The Silence",
+      "on_sale": "2011-04-27",
+      "cover_date": "2011-06",
+      "writers": [
+        "Matt Fraction"
+      ],
+      "artists": [
+        "Olivier Coipel",
+        "Mark Morales"
+      ],
+      "role": "prelude",
+      "reading_order": 14,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Mighty_Thor_Vol_1_1",
+        "https://nerdist.com/article/avengers-doomsday-world-heart-explained-loki-marvel-cinematic-universe/",
+        "https://thedirect.com/article/avengers-doomsday-world-heart-marvel-galactus-seed-beyonders",
+        "https://www.comics.org/issue/824415/",
+        "https://www.marvel.com/comics/issue/38213/the_mighty_thor_2011_1"
+      ],
+      "note": "GCD gives the story title as The Galactus Seed 1: The Silence."
+    },
+    {
+      "key": "fear7",
+      "series": "Fear Itself",
+      "volume_year": 2011,
+      "number": "7",
+      "issue_title": "Thor's Day",
+      "on_sale": "2011-10-19",
+      "cover_date": "2011-12",
+      "writers": [
+        "Matt Fraction"
+      ],
+      "artists": [
+        "Stuart Immonen",
+        "Wade von Grawbadger",
+        "Dexter Vines"
+      ],
+      "role": "prelude",
+      "reading_order": 15,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fear_Itself_Vol_1_7",
+        "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)",
+        "https://www.comics.org/issue/887160/",
+        "https://www.marvel.com/comics/issue/38028/fear_itself_2010_7"
+      ],
+      "note": "Marvel.com files the series as Fear Itself (2010), so search the Marvel app under that name. GCD lists the story as Fear Itself 7: Thor's Day."
+    },
+    {
+      "key": "na1",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "1",
+      "issue_title": "Memento Mori",
+      "on_sale": "2013-01-02",
+      "cover_date": "2013-03",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Steve Epting",
+        "Rick Magyar"
+      ],
+      "role": "prelude",
+      "reading_order": 16,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_1",
+        "https://www.marvel.com/comics/issue/43512/new_avengers_2013_1",
+        "https://www.comics.org/issue/1039533/"
+      ],
+      "note": "Marvel.com's issue page (read 2026-12-26) lists it as readable in the Marvel Comics app; not yet confirmed in the app."
+    },
+    {
+      "key": "na21",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "21",
+      "issue_title": "The Bomb",
+      "on_sale": "2014-07-30",
+      "cover_date": "2014-09",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Valerio Schiti",
+        "Salvador Larroca"
+      ],
+      "role": "prelude",
+      "reading_order": 17,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_21",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_22",
+        "https://www.comics.org/issue/1245367/",
+        "https://www.marvel.com/comics/issue/48791/new_avengers_2013_21"
+      ]
+    },
+    {
+      "key": "na31",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "31",
+      "issue_title": "Rabum Alal",
+      "on_sale": "2015-03-11",
+      "cover_date": "2015-05",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Kev Walker"
+      ],
+      "role": "prelude",
+      "reading_order": 18,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_31",
+        "https://www.marvel.com/comics/issue/52265/new_avengers_2013_31",
+        "https://www.comics.org/issue/1328095/"
+      ],
+      "note": "Marvel.com's issue page (read 2026-12-26) lists it as readable in the Marvel Comics app; not yet confirmed in the app."
+    },
+    {
+      "key": "na33",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "33",
+      "issue_title": "In Latveria, the Flowers Die in Summer",
+      "on_sale": "2015-04-29",
+      "cover_date": "2015-06",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Mike Deodato"
+      ],
+      "role": "core",
+      "reading_order": 19,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+        "https://www.cbr.com/new-avengers-33/",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/33",
+        "https://retcon-punch.com/2015/05/06/avengers-44new-avengers-33/",
+        "https://www.comics.org/issue/1343042/",
+        "https://www.marvel.com/comics/issue/52267/new_avengers_2013_33"
+      ],
+      "note": "Marvel.com wrongly credits Kev Walker; GCD and Marvel Database credit Mike Deodato (see canon_cautions). Marvel.com's issue page (read 2026-12-26) lists it as readable in the Marvel Comics app; not yet confirmed in the app."
+    },
+    {
+      "key": "av44",
+      "series": "Avengers",
+      "volume_year": 2012,
+      "number": "44",
+      "issue_title": "One Was Life, One Was Death",
+      "on_sale": "2015-04-29",
+      "cover_date": "2015-06",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Stefano Caselli (pages 7-26)",
+        "Kev Walker (pages 1-6 and 27-37)"
+      ],
+      "role": "core",
+      "reading_order": 20,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_44",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/avengers-(2012)/44",
+        "https://www.cbr.com/avengers-44/",
+        "https://www.comics.org/issue/1343036/",
+        "https://www.marvel.com/comics/issue/48398/avengers_2012_44"
+      ],
+      "note": "Marvel.com wrongly credits Mike Deodato. GCD files the run as Avengers (2013 series) by cover date; Marvel.com and Marvel Database call it Avengers (2012). Marvel.com's issue page (read 2026-12-26) lists it as readable in the Marvel Comics app; not yet confirmed in the app."
+    },
+    {
+      "key": "sw01",
+      "series": "Secret Wars",
+      "volume_year": 2015,
+      "number": "1",
+      "issue_title": "The End Times",
+      "on_sale": "2015-05-06",
+      "cover_date": "2015-07",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Esad Ribić"
+      ],
+      "role": "core",
+      "reading_order": 21,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1352220/",
+        "https://www.marvel.com/comics/issue/52447/secret_wars_2015_1",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_1"
+      ],
+      "note": "Marvel.com's issue page (read 2026-12-26) lists it as readable in the Marvel Comics app; not yet confirmed in the app."
+    },
+    {
+      "key": "sw02",
+      "series": "Secret Wars",
+      "volume_year": 2015,
+      "number": "2",
+      "issue_title": "Doom Messiah",
+      "on_sale": "2015-05-13",
+      "cover_date": "2015-07",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Esad Ribić"
+      ],
+      "role": "core",
+      "reading_order": 22,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1353563/",
+        "https://www.marvel.com/comics/issue/52450/secret_wars_2015_2",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_2"
+      ],
+      "note": "Marvel.com's issue page (read 2026-12-26) lists it as readable in the Marvel Comics app; not yet confirmed in the app."
+    },
+    {
+      "key": "phulk1",
+      "series": "Planet Hulk",
+      "volume_year": 2015,
+      "number": "1",
+      "issue_title": "Part One: The Oath",
+      "on_sale": "2015-05-20",
+      "cover_date": "2015-07",
+      "writers": [
+        "Sam Humphries"
+      ],
+      "artists": [
+        "Marc Laming"
+      ],
+      "role": "tie-in",
+      "reading_order": 23,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Planet_Hulk_Vol_1_1",
+        "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/",
+        "https://www.comics.org/issue/1357251/",
+        "https://www.marvel.com/comics/issue/52333/planet_hulk_2015_1"
+      ]
+    },
+    {
+      "key": "sw03",
+      "series": "Secret Wars",
+      "volume_year": 2015,
+      "number": "3",
+      "issue_title": "The Eye of Doom",
+      "on_sale": "2015-06-03",
+      "cover_date": "2015-08",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Esad Ribić"
+      ],
+      "role": "epilogue",
+      "reading_order": 24,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1384511/",
+        "https://www.marvel.com/comics/issue/52451/secret_wars_2015_3",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_3"
+      ],
+      "note": "The role is relative to the film, which stops where Battleworld begins; in the comic this is a core chapter."
+    },
+    {
+      "key": "thors1",
+      "series": "Thors",
+      "volume_year": 2015,
+      "number": "1",
+      "on_sale": "2015-06-17",
+      "cover_date": "2015-08",
+      "writers": [
+        "Jason Aaron"
+      ],
+      "artists": [
+        "Chris Sprouse",
+        "Karl Story"
+      ],
+      "role": "tie-in",
+      "reading_order": 25,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Thors_Vol_1_1",
+        "https://www.comics.org/issue/1420639/",
+        "https://www.marvel.com/comics/issue/52824/thors_2015_1"
+      ],
+      "note": "No story title recorded: GCD's title was indexed from a Mexican edition, and Marvel Database lists none."
+    },
+    {
+      "key": "sw04",
+      "series": "Secret Wars",
+      "volume_year": 2015,
+      "number": "4",
+      "issue_title": "All the Angels Sing, All the Devils Dance",
+      "on_sale": "2015-07-01",
+      "cover_date": "2015-09",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Esad Ribić"
+      ],
+      "role": "epilogue",
+      "reading_order": 26,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1430807/",
+        "https://www.marvel.com/comics/issue/52452/secret_wars_2015_4",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_4"
+      ],
+      "note": "The role is relative to the film; in the comic this is a core chapter. Marvel.com's issue page (read 2026-12-26) lists it as readable in the Marvel Comics app; not yet confirmed in the app."
+    },
+    {
+      "key": "sw05",
+      "series": "Secret Wars",
+      "volume_year": 2015,
+      "number": "5",
+      "issue_title": "Owen Reece Died For Our Sins",
+      "on_sale": "2015-08-12",
+      "cover_date": "2015-10",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Esad Ribić"
+      ],
+      "role": "epilogue",
+      "reading_order": 27,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1447147/",
+        "https://www.marvel.com/comics/issue/52453/secret_wars_2015_5",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_5"
+      ],
+      "note": "The role is relative to the film; in the comic this is a core chapter. It holds the flashback of how Doom and the Molecule Man killed the Beyonders."
+    },
+    {
+      "key": "loki17",
+      "series": "Loki: Agent of Asgard",
+      "volume_year": 2014,
+      "number": "17",
+      "issue_title": "Out The Gate You Go And Never Stop",
+      "on_sale": "2015-08-19",
+      "cover_date": "2015-10",
+      "writers": [
+        "Al Ewing"
+      ],
+      "artists": [
+        "Lee Garbett"
+      ],
+      "role": "tie-in",
+      "reading_order": 28,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Loki:_Agent_of_Asgard_Vol_1_17",
+        "https://en.wikipedia.org/wiki/Loki_(Marvel_Comics)",
+        "https://www.comics.org/issue/1448744/",
+        "https://www.marvel.com/comics/issue/52051/loki_agent_of_asgard_2014_17"
+      ],
+      "note": "Listed by publication date. Marvel.com's blurb sets it as the Marvel Universe ends, so in reading order it likely sits before Battleworld (inferred)."
+    },
+    {
+      "key": "sw06",
+      "series": "Secret Wars",
+      "volume_year": 2015,
+      "number": "6",
+      "issue_title": "We Raise Them Up... Just So We Can Pull Them Down",
+      "on_sale": "2015-10-07",
+      "cover_date": "2015-12",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Esad Ribić"
+      ],
+      "role": "epilogue",
+      "reading_order": 29,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1466247/",
+        "https://www.marvel.com/comics/issue/52454/secret_wars_2015_6",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_6"
+      ],
+      "note": "The role is relative to the film; in the comic this is a core chapter. Cited here for the Shield."
+    },
+    {
+      "key": "sw08",
+      "series": "Secret Wars",
+      "volume_year": 2015,
+      "number": "8",
+      "issue_title": "Under Siege",
+      "on_sale": "2015-12-09",
+      "cover_date": "2016-02",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Esad Ribić"
+      ],
+      "role": "epilogue",
+      "reading_order": 30,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1508879/",
+        "https://www.marvel.com/comics/issue/52456/secret_wars_2015_8",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_8"
+      ],
+      "note": "The role is relative to the film; in the comic this is a core chapter. Marvel.com's issue page (read 2026-12-26) lists it as readable in the Marvel Comics app; not yet confirmed in the app."
+    },
+    {
+      "key": "sw09",
+      "series": "Secret Wars",
+      "volume_year": 2015,
+      "number": "9",
+      "issue_title": "Beyond",
+      "on_sale": "2016-01-13",
+      "cover_date": "2016-03",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Esad Ribić"
+      ],
+      "role": "epilogue",
+      "reading_order": 31,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1524759/",
+        "https://www.marvel.com/comics/issue/57620/secret_wars_2015_9",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_9"
+      ],
+      "note": "The role is relative to the film; in the comic this is a core chapter. Marvel.com's issue page (read 2026-12-26) lists it as readable in the Marvel Comics app; not yet confirmed in the app."
+    },
+    {
+      "key": "iim1",
+      "series": "Infamous Iron Man",
+      "volume_year": 2016,
+      "number": "1",
+      "on_sale": "2016-10-19",
+      "cover_date": "2016-12",
+      "writers": [
+        "Brian Michael Bendis"
+      ],
+      "artists": [
+        "Alex Maleev"
+      ],
+      "role": "epilogue",
+      "reading_order": 32,
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Infamous_Iron_Man_Vol_1_1",
+        "https://en.wikipedia.org/wiki/Infamous_Iron_Man",
+        "https://www.comics.org/issue/1609281/",
+        "https://www.marvel.com/comics/issue/61547/infamous_iron_man_2016_1"
+      ],
+      "note": "GCD gives the story title The Rise of Doom; Marvel Database lists none."
+    }
+  ],
+  "story_beats": [
+    {
+      "id": "adroots-ff5-b01",
+      "issue": "ff5",
+      "text": "Doctor Doom debuts, and a flashback names him as Reed Richards' classmate from college.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "doom",
+        "reed"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_1_5",
+        "https://en.wikipedia.org/wiki/Doctor_Doom"
+      ]
+    },
+    {
+      "id": "adroots-ffa2-b01",
+      "issue": "ffa2",
+      "text": "Doom's origin: a scholarship brings Victor von Doom to an American university, where he meets Reed Richards and a forbidden experiment of his blows up and leaves him scarred. Marvel Database calls the school State University, in Hegeman, New York.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "doom",
+        "reed"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2",
+        "https://en.wikipedia.org/wiki/Doctor_Doom"
+      ]
+    },
+    {
+      "id": "adroots-cap180-b01",
+      "issue": "cap180",
+      "text": "No longer Captain America after losing faith in his government, Steve Rogers goes back to fighting crime under a new name he picks for himself: Nomad, a hero who belongs to no nation.",
+      "kinds": [
+        "turn",
+        "set_piece"
+      ],
+      "picture": "Steve Rogers in his new Nomad identity, standing alone.",
+      "cast": [
+        "steve"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nomad_(comics)",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-easter-eggs-10-comic-book-references-and-links-to-the-wider-mcu-spoilers-a231598",
+        "https://www.complex.com/pop-culture/a/kevin-wong/avengers-doomsday-easter-eggs"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Steve's first appearance under the Nomad name."
+        }
+      ]
+    },
+    {
+      "id": "adroots-ff280-b01",
+      "issue": "ff280",
+      "text": "The Psycho-Man twists Sue Storm's mind into Malice, a cruel second self who uses the same powers to attack instead of protect.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "sue",
+        "psycho-man"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_1_280",
+        "https://www.looper.com/2348773/avengers-doomsday-easter-eggs-marvel/",
+        "https://en.wikipedia.org/wiki/Invisible_Woman"
+      ]
+    },
+    {
+      "id": "adroots-thor390-b01",
+      "issue": "thor390",
+      "text": "Steve Rogers lifts Thor's hammer for the first time in the comics.",
+      "kinds": [
+        "feat"
+      ],
+      "cast": [
+        "steve",
+        "thor"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Thor_Vol_1_390"
+      ]
+    },
+    {
+      "id": "adroots-im1-b01",
+      "issue": "im1",
+      "text": "After a Japanese firm takes over his old company, Tony Stark starts again with a new consulting business, Stark Solutions.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "tony",
+        "stark-solutions"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Stark_Solutions_(Earth-616)",
+        "https://www.inverse.com/entertainment/what-is-stark-solutions-tony-stark-variant-doomsday"
+      ]
+    },
+    {
+      "id": "adroots-ff54-b01",
+      "issue": "ff54",
+      "text": "Doom gives Reed and Sue's newborn daughter the name Valeria, after the woman he once loved.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "doom",
+        "valeria-richards",
+        "reed",
+        "sue"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Valeria_Richards_(Earth-616)"
+      ],
+      "sets_up": [
+        "adroots-ff67-b01"
+      ]
+    },
+    {
+      "id": "adroots-ff67-b01",
+      "issue": "ff67",
+      "text": "To win dark magic, Doom hands Valeria von Frazen, his first love, over to demons, and her body is remade into a suit of mystic armor shaped like his own.",
+      "kinds": [
+        "turn",
+        "death"
+      ],
+      "cast": [
+        "doom",
+        "valeria-von-frazen",
+        "haazareth"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_3_67",
+        "https://en.wikipedia.org/wiki/Doctor_Doom"
+      ],
+      "safe_framing": "Show Doom turning away as the light swallows her; never show the change itself."
+    },
+    {
+      "id": "adroots-ff69-b01",
+      "issue": "ff69",
+      "text": "The demons behind Doom's bargain appear in full: the Haazareth Three, powers tied to Mephisto.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "haazareth",
+        "doom"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Haazareth_Three_(Earth-616)"
+      ]
+    },
+    {
+      "id": "adroots-mthor1-b01",
+      "issue": "mthor1",
+      "text": "The Galactus Seed, a seed of world-making cosmic power that the comics also call a worldheart, makes its first appearance.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "galactus-seed",
+        "thor"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://nerdist.com/article/avengers-doomsday-world-heart-explained-loki-marvel-cinematic-universe/",
+        "https://thedirect.com/article/avengers-doomsday-world-heart-marvel-galactus-seed-beyonders",
+        "https://marvel.fandom.com/wiki/Mighty_Thor_Vol_1_1"
+      ]
+    },
+    {
+      "id": "adroots-fear7-b01",
+      "issue": "fear7",
+      "text": "Thor kills the Serpent and dies of his wounds in Odin's arms; he is brought back to life later.",
+      "kinds": [
+        "death",
+        "climax"
+      ],
+      "cast": [
+        "thor",
+        "serpent",
+        "odin"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fear_Itself_Vol_1_7",
+        "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)"
+      ],
+      "safe_framing": "Hold on Odin cradling his son; keep the wounds out of frame."
+    },
+    {
+      "id": "adroots-na21-b01",
+      "issue": "na21",
+      "text": "Faced with an incursion, the rest of the Illuminati will not destroy another Earth, so Namor sets off the bomb alone and wipes that world out; the group throws him out in the next issue.",
+      "kinds": [
+        "turn",
+        "set_piece"
+      ],
+      "picture": "Namor alone at the trigger, another Earth filling the sky above him.",
+      "cast": [
+        "namor",
+        "illuminati"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_21",
+        "https://marvel.com/articles/comics/follow-the-history-of-the-black-panther-pt-38",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_22"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Namor's hand on the detonator as the other Earth looms."
+        }
+      ]
+    },
+    {
+      "id": "adroots-na31-b01",
+      "issue": "na31",
+      "text": "The hidden god worshipped by the Black Swans, the cult that has been wrecking Earths, turns out to be Doom under the name Rabum Alal; he comes to recruit Doctor Strange with the Molecule Man at his side.",
+      "kinds": [
+        "reveal",
+        "set_piece"
+      ],
+      "picture": "Doom as Rabum Alal faces Doctor Strange, the Molecule Man beside him.",
+      "cast": [
+        "doom",
+        "strange",
+        "molecule-man",
+        "black-swans"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_31",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-appears-to-be-taking-inspiration-from-the-best-comic-book-version-of-doctor-doom---spoilers-a223829"
+      ],
+      "sets_up": [
+        "adroots-na33-b01"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Doom revealed as Rabum Alal in front of Strange."
+        }
+      ]
+    },
+    {
+      "id": "adroots-na33-b01",
+      "issue": "na33",
+      "text": "Doom lays out the truth to Strange: the bored Beyonders built every Molecule Man as one bomb spread across all realities, so Doom, guided by the Molecule Man, spent years killing Molecule Men world after world to ruin the plan, and those early deaths set the collisions off.",
+      "kinds": [
+        "reveal",
+        "set_piece"
+      ],
+      "picture": "Doom stands over a fallen Molecule Man while another world fades behind him.",
+      "cast": [
+        "doom",
+        "molecule-man",
+        "beyonders",
+        "strange"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://retcon-punch.com/2015/05/06/avengers-44new-avengers-33/",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-appears-to-be-taking-inspiration-from-the-best-comic-book-version-of-doctor-doom---spoilers-a223829",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Doom's account of hunting Molecule Men across realities."
+        }
+      ]
+    },
+    {
+      "id": "adroots-na33-b02",
+      "issue": "na33",
+      "text": "With Doctor Strange and the Molecule Man beside him, Doom faces the Beyonders and turns a weapon built from captured Molecule Men against them.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Doom, Strange and the Molecule Man stand before the towering Beyonders.",
+      "cast": [
+        "doom",
+        "strange",
+        "molecule-man",
+        "beyonders"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_5"
+      ],
+      "sets_up": [
+        "adroots-sw05-b01"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The three men facing the Beyonders."
+        }
+      ],
+      "counterpoint": "The weapon was the Beyonders' own design, and the Molecule Man held their power before Doom did."
+    },
+    {
+      "id": "adroots-sw01-b01",
+      "issue": "sw01",
+      "text": "The final incursion: Earth-616 and the Ultimate Earth-1610 crash together, and both universes are destroyed.",
+      "kinds": [
+        "climax",
+        "set_piece"
+      ],
+      "picture": "Two Earths fill one sky, touching, as everything below them breaks apart.",
+      "cast": [
+        "earth-616",
+        "earth-1610"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "https://thedirect.com/article/avengers-doomsday-source-material-changes"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The two planets meeting in the final incursion."
+        }
+      ]
+    },
+    {
+      "id": "adroots-sw02-b01",
+      "issue": "sw02",
+      "text": "Where the multiverse was, one patchwork planet now stands: Battleworld, built from pieces of dead worlds and ruled by God Emperor Doom.",
+      "kinds": [
+        "setup",
+        "set_piece"
+      ],
+      "picture": "God Emperor Doom on his throne above a planet stitched from broken worlds.",
+      "cast": [
+        "battleworld",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-ending-explained-bleak-140000238.html",
+        "https://www.denofgeek.com/movies/kevin-feige-confirms-marvel-comic-inspired-avengers-doomsday/"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The first full view of Battleworld or Doom's throne."
+        }
+      ]
+    },
+    {
+      "id": "adroots-sw02-b02",
+      "issue": "sw02",
+      "text": "Battleworld's police force is a corps of Thors, alternate versions of the thunder god who serve Doom and his sheriff, Doctor Strange.",
+      "kinds": [
+        "setup",
+        "set_piece"
+      ],
+      "picture": "A line of Thor variants, hammers raised, guarding Doom's city.",
+      "cast": [
+        "thor-corps",
+        "doom",
+        "strange"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://thetab.com/filmshrine/2026/12/17/did-thor-die-in-avengers-doomsday-explaining-that-fight-and-what-happens-in-the-comics/"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The Thor Corps gathered in uniform."
+        }
+      ]
+    },
+    {
+      "id": "adroots-phulk1-b01",
+      "issue": "phulk1",
+      "text": "On Battleworld, a gladiator version of Steve Rogers known as the Captain rides Devil Dinosaur across Greenland, the domain of Hulks, on a mission to free Bucky from the Red King.",
+      "kinds": [
+        "setup",
+        "set_piece"
+      ],
+      "picture": "The Captain rides a red T. rex, Devil Dinosaur, through Greenland's Hulk lands.",
+      "cast": [
+        "the-captain",
+        "devil-dinosaur",
+        "greenland",
+        "bucky",
+        "red-king"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Planet_Hulk_Vol_1_1",
+        "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The Captain on Devil Dinosaur."
+        }
+      ]
+    },
+    {
+      "id": "adroots-sw03-b01",
+      "issue": "sw03",
+      "text": "Strange reports to God Emperor Doom, and in front of a statue of the Molecule Man the two recall how Doom fought the Beyonders and saved pieces of the dying Earths to build Battleworld.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "strange",
+        "doom",
+        "molecule-man",
+        "battleworld"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_3",
+        "https://thedirect.com/article/avengers-doomsday-world-heart-marvel-galactus-seed-beyonders"
+      ]
+    },
+    {
+      "id": "adroots-sw04-b01",
+      "issue": "sw04",
+      "text": "On the Isle of Agamotto, Sheriff Strange tells the raft survivors that the Beyonders were behind the colliding universes, and that he and Doom killed them; Doom took their power, Strange did not.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "strange",
+        "doom",
+        "beyonders"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://spidermancrawlspace.com/?p=49303",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_4",
+        "https://www.marvel.com/articles/comics/secret-wars-and-battleworld-explained"
+      ]
+    },
+    {
+      "id": "adroots-sw04-b02",
+      "issue": "sw04",
+      "text": "Phoenix-powered Cyclops takes on God Emperor Doom and briefly has the upper hand, but Doom recovers and snaps his neck.",
+      "kinds": [
+        "fight",
+        "feat",
+        "death",
+        "set_piece"
+      ],
+      "picture": "Phoenix-fire Cyclops slams into God Emperor Doom above the Utopolis battlefield.",
+      "cast": [
+        "doom",
+        "cyclops"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_4",
+        "https://spidermancrawlspace.com/?p=49303"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Cyclops wreathed in Phoenix fire striking Doom."
+        }
+      ],
+      "safe_framing": "Cut on Doom's grip and the Phoenix fire going out; never show the neck.",
+      "counterpoint": "Cyclops landed the first blow; Doom only won once he recovered."
+    },
+    {
+      "id": "adroots-sw04-b03",
+      "issue": "sw04",
+      "text": "When Strange teleports the survivors to safety against Doom's wishes and taunts him that he fears Reed Richards, Doom kills him with a single blast of energy.",
+      "kinds": [
+        "death",
+        "turn",
+        "set_piece"
+      ],
+      "picture": "God Emperor Doom's blast strikes Sheriff Strange on the battlefield.",
+      "cast": [
+        "doom",
+        "strange",
+        "reed"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_4",
+        "https://spidermancrawlspace.com/?p=49303"
+      ],
+      "sets_up": [
+        "adroots-sw05-b02",
+        "adroots-sw09-b01"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Doom's blast hitting Strange."
+        }
+      ],
+      "safe_framing": "Show the flash and Strange's cloak falling; no body."
+    },
+    {
+      "id": "adroots-sw05-b01",
+      "issue": "sw05",
+      "text": "A flashback shows how Doom became God: the Molecule Man weapon kills the Beyonders, and the Earth-616 Molecule Man soaks up their power and pours it into Doom, who builds Battleworld.",
+      "kinds": [
+        "reveal",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "The Molecule Man channels blazing Beyonder power into Doom as the Beyonders fall.",
+      "cast": [
+        "molecule-man",
+        "doom",
+        "beyonders"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_5"
+      ],
+      "sets_up": [
+        "adroots-sw09-b03"
+      ],
+      "pays_off": [
+        "adroots-na33-b02"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The flashback panel of the power passing to Doom."
+        }
+      ]
+    },
+    {
+      "id": "adroots-sw05-b02",
+      "issue": "sw05",
+      "text": "Doom keeps the truth about Strange's death to himself and lets the raft survivors take the blame.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "strange"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_5"
+      ],
+      "sets_up": [
+        "adroots-sw09-b01"
+      ]
+    },
+    {
+      "id": "adroots-loki17-b01",
+      "issue": "loki17",
+      "text": "Loki, now calling himself the God of Stories, outlasts the end of the whole multiverse and makes his way into whatever comes after.",
+      "kinds": [
+        "aftermath",
+        "set_piece"
+      ],
+      "picture": "Loki, God of Stories, alone in the void where the multiverse used to be.",
+      "cast": [
+        "loki"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Loki_(Marvel_Comics)",
+        "https://thetab.com/filmshrine/2026/12/18/did-loki-really-die-in-avengers-doomsday-secret-wars-marvel/"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Loki after the multiverse ends."
+        }
+      ]
+    },
+    {
+      "id": "adroots-sw06-b01",
+      "issue": "sw06",
+      "text": "The Shield, the giant wall that keeps the Deadlands out of Doom's realm, turns out to be an enormous Ben Grimm.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "shield",
+        "ben"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)"
+      ]
+    },
+    {
+      "id": "adroots-sw08-b01",
+      "issue": "sw08",
+      "text": "Thanos defies God Emperor Doom to his face, and Doom kills him on the spot by tearing the bones out of his body.",
+      "kinds": [
+        "fight",
+        "feat",
+        "death",
+        "set_piece"
+      ],
+      "picture": "God Emperor Doom stands over Thanos on the battlefield outside Castle Doom.",
+      "cast": [
+        "doom",
+        "thanos"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_8",
+        "https://retcon-punch.com/2015/12/15/secret-wars-8/",
+        "https://www.marvel.com/articles/comics/secret-wars-and-battleworld-explained"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Doom and Thanos face to face before the kill."
+        }
+      ],
+      "safe_framing": "Cut on Doom's hand closing and Thanos falling; never show the pull or the bones.",
+      "counterpoint": "Thanos had no Infinity Stones here (Black Panther held the Gauntlet), and Doom held the Beyonders' power."
+    },
+    {
+      "id": "adroots-sw09-b01",
+      "issue": "sw09",
+      "text": "In the last battle Reed Richards tells Sue that Doom was the one who killed Strange.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "reed",
+        "sue",
+        "doom",
+        "strange"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_5"
+      ]
+    },
+    {
+      "id": "adroots-sw09-b02",
+      "issue": "sw09",
+      "text": "With most of his power stripped away by the Molecule Man so the fight is fair, Doom admits that Reed would have done better with it.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "reed",
+        "molecule-man"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_9"
+      ]
+    },
+    {
+      "id": "adroots-sw09-b03",
+      "issue": "sw09",
+      "text": "The Molecule Man takes the Beyonders' power from Doom and gives it to Reed Richards; Battleworld ends, and Reed starts rebuilding the multiverse.",
+      "kinds": [
+        "climax",
+        "turn",
+        "set_piece"
+      ],
+      "picture": "The Molecule Man passes the blazing power from Doom to Reed Richards.",
+      "cast": [
+        "molecule-man",
+        "reed",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://thedirect.com/article/avengers-doomsday-world-heart-marvel-galactus-seed-beyonders",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_9"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The power moving from Doom to Reed."
+        }
+      ]
+    },
+    {
+      "id": "adroots-sw09-b04",
+      "issue": "sw09",
+      "text": "Back in Latveria, Doom takes off his mask, finds his scarred face healed, and laughs.",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "doom"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)"
+      ]
+    },
+    {
+      "id": "adroots-iim1-b01",
+      "issue": "iim1",
+      "text": "After Secret Wars, Doom takes up the Iron Man name.",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "doom"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Infamous_Iron_Man",
+        "https://marvel.fandom.com/wiki/Infamous_Iron_Man_Vol_1_1"
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "id": "doom",
+      "kind": "character",
+      "on_air_name": "Doctor Doom",
+      "version": "Comics: Earth-616 Victor von Doom, God Emperor of Battleworld in Secret Wars (2015). Film: the Earth-828 sorcerer-king of Latveria, played by Robert Downey Jr.",
+      "aliases": [
+        "Victor von Doom",
+        "God Emperor Doom",
+        "Rabum Alal",
+        "Doom"
+      ],
+      "household_name": "Doctor Doom",
+      "wants": "Comics: to save what is left of reality and rule it. Film: to remake reality after losing his wife and son.",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "reed",
+      "kind": "character",
+      "on_air_name": "Reed Richards",
+      "aliases": [
+        "Mister Fantastic"
+      ],
+      "household_name": "Mister Fantastic",
+      "version": "Comics: Earth-616 Reed. Film: Earth-828 Reed, played by Pedro Pascal, who ends as Doom's herald.",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "sue",
+      "kind": "character",
+      "on_air_name": "Sue Storm",
+      "aliases": [
+        "Invisible Woman",
+        "Susan Richards",
+        "Malice"
+      ],
+      "household_name": "Invisible Woman",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "ben",
+      "kind": "character",
+      "on_air_name": "Ben Grimm",
+      "aliases": [
+        "the Thing"
+      ],
+      "household_name": "the Thing"
+    },
+    {
+      "id": "steve",
+      "kind": "character",
+      "on_air_name": "Steve Rogers",
+      "aliases": [
+        "Captain America",
+        "Nomad"
+      ],
+      "household_name": "Captain America",
+      "version": "Comics: Earth-616 Steve. Film: the Endgame Steve, living on Earth-828, who ends as the pit fighter Nomad.",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "the-captain",
+      "kind": "character",
+      "on_air_name": "the Captain",
+      "version": "Planet Hulk (2015): a gladiator Steve Rogers on Battleworld.",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Captain America",
+        "link": "a gladiator Steve Rogers from Battleworld's land of Hulks"
+      }
+    },
+    {
+      "id": "devil-dinosaur",
+      "kind": "character",
+      "on_air_name": "Devil Dinosaur",
+      "household_name": null,
+      "note": "A red T. rex. Den of Geek reads the post-credits red dinosaurs as a nod to him."
+    },
+    {
+      "id": "bucky",
+      "kind": "character",
+      "on_air_name": "Bucky Barnes",
+      "aliases": [
+        "Winter Soldier"
+      ],
+      "household_name": "Bucky"
+    },
+    {
+      "id": "red-king",
+      "kind": "character",
+      "on_air_name": "the Red King",
+      "household_name": null
+    },
+    {
+      "id": "greenland",
+      "kind": "place",
+      "on_air_name": "Greenland",
+      "note": "Battleworld's domain of Hulks in Planet Hulk (2015)."
+    },
+    {
+      "id": "thor",
+      "kind": "character",
+      "on_air_name": "Thor",
+      "aliases": [
+        "Odinson"
+      ],
+      "household_name": "Thor",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "thor-corps",
+      "kind": "team",
+      "on_air_name": "the Thor Corps",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Thor",
+        "link": "a police force made of alternate Thors"
+      }
+    },
+    {
+      "id": "odin",
+      "kind": "character",
+      "on_air_name": "Odin",
+      "household_name": "Odin"
+    },
+    {
+      "id": "serpent",
+      "kind": "character",
+      "on_air_name": "the Serpent",
+      "household_name": null
+    },
+    {
+      "id": "tony",
+      "kind": "character",
+      "on_air_name": "Tony Stark",
+      "aliases": [
+        "Iron Man"
+      ],
+      "household_name": "Iron Man",
+      "version": "Comics: Earth-616 Tony. Film: a Tony Stark variant played by Robert Downey Jr. who survives a dead universe.",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "stark-solutions",
+      "kind": "team",
+      "on_air_name": "Stark Solutions",
+      "note": "Tony's consulting firm in the comics; the name is stamped on the film's escape craft."
+    },
+    {
+      "id": "loki",
+      "kind": "character",
+      "on_air_name": "Loki",
+      "aliases": [
+        "God of Stories"
+      ],
+      "household_name": "Loki",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "molecule-man",
+      "kind": "character",
+      "on_air_name": "the Molecule Man",
+      "aliases": [
+        "Owen Reece"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Doctor Doom",
+        "link": "the man whose power made Doctor Doom a god"
+      },
+      "note": "Not in the film. Nerdist says the film gives his story role to Loki.",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": false,
+        "source": "https://nerdist.com/article/avengers-doomsday-world-heart-explained-loki-marvel-cinematic-universe/",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "beyonders",
+      "kind": "team",
+      "on_air_name": "the Beyonders",
+      "aliases": [
+        "Ivory Kings"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Doctor Doom",
+        "link": "the gods Doctor Doom killed to take their power"
+      }
+    },
+    {
+      "id": "strange",
+      "kind": "character",
+      "on_air_name": "Doctor Strange",
+      "aliases": [
+        "Stephen Strange",
+        "Sheriff Strange"
+      ],
+      "household_name": "Doctor Strange",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://www.slashfilm.com/2348720/marvel-characters-captive-doctor-doom-avengers-doomsday/",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "cyclops",
+      "kind": "character",
+      "on_air_name": "Cyclops",
+      "aliases": [
+        "Scott Summers",
+        "Phoenix Cyclops"
+      ],
+      "version": "Earth-616 Cyclops powered by the Phoenix Force.",
+      "household_name": "Cyclops"
+    },
+    {
+      "id": "thanos",
+      "kind": "character",
+      "on_air_name": "Thanos",
+      "household_name": "Thanos"
+    },
+    {
+      "id": "namor",
+      "kind": "character",
+      "on_air_name": "Namor",
+      "household_name": null,
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "illuminati",
+      "kind": "team",
+      "on_air_name": "the Illuminati",
+      "household_name": null
+    },
+    {
+      "id": "black-swans",
+      "kind": "team",
+      "on_air_name": "the Black Swans",
+      "household_name": null
+    },
+    {
+      "id": "valeria-von-frazen",
+      "kind": "character",
+      "on_air_name": "Valeria von Frazen",
+      "household_name": null,
+      "note": "Doom's first love in the comics; never his wife."
+    },
+    {
+      "id": "valeria-richards",
+      "kind": "character",
+      "on_air_name": "Valeria Richards",
+      "household_name": null,
+      "note": "Reed and Sue's daughter in the comics."
+    },
+    {
+      "id": "haazareth",
+      "kind": "team",
+      "on_air_name": "the Haazareth Three",
+      "household_name": null,
+      "note": "Demons in the comics; the film's masked witches carry the name.",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "psycho-man",
+      "kind": "character",
+      "on_air_name": "the Psycho-Man",
+      "household_name": null
+    },
+    {
+      "id": "galactus-seed",
+      "kind": "object",
+      "on_air_name": "the Galactus Seed",
+      "aliases": [
+        "worldheart"
+      ],
+      "household_name": null
+    },
+    {
+      "id": "battleworld",
+      "kind": "place",
+      "on_air_name": "Battleworld",
+      "household_name": null,
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "earth-616",
+      "kind": "place",
+      "on_air_name": "Earth-616",
+      "household_name": null
+    },
+    {
+      "id": "earth-1610",
+      "kind": "place",
+      "on_air_name": "Earth-1610",
+      "aliases": [
+        "the Ultimate Universe"
+      ],
+      "household_name": null
+    },
+    {
+      "id": "shield",
+      "kind": "place",
+      "on_air_name": "the Shield",
+      "household_name": null,
+      "note": "The giant wall between Doom's realm and the Deadlands."
+    }
+  ],
+  "world_rules": [
+    {
+      "id": "adroots-rule-incursion-choice",
+      "rule": "When two Earths meet in an incursion, both universes end unless one of the two Earths is destroyed first. That is the choice the Illuminati could not make together.",
+      "issue": "na21",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_21",
+        "https://marvel.com/articles/comics/follow-the-history-of-the-black-panther-pt-38",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_22"
+      ]
+    },
+    {
+      "id": "adroots-rule-molecule-bombs",
+      "rule": "Every Molecule Man is a sliver of one being spread across all realities, built by the Beyonders as a bomb. When one dies, his universe dies with him, and those early deaths are what started the universes colliding.",
+      "issue": "na33",
+      "verification": "verified",
+      "sources": [
+        "https://retcon-punch.com/2015/05/06/avengers-44new-avengers-33/",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-appears-to-be-taking-inspiration-from-the-best-comic-book-version-of-doctor-doom---spoilers-a223829",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33"
+      ]
+    },
+    {
+      "id": "adroots-rule-beyonder-power",
+      "rule": "Doom's godhood is borrowed. The Beyonders' power sits in the Molecule Man, who channels it to Doom and can take it back and give it to someone else.",
+      "issue": "sw05",
+      "verification": "verified",
+      "sources": [
+        "https://thedirect.com/article/avengers-doomsday-world-heart-marvel-galactus-seed-beyonders",
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_9"
+      ]
+    }
+  ],
+  "canon_cautions": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "risk": "Calling Avengers: Doomsday a straight adaptation of Secret Wars.",
+        "what_the_issues_show": "The film takes only the frame of Secret Wars (2015) #1-2: incursions, a last collision and Doom remaking what survives as Battleworld. The three-Earth setup, the cannons, Loki and the World Heart are all new, and so is most of the cast.",
+        "issues": [
+          "sw01",
+          "sw02"
+        ],
+        "do_not_say": "Doomsday is the Secret Wars comic put on screen.",
+        "verification": "verified",
+        "sources": [
+          "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+          "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-ending-explained-bleak-140000238.html",
+          "https://www.denofgeek.com/movies/kevin-feige-confirms-marvel-comic-inspired-avengers-doomsday/"
+        ]
+      },
+      {
+        "risk": "Saying comics Doom caused the incursions the way film Doom does.",
+        "what_the_issues_show": "Not on purpose and not for revenge. The Beyonders built every Molecule Man as a bomb; Doom's years of killing Molecule Men to stop them are what set the collisions off, as a side effect of trying to save reality (New Avengers 2013 #33). His Black Swan cult did destroy Earths under the name Rabum Alal (#31), and he later killed the Beyonders (Secret Wars 2015 #5).",
+        "issues": [
+          "na31",
+          "na33",
+          "sw05"
+        ],
+        "do_not_say": "In the comics Doom destroyed the multiverse for revenge.",
+        "verification": "verified",
+        "sources": [
+          "https://retcon-punch.com/2015/05/06/avengers-44new-avengers-33/",
+          "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_31",
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+          "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)"
+        ]
+      },
+      {
+        "risk": "Saying the film confirms Doom is a Tony Stark variant.",
+        "what_the_issues_show": "It does not. Thor sees Tony's face and Doom boasts about killing Starks, nothing more, and Kevin Feige denies that Doom is any kind of Tony variant. In the comics Doom has his own scarred face, healed at the end of Secret Wars (2015) #9, and his only Iron Man link is taking the Iron Man name in Infamous Iron Man (2016).",
+        "issues": [
+          "ffa2",
+          "sw09",
+          "iim1"
+        ],
+        "do_not_say": "Doctor Doom is secretly Tony Stark.",
+        "verification": "verified",
+        "sources": [
+          "https://www.ibtimes.sg/avengers-doomsday-reveals-why-doctor-doom-has-been-killing-tony-stark-variants-across-multiverse-97721",
+          "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+          "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+          "https://en.wikipedia.org/wiki/Infamous_Iron_Man"
+        ]
+      },
+      {
+        "risk": "Saying Doom's wife Valeria and son Malachi come from the comics.",
+        "what_the_issues_show": "Comics Valeria von Frazen was Doom's first love, never his wife, and Doom himself gave her up to demons for magic (Fantastic Four 1998 #67). He later named Reed and Sue's daughter Valeria after her (#54). Malachi is new; Wikipedia says the name honors the late son of the rapper MF DOOM.",
+        "issues": [
+          "ff54",
+          "ff67"
+        ],
+        "do_not_say": "Doom lost his wife and son in the comics too.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_3_67",
+          "https://en.wikipedia.org/wiki/Doctor_Doom",
+          "https://marvel.fandom.com/wiki/Valeria_Richards_(Earth-616)",
+          "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+          "https://www.dexerto.com/tv-movies/mf-dooms-widow-thanks-marvel-for-honoring-their-late-son-in-avengers-doomsday-3438335"
+        ]
+      },
+      {
+        "risk": "Calling the Haazareth Doom's witches in the comics.",
+        "what_the_issues_show": "In the comics the Haazareth Three are demons tied to Mephisto who sold Doom magic in exchange for Valeria, first seen in full in Fantastic Four (1998) #69. The film turns them into his loyal masked coven, and the directors say Avengers: Secret Wars will say more.",
+        "issues": [
+          "ff67",
+          "ff69"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Haazareth_Three_(Earth-616)",
+          "https://comicbookmovie.com/avengers/avengers-doomsday/who-are-avengers-doomsdays-haazareth-three-the-russos-tease-dark-magic-and-answers-in-secret-wars-a231690"
+        ]
+      },
+      {
+        "risk": "Saying Steve Rogers has a son named James in the comics.",
+        "what_the_issues_show": "Not in the main comics. A teenage James Rogers, whose parents are Black Widow and Captain America, appears in Next Avengers: Heroes of Tomorrow, an animated film from 2008; the film's James is a new character whose mother is Peggy.",
+        "do_not_say": "In the comics Captain America's son James dies for Doom's spell.",
+        "verification": "verified",
+        "sources": [
+          "https://www.slashfilm.com/2337976/steve-rogers-son-marvel-movie-before-avengers-doomsday/",
+          "https://marvel.fandom.com/wiki/Next_Avengers:_Heroes_of_Tomorrow"
+        ]
+      },
+      {
+        "risk": "Treating the World Heart as a comics object, or saying Doom killed Loki in Secret Wars.",
+        "what_the_issues_show": "The World Heart was made up for the film; the nearest comics object is the Galactus Seed, also called a worldheart (The Mighty Thor 2011 #1). Comics Loki calls himself the God of Stories and outlives the end of the multiverse (Loki: Agent of Asgard); Doom never kills him there. Nerdist says the film gives Loki the Molecule Man's role.",
+        "issues": [
+          "mthor1",
+          "loki17"
+        ],
+        "do_not_say": "In Secret Wars, Doom tears out Loki's heart.",
+        "verification": "verified",
+        "sources": [
+          "https://nerdist.com/article/avengers-doomsday-world-heart-explained-loki-marvel-cinematic-universe/",
+          "https://thedirect.com/article/avengers-doomsday-world-heart-marvel-galactus-seed-beyonders",
+          "https://en.wikipedia.org/wiki/Loki_(Marvel_Comics)",
+          "https://thetab.com/filmshrine/2026/12/18/did-loki-really-die-in-avengers-doomsday-secret-wars-marvel/"
+        ]
+      },
+      {
+        "risk": "Saying Thor is gone for good.",
+        "what_the_issues_show": "Nobody knows for the films until Avengers: Secret Wars. In the comics Thor has died and come back before (Fear Itself 2011 #7), and Battleworld's police are a whole corps of Thors (Secret Wars 2015 #2; Thors 2015 #1).",
+        "issues": [
+          "fear7",
+          "sw02",
+          "thors1"
+        ],
+        "do_not_say": "Thor is dead forever.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Fear_Itself_Vol_1_7",
+          "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+          "https://thetab.com/filmshrine/2026/12/17/did-thor-die-in-avengers-doomsday-explaining-that-fight-and-what-happens-in-the-comics/"
+        ]
+      },
+      {
+        "risk": "Saying Nomad means Steve quit being Captain America, as in the comics.",
+        "what_the_issues_show": "In Captain America (1968) #180 Steve picks the name Nomad himself after losing faith in his country. In the film it is the name the arena crowd chants at Doom's prisoner.",
+        "issues": [
+          "cap180"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Nomad_(comics)",
+          "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-easter-eggs-10-comic-book-references-and-links-to-the-wider-mcu-spoilers-a231598",
+          "https://www.complex.com/pop-culture/a/kevin-wong/avengers-doomsday-easter-eggs"
+        ]
+      },
+      {
+        "risk": "Saying Stark Solutions and Earth-1438 both come from the comics.",
+        "what_the_issues_show": "Stark Solutions is real comics history: the consulting firm Tony starts in Iron Man (1998) #1, written by Kurt Busiek and drawn by Sean Chen. Earth-1438 has no comics history, and Nerdist says the number is only heard in the distress call.",
+        "issues": [
+          "im1"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Stark_Solutions_(Earth-616)",
+          "https://www.inverse.com/entertainment/what-is-stark-solutions-tony-stark-variant-doomsday",
+          "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/"
+        ]
+      },
+      {
+        "risk": "Saying Doom and Reed met at MIT.",
+        "what_the_issues_show": "Only the film sends them to MIT. In the comics Victor comes to an American university on a scholarship and meets Reed there (Fantastic Four Annual 1963 #2); the flashback in Fantastic Four (1961) #5 only calls Doom Reed's college classmate. Sources disagree on the school's name: Marvel Database says State University in Hegeman, New York, while ComicBookMovie, and Wikipedia's account of John Byrne's later retelling, say Empire State University. A script should say only college.",
+        "issues": [
+          "ff5",
+          "ffa2"
+        ],
+        "do_not_say": "In the comics Doom and Reed were roommates at MIT.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2",
+          "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_1_5",
+          "https://www.looper.com/2349171/avengers-doomsday-most-confusing-moments-explained/",
+          "https://www.complex.com/pop-culture/a/kevin-wong/avengers-doomsday-easter-eggs",
+          "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-easter-eggs-10-comic-book-references-and-links-to-the-wider-mcu-spoilers-a231598",
+          "https://en.wikipedia.org/wiki/Doctor_Doom"
+        ]
+      },
+      {
+        "risk": "Assuming outlets agree on who dies in the film.",
+        "what_the_issues_show": "They do not. Den of Geek and IBTimes say Magneto, Shang-Chi and Namor die or seem to die in the collision; The Direct lists them as unknown, and Looper's confusing-moments piece counts Shang-Chi and Gambit among the heroes alive in Doom's collection. Outlets also split on Ant-Man's Earth, on whether the witch kills Xavier or corrupts the Sentry through him, on M'Baku, and on who froze Sue. Treat only the deaths in the film links as settled.",
+        "verification": "verified",
+        "sources": [
+          "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/",
+          "https://thedirect.com/article/avengers-doomsday-who-dies-marvel-survives-fates",
+          "https://www.looper.com/2349171/avengers-doomsday-most-confusing-moments-explained/",
+          "https://www.looper.com/2348737/avengers-doomsday-ending-explained-doctor-doom-battleworld-tony-stark/",
+          "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+          "https://www.ibtimes.com.au/avengers-doomsday-ending-explained-doctor-doom-secret-wars-1881334"
+        ]
+      },
+      {
+        "risk": "Trusting Marvel.com's credits for the Time Runs Out finales.",
+        "what_the_issues_show": "Marvel.com swaps the artists: it lists Mike Deodato on Avengers (2012) #44 and Kev Walker on New Avengers (2013) #33. Marvel Database, Comic Book Roundup and CBR's reviews put Deodato on New Avengers #33 and Caselli with Walker on Avengers #44.",
+        "issues": [
+          "na33",
+          "av44"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://www.marvel.com/comics/issue/48398/avengers_2012_44",
+          "https://www.marvel.com/comics/issue/52267/new_avengers_2013_33",
+          "https://comicbookroundup.com/comic-books/reviews/marvel-comics/avengers-(2012)/44",
+          "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/33",
+          "https://www.cbr.com/new-avengers-33/",
+          "https://www.comics.org/issue/1343042/",
+          "https://www.comics.org/issue/1343036/"
+        ]
+      },
+      {
+        "risk": "Giving September 1, 1964 as the on-sale day of Fantastic Four Annual #2.",
+        "what_the_issues_show": "Marvel.com shows only the cover month. GCD, from 1964 Copyright Office records, and Marvel Database give July 2, 1964. The cover month is soft too: Marvel.com and Marvel Database say September 1964, GCD brackets it as [October] 1964 because no date is printed.",
+        "issues": [
+          "ffa2"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://www.marvel.com/comics/issue/8698/fantastic_four_annual_1963_2",
+          "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2",
+          "https://www.comics.org/issue/18070/"
+        ]
+      },
+      {
+        "risk": "Saying the Illuminati blew up another Earth together.",
+        "what_the_issues_show": "Only Namor did it. Black Panther could not press the trigger and the others refused; Namor pressed it alone (New Avengers 2013 #21), and the group sent him away (#22).",
+        "issues": [
+          "na21"
+        ],
+        "do_not_say": "The Illuminati destroyed an Earth to save their own.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_21",
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_22",
+          "https://marvel.com/articles/comics/follow-the-history-of-the-black-panther-pt-38"
+        ]
+      },
+      {
+        "risk": "Naming exactly what Doom tears out of Thanos in Secret Wars (2015) #8, or saying Doom first offered him a barony.",
+        "what_the_issues_show": "Sources disagree on the kill: Wikipedia and Marvel.com's Secret Wars recap say Doom pulls out Thanos's skeleton, while Slashfilm and Bam Smack Pow say his spine, as does the studio's Secret Wars bible. The barony offer before the kill appears only in Wikipedia's summary; Slashfilm instead has Thanos mocking Doom as a poor stand-in for a god. Until the panels are checked in the Marvel Comics app, say only that Thanos defied Doom and Doom killed him with his bare hands.",
+        "issues": [
+          "sw08"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+          "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+          "https://www.marvel.com/articles/comics/secret-wars-and-battleworld-explained",
+          "https://bamsmackpow.com/2015/12/12/secret-wars-battle-report-week-thirty-two/"
+        ]
+      }
+    ]
+  },
+  "doom_in_canon": {
+    "outcome": "mixed",
+    "summary": "Comics: Doom kills the Beyonders, takes their power and rules Battleworld as God, then loses it all to Reed in Secret Wars (2015) #9. The film ends with Doom winning outright.",
+    "beats": [
+      "adroots-sw05-b01",
+      "adroots-sw08-b01",
+      "adroots-sw09-b03"
+    ]
+  },
+  "ruled_out": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "pitch": "What If Thanos Killed God Emperor Doom?",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs posted this long-form on Dec 24, 2026 (docs/data.json).",
+        "video_id": "0v2dWr2G8ME"
+      },
+      {
+        "pitch": "What If Thanos Killed Doom? (Part 2)",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs posted it on Dec 23, 2026, and Multiverso mirrored it on Dec 26 (4VjWeHDVTtc).",
+        "video_id": "fsWdso-eUqg"
+      },
+      {
+        "pitch": "Gauntlet Thanos challenges God Emperor Doom",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs posted it on Dec 6, 2026 (docs/data.json).",
+        "video_id": "Ddh9TXTNwzU"
+      },
+      {
+        "pitch": "God Emperor Doom beats Thanos",
+        "reasons": [
+          "canon_fight",
+          "already_made"
+        ],
+        "evidence": "Secret Wars (2015) #8 already shows Doom killing Thanos with his bare hands, so a What-If where Doom wins is a recap, and Multiverse What Ifs posted God Emperor Doom vs Thanos & More on Dec 18, 2026 (docs/data.json).",
+        "video_id": "AYiLL7sJlVk"
+      },
+      {
+        "pitch": "Doom beats Phoenix Cyclops",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "Secret Wars (2015) #4 already shows Doom killing the Phoenix-powered Cyclops."
+      },
+      {
+        "pitch": "What If Phoenix Cyclops Killed Doom?",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs posted it on Dec 26, 2026 (docs/data.json).",
+        "video_id": "EgzfUnHHRzQ"
+      },
+      {
+        "pitch": "Doom kills Thor",
+        "reasons": [
+          "film_replay"
+        ],
+        "evidence": "Avengers: Doomsday already shows Doom killing Thor right after the unmasking."
+      },
+      {
+        "pitch": "Doom tears out Loki's heart",
+        "reasons": [
+          "film_replay"
+        ],
+        "evidence": "Avengers: Doomsday already makes this its inciting event."
+      },
+      {
+        "pitch": "Doom fuses the last two Earths into Battleworld",
+        "reasons": [
+          "film_replay"
+        ],
+        "evidence": "Both Avengers: Doomsday and Secret Wars (2015) #1-2 already do it."
+      },
+      {
+        "pitch": "Doom Watches Avengers: Doomsday",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs posted it on Dec 17, 2026, and Multiverso mirrored it (0ORXEo84NmE).",
+        "video_id": "VyQD1NWI8AY"
+      },
+      {
+        "pitch": "Superior Iron Man vs Doom",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs posted it on Dec 19, 2026 (docs/data.json).",
+        "video_id": "ciHaUrV5S-w"
+      },
+      {
+        "pitch": "Will Iron Man Meet Thanos's Fate?",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs already used the surviving Tony Stark on Battleworld angle on Dec 24, 2026.",
+        "video_id": "ghRLtht6IZo"
+      },
+      {
+        "pitch": "Red Hulk absorbs the Beyonders' power",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs posted it on Dec 24, 2026, so another stranger taking the power is a repeat.",
+        "video_id": "q8BsPm2faiE"
+      },
+      {
+        "pitch": "Doom vs the Beyonder",
+        "reasons": [
+          "already_made",
+          "canon_fight"
+        ],
+        "evidence": "Multiverse What Ifs posted it on Dec 21, 2026, and New Avengers (2013) #33 already shows Doom facing the Beyonders.",
+        "video_id": "5bUdCvK4R2w"
+      },
+      {
+        "pitch": "Doom vs Thor",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Nuvo Cuts posted it on Nov 30, 2026; the Thor card here asks why he froze, not who wins.",
+        "video_id": "FmJK6LEpt08"
+      },
+      {
+        "pitch": "Rune King Thor vs Doom",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs posted this Thor-against-Doom matchup on Dec 20, 2026.",
+        "video_id": "gal9mz0FYYo"
+      },
+      {
+        "pitch": "Doctor Doom vs the Scarlet Witch",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs posted it on Dec 12, 2026; the film's vault adds nothing new to that fight.",
+        "video_id": "4pQkJhFUY7g"
+      },
+      {
+        "pitch": "Hulk vs Doomsday",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Crossover Clash posted it on Dec 16, 2026 (docs/data.json).",
+        "video_id": "F3ZU7bJy8SA"
+      },
+      {
+        "pitch": "Thanos with the Infinity Stones loses a versus",
+        "reasons": [
+          "standing_rule"
+        ],
+        "evidence": "Crossover Clash's locked rule: Thanos with the Stones always wins."
+      }
+    ]
+  },
+  "screen_links": [
+    {
+      "id": "adroots-film-three-earths",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: incursions have left only three Earths, the Avengers' Earth-616, the Fantastic Four's Earth-828 and the Fox-era X-Men's Earth-10005, where the comics end on two.",
+      "beats": [
+        "adroots-sw01-b01"
+      ],
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "https://thedirect.com/article/avengers-doomsday-source-material-changes"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-opening-pod",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: as two Earths crash together in the opening, one tiny escape craft slips away during a crackling distress call, and the film keeps its pilot hidden until the last scene.",
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://www.looper.com/2349171/avengers-doomsday-most-confusing-moments-explained/",
+        "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/",
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-earth-1127",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: in an incursion between the X-Men's Earth-10005 and Earth-1127, Cyclops sends Wolverine and Deadpool across with an antimatter bomb. That world's Peter Parker, played by Tobey Maguire, stops them, but Magneto sets the bomb off himself and Earth-1127 dies with its Spider-Man.",
+      "beats": [
+        "adroots-na21-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.looper.com/2349171/avengers-doomsday-most-confusing-moments-explained/",
+        "https://thedirect.com/article/avengers-doomsday-who-dies-marvel-survives-fates"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-cannons",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: on Earth-828 Reed Richards asks Victor von Doom, his estranged college friend, for help with the giant plasma cannons the two built, meant to fire from all three Earths at one shared point and push the planets apart.",
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-ending-explained-bleak-140000238.html"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-steve-and-peggy",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Steve Rogers, Peggy Carter and their son James live quietly on Earth-828, where a Loki variant hid them from the TVA after Endgame. The Endgame Encore re-release added a scene of Loki at their door.",
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.looper.com/2349171/avengers-doomsday-most-confusing-moments-explained/",
+        "https://www.looper.com/2348737/avengers-doomsday-ending-explained-doctor-doom-battleworld-tony-stark/",
+        "https://www.looper.com/2279361/why-loki-visits-steve-rogers-peggy-carter-avengers-endgame-encore/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-teams-unite",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Steve leaves his family to help, and with Doom and the Fantastic Four he wins over Sam Wilson's Avengers and Yelena Belova's New Avengers on Earth-616; a speech from Thor brings the squads together.",
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.slashfilm.com/2348484/avengers-doomsday-thor-death-explained/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-cannon-teams",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: the heroes split up to place a cannon on each Earth. Namor grudgingly offers Talokan's vibranium core as one power source, and the team sent to the ruined Earth-10005 fights the surviving X-Men before they join.",
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.looper.com/2348737/avengers-doomsday-ending-explained-doctor-doom-battleworld-tony-stark/",
+        "https://thedirect.com/article/avengers-doomsdays-multiversal-cannons-power-source"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-loki-tree",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Thor and Steve find Loki dead and withered inside the World Tree at the End of Time, with a hole where his heart, the World Heart, used to be. The TVA lies in ruins, and the Mobius who greets them is one of Doom's witches in disguise.",
+      "beats": [
+        "adroots-loki17-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.slashfilm.com/2349844/avengers-doomsday-loki-death-explained/",
+        "https://www.looper.com/2349171/avengers-doomsday-most-confusing-moments-explained/",
+        "https://thetab.com/filmshrine/2026/12/18/did-loki-really-die-in-avengers-doomsday-secret-wars-marvel/",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-easter-eggs-10-comic-book-references-and-links-to-the-wider-mcu-spoilers-a231598"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-doom-motive",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Doom's wife Valeria and son Malachi died when one of his experiments exploded, overloaded by stray energy Steve and Peggy brought into his universe. Doom tore the World Heart out of Loki to start the collapse and rebuild reality his own way.",
+      "beats": [
+        "adroots-ff67-b01",
+        "adroots-na33-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-ending-explained-bleak-140000238.html",
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+        "https://www.looper.com/2349171/avengers-doomsday-most-confusing-moments-explained/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-ant-man",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Doom turns the cannons on the X-Men's world. Sue Storm and Namor smother one inside a water-filled force field, and Scott Lang shrinks into the other, calls his daughter Cassie to say goodbye, and rips out its wiring as it fires, dying in the blast.",
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://thedirect.com/article/avengers-doomsday-who-dies-marvel-survives-fates",
+        "https://www.looper.com/2348737/avengers-doomsday-ending-explained-doctor-doom-battleworld-tony-stark/",
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-ending-explained-bleak-140000238.html",
+        "https://www.slashfilm.com/2350400/avengers-doomsday-ant-man-death-explained/",
+        "https://thedirect.com/article/avengers-doomsdays-multiversal-cannons-power-source"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-earth-10005-falls",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: on Earth-10005 Doom sets Sentinels loose and breaks Beast's neck with his bare hands. Cyclops holds the line so the rest can flee, Nightcrawler dies of his wounds, Mystique is left behind, and Doom destroys that world with its own cannon.",
+      "beats": [
+        "adroots-sw04-b02"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://thedirect.com/article/avengers-doomsday-who-dies-marvel-survives-fates",
+        "https://www.looper.com/2348737/avengers-doomsday-ending-explained-doctor-doom-battleworld-tony-stark/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-odinforce",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: badly beaten in his first fight with Doom, Thor goes off alone and prays to Odin, who answers him and fills him with the Odinforce.",
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.slashfilm.com/2348484/avengers-doomsday-thor-death-explained/",
+        "https://www.looper.com/2348737/avengers-doomsday-ending-explained-doctor-doom-battleworld-tony-stark/",
+        "https://nerdist.com/article/avengers-doomsday-odin-voice-cameo-anthony-hopkins/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-holding-the-earths",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: while one team storms Latveria, another tries to keep the last two Earths apart: Namor lifts a column of seawater, Shang-Chi pushes with Ten Rings that Magneto charges, and Professor X steadies Bob until he can become the Sentry and hold a planet back.",
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-ending-explained-bleak-140000238.html",
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://thedirect.com/article/avengers-doomsday-who-dies-marvel-survives-fates"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-black-smoke",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: in Latveria Doom walks forward inside a cloud of black smoke, and every hero who charges into it drops through a portal into his collection, Joaquin Torres, Sam Wilson, Shuri, Bucky Barnes and the Thing among them.",
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+        "https://www.slashfilm.com/2348720/marvel-characters-captive-doctor-doom-avengers-doomsday/",
+        "https://thedirect.com/article/avengers-doomsday-who-dies-marvel-survives-fates",
+        "https://www.complex.com/pop-culture/a/kevin-wong/avengers-doomsday-easter-eggs"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-vault",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: beneath Doom's tower Sue Storm finds his trophies frozen in stasis: Wanda Maximoff, whose magic Doom now wields, plus Hulk, Doctor Strange, Wong, Carol Danvers, Monica Rambeau, Tom Holland's Peter Parker, and the Logan and Wade who seemed lost in the opening.",
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+        "https://www.slashfilm.com/2348720/marvel-characters-captive-doctor-doom-avengers-doomsday/",
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.looper.com/2348773/avengers-doomsday-easter-eggs-marvel/",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-ending-explained-doctor-dooms-plan-the-final-incursion-and-what-happens-next-a231542"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-sue-malice",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Sue almost kills Doom by sealing a force field over his face before she is frozen, and by the end she stands beside his throne in a black gown that recalls Malice, her villain self from the comics.",
+      "beats": [
+        "adroots-ff280-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+        "https://www.looper.com/2348773/avengers-doomsday-easter-eggs-marvel/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-unmasking",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: charged with the Odinforce, Thor splits Doom's mask with Stormbreaker and pulls it away. Tony Stark's face is underneath, Thor freezes, and in that pause Doom boasts about all the Starks he has buried and blasts a hole through Thor's chest.",
+      "beats": [
+        "adroots-sw04-b03",
+        "adroots-na33-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-ending-explained-bleak-140000238.html",
+        "https://www.slashfilm.com/2348484/avengers-doomsday-thor-death-explained/",
+        "https://thedirect.com/article/avengers-doomsday-who-dies-marvel-survives-fates",
+        "https://www.ibtimes.sg/avengers-doomsday-reveals-why-doctor-doom-has-been-killing-tony-stark-variants-across-multiverse-97721",
+        "https://www.inverse.com/entertainment/avengers-doomsday-ending-explained-secret-wars"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-stark-face-unexplained",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: the film never says why Doom wears Tony Stark's face, or why he has killed so many Starks.",
+      "beats": [
+        "adroots-na33-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.ibtimes.sg/avengers-doomsday-reveals-why-doctor-doom-has-been-killing-tony-stark-variants-across-multiverse-97721",
+        "https://www.looper.com/2349171/avengers-doomsday-most-confusing-moments-explained/",
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-ending-explained-bleak-140000238.html"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-mask-guarded",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Doom's mask is guarded by a spell; Magneto fails to tear it away earlier in the story, which is what makes Thor's unmasking land.",
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+        "https://www.slashfilm.com/2348484/avengers-doomsday-thor-death-explained/",
+        "https://epicstream.com/article/why-magneto-couldnt-remove-doctor-dooms-mask-in-avengers-doomsday-trailer",
+        "https://www.ibtimes.co.uk/avengers-doomsday-teaser-doctor-doom-magneto-1835185"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-xavier-and-sentry",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: one of Doom's witches reaches Professor X while his mind is linked to Bob's and, through that link, switches the Sentry off, so the two Earths begin to merge.",
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://thedirect.com/article/avengers-doomsday-who-dies-marvel-survives-fates",
+        "https://www.looper.com/2348737/avengers-doomsday-ending-explained-doctor-doom-battleworld-tony-stark/",
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-ending-explained-bleak-140000238.html"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-unworthy",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: at the top of Doom's city, Steve calls for Mjolnir, which came to him minutes earlier, and it stays put. Doom tells him that leaving his own timeline to live with Peggy cost him his worthiness, and that he is being kept alive to suffer.",
+      "beats": [
+        "adroots-thor390-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+        "https://www.looper.com/2349171/avengers-doomsday-most-confusing-moments-explained/",
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-spoilers-do-we-learn-the-identities-of-doctor-dooms-latverian-witches-a231569",
+        "https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-sacrifice",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: as the last two universes merge, Doom completes his spell with the World Heart, using Steve's son James as the innocent sacrifice. One patchwork planet forms, and the heroes from his vault wake on it with new lives and memories.",
+      "beats": [
+        "adroots-sw02-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+        "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/",
+        "https://nerdist.com/article/avengers-doomsday-world-heart-explained-loki-marvel-cinematic-universe/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-god-emperor",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: God Emperor Doom sits in white on a white throne while Reed, remade as his herald, names Battleworld lands such as the Savage Land and Helios. Beside the throne stand Sue in black, a Thing of black rock and lava, and Johnny in flames.",
+      "beats": [
+        "adroots-sw02-b01",
+        "adroots-ff280-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/",
+        "https://nerdist.com/article/avengers-doomsday-ending-explained-marvel-cinematic-universe/",
+        "https://www.looper.com/2349171/avengers-doomsday-most-confusing-moments-explained/",
+        "https://thedirect.com/article/avengers-doomsday-who-dies-marvel-survives-fates",
+        "https://www.inverse.com/entertainment/avengers-doomsday-ending-explained-secret-wars"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-nomad",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: hair cropped and in gladiator armor, Steve walks into a fighting pit while the crowd chants Nomad.",
+      "beats": [
+        "adroots-cap180-b01",
+        "adroots-phulk1-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://nerdist.com/article/avengers-doomsday-ending-explained-marvel-cinematic-universe/",
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+        "https://comicbook.com/movies/feature/doomsdays-final-scene-just-set-up-a-more-comic-book-accurate-tony-stark/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-tony-lands",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: the escape craft from the opening crashes on Battleworld with Stark Solutions on its hull, and the pilot is a Tony Stark variant played by Robert Downey Jr.; outlets disagree on whether his Earth number is ever confirmed.",
+      "beats": [
+        "adroots-im1-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+        "https://www.looper.com/2348737/avengers-doomsday-ending-explained-doctor-doom-battleworld-tony-stark/",
+        "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/",
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-red-hulks",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: the post-credits scene shows Red Hulks riding red dinosaurs on Battleworld. It first ran only in Infinity Vision screenings and was added to every showing from December 21.",
+      "beats": [
+        "adroots-phulk1-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-ending-explained-bleak-140000238.html",
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/",
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-world-heart",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: the World Heart, Loki's heart, is the film's own invention. Nerdist and The Direct tie it to the comics' Galactus Seed and to the Beyonders' power that ran through the Molecule Man, the role Loki plays here.",
+      "beats": [
+        "adroots-mthor1-b01",
+        "adroots-sw05-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://nerdist.com/article/avengers-doomsday-world-heart-explained-loki-marvel-cinematic-universe/",
+        "https://thedirect.com/article/avengers-doomsday-world-heart-marvel-galactus-seed-beyonders"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-witches",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Doom's masked coven are the Haazareth (Emerald, Amethyst and Heliodor). The film never reveals who they are, and the directors say Avengers: Secret Wars will tell more.",
+      "beats": [
+        "adroots-ff69-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://comicbookmovie.com/avengers/avengers-doomsday/who-are-avengers-doomsdays-haazareth-three-the-russos-tease-dark-magic-and-answers-in-secret-wars-a231690",
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-mit",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: the film has Doom and Reed study together at MIT.",
+      "beats": [
+        "adroots-ffa2-b01"
+      ],
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://www.looper.com/2349171/avengers-doomsday-most-confusing-moments-explained/",
+        "https://www.complex.com/pop-culture/a/kevin-wong/avengers-doomsday-easter-eggs",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-easter-eggs-10-comic-book-references-and-links-to-the-wider-mcu-spoilers-a231598"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-malachi",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Doom's son Malachi is new to the film, and his name honors the late son of the rapper MF DOOM.",
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.dexerto.com/tv-movies/mf-dooms-widow-thanks-marvel-for-honoring-their-late-son-in-avengers-doomsday-3438335"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-loki-series",
+      "film": "Loki (2023)",
+      "fact": "Series fact: at the end of the second season, Loki becomes the God of Stories and turns the branching timelines into a living World Tree, which is where Avengers: Doomsday finds him.",
+      "beats": [
+        "adroots-loki17-b01"
+      ],
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://www.inverse.com/entertainment/avengers-doomsday-loki-finale",
+        "https://comicbook.com/movies/feature/whats-the-world-heart-avengers-doomsdays-surprise-plot-device-explained/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-mom-illuminati",
+      "film": "Doctor Strange in the Multiverse of Madness (May 2022)",
+      "fact": "Film fact: this film shows another Earth's Illuminati, whom Wanda kills within minutes, and ends with Clea recruiting Strange to stop an incursion; none of Hickman's incursion story is told there.",
+      "beats": [
+        "adroots-na21-b01"
+      ],
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://www.denofgeek.com/movies/kevin-feige-confirms-marvel-comic-inspired-avengers-doomsday/",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-next-avengers",
+      "film": "Next Avengers: Heroes of Tomorrow (2008)",
+      "fact": "Film fact: in this animated film James Rogers, whose parents are Black Widow and Captain America, leads a young team of heroes in a future ruled by Ultron.",
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://www.slashfilm.com/2337976/steve-rogers-son-marvel-movie-before-avengers-doomsday/",
+        "https://en.wikipedia.org/wiki/Next_Avengers:_Heroes_of_Tomorrow"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-first-steps",
+      "film": "The Fantastic Four: First Steps (2025)",
+      "fact": "Film fact: this film introduces Earth-828's Fantastic Four and ends with Doom visiting baby Franklin, which Avengers: Doomsday follows up.",
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://www.looper.com/2349171/avengers-doomsday-most-confusing-moments-explained/",
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.complex.com/pop-culture/a/kevin-wong/avengers-doomsday-easter-eggs"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-box-office",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Avengers: Doomsday opened in 4,020 US and Canadian theaters on December 18, after some international markets, with a record US and Canada opening weekend of about $365 million and about $1.25 to $1.28 billion worldwide by December 25.",
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.boxofficemojo.com/title/tt21357150/",
+        "https://abc7.com/story/avengers-doomsday-breaks-box-office-records/20182859/",
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "adroots-film-secret-wars-date",
+      "film": "Avengers: Secret Wars (2027)",
+      "fact": "Film fact: the direct sequel, Avengers: Secret Wars, is dated for December 17, 2027 and picks up on Battleworld.",
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/who-are-avengers-doomsdays-haazareth-three-the-russos-tease-dark-magic-and-answers-in-secret-wars-a231690"
+      ],
+      "read_on": "2026-12-26"
+    }
+  ],
+  "ideas": [
+    {
+      "idea_id": "adroots-clt-01",
+      "channel": "comics-lane-truth",
+      "frame": "film_question",
+      "title_en": "Who Is Nomad in Avengers: Doomsday?",
+      "opening_line": "Who is Nomad? In the comics, Captain America picked that name.",
+      "hero_threat_stakes": "Steve Rogers must find a way to keep fighting without his flag before his faith runs out, or stop being a hero at all.",
+      "set_pieces": [
+        "adroots-cap180-b01",
+        "adroots-phulk1-b01"
+      ],
+      "twist": {
+        "beat": "adroots-phulk1-b01",
+        "flip": "Battleworld already had a Steve Rogers in the arena: the comics' gladiator Captain, riding a red dinosaur through the land of Hulks."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "So Nomad was never a prison name: it was the name Steve chose when he stopped trusting his flag."
+      },
+      "facts_used": [
+        "adroots-film-nomad",
+        "adroots-cap180-b01",
+        "adroots-phulk1-b01",
+        "adroots-film-red-hulks"
+      ],
+      "doomsday_spoiler": true,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Comics Lane Truth Shorts posted Dec 22-26, median",
+          "views_24h": 1579,
+          "views_72h": 2242,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 3000,
+          "72h": 5000,
+          "7d": 7000
+        }
+      },
+      "notes": "Summary variant of the Style Guide: the title question, then the In the comics answer, told as one named character's story (Steve Rogers). Real comic panels only; the film is named, never shown. Doom never speaks on this channel. Steve first lifting Mjolnir (Thor 1966 #390) is single-source, so leave it out."
+    },
+    {
+      "idea_id": "adroots-nuvo-01",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Why Thor Froze in Front of Doom",
+      "opening_line": "Why did Thor freeze with Doom's mask in his hand?",
+      "hero_threat_stakes": "Thor must finish Doom before the last two Earths merge, or every world left belongs to Doom.",
+      "set_pieces": [
+        "adroots-sw04-b02",
+        "adroots-sw04-b03",
+        "adroots-sw02-b02"
+      ],
+      "twist": {
+        "beat": "adroots-sw02-b02",
+        "flip": "In the comics Battleworld is policed by a whole corps of Thors, so a dead Thor is not the end of Thor on Doom's planet."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "Thor didn't lose to Doom's power. He lost one second to a dead friend's face."
+      },
+      "facts_used": [
+        "adroots-film-unmasking",
+        "adroots-film-odinforce",
+        "adroots-film-mask-guarded",
+        "adroots-sw04-b02",
+        "adroots-sw04-b03",
+        "adroots-sw02-b02"
+      ],
+      "doomsday_spoiler": true,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Arm A of the Nuvo 2D test (a Doomsday-tied why question). Say the answer by 10 s: he saw Tony Stark's face, and Doom needed one second. Steps: the guarded mask Magneto could not move (film), Thor ripping it off with the Odinforce (film), Phoenix Cyclops winning the first exchange and Doom the second (Secret Wars 2015 #4), Doom's single blast for his own friend Strange (#4). Late turn, labelled as a theory after The Tab: Battleworld's Thor Corps. Thor's comics death and return in Fear Itself (2011) #7 is single-source here, so do not state it. MationMan already asked what if Thor never hesitated; keep to the why."
+    },
+    {
+      "idea_id": "adroots-nuvo-02",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Why Doom Keeps Killing Tony Stark",
+      "opening_line": "Why does Doctor Doom keep burying Tony Starks?",
+      "hero_threat_stakes": "The last Tony Stark must survive on Battleworld before Doom finds him, or Doom finishes a hunt across every world.",
+      "set_pieces": [
+        "adroots-na33-b01",
+        "adroots-na33-b02",
+        "adroots-sw09-b03"
+      ],
+      "twist": {
+        "beat": "adroots-sw09-b03",
+        "flip": "In the comics Doom killed Molecule Men world after world, and the one he kept alive is the one who ended his reign; one Stark just got away."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "Our theory: in the comics, the one Molecule Man Doom spared is the one who ended him. One Stark got away."
+      },
+      "facts_used": [
+        "adroots-film-unmasking",
+        "adroots-film-stark-face-unexplained",
+        "adroots-film-tony-lands",
+        "adroots-na33-b01",
+        "adroots-rule-molecule-bombs",
+        "adroots-na33-b02",
+        "adroots-sw09-b03"
+      ],
+      "doomsday_spoiler": true,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Arm A of the Nuvo 2D test. Say by 10 s that the film never explains it, then give the comics pattern as a labelled theory. Steps: the boast after the unmasking (film); Doom hunting Molecule Man after Molecule Man because each one was a bomb (New Avengers 2013 #33); aiming all of them at the Beyonders (#33); the Molecule Man handing Doom's power to Reed (Secret Wars 2015 #9). Late turn: a surviving Stark has just crashed on Battleworld (film). Kevin Feige denies that Doom is any kind of Tony variant, so never call him one. Infamous Iron Man (2016) is single-source here; leave it out. The studio's Will Iron Man Meet Thanos's Fate? used the escape-craft angle; this card answers the boast instead."
+    },
+    {
+      "idea_id": "adroots-nuvo-03",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Why Loki Never Ran From Doom",
+      "opening_line": "Why didn't Loki run when Doom came for him?",
+      "hero_threat_stakes": "Loki must hold every timeline together before Doom reaches the World Tree, or the worlds start crashing into each other.",
+      "set_pieces": [
+        "adroots-na31-b01",
+        "adroots-sw05-b01",
+        "adroots-loki17-b01"
+      ],
+      "twist": {
+        "beat": "adroots-loki17-b01",
+        "flip": "In the comics Loki, as the God of Stories, outlives the end of every world."
+      },
+      "closer": {
+        "type": "asks_viewer",
+        "line": "Loki never ran because he was the tree, and a tree can't run. Gone, or just waiting?"
+      },
+      "facts_used": [
+        "adroots-film-loki-tree",
+        "adroots-film-loki-series",
+        "adroots-film-world-heart",
+        "adroots-film-doom-motive",
+        "adroots-na31-b01",
+        "adroots-sw05-b01",
+        "adroots-loki17-b01"
+      ],
+      "doomsday_spoiler": true,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Arm A of the Nuvo 2D test. Say by 10 s, labelled as our reading, that since the second season of Loki he is the tree holding the timelines, so he could not leave it; the film never shows the attack. Steps: the empty chest in the tree (film); the comics' Molecule Man, whose role the World Heart takes, never fights Doom either: he stands at Doom's side (New Avengers 2013 #31) and pours the Beyonders' power into him (Secret Wars 2015 #5). Late turn: comics Loki, calling himself the God of Stories, outlives every world (Loki: Agent of Asgard 2014 #17). Do not reuse Book Reader's or MationMan's invented ideas (worlds on threads, a dead-son illusion, three saved worlds). Book Reader's Why Loki Never Fought Back already asks this question and answers it with every universe held in Loki's fists, so keep our answer on the tree itself and our own wording."
+    },
+    {
+      "idea_id": "adroots-mwi-01",
+      "channel": "multiverse-what-ifs",
+      "frame": "what_if",
+      "title_en": "What If Strange Became God?",
+      "title_es": "¿Y Si Strange Se Volviera Dios?",
+      "opening_line": "Doctor Strange, not Doom, takes the power of the Beyonders.",
+      "hero_threat_stakes": "Strange must choose which dying worlds to save before the last of them fade, or lose them all while Doom watches.",
+      "what_if_premise": "What if the Molecule Man had poured the dead Beyonders' power into Doctor Strange instead of Doom?",
+      "canon_vs_twist": "Canon (Secret Wars (2015) #5): a flashback shows the Molecule Man pouring the Beyonders' power into Doom, who builds Battleworld. Twist: the power goes into Doctor Strange, and Doom has to watch him try to play God.",
+      "canon_beat_id": "adroots-sw05-b01",
+      "divergence_type": "outcome",
+      "source_clt_episode": "clt-sw2015-part-5",
+      "set_pieces": [
+        "adroots-na33-b02",
+        {
+          "picture": "Doctor Strange blazes with Beyonder power as dying worlds circle him.",
+          "invented": true
+        },
+        {
+          "picture": "Doom waits in the rubble while Strange's chosen worlds flicker out.",
+          "invented": true
+        }
+      ],
+      "twist": {
+        "invented": true,
+        "flip": "Strange cannot bear to pick which worlds live, so they die while he decides, and he hands the power to Doom."
+      },
+      "doom_ending": {
+        "kind": "win",
+        "how": "Strange, frozen by the choice of which worlds to save, gives the power to Doom, who makes every choice in a single night."
+      },
+      "closer": {
+        "type": "doom_last_word",
+        "line": "You held forever and asked permission, Stephen. Doom never asks."
+      },
+      "facts_used": [
+        "adroots-sw04-b01",
+        "adroots-sw05-b01",
+        "adroots-rule-beyonder-power"
+      ],
+      "doomsday_spoiler": false,
+      "market_check": {
+        "checked_on": "2026-12-26",
+        "line": "The film gives Doom Loki's heart, not the Beyonders' power, and keeps Strange frozen in Doom's vault; the studio's Red Hulk Short gave the power to an outsider. Strange, who was really there, replays neither.",
+        "sources": [
+          "https://www.slashfilm.com/2348720/marvel-characters-captive-doctor-doom-avengers-doomsday/",
+          "https://nerdist.com/article/avengers-doomsday-world-heart-explained-loki-marvel-cinematic-universe/"
+        ]
+      },
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Multiverse What Ifs Shorts posted Dec 22-26, median",
+          "views_24h": 1198,
+          "views_72h": 1608,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Pairs with Comics Lane Truth Part 5 and publishes after it. Canon (#4, verified): Strange did not take the Beyonders' power and Doom did. Why Strange held back rests on one review, which says he ran from it, so show his doubt only inside the invented branch. Keep the film's vault out of the script so it stays spoiler-free."
+    },
+    {
+      "idea_id": "adroots-mwi-02",
+      "channel": "multiverse-what-ifs",
+      "frame": "what_if",
+      "title_en": "What If Thanos Knelt to Doom?",
+      "title_es": "¿Y Si Thanos Se Arrodillara Ante Doom?",
+      "opening_line": "Thanos kneels to Doctor Doom, and takes a crown.",
+      "hero_threat_stakes": "Thanos must win Doom's trust before his plot is found out, or end the night as dead as he did in canon.",
+      "what_if_premise": "What if Thanos knelt to God Emperor Doom instead of defying him?",
+      "canon_vs_twist": "Canon (Secret Wars (2015) #8): Thanos defies Doom to his face and Doom kills him on the spot. Twist: Thanos kneels, Doom makes him a baron, and Thanos starts plotting from inside Doom's own court.",
+      "canon_beat_id": "adroots-sw08-b01",
+      "divergence_type": "choice",
+      "source_clt_episode": "clt-sw2015-part-8",
+      "set_pieces": [
+        {
+          "picture": "Thanos kneels on the battlefield as God Emperor Doom's light falls on him.",
+          "invented": true
+        },
+        {
+          "picture": "Baron Thanos walks the silent ranks of his new army.",
+          "invented": true
+        },
+        {
+          "picture": "The soldiers lift their masks, and every face is Doom's.",
+          "invented": true
+        }
+      ],
+      "twist": {
+        "invented": true,
+        "flip": "Thanos's new army was never his: every soldier in his barony is a Doombot."
+      },
+      "doom_ending": {
+        "kind": "last_word",
+        "how": "Doom lets Thanos keep the crown, then shows him that every subject in his barony is a Doombot."
+      },
+      "closer": {
+        "type": "doom_last_word",
+        "line": "You wanted a kingdom, Titan. Rule it. Every face in it is mine."
+      },
+      "facts_used": [
+        "adroots-sw08-b01",
+        "adroots-sw02-b01"
+      ],
+      "doomsday_spoiler": false,
+      "market_check": {
+        "checked_on": "2026-12-26",
+        "line": "Slashfilm names this scene as one the next film might adapt, and every Thanos What-If the studio has posted asks whether he kills Doom; a Thanos who kneels replays neither.",
+        "sources": [
+          "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/"
+        ]
+      },
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Multiverse What Ifs Shorts posted Dec 22-26, median",
+          "views_24h": 1198,
+          "views_72h": 1608,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Pairs with Comics Lane Truth Part 8 and publishes after it. Five studio Thanos-against-Doom videos are already out (see ruled_out); this is a choice flip, not a fight. Only Wikipedia says Doom offered Thanos a barony before the kill (see canon_cautions), so the script never claims the offer as canon: the barony, the crown and the Doombots are all our invention. Thanos has no Stones in #8, so the Crossover Clash Thanos rule does not come into it."
+    },
+    {
+      "idea_id": "adroots-clash-01",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "Doom vs Doomsday: Who Wins?",
+      "opening_line": "God Emperor Doom or Doomsday: who wins?",
+      "hero_threat_stakes": "God Emperor Doom must stop Doomsday before the monster smashes through Castle Doom, or Battleworld loses its god.",
+      "versus": {
+        "fighters": [
+          "God Emperor Doom",
+          "Doomsday"
+        ],
+        "condition": "n/a",
+        "winner": "God Emperor Doom",
+        "basis": "cited_feats"
+      },
+      "set_pieces": [
+        "adroots-sw08-b01",
+        "adroots-sw04-b02"
+      ],
+      "twist": {
+        "beat": "adroots-sw09-b03",
+        "flip": "Doom's power is borrowed and can be taken away, but in canon only the Molecule Man ever did it."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "God Emperor Doom wins: he killed a Thanos without the Stones bare-handed, and he holds the Beyonders' own power."
+      },
+      "facts_used": [
+        "adroots-sw08-b01",
+        "adroots-sw04-b02",
+        "adroots-sw05-b01",
+        "adroots-rule-beyonder-power"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 1000,
+          "72h": 2000,
+          "7d": 3000
+        }
+      },
+      "notes": "Same matchup as dos92-clash-01 (Doctor Doom vs Doomsday) in the Death of Superman record: make one Short from the two cards, not two, and pick one Doom (God Emperor here, his time platform there). This record holds only Doom's side. Before scripting, add Doomsday's deciding feats from the Death of Superman record to facts_used; until then the script may state only Doom's feats. Say Thanos had no Stones whenever the #8 kill is used, so the channel's Thanos rule stands. The title rides the film's name, but the fight is comics only. Hulk vs Doomsday is already out on this channel (see ruled_out)."
+    }
+  ],
+  "audience_demand": [
+    {
+      "title": "Avengers Doomsday Ending Explained + Easter Eggs You Missed!",
+      "url": "https://www.youtube.com/watch?v=sQqCuAbgU8Q",
+      "channel": "Battleworld Central",
+      "views": 3965351,
+      "published": "2026-12-17",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "AVENGERS DOOMSDAY Tony Stark Variant Explained!",
+      "url": "https://www.youtube.com/watch?v=M1xE140n_uA",
+      "channel": "New Rockstars",
+      "views": 2970553,
+      "published": "2026-12-21",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Thor's Death in Avengers Doomsday Explained | Valhalla & Return",
+      "url": "https://www.youtube.com/watch?v=h21rehKhbcI",
+      "channel": "PJ Explained",
+      "views": 1025012,
+      "published": "2026-12-22",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "🚨THOR Death in Avengers Doomsday 😭 | thor died in Doom hands | Thor goes to Valhalla | SPOILERS",
+      "url": "https://www.youtube.com/watch?v=dIElGS1NN5E",
+      "channel": "MARVEL INSYDER 2.O",
+      "views": 676721,
+      "published": "2026-12-16",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Why Killing Thor Is Doom's Biggest Mistake",
+      "url": "https://www.youtube.com/watch?v=m9DebwM_7hg",
+      "channel": "TENSERRACT",
+      "views": 674395,
+      "published": "2026-12-19",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "We Know Who That Tony Stark at the End of Doomsday Is (and How He Survived)",
+      "url": "https://www.youtube.com/watch?v=N3O8L5dTwMA",
+      "channel": "Mastering The Mythos",
+      "views": 481824,
+      "published": "2026-12-20",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "🚨DOOM captured all POWERFUL SUPERHERO'S in Avengers Doomsday 😱| DOOM | HULK | SCARLET WITCH|SPOILERS",
+      "url": "https://www.youtube.com/watch?v=PpsVlFdVCb0",
+      "channel": "MARVEL INSYDER 2.O",
+      "views": 293687,
+      "published": "2026-12-17",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Avengers: Doomsday – Why Couldn't Loki Stop Doctor Doom?",
+      "url": "https://www.youtube.com/watch?v=w0ZLYiyYBdM",
+      "channel": "TwoScreens",
+      "views": 138762,
+      "published": "2026-12-18",
+      "read_on": "2026-12-26"
+    }
+  ],
+  "continuity_links": [
+    {
+      "storyline": "time-runs-out",
+      "relation": "related",
+      "note": "Avengers (2012) #35-44 and New Avengers (2013) #24-33. Kevin Feige named it as an inspiration, and IGN calls the film mostly an adaptation of it plus Secret Wars #1. The big change: comics Doom tries to save reality from the Beyonders, film Doom wrecks it on purpose."
+    },
+    {
+      "storyline": "secret-wars-2015",
+      "relation": "follows",
+      "note": "The film's last act lines up with Secret Wars (2015) #1-2: the final incursion, Battleworld, God Emperor Doom and a brainwashed Fantastic Four. Avengers: Secret Wars (December 17, 2027) is expected to cover the rest."
+    },
+    {
+      "storyline": "books-of-doom",
+      "relation": "related",
+      "note": "Doom's origin: the college rivalry with Reed and the lab accident that scars him (Fantastic Four 1961 #5 and Annual #2, retold in Books of Doom). The film keeps a lab accident and the bond with Reed, but the accident now kills Doom's wife and son."
+    },
+    {
+      "storyline": "Unthinkable (Fantastic Four 1998 #67-70 and #500)",
+      "relation": "related",
+      "note": "Source of the name Haazareth and of Doom trading a woman named Valeria for dark magic. No record in the bank yet."
+    },
+    {
+      "storyline": "Malice (Fantastic Four 1961 #280-281)",
+      "relation": "related",
+      "note": "The Psycho-Man turns Sue into Malice; Doom's choice of word and Sue's black gown on Battleworld point here. No record in the bank yet."
+    },
+    {
+      "storyline": "Nomad (Captain America 1968 #180)",
+      "relation": "related",
+      "note": "Steve's 1974 identity after he gives up the shield; the film reuses the name for his life as a gladiator. No record in the bank yet."
+    },
+    {
+      "storyline": "Planet Hulk (2015)",
+      "relation": "follows",
+      "note": "A gladiator Steve called the Captain rides Devil Dinosaur through Greenland, Battleworld's land of Hulks. Den of Geek ties the post-credits Red Hulks and red dinosaurs to it. No record in the bank yet."
+    },
+    {
+      "storyline": "Thors (2015)",
+      "relation": "follows",
+      "note": "Thor variants police Battleworld for Doom; The Tab argues the Corps is Thor's likeliest way back. No record in the bank yet."
+    },
+    {
+      "storyline": "Loki: Agent of Asgard (2014)",
+      "relation": "related",
+      "note": "Comics Loki becomes the God of Stories and outlives the end of the multiverse (ending with #17). The Loki series borrowed the title. No record in the bank yet."
+    },
+    {
+      "storyline": "The Mighty Thor (2011): the Galactus Seed",
+      "relation": "related",
+      "note": "The Galactus Seed, also called a worldheart, is the closest comics object to the film's World Heart. No record in the bank yet."
+    },
+    {
+      "storyline": "Fear Itself (2011)",
+      "relation": "related",
+      "note": "Thor dies saving the world in #7 and is later brought back, a precedent for a Thor return. No record in the bank yet."
+    },
+    {
+      "storyline": "Infamous Iron Man (2016)",
+      "relation": "follows",
+      "note": "After Secret Wars, Doom takes the Iron Man name: the comics' clearest link between Doom and Iron Man. No record in the bank yet."
+    },
+    {
+      "storyline": "secret-wars-1984",
+      "relation": "related",
+      "note": "The first Battleworld. Wikipedia's film article reports the Russos wanted to draw on both Secret Wars stories."
+    },
+    {
+      "storyline": "one-world-under-doom",
+      "relation": "related",
+      "note": "Current comics (2025) with Doom ruling as Sorcerer Supreme: useful for Doom-wins framing, not a source for the film's plot."
+    },
+    {
+      "storyline": "Fantastic Four: Incursions (2026)",
+      "relation": "tie_in",
+      "note": "One of five Incursions one-shots set in the Secret Wars era, on sale December 23, 2026, written by Ethan S. Parker and Griffin Sheridan and drawn by Paco Medina, not by Hickman and Ribić. Not yet digital per Marvel.com."
+    }
+  ],
+  "open_questions": [
+    "Film details outlets still disagree on: whether Earth-1438 is ever said on screen; whether Magneto, Shang-Chi, Namor, Yelena, Gambit and M'Baku died or were collected; who froze Sue; whether Professor X is dead or only attacked through his mind; whether Doom's boast says hundreds or thousands of Starks; whether Odin's lines are new Anthony Hopkins audio; how many witches die; and James Rogers' age. Check on a second viewing or the home release.",
+    "Doom's line naming the Beyonders among the beings he hunted rests on ComicBookMovie alone; confirm it before a script uses it.",
+    "Marvel.com issue pages read on 2026-12-26 list Secret Wars (2015) #1, #2, #4, #8 and #9, New Avengers (2013) #1, #31 and #33, Avengers (2012) #44 and Fantastic Four Annual (1963) #2 as readable in the Marvel Comics app. Confirm each in the app and set in_marvel_app; every other issue is unknown.",
+    "No page or panel references yet; they wait for a signed-in pass in the Marvel Comics app.",
+    "These need a second, non-wiki source before a script can state them: Doom's debut and origin (Fantastic Four 1961 #5, Annual #2), Steve first lifting Mjolnir (Thor 1966 #390), Doom naming Valeria and giving her up (Fantastic Four 1998 #54, #67), the Haazareth in full (#69), Thor's death and return (Fear Itself 2011 #7), Strange's report to Doom before the Molecule Man statue (Secret Wars 2015 #3), the Shield as a giant Ben Grimm (#6), Doom hiding Strange's killing (#5) and Reed exposing it (#9), Doom's confession and healed face (#9), and Doom taking the Iron Man name (Infamous Iron Man 2016 #1). Lead: Marvel.com's Secret Wars recap backs the core of the Shield, the confession and the healed face, but not every detail in those beats, and it files the Shield reveal near #5 where Wikipedia has #6.",
+    "Why Strange turned down the Beyonders' power in Secret Wars (2015) #4: one review says he ran from it; check the panel before a script gives a reason.",
+    "What exactly Doom tears out of Thanos in Secret Wars (2015) #8, his skeleton or his spine, and whether Doom first offers him a barony, which only Wikipedia reports (see canon_cautions).",
+    "The name of Doom and Reed's college in Fantastic Four Annual (1963) #2: Marvel Database says State University in Hegeman, New York, ComicBookMovie says Empire State University (see canon_cautions).",
+    "Where Loki: Agent of Asgard (2014) #17 sits in reading order; Marvel.com's blurb suggests before Battleworld (inferred)."
+  ]
+}
