@@ -17,7 +17,7 @@ Two jobs for this file:
 
 ## How to read this handbook against older repo files
 
-Several locked files in this repo still describe an earlier operating model. When this handbook and an older file disagree on **roster, cadence clock, auto-publish, or Nuvo Cuts status**, treat **this handbook (Dec 26, 2026)** as the current operating picture, then open a follow-up PR to bring the older files into line.
+Several locked files in this repo still describe an earlier operating model. This handbook records the **Dec 26, 2026 operating brief** used for the Claude audit and orchestrator handoff. When this handbook and an older file disagree on **roster, cadence clock, auto-publish, or Nuvo Cuts status**, a successor must **stop and escalate to Gabriel** rather than guess. Older CI tests, `channel.json` files, and [`docs/ARCHITECTURE.md`](ARCHITECTURE.md) still require owner pre-publish approval and 7:00 AM / 5:00 PM ET slots. Public `docs/data.json` publish times for Dec 23–26 do **not** cluster at 12:10 PM or 8:10 PM ET. Confirm the approval model with Gabriel before treating silence as publish.
 
 | Older file | What it still says | Current operating picture (this handbook) |
 |---|---|---|
@@ -198,12 +198,12 @@ Never write a raw phone number into this repo.
 |---|---|---|---|---|
 | **1. Concept Selection & Gate 1 Debate** | **4** | **2** | Marvel/Nuvo: Content Creation Lead + 3 Writers' Room bots. Ambience: Content Creation Lead + Ambience Studio Lead. | Marvel: 7-Point Scorecard **8+/10**, max **2** debate rounds. Ambience: **Scene-First Approval Gate** (hero 1920×1080 still approved by Gabriel **before** any 3-hour render). |
 | **2. Script Lock & Gate 2 Debate** | **4–5** | **2** | Content Creation Lead + 3 Writers' Room bots + relevant Channel Bot (Marvel). Ambience: Lead + Ambience Studio Lead. | Retention Critic: 1 premise, 1 clean two-sided build, 1 punchy payoff. Zero 3-faction politics in a ~50s Short. |
-| **3. Voice, Audio & Visual Assembly** | **2–3** | **2** | Lead + Channel Bot and/or Visuals & Animation. | Channel format locks (panels vs What-If mix vs Spanish dub vs 2D chibi vs 3h20m loop). |
+| **3. Voice, Audio & Visual Assembly** | **2–3** | **2** | Marvel/Nuvo: Lead + Channel Bot and/or Visuals & Animation. Ambience: Content Creation Lead + Ambience Studio Lead. | Channel format locks (panels vs What-If mix vs Spanish dub vs 2D chibi vs 3h20m loop). |
 | **4. Hard QA & Pre-Upload Duplicate Gate** | **1–2** | **2** | Lead + Channel Bot, or Lead + Ambience Studio Lead. | Audio QA, caption safe-margin, ambience animation-realism QA, **Hard Pre-Upload Duplicate-Topic/Title Gate**. |
 | **5. Review & Unified Publishing Clock** | **1–2** | **2** | Content Creation Lead + Channel Bot or Ambience Studio Lead. | Review package timing + auto-publish clock unless Gabriel holds. |
 | **6. Archiving, Tracking & Observability** | **2–3** | **2–3** | Content Creation Lead + PR Reviewer + Ambience Studio Lead (when ambience shipped). | Linear board, YouTube Scheduled previews, OneDrive archive, GitHub Pages dashboard. |
 
-Human owner **Gabriel** is outside the bot counts. He still owns: Scene-First still approval, duplicate keep-vs-replace decisions, phone verification, paid-credit spend, live-stream protection, and any hold on the publishing clock.
+Human owner **Gabriel** is outside the bot counts. He still owns: Scene-First still approval, duplicate keep-vs-replace decisions, phone verification, paid-credit spend, live-stream protection, any hold on the publishing clock, and the still-open question of whether a video may go Public without his explicit OK.
 
 ---
 
@@ -280,7 +280,8 @@ Every Short still ends with a tight, story-specific closer. Subscribe CTAs stay 
 
 ### Phase 3 — Voice, Audio & Visual Assembly
 
-**2–3 bots:** Content Creation Lead + Channel Bot and/or Visuals & Animation.
+**Marvel / Nuvo Cuts: 2–3 bots** — Content Creation Lead + Channel Bot and/or Visuals & Animation.  
+**Ambience / Music: 2 bots** — Content Creation Lead + Ambience Studio Lead.
 
 #### Marvel Shorts / long-form
 
@@ -289,7 +290,7 @@ Every Short still ends with a tight, story-specific closer. Subscribe CTAs stay 
 - Doctor Doom (Multiverse / Multiverso): distinct character voice; still metallic mask; voice-driven eye glow. English Doom lock in older personas: `en-US-ChristopherNeural` pitched down with mask EQ/reverb.
 - Comics Lane Truth: Brian narrator, orchestral YouTube Audio Library music, **zero SFX**, 100% real panels from `marvelcomicsapp.com`.
 - Multiverse What Ifs: short transformative movie clips + classic Marvel cartoon/animated clips + reused face-safe comic panels + custom visuals.
-- Multiverso: reuse the finished English picture. Swap Spanish VO, captions, and thumbnail only. Free Edge-TTS voices Jorge / Gonzalo / Tomas. Never `es-CU-ManuelNeural`. Never ElevenLabs.
+- Multiverso: reuse the finished English picture. Swap Spanish VO, captions, and thumbnail only. The Dec 26 operating brief names free Edge-TTS voices **Jorge / Gonzalo / Tomas**. The tracked lock in [`channels/multiverso-que-pasaria-si/channel.json`](../channels/multiverso-que-pasaria-si/channel.json) currently sets narrator `es-DO-EmilioNeural`, Doom/Doombot `es-MX-JorgeNeural`, and other character voices, with **no Gonzalo or Tomas**. Preflight enforces `channel.json`. Never `es-CU-ManuelNeural`. Never ElevenLabs. Escalate the voice-set mismatch before a successor dubs.
 - Music: YouTube Audio Library only. Mix target **-14 LUFS**, true peak **≤ -1.0 dBTP**.
 - Picture: full-bleed 9:16 Shorts (1080×1920, 30 fps). Long-form 1920×1080, 30 fps, **no burned-in captions**, matching `.srt`.
 - Face-safe comic panels: never crop heads or faces.
@@ -322,19 +323,21 @@ Every Short still ends with a tight, story-specific closer. Subscribe CTAs stay 
 
 Hard checks:
 
-1. **Audio:** LUFS / true-peak / clipping. Audible-audio QA must PASS (`skills/audio-and-lip-sync/studio-audible-audio-qa`, `scripts/audio_qa.py` where present).
-2. **Short captions:** hard safe-margin check. Older channel configs use left/right caption margins of 90 px on 1080-wide Shorts; desktop-safe thumbnails keep 18% top/bottom margin.
+1. **Audio:** LUFS / true-peak / clipping. Audible-audio QA must PASS. On `main`, the script lives at [`skills/audio-and-lip-sync/studio-audible-audio-qa/scripts/audio_qa.py`](../skills/audio-and-lip-sync/studio-audible-audio-qa/scripts/audio_qa.py). There is no `scripts/audio_qa.py` on `main`.
+2. **Short captions:** hard safe-margin check. Tracked channel configs still use left/right caption margins of 90 px on 1080-wide Shorts. Desktop-safe thumbnails keep 18% top/bottom margin. Caption QA tooling is not on `main`.
 3. **Universal ambience animation-realism QA:**
    - dancing flames
    - rising mug steam
    - snow / rain strictly **outside** roofs and glass
    - zero loop jump
    - pixel-diff verification
+   - **No dedicated realism / pixel-diff script exists on `main`.** The gate is operating procedure until a tool lands.
 4. **Hard Pre-Upload Duplicate-Topic/Title Gate:**
    - Check the **live channel first**.
    - If the same topic or title is already live: **HARD STOP**.
    - Wait until Gabriel chooses **keep** vs **hide/replace**.
    - Prefer Unlisted / Private over delete. Never delete or unlist a live video unasked.
+   - **No dedicated duplicate-check script exists on `main`.** The gate is a live-channel read until a tool lands.
 
 Also run channel preflight: `python3 scripts/preflight_check.py --channel <slug> --manifest <episode_manifest.json>`.
 
@@ -356,7 +359,7 @@ Also run channel preflight: `python3 scripts/preflight_check.py --channel <slug>
 | **12:10 PM ET** | Auto-publish **Public**: Slot 1 + long-forms + morning ambience, unless Gabriel holds. |
 | **8:10 PM ET** | Auto-publish **Public**: Slot 2 + evening ambience, unless Gabriel holds. |
 
-Older repo files still say 7:00 AM / 5:00 PM and “never auto-publish.” The Dec 26 operating clock is the table above. Gabriel can still hold any item.
+The Dec 26 operating brief records the table above. Older repo files, CI tests, and every `channels/*/channel.json` still say 7:00 AM / 5:00 PM and require owner pre-publish approval. Public publish timestamps in `docs/data.json` for Dec 23–26 do not cluster at 12:10 PM or 8:10 PM ET. **Gabriel must confirm the approval model** before a successor auto-publishes. Until that confirmation, treat silence as hold.
 
 #### Hard publishing rules (all channels)
 
@@ -386,9 +389,9 @@ Keep daily tracking off the LLM token meter wherever possible:
 - **Linear** as the unified schedule board. Statuses: `Planned`, `Building`, `Ready for Review`, `Scheduled`, `Published`, `Blocked`.
 - **YouTube Scheduled** previews for the next clock slots.
 - **OneDrive** archive of large published renders, then **local cleanup** of those files.
-- **GitHub Pages** command center: [https://cuztomizer.github.io/content-studio/](https://cuztomizer.github.io/content-studio/). Feed: [`docs/data.json`](data.json). GitHub Actions refreshes public metrics every 30 minutes with **no daily AI token cost**.
+- **GitHub Pages** command center: [https://cuztomizer.github.io/content-studio/](https://cuztomizer.github.io/content-studio/). Feed: [`docs/data.json`](data.json). The workflow cron is `*/30 * * * *`. Observed scheduled runs on Dec 24–26 fired about **4 times a day**, several hours apart, not every 30 minutes. Refresh uses **no daily AI token cost**.
 
-PR Reviewer stays independent on repo changes. CI: pytest, JSON validation, privacy scan.
+PR Reviewer stays independent on repo changes. The Dec 26 operating brief also lists PR Reviewer in Phase 6; the tracked persona still limits that bot to PR review. CI on `main` runs pytest, eval validation, Marvel ledger validation, beat-sync CLI checks, JSON parse checks, and the privacy scan.
 
 #### Time-normalized velocity analytics
 
@@ -480,7 +483,7 @@ Never commit values. Never paste tokens into issues, PRs, chat logs, or tracked 
 | `RUNWAYML_API_SECRET` | Runway. Spend only after explicit per-job approval. |
 | `HIGGSFIELD_API_KEY` | Higgsfield. Spend only after explicit per-job approval. |
 
-Setup notes for the YouTube Analytics trio: [`docs/YT_ANALYTICS_SETUP.md`](YT_ANALYTICS_SETUP.md). GitHub Actions already wires `YT_OAUTH_CLIENT_ID`, `YT_OAUTH_CLIENT_SECRET`, `YT_ANALYTICS_REFRESH_TOKENS_JSON`, `CONSOLE_INGEST_URL`, and `CONSOLE_INGEST_TOKEN` from repository secrets.
+Setup notes for the YouTube Analytics trio: [`docs/YT_ANALYTICS_SETUP.md`](YT_ANALYTICS_SETUP.md). The refresh workflow is wired to read `YT_OAUTH_CLIENT_ID`, `YT_OAUTH_CLIENT_SECRET`, `YT_ANALYTICS_REFRESH_TOKENS_JSON`, `CONSOLE_INGEST_URL`, and `CONSOLE_INGEST_TOKEN` from repository secrets. Current public `docs/data.json` still shows channel watch hours as `N/A — public API`, so Analytics OAuth is not filling hours yet. Even after OAuth works, the refresh currently requests only `estimatedMinutesWatched`; it does not store 1h/6h/24h view checkpoints.
 
 Also keep in Vault (not env-var values in git): Google account mailbox addresses, phone numbers for verification, browser profile cookies, OneDrive credentials, Linear API access, YouTube Studio session.
 
@@ -601,6 +604,7 @@ The studio needs a high script hit rate while debate rounds stay strictly bounde
 | Handbook path | `docs/STUDIO_PIPELINE_AND_KNOWLEDGE_TRANSFER.md` |
 | Reference review | `docs/references/FF7IlePAYz8_doomsday_christmas_review.md` |
 | Snapshot | Dec 26, 2026 |
-| Next update trigger | Roster change, publishing-clock change, account-map change, Nuvo Cuts engine change, or orchestrator migration |
+| Next update trigger | Roster change, publishing-clock change, account-map change, Nuvo Cuts engine change, Gabriel's approval-model confirmation, or orchestrator migration |
+| Claude audit on PR #40 | Review comments of Dec 26, 2026. Suggestions only. This handbook keeps the Dec 26 operating brief and now flags the repo conflicts Claude verified. |
 
 When this handbook changes a locked rule, update the older strategy / channel / persona files in the same PR or a stacked follow-up so the public repo stops disagreeing with itself.
