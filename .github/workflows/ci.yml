@@ -42,6 +42,11 @@ jobs:
       - name: Validate Marvel paired pipeline ledger
         run: python3 scripts/validate_marvel_pipeline.py
 
+      - name: Validate storyline bank and generated pages
+        run: |
+          python3 scripts/storylines.py validate
+          python3 scripts/storylines.py build --check
+
       - name: Beat-sync validator CLIs expose failing exits
         run: |
           python3 scripts/validate_beats.py --help >/dev/null

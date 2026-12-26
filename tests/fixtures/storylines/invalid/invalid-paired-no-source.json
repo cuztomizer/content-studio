@@ -1,0 +1,675 @@
+{
+  "schema_version": "1.0.0",
+  "id": "invalid-paired-no-source",
+  "prefix": "fxsw15",
+  "title": "Secret Wars (2015), issues 4-5 (test fixture)",
+  "publisher": "Marvel",
+  "continuity": "Battleworld, the patchwork planet built from the last scraps of the multiverse",
+  "logline": "God Emperor Doom crushes the Phoenix and kills his only friend to keep the last world, then hides the crime from everyone but the man who powers him.",
+  "researched_on": "2026-12-26",
+  "issues": [
+    {
+      "key": "04",
+      "series": "Secret Wars",
+      "volume_year": 2015,
+      "number": "4",
+      "issue_title": "All the Angels Sing, All the Devils Dance",
+      "on_sale": "2015-07-01",
+      "cover_date": "2015-09",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Esad Ribić"
+      ],
+      "role": "core",
+      "reading_order": 4,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/52452/secret_wars_2015_4",
+        "https://www.comics.org/issue/1430807/",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_4"
+      ]
+    },
+    {
+      "key": "05",
+      "series": "Secret Wars",
+      "volume_year": 2015,
+      "number": "5",
+      "issue_title": "Owen Reece Died For Our Sins",
+      "on_sale": "2015-08-12",
+      "cover_date": "2015-10",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Esad Ribić"
+      ],
+      "role": "core",
+      "reading_order": 5,
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/52453/secret_wars_2015_5",
+        "https://www.comics.org/issue/1447147/",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_5"
+      ]
+    }
+  ],
+  "story_beats": [
+    {
+      "id": "fxsw15-04-b01",
+      "issue": "04",
+      "text": "Sheriff Strange brings the raft survivors into the battle between the Thor Corps and the Cabal. Doom pays it no mind until Reed Richards shows up, then he arrives himself and demands that everyone kneel.",
+      "kinds": [
+        "fight",
+        "turn"
+      ],
+      "cast": [
+        "strange",
+        "thor-corps",
+        "reed",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_4",
+        "https://mightyavengers.net/comics/issue/secret-wars-4",
+        "https://www.marvel.com/articles/comics/secret-wars-and-battleworld-explained"
+      ]
+    },
+    {
+      "id": "fxsw15-04-b02",
+      "issue": "04",
+      "text": "Cyclops, now carrying the Phoenix Force, lands a blow that actually hurts the God Emperor.",
+      "kinds": [
+        "fight",
+        "set_piece"
+      ],
+      "picture": "Cyclops ablaze with Phoenix fire strikes Doom on the battlefield",
+      "cast": [
+        "cyclops",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://mightyavengers.net/comics/issue/secret-wars-4",
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://www.marvel.com/articles/comics/secret-wars-and-battleworld-explained"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Cyclops mid-strike, wreathed in Phoenix fire"
+        }
+      ]
+    },
+    {
+      "id": "fxsw15-04-b03",
+      "issue": "04",
+      "text": "Doom catches Cyclops by the throat and snaps his neck, ending the Phoenix's challenge in a moment.",
+      "kinds": [
+        "death",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Doom grips the burning Cyclops by the throat above the battlefield",
+      "cast": [
+        "doom",
+        "cyclops"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://mightyavengers.net/comics/issue/secret-wars-4",
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://www.marvel.com/articles/comics/secret-wars-and-battleworld-explained"
+      ],
+      "safe_framing": "Cut away on the grab; never show the neck.",
+      "counterpoint": "Doom wins on power he took from the Beyonders, not on his own strength."
+    },
+    {
+      "id": "fxsw15-04-b04",
+      "issue": "04",
+      "text": "Strange casts one spell that flings every raft survivor, hero and villain alike, to far corners of Battleworld.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "strange",
+        "battleworld"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://mightyavengers.net/comics/issue/secret-wars-4",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_4",
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)"
+      ],
+      "sets_up": [
+        "fxsw15-05-b04"
+      ]
+    },
+    {
+      "id": "fxsw15-04-b05",
+      "issue": "04",
+      "text": "Strange refuses to bring the survivors back and warns Doom that he is still afraid of Reed, and right to be. Doom kills his one friend with a single burst of power.",
+      "kinds": [
+        "death",
+        "climax"
+      ],
+      "cast": [
+        "strange",
+        "doom",
+        "reed"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://mightyavengers.net/comics/issue/secret-wars-4",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_4",
+        "https://www.marvel.com/articles/comics/secret-wars-and-battleworld-explained"
+      ],
+      "sets_up": [
+        "fxsw15-05-b01",
+        "fxsw15-05-b03"
+      ],
+      "safe_framing": "Show the flash of light, not the body."
+    },
+    {
+      "id": "fxsw15-05-b01",
+      "issue": "05",
+      "text": "Battleworld mourns Sheriff Strange at a funeral under a new statue of him, and Doom hides that he is the one who killed him.",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "doom",
+        "strange",
+        "battleworld"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://mightyavengers.net/comics/issue/secret-wars-5",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_5",
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)"
+      ]
+    },
+    {
+      "id": "fxsw15-05-b02",
+      "issue": "05",
+      "text": "Below a statue in his castle garden, a doorway of light leads Doom to the real Owen Reece, who recalls how the two of them destroyed the Beyonders and kept their power.",
+      "kinds": [
+        "reveal",
+        "set_piece"
+      ],
+      "picture": "Doom descends through a glowing doorway to Owen Reece's hidden chamber",
+      "cast": [
+        "doom",
+        "owen"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://mightyavengers.net/comics/issue/secret-wars-5",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_5",
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)"
+      ]
+    },
+    {
+      "id": "fxsw15-05-b03",
+      "issue": "05",
+      "text": "Doom confesses to Owen that he killed Strange, and Owen warns that the act could start the whole world coming apart.",
+      "kinds": [
+        "reveal",
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "owen",
+        "strange"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://mightyavengers.net/comics/issue/secret-wars-5",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_5"
+      ]
+    },
+    {
+      "id": "fxsw15-05-b04",
+      "issue": "05",
+      "text": "Valeria's Foundation scientists find that Strange's magic, the one power on Battleworld not drawn from Doom, flared just before the survivors vanished.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "valeria",
+        "strange"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://mightyavengers.net/comics/issue/secret-wars-5"
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "id": "doom",
+      "kind": "character",
+      "on_air_name": "Doctor Doom",
+      "version": "Earth-616 Victor von Doom, holding the power he took from the Beyonders",
+      "aliases": [
+        "God Emperor Doom",
+        "Victor von Doom"
+      ],
+      "household_name": "Doctor Doom",
+      "wants": "To keep the last world, and never again stand second to Reed Richards.",
+      "look": "Masked; robed as a god-king.",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://www.gamesradar.com/entertainment/marvel-movies/how-does-avengers-doomsday-set-up-avengers-secret-wars/",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "cyclops",
+      "kind": "character",
+      "on_air_name": "Cyclops",
+      "version": "Scott Summers, carrying the Phoenix Force",
+      "aliases": [
+        "Scott Summers",
+        "Phoenix Cyclops"
+      ],
+      "household_name": "Cyclops"
+    },
+    {
+      "id": "strange",
+      "kind": "character",
+      "on_air_name": "Doctor Strange",
+      "version": "Stephen Strange, Battleworld's sheriff and Doom's right hand",
+      "aliases": [
+        "Sheriff Strange",
+        "Stephen Strange"
+      ],
+      "household_name": "Doctor Strange"
+    },
+    {
+      "id": "reed",
+      "kind": "character",
+      "on_air_name": "Reed Richards",
+      "version": "Earth-616 Reed Richards, a raft survivor",
+      "aliases": [
+        "Mister Fantastic"
+      ],
+      "household_name": "Reed Richards"
+    },
+    {
+      "id": "owen",
+      "kind": "character",
+      "on_air_name": "Molecule Man",
+      "version": "Owen Reece of Earth-616",
+      "aliases": [
+        "Owen Reece"
+      ],
+      "household_name": null,
+      "pronunciation": "OH-en REES"
+    },
+    {
+      "id": "valeria",
+      "kind": "character",
+      "on_air_name": "Valeria",
+      "version": "Valeria Richards, who runs the Foundation of scientists on Battleworld"
+    },
+    {
+      "id": "thor-corps",
+      "kind": "team",
+      "on_air_name": "the Thor Corps",
+      "version": "Battleworld's police force of Thors"
+    },
+    {
+      "id": "battleworld",
+      "kind": "place",
+      "on_air_name": "Battleworld",
+      "household_name": "Battleworld"
+    }
+  ],
+  "world_rules": [
+    {
+      "id": "fxsw15-rule-power-source",
+      "rule": "Doom's godlike power is the Beyonders' power, stored in Owen Reece and channelled to Doom through him.",
+      "issue": "05",
+      "verification": "verified",
+      "sources": [
+        "https://mightyavengers.net/comics/issue/secret-wars-5",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_5",
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)"
+      ]
+    }
+  ],
+  "canon_cautions": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "risk": "Saying Doom snapped Doctor Strange's neck.",
+        "what_the_issues_show": "In #4 the broken neck is Cyclops's; Strange dies from one energy blast.",
+        "issues": [
+          "04"
+        ],
+        "do_not_say": "Doom broke Strange's neck.",
+        "verification": "verified",
+        "sources": [
+          "https://mightyavengers.net/comics/issue/secret-wars-4",
+          "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+          "https://gizmodo.com/did-you-forget-what-marvels-secret-wars-was-about-let-1752819303"
+        ]
+      }
+    ]
+  },
+  "doom_in_canon": {
+    "outcome": "wins",
+    "summary": "God Emperor on the throne; in these issues he kills the Phoenix-powered Cyclops and his friend Strange, then hides the second killing.",
+    "beats": [
+      "fxsw15-04-b03",
+      "fxsw15-04-b05"
+    ]
+  },
+  "ruled_out": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "pitch": "What If Phoenix Cyclops Killed Doom?",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs published a Short with this title on Dec 26, 2026 (docs/data.json).",
+        "video_id": "EgzfUnHHRzQ"
+      },
+      {
+        "pitch": "Doom beats Phoenix Cyclops",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "Secret Wars (2015) #4 already shows Doom killing the Phoenix-powered Cyclops, so a What-If where Doom wins that fight is a canon recap."
+      }
+    ]
+  },
+  "screen_links": [
+    {
+      "id": "fxsw15-film-god-emperor",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: the film ends with Doom ruling Battleworld as God Emperor, setting up Avengers: Secret Wars.",
+      "beats": [
+        "fxsw15-05-b02"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.gamesradar.com/entertainment/marvel-movies/how-does-avengers-doomsday-set-up-avengers-secret-wars/",
+        "https://www.syfy.com/syfy-wire/what-avengers-doomsdays-ending-means-ahead-of-avengers-secret-wars"
+      ],
+      "read_on": "2026-12-26"
+    }
+  ],
+  "clt_parts": [
+    {
+      "part": 4,
+      "issue": "04",
+      "ledger_id": "clt-sw2015-part-4",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "fxsw15-04-b05",
+        "stakes_aloud": "The last world left, and whether anyone may defy its god.",
+        "idea_panel": "fxsw15-04-b02",
+        "late_turn": "fxsw15-04-b04"
+      },
+      "cold_open": {
+        "beat": "fxsw15-04-b02",
+        "why_strangest": "A man burning with a cosmic firebird hurts a god."
+      },
+      "short_beats": [
+        "fxsw15-04-b01",
+        "fxsw15-04-b02",
+        "fxsw15-04-b03",
+        "fxsw15-04-b04",
+        "fxsw15-04-b05"
+      ],
+      "cliffhanger": {
+        "beat": "fxsw15-05-b03",
+        "tease": "Doom now has a secret, and only one man he can tell."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "fxsw15-04-b01",
+            "fxsw15-04-b02",
+            "fxsw15-04-b03"
+          ],
+          "why_it_matters": "The Phoenix was the survivors' best weapon, and it lasted one blow."
+        },
+        {
+          "beats": [
+            "fxsw15-04-b04",
+            "fxsw15-04-b05"
+          ],
+          "why_it_matters": "Strange chooses the survivors over his god, and pays for it."
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "idea_id": "fxsw15-clt-04",
+      "channel": "comics-lane-truth",
+      "frame": "canon_part",
+      "clt_part": 4,
+      "title_en": "Doom Kills His Only Friend",
+      "opening_line": "Cyclops burned with the Phoenix, and he hurt a god.",
+      "hero_threat_stakes": "Strange must keep the raft survivors hidden before Doom finds them, or they die like Cyclops.",
+      "set_pieces": [
+        "fxsw15-04-b02"
+      ],
+      "twist": {
+        "beat": "fxsw15-04-b05",
+        "flip": "The god spares the rebels for now and kills the friend who hid them."
+      },
+      "closer": {
+        "type": "lands_final_beat",
+        "line": "Doom kept his throne, and lost the only friend he had."
+      },
+      "facts_used": [
+        "fxsw15-04-b02",
+        "fxsw15-04-b03",
+        "fxsw15-04-b05"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Comics Lane Truth Shorts posted Dec 22-26, median",
+          "views_24h": 1579,
+          "views_72h": 2242,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 3000,
+          "72h": 5000,
+          "7d": 7000
+        }
+      }
+    },
+    {
+      "idea_id": "fxsw15-mwi-04",
+      "channel": "multiverse-what-ifs",
+      "frame": "what_if",
+      "title_en": "What If Strange Bent the Knee?",
+      "title_es": "¿Y Si Strange Se Arrodillaba?",
+      "opening_line": "Doctor Strange kneels, and Doom's last friend lives.",
+      "hero_threat_stakes": "Strange must choose between the hidden survivors and his god before Doom's patience ends, or lose both.",
+      "what_if_premise": "What if Strange gave up the hidden survivors instead of defying Doom?",
+      "canon_vs_twist": "Canon (Secret Wars (2015) #4): Strange scatters the survivors and Doom kills him. Twist: Strange kneels and hands Doom the survivors, and Doom must decide what a loyal friend is worth.",
+      "canon_beat_id": "fxsw15-04-b05",
+      "divergence_type": "choice",
+      "set_pieces": [
+        "fxsw15-04-b02",
+        {
+          "picture": "Strange kneels before Doom's throne as the survivors are dragged in",
+          "invented": true
+        }
+      ],
+      "twist": {
+        "invented": true,
+        "flip": "Doom rewards loyalty with a cage: Strange must guard the people he sold."
+      },
+      "doom_ending": {
+        "kind": "last_word",
+        "how": "Doom spares Strange and makes him warden of every survivor he betrayed."
+      },
+      "closer": {
+        "type": "doom_last_word",
+        "line": "A friend who kneels is worth keeping. A friend who lies is not."
+      },
+      "facts_used": [
+        "fxsw15-04-b04",
+        "fxsw15-04-b05"
+      ],
+      "doomsday_spoiler": false,
+      "market_check": {
+        "checked_on": "2026-12-26",
+        "line": "In the film Reed, not Strange, serves at Doom's court, so a Strange who kneels replays neither the comic nor the film.",
+        "sources": [
+          "https://www.syfy.com/syfy-wire/what-avengers-doomsdays-ending-means-ahead-of-avengers-secret-wars"
+        ]
+      },
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Multiverse What Ifs Shorts posted Dec 22-26, median",
+          "views_24h": 1198,
+          "views_72h": 1608,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      }
+    },
+    {
+      "idea_id": "fxsw15-clash-01",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "God Emperor Doom vs Darkseid",
+      "opening_line": "God Emperor Doom or Darkseid: who rules the last world?",
+      "hero_threat_stakes": "Doom must hold Battleworld before Darkseid claims it, or the last world gets a new god.",
+      "versus": {
+        "fighters": [
+          "God Emperor Doom",
+          "Darkseid"
+        ],
+        "condition": "n/a",
+        "winner": "God Emperor Doom",
+        "basis": "cited_feats"
+      },
+      "set_pieces": [
+        "fxsw15-04-b03"
+      ],
+      "twist": {
+        "beat": "fxsw15-04-b02",
+        "flip": "Doom can be hurt, as the Phoenix proved, but one blow is all anyone gets."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "God Emperor Doom wins: he holds the power of the beings who ended the multiverse."
+      },
+      "facts_used": [
+        "fxsw15-04-b03",
+        "fxsw15-rule-power-source"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 1000,
+          "72h": 2000,
+          "7d": 3000
+        }
+      }
+    },
+    {
+      "idea_id": "fxsw15-nuvo-01",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Where Doom's God Power Comes From",
+      "opening_line": "Where does Doctor Doom's god power really come from?",
+      "hero_threat_stakes": "Doom must keep Owen Reece hidden before anyone finds him, or the god loses his power.",
+      "set_pieces": [
+        "fxsw15-04-b03",
+        "fxsw15-05-b02"
+      ],
+      "twist": {
+        "beat": "fxsw15-05-b02",
+        "flip": "The power is not his; it runs through a forgotten man under the garden."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "The god of Battleworld runs on borrowed power, and the lender lives under his garden."
+      },
+      "facts_used": [
+        "fxsw15-film-god-emperor",
+        "fxsw15-04-b03",
+        "fxsw15-05-b02",
+        "fxsw15-rule-power-source"
+      ],
+      "doomsday_spoiler": true,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      }
+    }
+  ],
+  "audience_demand": [
+    {
+      "title": "Secret Wars In 10 Minutes",
+      "url": "https://www.youtube.com/watch?v=BJOdOattBX4",
+      "channel": "Your Guy Max",
+      "views": 1547570,
+      "published": "2026-12-14",
+      "read_on": "2026-12-26"
+    }
+  ],
+  "continuity_links": [
+    {
+      "storyline": "time-runs-out",
+      "relation": "leads_into",
+      "note": "The incursions and the Cabal lead straight into Secret Wars."
+    }
+  ],
+  "open_questions": [
+    "Find a non-gory Cyclops panel in #4 during the signed-in Marvel Comics app pass."
+  ]
+}
