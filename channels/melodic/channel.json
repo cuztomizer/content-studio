@@ -1,0 +1,131 @@
+{
+  "channel_slug": "melodic",
+  "channel_name": "Melodic Sessions",
+  "handle": "@melodic-session",
+  "former_handle": "@melodic950",
+  "channel_id": "UC33k1iLxb9SgtxaCc4vufpg",
+  "language": "en",
+  "status": "active",
+  "account_group": "Music Studio (dedicated / isolated from flagship Marvel Studio Account A)",
+  "production": {
+    "mode": "self_contained",
+    "channel_bot_owns": [
+      "channel_strategy",
+      "visuals",
+      "audio",
+      "assembly",
+      "final_qc",
+      "metadata",
+      "publishing"
+    ],
+    "notes": "Melodic Sessions is a pure instrumental music-playlist channel. It is not on the Marvel 4-station production line. Keep it visually and sonically distinct from StillWaterAfterDark: no rain beds, no fireplace beds, no choir-vocal carol mixes. Full expressive piano dynamics stay on this channel; StillWaterAfterDark sleep mixes use a gentler sleep-safe loudness and EQ."
+  },
+  "closer": {
+    "type": "none",
+    "required": false,
+    "subscribe_cta": false,
+    "notes": "Instrumental uploads end on the last musical phrase and the warm study picture. Zero Subscribe CTA."
+  },
+  "allow_cta": false,
+  "forbidden_phrases": [
+    "face my displeasure",
+    "Subscribe... or face my displeasure",
+    "enfrenta mi ira",
+    "Suscríbete... o enfrenta mi ira.",
+    "Subscribe to Crossover Clash... for the next clash.",
+    "like and subscribe",
+    "subscribe now"
+  ],
+  "cadence": {
+    "shorts_per_day": 0,
+    "long_form_per_day_min": 1,
+    "notes": "Melodic Sessions ships no Shorts. Long-form mix is 1-hour sessions and 3-hour sessions in the 3:00:00-3:20:00 band."
+  },
+  "playlists": {
+    "allowed": [
+      "classical_piano_deep_focus",
+      "late_night_jazz_cafe_lounge",
+      "seasonal_classics"
+    ],
+    "forbid_rain_ambience_beds": true,
+    "forbid_fireplace_ambience_beds": true,
+    "forbid_copyrighted_modern_song_flips": true,
+    "notes": "Three lanes only: Classical Piano & Deep Focus, Late-Night Jazz / Cafe Lounge, and Seasonal Classics. Zero rain or fireplace ambience beds. Never flip copyrighted modern songs on this channel."
+  },
+  "long_form": {
+    "resolution": "1920x1080",
+    "allowed_resolutions": ["1920x1080"],
+    "fps": 30,
+    "aspect": "16:9",
+    "video_bitrate_mbps_min": 4,
+    "video_bitrate_mbps_max": 5,
+    "burned_in_captions": false,
+    "require_srt": false,
+    "chapter_micro_payoffs": false,
+    "duration_targets": ["1:00:00", "3:00:00", "3:20:00"],
+    "three_hour_band": "3:00:00-3:20:00",
+    "living_scene": true,
+    "forbid_flat_loop": true
+  },
+  "packaging": {
+    "max_title_chars": 40,
+    "short_punchy_titles": true,
+    "shorts_thumbnail_desktop_safe_margin_pct": 18,
+    "description_hashtags_min": 3,
+    "description_hashtags_max": 5,
+    "forbid_title_hashtags": true,
+    "require_instrumental_keyword": true,
+    "instrumental_keyword": "Instrumental",
+    "notes": "Concise punchy titles <= 40 characters. On instrumental music sessions, use Instrumental as a core title and tag keyword. Never put hashtags in the title. Every video includes 3 to 5 targeted, niche-relevant hashtags at the bottom of the description. Zero Subscribe CTA."
+  },
+  "voices": {
+    "require_spoken_voices": false,
+    "require_distinct_character_voices": true,
+    "narrator_cannot_read_character_dialogue": true,
+    "notes": "No host voice. Pure instrumental music only. If a speaking figure is ever added, voices must stay distinct and mouths are animated natively at generation time."
+  },
+  "video": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "widescreen_framing": "full_bleed_9x16_subject_centered",
+    "captions_optional": true,
+    "caption_margins": {
+      "left": 90,
+      "right": 90
+    }
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "max_true_peak_dbtp": -1.0,
+    "aac_bitrate_kbps": 256,
+    "music_source": "public_domain_or_cc0_only",
+    "require_audio_qa_pass": true,
+    "require_wikimedia_commons_pd_or_cc0_verification": true,
+    "forbid_copyrighted_modern_song_flips": true,
+    "piano_dynamics": "full_expressive",
+    "notes": "Melodic Sessions keeps full expressive piano dynamics at -14.0 LUFS. Do not apply StillWaterAfterDark's gentler felt-piano sleep loudness or EQ on this channel."
+  },
+  "copyright": {
+    "allowed_licenses": ["public_domain", "cc0"],
+    "required_source_check": "wikimedia_commons_pd_or_cc0",
+    "forbid_modern_song_flips_on_this_channel": true,
+    "isolate_non_pd_modern_song_flips_off_studio_and_personal_accounts": true,
+    "notes": "Always verify Wikimedia Commons public-domain or CC0 status before a track ships. Beware false classical Content ID matches, including Kimiko Ishizaka Open Goldberg Variations vs Stadtfeld. Isolate any non-PD modern song flips to a completely separate account off studio and personal Google accounts."
+  },
+  "encoding": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "video_bitrate_mbps_min": 4,
+    "video_bitrate_mbps_max": 5,
+    "audio_codec": "aac",
+    "audio_bitrate_kbps": 256,
+    "target_lufs": -14.0
+  },
+  "dub_rules": {
+    "require_pinned_source_video": false
+  },
+  "approval": {
+    "require_owner_prepublish_approval": true,
+    "target_longform_per_day": 1
+  }
+}
