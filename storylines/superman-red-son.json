@@ -1,0 +1,2035 @@
+{
+  "schema_version": "1.0.0",
+  "id": "superman-red-son",
+  "prefix": "redson",
+  "title": "Superman: Red Son (2003)",
+  "publisher": "DC",
+  "continuity": "Earth-30, an Elseworlds world outside main DC continuity, where Superman grew up in Soviet Ukraine.",
+  "logline": "Superman's rocket lands on a Ukrainian collective farm, not Kansas; he grows up to rule almost the whole world kindly, until Lex Luthor stops him with one note.",
+  "researched_on": "2026-12-26",
+  "issues": [
+    {
+      "key": "01",
+      "series": "Superman: Red Son",
+      "volume_year": 2003,
+      "number": "1",
+      "issue_title": "Red Son Rising",
+      "on_sale": "2003-04-30",
+      "cover_date": "2003-06",
+      "writers": [
+        "Mark Millar"
+      ],
+      "artists": [
+        "Dave Johnson (pencils; painted cover)",
+        "Andrew Robinson (inks)",
+        "Paul Mounts (colors)",
+        "Ken Lopez (letters)",
+        "Steve Cook (cover logo design)"
+      ],
+      "role": "core",
+      "reading_order": 1,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/209318/",
+        "https://www.comics.org/api/issue/209318/?format=json",
+        "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-1/cec77477-271d-4b84-95d2-76386fe2e782/c",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_1",
+        "https://atomicavenue.com/atomic/series/4918/1/Superman-Red-Son",
+        "https://www.comics.org/series/11868/",
+        "https://www.mikesamazingworld.com/mikes/features/series.php?seriesid=2047"
+      ],
+      "note": "No cover month is printed; GCD gives June in brackets. DC Universe Infinite, DC's digital comics app, lists the issue."
+    },
+    {
+      "key": "02",
+      "series": "Superman: Red Son",
+      "volume_year": 2003,
+      "number": "2",
+      "issue_title": "Red Son Ascendant",
+      "on_sale": "2003-06-11",
+      "cover_date": "2003-08",
+      "writers": [
+        "Mark Millar"
+      ],
+      "artists": [
+        "Dave Johnson (pencils, first part; painted cover)",
+        "Kilian Plunkett (pencils, second part)",
+        "Andrew Robinson (inks)",
+        "Walden Wong (inks)",
+        "Paul Mounts (colors)",
+        "Ken Lopez (letters)"
+      ],
+      "role": "core",
+      "reading_order": 2,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/209319/",
+        "https://web.archive.org/web/20221126225441/https://www.comics.org/issue/209319/",
+        "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-2/687fc8cb-e93c-4732-8f7f-2a3e19d8d359/c",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://www.comics.org/series/11868/",
+        "https://www.mikesamazingworld.com/mikes/features/series.php?seriesid=2047",
+        "https://www.mikesamazingworld.com/mikes/features/series.php?seriesid=1999"
+      ],
+      "note": "No cover month is printed; GCD gives August in brackets, while DC Database, Comic Vine and Atomic Avenue say July (see canon cautions). Kilian Plunkett takes over the pencils partway through; the exact page is not verified."
+    },
+    {
+      "key": "03",
+      "series": "Superman: Red Son",
+      "volume_year": 2003,
+      "number": "3",
+      "issue_title": "Red Son Setting",
+      "on_sale": "2003-08-27",
+      "cover_date": "2003-10",
+      "writers": [
+        "Mark Millar"
+      ],
+      "artists": [
+        "Kilian Plunkett (pencils)",
+        "Walden Wong (inks)",
+        "Dave Johnson (painted cover only)",
+        "Paul Mounts (colors)",
+        "Ken Lopez (letters)"
+      ],
+      "role": "core",
+      "reading_order": 3,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/209320/",
+        "https://web.archive.org/web/20251002125617/https://www.comics.org/issue/209320/",
+        "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-3/77a8f3ed-8161-4318-9565-41eabbbf6866/c",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3",
+        "https://www.comics.org/series/11868/",
+        "https://www.mikesamazingworld.com/mikes/features/series.php?seriesid=2047",
+        "https://www.mikesamazingworld.com/mikes/features/series.php?seriesid=1999",
+        "https://www.comics.org/issue/354875/",
+        "https://comicbookroundup.com/comic-books/reviews/dc-comics/superman-red-son/3",
+        "https://www.dc.com/blog/2025/06/06/superman-brandishes-the-hammer-and-sickle-in-superman-red-son"
+      ],
+      "note": "No cover month is printed; GCD gives October in brackets. Wikipedia, EBSCO and DC Database say Grant Morrison suggested the time-loop ending to Mark Millar."
+    }
+  ],
+  "story_beats": [
+    {
+      "id": "redson-01-b01",
+      "issue": "01",
+      "text": "In 1953 the Soviet state shows the world its own Superman: a decent, loyal citizen who spends his days stopping disasters and sits in Stalin's inner circle as a living propaganda poster. He narrates the whole story, looking back from the far future.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "superman",
+        "stalin",
+        "soviet-union"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_1",
+        "https://www.sealionpress.co.uk/post/review-superman-red-son",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son"
+      ]
+    },
+    {
+      "id": "redson-01-b02",
+      "issue": "01",
+      "text": "America panics, because the arms race is now about super-beings as well as bombs. CIA agent James Olsen recruits Lex Luthor, a S.T.A.R. Labs genius who sees Superman as one more puzzle to crack.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "luthor",
+        "olsen",
+        "eisenhower",
+        "cia",
+        "star-labs"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_1",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son"
+      ]
+    },
+    {
+      "id": "redson-01-b03",
+      "issue": "01",
+      "text": "Luthor drops the Soviet satellite Sputnik 2 toward Metropolis, betting Superman will save an American city. He does, meets Lois Lane, who is Luthor's wife, and leaves traces of his cells on the satellite for Luthor to collect.",
+      "kinds": [
+        "turn",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Superman shoves a falling Sputnik 2 away above the Metropolis skyline.",
+      "cast": [
+        "superman",
+        "luthor",
+        "lois",
+        "sputnik",
+        "metropolis"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_1",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son"
+      ],
+      "sets_up": [
+        "redson-01-b07"
+      ]
+    },
+    {
+      "id": "redson-01-b04",
+      "issue": "01",
+      "text": "At a Soviet state party Superman meets Wonder Woman; DC Database says Stalin threw it to court an alliance with Paradise Island. She falls for him, and he never notices.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "superman",
+        "wonder-woman",
+        "stalin",
+        "amazons"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_1",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://tv.apple.com/us/show/superman-red-son-motion-comics/umc.cmc.2ntal1sfn31cqs4uh0z73qxuj"
+      ],
+      "sets_up": [
+        "redson-02-b16"
+      ]
+    },
+    {
+      "id": "redson-01-b05",
+      "issue": "01",
+      "text": "Pyotr Roslov, secret police chief and Stalin's unacknowledged son, resents Superman for taking his place in his father's eyes. In a memory the comic shows, Pyotr shoots a couple accused of printing anti-Superman leaflets while their small son watches. That boy becomes this world's Batman.",
+      "kinds": [
+        "death",
+        "setup"
+      ],
+      "cast": [
+        "pyotr",
+        "batman",
+        "nkvd-kgb"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_1",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://tv.apple.com/us/show/superman-red-son-motion-comics/umc.cmc.2ntal1sfn31cqs4uh0z73qxuj"
+      ],
+      "sets_up": [
+        "redson-02-b12"
+      ],
+      "safe_framing": "Hold on the boy's face and a dropped leaflet; cut before the shots, and show no bodies."
+    },
+    {
+      "id": "redson-01-b06",
+      "issue": "01",
+      "text": "Superman slips out of the party to stop a drunk, guilt-sick Pyotr from shooting himself. Pyotr begins to confess something, but news that Stalin has been poisoned pulls Superman away (Pyotr secretly ordered it). Superman tears through medical books (TV Tropes: looking for a cure; DC Database: working out the poison), yet Stalin dies of cyanide and Superman never learns who did it.",
+      "kinds": [
+        "death",
+        "turn"
+      ],
+      "cast": [
+        "stalin",
+        "pyotr",
+        "superman"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_1",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon",
+        "https://dc.fandom.com/wiki/Kal-L_(Earth-30)",
+        "https://tv.apple.com/us/show/superman-red-son-motion-comics/umc.cmc.2ntal1sfn31cqs4uh0z73qxuj"
+      ],
+      "sets_up": [
+        "redson-01-b09"
+      ],
+      "safe_framing": "Show the open medical books and an empty chair; no body on screen."
+    },
+    {
+      "id": "redson-01-b07",
+      "issue": "01",
+      "text": "Luthor's misshapen clone, Superman Two (this world's Bizarro), is sent against Superman over Britain. Their brawl breaks Big Ben, kills people in London and triggers an accidental American nuclear launch, and the clone dies steering the missile away.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Superman and his misshapen clone smash through Big Ben above London.",
+      "cast": [
+        "bizarro",
+        "superman",
+        "big-ben"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_1",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Bizarro_(Earth-30)",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+      ],
+      "safe_framing": "Show the clock tower breaking and the missile turning away; no casualties on screen.",
+      "counterpoint": "The clone was a flawed copy grown from cells left on the satellite, and it died steering the missile away, not in the fight."
+    },
+    {
+      "id": "redson-01-b08",
+      "issue": "01",
+      "text": "What truly rattles Luthor is that the clone beat him at chess the night before, a hint that Superman may be smarter than him. He kills his S.T.A.R. Labs research staff (TV Tropes: so the clone can never be rebuilt), quits, founds LuthorCorp and devotes his life to beating Superman.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "luthor",
+        "bizarro",
+        "star-labs",
+        "luthorcorp"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_1",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+      ],
+      "sets_up": [
+        "redson-03-b19"
+      ],
+      "safe_framing": "Say the killings in one line over a dark, empty lab; show no bodies."
+    },
+    {
+      "id": "redson-01-b09",
+      "issue": "01",
+      "text": "The Party begs Superman to take Stalin's place. He first refuses, arguing that handing power to someone for gifts he was born with betrays socialism. Then he finds his childhood sweetheart Lana Lazarenko and her children starving in a bread line, and he takes charge to build a perfect state.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "superman",
+        "lana",
+        "soviet-union"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_1",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://tv.apple.com/us/show/superman-red-son-motion-comics/umc.cmc.2ntal1sfn31cqs4uh0z73qxuj"
+      ],
+      "sets_up": [
+        "redson-02-b10"
+      ]
+    },
+    {
+      "id": "redson-02-b10",
+      "issue": "02",
+      "text": "About twenty years later, in the 1970s, Soviet rule covers almost the whole planet without a war, while the United States falls apart. The cost is freedom: dissidents get brain surgery that makes them obedient Superman robots. Wonder Woman now works beside him in rescues and in government.",
+      "kinds": [
+        "setup",
+        "feat"
+      ],
+      "cast": [
+        "superman",
+        "wonder-woman",
+        "soviet-union",
+        "superman-robots"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
+        "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-2/687fc8cb-e93c-4732-8f7f-2a3e19d8d359/c",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+      ]
+    },
+    {
+      "id": "redson-02-b11",
+      "issue": "02",
+      "text": "Luthor's plan is for his partner Brainiac to shrink Moscow, but Brainiac shrinks Stalingrad, city and people, instead; the sources disagree on whether that was an error or Brainiac's own choice. Superman seizes Brainiac's core and the tiny city but cannot make it full size again, and it becomes the failure that haunts him.",
+      "kinds": [
+        "reveal",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Superman holds a glass bottle with the shrunken city of Stalingrad inside.",
+      "cast": [
+        "brainiac",
+        "luthor",
+        "superman",
+        "stalingrad"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+        "https://comicbasics.com/superman-red-son/",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+      ],
+      "sets_up": [
+        "redson-03-b22"
+      ]
+    },
+    {
+      "id": "redson-02-b12",
+      "issue": "02",
+      "text": "Batman comes out of the shadows: the orphan from #1, now running an anarchist cell in Moscow that the secret police cannot catch. He wears a fur hat with his cowl and sees Superman's comfortable state as a cage.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "batman",
+        "nkvd-kgb"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
+        "https://www.sealionpress.co.uk/post/review-superman-red-son",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son"
+      ]
+    },
+    {
+      "id": "redson-02-b13",
+      "issue": "02",
+      "text": "Batman joins forces with Luthor's company and with Pyotr, his parents' killer and now KGB chief. He binds Wonder Woman with her own lasso as bait, then hits Superman with lamps that copy a red sun's light, stripping his powers, and means to lock him away for good.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Batman in a fur hat bathes a powerless Superman in red-sun lamplight.",
+      "cast": [
+        "batman",
+        "superman",
+        "wonder-woman",
+        "pyotr",
+        "luthorcorp"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Batman_(Earth-30)",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son"
+      ],
+      "counterpoint": "Batman needed red-sun lamps, Wonder Woman as bait and the KGB chief's help, and Superman was free again before the issue ended."
+    },
+    {
+      "id": "redson-02-b14",
+      "issue": "02",
+      "text": "Superman talks Wonder Woman into snapping her own lasso. She breaks loose and wrecks the generator feeding the lamps, but it costs her: she comes out visibly aged, white-haired and broken inside. The comic never says why; Superman blames strain.",
+      "kinds": [
+        "turn",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Wonder Woman snaps her own lasso inside Batman's trap, her hair turning white.",
+      "cast": [
+        "wonder-woman",
+        "superman"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://boards.straightdope.com/t/wonder-woman-question-re-superman-red-son-spoilers/405802",
+        "https://dc.fandom.com/wiki/Diana_of_Themyscira_(Earth-30)"
+      ],
+      "sets_up": [
+        "redson-02-b16"
+      ],
+      "counterpoint": "Breaking the lasso saved Superman but left her aged and broken; the comic never says why."
+    },
+    {
+      "id": "redson-02-b15",
+      "issue": "02",
+      "text": "Cornered, Batman names Pyotr as his partner and then kills himself with a bomb (DC Database and TV Tropes: one hidden inside his own body) rather than be caught and lobotomized. Pyotr gets the brain surgery instead and becomes one of the state's obedient drones.",
+      "kinds": [
+        "death",
+        "turn"
+      ],
+      "cast": [
+        "batman",
+        "pyotr",
+        "superman",
+        "superman-robots"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Batman_(Earth-30)",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son"
+      ],
+      "pays_off": [
+        "redson-01-b05"
+      ],
+      "safe_framing": "Show the cornered Batman, then a white flash seen from outside the room; cut away before the blast and show no body."
+    },
+    {
+      "id": "redson-02-b16",
+      "issue": "02",
+      "text": "Wonder Woman turns against Superman. Wikipedia ties it to his apparent indifference to her injuries; TV Tropes to anger at being rejected and at the lasso that broke her. She steps away from heroics and needs looking after, and by #3 she rules the Amazons.",
+      "kinds": [
+        "aftermath",
+        "turn"
+      ],
+      "cast": [
+        "wonder-woman",
+        "superman",
+        "amazons"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://dc.fandom.com/wiki/Diana_of_Themyscira_(Earth-30)",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon",
+        "https://boards.straightdope.com/t/wonder-woman-question-re-superman-red-son-spoilers/405802"
+      ],
+      "sets_up": [
+        "redson-03-b21"
+      ]
+    },
+    {
+      "id": "redson-02-b17",
+      "issue": "02",
+      "text": "The finale's pieces move into place. Batman becomes a martyr, Superman reprograms Brainiac as his aide and builds a Siberian fortress called the Winter Palace, and in America Luthor gets a Green Lantern ring and battery from the alien ship that crashed at Roswell (Abin Sur's).",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "luthor",
+        "brainiac",
+        "superman",
+        "batman",
+        "winter-palace",
+        "gl-ring"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+        "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-2/687fc8cb-e93c-4732-8f7f-2a3e19d8d359/c"
+      ],
+      "sets_up": [
+        "redson-03-b21",
+        "redson-03-b23"
+      ]
+    },
+    {
+      "id": "redson-03-b18",
+      "issue": "03",
+      "text": "Around 2000 a Global Soviet Union holds every country except the United States, split by civil war, and Chile (named by DC Database, the Fourmilab review and a Straight Dope reader; Wikipedia, EBSCO and TV Tropes mention only the US). Life inside is safe, fed and fully controlled. Superman keeps refusing Brainiac's pleas to invade, because he wants America to join him freely.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "superman",
+        "brainiac",
+        "soviet-union"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3",
+        "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-3/77a8f3ed-8161-4318-9565-41eabbbf6866/c",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://fourmilab.ch/documents/reading_list/indices/book_1014.html",
+        "https://boards.straightdope.com/t/wonder-woman-question-re-superman-red-son-spoilers/405802"
+      ]
+    },
+    {
+      "id": "redson-03-b19",
+      "issue": "03",
+      "text": "Luthor wins the American presidency and uses near-total control of the economy to make the country rich again. It is bait: a strong America should provoke Superman into attacking.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "luthor",
+        "olsen"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+      ]
+    },
+    {
+      "id": "redson-03-b20",
+      "issue": "03",
+      "text": "Luthor walks into the Winter Palace to face Superman in person. Brainiac drags him off for robot surgery, warning that Luthor could talk Superman into suicide in under fourteen minutes, and Superman decides he has no choice but to invade.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "luthor",
+        "superman",
+        "brainiac",
+        "winter-palace"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+      ]
+    },
+    {
+      "id": "redson-03-b21",
+      "issue": "03",
+      "text": "The invasion: Superman tears through Colonel Hal Jordan's Green Lantern Marine Corps, then an Amazon army that Lois talked the bitter Wonder Woman into leading, then Luthor's collection of super-villains, Doomsday among them.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Superman tears through Green Lantern Marines and an Amazon army above America.",
+      "cast": [
+        "superman",
+        "hal-jordan",
+        "gl-marine-corps",
+        "wonder-woman",
+        "amazons",
+        "doomsday",
+        "brainiac",
+        "lois"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://dc.fandom.com/wiki/Diana_of_Themyscira_(Earth-30)",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+      ],
+      "counterpoint": "His foes were Marines with Luthor's rings, an Amazon army and a brief Doomsday appearance, and one note still stopped him."
+    },
+    {
+      "id": "redson-03-b22",
+      "issue": "03",
+      "text": "At the White House, Lois gives Superman Luthor's last weapon: a short handwritten note. In one line it asks whether he means to do to the whole world what was done to Stalingrad and keep everyone under glass. Superman sees what he has become and calls off the invasion.",
+      "kinds": [
+        "climax",
+        "turn",
+        "set_piece"
+      ],
+      "picture": "At the White House, Lois hands Superman a short handwritten note.",
+      "cast": [
+        "lois",
+        "superman",
+        "luthor",
+        "luthors-note",
+        "white-house"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+      ]
+    },
+    {
+      "id": "redson-03-b23",
+      "issue": "03",
+      "text": "Brainiac refuses to stand down. It was never truly reprogrammed, turns on Superman to take the world for itself and nearly kills him with a green energy beam. Luthor, who got off the operating table, switches Brainiac off from inside, and Superman finishes it.",
+      "kinds": [
+        "turn",
+        "fight",
+        "set_piece"
+      ],
+      "picture": "Brainiac's green beam strikes Superman while Luthor shuts it down from within.",
+      "cast": [
+        "brainiac",
+        "luthor",
+        "superman"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Brainiac_(Earth-30)",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+      ],
+      "pays_off": [
+        "redson-02-b17"
+      ]
+    },
+    {
+      "id": "redson-03-b24",
+      "issue": "03",
+      "text": "Brainiac's ship, powered by singularities, starts tearing itself apart. Superman hauls it into space, it explodes, and the world thinks he is dead. DC Database and TV Tropes hint Luthor expected that: Superman later says Luthor slightly misjudged how dense his body is, which is why he lived.",
+      "kinds": [
+        "climax",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Superman hauls Brainiac's exploding ship up into space, away from Earth.",
+      "cast": [
+        "superman",
+        "brainiac-ship",
+        "luthor"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://www.todayifoundout.com/?p=28206",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+      ],
+      "counterpoint": "DC Database and TV Tropes hint Luthor planned for the blast to kill him and that he lived only because Luthor misjudged how dense his body is; no non-wiki source confirms it, so a script must not state it."
+    },
+    {
+      "id": "redson-03-b25",
+      "issue": "03",
+      "text": "The Soviet bloc falls apart until the Batmen, rebels who took up the costume, restore order. Luthor builds a creed he calls Luthorism from ideas borrowed from both Superman and Brainiac, unites the planet under one government, ends disease, settles the solar system and lives more than a thousand years.",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "luthor",
+        "batmen",
+        "soviet-union"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son"
+      ]
+    },
+    {
+      "id": "redson-03-b26",
+      "issue": "03",
+      "text": "At Luthor's funeral an unaged Superman stands in the crowd in a suit and thick glasses, alive all along. Lois, now Luthor's widow, is there with their son; she feels a flicker of deja vu but does not recognize him. He has chosen to live among people instead of ruling them.",
+      "kinds": [
+        "reveal",
+        "return",
+        "aftermath",
+        "set_piece"
+      ],
+      "picture": "Superman in a suit and thick glasses stands unnoticed in a funeral crowd.",
+      "cast": [
+        "superman",
+        "lois",
+        "luthor"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Kal-L_(Earth-30)",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://dc.fandom.com/wiki/Lois_Lane_(Earth-30)",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+      ],
+      "pays_off": [
+        "redson-03-b24"
+      ]
+    },
+    {
+      "id": "redson-03-b27",
+      "issue": "03",
+      "text": "Far in the future the sun swells into a red giant and Earth is dying. Jor-L, Luthor's descendant, rockets his baby son Kal-L back through time, and the ship lands on a Ukrainian collective farm in 1938. Superman was never an alien: he is Luthor's own descendant, caught in a closed time loop.",
+      "kinds": [
+        "reveal",
+        "set_piece"
+      ],
+      "picture": "Jor-L launches his baby's rocket from an Earth under a swollen red sun.",
+      "cast": [
+        "jor-l",
+        "superman",
+        "luthor",
+        "ukraine-farm"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son"
+      ],
+      "pays_off": [
+        "redson-01-b01"
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "id": "superman",
+      "kind": "character",
+      "on_air_name": "Soviet Superman",
+      "version": "Earth-30 Kal-L, raised on a Ukrainian collective farm",
+      "aliases": [
+        "Superman",
+        "Red Son Superman",
+        "Kal-L"
+      ],
+      "household_name": "Superman",
+      "wants": "A safe, fed, perfect world, even if he has to run it himself.",
+      "look": "Red and dark-gray suit with a hammer and sickle on the chest; black cape and gloves from #2 on (EBSCO); unmasked.",
+      "note": "Also the narrator. His civilian name is a state secret and is never given."
+    },
+    {
+      "id": "luthor",
+      "kind": "character",
+      "on_air_name": "Lex Luthor",
+      "version": "Earth-30 Lex Luthor: S.T.A.R. Labs scientist, LuthorCorp founder, later US president",
+      "household_name": "Lex Luthor",
+      "wants": "To prove he is smarter than Superman, then to free the world from him.",
+      "note": "Ends the story as history's hero, and turns out to be Superman's distant ancestor."
+    },
+    {
+      "id": "lois",
+      "kind": "character",
+      "on_air_name": "Lois Lane",
+      "version": "Earth-30 Lois Lane, a Daily Planet journalist married to Lex Luthor",
+      "aliases": [
+        "Lois Luthor"
+      ],
+      "household_name": "Lois Lane",
+      "note": "Luthor's wife from #1 to his funeral (First Lady in #3, his widow at the end); they have a son. Whether they briefly divorced is disputed (see canon cautions)."
+    },
+    {
+      "id": "batman",
+      "kind": "character",
+      "on_air_name": "Soviet Batman",
+      "version": "Earth-30 Batman, a Moscow anarchist orphaned by Pyotr Roslov",
+      "aliases": [
+        "Batman",
+        "Red Son Batman"
+      ],
+      "household_name": "Batman",
+      "wants": "To break people out of Superman's comfortable cage.",
+      "look": "Bat cowl worn under a fur hat; masked.",
+      "note": "His real name is unresolved in the sources; do not call him Bruce Wayne (see canon cautions)."
+    },
+    {
+      "id": "wonder-woman",
+      "kind": "character",
+      "on_air_name": "Wonder Woman",
+      "version": "Earth-30 Diana of Themyscira",
+      "aliases": [
+        "Diana"
+      ],
+      "household_name": "Wonder Woman",
+      "wants": "Superman's love; after the lasso breaks her, to stop him.",
+      "note": "His ally and partner in #1-2, his opponent in #3."
+    },
+    {
+      "id": "brainiac",
+      "kind": "character",
+      "on_air_name": "Brainiac",
+      "version": "Earth-30 Brainiac, an alien computer mind that serves Luthor, then Superman, then itself",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Superman",
+        "link": "the alien machine that nearly killed Superman"
+      },
+      "film_tie": {
+        "film": "Man of Tomorrow (2027)",
+        "appears": true,
+        "source": "https://www.space.com/entertainment/space-movies-shows/man-of-tomorrow-release-date-plot-cast-and-everything-we-know-about-the-superman-sequel",
+        "read_on": "2026-12-26"
+      },
+      "note": "Not a household name yet; that may change if Man of Tomorrow uses him as reported."
+    },
+    {
+      "id": "stalin",
+      "kind": "character",
+      "on_air_name": "Joseph Stalin",
+      "version": "Fictionalized real Soviet leader, Superman's early mentor",
+      "household_name": "Stalin",
+      "note": "Real historical figure; the comic bends real dates (see canon cautions)."
+    },
+    {
+      "id": "pyotr",
+      "kind": "character",
+      "on_air_name": "Pyotr Roslov",
+      "version": "Earth-30 take on Pete Ross: Stalin's unacknowledged son, NKVD and later KGB chief",
+      "household_name": null,
+      "wants": "His father's regard, which Superman took from him."
+    },
+    {
+      "id": "olsen",
+      "kind": "character",
+      "on_air_name": "Jimmy Olsen",
+      "version": "Earth-30 James Olsen, a CIA agent who becomes Luthor's vice president in #3",
+      "aliases": [
+        "James Olsen"
+      ],
+      "household_name": "Jimmy Olsen"
+    },
+    {
+      "id": "eisenhower",
+      "kind": "character",
+      "on_air_name": "President Eisenhower",
+      "version": "Real US president of the 1950s",
+      "aliases": [
+        "Dwight D. Eisenhower"
+      ],
+      "household_name": null,
+      "note": "Real historical figure."
+    },
+    {
+      "id": "bizarro",
+      "kind": "character",
+      "on_air_name": "Superman Two",
+      "version": "Earth-30 Bizarro, Luthor's flawed clone of Superman",
+      "aliases": [
+        "Bizarro",
+        "Superior Man"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Superman",
+        "link": "a failed clone of Superman"
+      },
+      "note": "The 2020 film renames him Superior Man."
+    },
+    {
+      "id": "lana",
+      "kind": "character",
+      "on_air_name": "Lana Lazarenko",
+      "version": "Earth-30 take on Lana Lang, Superman's childhood sweetheart",
+      "household_name": null,
+      "note": "Renamed Svetlana in the 2020 film."
+    },
+    {
+      "id": "hal-jordan",
+      "kind": "character",
+      "on_air_name": "Hal Jordan",
+      "version": "Earth-30 Colonel Hal Jordan, commander of the Green Lantern Marine Corps",
+      "aliases": [
+        "Green Lantern",
+        "Colonel Hal Jordan"
+      ],
+      "household_name": "Green Lantern",
+      "note": "Film audiences know him from Green Lantern (2011)."
+    },
+    {
+      "id": "doomsday",
+      "kind": "character",
+      "on_air_name": "Doomsday",
+      "version": "Earth-30 Doomsday, one of Luthor's super-villains in #3",
+      "household_name": "Doomsday",
+      "note": "A brief appearance only. Film audiences know him from Batman v Superman (2016)."
+    },
+    {
+      "id": "jor-l",
+      "kind": "character",
+      "on_air_name": "Jor-L",
+      "version": "Luthor's far-future descendant and the father of the baby who becomes Superman",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Lex Luthor",
+        "link": "Lex Luthor's far-future descendant"
+      },
+      "note": "Appears only on the final pages."
+    },
+    {
+      "id": "ukraine-farm",
+      "kind": "place",
+      "on_air_name": "a Ukrainian collective farm",
+      "note": "Where the rocket comes down in 1938 instead of Kansas: the one change that starts the story."
+    },
+    {
+      "id": "soviet-union",
+      "kind": "place",
+      "on_air_name": "the Soviet Union",
+      "aliases": [
+        "USSR",
+        "Global Soviet Union"
+      ],
+      "note": "Superman's state; by #3 it covers every country except the United States and Chile."
+    },
+    {
+      "id": "nkvd-kgb",
+      "kind": "team",
+      "on_air_name": "the secret police",
+      "aliases": [
+        "NKVD",
+        "KGB"
+      ],
+      "note": "Run by Pyotr Roslov."
+    },
+    {
+      "id": "cia",
+      "kind": "team",
+      "on_air_name": "the CIA",
+      "note": "Through agent James Olsen, it brings Luthor in against Superman."
+    },
+    {
+      "id": "star-labs",
+      "kind": "team",
+      "on_air_name": "S.T.A.R. Labs",
+      "note": "Luthor's lab in #1."
+    },
+    {
+      "id": "luthorcorp",
+      "kind": "team",
+      "on_air_name": "LuthorCorp",
+      "note": "The company Luthor founds to destroy Superman."
+    },
+    {
+      "id": "amazons",
+      "kind": "team",
+      "on_air_name": "the Amazons",
+      "aliases": [
+        "Themyscira",
+        "Paradise Island"
+      ],
+      "note": "Wonder Woman's people: courted by Stalin in #1, their army fights Superman in #3."
+    },
+    {
+      "id": "superman-robots",
+      "kind": "team",
+      "on_air_name": "the Superman robots",
+      "note": "Dissidents made obedient by brain surgery: people, not machines."
+    },
+    {
+      "id": "batmen",
+      "kind": "team",
+      "on_air_name": "the Batmen",
+      "note": "Rebels who take up the costume after Batman dies and restore order when the Soviet state collapses."
+    },
+    {
+      "id": "stalingrad",
+      "kind": "place",
+      "on_air_name": "Stalingrad",
+      "aliases": [
+        "the bottle city of Stalingrad"
+      ],
+      "note": "The city Brainiac shrinks and Superman keeps under glass, a nod to Kandor."
+    },
+    {
+      "id": "winter-palace",
+      "kind": "place",
+      "on_air_name": "the Winter Palace",
+      "note": "Superman's Siberian fortress, this world's Fortress of Solitude."
+    },
+    {
+      "id": "gl-marine-corps",
+      "kind": "team",
+      "on_air_name": "the Green Lantern Marine Corps",
+      "note": "Luthor's ring-armed US Marines under Colonel Hal Jordan; their power traces back to the ring and battery from Abin Sur's crashed ship."
+    },
+    {
+      "id": "gl-ring",
+      "kind": "object",
+      "on_air_name": "the Green Lantern ring",
+      "aliases": [
+        "Abin Sur's ring"
+      ],
+      "note": "Comes, with its battery, from the alien ship that crashed at Roswell."
+    },
+    {
+      "id": "metropolis",
+      "kind": "place",
+      "on_air_name": "Metropolis",
+      "note": "The American city Superman saves from the falling Sputnik 2 in #1."
+    },
+    {
+      "id": "sputnik",
+      "kind": "object",
+      "on_air_name": "Sputnik 2"
+    },
+    {
+      "id": "big-ben",
+      "kind": "place",
+      "on_air_name": "Big Ben"
+    },
+    {
+      "id": "white-house",
+      "kind": "place",
+      "on_air_name": "the White House"
+    },
+    {
+      "id": "luthors-note",
+      "kind": "object",
+      "on_air_name": "Luthor's note",
+      "note": "A short handwritten note Lois delivers in #3. Paraphrase it; never quote its words."
+    },
+    {
+      "id": "brainiac-ship",
+      "kind": "object",
+      "on_air_name": "Brainiac's ship",
+      "note": "Powered by singularities; it explodes after Superman carries it into space."
+    },
+    {
+      "id": "earth-30",
+      "kind": "place",
+      "on_air_name": "Earth-30",
+      "note": "The number DC later gave this world in its multiverse."
+    }
+  ],
+  "world_rules": [
+    {
+      "id": "redson-rule-red-sun",
+      "rule": "Lamps that copy a red sun's light take Superman's powers away while they shine on him.",
+      "issue": "02",
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Batman_(Earth-30)",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son"
+      ]
+    },
+    {
+      "id": "redson-rule-drones",
+      "rule": "Superman's state keeps order with brain surgery that turns dissidents into obedient drones, the Superman robots.",
+      "issue": "02",
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
+        "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-2/687fc8cb-e93c-4732-8f7f-2a3e19d8d359/c",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+      ]
+    },
+    {
+      "id": "redson-rule-bottle-city",
+      "rule": "Brainiac can shrink a whole city with its people, and even holding Brainiac's core, Superman cannot make Stalingrad full size again.",
+      "issue": "02",
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+        "https://comicbasics.com/superman-red-son/",
+        "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+      ]
+    },
+    {
+      "id": "redson-rule-time-loop",
+      "rule": "Superman is not an alien: he is a far-future human, Luthor's descendant, sent back to land in 1938, so the story closes on itself.",
+      "issue": "03",
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3",
+        "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+        "https://tropedia.fandom.com/wiki/Superman:_Red_Son"
+      ]
+    }
+  ],
+  "canon_cautions": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "risk": "Saying Superman kills Batman (a popular explainer is even titled that way).",
+        "what_the_issues_show": "In #2 Batman kills himself with a bomb after Wonder Woman frees Superman (DC Database and TV Tropes say it was hidden in his own body).",
+        "issues": [
+          "02"
+        ],
+        "do_not_say": "Superman killed Batman.",
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+          "https://dc.fandom.com/wiki/Batman_(Earth-30)",
+          "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+          "https://www.youtube.com/watch?v=dXb20GGG45s"
+        ]
+      },
+      {
+        "risk": "Saying Superman kills Stalin and takes over.",
+        "what_the_issues_show": "That is the 2020 film. In the comic Pyotr Roslov has Stalin poisoned, and Superman takes power only after first turning it down.",
+        "issues": [
+          "01"
+        ],
+        "do_not_say": "Superman killed Stalin.",
+        "verification": "verified",
+        "sources": [
+          "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_1",
+          "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son_(film)",
+          "https://www.cbr.com/red-son-fixes-major-dceu-flaw-and-embraces-another/"
+        ]
+      },
+      {
+        "risk": "Calling the Red Son Batman a Soviet Bruce Wayne.",
+        "what_the_issues_show": "Unresolved. DC Database lists his real name as unknown and Sea Lion Press says he is not Bruce Wayne, but GCD's character index for #1 tags Bruce Wayne and CBR calls him Bruce in both film and comic. Check the page before naming him.",
+        "issues": [
+          "01",
+          "02"
+        ],
+        "do_not_say": "Soviet Bruce Wayne.",
+        "verification": "unverified",
+        "sources": [
+          "https://dc.fandom.com/wiki/Batman_(Earth-30)",
+          "https://www.sealionpress.co.uk/post/review-superman-red-son",
+          "https://www.comics.org/api/issue/209318/?format=json",
+          "https://www.cbr.com/red-son-fixes-major-dceu-flaw-and-embraces-another/",
+          "https://www.youtube.com/watch?v=PlEXjF_7rGo"
+        ]
+      },
+      {
+        "risk": "Saying the Red Son Superman is a Kryptonian alien like the usual one.",
+        "what_the_issues_show": "The end of #3 makes him a far-future human, Luthor's own descendant, sent back to 1938 (that twist is verified in beat redson-03-b27). There is no kryptonite as such, but Brainiac nearly kills him with a green beam that Wikipedia links to kryptonite and TV Tropes calls a nod to it, so never say kryptonite plays no part without that caveat.",
+        "issues": [
+          "03"
+        ],
+        "verification": "single-source",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+          "https://dc.fandom.com/wiki/Kal-L_(Earth-30)",
+          "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+          "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+        ]
+      },
+      {
+        "risk": "Saying the baby lands in the 1950s (DC's own blurb for #1 says so).",
+        "what_the_issues_show": "The story opens on his public debut in 1953, but the final page dates the landing to 1938. The same blurb has Krypton exploding, which the ending contradicts.",
+        "issues": [
+          "01",
+          "03"
+        ],
+        "do_not_say": "His rocket landed in the 1950s.",
+        "verification": "verified",
+        "sources": [
+          "https://www.dcuniverseinfinite.com/comics/book/superman-red-son-2003-1/cec77477-271d-4b84-95d2-76386fe2e782/c",
+          "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+          "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3",
+          "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son"
+        ]
+      },
+      {
+        "risk": "Treating the 2020 animated film as the same story with the same ending.",
+        "what_the_issues_show": "The film drops the far-future epilogue and the time loop, kills Lana's counterpart, keeps Krypton as his home world, makes Lois Luthor's fiancee, not his wife, and has Superman and Luthor fight Brainiac together.",
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son_(film)",
+          "https://www.sealionpress.co.uk/post/superman-red-son-film-review",
+          "https://www.cbr.com/red-son-fixes-major-dceu-flaw-and-embraces-another/"
+        ]
+      },
+      {
+        "risk": "Saying Wonder Woman dies saving Superman.",
+        "what_the_issues_show": "She survives #2 aged and badly hurt, turns against him, and in #3 leads the Amazon army against him.",
+        "issues": [
+          "02",
+          "03"
+        ],
+        "do_not_say": "Wonder Woman died to save him.",
+        "verification": "verified",
+        "sources": [
+          "https://dc.fandom.com/wiki/Diana_of_Themyscira_(Earth-30)",
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+          "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son"
+        ]
+      },
+      {
+        "risk": "Treating Lois as Superman's love interest here.",
+        "what_the_issues_show": "They are drawn to each other from #1 but never act on it. She is Luthor's wife in #1, First Lady in #3 and his widow at the end, and they have a son; whether they briefly divorced is disputed. Wonder Woman is the one whose love Superman misses. In the story's own future, a poet invents a Superman and Lois romance as fiction (DC Database's Lois page, TV Tropes).",
+        "issues": [
+          "01",
+          "02",
+          "03"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_1",
+          "https://dc.fandom.com/wiki/Alexander_Luthor_(Earth-30)",
+          "https://dc.fandom.com/wiki/Lois_Lane_(Earth-30)",
+          "https://www.sealionpress.co.uk/post/review-superman-red-son",
+          "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon",
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son"
+        ]
+      },
+      {
+        "risk": "Saying Luthor lives for over a thousand years as a settled figure.",
+        "what_the_issues_show": "Unverified. Wikipedia says over a thousand years and TV Tropes says to about the start of the fourth millennium; DC Database (three pages) and Tropedia say over two thousand. Say more than a thousand years until the page is checked.",
+        "issues": [
+          "03"
+        ],
+        "verification": "unverified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+          "https://dc.fandom.com/wiki/Alexander_Luthor_(Earth-30)",
+          "https://tropedia.fandom.com/wiki/Superman:_Red_Son",
+          "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+        ]
+      },
+      {
+        "risk": "Using the on-sale dates May 28 for #2 and June 25 for #3, with July and August covers (DC Database, Atomic Avenue, MyComicShop).",
+        "what_the_issues_show": "DC Universe Infinite, GCD and Mike's Amazing World all give June 11 and August 27, 2003. No cover month is printed; GCD's bracketed August and October fit DC's 2003 habit of dating covers about two months after release. The earlier dates may be the first announced schedule. EBSCO says art delays brought in Kilian Plunkett partway through #2.",
+        "issues": [
+          "02",
+          "03"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://www.dcuniverseinfinite.com/comics/series/superman-red-son/f3388e36-61dd-4187-9cba-a99e1587392e",
+          "https://web.archive.org/web/20221126225441/https://www.comics.org/issue/209319/",
+          "https://web.archive.org/web/20251002125617/https://www.comics.org/issue/209320/",
+          "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
+          "https://atomicavenue.com/atomic/series/4918/1/Superman-Red-Son",
+          "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+          "https://www.mikesamazingworld.com/mikes/features/series.php?seriesid=2047",
+          "https://www.mikesamazingworld.com/mikes/features/series.php?seriesid=1999",
+          "https://www.comics.org/issue/209319/",
+          "https://www.comics.org/issue/209320/"
+        ]
+      },
+      {
+        "risk": "Saying Dave Johnson drew all three issues (DC's app lists the same team on each).",
+        "what_the_issues_show": "GCD credits Johnson alone inside #1, Johnson and Plunkett on #2, and Plunkett alone on #3, with Johnson painting all three covers. DC.com's 2025 blog, EBSCO and Slings & Arrows say Plunkett took over partway through #2. Credit Plunkett for the finale.",
+        "issues": [
+          "01",
+          "02",
+          "03"
+        ],
+        "do_not_say": "Dave Johnson drew the whole series.",
+        "verification": "verified",
+        "sources": [
+          "https://www.comics.org/api/issue/209318/?format=json",
+          "https://web.archive.org/web/20221126225441/https://www.comics.org/issue/209319/",
+          "https://web.archive.org/web/20251002125617/https://www.comics.org/issue/209320/",
+          "https://www.dcuniverseinfinite.com/comics/series/superman-red-son/f3388e36-61dd-4187-9cba-a99e1587392e",
+          "https://www.sealionpress.co.uk/post/review-superman-red-son",
+          "https://www.dc.com/blog/2025/06/06/superman-brandishes-the-hammer-and-sickle-in-superman-red-son",
+          "https://theslingsandarrows.com/?p=8806",
+          "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+          "https://www.comics.org/issue/354875/",
+          "https://comicbookroundup.com/comic-books/reviews/dc-comics/superman-red-son/3"
+        ]
+      },
+      {
+        "risk": "Treating the book's history as accurate to the 1950s.",
+        "what_the_issues_show": "It blends the decade on purpose: Stalin is alive in the 1953 opening while Sputnik 2, a 1957 satellite, is already up. Treat dates as the comic's own world. In real history Stalin died in March 1953 and Sputnik 2 launched in November 1957.",
+        "issues": [
+          "01"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://www.sealionpress.co.uk/post/review-superman-red-son",
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son"
+        ]
+      },
+      {
+        "risk": "Saying Red Son became Earth-30 in the New 52 (Wikipedia's wording).",
+        "what_the_issues_show": "The Earth-30 number was already used in Countdown: Arena (2007), years before the New 52 began in 2011.",
+        "verification": "single-source",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+          "https://dc.fandom.com/wiki/Earth-30"
+        ]
+      },
+      {
+        "risk": "Saying Batman beats a powerless Superman in a fist fight before locking him up.",
+        "what_the_issues_show": "That is the 2020 film, where Batman bests him hand to hand and leaves him in a sealed pit. For the comic, the sources confirm only that Batman depowers him with the lamps and shuts him in a cellar or small room to keep him there for good. One fan-wiki page adds a beating; it may be film material.",
+        "issues": [
+          "02"
+        ],
+        "do_not_say": "Batman beat Superman in a fist fight.",
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son_(film)",
+          "https://dc.fandom.com/wiki/Batman_(Earth-30)",
+          "https://www.ebsco.com/research-starters/literature-and-writing/superman-red-son",
+          "https://boards.straightdope.com/t/wonder-woman-question-re-superman-red-son-spoilers/405802",
+          "https://dc.fandom.com/wiki/Diana_of_Themyscira_(Earth-30)"
+        ]
+      },
+      {
+        "risk": "Saying Wonder Woman's lasso is tied to her life force, which is why breaking it ages her.",
+        "what_the_issues_show": "Red Son gives no reason for the damage; Superman blames strain. The life-force link comes from DC Database's account of a later book, the 2008 Search for Ray Palmer: Red Son one-shot.",
+        "issues": [
+          "02"
+        ],
+        "verification": "single-source",
+        "sources": [
+          "https://boards.straightdope.com/t/wonder-woman-question-re-superman-red-son-spoilers/405802",
+          "https://dc.fandom.com/wiki/Diana_of_Themyscira_(Earth-30)"
+        ]
+      },
+      {
+        "risk": "Saying Wonder Woman goes home to Paradise Island right after Batman's trap.",
+        "what_the_issues_show": "That is the 2020 film. In the comic she steps back from heroics, broken, and is next seen ruling the Amazons in #3, where Lois talks her into leading them against Superman.",
+        "issues": [
+          "02",
+          "03"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son_(film)",
+          "https://boards.straightdope.com/t/wonder-woman-question-re-superman-red-son-spoilers/405802",
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+          "https://dc.fandom.com/wiki/Diana_of_Themyscira_(Earth-30)"
+        ]
+      },
+      {
+        "risk": "Saying Brainiac shrank Stalingrad by mistake.",
+        "what_the_issues_show": "Luthor aimed Brainiac at Moscow and Stalingrad was shrunk instead, but the sources split on why: DC Database says it seemed a mistake, ComicBasics says Brainiac had its own ideas, and TV Tropes says Luthor sent it to Stalingrad. Say Stalingrad was shrunk instead of Moscow and leave the reason out.",
+        "issues": [
+          "02"
+        ],
+        "do_not_say": "Brainiac shrank Stalingrad by accident.",
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+          "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
+          "https://dc.fandom.com/wiki/Brainiac_(Earth-30)",
+          "https://comicbasics.com/superman-red-son/",
+          "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+        ]
+      },
+      {
+        "risk": "Saying Brainiac beat Superman in #2.",
+        "what_the_issues_show": "Superman beats Brainiac and seizes its core (TV Tropes: in under a minute); his loss in #2 is failing to save or restore Stalingrad, not a lost fight.",
+        "issues": [
+          "02"
+        ],
+        "do_not_say": "Brainiac defeated Superman.",
+        "verification": "single-source",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+          "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_2",
+          "https://web.archive.org/web/20241231125830/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SupermanRedSon"
+        ]
+      },
+      {
+        "risk": "Using Brainiac's ship wrecking the US Pacific Fleet as a feat.",
+        "what_the_issues_show": "Only Wikipedia and DC Database say so, in shared wording. Check the page in #3 before a script uses it.",
+        "issues": [
+          "03"
+        ],
+        "verification": "unverified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+          "https://dc.fandom.com/wiki/Superman:_Red_Son_Vol_1_3"
+        ]
+      }
+    ]
+  },
+  "doom_in_canon": {
+    "outcome": "absent",
+    "summary": "Doctor Doom is not in this DC story; dropping him into Earth-30 would be a cross-publisher crossover, which is Gabriel's call."
+  },
+  "ruled_out": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "pitch": "Any Multiverse What Ifs or Multiverso card from Red Son, such as Doom dropping into Earth-30",
+        "reasons": [
+          "standing_rule"
+        ],
+        "evidence": "Under Gabriel's Dec 25, 2026 Marvel workflow lock (docs/STUDIO_STRATEGY.md section 8), every Multiverse What Ifs What-If spins off a Comics Lane Truth Short of real Marvel canon, and Red Son is a DC book with no Comics Lane Truth part. A cross-publisher Doom crossover is Gabriel's call."
+      },
+      {
+        "pitch": "Soviet Superman vs Soviet Batman",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "Superman: Red Son (2003) #2 settles it: Batman cages Superman with red-sun lamps, Wonder Woman frees him, and Batman dies rather than be taken. Both are DC, so it is not a Crossover Clash matchup either."
+      },
+      {
+        "pitch": "Soviet Superman vs the Green Lantern Corps, the Amazons or Doomsday",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "Superman: Red Son (2003) #3 already shows him tearing through Hal Jordan's Green Lantern Marine Corps, the Amazon army and Luthor's villains, Doomsday among them."
+      },
+      {
+        "pitch": "Hulk vs Doomsday, with Red Son's Doomsday",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Crossover Clash published Hulk vs Doomsday: Who Wins? on Dec 16, 2026 (docs/data.json), and Red Son's Doomsday is only a brief appearance in #3.",
+        "video_id": "F3ZU7bJy8SA"
+      },
+      {
+        "pitch": "Spider-Man vs Soviet Batman",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Crossover Clash published Spider-Man vs Batman: Who Wins? on Dec 20, 2026 (docs/data.json); a Soviet Batman variant is the same matchup.",
+        "video_id": "5M6tQriS3LQ"
+      },
+      {
+        "pitch": "Superman tests his glasses disguise (the epilogue's Superman in glasses)",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Crossover Clash published Superman Tested His Disguise on Thor on Dec 13, 2026 (docs/data.json), so a glasses gag from the funeral scene in #3 repeats it.",
+        "video_id": "TB1JfvY0zw8"
+      },
+      {
+        "pitch": "What if Superman killed Stalin and took over?",
+        "reasons": [
+          "film_replay"
+        ],
+        "evidence": "Superman: Red Son (2020) already has Superman kill Stalin himself; in the comic Pyotr has Stalin poisoned (#1)."
+      },
+      {
+        "pitch": "What if Superman and Luthor teamed up against Brainiac?",
+        "reasons": [
+          "canon_fight",
+          "film_replay"
+        ],
+        "evidence": "Superman: Red Son (2003) #3 already ends with Luthor switching Brainiac off from inside while Superman finishes it, and the 2020 film makes them full partners against Brainiac."
+      }
+    ]
+  },
+  "screen_links": [
+    {
+      "id": "redson-film-2020-keeps",
+      "film": "Superman: Red Son (2020)",
+      "fact": "Film fact: the 2020 animated film keeps the Ukrainian upbringing, Stalin, Luthor's satellite gambit and clone, Wonder Woman as ally, the shrinking of Stalingrad, Batman's red-sun trap and death, the Green Lantern Marines, Lois at the White House, Brainiac's betrayal and the ship carried into space.",
+      "beats": [
+        "redson-01-b03",
+        "redson-01-b07",
+        "redson-02-b11",
+        "redson-02-b13",
+        "redson-02-b15",
+        "redson-03-b21",
+        "redson-03-b22",
+        "redson-03-b23",
+        "redson-03-b24"
+      ],
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son_(film)",
+        "https://comicbook.com/dc/2019/12/18/superman-red-son-movie-release-date-animated/",
+        "https://www.cbr.com/superman-red-son-movie-review/",
+        "https://www.cbr.com/red-son-fixes-major-dceu-flaw-and-embraces-another/",
+        "https://www.sealionpress.co.uk/post/superman-red-son-film-review",
+        "https://amp.cnn.com/cnn/2020/02/25/entertainment/superman-red-son-review"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "redson-film-2020-changes",
+      "film": "Superman: Red Son (2020)",
+      "fact": "Film fact: the 2020 film has Superman kill Stalin himself, lets Lana's counterpart die in a gulag, makes the clone melt down, puts Batman's parents in Stalin's camps, sets the war in 1983, teams Superman with Luthor against Brainiac, keeps Krypton, and ends with Luthor stepping down and no time loop.",
+      "beats": [
+        "redson-01-b06",
+        "redson-01-b07",
+        "redson-01-b09",
+        "redson-03-b23",
+        "redson-03-b27"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son_(film)",
+        "https://comicbook.com/dc/2019/12/18/superman-red-son-movie-release-date-animated/",
+        "https://www.cbr.com/superman-red-son-movie-review/",
+        "https://www.cbr.com/red-son-fixes-major-dceu-flaw-and-embraces-another/",
+        "https://www.sealionpress.co.uk/post/superman-red-son-film-review",
+        "https://amp.cnn.com/cnn/2020/02/25/entertainment/superman-red-son-review"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "redson-film-motion-comic",
+      "film": "Superman: Red Son motion comic (2009)",
+      "fact": "Series fact: a 2009 motion comic animated and voiced the comic's own art in 25 short parts, released weekly as 12 iTunes episodes, and follows the comic closely.",
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://tv.apple.com/us/show/superman-red-son-motion-comics/umc.cmc.2ntal1sfn31cqs4uh0z73qxuj",
+        "https://api.tvmaze.com/shows/7075/episodes",
+        "https://www.youtube.com/watch?v=oOc-xHXAjr8",
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "redson-film-red-daughter",
+      "film": "Supergirl, season 4 (2018)",
+      "fact": "Series fact: Supergirl's fourth season borrows the idea of a Soviet-style Kryptonian: a Supergirl clone raised in the made-up country of Kaznia becomes Red Daughter and works with Lex Luthor.",
+      "spoiler": false,
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://en.wikipedia.org/wiki/Supergirl_season_4"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "redson-film-jla-action",
+      "film": "Justice League Action (2017), Keeping Up with the Kryptonians",
+      "fact": "Series fact: in this one-episode gag Mister Mxyzptlk rewrites history so Superman enforces for Kaznia; only Wikipedia's Red Son article calls it a Red Son nod.",
+      "spoiler": false,
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Red_Son",
+        "https://en.wikipedia.org/wiki/Justice_League_Action"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "redson-film-man-of-tomorrow",
+      "film": "Man of Tomorrow (2027)",
+      "fact": "Film fact: James Gunn's Superman sequel is dated July 9, 2027, with David Corenswet and Nicholas Hoult back as Superman and Lex Luthor. Its published synopsis says a new threat forces the two to work together, and Lars Eidinger plays Brainiac, reported as the main threat.",
+      "beats": [
+        "redson-03-b23"
+      ],
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://www.nbcchicago.com/entertainment/entertainment-news/superman-sequel-man-of-tomorrow-announced-2027/3819159/",
+        "https://www.boxofficemojo.com/title/tt37833661/",
+        "https://www.space.com/entertainment/space-movies-shows/man-of-tomorrow-release-date-plot-cast-and-everything-we-know-about-the-superman-sequel",
+        "https://www.gamesradar.com/entertainment/dc-movies/superman-2-man-of-tomorrow-release-date-cast-plot-trailer/"
+      ],
+      "read_on": "2026-12-26"
+    }
+  ],
+  "ideas": [
+    {
+      "idea_id": "redson-nuvo-01",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "How Luthor Beat Superman With a Note",
+      "opening_line": "How did Lex Luthor beat Superman with a single note?",
+      "hero_threat_stakes": "Luthor must stop Superman before his invasion takes the White House, or the whole world ends up under glass.",
+      "set_pieces": [
+        "redson-03-b21",
+        "redson-02-b11",
+        "redson-03-b22"
+      ],
+      "twist": {
+        "beat": "redson-03-b23",
+        "flip": "When Brainiac turns on Superman, the man he invaded to beat is the one who saves him."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "No army could stop him. One reminder of a city in a bottle did."
+      },
+      "facts_used": [
+        "redson-film-2020-keeps",
+        "redson-03-b21",
+        "redson-02-b11",
+        "redson-03-b22",
+        "redson-03-b23",
+        "redson-rule-bottle-city"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Evergreen arm of the Nuvo Cuts 2D eval: a loss explained in a new light. State the answer plainly by about 10 s (the note pointed at Stalingrad). Paraphrase the note; never quote it. Leave out how Luthor got into the Winter Palace (redson-03-b20 is single-source). End on the note in Superman's hand to match frame 1."
+    },
+    {
+      "idea_id": "redson-nuvo-02",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Why Soviet Batman's Perfect Trap Failed",
+      "opening_line": "If Soviet Batman caged Superman, why did Batman still lose?",
+      "hero_threat_stakes": "Batman must keep a powerless Superman locked away before anyone frees him, or Moscow stays a comfortable cage.",
+      "set_pieces": [
+        "redson-02-b13",
+        "redson-02-b14"
+      ],
+      "twist": {
+        "beat": "redson-02-b15",
+        "flip": "Cornered, he chose death over the brain surgery, and the man who killed his parents got the surgery instead."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "Batman lost to a snapped lasso, but his mask outlived Superman's empire."
+      },
+      "facts_used": [
+        "redson-film-2020-keeps",
+        "redson-02-b10",
+        "redson-02-b12",
+        "redson-02-b13",
+        "redson-02-b14",
+        "redson-02-b15",
+        "redson-03-b25",
+        "redson-rule-red-sun",
+        "redson-rule-drones"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Evergreen arm of the Nuvo Cuts 2D eval; the 2020 film's version of this scene drew millions of public views (audience_demand). Use the beat's safe framing for the bomb: no blast, no body. Never call him Bruce Wayne, and never say Superman killed him or beat him in a fist fight (canon cautions). If the film comes up, label it a film fact: there his parents die in Stalin's camps."
+    },
+    {
+      "idea_id": "redson-nuvo-03",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Did Superman and Luthor Ever Team Up?",
+      "opening_line": "Did Superman and Lex Luthor ever team up?",
+      "hero_threat_stakes": "Superman must stop Brainiac before its beam kills him, or the machine takes the world for itself.",
+      "set_pieces": [
+        "redson-02-b11",
+        "redson-03-b23",
+        "redson-03-b24"
+      ],
+      "twist": {
+        "beat": "redson-03-b27",
+        "flip": "They were never just rivals: Superman is Luthor's own far-future descendant."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "Yes, in Red Son. And it turns out they were family all along."
+      },
+      "facts_used": [
+        "redson-film-man-of-tomorrow",
+        "redson-02-b11",
+        "redson-03-b23",
+        "redson-03-b24",
+        "redson-03-b27",
+        "redson-rule-time-loop"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Film-tied, but to Man of Tomorrow (July 9, 2027), not Avengers: Doomsday, so it fits neither eval arm cleanly; log it as its own read. Recheck the date and plot before scripting: GamesRadar reports reshoots and a DC Studios leadership change. Say only what the synopsis and casting say, nothing about how the film ends. The 2020 film drops the descendant twist and keeps Krypton. Luthor also sides with Superman in main-continuity comics (not checked in this record), so never call Red Son the only time they teamed up."
+    },
+    {
+      "idea_id": "redson-clash-01",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "Captain America vs Soviet Superman",
+      "opening_line": "Captain America or Soviet Superman: who wins the Cold War?",
+      "hero_threat_stakes": "Captain America must stop Soviet Superman before his invasion reaches Washington, or America joins the rest of his world.",
+      "versus": {
+        "fighters": [
+          "Captain America",
+          "Soviet Superman"
+        ],
+        "condition": "n/a",
+        "winner": "Soviet Superman",
+        "basis": "cited_feats"
+      },
+      "set_pieces": [
+        "redson-03-b21",
+        "redson-03-b24"
+      ],
+      "twist": {
+        "beat": "redson-03-b22",
+        "flip": "Armies never stopped this Superman; red-sun lamps and one note did, and Cap brings neither."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "Soviet Superman wins: a shield is no red sun, and Cap is no Luthor."
+      },
+      "facts_used": [
+        "redson-03-b21",
+        "redson-03-b24",
+        "redson-02-b13",
+        "redson-03-b22",
+        "redson-rule-red-sun"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 1000,
+          "72h": 2000,
+          "7d": 3000
+        }
+      },
+      "notes": "The verdict rests on Superman's cited feats. Before scripting, add Captain America's feats from a Marvel record in the bank to facts_used, and state nothing about him that is not cited. Leave out the Pacific Fleet claim (unverified)."
+    },
+    {
+      "idea_id": "redson-clash-02",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "Gauntlet Thanos vs Soviet Superman",
+      "opening_line": "Thanos with the Gauntlet or Soviet Superman: who keeps Earth?",
+      "hero_threat_stakes": "Soviet Superman must protect the world he built before Thanos raises the Gauntlet, or his perfect world ends with one snap.",
+      "versus": {
+        "fighters": [
+          "Thanos",
+          "Soviet Superman"
+        ],
+        "condition": "stones",
+        "winner": "Thanos",
+        "basis": "thanos_rule"
+      },
+      "set_pieces": [
+        "redson-03-b21",
+        "redson-03-b24"
+      ],
+      "twist": {
+        "beat": "redson-03-b27",
+        "flip": "This Superman is not even Kryptonian; he is a far-future human, and the Stones do not care either way."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "Thanos wins. Superman needed twenty years to win almost the whole world; Thanos needs one snap."
+      },
+      "facts_used": [
+        "redson-02-b10",
+        "redson-03-b21",
+        "redson-03-b24",
+        "redson-03-b27"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 1000,
+          "72h": 2000,
+          "7d": 3000
+        }
+      },
+      "notes": "Thanos rule: with the Infinity Stones, Thanos wins, and the Short runs that one condition. A no-Stones rematch needs Thanos's own cited feats from a Marvel record. Thanos vs Darkseid is already out (rlXtd_5igxU), so sell the Soviet Superman's world conquest, not Thanos."
+    },
+    {
+      "idea_id": "redson-clash-03",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "Black Widow vs Soviet Batman",
+      "opening_line": "Black Widow or Soviet Batman: who owns Moscow's shadows?",
+      "hero_threat_stakes": "Black Widow must catch Soviet Batman before his cell strikes again, or the secret police lose Moscow to one man.",
+      "versus": {
+        "fighters": [
+          "Black Widow",
+          "Soviet Batman"
+        ],
+        "condition": "n/a",
+        "winner": "Soviet Batman",
+        "basis": "cited_feats"
+      },
+      "set_pieces": [
+        "redson-02-b13"
+      ],
+      "twist": {
+        "beat": "redson-02-b14",
+        "flip": "His trap broke only when an Amazon snapped her own lasso, and a spy has no such trick."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "Soviet Batman wins. The man who caged Superman does not lose Moscow to one spy."
+      },
+      "facts_used": [
+        "redson-02-b12",
+        "redson-02-b13",
+        "redson-02-b14",
+        "redson-rule-red-sun"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 1000,
+          "72h": 2000,
+          "7d": 3000
+        }
+      },
+      "notes": "The verdict rests on Batman's cited feats. Before scripting, add Black Widow's feats from a Marvel record in the bank to facts_used. Never call him Bruce Wayne, and never say he beat Superman in a fist fight (that is the 2020 film)."
+    }
+  ],
+  "audience_demand": [
+    {
+      "title": "Superman: Red Son | Official Trailer (2020)",
+      "url": "https://www.youtube.com/watch?v=n0s0FJfyqGk",
+      "channel": "DC",
+      "views": 3842848,
+      "published": "2019-12-18",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Soviet Bruce Wayne Scene - Superman: Red Son (2020)",
+      "url": "https://www.youtube.com/watch?v=PlEXjF_7rGo",
+      "channel": "Ciri The Ashen One",
+      "views": 2465386,
+      "published": "2020-02-26",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "The Soviet Superman movie is better than you think",
+      "url": "https://www.youtube.com/watch?v=ZKu3sbN3Q1Q",
+      "channel": "NFKRZ",
+      "views": 2036347,
+      "published": "2022-11-19",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Soviet Superman.",
+      "url": "https://www.youtube.com/watch?v=B0n2dPa2lFA",
+      "channel": "Implicitly Pretentious",
+      "views": 314404,
+      "published": "2023-11-04",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Superman Red Son Rebirth Vol 1: How Superman Took Over The World",
+      "url": "https://www.youtube.com/watch?v=aCApz12TMJ0",
+      "channel": "Comics Explained",
+      "views": 275095,
+      "published": "2017-01-09",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Superman Red Son Rebirth Vol 3: Evil Superman vs 500 Green Lanterns",
+      "url": "https://www.youtube.com/watch?v=YEEj62vdxuM",
+      "channel": "Comics Explained",
+      "views": 193433,
+      "published": "2017-01-17",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Superman Red Son Rebirth Vol 2: Superman Kills Batman",
+      "url": "https://www.youtube.com/watch?v=dXb20GGG45s",
+      "channel": "Comics Explained",
+      "views": 184025,
+      "published": "2017-01-16",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "L'Histoire du SUPERMAN RUSSE! | Superman Red Son",
+      "url": "https://www.youtube.com/watch?v=HQrfuesKvqM",
+      "channel": "Le Lore",
+      "views": 113762,
+      "published": "2023-11-20",
+      "read_on": "2026-12-26"
+    }
+  ],
+  "continuity_links": [
+    {
+      "storyline": "Superman #300 (1976)",
+      "relation": "related",
+      "note": "Millar says reading this imaginary story as a child, where the US and the USSR race to claim the baby's rocket, planted the idea."
+    },
+    {
+      "storyline": "Superman: True Brit (2004)",
+      "relation": "related",
+      "note": "Another Elseworlds that moves Superman's landing, this time to Britain (wiki sources only)."
+    },
+    {
+      "storyline": "Countdown: Arena (2007)",
+      "relation": "follows",
+      "note": "Earth-30's Superman fights other Cold War Supermen of the multiverse (wiki sources only)."
+    },
+    {
+      "storyline": "The Search for Ray Palmer: Red Son (2008)",
+      "relation": "follows",
+      "note": "A Countdown spin-off one-shot where main-universe heroes visit Earth-30; DC Database says Wonder Woman ends up unable to walk (wiki sources only)."
+    },
+    {
+      "storyline": "Convergence: Action Comics and Convergence: Detective Comics (2015)",
+      "relation": "follows",
+      "note": "Red Son's Moscow, taken from before the end of #2, fights Earth-Two's heroes (wiki sources only)."
+    },
+    {
+      "storyline": "Dark Nights: Metal #6 (2018)",
+      "relation": "follows",
+      "note": "The Red Son Batman makes a cameo (Wikipedia only)."
+    },
+    {
+      "storyline": "Superman (2016) #14 and #16",
+      "relation": "follows",
+      "note": "DC Database lists the Red Son Superman among captured multiverse Supermen (DC Database only)."
+    }
+  ],
+  "open_questions": [
+    "How long Luthor lives: Wikipedia says more than 1,000 years and TV Tropes about the start of the fourth millennium, while DC Database and Tropedia say more than 2,000. Check the epilogue page; until then say more than a thousand years.",
+    "Is Luthor's election in 2000 or 2001? DC's blurb and DC Database say by 2000; Wikipedia, EBSCO and TV Tropes say 2001.",
+    "Chile as the second holdout: check the page in #3, and the 1978 mention in #2, before naming it on screen.",
+    "Brainiac's ship wrecking the US Pacific Fleet rests only on Wikipedia and DC Database, in shared wording. Check the page.",
+    "Does the comic show Batman beating the powerless Superman by hand, or only locking him up? Only one fan-wiki page has a fight, and it matches the 2020 film.",
+    "The 15-million-mile figure in #3: DC Database gives it as the blast's kill radius on one page and as how far Superman carried the ship on another. Check the page.",
+    "Was the Stalingrad strike Brainiac's mistake, its own choice, or Luthor's order? The sources disagree.",
+    "Did Lois and Luthor briefly divorce (DC Database's #1 synopsis and Luthor page) or stay married (DC Database's Lois page, Sea Lion Press)?",
+    "Batman's name: GCD's #1 index tags Bruce Wayne and CBR calls him Bruce; DC Database says unknown and Sea Lion Press says he is not Bruce. Check the page.",
+    "TV Tropes says Pyotr later has a scapegoat shot in Red Square as Stalin's poisoner. One fan source; the issue is not confirmed.",
+    "DC Database's Kal-L page says the comic notes that a rocket path twelve hours off would have landed him in the US. A strong hook if true; single-source, so check the page in #1.",
+    "DC Database's Luthor page says President Kennedy hands Luthor the Green Lantern ring and battery at Area 51, and DC's #2 blurb also teases Area 51. Check the page.",
+    "The motion comic's episode guide says the comic's Batman tries to bomb a Superman Museum. Check #2 before contrasting it with the film's museum bombing.",
+    "The exact page where Kilian Plunkett takes over from Dave Johnson in #2.",
+    "Which DC Universe Infinite tier includes Red Son #1-3.",
+    "No beat has been checked against the pages yet; Red Son is a DC book, so the pass happens in DC Universe Infinite, not the Marvel Comics app.",
+    "Man of Tomorrow (2027): recheck the release date and plot before tying a video to it. GamesRadar reports reshoots and a DC Studios leadership change, and the plot is known only from a short synopsis and press reports.",
+    "Several beats rest on Wikipedia and DC Database, whose plot summaries share wording, and TV Tropes and Tropedia share text too. EBSCO, Sea Lion Press, the Straight Dope thread, Fourmilab and the motion comic's episode guide were the independent checks."
+  ]
+}
