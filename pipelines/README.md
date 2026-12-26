@@ -2,6 +2,8 @@
 
 Studio pipelines that sit beside the 4-station production line. Each pipeline is a runbook the named bot follows every time the job is spun up or refreshed.
 
+Current Dec 26, 2026 operating picture (12-bot roster, 6-phase pipeline, publishing clock): [`docs/STUDIO_PIPELINE_AND_KNOWLEDGE_TRANSFER.md`](../docs/STUDIO_PIPELINE_AND_KNOWLEDGE_TRANSFER.md).
+
 | Pipeline | Bot | What it does |
 |---|---|---|
 | [Channel & Profile Setup](channel-setup-pipeline.md) | Channel & Profile Setup | Concept, provisioning, banner/avatar QA, copy, owner review, YouTube Studio rollout, production handoff |
