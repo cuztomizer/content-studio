@@ -1,0 +1,2990 @@
+{
+  "schema_version": "1.0.0",
+  "id": "crisis-on-infinite-earths",
+  "prefix": "coie",
+  "title": "Crisis on Infinite Earths (1985)",
+  "publisher": "DC",
+  "continuity": "Pre-Crisis DC Multiverse (Earth-One, Earth-Two and other numbered Earths), ending in the single post-Crisis Earth (New Earth)",
+  "logline": "When an antimatter wave erases universe after universe, a cosmic watcher gathers heroes from many Earths; Supergirl and the Flash die fighting his evil twin, and five Earths become one.",
+  "researched_on": "2026-12-26",
+  "issues": [
+    {
+      "key": "tt21",
+      "series": "The New Teen Titans",
+      "volume_year": 1980,
+      "number": "21",
+      "issue_title": "Beware the Wrath of... Brother Blood!",
+      "on_sale": "1982-03-23",
+      "cover_date": "1982-07",
+      "writers": [
+        "Marv Wolfman (plot, script)",
+        "George Pérez (co-plot)"
+      ],
+      "artists": [
+        "George Pérez (pencils)",
+        "Romeo Tanghal (inks)"
+      ],
+      "role": "prelude",
+      "reading_order": 1,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/36494/",
+        "https://dc.fandom.com/wiki/New_Teen_Titans_Vol_1_21",
+        "https://www.hipcomic.com/catalog/issue/the-new-teen-titans/21/27466",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+      ],
+      "note": "GCD dates the on-sale day from the copyright registration. GCD and HipComic credit Pérez with co-plotting; DC Fandom lists Wolfman alone. The Monitor's first appearance is only his voice, in a two-panel cameo."
+    },
+    {
+      "key": "01",
+      "series": "Crisis on Infinite Earths",
+      "volume_year": 1985,
+      "number": "1",
+      "issue_title": "The Summoning!",
+      "on_sale": "1984-12-11",
+      "cover_date": "1985-04",
+      "writers": [
+        "Marv Wolfman",
+        "Len Wein (co-plot)",
+        "Robert Greenberger (co-plot)"
+      ],
+      "artists": [
+        "George Pérez (pencils)",
+        "Dick Giordano (inks)"
+      ],
+      "role": "core",
+      "reading_order": 2,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/39844/",
+        "https://comicvine.gamespot.com/crisis-on-infinite-earths-1-the-summoning/4000-25335/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_1",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_1"
+      ],
+      "note": "on_sale_date is the direct-market (comic shop) date, which GCD takes from DC's own release sheet (DC Releases #11); newsstand copies went on sale 1985-01-03. GCD and DC Fandom credit Len Wein and Robert Greenberger with plotting help; DC Universe Infinite lists Wolfman alone. GCD and DCUI also credit Pérez with inks on a few panels."
+    },
+    {
+      "key": "02",
+      "series": "Crisis on Infinite Earths",
+      "volume_year": 1985,
+      "number": "2",
+      "issue_title": "Time and Time Again!",
+      "on_sale": "1985-01-15",
+      "cover_date": "1985-05",
+      "writers": [
+        "Marv Wolfman"
+      ],
+      "artists": [
+        "George Pérez (pencils)",
+        "Dick Giordano (inks)"
+      ],
+      "role": "core",
+      "reading_order": 3,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/39960/",
+        "https://comicvine.gamespot.com/crisis-on-infinite-earths-2-time-and-time-again/4000-25441/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_2",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_2"
+      ],
+      "note": "on_sale_date is the direct-market (comic shop) date, which GCD takes from DC's own release sheet (DC Releases #12); newsstand copies went on sale 1985-02-07. DC Fandom also lists Wein and Greenberger as writers, but GCD and DC Universe Infinite give Wolfman alone."
+    },
+    {
+      "key": "03",
+      "series": "Crisis on Infinite Earths",
+      "volume_year": 1985,
+      "number": "3",
+      "issue_title": "Oblivion Upon Us",
+      "on_sale": "1985-02-12",
+      "cover_date": "1985-06",
+      "writers": [
+        "Marv Wolfman"
+      ],
+      "artists": [
+        "George Pérez (pencils)",
+        "Dick Giordano (inks)",
+        "Mike DeCarlo (inks)"
+      ],
+      "role": "core",
+      "reading_order": 4,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40058/",
+        "https://comicvine.gamespot.com/crisis-on-infinite-earths-3-oblivion-upon-us/4000-25532/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_3",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_3"
+      ],
+      "note": "on_sale_date is the direct-market (comic shop) date, which GCD takes from DC's own release sheet (DC Releases #13); newsstand copies went on sale 1985-03-07. GCD and DC Universe Infinite also credit Pérez with inking the Alex Luthor figure on pages 1-2."
+    },
+    {
+      "key": "04",
+      "series": "Crisis on Infinite Earths",
+      "volume_year": 1985,
+      "number": "4",
+      "issue_title": "And Thus Shall the World Die!",
+      "on_sale": "1985-03-12",
+      "cover_date": "1985-07",
+      "writers": [
+        "Marv Wolfman"
+      ],
+      "artists": [
+        "George Pérez (pencils; GCD calls them layouts)",
+        "Mike DeCarlo (inks; GCD also credits finishes)"
+      ],
+      "role": "core",
+      "reading_order": 5,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40173/",
+        "https://comicvine.gamespot.com/crisis-on-infinite-earths-4-and-thus-shall-the-wor/4000-25638/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_4",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_4"
+      ],
+      "note": "on_sale_date is the direct-market (comic shop) date, which GCD takes from DC's own release sheet (DC Releases #14); newsstand copies went on sale 1985-04-04. GCD splits the art into Pérez layouts and DeCarlo finishes and inks; DC Universe Infinite lists Pérez as penciller and DeCarlo as inker."
+    },
+    {
+      "key": "05",
+      "series": "Crisis on Infinite Earths",
+      "volume_year": 1985,
+      "number": "5",
+      "issue_title": "Worlds in Limbo",
+      "on_sale": "1985-04-16",
+      "cover_date": "1985-08",
+      "writers": [
+        "Marv Wolfman"
+      ],
+      "artists": [
+        "George Pérez (pencils)",
+        "Jerry Ordway (inks)"
+      ],
+      "role": "core",
+      "reading_order": 6,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40276/",
+        "https://comicvine.gamespot.com/crisis-on-infinite-earths-5-worlds-in-limbo/4000-25734/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_5",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_5"
+      ],
+      "note": "on_sale_date is the direct-market (comic shop) date, which GCD takes from DC's own release sheet (DC Releases #15); newsstand copies went on sale 1985-05-09."
+    },
+    {
+      "key": "06",
+      "series": "Crisis on Infinite Earths",
+      "volume_year": 1985,
+      "number": "6",
+      "issue_title": "3 Earths! 3 Deaths!",
+      "on_sale": "1985-05-14",
+      "cover_date": "1985-09",
+      "writers": [
+        "Marv Wolfman"
+      ],
+      "artists": [
+        "George Pérez (pencils)",
+        "Jerry Ordway (inks)"
+      ],
+      "role": "core",
+      "reading_order": 7,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40383/",
+        "https://comicvine.gamespot.com/crisis-on-infinite-earths-6-3-earths-3-deaths/4000-25834/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_6",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_6"
+      ],
+      "note": "on_sale_date is the direct-market (comic shop) date, which GCD takes from DC's own release sheet (DC Releases #16); newsstand copies went on sale 1985-06-06. The cover reads 'At Last -- The Anti-Monitor!'; the story title is '3 Earths! 3 Deaths!'."
+    },
+    {
+      "key": "07",
+      "series": "Crisis on Infinite Earths",
+      "volume_year": 1985,
+      "number": "7",
+      "issue_title": "Beyond the Silent Night",
+      "on_sale": "1985-06-11",
+      "cover_date": "1985-10",
+      "writers": [
+        "Marv Wolfman"
+      ],
+      "artists": [
+        "George Pérez (pencils)",
+        "Jerry Ordway (inks)",
+        "Dick Giordano (inks, pages 18-40)"
+      ],
+      "role": "core",
+      "reading_order": 8,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40485/",
+        "https://comicvine.gamespot.com/crisis-on-infinite-earths-7-beyond-the-silent-nigh/4000-25926/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_7",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_7"
+      ],
+      "note": "on_sale_date is the direct-market (comic shop) date, which GCD takes from DC's own release sheet (DC Releases #17); newsstand copies went on sale 1985-07-04. A double-length issue. GCD gives Giordano the inks on pages 18-40; DC Universe Infinite lists both inkers."
+    },
+    {
+      "key": "08",
+      "series": "Crisis on Infinite Earths",
+      "volume_year": 1985,
+      "number": "8",
+      "issue_title": "A Flash of the Lightning!",
+      "on_sale": "1985-07-09",
+      "cover_date": "1985-11",
+      "writers": [
+        "Marv Wolfman"
+      ],
+      "artists": [
+        "George Pérez (pencils)",
+        "Jerry Ordway (inks)"
+      ],
+      "role": "core",
+      "reading_order": 9,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40601/",
+        "https://comicvine.gamespot.com/crisis-on-infinite-earths-8-a-flash-of-the-lightni/4000-26031/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_8",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_8"
+      ],
+      "note": "on_sale_date is the direct-market (comic shop) date, which GCD takes from DC's own release sheet (DC Releases #18); newsstand copies went on sale 1985-08-01. The cover reads 'The Final Fate of the Flash'."
+    },
+    {
+      "key": "09",
+      "series": "Crisis on Infinite Earths",
+      "volume_year": 1985,
+      "number": "9",
+      "issue_title": "War Zone",
+      "on_sale": "1985-08-06",
+      "cover_date": "1985-12",
+      "writers": [
+        "Marv Wolfman"
+      ],
+      "artists": [
+        "George Pérez (pencils)",
+        "Jerry Ordway (inks)",
+        "Mike Machlan (inks, pages 24-25)"
+      ],
+      "role": "core",
+      "reading_order": 10,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40716/",
+        "https://comicvine.gamespot.com/crisis-on-infinite-earths-9-war-zone/4000-26138/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_9",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_9"
+      ],
+      "note": "on_sale_date is the direct-market (comic shop) date, which GCD takes from DC's own release sheet (DC Releases #19); newsstand copies went on sale 1985-08-29. GCD and DC Fandom credit Mike Machlan with inks on pages 24-25; DC Universe Infinite lists Ordway only."
+    },
+    {
+      "key": "dcp87",
+      "series": "DC Comics Presents",
+      "volume_year": 1978,
+      "number": "87",
+      "issue_title": "Year of the Comet / The Origin of Superboy-Prime!",
+      "on_sale": "1985-07-09",
+      "cover_date": "1985-11",
+      "writers": [
+        "Elliot S. Maggin"
+      ],
+      "artists": [
+        "Curt Swan (pencils)",
+        "Al Williamson (inks)"
+      ],
+      "role": "tie-in",
+      "reading_order": 11,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40603/",
+        "https://dc.fandom.com/wiki/DC_Comics_Presents_Vol_1_87",
+        "https://en.wikipedia.org/wiki/Superboy-Prime"
+      ],
+      "note": "Bannered as a Crisis crossover. GCD says the story carries on in both Superman #414 and Crisis #10, so it is read just before #10, although it went on sale the same day as Crisis #8."
+    },
+    {
+      "key": "10",
+      "series": "Crisis on Infinite Earths",
+      "volume_year": 1985,
+      "number": "10",
+      "issue_title": "Death at the Dawn of Time!",
+      "on_sale": "1985-09-10",
+      "cover_date": "1986-01",
+      "writers": [
+        "Marv Wolfman"
+      ],
+      "artists": [
+        "George Pérez (pencils)",
+        "Jerry Ordway (inks)"
+      ],
+      "role": "core",
+      "reading_order": 12,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40941/",
+        "https://comicvine.gamespot.com/crisis-on-infinite-earths-10-death-at-the-dawn-of-/4000-26347/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_10",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_10"
+      ],
+      "note": "on_sale_date is the direct-market (comic shop) date, which GCD takes from DC's own release sheet (DC Releases #20); newsstand copies went on sale 1985-10-03. Also carries a five-page backup, 'The Monitor Tapes...', by Wolfman and Pérez. GCD and DC Universe Infinite credit Pérez with inks on one page. GCD's notes point to DC Comics Presents #87."
+    },
+    {
+      "key": "11",
+      "series": "Crisis on Infinite Earths",
+      "volume_year": 1985,
+      "number": "11",
+      "issue_title": "Aftershock",
+      "on_sale": "1985-10-08",
+      "cover_date": "1986-02",
+      "writers": [
+        "Marv Wolfman"
+      ],
+      "artists": [
+        "George Pérez (pencils)",
+        "Jerry Ordway (inks)"
+      ],
+      "role": "core",
+      "reading_order": 13,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/41056/",
+        "https://comicvine.gamespot.com/crisis-on-infinite-earths-11-aftershock/4000-26452/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_11",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_11"
+      ],
+      "note": "on_sale_date is the direct-market (comic shop) date, which GCD takes from DC's own release sheet (DC Releases #21); newsstand copies went on sale 1985-10-31."
+    },
+    {
+      "key": "12",
+      "series": "Crisis on Infinite Earths",
+      "volume_year": 1985,
+      "number": "12",
+      "issue_title": "Final Crisis",
+      "on_sale": "1985-11-12",
+      "cover_date": "1986-03",
+      "writers": [
+        "Marv Wolfman",
+        "George Pérez (co-plot)"
+      ],
+      "artists": [
+        "George Pérez (pencils; layouts only on page 14)",
+        "Jerry Ordway (inks; pencils on page 14)"
+      ],
+      "role": "core",
+      "reading_order": 14,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/41166/",
+        "https://comicvine.gamespot.com/crisis-on-infinite-earths-12-final-crisis/4000-26556/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_12",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_12"
+      ],
+      "note": "on_sale_date is the direct-market (comic shop) date, which GCD takes from DC's own release sheet (DC Releases #22); newsstand copies went on sale 1985-11-28. GCD credits Pérez as co-plotter and DC Fandom lists him as a writer; DC Universe Infinite lists Wolfman alone. Comic Vine's in-store date for this issue (1985-12-19) is later than both GCD dates."
+    },
+    {
+      "key": "hd1",
+      "series": "History of the DC Universe",
+      "volume_year": 1986,
+      "number": "1",
+      "issue_title": "Book One",
+      "on_sale": "1986-10-07",
+      "writers": [
+        "Marv Wolfman"
+      ],
+      "artists": [
+        "George Pérez (pencils)",
+        "Karl Kesel (inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 15,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/42227/",
+        "https://dc.fandom.com/wiki/History_of_the_DC_Universe_Vol_1_1",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+      ],
+      "note": "No cover month is printed; GCD files it as January 1987. On-sale date from DC Releases #32. GCD indexes no story title; the issue is labelled Book One (ISBN 0-930289-17-X), and DC Fandom repeats the series name as its title."
+    },
+    {
+      "key": "hd2",
+      "series": "History of the DC Universe",
+      "volume_year": 1986,
+      "number": "2",
+      "issue_title": "Book Two",
+      "on_sale": "1986-11-04",
+      "writers": [
+        "Marv Wolfman"
+      ],
+      "artists": [
+        "George Pérez (pencils)",
+        "Karl Kesel (inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 16,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/42236/",
+        "https://dc.fandom.com/wiki/History_of_the_DC_Universe_Vol_1_2",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+      ],
+      "note": "No cover month is printed; GCD files it as February 1987. On-sale date from DC Releases #33. GCD indexes no story title; the issue is labelled Book Two (ISBN 0-930289-18-8), and DC Fandom repeats the series name as its title."
+    }
+  ],
+  "story_beats": [
+    {
+      "id": "coie-01-b01",
+      "issue": "01",
+      "text": "A white wall of antimatter is eating whole universes. Pariah, cursed to be dragged to each world just before it dies, can only watch.",
+      "kinds": [
+        "setup",
+        "set_piece"
+      ],
+      "picture": "A white antimatter wall swallows a world while Pariah watches, helpless",
+      "cast": [
+        "pariah",
+        "multiverse"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/39844/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_1",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_1",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+      ]
+    },
+    {
+      "id": "coie-01-b02",
+      "issue": "01",
+      "text": "Earth-Three dies first. Its evil Justice League, the Crime Syndicate, is wiped out trying to hold the wave back, and that world's heroic Alexander Luthor launches his baby son Alex off the planet before the end.",
+      "kinds": [
+        "death",
+        "set_piece"
+      ],
+      "picture": "Baby Alex's rocket streaks away as the white wave covers Earth-Three",
+      "cast": [
+        "crime-syndicate",
+        "alexander-luthor-e3",
+        "lois-lane-e3",
+        "alex-luthor",
+        "earth-three"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/39844/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_1",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_1",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://www.syfy.com/syfy-wire/crisis-on-infinite-earths-creators-reflect-on-the-internal-battles-and-major-moments-in-the"
+      ],
+      "safe_framing": "Show the wave covering the planet from space; nobody is shown dying up close."
+    },
+    {
+      "id": "coie-01-b03",
+      "issue": "01",
+      "text": "The Monitor sends Harbinger, who can split into copies, to gather heroes and villains from many Earths and eras. A shadow demon quietly takes over one copy, and a swarm of demons attacks the gathering until the Monitor burns them away with light.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "monitor",
+        "harbinger",
+        "shadow-demons",
+        "psycho-pirate",
+        "blue-beetle",
+        "firestorm"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/39844/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_1",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_1",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+      ],
+      "sets_up": [
+        "coie-03-b03",
+        "coie-04-b03"
+      ]
+    },
+    {
+      "id": "coie-02-b01",
+      "issue": "02",
+      "text": "The Monitor lays out the threat and sends teams to guard huge golden towers he has placed across time. Nobody trusts him, but nobody has a better plan.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "monitor",
+        "kal-l",
+        "kamandi",
+        "arion",
+        "towers"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/39960/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_2",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_2",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+      ]
+    },
+    {
+      "id": "coie-02-b02",
+      "issue": "02",
+      "text": "A frightened, flickering Flash appears in front of Batman, tries to warn him that the world is ending, and fades away. Elsewhere, a voice in the dark makes the Psycho-Pirate its servant.",
+      "kinds": [
+        "reveal",
+        "set_piece"
+      ],
+      "picture": "A flickering, fading Flash reaches out to Batman, then dissolves",
+      "cast": [
+        "flash",
+        "batman",
+        "joker",
+        "psycho-pirate",
+        "anti-monitor"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/39960/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_2",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_2",
+        "https://en.wikipedia.org/wiki/Barry_Allen",
+        "https://en.wikipedia.org/wiki/Psycho-Pirate"
+      ],
+      "sets_up": [
+        "coie-08-b04"
+      ]
+    },
+    {
+      "id": "coie-03-b01",
+      "issue": "03",
+      "text": "The wave hits Earth-One in every era at once. Heroes battle shadow demons around the towers in World War II, the Old West and the 30th century while people vanish into the white.",
+      "kinds": [
+        "turn",
+        "fight",
+        "set_piece"
+      ],
+      "picture": "Heroes in three eras defend golden towers from swarming shadow demons",
+      "cast": [
+        "earth-one",
+        "towers",
+        "shadow-demons",
+        "teen-titans",
+        "outsiders",
+        "superman",
+        "batman",
+        "jonah-hex",
+        "legion"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40058/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_3",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_3",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+      ]
+    },
+    {
+      "id": "coie-03-b02",
+      "issue": "03",
+      "text": "In the World War II era, the Losers squad dies holding one of the towers against the shadow demons.",
+      "kinds": [
+        "death"
+      ],
+      "cast": [
+        "losers",
+        "shadow-demons",
+        "towers"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40058/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_3",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_3",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-3/"
+      ]
+    },
+    {
+      "id": "coie-03-b03",
+      "issue": "03",
+      "text": "Baby Alex Luthor is growing up impossibly fast, and the Monitor finds he is made of both matter and antimatter. Then the possessed Harbinger turns her power on the Monitor.",
+      "kinds": [
+        "reveal",
+        "turn"
+      ],
+      "cast": [
+        "alex-luthor",
+        "monitor",
+        "harbinger"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40058/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_3",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_3",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+      ],
+      "sets_up": [
+        "coie-04-b03"
+      ]
+    },
+    {
+      "id": "coie-04-b01",
+      "issue": "04",
+      "text": "The Monitor makes a new hero. His beam strikes an unstable star in the Vega system, and its flare hits the astronomer Kimiyo Hoshi at her observatory in Japan and carries her off. She arrives in costume beside one of his towers on present-day Earth-One and blasts the heroes back, until Katana, who understands her Japanese, and Superman see she is an ally: the new Doctor Light.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "monitor",
+        "doctor-light",
+        "superman",
+        "katana",
+        "towers"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40173/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_4",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_4",
+        "https://crisisonearthprime.com/coie/coie04/",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-4/"
+      ]
+    },
+    {
+      "id": "coie-04-b02",
+      "issue": "04",
+      "text": "On Earth-Six the antimatter takes Lady Quark's husband and daughter; Pariah can save only her.",
+      "kinds": [
+        "death"
+      ],
+      "cast": [
+        "lady-quark",
+        "lord-volt",
+        "princess-fern",
+        "pariah",
+        "earth-six"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40173/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_4",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_4"
+      ]
+    },
+    {
+      "id": "coie-04-b03",
+      "issue": "04",
+      "text": "The controlled Harbinger blasts the Monitor, and he falls dead in front of Pariah as Earth-One and Earth-Two begin to fade under the wave.",
+      "kinds": [
+        "death",
+        "set_piece"
+      ],
+      "picture": "Possessed Harbinger blasts the Monitor as Pariah looks on",
+      "cast": [
+        "harbinger",
+        "monitor",
+        "pariah",
+        "earth-one",
+        "earth-two"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40173/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_4",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_4",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://en.wikipedia.org/wiki/Anti-Monitor"
+      ],
+      "sets_up": [
+        "coie-05-b01"
+      ],
+      "safe_framing": "Show the blast and the Monitor falling; cut before he lands."
+    },
+    {
+      "id": "coie-05-b01",
+      "issue": "05",
+      "text": "A recorded message shows the Monitor knew his murder was coming and planned around it: his death released the energy that pulled Earth-One and Earth-Two into a safe limbo.",
+      "kinds": [
+        "reveal",
+        "turn",
+        "feat"
+      ],
+      "cast": [
+        "monitor",
+        "harbinger",
+        "pariah",
+        "alex-luthor",
+        "limbo",
+        "earth-one",
+        "earth-two"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40276/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_5",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_5",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://en.wikipedia.org/wiki/Anti-Monitor"
+      ]
+    },
+    {
+      "id": "coie-05-b02",
+      "issue": "05",
+      "text": "Inside limbo, time comes loose. Dinosaurs, old biplanes and future ships share one sky, and ghostly images of the other Earth begin to bleed through.",
+      "kinds": [
+        "turn",
+        "set_piece"
+      ],
+      "picture": "Dinosaurs, old biplanes and future ships crowd one sky",
+      "cast": [
+        "limbo",
+        "rip-hunter",
+        "batman",
+        "red-tornado"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40276/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_5",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_5",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-5/"
+      ]
+    },
+    {
+      "id": "coie-05-b03",
+      "issue": "05",
+      "text": "The captive Flash shakes off the Psycho-Pirate's fear and demands to see who took him. His captor steps out of the shadows: the Anti-Monitor, fully shown for the first time.",
+      "kinds": [
+        "reveal",
+        "set_piece"
+      ],
+      "picture": "The Anti-Monitor steps out of the shadows before the captive Flash",
+      "cast": [
+        "flash",
+        "anti-monitor",
+        "psycho-pirate"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40276/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_5",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_5",
+        "https://en.wikipedia.org/wiki/Anti-Monitor"
+      ]
+    },
+    {
+      "id": "coie-06-b01",
+      "issue": "06",
+      "text": "The Anti-Monitor overcharges the Psycho-Pirate, who turns whole populations and their heroes on Earth-Four, Earth-S and Earth-X against the rescue teams. Captain Marvel, the Freedom Fighters and the Charlton heroes end up fighting the people sent to save them.",
+      "kinds": [
+        "fight",
+        "feat"
+      ],
+      "cast": [
+        "anti-monitor",
+        "psycho-pirate",
+        "captain-marvel",
+        "freedom-fighters",
+        "blue-beetle",
+        "supergirl",
+        "martian-manhunter"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40383/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_6",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_6",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://en.wikipedia.org/wiki/Psycho-Pirate"
+      ]
+    },
+    {
+      "id": "coie-06-b02",
+      "issue": "06",
+      "text": "Harbinger stops Alex from burning himself out and spends her own power to pull the last three Earths into limbo beside the first two. The catch: the five worlds are slowly drifting together and will destroy each other when they meet.",
+      "kinds": [
+        "turn",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Harbinger strains as three Earths drift into limbo beside two others",
+      "cast": [
+        "harbinger",
+        "alex-luthor",
+        "limbo"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40383/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_6",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_6",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+      ],
+      "sets_up": [
+        "coie-07-b02"
+      ]
+    },
+    {
+      "id": "coie-07-b01",
+      "issue": "07",
+      "text": "The origin comes out. Long ago the Oan scientist Krona looked at the moment of creation, which split one universe into many and made an antimatter twin. The Monitor and the Anti-Monitor arose on the moons of Oa and Qward, fought each other to a standstill and slept for billions of years, until Pariah's own forbidden experiment woke them.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "krona",
+        "monitor",
+        "anti-monitor",
+        "pariah",
+        "harbinger",
+        "oa",
+        "qward"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40485/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_7",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_7",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://en.wikipedia.org/wiki/Anti-Monitor"
+      ]
+    },
+    {
+      "id": "coie-07-b02",
+      "issue": "07",
+      "text": "Alex opens a door into the antimatter universe, and a strike team storms the Anti-Monitor's living fortress, where a machine powered by stars is pushing the five Earths together.",
+      "kinds": [
+        "turn",
+        "set_piece"
+      ],
+      "picture": "A hero strike team storms the Anti-Monitor's living fortress",
+      "cast": [
+        "alex-luthor",
+        "superman",
+        "kal-l",
+        "supergirl",
+        "doctor-light",
+        "pariah",
+        "wonder-woman",
+        "captain-atom",
+        "qward"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40485/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_7",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_7",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+      ],
+      "sets_up": [
+        "coie-07-b03"
+      ]
+    },
+    {
+      "id": "coie-07-b03",
+      "issue": "07",
+      "text": "Supergirl rescues her beaten cousin and pounds the Anti-Monitor until his armor cracks, then drives him through his Earth-merging machine and wrecks it.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Supergirl drives the Anti-Monitor through his own glowing machine",
+      "cast": [
+        "supergirl",
+        "anti-monitor",
+        "superman"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40485/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_7",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_7",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://en.wikipedia.org/wiki/Supergirl_(Kara_Zor-El)",
+        "https://dc.fandom.com/wiki/Kara_Zor-El_(Earth-One)",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-7/"
+      ],
+      "counterpoint": "He survived it: he fled to heal and came back in new armor in #8."
+    },
+    {
+      "id": "coie-07-b04",
+      "issue": "07",
+      "text": "When Doctor Light calls out and Kara turns, the Anti-Monitor seizes her and pours a killing blast into her. She dies in Superman's arms.",
+      "kinds": [
+        "death",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Superman holds the fallen Supergirl amid the fortress wreckage",
+      "cast": [
+        "anti-monitor",
+        "supergirl",
+        "doctor-light",
+        "superman"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40485/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_7",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_7",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://en.wikipedia.org/wiki/Supergirl_(Kara_Zor-El)",
+        "https://dc.fandom.com/wiki/Kara_Zor-El_(Earth-One)",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-7/"
+      ],
+      "sets_up": [
+        "coie-12-b03"
+      ],
+      "safe_framing": "Cut from the flash of the blast to Superman holding her; no wounds and no close-up of pain."
+    },
+    {
+      "id": "coie-07-b05",
+      "issue": "07",
+      "text": "The wrecked Anti-Monitor flees to heal and the five Earths get a breather. At Supergirl's memorial in Chicago, Batgirl gives the eulogy.",
+      "kinds": [
+        "aftermath",
+        "set_piece"
+      ],
+      "picture": "Batgirl speaks at Supergirl's memorial before a crowd of heroes and mourners",
+      "cast": [
+        "anti-monitor",
+        "batgirl",
+        "superman",
+        "brainiac-5",
+        "supergirl"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40485/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_7",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_7",
+        "https://en.wikipedia.org/wiki/Supergirl_(Kara_Zor-El)",
+        "https://dc.fandom.com/wiki/Kara_Zor-El_(Earth-One)",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-7/",
+        "https://comicsarcheology.com/index.php/2022/06/02/crisis-on-infinite-earths-7-supergirl/"
+      ]
+    },
+    {
+      "id": "coie-08-b01",
+      "issue": "08",
+      "text": "On Apokolips, Darkseid decides to sit back and let the heroes and the Anti-Monitor wear each other down.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "darkseid",
+        "desaad"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40601/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_8",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_8",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-8/"
+      ],
+      "sets_up": [
+        "coie-12-b06"
+      ]
+    },
+    {
+      "id": "coie-08-b02",
+      "issue": "08",
+      "text": "Back in new armor, the Anti-Monitor builds an antimatter cannon to finish off the five Earths. Barry breaks free and uses the Psycho-Pirate's power to turn the Thunderers against their own master.",
+      "kinds": [
+        "fight",
+        "feat"
+      ],
+      "cast": [
+        "flash",
+        "psycho-pirate",
+        "thunderers",
+        "anti-monitor",
+        "antimatter-cannon"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40601/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_8",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_8",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://en.wikipedia.org/wiki/Barry_Allen",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-8/"
+      ]
+    },
+    {
+      "id": "coie-08-b03",
+      "issue": "08",
+      "text": "Barry then runs laps around the cannon's core, faster than he has ever moved, until it overloads and explodes.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece",
+        "climax"
+      ],
+      "picture": "Barry, a red blur, circles the cannon's glowing core",
+      "cast": [
+        "flash",
+        "antimatter-cannon",
+        "anti-monitor"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40601/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_8",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_8",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://en.wikipedia.org/wiki/Barry_Allen",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-8/"
+      ],
+      "sets_up": [
+        "coie-08-b04"
+      ],
+      "counterpoint": "The run cost him his life, so it was a one-time top speed, not one he could repeat."
+    },
+    {
+      "id": "coie-08-b04",
+      "issue": "08",
+      "text": "The cannon's energy is more than his body can stand. Barry comes apart while being flung through time in both directions, showing up before Batman and the Joker in #2 and, ahead of the story, before Kid Flash in #12. He dies having saved the five Earths, and only his empty costume is left.",
+      "kinds": [
+        "death",
+        "reveal",
+        "set_piece"
+      ],
+      "picture": "Barry unravels into streaks of light as he is flung through time",
+      "cast": [
+        "flash",
+        "batman",
+        "joker",
+        "kid-flash"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40601/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_8",
+        "https://crisisonearthprime.com/coie/coie08/",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-8/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_2",
+        "https://en.wikipedia.org/wiki/Barry_Allen",
+        "https://hyperborea.org/flash/wheres-barry.html"
+      ],
+      "pays_off": [
+        "coie-02-b02"
+      ],
+      "sets_up": [
+        "coie-12-b02"
+      ],
+      "safe_framing": "Show him dissolving into light; no close-up of pain."
+    },
+    {
+      "id": "coie-08-b05",
+      "issue": "08",
+      "text": "With the cannon gone, the Anti-Monitor drains the energy of his entire antimatter universe, killing everything in it (CBR counts more than a million worlds), to fuel a trip back to the dawn of time.",
+      "kinds": [
+        "feat",
+        "turn",
+        "set_piece"
+      ],
+      "picture": "The Anti-Monitor drains the light from his whole antimatter universe",
+      "cast": [
+        "anti-monitor",
+        "qward",
+        "dawn-of-time"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40601/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_8",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_8",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-8/",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://crisisonearthprime.com/coie/coie08/"
+      ],
+      "sets_up": [
+        "coie-10-b01"
+      ]
+    },
+    {
+      "id": "coie-09-b01",
+      "issue": "09",
+      "text": "Brainiac and Lex Luthor gather the villains of every surviving Earth to seize the merging worlds. Brainiac destroys the Earth-Two Luthor, since he wants only one Luthor.",
+      "kinds": [
+        "turn",
+        "death"
+      ],
+      "cast": [
+        "brainiac",
+        "lex-luthor",
+        "alexei-luthor"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40716/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_9",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_9",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+      ]
+    },
+    {
+      "id": "coie-09-b02",
+      "issue": "09",
+      "text": "Luthor holds the five Earths hostage while villain squads strike everywhere at once. Chemo poisons the sea and Aquagirl is caught in it; #10 confirms she died.",
+      "kinds": [
+        "fight",
+        "death"
+      ],
+      "cast": [
+        "lex-luthor",
+        "chemo",
+        "aquagirl",
+        "joker",
+        "eclipso"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40716/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_9",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_9",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-9/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_10",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-10/"
+      ]
+    },
+    {
+      "id": "coie-dcp87-b01",
+      "issue": "dcp87",
+      "text": "In a tie-in, DC Comics Presents #87 tells the origin of Superboy-Prime, a teenage Clark Kent from Earth-Prime, a world where heroes exist only in comic books. He joins the fight from #10.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "superboy-prime",
+        "earth-prime"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40603/",
+        "https://dc.fandom.com/wiki/DC_Comics_Presents_Vol_1_87",
+        "https://en.wikipedia.org/wiki/Superboy-Prime"
+      ]
+    },
+    {
+      "id": "coie-10-b01",
+      "issue": "10",
+      "text": "The Spectre tells every hero and villain that the Anti-Monitor is alive and has fled to the very beginning of time to stop the multiverse from ever being born. Both sides agree to fight him together.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "spectre",
+        "anti-monitor",
+        "dawn-of-time"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40941/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_10",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_10",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://en.wikipedia.org/wiki/Anti-Monitor"
+      ]
+    },
+    {
+      "id": "coie-10-b02",
+      "issue": "10",
+      "text": "The villains go ten billion years back to Oa to stop Krona, and fail. The heroes reach the moment of creation and throw everything they have at the Anti-Monitor, which only makes him stronger.",
+      "kinds": [
+        "turn",
+        "fight"
+      ],
+      "cast": [
+        "lex-luthor",
+        "krona",
+        "oa",
+        "anti-monitor",
+        "jay-garrick",
+        "kid-flash",
+        "dawn-of-time"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40941/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_10",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_10",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://en.wikipedia.org/wiki/Anti-Monitor"
+      ]
+    },
+    {
+      "id": "coie-10-b03",
+      "issue": "10",
+      "text": "On Oa, Krona kills Icicle, Mirror Master and Maaldor when the villains raid his lab.",
+      "kinds": [
+        "death"
+      ],
+      "cast": [
+        "krona",
+        "icicle",
+        "mirror-master",
+        "maaldor",
+        "oa"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40941/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_10",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_10",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-10/"
+      ]
+    },
+    {
+      "id": "coie-10-b04",
+      "issue": "10",
+      "text": "Held prisoner at the dawn of time, Pariah hears the Anti-Monitor say he was already close to breaking out; Pariah's experiment only finished the job. The guilt Pariah has carried all series, in his own eyes and in Lady Quark's, lifts.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "pariah",
+        "anti-monitor",
+        "lady-quark"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_10",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-10/",
+        "https://crisisonearthprime.com/coie/coie10/"
+      ],
+      "pays_off": [
+        "coie-07-b01"
+      ]
+    },
+    {
+      "id": "coie-10-b05",
+      "issue": "10",
+      "text": "The Spectre, carrying the power of Earth's sorcerers, wrestles the Anti-Monitor at the moment of creation; the giant hand Krona glimpses is part of that struggle. Their clash blows every reality away.",
+      "kinds": [
+        "climax",
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "The giant Spectre wrestles the Anti-Monitor at the birth of the universe",
+      "cast": [
+        "spectre",
+        "anti-monitor",
+        "krona",
+        "dawn-of-time"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40941/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_10",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_10",
+        "https://en.wikipedia.org/wiki/Anti-Monitor",
+        "https://dc.fandom.com/wiki/Anti-Monitor_(Antimatter_Universe)",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-10/"
+      ],
+      "counterpoint": "The Spectre had every sorcerer on Earth behind him and still only fought the Anti-Monitor to a standstill."
+    },
+    {
+      "id": "coie-11-b01",
+      "issue": "11",
+      "text": "Now there is one universe and one Earth, with one shared history. Almost everyone believes it was always so; only the heroes who stood at the dawn of time remember the many Earths.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "kal-l",
+        "harbinger",
+        "jay-garrick",
+        "kid-flash"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/41056/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_11",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_11",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+      ]
+    },
+    {
+      "id": "coie-11-b02",
+      "issue": "11",
+      "text": "Kal-L finds no Earth-Two, no Krypton of his own and no Lois. The Earth-Two Huntress and Robin find that no records of them exist.",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "kal-l",
+        "huntress",
+        "robin-e2"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/41056/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_11",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_11",
+        "https://smashpages.net/2015/10/08/crisis-at-30-part-11/"
+      ]
+    },
+    {
+      "id": "coie-11-b03",
+      "issue": "11",
+      "text": "The Anti-Monitor drags the whole new Earth into the antimatter universe, and his face fills its sky.",
+      "kinds": [
+        "turn",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "The Anti-Monitor's face fills the sky over the stolen Earth",
+      "cast": [
+        "anti-monitor",
+        "qward"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/41056/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_11",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_11",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://en.wikipedia.org/wiki/Anti-Monitor"
+      ]
+    },
+    {
+      "id": "coie-12-b01",
+      "issue": "12",
+      "text": "Millions of shadow demons hit the planet and many heroes fall, among them Dove, Lori Lemaris, Kole, Sunburst and the Earth-Two Huntress, Robin and Green Arrow, until the sorcerers net the demons and hang them in space.",
+      "kinds": [
+        "fight",
+        "death"
+      ],
+      "cast": [
+        "shadow-demons",
+        "dove",
+        "lori-lemaris",
+        "kole",
+        "sunburst",
+        "huntress",
+        "robin-e2",
+        "green-arrow-e2",
+        "doctor-fate"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/41166/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_12",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_12",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://smashpages.net/2015/11/05/crisis-at-30-part-12/",
+        "https://crisisonearthprime.com/coie/coie12/"
+      ],
+      "safe_framing": "Show the demons as a dark swarm and the heroes' symbols dimming; no bodies."
+    },
+    {
+      "id": "coie-12-b02",
+      "issue": "12",
+      "text": "On Qward, Kid Flash finds the shattered Psycho-Pirate clutching Barry's empty costume, and Lady Quark finds the Flash ring: Barry really is gone.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "kid-flash",
+        "psycho-pirate",
+        "lady-quark",
+        "flash",
+        "qward"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/41166/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_12",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_12",
+        "https://smashpages.net/2015/11/05/crisis-at-30-part-12/",
+        "https://crisisonearthprime.com/coie/coie12/"
+      ],
+      "pays_off": [
+        "coie-08-b04"
+      ]
+    },
+    {
+      "id": "coie-12-b03",
+      "issue": "12",
+      "text": "Harbinger tells Doctor Light that the fight had already doomed Kara and the Anti-Monitor's last blast only made it quick, so Light's call did not kill her.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "harbinger",
+        "doctor-light",
+        "supergirl"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_7",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_12",
+        "https://dc.fandom.com/wiki/Kara_Zor-El_(Earth-One)",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://crisisonearthprime.com/coie/coie12/"
+      ],
+      "pays_off": [
+        "coie-07-b04"
+      ]
+    },
+    {
+      "id": "coie-12-b04",
+      "issue": "12",
+      "text": "A planned assault, with Alex draining antimatter and Doctor Light firing a sun's worth of energy, knocks the Anti-Monitor down. He rises again by feeding on his own demons, and a blast takes the Earth-One Wonder Woman away.",
+      "kinds": [
+        "climax",
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Doctor Light hurls a star's worth of light at the Anti-Monitor",
+      "cast": [
+        "doctor-light",
+        "alex-luthor",
+        "anti-monitor",
+        "harbinger",
+        "negative-woman",
+        "wonder-woman"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/41166/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_12",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_12",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://dc.fandom.com/wiki/Anti-Monitor_(Antimatter_Universe)"
+      ]
+    },
+    {
+      "id": "coie-12-b05",
+      "issue": "12",
+      "text": "Alex opens a doorway big enough to carry the whole Earth back to its own universe.",
+      "kinds": [
+        "feat"
+      ],
+      "cast": [
+        "alex-luthor"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/41166/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_12",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_12",
+        "https://dc.fandom.com/wiki/Anti-Monitor_(Antimatter_Universe)",
+        "https://smashpages.net/2015/11/05/crisis-at-30-part-12/",
+        "https://crisisonearthprime.com/coie/coie12/"
+      ]
+    },
+    {
+      "id": "coie-12-b06",
+      "issue": "12",
+      "text": "Kal-L sends the others home and fights on with Superboy-Prime and Alex. Darkseid, watching through Alex's eyes, strikes the Anti-Monitor through him, yet the monster keeps coming. Kal-L's last punch drives what is left of him into a star, and the star's blast ends him.",
+      "kinds": [
+        "climax",
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Kal-L's last punch drives the Anti-Monitor into a blazing star",
+      "cast": [
+        "kal-l",
+        "superboy-prime",
+        "alex-luthor",
+        "darkseid",
+        "anti-monitor"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/41166/",
+        "https://smashpages.net/2015/11/05/crisis-at-30-part-12/",
+        "https://crisisonearthprime.com/coie/coie12/",
+        "https://en.wikipedia.org/wiki/Anti-Monitor",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_12"
+      ],
+      "counterpoint": "He had already been worn down by a team assault and Darkseid's strike; DC Fandom alone has Darkseid's blast throw him into the sun first, but Kal-L still strikes last."
+    },
+    {
+      "id": "coie-12-b07",
+      "issue": "12",
+      "text": "Alex brings back the Earth-Two Lois and takes her, Kal-L and Superboy-Prime with him into a paradise dimension. Wally West puts on Barry's costume as the new Flash, and in Arkham the Psycho-Pirate raves about Earths almost nobody else remembers.",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "alex-luthor",
+        "kal-l",
+        "lois-lane-e2",
+        "superboy-prime",
+        "kid-flash",
+        "psycho-pirate",
+        "arkham"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/41166/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_12",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_12",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://en.wikipedia.org/wiki/Barry_Allen",
+        "https://en.wikipedia.org/wiki/Infinite_Crisis"
+      ]
+    },
+    {
+      "id": "coie-hd1-b01",
+      "issue": "hd1",
+      "text": "Wolfman and Pérez retell the new single timeline from its start in History of the DC Universe #1-2, with Harbinger framing the story.",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "harbinger"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/42227/",
+        "https://dc.fandom.com/wiki/History_of_the_DC_Universe_Vol_1_1",
+        "https://smashpages.net/2015/11/05/crisis-at-30-part-12/"
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "id": "anti-monitor",
+      "kind": "character",
+      "on_air_name": "the Anti-Monitor",
+      "version": "Pre-Crisis Anti-Monitor of the antimatter universe (Qward)",
+      "household_name": null,
+      "household_bridge": {
+        "say": "The Flash",
+        "link": "the cosmic villain the Flash died to stop"
+      },
+      "wants": "To erase every universe outside his own and grow stronger from each one.",
+      "note": "Played by LaMonica Garrett in the 2019-20 Arrowverse crossover."
+    },
+    {
+      "id": "monitor",
+      "kind": "character",
+      "on_air_name": "the Monitor",
+      "version": "Pre-Crisis Monitor (called Mar Novu in the Arrowverse and later stories)",
+      "household_name": null,
+      "wants": "To save as many universes as he can, even at the cost of his own life.",
+      "note": "Recruits the heroes and dies in #4."
+    },
+    {
+      "id": "supergirl",
+      "kind": "character",
+      "on_air_name": "Supergirl",
+      "version": "Earth-One Kara Zor-El",
+      "aliases": [
+        "Kara Zor-El",
+        "Kara"
+      ],
+      "household_name": "Supergirl",
+      "film_tie": {
+        "film": "Supergirl (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Supergirl_(2026_film)",
+        "read_on": "2026-12-26"
+      },
+      "note": "Played by Melissa Benoist in Supergirl (2015-2021) and by Milly Alcock in the 2026 DCU film; dies in #7."
+    },
+    {
+      "id": "flash",
+      "kind": "character",
+      "on_air_name": "the Flash",
+      "version": "Earth-One Barry Allen",
+      "aliases": [
+        "Barry Allen",
+        "Barry"
+      ],
+      "household_name": "The Flash",
+      "note": "Film and TV Flash; dies in #8."
+    },
+    {
+      "id": "superman",
+      "kind": "character",
+      "on_air_name": "Superman",
+      "version": "Earth-One Kal-El / Clark Kent",
+      "aliases": [
+        "Clark Kent",
+        "Kal-El"
+      ],
+      "household_name": "Superman",
+      "note": "Holds Supergirl as she dies in #7."
+    },
+    {
+      "id": "kal-l",
+      "kind": "character",
+      "on_air_name": "the Earth-Two Superman",
+      "version": "Kal-L, the original Golden Age Superman",
+      "aliases": [
+        "Kal-L",
+        "Superman of Earth-Two"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Superman",
+        "link": "the original Golden Age Superman, from Earth-Two"
+      },
+      "note": "Superman is a household name, but film viewers do not know this older version. He lands the final blow."
+    },
+    {
+      "id": "superboy-prime",
+      "kind": "character",
+      "on_air_name": "Superboy-Prime",
+      "version": "Earth-Prime Clark Kent",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Superman",
+        "link": "a teenage Superman from a world where heroes were only comics"
+      },
+      "note": "Teen from a world where heroes are only comics; leaves for the paradise dimension."
+    },
+    {
+      "id": "alex-luthor",
+      "kind": "character",
+      "on_air_name": "Alex Luthor",
+      "version": "Alexander Luthor Jr. of Earth-Three, son of that world's heroic Lex Luthor",
+      "aliases": [
+        "Alexander Luthor Jr."
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Lex Luthor",
+        "link": "the son of a heroic Lex Luthor from a mirror Earth"
+      },
+      "note": "Part matter, part antimatter; opens doors between universes."
+    },
+    {
+      "id": "alexander-luthor-e3",
+      "kind": "character",
+      "on_air_name": "the Earth-Three Alexander Luthor",
+      "version": "Earth-Three's heroic Lex Luthor, Alex's father",
+      "note": "Dies with his world in #1."
+    },
+    {
+      "id": "lois-lane-e3",
+      "kind": "character",
+      "on_air_name": "the Earth-Three Lois Lane",
+      "version": "Alex's mother",
+      "note": "Dies with her world in #1."
+    },
+    {
+      "id": "lois-lane-e2",
+      "kind": "character",
+      "on_air_name": "the Earth-Two Lois Lane",
+      "version": "Kal-L's wife",
+      "note": "Brought back by Alex at the end of #12."
+    },
+    {
+      "id": "crime-syndicate",
+      "kind": "team",
+      "on_air_name": "the Crime Syndicate",
+      "version": "Earth-Three's evil Justice League",
+      "aliases": [
+        "Crime Syndicate of America"
+      ]
+    },
+    {
+      "id": "harbinger",
+      "kind": "character",
+      "on_air_name": "Harbinger",
+      "version": "Lyla Michaels (pre-Crisis)",
+      "aliases": [
+        "Lyla"
+      ],
+      "household_name": null,
+      "note": "The Monitor's aide; kills him while possessed. Lyla appeared in Arrow and The Flash."
+    },
+    {
+      "id": "pariah",
+      "kind": "character",
+      "on_air_name": "Pariah",
+      "version": "Kell Mossa (pre-Crisis)",
+      "household_name": null,
+      "note": "His experiment woke the Anti-Monitor; doomed to witness each world's end."
+    },
+    {
+      "id": "psycho-pirate",
+      "kind": "character",
+      "on_air_name": "the Psycho-Pirate",
+      "version": "Roger Hayden (Earth-Two)",
+      "household_name": null,
+      "note": "The Anti-Monitor's tool; ends in Arkham, one of the few who remember the old Earths."
+    },
+    {
+      "id": "doctor-light",
+      "kind": "character",
+      "on_air_name": "Doctor Light",
+      "version": "Kimiyo Hoshi",
+      "aliases": [
+        "Kimiyo Hoshi"
+      ],
+      "household_name": null,
+      "note": "Created by the Monitor in #4; Supergirl's courage changes her."
+    },
+    {
+      "id": "lady-quark",
+      "kind": "character",
+      "on_air_name": "Lady Quark",
+      "version": "Earth-Six royal heroine",
+      "household_name": null,
+      "note": "Loses her family and world in #4."
+    },
+    {
+      "id": "lord-volt",
+      "kind": "character",
+      "on_air_name": "Lord Volt",
+      "version": "Lady Quark's husband, Earth-Six"
+    },
+    {
+      "id": "princess-fern",
+      "kind": "character",
+      "on_air_name": "Princess Fern",
+      "version": "Lady Quark's daughter, Earth-Six"
+    },
+    {
+      "id": "spectre",
+      "kind": "character",
+      "on_air_name": "the Spectre",
+      "version": "Pre-Crisis Spectre",
+      "household_name": null,
+      "note": "Takes on the Anti-Monitor at the birth of the universe."
+    },
+    {
+      "id": "kid-flash",
+      "kind": "character",
+      "on_air_name": "Kid Flash",
+      "version": "Wally West",
+      "aliases": [
+        "Wally West"
+      ],
+      "household_name": null,
+      "note": "Becomes the Flash at the end of #12."
+    },
+    {
+      "id": "brainiac",
+      "kind": "character",
+      "on_air_name": "Brainiac",
+      "version": "Earth-One Brainiac",
+      "household_name": null,
+      "note": "Leads the villain war with Lex Luthor."
+    },
+    {
+      "id": "lex-luthor",
+      "kind": "character",
+      "on_air_name": "Lex Luthor",
+      "version": "Earth-One Lex Luthor",
+      "household_name": "Lex Luthor",
+      "note": "Holds the merging Earths hostage in #9."
+    },
+    {
+      "id": "alexei-luthor",
+      "kind": "character",
+      "on_air_name": "the Earth-Two Lex Luthor",
+      "aliases": [
+        "Alexei Luthor"
+      ],
+      "note": "Destroyed by Brainiac in #9."
+    },
+    {
+      "id": "darkseid",
+      "kind": "character",
+      "on_air_name": "Darkseid",
+      "version": "Darkseid of Apokolips",
+      "household_name": null,
+      "note": "Watches, then helps kill the Anti-Monitor."
+    },
+    {
+      "id": "desaad",
+      "kind": "character",
+      "on_air_name": "Desaad",
+      "version": "Darkseid's servant on Apokolips"
+    },
+    {
+      "id": "batman",
+      "kind": "character",
+      "on_air_name": "Batman",
+      "version": "Earth-One Bruce Wayne",
+      "aliases": [
+        "Bruce Wayne"
+      ],
+      "household_name": "Batman",
+      "note": "Sees the dying Flash's warning in #2."
+    },
+    {
+      "id": "joker",
+      "kind": "character",
+      "on_air_name": "the Joker",
+      "household_name": "Joker",
+      "note": "With Batman when the flickering Flash appears in #2; in the villain war in #9."
+    },
+    {
+      "id": "wonder-woman",
+      "kind": "character",
+      "on_air_name": "Wonder Woman",
+      "version": "Earth-One and Earth-Two Dianas",
+      "household_name": "Wonder Woman",
+      "note": "The Earth-One Diana is struck down in #12 and turned back into clay; Zeus takes the Earth-Two Diana to Olympus."
+    },
+    {
+      "id": "captain-marvel",
+      "kind": "character",
+      "on_air_name": "Captain Marvel",
+      "version": "Earth-S Billy Batson (later renamed Shazam)",
+      "aliases": [
+        "Shazam",
+        "Billy Batson"
+      ],
+      "household_name": "Shazam",
+      "note": "Turned against the rescuers in #6. Film viewers know him as Shazam; household_name is our judgment."
+    },
+    {
+      "id": "krona",
+      "kind": "character",
+      "on_air_name": "Krona",
+      "version": "Oan scientist of ten billion years ago",
+      "household_name": null,
+      "note": "His forbidden look at creation splits the universe."
+    },
+    {
+      "id": "shadow-demons",
+      "kind": "team",
+      "on_air_name": "the shadow demons",
+      "note": "The Anti-Monitor's foot soldiers."
+    },
+    {
+      "id": "thunderers",
+      "kind": "team",
+      "on_air_name": "the Thunderers of Qward",
+      "note": "Qward's warriors, serving the Anti-Monitor."
+    },
+    {
+      "id": "blue-beetle",
+      "kind": "character",
+      "on_air_name": "Blue Beetle",
+      "version": "Ted Kord"
+    },
+    {
+      "id": "firestorm",
+      "kind": "character",
+      "on_air_name": "Firestorm"
+    },
+    {
+      "id": "kamandi",
+      "kind": "character",
+      "on_air_name": "Kamandi"
+    },
+    {
+      "id": "arion",
+      "kind": "character",
+      "on_air_name": "Arion"
+    },
+    {
+      "id": "teen-titans",
+      "kind": "team",
+      "on_air_name": "the Teen Titans"
+    },
+    {
+      "id": "outsiders",
+      "kind": "team",
+      "on_air_name": "the Outsiders"
+    },
+    {
+      "id": "jonah-hex",
+      "kind": "character",
+      "on_air_name": "Jonah Hex"
+    },
+    {
+      "id": "legion",
+      "kind": "team",
+      "on_air_name": "the Legion of Super-Heroes"
+    },
+    {
+      "id": "losers",
+      "kind": "team",
+      "on_air_name": "the Losers",
+      "version": "World War II squad: Johnny Cloud, Captain Storm, Gunner and Sarge"
+    },
+    {
+      "id": "katana",
+      "kind": "character",
+      "on_air_name": "Katana"
+    },
+    {
+      "id": "rip-hunter",
+      "kind": "character",
+      "on_air_name": "Rip Hunter"
+    },
+    {
+      "id": "red-tornado",
+      "kind": "character",
+      "on_air_name": "Red Tornado"
+    },
+    {
+      "id": "freedom-fighters",
+      "kind": "team",
+      "on_air_name": "the Freedom Fighters",
+      "version": "Earth-X"
+    },
+    {
+      "id": "martian-manhunter",
+      "kind": "character",
+      "on_air_name": "the Martian Manhunter"
+    },
+    {
+      "id": "captain-atom",
+      "kind": "character",
+      "on_air_name": "Captain Atom"
+    },
+    {
+      "id": "batgirl",
+      "kind": "character",
+      "on_air_name": "Batgirl"
+    },
+    {
+      "id": "brainiac-5",
+      "kind": "character",
+      "on_air_name": "Brainiac 5"
+    },
+    {
+      "id": "chemo",
+      "kind": "character",
+      "on_air_name": "Chemo"
+    },
+    {
+      "id": "aquagirl",
+      "kind": "character",
+      "on_air_name": "Aquagirl",
+      "version": "Tula"
+    },
+    {
+      "id": "eclipso",
+      "kind": "character",
+      "on_air_name": "Eclipso"
+    },
+    {
+      "id": "jay-garrick",
+      "kind": "character",
+      "on_air_name": "Jay Garrick",
+      "version": "The Earth-Two Flash"
+    },
+    {
+      "id": "huntress",
+      "kind": "character",
+      "on_air_name": "the Huntress",
+      "version": "Helena Wayne of Earth-Two"
+    },
+    {
+      "id": "robin-e2",
+      "kind": "character",
+      "on_air_name": "the Earth-Two Robin"
+    },
+    {
+      "id": "green-arrow-e2",
+      "kind": "character",
+      "on_air_name": "the Earth-Two Green Arrow"
+    },
+    {
+      "id": "dove",
+      "kind": "character",
+      "on_air_name": "Dove",
+      "version": "Don Hall"
+    },
+    {
+      "id": "lori-lemaris",
+      "kind": "character",
+      "on_air_name": "Lori Lemaris"
+    },
+    {
+      "id": "kole",
+      "kind": "character",
+      "on_air_name": "Kole"
+    },
+    {
+      "id": "sunburst",
+      "kind": "character",
+      "on_air_name": "Sunburst"
+    },
+    {
+      "id": "doctor-fate",
+      "kind": "character",
+      "on_air_name": "Doctor Fate"
+    },
+    {
+      "id": "negative-woman",
+      "kind": "character",
+      "on_air_name": "Negative Woman"
+    },
+    {
+      "id": "icicle",
+      "kind": "character",
+      "on_air_name": "Icicle"
+    },
+    {
+      "id": "mirror-master",
+      "kind": "character",
+      "on_air_name": "Mirror Master"
+    },
+    {
+      "id": "maaldor",
+      "kind": "character",
+      "on_air_name": "Maaldor"
+    },
+    {
+      "id": "multiverse",
+      "kind": "place",
+      "on_air_name": "the Multiverse",
+      "note": "DC's many parallel Earths, each in its own universe, all being erased by the antimatter wave."
+    },
+    {
+      "id": "earth-one",
+      "kind": "place",
+      "on_air_name": "Earth-One",
+      "note": "Home of the main Silver Age heroes (Justice League, Supergirl, Barry Allen)."
+    },
+    {
+      "id": "earth-two",
+      "kind": "place",
+      "on_air_name": "Earth-Two",
+      "note": "Home of the Justice Society and Kal-L; erased in the merger."
+    },
+    {
+      "id": "earth-three",
+      "kind": "place",
+      "on_air_name": "Earth-Three",
+      "note": "Mirror world where the Justice League's doubles are villains and Lex Luthor's double is a hero; the first world to die on the page."
+    },
+    {
+      "id": "earth-six",
+      "kind": "place",
+      "on_air_name": "Earth-Six",
+      "note": "Lady Quark's world, destroyed in #4."
+    },
+    {
+      "id": "earth-prime",
+      "kind": "place",
+      "on_air_name": "Earth-Prime",
+      "note": "A world like ours where heroes were only comics; home of Superboy-Prime."
+    },
+    {
+      "id": "qward",
+      "kind": "place",
+      "on_air_name": "Qward",
+      "aliases": [
+        "the antimatter universe"
+      ],
+      "note": "The Anti-Monitor's home; Qward is the antimatter twin of the Green Lanterns' planet Oa."
+    },
+    {
+      "id": "oa",
+      "kind": "place",
+      "on_air_name": "Oa",
+      "note": "Where Krona's forbidden experiment happens, ten billion years ago; Luthor's villains go there in #10 and are beaten."
+    },
+    {
+      "id": "limbo",
+      "kind": "place",
+      "on_air_name": "limbo",
+      "aliases": [
+        "the netherverse"
+      ],
+      "note": "The safe zone the Monitor's death opens, where the five surviving Earths start to merge."
+    },
+    {
+      "id": "towers",
+      "kind": "object",
+      "on_air_name": "the Monitor's towers",
+      "aliases": [
+        "cosmic tuning forks"
+      ],
+      "note": "Huge golden towers the Monitor plants across time against the wave."
+    },
+    {
+      "id": "antimatter-cannon",
+      "kind": "object",
+      "on_air_name": "the antimatter cannon",
+      "note": "The Anti-Monitor's weapon in #8, destroyed by the Flash."
+    },
+    {
+      "id": "dawn-of-time",
+      "kind": "place",
+      "on_air_name": "the dawn of time",
+      "note": "Where the heroes, the Spectre and the Anti-Monitor fight in #10, and reality is remade as one universe."
+    },
+    {
+      "id": "arkham",
+      "kind": "place",
+      "on_air_name": "Arkham Asylum",
+      "note": "Where the Psycho-Pirate ends up, one of the few who still remember the lost Earths."
+    }
+  ],
+  "world_rules": [
+    {
+      "id": "coie-rule-antimatter-wave",
+      "rule": "The antimatter wave erases every universe it reaches, and the Anti-Monitor grows stronger with each one it consumes. The wave starts in #1; the growth is explained in later issues.",
+      "issue": "01",
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/39844/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_1",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_1",
+        "https://en.wikipedia.org/wiki/Anti-Monitor"
+      ]
+    },
+    {
+      "id": "coie-rule-alex-bridge",
+      "rule": "Alex Luthor is made of both matter and antimatter, so he can open doors between the two universes.",
+      "issue": "03",
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40058/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_3",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_3",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_7",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+      ]
+    },
+    {
+      "id": "coie-rule-limbo-merge",
+      "rule": "The Earths held in limbo slowly drift toward one another, and they will destroy each other when they touch.",
+      "issue": "06",
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40383/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_6",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_6",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+      ]
+    },
+    {
+      "id": "coie-rule-krona-split",
+      "rule": "Krona's look at the moment of creation split one universe into a multiverse and created the antimatter universe beside it.",
+      "issue": "07",
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/40485/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_7",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_7",
+        "https://en.wikipedia.org/wiki/Anti-Monitor"
+      ]
+    },
+    {
+      "id": "coie-rule-one-earth",
+      "rule": "After the clash at the dawn of time there is one universe, one Earth and one shared past. Only the heroes who stood at the dawn of time remember the many Earths; the villains were on Oa instead, so they forget too.",
+      "issue": "11",
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/41056/",
+        "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_11",
+        "https://dcuguide.com/Crisis_on_Infinite_Earths_11",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://smashpages.net/2015/10/08/crisis-at-30-part-11/",
+        "https://crisisonearthprime.com/coie/coie11/"
+      ]
+    }
+  ],
+  "canon_cautions": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "risk": "Saying Barry became the lightning bolt that gave him his powers in Crisis #8.",
+        "what_the_issues_show": "Crisis #8 shows him breaking apart while he is thrown through time, seen by Batman and the Joker in #2 and by Kid Flash in #12. The lightning-bolt idea was added later, in Robert Loren Fleming's story in Secret Origins Annual #2 (1988).",
+        "issues": [
+          "08"
+        ],
+        "do_not_say": "In Crisis, the Flash became the lightning that gave him his powers.",
+        "verification": "verified",
+        "sources": [
+          "https://dc.fandom.com/wiki/Barry_Allen_(New_Earth)",
+          "https://hyperborea.org/flash/wheres-barry.html",
+          "https://dcuguide.com/Crisis_on_Infinite_Earths_8",
+          "https://www.dcuguide.com/Secret_Origins_Annual_Vol._2_2",
+          "https://crisisonearthprime.com/coie/coie08/"
+        ]
+      },
+      {
+        "risk": "Saying the Anti-Monitor killed the Flash with a blast.",
+        "what_the_issues_show": "Barry turns the cannon's energy back on itself, and the strain breaks his body down until only his costume and ring are left (DC Fandom, Wikipedia, CBR's review and the #8 page notes). Only GCD's synopsis says the Anti-Monitor flung him through time.",
+        "issues": [
+          "08"
+        ],
+        "do_not_say": "The Anti-Monitor blasted the Flash to death.",
+        "verification": "verified",
+        "sources": [
+          "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_8",
+          "https://en.wikipedia.org/wiki/Barry_Allen",
+          "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-8/",
+          "https://www.comics.org/issue/40601/",
+          "https://crisisonearthprime.com/coie/coie08/"
+        ]
+      },
+      {
+        "risk": "Counting the Flash that Batman meets in #3 as one of Barry's death echoes.",
+        "what_the_issues_show": "Sources split. GCD's #8 synopsis counts it as one; the #3 page notes say that scene is the living Barry, arriving from the 30th century just before he is captured. Only the #2 and #12 sightings are agreed, so script those.",
+        "issues": [
+          "03",
+          "08"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://www.comics.org/issue/40601/",
+          "https://crisisonearthprime.com/coie/coie03/"
+        ]
+      },
+      {
+        "risk": "Blaming Doctor Light for Supergirl's death.",
+        "what_the_issues_show": "In #7 Kara turns when Light calls to her, and the Anti-Monitor strikes. In #12 Harbinger tells Light the fight had already doomed Kara and the last blast only made it quick.",
+        "issues": [
+          "07",
+          "12"
+        ],
+        "do_not_say": "Doctor Light got Supergirl killed.",
+        "verification": "verified",
+        "sources": [
+          "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_7",
+          "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_12",
+          "https://dc.fandom.com/wiki/Kara_Zor-El_(Earth-One)",
+          "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+          "https://crisisonearthprime.com/coie/coie12/"
+        ]
+      },
+      {
+        "risk": "Saying Superman buried Supergirl in space.",
+        "what_the_issues_show": "Crisis #7 ends with Superman carrying her body up into space, and the tie-in Superman #414 (cover-dated December 1985) has her body taken to Rokyn, the new Krypton, where her parents bury her. Only DC Fandom's #7 synopsis says he set her free in space; its own Kara page, DCU Guide and Wikipedia all give the Rokyn burial.",
+        "issues": [
+          "07"
+        ],
+        "do_not_say": "Superman left Supergirl's body floating in space.",
+        "verification": "verified",
+        "sources": [
+          "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_7",
+          "https://comicsarcheology.com/index.php/2022/06/02/crisis-on-infinite-earths-7-supergirl/",
+          "https://dcuguide.com/Superman_414",
+          "https://dc.fandom.com/wiki/Kara_Zor-El_(Earth-One)",
+          "https://en.wikipedia.org/wiki/Supergirl_(Kara_Zor-El)"
+        ]
+      },
+      {
+        "risk": "Saying Crisis wiped out the alternate Earths for good.",
+        "what_the_issues_show": "It held for about twenty years. Infinite Crisis (2005-06) briefly brought the old Earths back, and the lasting new multiverse of 52 Earths, born at its end, was shown in the weekly 52 (2006-07). Convergence #8 (2015) sends the pre-Crisis Barry and Kara back into the Crisis off the page, after which the old worlds are said to have survived.",
+        "issues": [
+          "12"
+        ],
+        "do_not_say": "DC's other Earths never came back.",
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Infinite_Crisis",
+          "https://en.wikipedia.org/wiki/52_(comics)",
+          "https://crisisonearthprime.com/coie/convergence-cancels-the-crisis/",
+          "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+        ]
+      },
+      {
+        "risk": "Saying Marv Wolfman chose to kill Barry Allen.",
+        "what_the_issues_show": "Wolfman has said DC management made that call and that he resisted it and kept putting it off. Once it was settled, he and Pérez set out to make the death count, and he built the run through time to make Barry more interesting.",
+        "issues": [
+          "08"
+        ],
+        "do_not_say": "Wolfman wanted to kill the Flash.",
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+          "https://www.syfy.com/syfy-wire/crisis-on-infinite-earths-creators-reflect-on-the-internal-battles-and-major-moments-in-the"
+        ]
+      },
+      {
+        "risk": "Saying the Arrowverse crossover killed Supergirl and the Flash the way the comic did.",
+        "what_the_issues_show": "It did not. Oliver Queen died, the Earth-90 Flash (John Wesley Shipp) died in place of Grant Gustin's Barry, and Supergirl lived.",
+        "issues": [
+          "07",
+          "08"
+        ],
+        "do_not_say": "Supergirl and Barry die in the TV crossover too.",
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths_(Arrowverse)",
+          "https://en.wikipedia.org/wiki/Barry_Allen",
+          "https://www.denofgeek.com/tv/the-flash-season-6-episode-9-review-crisis-on-infinite-earths-part-3/",
+          "https://tvline.com/2020/01/14/crisis-on-infinite-earths-finale-recap-earths-merge-justice-league-forms/"
+        ]
+      },
+      {
+        "risk": "Saying the Earth-Two Wonder Woman is the one struck in #12.",
+        "what_the_issues_show": "The Earth-One Diana is struck; Harbinger later explains she was turned back into clay. Zeus takes the Earth-Two Diana, with Steve Trevor and Fury, to Olympus. Only DC Fandom's Anti-Monitor page says the Earth-Two Diana was hit, and it is wrong.",
+        "issues": [
+          "12"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://www.comics.org/issue/41166/",
+          "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_12",
+          "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+          "https://dc.fandom.com/wiki/Anti-Monitor_(Antimatter_Universe)",
+          "https://crisisonearthprime.com/coie/coie12/"
+        ]
+      },
+      {
+        "risk": "Saying only the Psycho-Pirate remembers the old multiverse.",
+        "what_the_issues_show": "#12 closes on him raving in Arkham, and Wikipedia says he alone remembers, but GCD's notes add Pariah, Harbinger and Lady Quark, who leave together at the end, and #11 has the heroes who stood at the dawn of time remembering too.",
+        "issues": [
+          "11",
+          "12"
+        ],
+        "do_not_say": "Only the Psycho-Pirate remembers the old Earths.",
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+          "https://www.comics.org/issue/41166/",
+          "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_12",
+          "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_11",
+          "https://crisisonearthprime.com/coie/coie12/"
+        ]
+      },
+      {
+        "risk": "Saying a Crisis panel shows Marvel's universe dying, or that Spider-Man makes a cameo.",
+        "what_the_issues_show": "Wikipedia reports Wolfman saying one panel shows Marvel's universe dying, but no issue or page is named. The #5 page notes say a figure on page 14 is Peter Parker; DC Fandom calls the look-alike unconfirmed. Treat both as unverified.",
+        "issues": [
+          "05"
+        ],
+        "do_not_say": "Crisis destroyed the Marvel Universe on the page.",
+        "verification": "unverified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+          "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_5",
+          "https://crisisonearthprime.com/coie/coie05/"
+        ]
+      },
+      {
+        "risk": "Giving Crisis a January 1985 start without saying which market.",
+        "what_the_issues_show": "Both dates hold. Comic shops had #1 on 1984-12-11; newsstand copies of each issue came out about a month later, so January 1985 (1985-01-03 per GCD) is the newsstand start. The cover date is April 1985.",
+        "issues": [
+          "01"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://www.comics.org/issue/39844/",
+          "https://www.comics.org/issue/1680774/",
+          "https://smashpages.net/2015/10/08/crisis-at-30-part-11/",
+          "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths"
+        ]
+      },
+      {
+        "risk": "Saying Darkseid's blast knocked the Anti-Monitor into the sun and Kal-L finished him inside a collapsing star.",
+        "what_the_issues_show": "Darkseid strikes him through Alex Luthor, but he keeps coming. Kal-L's last punch is what sends him into the star, whose blast ends him (Smash Pages, the #12 page notes p35-37, Wikipedia). Only DC Fandom's summary has Darkseid's blast hurl him into the sun first.",
+        "issues": [
+          "12"
+        ],
+        "do_not_say": "Darkseid killed the Anti-Monitor.",
+        "verification": "verified",
+        "sources": [
+          "https://smashpages.net/2015/11/05/crisis-at-30-part-12/",
+          "https://crisisonearthprime.com/coie/coie12/",
+          "https://en.wikipedia.org/wiki/Anti-Monitor",
+          "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1_12"
+        ]
+      },
+      {
+        "risk": "Saying the heroes and villains all went to the dawn of time together.",
+        "what_the_issues_show": "They split up in #10. The villains went to Oa ten billion years ago to stop Krona and lost there; only the heroes reached the dawn of time, which is why only they remember the old Earths in #11.",
+        "issues": [
+          "10",
+          "11"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://www.cbr.com/grumpy-old-fan-crisis-at-30-part-10/",
+          "https://crisisonearthprime.com/coie/coie10/",
+          "https://smashpages.net/2015/10/08/crisis-at-30-part-11/",
+          "https://crisisonearthprime.com/coie/coie11/"
+        ]
+      }
+    ]
+  },
+  "ruled_out": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "pitch": "Thanos vs Darkseid: Who Wins?",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Crossover Clash published this matchup on Dec 18, 2026 (docs/data.json). Darkseid's Crisis strike in #12 adds nothing new to it.",
+        "video_id": "rlXtd_5igxU"
+      },
+      {
+        "pitch": "Spider-Man vs Batman: Who Wins?",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Crossover Clash published it on Dec 20, 2026 (docs/data.json).",
+        "video_id": "5M6tQriS3LQ"
+      },
+      {
+        "pitch": "Avengers vs Justice League: Who Wins?",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Crossover Clash published it as a long-form video on Dec 22, 2026 (docs/data.json).",
+        "video_id": "boRrz0CGaPA"
+      },
+      {
+        "pitch": "The Anti-Monitor beats Thanos with the Infinity Stones",
+        "reasons": [
+          "standing_rule"
+        ],
+        "evidence": "Crossover Clash's locked rule: Thanos with the Infinity Stones always wins (channels/crossover-clash/STYLE_GUIDE.md). For a closer fight, run the matchup without the Stones."
+      },
+      {
+        "pitch": "What If Doctor Doom Faced the Anti-Monitor? (Multiverse What Ifs)",
+        "reasons": [
+          "standing_rule"
+        ],
+        "evidence": "Every Multiverse What Ifs What-If spins off a Comics Lane Truth Short and publishes after it, and Comics Lane Truth walks Marvel issues only. A Doom vs Anti-Monitor matchup belongs on Crossover Clash, with one winner from cited feats. Rules: channels/multiverse-what-ifs/STYLE_GUIDE.md (publish after the paired Comics Lane Truth Short) and channels/comic-panel-recaps/STYLE_GUIDE.md (real Marvel comic canon, Marvel app panels)."
+      },
+      {
+        "pitch": "What If Supergirl Survived Crisis?",
+        "reasons": [
+          "film_replay"
+        ],
+        "evidence": "The 2019-20 Arrowverse crossover already kept Supergirl alive, and the 2024 animated film rewrote her death; Convergence #8 (2015) also sends the pre-Crisis Kara back into the Crisis off the page."
+      },
+      {
+        "pitch": "Superman or Supergirl vs the Anti-Monitor",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "Crisis #7 already shows it: the Anti-Monitor beats Superman down, Supergirl wrecks his armor, and he kills her. It is also DC against DC, which Crossover Clash does not run."
+      },
+      {
+        "pitch": "The Flash vs the Anti-Monitor",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "Crisis #8 already shows it: Barry destroys the antimatter cannon and dies doing it. DC against DC, so not a Crossover Clash matchup either."
+      }
+    ]
+  },
+  "screen_links": [
+    {
+      "id": "coie-film-supergirl-2026",
+      "film": "Supergirl (2026)",
+      "fact": "Film fact: Supergirl (2026), the DCU film with Milly Alcock as Kara Zor-El, opened in US cinemas on 2026-06-26 and reached HBO Max on 2026-09-10. Her best-known comic death is in Crisis #7.",
+      "beats": [
+        "coie-07-b04"
+      ],
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Supergirl_(2026_film)",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://www.broadwayworld.com/bwwtv/article/SUPERGIRL-to-Begin-Streaming-Exclusively-on-HBO-Max-20260903"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "coie-film-arrowverse",
+      "film": "Crisis on Infinite Earths (Arrowverse crossover, 2019-20)",
+      "fact": "Series fact: the five-episode Arrowverse crossover borrowed the Monitor, the Anti-Monitor, Harbinger, Pariah, the antimatter wave and a Flash who dies stopping an antimatter cannon. But the Flash who dies is the Earth-90 Flash, not the main Barry; Oliver Queen is the central sacrifice, and Supergirl survives.",
+      "beats": [
+        "coie-08-b03",
+        "coie-08-b04",
+        "coie-07-b04"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths_(Arrowverse)",
+        "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+        "https://www.youtube.com/watch?v=CLMxcCiXN9E",
+        "https://www.youtube.com/watch?v=OeZY48huBJQ",
+        "https://www.denofgeek.com/tv/the-flash-season-6-episode-9-review-crisis-on-infinite-earths-part-3/",
+        "https://tvline.com/2020/01/14/crisis-on-infinite-earths-finale-recap-earths-merge-justice-league-forms/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "coie-film-jl-crisis-2024",
+      "film": "Justice League: Crisis on Infinite Earths (2024)",
+      "fact": "Film fact: the animated Justice League: Crisis on Infinite Earths came out in three parts in 2024 (January 9, April 23 and July 16). It changes the deaths: its Supergirl dies taking Superman's place as a living solar bomb against the Anti-Monitor, and Wonder Woman gives her life to power the machine that makes one universe.",
+      "beats": [
+        "coie-07-b04",
+        "coie-12-b04"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Justice_League:_Crisis_on_Infinite_Earths",
+        "https://dcanimated.com/2024/02/justice-league-crisis-on-infinite-earths-part-two-arrives-april-2024/",
+        "https://en.wikipedia.org/wiki/Supergirl_(Kara_Zor-El)",
+        "https://crisisonearthprime.com/coie/jl-coie-part-1/",
+        "https://crisisonearthprime.com/coie/jl-coie-part-2/",
+        "https://www.sportskeeda.com/us/movies/justice-league-crisis-infinite-earths-part-3-sets-prime-earth-dcamu-s-experiment-multiverse"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "coie-film-doomsday-multiverse",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Avengers: Doomsday, in US cinemas since 2026-12-18 after a record opening weekend, has Doctor Doom set off the collapse of Marvel's multiverse, which makes Crisis the natural DC comparison.",
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/",
+        "https://abc7.com/story/avengers-doomsday-breaks-box-office-records/20182859/",
+        "https://gizmodo.com/avengers-doomsday-review-marvel-mcu-robert-downey-jr-2000852713"
+      ],
+      "read_on": "2026-12-26"
+    }
+  ],
+  "ideas": [
+    {
+      "idea_id": "coie-clash-01",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "Thanos vs the Anti-Monitor",
+      "opening_line": "Thanos with the Gauntlet or the Anti-Monitor: who wins?",
+      "hero_threat_stakes": "Thanos must use the Stones before the antimatter wave reaches his universe, or it is erased like Earth-Three.",
+      "versus": {
+        "fighters": [
+          "Thanos",
+          "Anti-Monitor"
+        ],
+        "condition": "stones",
+        "winner": "Thanos",
+        "basis": "thanos_rule"
+      },
+      "set_pieces": [
+        "coie-01-b01",
+        "coie-11-b03"
+      ],
+      "twist": {
+        "beat": "coie-12-b06",
+        "flip": "The universe-eater is not unbeatable: worn down, he fell to one old Superman's punch."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "Thanos wins. The Anti-Monitor erased universes one at a time; the Gauntlet needs one snap."
+      },
+      "facts_used": [
+        "coie-rule-antimatter-wave",
+        "coie-01-b01",
+        "coie-08-b05",
+        "coie-11-b03",
+        "coie-12-b06"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 1000,
+          "72h": 2000,
+          "7d": 3000
+        }
+      },
+      "notes": "The Thanos rule decides it: with the Stones, Thanos wins. One condition per Short; a no-Stones version is a separate card with its own verdict. The script states comic feats for the Anti-Monitor only."
+    },
+    {
+      "idea_id": "coie-clash-02",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "Galactus vs the Anti-Monitor",
+      "opening_line": "Galactus or the Anti-Monitor: which cosmic giant wins?",
+      "hero_threat_stakes": "Galactus must stop the antimatter wave before it reaches the worlds he feeds on, or he starves with them.",
+      "versus": {
+        "fighters": [
+          "Galactus",
+          "Anti-Monitor"
+        ],
+        "condition": "n/a",
+        "winner": "Anti-Monitor",
+        "basis": "cited_feats"
+      },
+      "set_pieces": [
+        "coie-08-b05",
+        "coie-11-b03"
+      ],
+      "twist": {
+        "beat": "coie-10-b05",
+        "flip": "At the birth of the universe, the Spectre needed every sorcerer on Earth just to fight him to a draw."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "The Anti-Monitor wins: he drained an entire universe, his own, just to fuel one trip."
+      },
+      "facts_used": [
+        "coie-rule-antimatter-wave",
+        "coie-08-b05",
+        "coie-10-b05",
+        "coie-11-b03"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 1000,
+          "72h": 2000,
+          "7d": 3000
+        }
+      },
+      "notes": "No Galactus record in the bank yet, so the script states no Galactus feat as fact until one is cited. Answer the counterpoint on screen: in #12 a worn-down Anti-Monitor fell to a team assault and Kal-L's punch, and Galactus fights alone."
+    },
+    {
+      "idea_id": "coie-clash-03",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "Quicksilver vs the Flash",
+      "opening_line": "Quicksilver or the Flash: who is the fastest alive?",
+      "hero_threat_stakes": "The Flash must out-run Quicksilver, or hand Marvel the title of fastest alive.",
+      "versus": {
+        "fighters": [
+          "Quicksilver",
+          "the Flash"
+        ],
+        "condition": "n/a",
+        "winner": "the Flash",
+        "basis": "cited_feats"
+      },
+      "set_pieces": [
+        "coie-08-b03",
+        "coie-02-b02"
+      ],
+      "twist": {
+        "beat": "coie-08-b04",
+        "flip": "As he came apart he slipped through time: the ghostly Flash who warned Batman in #2, six issues earlier, was him."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "The Flash wins: he ran an antimatter cannon to pieces and saved five Earths doing it."
+      },
+      "facts_used": [
+        "coie-08-b02",
+        "coie-08-b03",
+        "coie-08-b04",
+        "coie-02-b02"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 1000,
+          "72h": 2000,
+          "7d": 3000
+        }
+      },
+      "notes": "No Quicksilver record in the bank yet, so state no Quicksilver feat as fact until one is cited. Counterpoint to answer: the cannon run cost Barry his life, so it was a one-time top speed. Never say he became the lightning that gave him his powers (canon caution). Sources disagree on what threw him through time (CBR: his speed; DC Fandom: the cannon's energy; GCD: the Anti-Monitor), so never say his running broke the time barrier."
+    },
+    {
+      "idea_id": "coie-nuvo-01",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Why Did the Flash Have to Die?",
+      "opening_line": "Why did the Flash die, and what did Batman see?",
+      "hero_threat_stakes": "The Flash must destroy the Anti-Monitor's antimatter cannon before it fires, or the last five Earths die.",
+      "set_pieces": [
+        "coie-02-b02",
+        "coie-08-b03",
+        "coie-08-b04"
+      ],
+      "twist": {
+        "beat": "coie-08-b04",
+        "flip": "The ghost Flash who warned Batman at the start was Barry himself, already dying, thrown back through time."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "He ran the cannon apart to save five Earths, and the ghost Batman saw was him."
+      },
+      "facts_used": [
+        "coie-film-arrowverse",
+        "coie-02-b02",
+        "coie-08-b02",
+        "coie-08-b03",
+        "coie-08-b04",
+        "coie-12-b02"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Evergreen arm. Answer plainly by about 10 s: he overloaded the Anti-Monitor's cannon. Tie step 1 to the TV moment viewers remember: the Arrowverse swapped in the Earth-90 Flash. Never say he became the lightning bolt that gave him his powers, or that the Anti-Monitor blasted him (canon cautions). Real-world layer if wanted: Wolfman has said DC management made the call (canon caution, verified)."
+    },
+    {
+      "idea_id": "coie-nuvo-02",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Why Did Supergirl Die in 1985?",
+      "opening_line": "Why did Supergirl die in Superman's arms in 1985?",
+      "hero_threat_stakes": "Supergirl must wreck the Anti-Monitor's Earth-merging machine before it crushes five Earths together, or all of them die.",
+      "set_pieces": [
+        "coie-07-b02",
+        "coie-07-b03",
+        "coie-07-b04"
+      ],
+      "twist": {
+        "beat": "coie-12-b03",
+        "flip": "Doctor Light blamed herself for calling out, but the fight had already doomed Kara; the last blast only made it quick."
+      },
+      "closer": {
+        "type": "asks_viewer",
+        "line": "She broke his armor and his machine, and bought five Earths time. Worth it?"
+      },
+      "facts_used": [
+        "coie-film-supergirl-2026",
+        "coie-07-b02",
+        "coie-07-b03",
+        "coie-07-b04",
+        "coie-07-b05",
+        "coie-12-b03"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Film-tied arm: the 2026 film made Milly Alcock's Supergirl new to film viewers, and this is the comic death they have not seen. Frame the death with the beat's safe_framing. Never say Doctor Light got her killed, or that Superman left her body adrift in space (canon cautions)."
+    },
+    {
+      "idea_id": "coie-nuvo-03",
+      "channel": "nuvo-cuts",
+      "frame": "feats_list",
+      "title_en": "Which Superman Beat the Anti-Monitor?",
+      "opening_line": "Supergirl, the Flash, Superman: who finally beat the Anti-Monitor?",
+      "hero_threat_stakes": "The last heroes must finish the Anti-Monitor before he keeps the one remaining Earth in his universe, or it dies there.",
+      "set_pieces": [
+        "coie-07-b03",
+        "coie-08-b03",
+        "coie-12-b06"
+      ],
+      "twist": {
+        "beat": "coie-12-b06",
+        "flip": "The Superman who landed the last punch was Kal-L, the original Earth-Two Superman, not the one from the films."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "Number one: Kal-L, the original Superman, with one last punch into a star."
+      },
+      "facts_used": [
+        "coie-07-b03",
+        "coie-08-b03",
+        "coie-10-b05",
+        "coie-12-b04",
+        "coie-12-b06"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short, no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Count up from the smallest hit: Supergirl cracks his armor (#7), the Flash destroys his cannon (#8), the Spectre fights him to a standstill at creation (#10), Doctor Light's star blast floors him (#12), Kal-L's punch ends him (#12). Darkseid's strike through Alex lands before the last punch; only DC Fandom says it threw him into the sun (canon caution)."
+    }
+  ],
+  "audience_demand": [
+    {
+      "title": "Crisis On Infinite Earths, Infinte Crisis & Final Crisis: Full Story | Comics Explained",
+      "url": "https://www.youtube.com/watch?v=Y3Is3RKajqo",
+      "channel": "Comics Explained",
+      "views": 2363984,
+      "published": "2019-12-05",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "EVERY DC Comics Crisis Explained!",
+      "url": "https://www.youtube.com/watch?v=A4KOHFCz5gA",
+      "channel": "Comic Drake",
+      "views": 951674,
+      "published": "2019-12-04",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Crisis On Infinite Earths (Full Story)",
+      "url": "https://www.youtube.com/watch?v=UhHIqVsR4AE",
+      "channel": "Comics Explained",
+      "views": 924365,
+      "published": "2016-11-12",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Crisis on Infinite Earths - Full Story | Comicstorian",
+      "url": "https://www.youtube.com/watch?v=MbboTXc9eK0",
+      "channel": "Comicstorian",
+      "views": 431789,
+      "published": "2020-01-13",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Crisis On Infinite Earths - Full Story Supercut",
+      "url": "https://www.youtube.com/watch?v=rg5bb8RNiZw",
+      "channel": "Comicstorian",
+      "views": 375391,
+      "published": "2024-07-08",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "CRISIS ON INFINITE EARTHS: THE DEATH OF THE FLASH",
+      "url": "https://www.youtube.com/watch?v=hH6As07wY20",
+      "channel": "ComicPop",
+      "views": 168164,
+      "published": "2016-01-17",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Ezra Miller's Flash Meets Grant Gustin's Flash - Crisis On Infinite Earths - Arrow",
+      "url": "https://www.youtube.com/watch?v=CLMxcCiXN9E",
+      "channel": "ShortClips",
+      "views": 5619576,
+      "published": "2023-07-22",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Earth 90 Flash vanishes in Crisis | Crisis on Infinite Earths",
+      "url": "https://www.youtube.com/watch?v=OeZY48huBJQ",
+      "channel": "NDT TvClips Reborn",
+      "views": 2634662,
+      "published": "2019-12-11",
+      "read_on": "2026-12-26"
+    }
+  ],
+  "continuity_links": [
+    {
+      "storyline": "The New Teen Titans #21 (1982)",
+      "relation": "leads_into",
+      "note": "First appearance of the Monitor, as a voice only. Wikipedia alone reports a January 1983 memo asking DC's editors to use him, unseen, that year."
+    },
+    {
+      "storyline": "DC Comics Presents #87 (1985)",
+      "relation": "tie_in",
+      "note": "Origin and first appearance of Superboy-Prime, who joins the fight from #10."
+    },
+    {
+      "storyline": "Superman #414 (1985)",
+      "relation": "tie_in",
+      "note": "Superman takes Supergirl's body to Rokyn (New Krypton) for burial after #7; Superboy-Prime's thread from DC Comics Presents #87 runs through it on the way to #10."
+    },
+    {
+      "storyline": "History of the DC Universe #1-2 (1986)",
+      "relation": "follows",
+      "note": "Wolfman and Pérez retell the new single timeline, framed by Harbinger."
+    },
+    {
+      "storyline": "Secret Origins Annual #2 (1988)",
+      "relation": "follows",
+      "note": "Retcon: adds the idea that the dying Barry became the lightning bolt that gave him his powers."
+    },
+    {
+      "storyline": "Infinite Crisis (2005-06)",
+      "relation": "follows",
+      "note": "Kal-L, Alex Luthor and Superboy-Prime escape the paradise dimension and Earth-Two's Lois dies. The old Earths return only briefly; the lasting multiverse of 52 Earths is born at the end and shown in the weekly 52 (2006-07)."
+    },
+    {
+      "storyline": "Green Lantern: Sinestro Corps War (2007)",
+      "relation": "follows",
+      "note": "The Anti-Monitor returns as a backer of the Sinestro Corps."
+    },
+    {
+      "storyline": "Final Crisis (2008-09) and The Flash: Rebirth (2009)",
+      "relation": "follows",
+      "note": "Barry Allen comes back after 23 years."
+    },
+    {
+      "storyline": "Convergence (2015)",
+      "relation": "follows",
+      "note": "Retcon: #8 sends the pre-Crisis Barry and Kara back into the Crisis, but what they do there is never shown, and afterwards the old worlds are said to survive. No Anti-Monitor rematch appears on the page."
+    },
+    {
+      "storyline": "Dark Crisis on Infinite Earths (2022)",
+      "relation": "follows",
+      "note": "Pariah tries to bring back the Earths lost in the first Crisis (checked against Wikipedia only)."
+    },
+    {
+      "storyline": "secret-wars-2015",
+      "relation": "related",
+      "note": "Marvel's own end of the multiverse. Crisis squeezes five Earths into one; in Secret Wars, Doom stitches the fragments into Battleworld and rules it. In both, only a few survivors remember the old worlds (Secret Wars side checked against Wikipedia only)."
+    },
+    {
+      "storyline": "secret-wars-1984",
+      "relation": "related",
+      "note": "Marvel's first big crossover ran at nearly the same time, which fed fan theories that one copied the other (Wikipedia is the only source)."
+    },
+    {
+      "storyline": "DC's Darkseid Saga (2027)",
+      "relation": "related",
+      "note": "Scott Snyder said its third act, due in 2027, will bring back elements reaching back to Crisis (the quote rests on one outlet)."
+    }
+  ],
+  "open_questions": [
+    "Which issue and page hold the panel Wolfman said shows the Marvel Universe dying? Not found. Is the figure on #5 page 14 really Peter Parker (the page notes say yes; DC Fandom says unconfirmed)?",
+    "Is the Flash whom Batman meets in #3 one of Barry's death echoes (GCD) or Barry in the flesh before his capture (the #3 page notes)? Check #3 page 9 against #8 page 22.",
+    "Doctor Light's debut city in #4: DC Fandom's synopsis says Metropolis, its location list and DCU Guide say New York. Check the page before naming a city.",
+    "Is the Monitor ever called Mar Novu in the 1985 issues? DC Fandom ties the name to Justice League Incarnate #4; unconfirmed.",
+    "Can the 1985 series be read in the DC Universe Infinite app? Its website lists all 12 issues; nobody has opened them. These are DC issues, so they are not in the Marvel Comics app.",
+    "Was Lori Lemaris's #12 death later shown to be false, and is the Ten-Eyed Man among the #12 dead? Each rests on one source.",
+    "Check by ear before recording: Darkseid, Apokolips, Qward, Oa, Kal-L, Kimiyo Hoshi.",
+    "Avengers: Doomsday link: Wikipedia and Gizmodo's review (read 2026-12-26) both put Doom behind the multiverse's collapse. Is naming him as the cause a spoiler? It is marked spoiler to be safe."
+  ]
+}

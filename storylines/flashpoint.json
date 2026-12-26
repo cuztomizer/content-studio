@@ -1,0 +1,1573 @@
+{
+  "schema_version": "1.0.0",
+  "id": "flashpoint",
+  "prefix": "fp2011",
+  "title": "Flashpoint (2011)",
+  "publisher": "DC",
+  "continuity": "Starts in New Earth (the pre-2011 DC Universe), plays out in the altered Flashpoint Timeline, and ends by creating Prime Earth, the New 52 continuity.",
+  "logline": "Barry Allen wakes powerless in a broken world where Thomas Wayne is Batman and Atlantis and the Amazons are at war, then learns he broke it himself.",
+  "researched_on": "2026-12-26",
+  "issues": [
+    {
+      "key": "fl12",
+      "series": "The Flash",
+      "volume_year": 2010,
+      "number": "12",
+      "issue_title": "Case Two: The Road to Flashpoint, Part Four",
+      "on_sale": "2011-05-11",
+      "cover_date": "2011-07",
+      "writers": ["Geoff Johns"],
+      "artists": [
+        "Scott Kolins (pencils and inks, pages 1-13 and 19-20)",
+        "Francis Manapul (pencils and inks, pages 14-18)",
+        "Michael Atiyeh (colors, pages 1-13 and 19-20)",
+        "Brian Buccellato (colors, pages 14-18)",
+        "Sal Cipriano (letters)"
+      ],
+      "role": "prelude",
+      "reading_order": 1,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/832936/",
+        "https://www.dc.com/comics/the-flash-2010/the-flash-2010-12",
+        "https://dc.fandom.com/wiki/The_Flash_Vol_3_12",
+        "https://dcuguide.com/Flash_Vol._3_12"
+      ],
+      "note": "On sale the same day as Flashpoint #1 (GCD, DC.com and DC Fandom agree). GCD splits the art by page. DC.com's writer box also lists Scott Kolins, which looks like a credits mix-up; GCD credits the script to Johns alone. Last issue of this Flash volume. A DC book, so it is not in the Marvel Comics app."
+    },
+    {
+      "key": "01",
+      "series": "Flashpoint",
+      "volume_year": 2011,
+      "number": "1",
+      "issue_title": "Flashpoint, Chapter One of Five",
+      "on_sale": "2011-05-11",
+      "cover_date": "2011-07",
+      "writers": ["Geoff Johns"],
+      "artists": ["Andy Kubert (pencils)", "Sandra Hope (inks)", "Alex Sinclair (colors)", "Nick J. Napolitano (letters)"],
+      "role": "core",
+      "reading_order": 2,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/833090/",
+        "https://dcuguide.com/Flashpoint_Vol._2_1",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_1",
+        "https://www.mikesamazingworld.com/mikes/features/series.php?seriesid=6535",
+        "https://www.dc.com/comics/flashpoint-2011/flashpoint-1"
+      ],
+      "note": "Credits per GCD (it names the letterer Nick Napolitano; the 2011 hardcover adds the J.). DC.com backs only the date and price: its credit box shows the team of the unrelated 1999 Flashpoint. Wikis file this series as Flashpoint Vol 2 because Vol 1 is that 1999 Elseworlds miniseries by Pat McGreal and Norm Breyfogle. The issue turned 15 on 2026-05-11; no 2026 anniversary release was found."
+    },
+    {
+      "key": "02",
+      "series": "Flashpoint",
+      "volume_year": 2011,
+      "number": "2",
+      "issue_title": "Flashpoint, Chapter Two of Five",
+      "on_sale": "2011-06-01",
+      "cover_date": "2011-08",
+      "writers": ["Geoff Johns"],
+      "artists": ["Andy Kubert (pencils)", "Sandra Hope (inks)", "Alex Sinclair (colors)", "Nick J. Napolitano (letters)"],
+      "role": "core",
+      "reading_order": 3,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/841151/",
+        "https://dcuguide.com/Flashpoint_Vol._2_2",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_2",
+        "https://www.dc.com/comics/flashpoint-2011/flashpoint-2"
+      ],
+      "note": "Credits per GCD. DC.com backs only the date and price: its credit box shows the 1999 Flashpoint team."
+    },
+    {
+      "key": "03",
+      "series": "Flashpoint",
+      "volume_year": 2011,
+      "number": "3",
+      "issue_title": "Flashpoint, Chapter Three of Five",
+      "on_sale": "2011-07-06",
+      "cover_date": "2011-09",
+      "writers": ["Geoff Johns"],
+      "artists": ["Andy Kubert (pencils)", "Sandra Hope (inks)", "Alex Sinclair (colors)", "Nick J. Napolitano (letters)"],
+      "role": "core",
+      "reading_order": 4,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/852984/",
+        "https://dcuguide.com/Flashpoint_Vol._2_3",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_3",
+        "https://www.dc.com/comics/flashpoint-2011/flashpoint-3"
+      ],
+      "note": "Credits per GCD. DC.com backs only the date and price: its credit box shows the 1999 Flashpoint team."
+    },
+    {
+      "key": "04",
+      "series": "Flashpoint",
+      "volume_year": 2011,
+      "number": "4",
+      "issue_title": "Flashpoint, Part Four of Five",
+      "on_sale": "2011-08-03",
+      "cover_date": "2011-10",
+      "writers": ["Geoff Johns"],
+      "artists": ["Andy Kubert (pencils)", "Jesse Delperdang (inks)", "Alex Sinclair (colors)", "Nick J. Napolitano (letters)"],
+      "role": "core",
+      "reading_order": 5,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/865951/",
+        "https://dcuguide.com/Flashpoint_Vol._2_4",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_4",
+        "https://www.mikesamazingworld.com/mikes/features/series.php?seriesid=6535",
+        "https://www.dc.com/comics/flashpoint-2011/flashpoint-4"
+      ],
+      "note": "The issue title is unverified: GCD and Mike's Amazing World, which index the printed comic, say Part Four; DC Fandom, DCU Guide and Comic Vine say Chapter Four of Five, the word #1-3 use. Check the printed title page before putting either on screen. GCD dates the cover early October 2011. Dates and credits are verified on GCD; DC.com's credit box is empty, so it backs only the date and price."
+    },
+    {
+      "key": "05",
+      "series": "Flashpoint",
+      "volume_year": 2011,
+      "number": "5",
+      "issue_title": "Flashpoint, Part Five of Five",
+      "on_sale": "2011-08-31",
+      "cover_date": "2011-10",
+      "writers": ["Geoff Johns"],
+      "artists": ["Andy Kubert (pencils)", "Sandra Hope (inks)", "Jesse Delperdang (inks)", "Alex Sinclair (colors)", "Nick J. Napolitano (letters)"],
+      "role": "core",
+      "reading_order": 6,
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/873354/",
+        "https://dcuguide.com/Flashpoint_Vol._2_5",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5",
+        "https://www.mikesamazingworld.com/mikes/features/series.php?seriesid=6535",
+        "https://www.dc.com/comics/flashpoint-2011/flashpoint-5"
+      ],
+      "note": "GCD, DC Fandom and Mike's Amazing World give Part Five; DCU Guide and Comic Vine give Chapter Five of Five. A page check would settle it. GCD dates the cover late October 2011. Justice League (2011) #1, the first New 52 book, went on sale the same day."
+    }
+  ],
+  "story_beats": [
+    {
+      "id": "fp2011-fl12-b01",
+      "issue": "fl12",
+      "text": "The old wound is open again: Barry now knows Zoom travelled back in time to murder his mother. He leaves flowers at Nora's grave and walks away (only DC Fandom adds that Zoom then turns up there and pushes his speed as far as it goes). The last page shows a red streak splitting the sky as everything changes, staged so readers blame Zoom.",
+      "kinds": ["setup"],
+      "cast": ["barry", "iris", "zoom", "nora"],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/The_Flash_Vol_3_12",
+        "https://www.comics.org/issue/832936/",
+        "https://dangermart.blog/2011/08/31/flashpoint-5-review",
+        "https://comicbookdaily.com/championing_comics/reviews/review-flashpoint-1"
+      ],
+      "sets_up": ["fp2011-05-b01"]
+    },
+    {
+      "id": "fp2011-01-b01",
+      "issue": "01",
+      "text": "Barry snaps awake at his desk in the police lab with no speed, and his Flash ring is missing from his hand (it drops out of a pocket in #2). Trying to run, he crashes down a flight of stairs, and waiting at the bottom is his mother Nora, alive.",
+      "kinds": ["setup", "set_piece"],
+      "picture": "Barry sprawled at the foot of a staircase, looking up at his living mother",
+      "cast": ["barry", "nora"],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_1",
+        "https://dangermart.blog/2011/05/11/flashpoint-1-review",
+        "https://ifanboy.com/articles/review-flashpoint-1",
+        "https://comicbookdaily.com/championing_comics/reviews/review-flashpoint-1",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_2"
+      ],
+      "sets_up": ["fp2011-05-b07"]
+    },
+    {
+      "id": "fp2011-01-b02",
+      "issue": "01",
+      "text": "Nobody in this world has heard of Superman or the Flash, and there is no Justice League. Citizen Cold is Central City's famous hero, Aquaman's Atlanteans have drowned much of Western Europe, and Wonder Woman's Amazons have seized Britain.",
+      "kinds": ["setup"],
+      "cast": ["citizen-cold", "aquaman", "wonder-woman", "atlantis", "new-themyscira"],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+        "https://dangermart.blog/2011/05/11/flashpoint-1-review",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_1"
+      ]
+    },
+    {
+      "id": "fp2011-01-b03",
+      "issue": "01",
+      "text": "In Gotham a much rougher Batman throws Yo-Yo, the Joker's accomplice, off a rooftop. Cyborg catches her and, over a hologram link with other heroes, asks Batman to join a coalition to stop the war in Europe. Batman refuses, and the others drop out after him.",
+      "kinds": ["turn"],
+      "cast": ["thomas", "cyborg", "yo-yo", "captain-thunder", "enchantress", "element-woman", "cyborg-coalition"],
+      "verification": "verified",
+      "sources": [
+        "https://dangermart.blog/2011/05/11/flashpoint-1-review",
+        "https://comicsalliance.com/ask-chris-65-flashpoint/",
+        "https://dc.fandom.com/wiki/Thomas_Wayne_(Flashpoint_Timeline)",
+        "https://ifanboy.com/articles/review-flashpoint-1",
+        "https://thebuypile.blogspot.com/2011/05/flashpoint-1-review.html"
+      ]
+    },
+    {
+      "id": "fp2011-01-b04",
+      "issue": "01",
+      "text": "Barry breaks into the Batcave expecting Bruce and gets a beating from the man who owns it. A Wayne family portrait gives him the answer: this Batman is Thomas Wayne, because in this world the alley gunman killed young Bruce instead of his parents.",
+      "kinds": ["reveal", "fight", "set_piece"],
+      "picture": "Thomas Wayne's Batman stands over a beaten Barry in the Batcave",
+      "cast": ["thomas", "barry", "batcave"],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_1",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+        "https://dangermart.blog/2011/05/11/flashpoint-1-review"
+      ],
+      "sets_up": ["fp2011-05-b10"],
+      "counterpoint": "Barry had no powers yet, so the beating says nothing about Thomas against the Flash at speed."
+    },
+    {
+      "id": "fp2011-02-b01",
+      "issue": "02",
+      "text": "In drowned Paris, Deathstroke and his crew of pirates are scavenging when Emperor Aquaman and Ocean Master hit their ship.",
+      "kinds": ["fight", "set_piece"],
+      "picture": "Aquaman and Ocean Master attack Deathstroke's pirate ship above drowned Paris",
+      "cast": ["aquaman", "ocean-master", "deathstroke", "pirate-crew", "clayface", "icicle", "atlantis"],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_2",
+        "https://dangermart.blog/2011/06/01/flashpoint-2-review",
+        "https://www.dc.com/comics/flashpoint-2011/flashpoint-2"
+      ]
+    },
+    {
+      "id": "fp2011-02-b02",
+      "issue": "02",
+      "text": "Taking blows from Thomas, Barry explains who he is and who Bruce grew up to be. Memories of this world's war begin replacing his own, which tells him this is his Earth rewritten rather than a parallel one. When he triggers his costume ring, out comes the Reverse-Flash's suit instead of his, and he decides Zoom is behind it all.",
+      "kinds": ["turn", "reveal"],
+      "cast": ["barry", "thomas", "zoom"],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_2",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+        "https://www.cbr.com/justice-league-flashpoint-paradox-better-movie-comic/"
+      ],
+      "sets_up": ["fp2011-05-b01"]
+    },
+    {
+      "id": "fp2011-02-b03",
+      "issue": "02",
+      "text": "In London, renamed New Themyscira, Wonder Woman catches Steve Trevor in her lasso, and he confesses that Lois Lane is hiding among the Amazons as Cyborg's undercover agent.",
+      "kinds": ["turn"],
+      "cast": ["wonder-woman", "steve-trevor", "lois", "cyborg", "new-themyscira"],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_2",
+        "https://dangermart.blog/2011/06/01/flashpoint-2-review"
+      ],
+      "sets_up": ["fp2011-03-b04"]
+    },
+    {
+      "id": "fp2011-02-b04",
+      "issue": "02",
+      "text": "Hoping to get his powers back, Barry rigs a chair in Wayne Manor to recreate the lightning-and-chemicals accident that made him the Flash. The bolt sets him on fire and leaves him badly burned, with no powers. The issue ends on him.",
+      "kinds": ["turn", "set_piece"],
+      "picture": "Barry in a rigged chair at Wayne Manor, burning as lightning hits him",
+      "cast": ["barry", "thomas", "batcave"],
+      "verification": "verified",
+      "sources": [
+        "https://comicsalliance.com/ask-chris-65-flashpoint/",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_2",
+        "https://dangermart.blog/2011/06/01/flashpoint-2-review"
+      ],
+      "sets_up": ["fp2011-03-b01"],
+      "safe_framing": "Show the bolt, the flare and the smoke; never the burns."
+    },
+    {
+      "id": "fp2011-03-b01",
+      "issue": "03",
+      "text": "Burned and close to dying, Barry insists on a second strike, and Thomas, who is a doctor, goes along with it. This time it works: Barry reconnects to the Speed Force and his burns heal.",
+      "kinds": ["turn", "feat", "set_piece"],
+      "picture": "A second lightning bolt hits Barry, and Speed Force light heals his burns",
+      "cast": ["barry", "thomas", "speed-force"],
+      "verification": "verified",
+      "sources": [
+        "https://dangermart.blog/2011/07/06/flashpoint-3-review",
+        "https://comicboxcommentary.blogspot.com/2011/07/review-flashpoint-3.html",
+        "https://comicsalliance.com/ask-chris-65-flashpoint/"
+      ]
+    },
+    {
+      "id": "fp2011-03-b02",
+      "issue": "03",
+      "text": "Barry sets out to build a Justice League. In this world Hal Jordan is only a test pilot, so Barry goes after Superman instead. Cyborg, whose alliance has collapsed and whom the government has stood down, joins Barry and Thomas to break into Project Superman under Metropolis.",
+      "kinds": ["turn"],
+      "cast": ["barry", "hal", "thomas", "cyborg", "project-superman"],
+      "verification": "verified",
+      "sources": [
+        "https://dangermart.blog/2011/07/06/flashpoint-3-review",
+        "https://comicboxcommentary.blogspot.com/2011/07/review-flashpoint-3.html",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)"
+      ]
+    },
+    {
+      "id": "fp2011-03-b03",
+      "issue": "03",
+      "text": "Inside they find Kal-El, called Subject One: pale, starved and barely able to speak after a lifetime in a cell flooded with red-sun radiation that keeps him powerless. Once outside, the yellow sun reaches him; he rises, fires heat vision and flees into the sky in fear, leaving the three of them surrounded by armed guards.",
+      "kinds": ["reveal", "feat", "set_piece"],
+      "picture": "Pale, starved Kal-El rises into sunlight outside Project Superman, eyes glowing with heat",
+      "cast": ["kal-el", "barry", "thomas", "cyborg", "project-superman"],
+      "verification": "verified",
+      "sources": [
+        "https://dangermart.blog/2011/07/06/flashpoint-3-review",
+        "https://comicboxcommentary.blogspot.com/2011/07/review-flashpoint-3.html",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_3",
+        "https://unwinnable.com/?p=14914"
+      ],
+      "sets_up": ["fp2011-05-b05"]
+    },
+    {
+      "id": "fp2011-03-b04",
+      "issue": "03",
+      "text": "In occupied London, Lois Lane meets a resistance cell that includes Grifter, while an Atlantean attack on Britain is set for the next day.",
+      "kinds": ["setup"],
+      "cast": ["lois", "grifter", "resistance", "new-themyscira", "atlantis"],
+      "verification": "verified",
+      "sources": [
+        "https://dangermart.blog/2011/07/06/flashpoint-3-review",
+        "https://comicboxcommentary.blogspot.com/2011/07/review-flashpoint-3.html"
+      ]
+    },
+    {
+      "id": "fp2011-04-b01",
+      "issue": "04",
+      "text": "#4 begins in Fawcett City, where the six S.H.A.Z.A.M. kids watch the President announce that Cyborg's heroes never came together and that America is going to war. In Metropolis, Element Woman helps the trio escape the facility. Barry's memories of his real life are slipping away quickly, and he warns that soon he will not remember what he is meant to fix.",
+      "kinds": ["turn"],
+      "cast": ["shazam-kids", "billy", "element-woman", "barry", "thomas", "cyborg", "project-superman"],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_4",
+        "https://www.comicbookdaily.com/championing_comics/reviews/flashpoint-4-of-5/",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)"
+      ]
+    },
+    {
+      "id": "fp2011-04-b02",
+      "issue": "04",
+      "text": "Back in Fawcett City, Thomas gets Billy Batson to use his magic lightning to hold back further changes to Barry's memory (one DC Fandom page says it only slows them). A news report says the US air strike on Britain has failed, with Hal Jordan among the dead, and a giant wave is about to drown what is left of Britain. Barry persuades a reluctant Thomas to go.",
+      "kinds": ["turn", "death"],
+      "cast": ["thomas", "billy", "barry", "shazam-kids", "hal", "new-themyscira"],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_4",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+        "https://www.comicbookdaily.com/championing_comics/reviews/flashpoint-4-of-5/",
+        "https://dc.fandom.com/wiki/Thomas_Wayne_(Flashpoint_Timeline)"
+      ],
+      "sets_up": ["fp2011-04-b03"]
+    },
+    {
+      "id": "fp2011-04-b03",
+      "issue": "04",
+      "text": "With the Enchantress in tow, the team breaks up Wonder Woman and Aquaman's duel. Captain Thunder squares off with Wonder Woman until the Enchantress unmasks herself as the Amazons' spy and splits him back into six children. The Amazon Penthesilea then kills Billy.",
+      "kinds": ["fight", "reveal", "death", "set_piece"],
+      "picture": "Captain Thunder trades blows with Wonder Woman on the battlefield",
+      "cast": ["captain-thunder", "wonder-woman", "aquaman", "enchantress", "shazam-kids", "billy", "penthesilea"],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_4",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+        "https://dcuguide.com/Flashpoint_Vol._2_4"
+      ],
+      "safe_framing": "Cut away before Penthesilea strikes; show the six kids scattered, never Billy's death."
+    },
+    {
+      "id": "fp2011-04-b04",
+      "issue": "04",
+      "text": "In the middle of the battlefield, the Reverse-Flash appears right in front of Barry, and the issue ends there.",
+      "kinds": ["turn", "set_piece"],
+      "picture": "The Reverse-Flash steps out in front of Barry in the middle of the battlefield",
+      "cast": ["zoom", "barry"],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_4",
+        "https://dcuguide.com/Flashpoint_Vol._2_4",
+        "https://www.dc.com/comics/flashpoint-2011/flashpoint-4",
+        "https://www.cgmagonline.com/review/book/flashpoint-4/"
+      ],
+      "sets_up": ["fp2011-05-b01"]
+    },
+    {
+      "id": "fp2011-05-b01",
+      "issue": "05",
+      "text": "Zoom gives Barry the truth: he changed nothing. Barry himself raced back to the night Nora died and rescued her from Zoom, and that rescue cracked history and created this world.",
+      "kinds": ["reveal", "turn"],
+      "cast": ["zoom", "barry", "nora"],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5",
+        "https://comicbook.com/comicbook/news/flashpoint-5-review-a-great-end-to-a-great-series/",
+        "https://comicbookmovie.com/comics/dc-comics/review-dc-flashpont-5-a45921",
+        "https://dangermart.blog/2011/08/31/flashpoint-5-review"
+      ]
+    },
+    {
+      "id": "fp2011-05-b02",
+      "issue": "05",
+      "text": "Zoom boasts that the change has made him a living paradox who no longer depends on Barry to exist, so he can kill Barry and survive. He beats Barry while he brags.",
+      "kinds": ["reveal", "fight", "feat", "set_piece"],
+      "picture": "The Reverse-Flash pummels a battered Barry at blurring speed on the battlefield",
+      "cast": ["zoom", "barry"],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+        "https://comicbookmovie.com/comics/dc-comics/review-dc-flashpont-5-a45921"
+      ],
+      "sets_up": ["fp2011-05-b03"],
+      "counterpoint": "Zoom's win ends seconds later, when a man with no powers kills him from behind."
+    },
+    {
+      "id": "fp2011-05-b03",
+      "issue": "05",
+      "text": "While Zoom is still bragging, Thomas Wayne drives a sword into him from behind and kills him.",
+      "kinds": ["death", "feat", "climax", "set_piece"],
+      "picture": "Thomas Wayne's Batman drives a sword into the Reverse-Flash from behind",
+      "cast": ["thomas", "zoom"],
+      "verification": "verified",
+      "sources": [
+        "https://comicbook.com/comicbook/news/flashpoint-5-review-a-great-end-to-a-great-series/",
+        "https://comicbookmovie.com/comics/dc-comics/review-dc-flashpont-5-a45921",
+        "https://www.cbr.com/justice-league-flashpoint-paradox-better-movie-comic/",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5"
+      ],
+      "safe_framing": "Show the thrust in silhouette and cut on it; never the blade in the body.",
+      "counterpoint": "He struck from behind while Zoom was busy gloating, not in a fair fight."
+    },
+    {
+      "id": "fp2011-05-b04",
+      "issue": "05",
+      "text": "Grifter dies along with other resistance fighters in the final battle (DC Fandom says the Enchantress cuts them down).",
+      "kinds": ["death"],
+      "cast": ["grifter", "resistance", "enchantress"],
+      "verification": "verified",
+      "sources": [
+        "https://dcuguide.com/Flashpoint_Vol._2_5",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5",
+        "https://dc.fandom.com/wiki/Cole_Cash_(Flashpoint_Timeline)"
+      ],
+      "safe_framing": "Show the fallen fighters from a distance, or cut to the survivors."
+    },
+    {
+      "id": "fp2011-05-b05",
+      "issue": "05",
+      "text": "Kal-El returns. He stops the Enchantress's rampage by crashing into her at speed, which kills her, then turns on Aquaman and Wonder Woman while the Atlantean doomsday weapon threatens to tear the planet apart.",
+      "kinds": ["climax", "feat", "death", "set_piece"],
+      "picture": "Kal-El streaks down and slams into the Enchantress above the battlefield",
+      "cast": ["kal-el", "enchantress", "aquaman", "wonder-woman", "doomsday-weapon"],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5",
+        "https://www.cbr.com/justice-league-flashpoint-paradox-better-movie-comic/",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+        "https://dangermart.blog/2011/08/31/flashpoint-5-review",
+        "https://www.cbr.com/flashpoint-5/",
+        "https://en.wikipedia.org/wiki/Enchantress_(DC_Comics)"
+      ],
+      "safe_framing": "Cut on the white impact flash; never show the Enchantress's body.",
+      "counterpoint": "The hit lands by surprise in the middle of her rampage."
+    },
+    {
+      "id": "fp2011-05-b06",
+      "issue": "05",
+      "text": "Thomas is fatally wounded (only DC Fandom names who did it, the Enchantress). He urges Barry to undo this world even though that will erase him, and gives him a letter for Bruce.",
+      "kinds": ["turn", "climax"],
+      "cast": ["thomas", "barry", "bruce"],
+      "verification": "verified",
+      "sources": [
+        "https://comicbook.com/comicbook/news/flashpoint-5-review-a-great-end-to-a-great-series/",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+        "https://dangermart.blog/2011/08/31/flashpoint-5-review"
+      ],
+      "sets_up": ["fp2011-05-b10"],
+      "safe_framing": "Show Thomas propped up and talking; keep the wound out of frame."
+    },
+    {
+      "id": "fp2011-05-b07",
+      "issue": "05",
+      "text": "Barry goes home to Nora and admits what saving her has cost the world. She grasps that fixing it means she will be gone, and she tells him to let her go.",
+      "kinds": ["climax", "turn"],
+      "cast": ["barry", "nora"],
+      "verification": "verified",
+      "sources": [
+        "https://www.cbr.com/justice-league-flashpoint-paradox-better-movie-comic/",
+        "https://comicbook.com/comicbook/news/flashpoint-5-review-a-great-end-to-a-great-series/",
+        "https://dangermart.blog/2011/08/31/flashpoint-5-review",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5"
+      ]
+    },
+    {
+      "id": "fp2011-05-b08",
+      "issue": "05",
+      "text": "Barry runs back to the moment it started and stops his earlier self before the rescue happens (Wikipedia says the two merge; ComicBook.com and DC Fandom say he stops him).",
+      "kinds": ["climax", "feat", "set_piece"],
+      "picture": "Barry races through the time stream and catches his earlier self mid-run",
+      "cast": ["barry", "speed-force"],
+      "verification": "verified",
+      "sources": [
+        "https://comicbook.com/comicbook/news/flashpoint-5-review-a-great-end-to-a-great-series/",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)"
+      ]
+    },
+    {
+      "id": "fp2011-05-b09",
+      "issue": "05",
+      "text": "In the time stream Barry sees three separate realities: the DC Universe, WildStorm and Vertigo. A hooded woman tells him someone split them apart to weaken the world before an enemy arrives, and she uses Barry to merge them back into one.",
+      "kinds": ["reveal", "turn", "set_piece"],
+      "picture": "Barry in the time stream between three glowing realities, a hooded woman beside him",
+      "cast": ["barry", "pandora"],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5",
+        "https://comicbookmovie.com/comics/dc-comics/review-dc-flashpont-5-a45921",
+        "https://en.wikipedia.org/wiki/Pandora_(DC_Comics)"
+      ]
+    },
+    {
+      "id": "fp2011-05-b10",
+      "issue": "05",
+      "text": "Barry wakes at his desk once more. The world looks right, but he still remembers the extra years with Nora. In the Batcave he tells Bruce everything and gives him Thomas's letter; Bruce reads it and breaks down crying.",
+      "kinds": ["aftermath", "set_piece"],
+      "picture": "Bruce Wayne in the Batcave reading his father's letter as Barry watches",
+      "cast": ["barry", "bruce", "batcave"],
+      "verification": "verified",
+      "sources": [
+        "https://comicbook.com/comicbook/news/flashpoint-5-review-a-great-end-to-a-great-series/",
+        "https://comicbookmovie.com/comics/dc-comics/review-dc-flashpont-5-a45921",
+        "https://dangermart.blog/2011/08/31/flashpoint-5-review",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5"
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "id": "barry",
+      "kind": "character",
+      "on_air_name": "Barry Allen",
+      "version": "New Earth Barry Allen, the Flash; he becomes the Prime Earth Barry in the epilogue",
+      "aliases": ["The Flash", "Flash", "Barry"],
+      "household_name": "The Flash",
+      "wants": "To get his speed back and repair the world he believes Zoom broke.",
+      "note": "Known from The Flash (2023), the Justice League films and the CW series."
+    },
+    {
+      "id": "thomas",
+      "kind": "character",
+      "on_air_name": "Thomas Wayne",
+      "version": "Flashpoint Timeline Thomas Wayne, a doctor who became Batman after Bruce was shot",
+      "aliases": ["Batman", "Flashpoint Batman", "Thomas Wayne's Batman"],
+      "household_name": "Batman",
+      "household_bridge": { "say": "Batman", "link": "Batman's father, who took the cowl in a world where Bruce was killed" },
+      "wants": "A world where his son is alive, even if he is not in it.",
+      "note": "Film audiences know Thomas Wayne as Bruce's father; his Batman is best known on screen from the 2013 animated film."
+    },
+    {
+      "id": "zoom",
+      "kind": "character",
+      "on_air_name": "the Reverse-Flash",
+      "version": "New Earth Eobard Thawne, a speedster from the 25th century",
+      "aliases": ["Reverse-Flash", "Professor Zoom", "Zoom", "Eobard Thawne"],
+      "household_name": "Reverse-Flash",
+      "wants": "To ruin Barry Allen, and to prove he can kill him and still exist.",
+      "note": "Main villain of the CW series; not in The Flash (2023)."
+    },
+    {
+      "id": "nora",
+      "kind": "character",
+      "on_air_name": "Nora Allen",
+      "version": "Flashpoint Timeline Nora Allen, alive",
+      "aliases": ["Nora"],
+      "household_name": null,
+      "note": "Played by Maribel Verdu in The Flash (2023)."
+    },
+    {
+      "id": "iris",
+      "kind": "character",
+      "on_air_name": "Iris West",
+      "version": "New Earth Iris West, Barry's wife",
+      "household_name": null
+    },
+    {
+      "id": "cyborg",
+      "kind": "character",
+      "on_air_name": "Cyborg",
+      "version": "Flashpoint Timeline Cyborg, America's top hero in place of Superman",
+      "aliases": ["Victor Stone"],
+      "household_name": "Cyborg",
+      "note": "Known from Justice League (2017) and Zack Snyder's Justice League."
+    },
+    {
+      "id": "kal-el",
+      "kind": "character",
+      "on_air_name": "Kal-El",
+      "version": "Flashpoint Timeline Kal-El, held by the government since his rocket landed",
+      "aliases": ["Superman", "Subject One", "Flashpoint Superman"],
+      "household_name": "Superman",
+      "note": "The Flash (2023) put Supergirl in this role instead."
+    },
+    {
+      "id": "wonder-woman",
+      "kind": "character",
+      "on_air_name": "Wonder Woman",
+      "version": "Flashpoint Timeline Diana, warrior queen of the Amazons occupying Britain",
+      "aliases": ["Diana"],
+      "household_name": "Wonder Woman"
+    },
+    {
+      "id": "aquaman",
+      "kind": "character",
+      "on_air_name": "Aquaman",
+      "version": "Flashpoint Timeline Emperor Aquaman of Atlantis",
+      "aliases": ["Emperor Aquaman", "Arthur Curry", "Orin"],
+      "household_name": "Aquaman"
+    },
+    {
+      "id": "ocean-master",
+      "kind": "character",
+      "on_air_name": "Ocean Master",
+      "version": "Flashpoint Timeline Orm, Aquaman's half-brother",
+      "aliases": ["Orm"],
+      "household_name": null
+    },
+    {
+      "id": "billy",
+      "kind": "character",
+      "on_air_name": "Billy Batson",
+      "version": "Flashpoint Timeline Billy Batson, one of six kids who merge into Captain Thunder",
+      "household_name": "Shazam",
+      "note": "Known as Shazam from the Shazam! films; this world calls the merged hero Captain Thunder."
+    },
+    {
+      "id": "captain-thunder",
+      "kind": "character",
+      "on_air_name": "Captain Thunder",
+      "version": "Flashpoint Timeline hero formed when the six S.H.A.Z.A.M. kids merge",
+      "household_name": null,
+      "household_bridge": { "say": "Shazam", "link": "this world's Shazam, made from six kids instead of one" }
+    },
+    {
+      "id": "shazam-kids",
+      "kind": "team",
+      "on_air_name": "the Shazam kids",
+      "version": "Six Fawcett City kids who share the wizard's power and merge into Captain Thunder",
+      "aliases": ["S.H.A.Z.A.M."]
+    },
+    {
+      "id": "enchantress",
+      "kind": "character",
+      "on_air_name": "the Enchantress",
+      "version": "Flashpoint Timeline June Moone, a Secret Seven member secretly spying for the Amazons",
+      "aliases": ["Enchantress", "June Moone"],
+      "household_name": "Enchantress",
+      "note": "Played by Cara Delevingne in Suicide Squad (2016); recognition is moderate."
+    },
+    {
+      "id": "element-woman",
+      "kind": "character",
+      "on_air_name": "Element Woman",
+      "version": "Emily Sung, a character created for Flashpoint",
+      "aliases": ["Emily Sung"],
+      "household_name": null
+    },
+    {
+      "id": "lois",
+      "kind": "character",
+      "on_air_name": "Lois Lane",
+      "version": "Flashpoint Timeline Lois, undercover in New Themyscira",
+      "household_name": "Lois Lane"
+    },
+    {
+      "id": "steve-trevor",
+      "kind": "character",
+      "on_air_name": "Steve Trevor",
+      "version": "Flashpoint Timeline Steve Trevor",
+      "household_name": "Steve Trevor",
+      "note": "Known from Wonder Woman (2017)."
+    },
+    {
+      "id": "deathstroke",
+      "kind": "character",
+      "on_air_name": "Deathstroke",
+      "version": "Flashpoint Timeline pirate captain",
+      "aliases": ["Slade Wilson"],
+      "household_name": "Deathstroke",
+      "note": "Known from Arrow, Titans and Justice League (2017); moderate recognition."
+    },
+    {
+      "id": "clayface",
+      "kind": "character",
+      "on_air_name": "Clayface",
+      "version": "A member of Deathstroke's pirate crew",
+      "household_name": null
+    },
+    {
+      "id": "icicle",
+      "kind": "character",
+      "on_air_name": "Icicle",
+      "version": "A member of Deathstroke's pirate crew",
+      "household_name": null
+    },
+    {
+      "id": "yo-yo",
+      "kind": "character",
+      "on_air_name": "Yo-Yo",
+      "version": "The Joker's accomplice in Flashpoint's Gotham",
+      "household_name": null
+    },
+    {
+      "id": "penthesilea",
+      "kind": "character",
+      "on_air_name": "Penthesilea",
+      "version": "Flashpoint Timeline Amazon warrior",
+      "household_name": null,
+      "note": "She, not Wonder Woman, kills Billy in the comic."
+    },
+    {
+      "id": "grifter",
+      "kind": "character",
+      "on_air_name": "Grifter",
+      "version": "Flashpoint Timeline Cole Cash, a WildStorm character fighting in the British resistance",
+      "aliases": ["Cole Cash"],
+      "household_name": null
+    },
+    {
+      "id": "hal",
+      "kind": "character",
+      "on_air_name": "Hal Jordan",
+      "version": "Flashpoint Timeline test pilot who never became a Green Lantern",
+      "household_name": "Green Lantern",
+      "note": "Known from Green Lantern (2011). Here he never gets the ring, so say Hal Jordan, not Green Lantern."
+    },
+    {
+      "id": "bruce",
+      "kind": "character",
+      "on_air_name": "Bruce Wayne",
+      "version": "Prime Earth Bruce Wayne, in the epilogue only",
+      "aliases": ["Batman"],
+      "household_name": "Batman"
+    },
+    {
+      "id": "pandora",
+      "kind": "character",
+      "on_air_name": "the hooded woman",
+      "version": "Unnamed in the issue; DC named her Pandora in January 2012",
+      "aliases": ["Pandora"],
+      "household_name": null
+    },
+    {
+      "id": "martha",
+      "kind": "character",
+      "on_air_name": "Martha Wayne",
+      "version": "Flashpoint Timeline Martha Wayne, this world's Joker",
+      "aliases": ["Joker"],
+      "household_name": null,
+      "note": "Only referred to in the core series; her story is in the tie-in Flashpoint: Batman - Knight of Vengeance."
+    },
+    {
+      "id": "citizen-cold",
+      "kind": "character",
+      "on_air_name": "Citizen Cold",
+      "version": "Central City's celebrity hero in the Flashpoint world",
+      "household_name": null
+    },
+    {
+      "id": "cyborg-coalition",
+      "kind": "team",
+      "on_air_name": "Cyborg's coalition",
+      "version": "Heroes Cyborg tries to gather for the US government to stop the war; it never forms"
+    },
+    {
+      "id": "resistance",
+      "kind": "team",
+      "on_air_name": "the Resistance",
+      "version": "Underground fighters in occupied Britain working with Lois Lane"
+    },
+    {
+      "id": "pirate-crew",
+      "kind": "team",
+      "on_air_name": "Deathstroke's pirates",
+      "version": "Villains turned privateers looting Europe's drowned cities"
+    },
+    {
+      "id": "secret-seven",
+      "kind": "team",
+      "on_air_name": "the Secret Seven",
+      "version": "Magic team; the Enchantress and Shade, the Changing Man belong to it"
+    },
+    {
+      "id": "new-themyscira",
+      "kind": "place",
+      "on_air_name": "New Themyscira",
+      "version": "Britain under Amazon rule, with London renamed; the war's last battlefield"
+    },
+    {
+      "id": "atlantis",
+      "kind": "place",
+      "on_air_name": "Atlantis",
+      "version": "Aquaman's empire, which has drowned much of Western Europe, Paris included"
+    },
+    {
+      "id": "project-superman",
+      "kind": "place",
+      "on_air_name": "Project Superman",
+      "version": "Secret US military program under Metropolis that holds Kal-El as Subject One"
+    },
+    {
+      "id": "batcave",
+      "kind": "place",
+      "on_air_name": "the Batcave",
+      "version": "Wayne Manor and the Batcave: Thomas Wayne's base in Flashpoint, Bruce's in the epilogue",
+      "aliases": ["Wayne Manor"]
+    },
+    {
+      "id": "speed-force",
+      "kind": "object",
+      "on_air_name": "the Speed Force",
+      "version": "The energy behind Barry's speed"
+    },
+    {
+      "id": "doomsday-weapon",
+      "kind": "object",
+      "on_air_name": "the Atlantean doomsday weapon",
+      "version": "The Atlantean device that threatens to break the planet in #5"
+    },
+    {
+      "id": "new-52",
+      "kind": "event",
+      "on_air_name": "the New 52",
+      "version": "DC's relaunched line, which began the day Flashpoint #5 went on sale",
+      "aliases": ["Prime Earth"]
+    }
+  ],
+  "world_rules": [
+    {
+      "id": "fp2011-rule-rewritten-earth",
+      "rule": "The Flashpoint world is Barry's own Earth rewritten, not a parallel Earth, and its history is writing over his memories.",
+      "issue": "02",
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_2",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+        "https://www.cbr.com/justice-league-flashpoint-paradox-better-movie-comic/"
+      ]
+    },
+    {
+      "id": "fp2011-rule-speed-force",
+      "rule": "Barry's speed comes from the Speed Force, which he first reached through a lightning-and-chemicals accident; rebuilding that accident can reconnect him.",
+      "issue": "03",
+      "verification": "verified",
+      "sources": [
+        "https://dangermart.blog/2011/07/06/flashpoint-3-review",
+        "https://comicboxcommentary.blogspot.com/2011/07/review-flashpoint-3.html",
+        "https://comicsalliance.com/ask-chris-65-flashpoint/"
+      ]
+    },
+    {
+      "id": "fp2011-rule-red-sun",
+      "rule": "Red-sun radiation keeps Kal-El powerless; within moments of reaching Earth's yellow sun he can fly and use heat vision.",
+      "issue": "03",
+      "verification": "verified",
+      "sources": [
+        "https://dangermart.blog/2011/07/06/flashpoint-3-review",
+        "https://comicboxcommentary.blogspot.com/2011/07/review-flashpoint-3.html",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_3",
+        "https://unwinnable.com/?p=14914"
+      ]
+    },
+    {
+      "id": "fp2011-rule-fading-memory",
+      "rule": "The longer Barry stays, the more his real life fades from memory; soon he will not know what needs fixing.",
+      "issue": "04",
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_4",
+        "https://www.comicbookdaily.com/championing_comics/reviews/flashpoint-4-of-5/",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)"
+      ]
+    },
+    {
+      "id": "fp2011-rule-living-paradox",
+      "rule": "After the change, Zoom no longer needs Barry to exist, so he can kill Barry and survive it.",
+      "issue": "05",
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+        "https://comicbookmovie.com/comics/dc-comics/review-dc-flashpont-5-a45921"
+      ]
+    },
+    {
+      "id": "fp2011-rule-undo-erases",
+      "rule": "Undoing Barry's rescue of Nora brings back the old world and erases this one, along with the people who exist only here, Thomas included.",
+      "issue": "05",
+      "verification": "verified",
+      "sources": [
+        "https://comicbook.com/comicbook/news/flashpoint-5-review-a-great-end-to-a-great-series/",
+        "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+        "https://dangermart.blog/2011/08/31/flashpoint-5-review"
+      ]
+    }
+  ],
+  "canon_cautions": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "risk": "Saying the Reverse-Flash created the Flashpoint world.",
+        "what_the_issues_show": "Barry made it by running back to save Nora. The Flash #12's ending and the Zoom suit in #2 point at Zoom on purpose until #5 reveals the truth.",
+        "issues": ["fl12", "02", "05"],
+        "do_not_say": "The Reverse-Flash created the Flashpoint world.",
+        "verification": "verified",
+        "sources": [
+          "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5",
+          "https://dangermart.blog/2011/08/31/flashpoint-5-review"
+        ]
+      },
+      {
+        "risk": "Saying Flashpoint shows Martha Wayne becoming the Joker, or that Martha died with Bruce.",
+        "what_the_issues_show": "Her turn into the Joker is told in the tie-in Flashpoint: Batman - Knight of Vengeance (Brian Azzarello and Eduardo Risso); the core series only refers to it. She survived the alley. Two recaps we read get this wrong: Comic Book Daily's 2011 review of #2 and a Goodreads blog post on #1-5.",
+        "issues": ["01"],
+        "do_not_say": "Martha Wayne died in the alley with Bruce.",
+        "verification": "verified",
+        "sources": [
+          "https://dc.fandom.com/wiki/Martha_Kane_(Flashpoint_Timeline)",
+          "https://dc.fandom.com/wiki/Flashpoint_Vol_2_1",
+          "https://dc.fandom.com/wiki/Flashpoint:_Batman_-_Knight_of_Vengeance_Vol_1_3",
+          "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+          "https://www.gamesradar.com/the-flash-flashpoint-comic-differences-explained/",
+          "https://dangermart.blog/2011/08/31/flashpoint-5-review",
+          "https://www.comicbookdaily.com/championing_comics/reviews/flashpoint-2",
+          "https://www.goodreads.com/author_blog_posts/14479429-today-s-super-comics-flashpoint-1-5-2011"
+        ]
+      },
+      {
+        "risk": "Saying Wonder Woman kills Billy Batson.",
+        "what_the_issues_show": "In the comic the Amazon Penthesilea kills him. Wonder Woman does it in the 2013 animated film, and even Comic Book Daily's 2011 review of #4 gets this wrong.",
+        "issues": ["04"],
+        "do_not_say": "Wonder Woman kills Billy Batson.",
+        "verification": "verified",
+        "sources": [
+          "https://dc.fandom.com/wiki/Flashpoint_Vol_2_4",
+          "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+          "https://en.wikipedia.org/wiki/Justice_League:_The_Flashpoint_Paradox",
+          "https://www.comicbookdaily.com/championing_comics/reviews/flashpoint-4-of-5/"
+        ]
+      },
+      {
+        "risk": "Saying Thomas Wayne shoots the Reverse-Flash.",
+        "what_the_issues_show": "In the comic he uses a sword. The gunshot is from the 2013 animated film.",
+        "issues": ["05"],
+        "do_not_say": "Thomas Wayne shoots the Reverse-Flash.",
+        "verification": "verified",
+        "sources": [
+          "https://www.cbr.com/justice-league-flashpoint-paradox-better-movie-comic/",
+          "https://en.wikipedia.org/wiki/Eobard_Thawne"
+        ]
+      },
+      {
+        "risk": "Saying Thomas Wayne died for good at the end of Flashpoint.",
+        "what_the_issues_show": "He is left dying as the world resets, but The Button (2017), the Rebirth Batman series and Flashpoint Beyond (2022) bring him back.",
+        "issues": ["05"],
+        "do_not_say": "Thomas Wayne died for good in Flashpoint.",
+        "verification": "single-source",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Thomas_Wayne",
+          "https://en.wikipedia.org/wiki/The_Button_(comics)",
+          "https://en.wikipedia.org/wiki/Flashpoint_Beyond",
+          "https://dc.fandom.com/wiki/Thomas_Wayne_(Flashpoint_Timeline)"
+        ]
+      },
+      {
+        "risk": "Saying the Reverse-Flash stayed dead after Flashpoint.",
+        "what_the_issues_show": "Thomas kills him in #5, but in The Flash (2016) #19 (cover-dated May 2017) a blue lightning bolt in Iron Heights brings back his pre-New 52 self, who remembers dying on Thomas's sword; that leads into The Button (2017), and he keeps coming back after it.",
+        "issues": ["05"],
+        "do_not_say": "The Reverse-Flash died for good in Flashpoint.",
+        "verification": "verified",
+        "sources": [
+          "https://comicbook.com/comicbook/news/flashpoint-5-review-a-great-end-to-a-great-series/",
+          "https://comicbookmovie.com/comics/dc-comics/review-dc-flashpont-5-a45921",
+          "https://en.wikipedia.org/wiki/The_Button_(comics)",
+          "https://en.wikipedia.org/wiki/Eobard_Thawne",
+          "https://dc.fandom.com/wiki/The_Flash_Vol_5_19"
+        ]
+      },
+      {
+        "risk": "Saying Barry's run alone explains every New 52 change.",
+        "what_the_issues_show": "In #5 a hooded woman steers the merge of three realities. DC Rebirth (2016) later blamed the lost history on Doctor Manhattan.",
+        "issues": ["05"],
+        "verification": "single-source",
+        "sources": [
+          "https://en.wikipedia.org/wiki/DC_Rebirth",
+          "https://en.wikipedia.org/wiki/Pandora_(DC_Comics)",
+          "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5"
+        ]
+      },
+      {
+        "risk": "Calling The Flash (2023) an adaptation of Flashpoint.",
+        "what_the_issues_show": "The film borrows the premise only; director Andy Muschietti said it leaves out the comic's whole second half. Our own summary of the gap, drawn from GamesRadar: the film has no Thawne, no Thomas Wayne Batman and no Atlantis-Amazon war.",
+        "do_not_say": "The Flash (2023) adapts the Flashpoint comic.",
+        "verification": "verified",
+        "sources": [
+          "https://www.slashfilm.com/1268303/how-2011-cross-over-comic-flashpoint-inspired-the-flash-movie/",
+          "https://www.gamesradar.com/the-flash-flashpoint-comic-differences-explained/"
+        ]
+      },
+      {
+        "risk": "Quoting or paraphrasing what Thomas's letter to Bruce says.",
+        "what_the_issues_show": "None of the sources we read give the letter's words from #5; they say only that Bruce reads it and cries. Only DC Fandom's Flashpoint Beyond #6 page says the full text appears there (2022). Not checked.",
+        "issues": ["05"],
+        "do_not_say": "Any line presented as the words of Thomas's letter.",
+        "verification": "unverified",
+        "sources": [
+          "https://comicbookmovie.com/comics/dc-comics/review-dc-flashpont-5-a45921",
+          "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5",
+          "https://dc.fandom.com/wiki/Flashpoint_Beyond_Vol_1_6"
+        ]
+      },
+      {
+        "risk": "Taking Flashpoint #1-5 credits from DC.com.",
+        "what_the_issues_show": "DC.com's pages for #1-3 credit Pat McGreal and Norm Breyfogle, the team of the unrelated 1999 Elseworlds Flashpoint (three issues, cover-dated December 1999 to February 2000), and its boxes for #4 and #5 are empty. The 2011 series is by Geoff Johns and Andy Kubert. Use GCD, DCU Guide or DC Fandom for credits and DC.com only for dates and prices.",
+        "issues": ["01", "02", "03", "04", "05"],
+        "do_not_say": "Flashpoint was written by Pat McGreal.",
+        "verification": "verified",
+        "sources": [
+          "https://www.dc.com/comics/flashpoint-2011/flashpoint-1",
+          "https://www.dc.com/comics/flashpoint-2011/flashpoint-2",
+          "https://www.dc.com/comics/flashpoint-2011/flashpoint-3",
+          "https://www.dc.com/comics/flashpoint-2011/flashpoint-4",
+          "https://www.comics.org/series/6153/details/",
+          "https://www.comics.org/series/58499/details/"
+        ]
+      },
+      {
+        "risk": "Saying Flashpoint shows how the Atlantis-Amazon war began.",
+        "what_the_issues_show": "The cause is told in the tie-ins, and the film changes it. In the comics Hippolyta is killed at the wedding meant to unite Diana and Arthur, staged to look Atlantean; DC Fandom says Penthesilea and Orm (Ocean Master) arranged it in secret, and the same Penthesilea kills Billy in #4. Sources differ on who struck the blow (Wikipedia: a disguised Amazon; DC Fandom: apparently the Atlantean Garth). In the 2013 film, Wonder Woman kills Mera after Mera confronts her over an affair with Aquaman.",
+        "do_not_say": "Flashpoint #1 shows how the war started.",
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Amazons_(DC_Comics)",
+          "https://dc.fandom.com/wiki/Diana_of_Themyscira_(Flashpoint_Timeline)",
+          "https://www.gamesradar.com/the-flash-flashpoint-comic-differences-explained/",
+          "https://en.wikipedia.org/wiki/Justice_League:_The_Flashpoint_Paradox"
+        ]
+      },
+      {
+        "risk": "Showing Hal Jordan's death as a scene in Flashpoint #4.",
+        "what_the_issues_show": "He flies off on the US air strike on Britain early in #4, and later in the issue a TV news report lists him among the dead. DC Fandom puts the death itself in the tie-in Flashpoint: Hal Jordan #3 and calls him the strike's first casualty.",
+        "issues": ["04"],
+        "verification": "verified",
+        "sources": [
+          "https://dc.fandom.com/wiki/Flashpoint_Vol_2_4",
+          "https://www.comicbookdaily.com/championing_comics/reviews/flashpoint-4-of-5/",
+          "https://dc.fandom.com/wiki/Hal_Jordan_(Flashpoint_Timeline)"
+        ]
+      },
+      {
+        "risk": "Saying Etrigan and Rac Shade die in Flashpoint #5.",
+        "what_the_issues_show": "The sources conflict. DCU Guide lists both as dying in the final battle; DC Fandom's #5 page puts Etrigan among the resistance fighters the Enchantress cuts down without marking him dead, and says this world's Shade was lost to the Madness Zone in the Secret Seven tie-in, not in #5.",
+        "issues": ["05"],
+        "do_not_say": "Etrigan and Shade die in Flashpoint #5.",
+        "verification": "unverified",
+        "sources": [
+          "https://dcuguide.com/Flashpoint_Vol._2_5",
+          "https://dc.fandom.com/wiki/Flashpoint_Vol_2_5",
+          "https://dc.fandom.com/wiki/Rac_Shade_(Flashpoint_Timeline)"
+        ]
+      }
+    ]
+  },
+  "doom_in_canon": {
+    "outcome": "absent",
+    "summary": "Doctor Doom is not in this DC story. He can enter only as an invented crossover; the nearest Marvel parallel is Secret Wars (2015), where a broken multiverse also ends in a relaunch (inferred)."
+  },
+  "ruled_out": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "pitch": "Emperor Aquaman vs Namor",
+        "reasons": ["already_made"],
+        "evidence": "Crossover Clash published Aquaman vs Namor: Who Rules the Sea? on Dec 15, 2026 (docs/data.json). A Flashpoint Aquaman reruns that matchup.",
+        "video_id": "3ow8mBJZ9SU"
+      },
+      {
+        "pitch": "Flashpoint Deathstroke vs Deadpool",
+        "reasons": ["already_made"],
+        "evidence": "Crossover Clash published Deadpool vs Deathstroke: Who Wins? on Dec 22, 2026 (docs/data.json).",
+        "video_id": "2tOZDvqZtlM"
+      },
+      {
+        "pitch": "Flashpoint Batman vs Spider-Man",
+        "reasons": ["already_made"],
+        "evidence": "Crossover Clash published Spider-Man vs Batman: Who Wins? on Dec 20, 2026 (docs/data.json); a different Batman in the same matchup reads as a rerun.",
+        "video_id": "5M6tQriS3LQ"
+      },
+      {
+        "pitch": "The Flash vs the Reverse-Flash: the Flashpoint rematch",
+        "reasons": ["canon_fight"],
+        "evidence": "Flashpoint (2011) #5 already shows Zoom beating Barry until Thomas Wayne kills him, and Crossover Clash pairs Marvel with DC anyway."
+      },
+      {
+        "pitch": "A Flashpoint hero beats Thanos while he holds the Infinity Stones",
+        "reasons": ["standing_rule"],
+        "evidence": "Crossover Clash Style Guide: Thanos with the Infinity Stones must win. Run the matchup without the Stones to let anyone else win."
+      },
+      {
+        "pitch": "What if the Flash let his mother die to fix time?",
+        "reasons": ["film_replay"],
+        "evidence": "It is the comic's own ending (Flashpoint #5), and The Flash (2023) and the CW series' Flashpoint episodes (2016) end the same way."
+      }
+    ]
+  },
+  "screen_links": [
+    {
+      "id": "fp2011-film-paradox",
+      "film": "Justice League: The Flashpoint Paradox (2013)",
+      "fact": "Film fact: the animated film adapts nearly all of the core plot, from Barry waking powerless and Thomas Wayne's Batman to the caged Superman, the Atlantis-Amazon war, Zoom's reveal, the run back in time and the letter for Bruce, and adds tie-in material such as Martha Wayne as the Joker. Jay Oliva directed from a Jim Krieg script; home video release 2013-07-30.",
+      "beats": ["fp2011-01-b01", "fp2011-01-b04", "fp2011-03-b03", "fp2011-05-b01", "fp2011-05-b08", "fp2011-05-b10"],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Justice_League:_The_Flashpoint_Paradox",
+        "https://www.cbr.com/justice-league-flashpoint-paradox-better-movie-comic/",
+        "https://dcanimated.com/WF/dcuam/flashpoint/",
+        "https://whatculture.com/film/justice-league-flashpoint-paradox-review",
+        "https://bluray.highdefdigest.com/news/show/Justice_League_The_Flashpoint_Paradox_Announced_and_Detailed_for_Blu-ray_/11568"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "fp2011-film-paradox-changes",
+      "film": "Justice League: The Flashpoint Paradox (2013)",
+      "fact": "Film fact: the film changes key moments. Wonder Woman, not Penthesilea, kills Billy; the Enchantress never betrays the team; Thomas shoots Zoom instead of using a sword; Aquaman kills Cyborg; Wonder Woman killing Mera starts the war; and the goodbye scene with Nora is cut.",
+      "beats": ["fp2011-04-b03", "fp2011-05-b03", "fp2011-05-b07"],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Justice_League:_The_Flashpoint_Paradox",
+        "https://www.cbr.com/justice-league-flashpoint-paradox-better-movie-comic/",
+        "https://dcanimated.com/WF/dcuam/flashpoint/",
+        "https://whatculture.com/film/justice-league-flashpoint-paradox-review",
+        "https://bluray.highdefdigest.com/news/show/Justice_League_The_Flashpoint_Paradox_Announced_and_Detailed_for_Blu-ray_/11568"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "fp2011-film-flash-2023",
+      "film": "The Flash (2023)",
+      "fact": "Film fact: the film borrows the premise. Barry goes back to save his mother and breaks the timeline, loses his powers and regains them through a recreated lightning accident, meets Michael Keaton's older Bruce Wayne instead of Thomas Wayne, and finds Supergirl, not Kal-El, held by the government. It has no Reverse-Flash, so Nora's killer is never named.",
+      "beats": ["fp2011-02-b04", "fp2011-03-b01", "fp2011-03-b03", "fp2011-05-b01"],
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Flash_(film)",
+        "https://www.gamesradar.com/the-flash-flashpoint-comic-differences-explained/",
+        "https://www.slashfilm.com/1268303/how-2011-cross-over-comic-flashpoint-inspired-the-flash-movie/",
+        "https://empireonline.com/movies/news/the-flash-movie-will-reset-dcu-james-gunn-confirms",
+        "https://en.wikipedia.org/wiki/DC_Extended_Universe"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "fp2011-film-flash-2023-ending",
+      "film": "The Flash (2023)",
+      "fact": "Film fact: Barry fixes the timeline by letting Nora die, but first moves a grocery item to a higher shelf so store camera footage later clears his father.",
+      "beats": ["fp2011-05-b07", "fp2011-05-b08"],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Flash_(film)",
+        "https://www.gamesradar.com/the-flash-flashpoint-comic-differences-explained/",
+        "https://www.slashfilm.com/1268303/how-2011-cross-over-comic-flashpoint-inspired-the-flash-movie/",
+        "https://empireonline.com/movies/news/the-flash-movie-will-reset-dcu-james-gunn-confirms",
+        "https://en.wikipedia.org/wiki/DC_Extended_Universe"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "fp2011-film-cw-flashpoint",
+      "film": "The Flash (CW series), season 2 finale and season 3 premiere (2016)",
+      "fact": "Series fact: Barry saves Nora from Thawne in the season 2 finale (aired 2016-05-24), and the season 3 premiere, titled Flashpoint (aired 2016-10-04), shows a loose version of that world in which his memories fade. He undoes it by letting Thawne kill Nora. No Thomas Wayne and no Atlantis-Amazon war.",
+      "beats": ["fp2011-05-b01", "fp2011-05-b07"],
+      "spoiler": true,
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+        "https://en.wikipedia.org/wiki/The_Flash_season_2",
+        "https://en.wikipedia.org/wiki/The_Flash_season_3"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "fp2011-film-apokolips-war",
+      "film": "Justice League Dark: Apokolips War (2020)",
+      "fact": "Film fact: the film ends with Constantine persuading Barry to trigger another Flashpoint to reset a ruined world; a callback, not an adaptation.",
+      "spoiler": true,
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Justice_League_Dark:_Apokolips_War",
+        "https://en.wikipedia.org/wiki/Flashpoint_(comics)"
+      ],
+      "read_on": "2026-12-26"
+    }
+  ],
+  "ideas": [
+    {
+      "idea_id": "fp2011-nuvo-01",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Why the Flash Let His Mom Die",
+      "opening_line": "Why did the Flash let his mom die again?",
+      "hero_threat_stakes": "The Flash must undo his own rescue before the Atlantis-Amazon war breaks the planet, or the world stays broken for good.",
+      "set_pieces": ["fp2011-03-b03", "fp2011-04-b03", "fp2011-05-b08"],
+      "twist": {
+        "beat": "fp2011-05-b07",
+        "flip": "The choice was not his alone: once his mother understood, she was the one who told him to let her go."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "Saving her broke the world, and she was the one who told him to let go."
+      },
+      "facts_used": [
+        "fp2011-01-b04",
+        "fp2011-03-b03",
+        "fp2011-04-b03",
+        "fp2011-05-b01",
+        "fp2011-05-b07",
+        "fp2011-05-b08",
+        "fp2011-rule-undo-erases",
+        "fp2011-film-flash-2023-ending"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": { "24h": 7000, "72h": 10000, "7d": 15000 },
+        "strong_views": { "24h": 25000, "72h": 30000, "7d": 50000 }
+      },
+      "notes": "Answer first (saving her broke the world), then three escalating steps: Batman's son dead, Superman caged, a child hero killed in the war. Show Billy's death with the beat's safe framing. Say the film's grocery-shelf ending only as a film fact."
+    },
+    {
+      "idea_id": "fp2011-nuvo-02",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Why Batman Cried Over a Letter",
+      "opening_line": "Why did a letter the Flash delivered make Batman cry?",
+      "hero_threat_stakes": "Thomas Wayne must get the Flash to undo his world before the war ends it, or his son Bruce stays dead.",
+      "set_pieces": ["fp2011-01-b04", "fp2011-05-b03", "fp2011-05-b10"],
+      "twist": {
+        "beat": "fp2011-05-b06",
+        "flip": "The Batman who wrote it asks the Flash to erase his own world, knowing it erases him too."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "Because it came from his father, a Batman who gave up his own world so Bruce could have one."
+      },
+      "facts_used": [
+        "fp2011-01-b04",
+        "fp2011-05-b03",
+        "fp2011-05-b06",
+        "fp2011-05-b10",
+        "fp2011-rule-undo-erases",
+        "fp2011-film-paradox"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": { "24h": 7000, "72h": 10000, "7d": 15000 },
+        "strong_views": { "24h": 25000, "72h": 30000, "7d": 50000 }
+      },
+      "notes": "Never quote or invent the letter's words: no source we read gives its text (canon caution). The 2013 film has Thomas use a gun on Zoom; this card follows the comic's sword. Demand: the 2013 film's letter scene clip had 5,361,814 public views on Dec 26, 2026 (audience_demand)."
+    },
+    {
+      "idea_id": "fp2011-nuvo-03",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Why Superman Fled in Flashpoint",
+      "opening_line": "Why did Superman flee and leave Batman to the guards?",
+      "hero_threat_stakes": "Kal-El must find the nerve to fight before the Atlantean doomsday weapon breaks the planet, or the world ends without a Superman.",
+      "set_pieces": ["fp2011-03-b03", "fp2011-05-b05"],
+      "twist": {
+        "beat": "fp2011-05-b05",
+        "flip": "The prisoner who fled in fear comes back and ends the Enchantress's rampage with one hit."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "He had spent his whole life caged under red-sun lamps, so he ran. Then he came back to fight."
+      },
+      "facts_used": [
+        "fp2011-03-b02",
+        "fp2011-03-b03",
+        "fp2011-05-b05",
+        "fp2011-rule-red-sun",
+        "fp2011-film-flash-2023"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": { "24h": 7000, "72h": 10000, "7d": 15000 },
+        "strong_views": { "24h": 25000, "72h": 30000, "7d": 50000 }
+      },
+      "notes": "Steps: the break-in under Metropolis, the starved prisoner under red-sun lamps, the first sunlight and the flight, then the return in #5. Film viewers saw Supergirl in this cell in The Flash (2023); say that as a film fact. Show the Enchantress hit as an impact flash only."
+    },
+    {
+      "idea_id": "fp2011-nuvo-04",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Who Really Killed the Flash's Mom?",
+      "opening_line": "Who killed the Flash's mom? The movie never told you.",
+      "hero_threat_stakes": "Barry must find out who broke the world before his memories fade, or he forgets what he came to fix.",
+      "set_pieces": ["fp2011-04-b04", "fp2011-05-b02", "fp2011-05-b03"],
+      "twist": {
+        "beat": "fp2011-05-b01",
+        "flip": "Zoom killed Nora, but he did not break the world: Barry did, by saving her."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "The Reverse-Flash killed her. The world that broke afterward was Barry's own doing."
+      },
+      "facts_used": [
+        "fp2011-fl12-b01",
+        "fp2011-02-b02",
+        "fp2011-04-b04",
+        "fp2011-05-b01",
+        "fp2011-05-b02",
+        "fp2011-05-b03",
+        "fp2011-rule-fading-memory",
+        "fp2011-film-flash-2023"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": { "24h": 7000, "72h": 10000, "7d": 15000 },
+        "strong_views": { "24h": 25000, "72h": 30000, "7d": 50000 }
+      },
+      "notes": "State the answer early (the Reverse-Flash, through time travel), then keep the bigger reveal for the late turn. Never say Zoom made the Flashpoint world (canon caution)."
+    },
+    {
+      "idea_id": "fp2011-clash-01",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "The Flash vs Thanos: Who Wins?",
+      "opening_line": "The Flash or Thanos with the Gauntlet: who wins?",
+      "hero_threat_stakes": "The Flash must pull the Gauntlet off Thanos's hand before he snaps his fingers, or the fight ends in a blink.",
+      "versus": {
+        "fighters": ["The Flash", "Thanos"],
+        "condition": "stones",
+        "winner": "Thanos",
+        "basis": "thanos_rule"
+      },
+      "set_pieces": ["fp2011-05-b08"],
+      "twist": {
+        "beat": "fp2011-05-b01",
+        "flip": "The Flash's one run back in time broke his whole world; time is the Time Stone's ground, not his."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "Thanos wins: the Flash can run back through time, but the Time Stone rules it."
+      },
+      "facts_used": ["fp2011-05-b01", "fp2011-05-b08"],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": { "24h": 1000, "72h": 2000, "7d": 3000 }
+      },
+      "notes": "The Thanos rule picks the winner: with the Stones, Thanos wins, and there is no split verdict. The Flash's speed feats are from Flashpoint (2011) #5. Crossover Clash is halted for a format overhaul (Dec 23); check the new format before scripting."
+    },
+    {
+      "idea_id": "fp2011-clash-02",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "Flashpoint Batman vs Punisher: Who Wins?",
+      "opening_line": "Flashpoint Batman or the Punisher: who wins?",
+      "hero_threat_stakes": "The Punisher must get a clean shot before Thomas Wayne closes in, or he falls to the Batman who killed a speedster.",
+      "versus": {
+        "fighters": ["Flashpoint Batman", "the Punisher"],
+        "condition": "n/a",
+        "winner": "Flashpoint Batman",
+        "basis": "cited_feats"
+      },
+      "set_pieces": ["fp2011-01-b04", "fp2011-05-b03"],
+      "twist": {
+        "beat": "fp2011-01-b03",
+        "flip": "This Batman drops criminals off rooftops: the no-kill rule that usually holds Batman back is gone."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "Flashpoint Batman wins: he killed a speedster who had just beaten the Flash."
+      },
+      "facts_used": ["fp2011-01-b03", "fp2011-01-b04", "fp2011-05-b02", "fp2011-05-b03"],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": { "24h": 1000, "72h": 2000, "7d": 3000 }
+      },
+      "notes": "Only the DC side's feats are in the bank. Before scripting, cite the Punisher's feats from a Marvel record and confirm the verdict still holds. Batman has met the Punisher before, in two 1994 crossover one-shots (Jean-Paul Valley's Batman in Lake of Fire, Bruce Wayne in Deadly Knights), but Thomas Wayne never has; say this Batman, not Batman in general. Counterpoint to answer: Thomas struck Zoom from behind while he gloated. Show the sword kill with the beat's safe framing. Crossover Clash is halted for a format overhaul (Dec 23); check the new format first."
+    }
+  ],
+  "audience_demand": [
+    {
+      "title": "Letter to Batman | Justice League: The Flashpoint Paradox",
+      "url": "https://www.youtube.com/watch?v=2J3Frx6TpWI",
+      "channel": "Flashback FM",
+      "views": 5361814,
+      "published": "2019-04-23",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Batman Flashpoint l Knight of Vengance - The Top Comics",
+      "url": "https://www.youtube.com/watch?v=bR-hvrPQFtM",
+      "channel": "The Top Comics",
+      "views": 1236257,
+      "published": "2017-04-06",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Flashpoint (The Flash) - Remastered Complete Story | Comicstorian",
+      "url": "https://www.youtube.com/watch?v=sXuGf1xobKI",
+      "channel": "Comicstorian",
+      "views": 1065641,
+      "published": "2016-12-09",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Flashpoint (The Flash) - Complete Story | Comicstorian",
+      "url": "https://www.youtube.com/watch?v=3b9fKkHlqpA",
+      "channel": "Comicstorian",
+      "views": 1031345,
+      "published": "2014-04-25",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "L'histoire de FLASHPOINT !",
+      "url": "https://www.youtube.com/watch?v=bgsP6_6qoKM",
+      "channel": "Le Lore",
+      "views": 288530,
+      "published": "2023-06-18",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Flashpoint to Flash Rebirth Full Story (Comics Explained)",
+      "url": "https://www.youtube.com/watch?v=L68Q3Bns3C0",
+      "channel": "Comics Explained",
+      "views": 275597,
+      "published": "2023-03-17",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "The Flash Breaks The Multiverse: Flashpoint FULL STORY (Comics Explained)",
+      "url": "https://www.youtube.com/watch?v=B93X2yTy6tc",
+      "channel": "Comics Explained",
+      "views": 255730,
+      "published": "2023-02-13",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "FLASHPOINT - La Historia Detallada Completa - Dc Comics Narrados",
+      "url": "https://www.youtube.com/watch?v=xLZSg1dwB6I",
+      "channel": "Morpho Comics",
+      "views": 206119,
+      "published": "2017-05-29",
+      "read_on": "2026-12-26"
+    }
+  ],
+  "continuity_links": [
+    {
+      "storyline": "The Flash (2010) #8-12, The Road to Flashpoint",
+      "relation": "leads_into",
+      "note": "The lead-in arc; #12 ends at Nora's grave as the world changes."
+    },
+    {
+      "storyline": "Flashpoint tie-in miniseries (Knight of Vengeance, Project Superman, Emperor Aquaman, Wonder Woman and the Furies, Lois Lane and the Resistance, and others)",
+      "relation": "tie_in",
+      "note": "They tell backstories the core series only mentions, such as Martha Wayne's Joker and Kal-El's captivity."
+    },
+    {
+      "storyline": "Justice League (2011) #1 and the New 52 relaunch",
+      "relation": "follows",
+      "note": "On sale the same day as Flashpoint #5."
+    },
+    {
+      "storyline": "DC Universe: Rebirth Special #1 (2016)",
+      "relation": "follows",
+      "note": "Recasts the New 52 changes as ten years stolen by an outside force, later revealed as Doctor Manhattan."
+    },
+    {
+      "storyline": "The Button (Batman #21-22 and The Flash #21-22, 2017)",
+      "relation": "follows",
+      "note": "Bruce and Barry revisit the dying Flashpoint world and Thomas; Thawne returns and destroys the letter."
+    },
+    {
+      "storyline": "Doomsday Clock (2017-2019)",
+      "relation": "follows",
+      "note": "Wraps up the Doctor Manhattan thread Rebirth opened."
+    },
+    {
+      "storyline": "Flashpoint Beyond #0-6 (2022)",
+      "relation": "follows",
+      "note": "Johns returns, co-writing with Jeremy Adams and Tim Sheridan; Thomas Wayne is the lead."
+    },
+    {
+      "storyline": "Tales from the Dark Multiverse: Flashpoint",
+      "relation": "related",
+      "note": "DC's own what-if one-shot, in which Barry dies and Thawne takes over the Flashpoint world. Check it before pitching any What-If from this story."
+    },
+    {
+      "storyline": "secret-wars-2015",
+      "relation": "related",
+      "note": "(inferred) Marvel's story that also ends one continuity and starts a relaunched one; a natural cross-brand comparison."
+    }
+  ],
+  "open_questions": [
+    "What does Thomas's letter say, and does Flashpoint #5 show any of it? Only DC Fandom says its full text appears in Flashpoint Beyond #6 (2022). Many Shorts ask this, so a page check is worth it.",
+    "Who fatally wounds Thomas in #5, and does Zoom beat him badly before the sword? DC Fandom alone says the Enchantress, and alone says Zoom beats him. Check the pages.",
+    "Is #4 titled Part Four of Five or Chapter Four of Five, and #5 Part or Chapter? GCD and Mike's Amazing World say Part; DCU Guide and Comic Vine say Chapter. Read the printed title pages.",
+    "Does the core series ever state that Martha Wayne is the Joker, or does only the Knight of Vengeance tie-in?",
+    "In #5, does Barry merge with his earlier self or only stop him? Wikipedia says merge; ComicBook.com and DC Fandom say stop. Check the page.",
+    "Do Etrigan and Rac Shade die in #5? DCU Guide says yes; DC Fandom does not mark Etrigan dead and puts Shade's loss in the Secret Seven tie-in.",
+    "Is Captain Thunder beating Wonder Woman before the Enchantress turns? Only DC Fandom says so.",
+    "Who struck the blow that killed Hippolyta at the wedding? Wikipedia says a disguised Amazon; DC Fandom says apparently the Atlantean Garth. Which tie-in tells it is unchecked.",
+    "DCU Guide marks Deathstroke as dying in Flashpoint #2; no other source we read covers his fate. Check the page before saying it.",
+    "Are Flashpoint #1-5 on DC Universe Infinite? DC.com's collected-edition pages show a Read on DCUI button; check in the app. As a DC book it is not in the Marvel Comics app.",
+    "For the Punisher card: the bank holds no Punisher feats yet. A one-search check on 2026-12-26 found Batman met the Punisher in two 1994 intercompany one-shots, Batman/Punisher: Lake of Fire (Jean-Paul Valley as Batman) and Punisher/Batman: Deadly Knights (Bruce Wayne); neither has Thomas Wayne. Confirm with a second source and cite Punisher feats from a Marvel record before scripting.",
+    "How to say Eobard Thawne and Penthesilea: check by ear before narration."
+  ]
+}

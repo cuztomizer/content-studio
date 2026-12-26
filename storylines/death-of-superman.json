@@ -1,0 +1,2930 @@
+{
+  "schema_version": "1.0.0",
+  "id": "death-of-superman",
+  "prefix": "dos92",
+  "title": "The Death of Superman (1992)",
+  "publisher": "DC",
+  "continuity": "DC's post-1986 universe (New Earth), from late 1992 to mid-1994",
+  "logline": "A nameless monster breaks out of a buried prison, flattens the Justice League and storms toward Metropolis, where Superman stops him and dies doing it.",
+  "researched_on": "2026-12-26",
+  "issues": [
+    {
+      "key": "mos17",
+      "series": "Superman: The Man of Steel",
+      "volume_year": 1991,
+      "number": "17",
+      "issue_title": "Here Be Monsters",
+      "on_sale": "1992-09-15",
+      "cover_date": "1992-11",
+      "writers": [
+        "Louise Simonson"
+      ],
+      "artists": [
+        "Jon Bogdanove (pencils)",
+        "Bob McLeod (inks)"
+      ],
+      "role": "prelude",
+      "reading_order": 1,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman:_The_Man_of_Steel_Vol_1_17",
+        "https://dcuguide.com/Superman:_The_Man_of_Steel_17",
+        "https://buttondown.com/superman86to99/archive/superman-the-man-of-steel-17-november-1992/",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)",
+        "https://www.comics.org/issue/52086/",
+        "https://www.comics.org/api/issue/52086/?format=json",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27979"
+      ],
+      "note": "Only the final page, the first teaser of a fist beating on a buried wall, belongs to this story. On-sale dates in this record are DC's Tuesday ship dates from its own shipping lists, as listed on Mike's Amazing World; GCD gives the Thursday store date two days later. Inks by Bob McLeod per GCD and DC's app."
+    },
+    {
+      "key": "sup73",
+      "series": "Superman",
+      "volume_year": 1987,
+      "number": "73",
+      "issue_title": "Time Ryders",
+      "on_sale": "1992-09-22",
+      "cover_date": "1992-11",
+      "writers": [
+        "Dan Jurgens"
+      ],
+      "artists": [
+        "Dan Jurgens (layouts/pencils)",
+        "Brett Breeding (finishes/inks)"
+      ],
+      "role": "prelude",
+      "reading_order": 2,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman_Vol_2_73",
+        "https://dcuguide.com/Superman_Vol._2_73",
+        "https://buttondown.com/superman86to99/archive/superman-73-november-1992/",
+        "https://www.comics.org/issue/87728/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27202"
+      ],
+      "note": "Only the final page, a teaser, belongs to this story."
+    },
+    {
+      "key": "adv496",
+      "series": "Adventures of Superman",
+      "volume_year": 1987,
+      "number": "496",
+      "issue_title": "Truth and Consequences",
+      "on_sale": "1992-09-29",
+      "cover_date": "1992-11",
+      "writers": [
+        "Jerry Ordway (co-plot, script)",
+        "Dennis Janke (co-plot)"
+      ],
+      "artists": [
+        "Dennis Janke (pencils and inks)"
+      ],
+      "role": "prelude",
+      "reading_order": 3,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Adventures_of_Superman_Vol_1_496",
+        "https://dcuguide.com/Adventures_of_Superman_496",
+        "https://buttondown.com/superman86to99/archive/adventures-of-superman-496-november-1992/",
+        "https://www.comics.org/issue/51997/",
+        "https://www.comics.org/api/issue/51997/?format=json",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=1768"
+      ],
+      "note": "Only the final page, a teaser, belongs to this story. GCD, DC's app and Mike's agree on the story title; DCU Guide alone gives a different one."
+    },
+    {
+      "key": "act683",
+      "series": "Action Comics",
+      "volume_year": 1938,
+      "number": "683",
+      "issue_title": "The Trail of the Jackal",
+      "on_sale": "1992-10-06",
+      "cover_date": "1992-11",
+      "writers": [
+        "Roger Stern"
+      ],
+      "artists": [
+        "Jackson Guice (pencils)",
+        "Denis Rodier (inks)"
+      ],
+      "role": "prelude",
+      "reading_order": 4,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Action_Comics_Vol_1_683",
+        "https://dcuguide.com/Action_Comics_683",
+        "https://buttondown.com/superman86to99/archive/action-comics-683-november-1992/",
+        "https://www.comics.org/issue/51996/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=701"
+      ],
+      "note": "Only the final page, a teaser, belongs to this story. DC's app lists it a day later."
+    },
+    {
+      "key": "mos18",
+      "series": "Superman: The Man of Steel",
+      "volume_year": 1991,
+      "number": "18",
+      "issue_title": "Doomsday!",
+      "on_sale": "1992-10-13",
+      "cover_date": "1992-12",
+      "writers": [
+        "Louise Simonson"
+      ],
+      "artists": [
+        "Jon Bogdanove (pencils)",
+        "Dennis Janke (inks)"
+      ],
+      "role": "core",
+      "reading_order": 5,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman:_The_Man_of_Steel_Vol_1_18",
+        "https://dcuguide.com/Superman:_The_Man_of_Steel_18",
+        "https://buttondown.com/superman86to99/archive/superman-the-man-of-steel-18-december-1992/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)",
+        "https://www.comics.org/issue/52218/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27980"
+      ],
+      "note": "GCD's index labels it Part 1 (not printed); DC's app counts the four teasers first and calls it Part 5. See canon_cautions. DC Database alone says this issue opens by running the four teaser pages back to back; no second source was found, so a script should not claim it."
+    },
+    {
+      "key": "jla69",
+      "series": "Justice League America",
+      "volume_year": 1987,
+      "number": "69",
+      "issue_title": "Down for the Count",
+      "on_sale": "1992-10-20",
+      "cover_date": "1992-12",
+      "writers": [
+        "Dan Jurgens"
+      ],
+      "artists": [
+        "Dan Jurgens (pencils)",
+        "Rick Burchett (inks)"
+      ],
+      "role": "core",
+      "reading_order": 6,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Justice_League_America_Vol_1_69",
+        "https://dcuguide.com/Justice_League_America_69",
+        "https://buttondown.com/superman86to99/archive/justice-league-america-69-december-1992/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/52149/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=17145"
+      ],
+      "note": "DC files the series as 1987; GCD files it under 1989, the year the book took this name. Either works if a script names the series."
+    },
+    {
+      "key": "sup74",
+      "series": "Superman",
+      "volume_year": 1987,
+      "number": "74",
+      "issue_title": "Countdown to Doomsday!",
+      "on_sale": "1992-10-20",
+      "cover_date": "1992-12",
+      "writers": [
+        "Dan Jurgens"
+      ],
+      "artists": [
+        "Dan Jurgens (layouts/pencils)",
+        "Brett Breeding (finishes/inks)"
+      ],
+      "role": "core",
+      "reading_order": 7,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman_Vol_2_74",
+        "https://dcuguide.com/Superman_Vol._2_74",
+        "https://buttondown.com/superman86to99/archive/superman-74-december-1992/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/87729/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27203"
+      ]
+    },
+    {
+      "key": "adv497",
+      "series": "Adventures of Superman",
+      "volume_year": 1987,
+      "number": "497",
+      "issue_title": "Under Fire",
+      "on_sale": "1992-10-27",
+      "cover_date": "1992-12",
+      "writers": [
+        "Jerry Ordway"
+      ],
+      "artists": [
+        "Tom Grummett (pencils)",
+        "Doug Hazlewood (inks)"
+      ],
+      "role": "core",
+      "reading_order": 8,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Adventures_of_Superman_Vol_1_497",
+        "https://dcuguide.com/Adventures_of_Superman_497",
+        "https://buttondown.com/superman86to99/archive/adventures-of-superman-497-december-1992/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/52131/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=1769"
+      ]
+    },
+    {
+      "key": "act684",
+      "series": "Action Comics",
+      "volume_year": 1938,
+      "number": "684",
+      "issue_title": "...Doomsday Is Near",
+      "on_sale": "1992-11-03",
+      "cover_date": "1992-12",
+      "writers": [
+        "Roger Stern"
+      ],
+      "artists": [
+        "Jackson Guice (pencils)",
+        "Denis Rodier (inks)"
+      ],
+      "role": "core",
+      "reading_order": 9,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Action_Comics_Vol_1_684",
+        "https://dcuguide.com/Action_Comics_684",
+        "https://buttondown.com/superman86to99/archive/action-comics-684-december-1992/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/52130/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=702"
+      ],
+      "note": "GCD and Mike's print the title with no exclamation mark. Cover by Art Thibert."
+    },
+    {
+      "key": "mos19",
+      "series": "Superman: The Man of Steel",
+      "volume_year": 1991,
+      "number": "19",
+      "issue_title": "Doomsday Is Here!",
+      "on_sale": "1992-11-10",
+      "cover_date": "1993-01",
+      "writers": [
+        "Louise Simonson"
+      ],
+      "artists": [
+        "Jon Bogdanove (pencils)",
+        "Dennis Janke (inks)"
+      ],
+      "role": "core",
+      "reading_order": 10,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman:_The_Man_of_Steel_Vol_1_19",
+        "https://dcuguide.com/Superman:_The_Man_of_Steel_19",
+        "https://buttondown.com/superman86to99/archive/superman-the-man-of-steel-19-january-1993/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/52485/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27981"
+      ]
+    },
+    {
+      "key": "sup75",
+      "series": "Superman",
+      "volume_year": 1987,
+      "number": "75",
+      "issue_title": "Doomsday!",
+      "on_sale": "1992-11-17",
+      "cover_date": "1993-01",
+      "writers": [
+        "Dan Jurgens"
+      ],
+      "artists": [
+        "Dan Jurgens (pencils)",
+        "Brett Breeding (inks)"
+      ],
+      "role": "core",
+      "reading_order": 11,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman_Vol_2_75",
+        "https://dcuguide.com/Superman_Vol._2_75",
+        "https://buttondown.com/superman86to99/archive/superman-75-january-1993/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/1251565/",
+        "https://www.comics.org/api/issue/1251565/?format=json",
+        "https://www.comics.org/issue/87730/",
+        "https://www.comics.org/api/issue/87730/?format=json",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27204"
+      ],
+      "note": "Date sources differ by up to two days: DC's lists say Nov 17, Wikipedia Nov 18, GCD Nov 19. DC's app credits Jurgens on pencils and Breeding on inks; GCD calls it layouts and finishes. GCD's 1251565 is the Direct-edition variant and lists only its cover; the story title and credits sit on its parent entry, 87730."
+    },
+    {
+      "key": "adv498",
+      "series": "Adventures of Superman",
+      "volume_year": 1987,
+      "number": "498",
+      "issue_title": "Death of a Legend",
+      "on_sale": "1992-11-24",
+      "cover_date": "1993-01",
+      "writers": [
+        "Jerry Ordway"
+      ],
+      "artists": [
+        "Tom Grummett (pencils)",
+        "Doug Hazlewood (inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 12,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Adventures_of_Superman_Vol_1_498",
+        "https://dc.fandom.com/wiki/Superman:_Funeral_for_a_Friend",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/52402/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=1770"
+      ],
+      "note": "Shipped a week after Justice League America #70; this record follows the order DC's omnibus editions print."
+    },
+    {
+      "key": "jla70",
+      "series": "Justice League America",
+      "volume_year": 1987,
+      "number": "70",
+      "issue_title": "Grieving",
+      "on_sale": "1992-11-17",
+      "cover_date": "1993-01",
+      "writers": [
+        "Dan Jurgens"
+      ],
+      "artists": [
+        "Dan Jurgens (pencils)",
+        "Rick Burchett (inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 13,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Justice_League_America_Vol_1_70",
+        "https://buttondown.com/superman86to99/archive/justice-league-america-70-january-1993/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/52415/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=17146"
+      ],
+      "note": "GCD's Dec 3 date is the outlier; DC's own lists and the other indexes put it in mid-November."
+    },
+    {
+      "key": "mos20",
+      "series": "Superman: The Man of Steel",
+      "volume_year": 1991,
+      "number": "20",
+      "issue_title": "Funeral Day",
+      "on_sale": "1992-12-15",
+      "cover_date": "1993-02",
+      "writers": [
+        "Louise Simonson"
+      ],
+      "artists": [
+        "Jon Bogdanove (pencils)",
+        "Dennis Janke (inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 14,
+      "verification": "verified",
+      "sources": [
+        "https://www.dcuniverseinfinite.com/collections/death-of-superman",
+        "https://dc.fandom.com/wiki/Superman:_The_Man_of_Steel_Vol_1_20",
+        "https://dc.fandom.com/wiki/Superman:_Funeral_for_a_Friend",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/52609/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27982"
+      ]
+    },
+    {
+      "key": "sup77",
+      "series": "Superman",
+      "volume_year": 1987,
+      "number": "77",
+      "issue_title": "The End",
+      "on_sale": "1993-01-19",
+      "cover_date": "1993-03",
+      "writers": [
+        "Dan Jurgens"
+      ],
+      "artists": [
+        "Dan Jurgens (pencils)",
+        "Brett Breeding (inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 15,
+      "verification": "verified",
+      "sources": [
+        "https://www.dcuniverseinfinite.com/collections/death-of-superman",
+        "https://dc.fandom.com/wiki/Superman_Vol_2_77",
+        "https://dc.fandom.com/wiki/Superman:_Funeral_for_a_Friend",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/87732/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27208"
+      ]
+    },
+    {
+      "key": "adv500",
+      "series": "Adventures of Superman",
+      "volume_year": 1987,
+      "number": "500",
+      "issue_title": "Life After Death!",
+      "on_sale": "1993-04-13",
+      "cover_date": "1993-06",
+      "writers": [
+        "Jerry Ordway (lead story)",
+        "Louise Simonson (preview segment)",
+        "Roger Stern (preview segment)",
+        "Karl Kesel (preview segment)",
+        "Dan Jurgens (preview segment)"
+      ],
+      "artists": [
+        "Tom Grummett (pencils, lead story and Kesel segment)",
+        "Doug Hazlewood (inks, lead story and Kesel segment)",
+        "Jon Bogdanove (pencils, Simonson segment)",
+        "Dennis Janke (inks, Simonson segment)",
+        "Jackson Guice (pencils, Stern segment)",
+        "Denis Rodier (inks, Stern segment)",
+        "Dan Jurgens (pencils, Jurgens segment)",
+        "Brett Breeding (inks, Jurgens segment)"
+      ],
+      "role": "epilogue",
+      "reading_order": 16,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Adventures_of_Superman_Vol_1_500",
+        "https://superman.fandom.com/wiki/Reign_of_the_Supermen",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/53076/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=1689"
+      ],
+      "note": "Printed cover date: Early June 1993. Ordway, Grummett and Hazlewood do the lead story; four short preview segments, one per regular team, introduce the four new Supermen."
+    },
+    {
+      "key": "act687",
+      "series": "Action Comics",
+      "volume_year": 1938,
+      "number": "687",
+      "issue_title": "Born Again",
+      "on_sale": "1993-04-27",
+      "cover_date": "1993-06",
+      "writers": [
+        "Roger Stern"
+      ],
+      "artists": [
+        "Jackson Guice (pencils)",
+        "Denis Rodier (inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 17,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Action_Comics_Vol_1_687",
+        "https://dc.fandom.com/wiki/Reign_of_the_Supermen",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/53075/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=705"
+      ],
+      "note": "Shipped the same day as Man of Steel #22, Superman #78 and Adventures #501."
+    },
+    {
+      "key": "mos22",
+      "series": "Superman: The Man of Steel",
+      "volume_year": 1991,
+      "number": "22",
+      "issue_title": "Steel",
+      "on_sale": "1993-04-27",
+      "cover_date": "1993-06",
+      "writers": [
+        "Louise Simonson"
+      ],
+      "artists": [
+        "Jon Bogdanove (pencils)",
+        "Dennis Janke (inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 18,
+      "verification": "verified",
+      "sources": [
+        "https://www.dcuniverseinfinite.com/collections/death-of-superman",
+        "https://dc.fandom.com/wiki/Superman:_The_Man_of_Steel_Vol_1_22",
+        "https://dc.fandom.com/wiki/Reign_of_the_Supermen",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/53187/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27984"
+      ]
+    },
+    {
+      "key": "sup78",
+      "series": "Superman",
+      "volume_year": 1987,
+      "number": "78",
+      "issue_title": "Alive",
+      "on_sale": "1993-04-27",
+      "cover_date": "1993-06",
+      "writers": [
+        "Dan Jurgens"
+      ],
+      "artists": [
+        "Dan Jurgens (pencils)",
+        "Brett Breeding (inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 19,
+      "verification": "verified",
+      "sources": [
+        "https://www.dcuniverseinfinite.com/collections/death-of-superman",
+        "https://dc.fandom.com/wiki/Superman_Vol_2_78",
+        "https://dc.fandom.com/wiki/Reign_of_the_Supermen",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/87733/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27209"
+      ]
+    },
+    {
+      "key": "adv501",
+      "series": "Adventures of Superman",
+      "volume_year": 1987,
+      "number": "501",
+      "issue_title": "The Adventures of Superman... When He Was a Boy!",
+      "on_sale": "1993-04-27",
+      "cover_date": "1993-06",
+      "writers": [
+        "Karl Kesel"
+      ],
+      "artists": [
+        "Tom Grummett (pencils)",
+        "Doug Hazlewood (inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 20,
+      "verification": "verified",
+      "sources": [
+        "https://www.dcuniverseinfinite.com/collections/death-of-superman",
+        "https://dc.fandom.com/wiki/Adventures_of_Superman_Vol_1_501",
+        "https://dc.fandom.com/wiki/Reign_of_the_Supermen",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/53210/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=1690"
+      ],
+      "note": "Printed cover date: Late June 1993."
+    },
+    {
+      "key": "act689",
+      "series": "Action Comics",
+      "volume_year": 1938,
+      "number": "689",
+      "issue_title": "Who Is the Hero True?",
+      "on_sale": "1993-06-08",
+      "cover_date": "1993-07",
+      "writers": [
+        "Roger Stern"
+      ],
+      "artists": [
+        "Jackson Guice (pencils)",
+        "Denis Rodier (inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 21,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Action_Comics_Vol_1_689",
+        "https://superman.fandom.com/wiki/Reign_of_the_Supermen",
+        "https://www.comics.org/issue/53371/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=709"
+      ],
+      "note": "Printed cover date: Late July 1993."
+    },
+    {
+      "key": "sup80",
+      "series": "Superman",
+      "volume_year": 1987,
+      "number": "80",
+      "issue_title": "Deadly Alliance",
+      "on_sale": "1993-06-22",
+      "cover_date": "1993-08",
+      "writers": [
+        "Dan Jurgens"
+      ],
+      "artists": [
+        "Dan Jurgens (pencils)",
+        "Brett Breeding (inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 22,
+      "verification": "verified",
+      "sources": [
+        "https://www.dcuniverseinfinite.com/collections/death-of-superman",
+        "https://dc.fandom.com/wiki/Superman_Vol_2_80",
+        "https://superman.fandom.com/wiki/Reign_of_the_Supermen",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/87735/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27213"
+      ]
+    },
+    {
+      "key": "mos25",
+      "series": "Superman: The Man of Steel",
+      "volume_year": 1991,
+      "number": "25",
+      "issue_title": "The Return!",
+      "on_sale": "1993-07-13",
+      "cover_date": "1993-09",
+      "writers": [
+        "Louise Simonson"
+      ],
+      "artists": [
+        "Jon Bogdanove (pencils)",
+        "Dennis Janke (inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 23,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman:_The_Man_of_Steel_Vol_1_25",
+        "https://superman.fandom.com/wiki/Reign_of_the_Supermen",
+        "https://www.comics.org/issue/53674/",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27989"
+      ]
+    },
+    {
+      "key": "sup82",
+      "series": "Superman",
+      "volume_year": 1987,
+      "number": "82",
+      "on_sale": "1993-08-24",
+      "cover_date": "1993-10",
+      "writers": [
+        "Dan Jurgens"
+      ],
+      "artists": [
+        "Dan Jurgens (pencils)",
+        "Brett Breeding (inks)",
+        "Pete Berardi (ink assist, per GCD)"
+      ],
+      "role": "epilogue",
+      "reading_order": 24,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman_Vol_2_82",
+        "https://buttondown.com/superman86to99/archive/superman-82-october-1993/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/87737/",
+        "https://www.comics.org/api/issue/87737/?format=json",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27215"
+      ],
+      "note": "No printed story title (Back for Good! is cover text). DC's app gives a wrong September date. GCD credits Pete Berardi with ink assists."
+    },
+    {
+      "key": "adv505",
+      "series": "Adventures of Superman",
+      "volume_year": 1987,
+      "number": "505",
+      "issue_title": "Reign of the Superman!",
+      "on_sale": "1993-08-31",
+      "cover_date": "1993-10",
+      "writers": [
+        "Karl Kesel"
+      ],
+      "artists": [
+        "Tom Grummett (pencils)",
+        "Doug Hazlewood (inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 25,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Adventures_of_Superman_Vol_1_505",
+        "https://buttondown.com/superman86to99/archive/adventures-of-superman-505-october-1993/",
+        "https://superman.fandom.com/wiki/Reign_of_the_Supermen",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comics.org/issue/53731/",
+        "https://www.comics.org/api/issue/53731/?format=json",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=1691"
+      ]
+    },
+    {
+      "key": "hp1",
+      "series": "Superman/Doomsday: Hunter/Prey",
+      "volume_year": 1994,
+      "number": "1",
+      "on_sale": "1994-04-12",
+      "writers": [
+        "Dan Jurgens"
+      ],
+      "artists": [
+        "Dan Jurgens (layouts)",
+        "Brett Breeding (finished art)",
+        "Gregory Wright (colors)"
+      ],
+      "role": "epilogue",
+      "reading_order": 26,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman/Doomsday:_Hunter/Prey_Vol_1_1",
+        "https://dcuguide.com/Superman/Doomsday:_Hunter/Prey_1",
+        "https://buttondown.com/superman86to99/archive/supermandoomsday-hunterprey-1-april-1994/",
+        "https://en.wikipedia.org/wiki/Superman/Doomsday:_Hunter/Prey",
+        "https://www.comics.org/issue/55029/",
+        "https://www.comics.org/api/issue/55029/?format=json",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27664"
+      ],
+      "note": "No month on the cover. Book One is the cover label, not a story title."
+    },
+    {
+      "key": "hp2",
+      "series": "Superman/Doomsday: Hunter/Prey",
+      "volume_year": 1994,
+      "number": "2",
+      "on_sale": "1994-05-10",
+      "writers": [
+        "Dan Jurgens"
+      ],
+      "artists": [
+        "Dan Jurgens (layouts)",
+        "Brett Breeding (finished art)",
+        "Gregory Wright (colors)"
+      ],
+      "role": "epilogue",
+      "reading_order": 27,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman/Doomsday:_Hunter/Prey_Vol_1_2",
+        "https://dcuguide.com/Superman/Doomsday:_Hunter/Prey_2",
+        "https://buttondown.com/superman86to99/archive/supermandoomsday-hunterprey-2-may-1994/",
+        "https://en.wikipedia.org/wiki/Superman/Doomsday:_Hunter/Prey",
+        "https://www.comics.org/issue/55122/",
+        "https://www.comics.org/api/issue/55122/?format=json",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27665"
+      ],
+      "note": "No month on the cover. Book Two is the cover label."
+    },
+    {
+      "key": "hp3",
+      "series": "Superman/Doomsday: Hunter/Prey",
+      "volume_year": 1994,
+      "number": "3",
+      "on_sale": "1994-06-07",
+      "writers": [
+        "Dan Jurgens"
+      ],
+      "artists": [
+        "Dan Jurgens (layouts)",
+        "Brett Breeding (finished art)",
+        "Gregory Wright (colors)"
+      ],
+      "role": "epilogue",
+      "reading_order": 28,
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman/Doomsday:_Hunter/Prey_Vol_1_3",
+        "https://dcuguide.com/Superman/Doomsday:_Hunter/Prey_3",
+        "https://buttondown.com/superman86to99/archive/supermandoomsday-hunterprey-3-june-1994/",
+        "https://en.wikipedia.org/wiki/Superman/Doomsday:_Hunter/Prey",
+        "https://www.comics.org/issue/55185/",
+        "https://www.comics.org/api/issue/55185/?format=json",
+        "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27666"
+      ],
+      "note": "No month on the cover. Book Three is the cover label. DC's app gives a wrong May date."
+    }
+  ],
+  "story_beats": [
+    {
+      "id": "dos92-mos17-b01",
+      "issue": "mos17",
+      "text": "The last page of an unrelated Underworlders story cuts away to a gloved fist hammering on a metal wall somewhere far underground. Nobody in the issue sees it, and nothing explains it.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "doomsday"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman:_The_Man_of_Steel_Vol_1_17",
+        "https://buttondown.com/superman86to99/archive/superman-the-man-of-steel-17-november-1992/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ],
+      "sets_up": [
+        "dos92-act683-b01"
+      ]
+    },
+    {
+      "id": "dos92-act683-b01",
+      "issue": "act683",
+      "text": "The same fist closes Superman #73, Adventures of Superman #496 and this issue, one book a week, and the wall gives a little more each time until the spiked knuckles break through here.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "doomsday"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman:_The_Man_of_Steel_Vol_1_18",
+        "https://buttondown.com/superman86to99/archive/superman-73-november-1992/",
+        "https://buttondown.com/superman86to99/archive/action-comics-683-november-1992/",
+        "https://www.comics.org/issue/51997/"
+      ],
+      "sets_up": [
+        "dos92-mos18-b01"
+      ]
+    },
+    {
+      "id": "dos92-mos18-b01",
+      "issue": "mos18",
+      "text": "A giant in a green containment suit finally smashes out of his buried prison in Ohio and wanders off wrecking whatever he finds, even crushing a little bird for no reason at all. Superman is busy under Metropolis ending the Underworlders' revolt and has no idea.",
+      "kinds": [
+        "setup",
+        "set_piece"
+      ],
+      "picture": "A bound giant in a green suit punches out of a buried vault in Ohio.",
+      "cast": [
+        "doomsday",
+        "superman",
+        "underworlders",
+        "ohio"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman:_The_Man_of_Steel_Vol_1_18",
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://buttondown.com/superman86to99/archive/superman-the-man-of-steel-18-december-1992/"
+      ]
+    },
+    {
+      "id": "dos92-jla69-b01",
+      "issue": "jla69",
+      "text": "Justice League America follows a line of wrecked trucks across Ohio to the creature. He knocks Blue Beetle's flying Bug out of the air with a tree trunk, and the heroes learn one at a time that he can take them apart with a single free hand.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Doomsday spears Blue Beetle's flying Bug out of the Ohio sky with a tree trunk.",
+      "cast": [
+        "doomsday",
+        "blue-beetle",
+        "justice-league-america",
+        "ohio"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Justice_League_America_Vol_1_69",
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://buttondown.com/superman86to99/archive/justice-league-america-69-december-1992/",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)"
+      ],
+      "counterpoint": "This was the early-1990s Justice League America roster (Blue Beetle, Booster Gold, Guy Gardner, Fire, Ice, Maxima, Bloodwynd), not Batman or Wonder Woman."
+    },
+    {
+      "id": "dos92-jla69-b02",
+      "issue": "jla69",
+      "text": "Blue Beetle is beaten within an inch of his life, Bloodwynd is smashed through an oil tank and Guy Gardner falls. The last hero he swats away in this issue is Booster Gold, punched far up into the sky; Ice and Maxima are still on their feet at the end.",
+      "kinds": [
+        "fight",
+        "feat"
+      ],
+      "cast": [
+        "doomsday",
+        "blue-beetle",
+        "bloodwynd",
+        "guy-gardner",
+        "booster-gold",
+        "ice",
+        "maxima"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Justice_League_America_Vol_1_69",
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://buttondown.com/superman86to99/archive/justice-league-america-69-december-1992/",
+        "https://www.boosterrific.com/comics/issues/jli1069/Justice-League-America-Volume-1-Issue-69",
+        "https://dc.fandom.com/wiki/Superman_Vol_2_74"
+      ],
+      "safe_framing": "Show Blue Beetle's goggles in the dirt and the League's faces, never the beating itself."
+    },
+    {
+      "id": "dos92-jla69-b03",
+      "issue": "jla69",
+      "text": "While the League fights, Superman is a guest on Cat Grant's TV show, answering teenagers' questions. Lead only: one blog says a girl asks what frightens him and he answers that dying does. Read the page before any script uses it.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "superman",
+        "cat-grant"
+      ],
+      "verification": "unverified",
+      "sources": [
+        "https://buttondown.com/superman86to99/archive/justice-league-america-69-december-1992/",
+        "https://dc.fandom.com/wiki/Justice_League_America_Vol_1_69"
+      ]
+    },
+    {
+      "id": "dos92-jla69-b04",
+      "issue": "jla69",
+      "text": "A news flash about the Ohio battle cuts the show short. Superman flies out and catches the falling Booster Gold, and Booster, shaken, likens the creature to doomsday itself, which becomes the nameless monster's name from then on.",
+      "kinds": [
+        "reveal",
+        "set_piece"
+      ],
+      "picture": "Superman catches Booster Gold as he tumbles out of the sky over Ohio.",
+      "cast": [
+        "superman",
+        "booster-gold",
+        "doomsday"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Justice_League_America_Vol_1_69",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)",
+        "https://buttondown.com/superman86to99/archive/justice-league-america-69-december-1992/"
+      ]
+    },
+    {
+      "id": "dos92-sup74-b01",
+      "issue": "sup74",
+      "text": "Ice is flung into the Anderson family's kitchen. Superman meets Doomsday at last, takes a punch to the stomach, then a kick he never sees coming that drives him through the house, which caves in with Mitch's mother and baby sister inside.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Superman is kicked backward through a family house as it caves in.",
+      "cast": [
+        "doomsday",
+        "superman",
+        "ice",
+        "mitch-anderson"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman_Vol_2_74",
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://buttondown.com/superman86to99/archive/superman-74-december-1992/"
+      ]
+    },
+    {
+      "id": "dos92-sup74-b02",
+      "issue": "sup74",
+      "text": "Superman and the Leaguers still standing pour every energy blast they have into Doomsday until Fire and Booster are drained. All the barrage does is burn off his last restraint: both arms are free now, and he shreds Booster Gold's power suit.",
+      "kinds": [
+        "reveal",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Every hero's beam hits Doomsday at once; his last strap burns away.",
+      "cast": [
+        "doomsday",
+        "superman",
+        "fire",
+        "guy-gardner",
+        "booster-gold",
+        "bloodwynd"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman_Vol_2_74",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)",
+        "https://buttondown.com/superman86to99/archive/superman-74-december-1992/"
+      ]
+    },
+    {
+      "id": "dos92-sup74-b03",
+      "issue": "sup74",
+      "text": "Doomsday jerks Bloodwynd aside mid eye-blast, the beam splits a gas line, and the wrecked house goes up in flames with the Andersons and the fallen heroes inside. Doomsday bounds off, and Superman has to pick between chasing him and going back for the family.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "doomsday",
+        "superman",
+        "bloodwynd",
+        "mitch-anderson"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman_Vol_2_74",
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://buttondown.com/superman86to99/archive/superman-74-december-1992/"
+      ],
+      "sets_up": [
+        "dos92-adv497-b01"
+      ]
+    },
+    {
+      "id": "dos92-adv497-b01",
+      "issue": "adv497",
+      "text": "Superman refuses to pick. He drives Doomsday far down out of the way to win a few minutes, carries the Andersons and the hurt Leaguers out of the fire, and flies straight back after him. A military helicopter joins in.",
+      "kinds": [
+        "turn",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Superman carries the Anderson family out of a burning house in Ohio.",
+      "cast": [
+        "superman",
+        "doomsday",
+        "mitch-anderson",
+        "booster-gold",
+        "fire",
+        "guy-gardner"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://buttondown.com/superman86to99/archive/adventures-of-superman-497-december-1992/",
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://www.boosterrific.com/comics/issues/adv1497/The-Adventures-of-Superman-Volume-1-Issue-497",
+        "https://dcuguide.com/Adventures_of_Superman_497"
+      ]
+    },
+    {
+      "id": "dos92-adv497-b02",
+      "issue": "adv497",
+      "text": "Back in Metropolis, Lex Luthor, posing as his own heir, talks Supergirl into staying home, and Lois drags Jimmy into the Daily Planet helicopter to chase the story.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "lex-luthor",
+        "supergirl",
+        "lois-lane",
+        "jimmy-olsen",
+        "metropolis"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://buttondown.com/superman86to99/archive/adventures-of-superman-497-december-1992/",
+        "https://dc.fandom.com/wiki/Adventures_of_Superman_Vol_1_497",
+        "https://dc.fandom.com/wiki/Death_of_Superman"
+      ],
+      "sets_up": [
+        "dos92-mos19-b02",
+        "dos92-sup75-b01"
+      ]
+    },
+    {
+      "id": "dos92-adv497-b03",
+      "issue": "adv497",
+      "text": "Maxima rejoins the fight and plays it like a sport, putting bystanders at risk, and at one point her punch lands on Superman. A light pole she rips loose sets fuel in the street alight, and the blast knocks both of them out while Doomsday strolls away.",
+      "kinds": [
+        "fight"
+      ],
+      "cast": [
+        "maxima",
+        "superman",
+        "doomsday"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://buttondown.com/superman86to99/archive/adventures-of-superman-497-december-1992/",
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://www.comicsbeat.com/the-never-ending-battle-18-the-adventures-of-superman-497/"
+      ]
+    },
+    {
+      "id": "dos92-adv497-b04",
+      "issue": "adv497",
+      "text": "Guardian turns up after the damage is done, and a battered Superman decides this is a fight only he can finish.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "superman",
+        "guardian"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://buttondown.com/superman86to99/archive/adventures-of-superman-497-december-1992/",
+        "https://dc.fandom.com/wiki/Adventures_of_Superman_Vol_1_497",
+        "https://dc.fandom.com/wiki/Death_of_Superman"
+      ],
+      "sets_up": [
+        "dos92-mos19-b04"
+      ]
+    },
+    {
+      "id": "dos92-act684-b01",
+      "issue": "act684",
+      "text": "Doomsday levels an overpass and throws a car, with its driver still inside, high into the air, so Superman has to break off and catch it while the fight keeps rolling east.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "A car spins high over a smashed overpass as Superman races to catch it.",
+      "cast": [
+        "doomsday",
+        "superman"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://buttondown.com/superman86to99/archive/action-comics-684-december-1992/",
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://www.comicsbeat.com/the-never-ending-battle-action-comics-684/"
+      ]
+    },
+    {
+      "id": "dos92-act684-b02",
+      "issue": "act684",
+      "text": "In a Lex-Mart store, Doomsday stops in front of a TV showing an ad for a wrestling event in Metropolis and fixes on the city's name. A monster that was smashing at random now has somewhere to go.",
+      "kinds": [
+        "reveal",
+        "turn",
+        "set_piece"
+      ],
+      "picture": "Doomsday halts in a store aisle, staring at a TV ad for Metropolis.",
+      "cast": [
+        "doomsday",
+        "lex-mart",
+        "metropolis"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://buttondown.com/superman86to99/archive/action-comics-684-december-1992/",
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comicsbeat.com/the-never-ending-battle-action-comics-684/"
+      ],
+      "sets_up": [
+        "dos92-mos19-b01"
+      ]
+    },
+    {
+      "id": "dos92-act684-b03",
+      "issue": "act684",
+      "text": "To keep him away from the city, Superman hurls Doomsday into what looks like a forest but is the Habitat, the tree city beside Project Cadmus's mountain base. The trees come down on both of them and on Guardian too, but Doomsday shrugs off the wreck and bounds on toward Metropolis.",
+      "kinds": [
+        "fight",
+        "feat"
+      ],
+      "cast": [
+        "doomsday",
+        "superman",
+        "guardian",
+        "cadmus"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://buttondown.com/superman86to99/archive/action-comics-684-december-1992/",
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://dc.fandom.com/wiki/Action_Comics_Vol_1_684"
+      ]
+    },
+    {
+      "id": "dos92-mos19-b01",
+      "issue": "mos19",
+      "text": "Doomsday reaches Metropolis and the whole city fights back: the Special Crimes Unit opens fire, Cadmus sends troopers who fly, and Professor Hamilton and Bibbo blast him with an enormous laser cannon. Nothing stops him.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Bibbo and Professor Hamilton fire a giant laser cannon down a Metropolis street.",
+      "cast": [
+        "doomsday",
+        "special-crimes-unit",
+        "maggie-sawyer",
+        "dan-turpin",
+        "cadmus",
+        "emil-hamilton",
+        "bibbo",
+        "metropolis"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://buttondown.com/superman86to99/archive/superman-the-man-of-steel-19-january-1993/",
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ],
+      "counterpoint": "Sources disagree on whether the cannon hurt him at all; only say it did not stop him."
+    },
+    {
+      "id": "dos92-mos19-b02",
+      "issue": "mos19",
+      "text": "Supergirl finally ignores Lex and flies in to help. One blow to the head knocks her shape-shifting body out of form and out of the fight.",
+      "kinds": [
+        "fight",
+        "feat"
+      ],
+      "cast": [
+        "doomsday",
+        "supergirl",
+        "lex-luthor"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://buttondown.com/superman86to99/archive/superman-the-man-of-steel-19-january-1993/",
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comicsbeat.com/the-never-ending-battle-superman-the-man-of-steel-19",
+        "https://www.comicsbeat.com/the-never-ending-battle-the-adventures-of-superman-498/"
+      ],
+      "safe_framing": "Show the impact flash and Supergirl reeling away, not her body losing its shape."
+    },
+    {
+      "id": "dos92-mos19-b03",
+      "issue": "mos19",
+      "text": "Smashing down into the tunnels under the city, Doomsday frees three alien prisoners left over from the Underworlders' failed uprising. When their leader tries to recruit him, he kills all three in a matter of seconds.",
+      "kinds": [
+        "fight",
+        "death"
+      ],
+      "cast": [
+        "doomsday",
+        "underworlders"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman:_The_Man_of_Steel_Vol_1_19",
+        "https://buttondown.com/superman86to99/archive/superman-the-man-of-steel-19-january-1993/",
+        "https://www.comicsbeat.com/the-never-ending-battle-superman-the-man-of-steel-19"
+      ],
+      "safe_framing": "Cut away on the first blow and come back to an empty tunnel."
+    },
+    {
+      "id": "dos92-mos19-b04",
+      "issue": "mos19",
+      "text": "Bleeding, buried under falling buildings and gouged by Doomsday's bone spurs, Superman makes up his mind to stop the monster even if it costs his life. The pages are down to two panels each now, counting toward the end.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "superman",
+        "doomsday"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://buttondown.com/superman86to99/archive/superman-the-man-of-steel-19-january-1993/",
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://dc.fandom.com/wiki/Doomsday_(New_Earth)",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ],
+      "sets_up": [
+        "dos92-sup75-b03"
+      ],
+      "safe_framing": "Show the torn cape and the cracked street, not the wounds."
+    },
+    {
+      "id": "dos92-sup75-b01",
+      "issue": "sup75",
+      "text": "Every page is one big splash now. Doomsday flings Superman into the news helicopters circling overhead; Superman brings the Daily Planet chopper down safely, shares a last kiss with Lois, and throws himself back into the fight.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Superman lowers the Daily Planet helicopter to safety while Lois watches from inside.",
+      "cast": [
+        "superman",
+        "doomsday",
+        "lois-lane",
+        "jimmy-olsen",
+        "cat-grant",
+        "daily-planet"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman_Vol_2_75",
+        "https://buttondown.com/superman86to99/archive/superman-75-january-1993/",
+        "https://dc.fandom.com/wiki/Death_of_Superman"
+      ]
+    },
+    {
+      "id": "dos92-sup75-b02",
+      "issue": "sup75",
+      "text": "Doomsday hammers Superman down into the street. Superman bursts back up from under him, hits him with heat vision at full power, and the two pound on each other on the street by the Daily Planet, hitting so hard that the shock of each punch blows out windows; Superman's ripped cape ends up caught on the wreckage.",
+      "kinds": [
+        "fight",
+        "set_piece"
+      ],
+      "picture": "Superman and Doomsday trade punches outside the Daily Planet as windows burst.",
+      "cast": [
+        "superman",
+        "doomsday",
+        "lois-lane",
+        "daily-planet"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman_Vol_2_75",
+        "https://buttondown.com/superman86to99/archive/superman-75-january-1993/",
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ]
+    },
+    {
+      "id": "dos92-sup75-b03",
+      "issue": "sup75",
+      "text": "Each throws one last all-out punch at the same moment. Both punches land and both fall: the exchange kills Doomsday and leaves Superman dying.",
+      "kinds": [
+        "climax",
+        "feat",
+        "death",
+        "set_piece"
+      ],
+      "picture": "Superman and Doomsday land their last punches at the same instant in the ruined street.",
+      "cast": [
+        "superman",
+        "doomsday"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman_Vol_2_75",
+        "https://buttondown.com/superman86to99/archive/superman-75-january-1993/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)"
+      ],
+      "sets_up": [
+        "dos92-hp1-b01"
+      ],
+      "counterpoint": "Neither won: the same exchange killed both, so neither side can claim a clean win from it."
+    },
+    {
+      "id": "dos92-sup75-b04",
+      "issue": "sup75",
+      "text": "Lois holds Superman in the rubble and he dies in her arms. Ice and Bloodwynd arrive too late, the Kents watch it on television in Smallville, and the issue ends on a fold-out spread of Lois with his body.",
+      "kinds": [
+        "death",
+        "set_piece"
+      ],
+      "picture": "Lois kneels in the rubble holding Superman; his torn cape hangs on the wreckage.",
+      "cast": [
+        "superman",
+        "lois-lane",
+        "ice",
+        "bloodwynd",
+        "jonathan-kent",
+        "martha-kent"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman_Vol_2_75",
+        "https://buttondown.com/superman86to99/archive/superman-75-january-1993/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ],
+      "safe_framing": "Frame Lois and the torn cape; keep wounds and blood out of shot."
+    },
+    {
+      "id": "dos92-adv498-b01",
+      "issue": "adv498",
+      "text": "Funeral for a Friend begins. Guardian tries CPR, and paramedics shock Superman's heart again and again, turning the setting up until it can go no higher. Nothing works, and Superman is dead.",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "superman",
+        "guardian",
+        "lois-lane"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Adventures_of_Superman_Vol_1_498",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comicsbeat.com/the-never-ending-battle-the-adventures-of-superman-498/"
+      ]
+    },
+    {
+      "id": "dos92-mos20-b01",
+      "issue": "mos20",
+      "text": "Across Justice League America #70 and this issue, heroes everywhere put on black armbands bearing the S, and Metropolis holds a public funeral procession joined by teams from all over the DC Universe.",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "justice-league-america",
+        "lois-lane",
+        "jimmy-olsen",
+        "metropolis"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://dc.fandom.com/wiki/Justice_League_America_Vol_1_70",
+        "https://dc.fandom.com/wiki/Superman:_The_Man_of_Steel_Vol_1_20",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ]
+    },
+    {
+      "id": "dos92-sup77-b01",
+      "issue": "sup77",
+      "text": "Superman #76 ended by revealing that Cadmus, run by Paul Westfield, had tunnelled into the tomb and taken the body to clone it. Here Supergirl flies Lois to Cadmus, breaks in and carries the body back to its crypt, while in Smallville Jonathan Kent's heart gives out and he flatlines.",
+      "kinds": [
+        "aftermath",
+        "turn"
+      ],
+      "cast": [
+        "paul-westfield",
+        "cadmus",
+        "supergirl",
+        "lois-lane",
+        "jonathan-kent",
+        "martha-kent"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman_Vol_2_76",
+        "https://dc.fandom.com/wiki/Superman_Vol_2_77",
+        "https://www.comicsbeat.com/the-never-ending-battle-the-adventures-of-superman-499/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ],
+      "sets_up": [
+        "dos92-adv500-b01"
+      ]
+    },
+    {
+      "id": "dos92-adv500-b01",
+      "issue": "adv500",
+      "text": "In a near-death vision, Jonathan Kent finds his son's spirit on its way to the afterlife and hauls him back. In Metropolis, Lois finds the tomb empty.",
+      "kinds": [
+        "return",
+        "reveal"
+      ],
+      "cast": [
+        "jonathan-kent",
+        "superman",
+        "lois-lane"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://dc.fandom.com/wiki/Adventures_of_Superman_Vol_1_500",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ]
+    },
+    {
+      "id": "dos92-adv501-b01",
+      "issue": "adv501",
+      "text": "Reign of the Supermen: four newcomers wear the S at once, a cold visored Last Son of Krypton (the Eradicator), the armored Steel, a half-machine Cyborg Superman who claims to be the real one, and a cocky teenage clone soon called Superboy. Their first full chapters are Action #687, Man of Steel #22, Superman #78 and this issue; Adventures #500 previewed all four.",
+      "kinds": [
+        "reveal",
+        "turn",
+        "set_piece"
+      ],
+      "picture": "Four new Supermen over Metropolis: a visored loner, armor, a cyborg and a teen.",
+      "cast": [
+        "eradicator",
+        "steel",
+        "cyborg-superman",
+        "superboy"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://dc.fandom.com/wiki/Reign_of_the_Supermen",
+        "https://www.cbr.com/death-of-superman-breakdown-dc/"
+      ]
+    },
+    {
+      "id": "dos92-act689-b01",
+      "issue": "act689",
+      "text": "In the Fortress of Solitude the Kryptonian regeneration matrix opens, and a man who looks like Superman, dressed in black Kryptonian clothes, steps out.",
+      "kinds": [
+        "return",
+        "set_piece"
+      ],
+      "picture": "A Superman look-alike in black steps out of a glowing pod in the Fortress.",
+      "cast": [
+        "superman",
+        "regeneration-matrix",
+        "fortress-of-solitude"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Action_Comics_Vol_1_689",
+        "https://superman.fandom.com/wiki/Reign_of_the_Supermen",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.comicsbeat.com/the-never-ending-battle-action-comics-689/",
+        "https://ifanboy.com/articles/dc-histories-the-death-and-return-of-superman/"
+      ],
+      "sets_up": [
+        "dos92-mos25-b01"
+      ]
+    },
+    {
+      "id": "dos92-sup80-b01",
+      "issue": "sup80",
+      "text": "The Cyborg Superman shows whose side he is on: a giant warship bombs Coast City off the map while he knocks the Eradicator out of the way, and machines start building Engine City in the crater. The ship's captain, Mongul, kneels to the Cyborg, and Metropolis is next.",
+      "kinds": [
+        "reveal",
+        "turn",
+        "set_piece"
+      ],
+      "picture": "A giant warship bombs Coast City as the Cyborg Superman knocks the Eradicator aside.",
+      "cast": [
+        "cyborg-superman",
+        "mongul",
+        "eradicator",
+        "coast-city"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman_Vol_2_80",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://www.cbr.com/death-of-superman-breakdown-dc/",
+        "https://www.comicsbeat.com/the-never-ending-battle-superman-80/"
+      ],
+      "sets_up": [
+        "dos92-sup82-b01"
+      ]
+    },
+    {
+      "id": "dos92-mos25-b01",
+      "issue": "mos25",
+      "text": "A huge armored figure walks along the sea floor and climbs out of the bay, and Supergirl and Steel bring it down near the airport. Superboy arrives with news that the Cyborg and Mongul will strike Metropolis next. Out of the armor drops a long-haired man in black who looks like Superman: the real one, still without his powers, and he vows to stop them.",
+      "kinds": [
+        "return",
+        "turn"
+      ],
+      "cast": [
+        "superman",
+        "steel",
+        "supergirl",
+        "superboy"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman:_The_Man_of_Steel_Vol_1_25",
+        "https://superman.fandom.com/wiki/Reign_of_the_Supermen",
+        "https://www.comicsbeat.com/the-never-ending-battle-action-comics-690-and-superman-the-man-of-steel-25/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ]
+    },
+    {
+      "id": "dos92-sup82-b01",
+      "issue": "sup82",
+      "text": "At Engine City's Kryptonite-powered core, the Cyborg Superman turns a burst of Kryptonite radiation on Superman. The Eradicator steps into its path, and the radiation that passes through him gives Superman all his powers back. Superman smashes the Cyborg apart, and Supergirl reshapes his ragged black bodysuit into the classic costume.",
+      "kinds": [
+        "climax",
+        "return",
+        "set_piece"
+      ],
+      "picture": "The Eradicator steps into a green blast meant for Superman inside a giant engine.",
+      "cast": [
+        "superman",
+        "eradicator",
+        "cyborg-superman",
+        "supergirl",
+        "steel",
+        "superboy"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman_Vol_2_82",
+        "https://buttondown.com/superman86to99/archive/superman-82-october-1993/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ]
+    },
+    {
+      "id": "dos92-adv505-b01",
+      "issue": "adv505",
+      "text": "Superman flies home to Lois in Metropolis, and the city sees him back on the job.",
+      "kinds": [
+        "aftermath",
+        "return"
+      ],
+      "cast": [
+        "superman",
+        "lois-lane",
+        "maggie-sawyer",
+        "metropolis"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Adventures_of_Superman_Vol_1_505",
+        "https://buttondown.com/superman86to99/archive/adventures-of-superman-505-october-1993/",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ]
+    },
+    {
+      "id": "dos92-hp1-b01",
+      "issue": "hp1",
+      "text": "A space freighter hauls in a drifting asteroid with Doomsday bound to it. He wakes once he is aboard and kills the crew.",
+      "kinds": [
+        "return",
+        "death"
+      ],
+      "cast": [
+        "doomsday"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman/Doomsday:_Hunter/Prey_Vol_1_1",
+        "https://buttondown.com/superman86to99/archive/supermandoomsday-hunterprey-1-april-1994/",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)"
+      ],
+      "safe_framing": "Show the empty, wrecked bridge afterward, not the crew."
+    },
+    {
+      "id": "dos92-hp1-b02",
+      "issue": "hp1",
+      "text": "He runs wild on Apokolips with a tiny Cyborg Superman riding his shoulder. Darkseid's Omega Beams fail to stop him and Darkseid loses the fight; then Desaad opens a Boom Tube that pulls Doomsday away just before Superman, drawn there by nightmares, can follow.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Doomsday walks straight through Darkseid's Omega Beams on Apokolips.",
+      "cast": [
+        "doomsday",
+        "darkseid",
+        "desaad",
+        "cyborg-superman",
+        "superman",
+        "apokolips"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman/Doomsday:_Hunter/Prey_Vol_1_1",
+        "https://buttondown.com/superman86to99/archive/supermandoomsday-hunterprey-1-april-1994/",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)"
+      ],
+      "counterpoint": "Desaad teleports Doomsday away before it ends, so this shows Darkseid beaten in a brawl, not destroyed."
+    },
+    {
+      "id": "dos92-hp2-b01",
+      "issue": "hp2",
+      "text": "Waverider shows Superman the origin. On a savage prehistoric world, the scientist Bertron left an infant out to die, grew a tougher clone from what remained, and repeated it for decades until the creature could survive anything. The pain of every one of those deaths, passed down in its genes, left it mad with hate. It killed Bertron, escaped into space, and was finally killed on the planet Calaton, whose rulers chained the body and launched it away; it ended up buried deep inside Earth.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "doomsday",
+        "bertron",
+        "waverider",
+        "superman",
+        "calaton"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman/Doomsday:_Hunter/Prey_Vol_1_2",
+        "https://buttondown.com/superman86to99/archive/supermandoomsday-hunterprey-2-may-1994/",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)"
+      ],
+      "sets_up": [
+        "dos92-hp3-b01"
+      ],
+      "safe_framing": "Show the lab and the cloning tanks, never the infant's deaths."
+    },
+    {
+      "id": "dos92-hp3-b01",
+      "issue": "hp3",
+      "text": "Doomsday overpowers the Radiant, the energy being that killed him the first time, because whatever kills him once cannot kill him again.",
+      "kinds": [
+        "fight",
+        "feat"
+      ],
+      "cast": [
+        "doomsday",
+        "the-radiant"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman/Doomsday:_Hunter/Prey_Vol_1_3",
+        "https://buttondown.com/superman86to99/archive/supermandoomsday-hunterprey-3-june-1994/",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)"
+      ]
+    },
+    {
+      "id": "dos92-hp3-b02",
+      "issue": "hp3",
+      "text": "In the rematch, bone spikes shoot out of Doomsday's knuckles and pierce Superman's shoulder.",
+      "kinds": [
+        "fight",
+        "feat"
+      ],
+      "cast": [
+        "doomsday",
+        "superman"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman/Doomsday:_Hunter/Prey_Vol_1_3",
+        "https://buttondown.com/superman86to99/archive/supermandoomsday-hunterprey-3-june-1994/"
+      ],
+      "safe_framing": "Show the spikes sliding out, then cut to Superman's face, not the wound."
+    },
+    {
+      "id": "dos92-hp3-b03",
+      "issue": "hp3",
+      "text": "Waverider learns that the world where Doomsday was made was Krypton, long before humanlike Kryptonians ruled it.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "waverider",
+        "doomsday",
+        "krypton"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman/Doomsday:_Hunter/Prey_Vol_1_3",
+        "https://buttondown.com/superman86to99/archive/supermandoomsday-hunterprey-3-june-1994/",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)"
+      ]
+    },
+    {
+      "id": "dos92-hp3-b04",
+      "issue": "hp3",
+      "text": "Even with weapons from a Mother Box, Superman cannot beat him in a straight fight. So he uses the Mother Box and Waverider's time device to dump Doomsday at the end of time, where entropy destroys him.",
+      "kinds": [
+        "climax",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Superman and Waverider send Doomsday through time to its very end.",
+      "cast": [
+        "superman",
+        "doomsday",
+        "waverider",
+        "mother-box",
+        "end-of-time"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman/Doomsday:_Hunter/Prey_Vol_1_3",
+        "https://buttondown.com/superman86to99/archive/supermandoomsday-hunterprey-3-june-1994/",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)",
+        "https://dc.fandom.com/wiki/Superman_Vol_2_75",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ],
+      "counterpoint": "Superman won this round with borrowed time technology, not strength."
+    }
+  ],
+  "cast": [
+    {
+      "id": "superman",
+      "kind": "character",
+      "on_air_name": "Superman",
+      "version": "DC's post-1986 Clark Kent (Kal-El), engaged to Lois Lane",
+      "aliases": [
+        "Clark Kent",
+        "Kal-El",
+        "Man of Steel"
+      ],
+      "household_name": "Superman",
+      "wants": "To stop Doomsday before he reaches Metropolis without leaving anyone in his path behind.",
+      "look": "Classic red and blue suit; after the return, long hair and a black Kryptonian bodysuit until Supergirl remakes the costume."
+    },
+    {
+      "id": "doomsday",
+      "kind": "character",
+      "on_air_name": "Doomsday",
+      "version": "The original 1992 Doomsday; Hunter/Prey (1994) gives his origin",
+      "household_name": "Doomsday",
+      "wants": "Nothing anyone can name; he smashes whatever is near until a TV ad points him at Metropolis.",
+      "look": "A bone-spurred giant, first seen in a green containment suit with one arm strapped down.",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": false,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      },
+      "note": "Also seen in Batman v Superman (2016), Smallville and Superman & Lois. Many viewers now hear Doomsday as the title of Marvel's 2026 film, which is about Doctor Doom."
+    },
+    {
+      "id": "lois-lane",
+      "kind": "character",
+      "on_air_name": "Lois Lane",
+      "version": "Daily Planet reporter, Clark's fiancee, who knows his secret",
+      "household_name": "Lois Lane"
+    },
+    {
+      "id": "jimmy-olsen",
+      "kind": "character",
+      "on_air_name": "Jimmy Olsen",
+      "version": "Daily Planet photographer",
+      "household_name": "Jimmy Olsen"
+    },
+    {
+      "id": "lex-luthor",
+      "kind": "character",
+      "on_air_name": "Lex Luthor",
+      "version": "Lex Luthor passing himself off as his own heir",
+      "aliases": [
+        "Lex Luthor II"
+      ],
+      "household_name": "Lex Luthor",
+      "wants": "To keep Supergirl at his side and out of the fight.",
+      "note": "Has no hand in making Doomsday in these comics; see canon_cautions."
+    },
+    {
+      "id": "supergirl",
+      "kind": "character",
+      "on_air_name": "Supergirl",
+      "version": "Matrix, the shape-shifting Supergirl from a pocket universe, not Kara Zor-El",
+      "aliases": [
+        "Matrix"
+      ],
+      "household_name": "Supergirl",
+      "note": "The name is famous; this version is not."
+    },
+    {
+      "id": "jonathan-kent",
+      "kind": "character",
+      "on_air_name": "Jonathan Kent",
+      "version": "Superman's adoptive father in Smallville",
+      "aliases": [
+        "Pa Kent"
+      ],
+      "household_name": "Jonathan Kent"
+    },
+    {
+      "id": "martha-kent",
+      "kind": "character",
+      "on_air_name": "Martha Kent",
+      "version": "Superman's adoptive mother in Smallville",
+      "aliases": [
+        "Ma Kent"
+      ],
+      "household_name": "Martha Kent"
+    },
+    {
+      "id": "booster-gold",
+      "kind": "character",
+      "on_air_name": "Booster Gold",
+      "version": "Michael Jon Carter, Justice League America",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Justice League",
+        "link": "a member of the early-1990s Justice League"
+      },
+      "note": "The one who gives Doomsday his name."
+    },
+    {
+      "id": "blue-beetle",
+      "kind": "character",
+      "on_air_name": "Blue Beetle",
+      "version": "Ted Kord, Justice League America",
+      "aliases": [
+        "Ted Kord"
+      ],
+      "household_name": null,
+      "note": "Not Jaime Reyes from the 2023 film."
+    },
+    {
+      "id": "guy-gardner",
+      "kind": "character",
+      "on_air_name": "Guy Gardner",
+      "version": "Guy Gardner with a yellow power ring",
+      "household_name": null
+    },
+    {
+      "id": "fire",
+      "kind": "character",
+      "on_air_name": "Fire",
+      "version": "Beatriz da Costa",
+      "household_name": null
+    },
+    {
+      "id": "ice",
+      "kind": "character",
+      "on_air_name": "Ice",
+      "version": "Tora Olafsdotter",
+      "household_name": null
+    },
+    {
+      "id": "maxima",
+      "kind": "character",
+      "on_air_name": "Maxima",
+      "version": "Almeracian warrior queen",
+      "household_name": null
+    },
+    {
+      "id": "bloodwynd",
+      "kind": "character",
+      "on_air_name": "Bloodwynd",
+      "version": "Secretly J'onn J'onzz, the Martian Manhunter",
+      "aliases": [
+        "J'onn J'onzz"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Martian Manhunter",
+        "link": "the Martian Manhunter in disguise"
+      }
+    },
+    {
+      "id": "guardian",
+      "kind": "character",
+      "on_air_name": "Guardian",
+      "version": "Project Cadmus's clone of Jim Harper",
+      "household_name": null
+    },
+    {
+      "id": "mitch-anderson",
+      "kind": "character",
+      "on_air_name": "Mitch Anderson",
+      "version": "Ohio teenager whose home is wrecked",
+      "household_name": null
+    },
+    {
+      "id": "cat-grant",
+      "kind": "character",
+      "on_air_name": "Cat Grant",
+      "version": "TV host at WGBS",
+      "household_name": null
+    },
+    {
+      "id": "emil-hamilton",
+      "kind": "character",
+      "on_air_name": "Professor Hamilton",
+      "version": "Emil Hamilton, Superman's scientist friend",
+      "aliases": [
+        "Emil Hamilton"
+      ],
+      "household_name": null
+    },
+    {
+      "id": "bibbo",
+      "kind": "character",
+      "on_air_name": "Bibbo",
+      "version": "Bibbo Bibbowski, Superman's biggest fan",
+      "aliases": [
+        "Bibbo Bibbowski"
+      ],
+      "household_name": null
+    },
+    {
+      "id": "maggie-sawyer",
+      "kind": "character",
+      "on_air_name": "Maggie Sawyer",
+      "version": "Captain of the Metropolis Special Crimes Unit",
+      "household_name": null
+    },
+    {
+      "id": "dan-turpin",
+      "kind": "character",
+      "on_air_name": "Dan Turpin",
+      "version": "Metropolis Special Crimes Unit",
+      "household_name": null
+    },
+    {
+      "id": "paul-westfield",
+      "kind": "character",
+      "on_air_name": "Paul Westfield",
+      "version": "Head of Project Cadmus at the time",
+      "household_name": null
+    },
+    {
+      "id": "eradicator",
+      "kind": "character",
+      "on_air_name": "the Eradicator",
+      "version": "The visored Last Son of Krypton",
+      "aliases": [
+        "Last Son of Krypton"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Superman",
+        "link": "a cold Kryptonian stand-in who wears Superman's symbol"
+      }
+    },
+    {
+      "id": "steel",
+      "kind": "character",
+      "on_air_name": "Steel",
+      "version": "John Henry Irons",
+      "aliases": [
+        "John Henry Irons"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Superman",
+        "link": "an armored engineer who takes up Superman's symbol after he dies"
+      }
+    },
+    {
+      "id": "superboy",
+      "kind": "character",
+      "on_air_name": "Superboy",
+      "version": "Kon-El, the teenage Cadmus clone",
+      "aliases": [
+        "Kon-El"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Superman",
+        "link": "a teenage clone who calls himself the new Superman"
+      }
+    },
+    {
+      "id": "cyborg-superman",
+      "kind": "character",
+      "on_air_name": "the Cyborg Superman",
+      "version": "Hank Henshaw",
+      "aliases": [
+        "Hank Henshaw"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Superman",
+        "link": "a half-machine impostor who claims to be the real Superman"
+      },
+      "wants": "To be taken for the real Superman while he readies an attack on Metropolis."
+    },
+    {
+      "id": "mongul",
+      "kind": "character",
+      "on_air_name": "Mongul",
+      "version": "Warworld's ruler",
+      "household_name": null
+    },
+    {
+      "id": "darkseid",
+      "kind": "character",
+      "on_air_name": "Darkseid",
+      "version": "Ruler of Apokolips",
+      "household_name": "Darkseid"
+    },
+    {
+      "id": "desaad",
+      "kind": "character",
+      "on_air_name": "Desaad",
+      "version": "Darkseid's servant on Apokolips",
+      "household_name": null
+    },
+    {
+      "id": "waverider",
+      "kind": "character",
+      "on_air_name": "Waverider",
+      "version": "Time traveller from the Linear Men",
+      "household_name": null
+    },
+    {
+      "id": "bertron",
+      "kind": "character",
+      "on_air_name": "Bertron",
+      "version": "The alien scientist who made Doomsday",
+      "household_name": null
+    },
+    {
+      "id": "the-radiant",
+      "kind": "character",
+      "on_air_name": "the Radiant",
+      "version": "Energy being formed from Calaton's rulers; it killed Doomsday once",
+      "household_name": null
+    },
+    {
+      "id": "justice-league-america",
+      "kind": "team",
+      "on_air_name": "Justice League America",
+      "version": "The early-1990s roster that meets Doomsday first and loses",
+      "aliases": [
+        "Justice League"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Justice League",
+        "link": "the early-1990s Justice League roster, not the film lineup"
+      }
+    },
+    {
+      "id": "underworlders",
+      "kind": "team",
+      "on_air_name": "the Underworlders",
+      "version": "Outcasts and stranded aliens in the tunnels under Metropolis",
+      "household_name": null
+    },
+    {
+      "id": "special-crimes-unit",
+      "kind": "team",
+      "on_air_name": "the Special Crimes Unit",
+      "version": "The Metropolis police unit for super-powered threats",
+      "household_name": null
+    },
+    {
+      "id": "cadmus",
+      "kind": "place",
+      "on_air_name": "Project Cadmus",
+      "version": "Genetics lab inside a mountain outside Metropolis, with the Habitat tree city beside it",
+      "aliases": [
+        "the Habitat"
+      ],
+      "household_name": null
+    },
+    {
+      "id": "ohio",
+      "kind": "place",
+      "on_air_name": "Ohio",
+      "version": "Where Doomsday breaks out and fights the League",
+      "household_name": null
+    },
+    {
+      "id": "metropolis",
+      "kind": "place",
+      "on_air_name": "Metropolis",
+      "household_name": "Metropolis"
+    },
+    {
+      "id": "daily-planet",
+      "kind": "place",
+      "on_air_name": "the Daily Planet",
+      "version": "Superman dies in the street outside its building",
+      "household_name": "Daily Planet"
+    },
+    {
+      "id": "lex-mart",
+      "kind": "place",
+      "on_air_name": "a Lex-Mart store",
+      "version": "A LexCorp store where Doomsday sees the wrestling ad",
+      "household_name": null
+    },
+    {
+      "id": "fortress-of-solitude",
+      "kind": "place",
+      "on_air_name": "the Fortress of Solitude",
+      "household_name": "Fortress of Solitude"
+    },
+    {
+      "id": "regeneration-matrix",
+      "kind": "object",
+      "on_air_name": "the regeneration matrix",
+      "version": "Kryptonian machine in the Fortress that rebuilds Superman's body",
+      "household_name": null
+    },
+    {
+      "id": "coast-city",
+      "kind": "place",
+      "on_air_name": "Coast City",
+      "version": "Destroyed, then rebuilt as Engine City",
+      "aliases": [
+        "Engine City"
+      ],
+      "household_name": null
+    },
+    {
+      "id": "apokolips",
+      "kind": "place",
+      "on_air_name": "Apokolips",
+      "version": "Darkseid's world",
+      "household_name": null
+    },
+    {
+      "id": "calaton",
+      "kind": "place",
+      "on_air_name": "Calaton",
+      "version": "The world that killed Doomsday before Earth",
+      "household_name": null
+    },
+    {
+      "id": "krypton",
+      "kind": "place",
+      "on_air_name": "Krypton",
+      "version": "Prehistoric Krypton, long before humanlike Kryptonians",
+      "household_name": "Krypton"
+    },
+    {
+      "id": "mother-box",
+      "kind": "object",
+      "on_air_name": "a Mother Box",
+      "household_name": null
+    },
+    {
+      "id": "end-of-time",
+      "kind": "place",
+      "on_air_name": "the end of time",
+      "household_name": null
+    }
+  ],
+  "world_rules": [
+    {
+      "id": "dos92-rule-adapts",
+      "rule": "Doomsday comes back from death adapted to whatever killed him, so the same thing cannot kill him a second time.",
+      "issue": "hp3",
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Superman/Doomsday:_Hunter/Prey_Vol_1_3",
+        "https://buttondown.com/superman86to99/archive/supermandoomsday-hunterprey-3-june-1994/",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)"
+      ]
+    },
+    {
+      "id": "dos92-rule-leaps",
+      "rule": "In these 1992-94 issues Doomsday cannot fly; he covers long distances in single bounds. The rule covers this run only, not every later version.",
+      "issue": "act684",
+      "verification": "verified",
+      "sources": [
+        "https://dc.fandom.com/wiki/Death_of_Superman",
+        "https://buttondown.com/superman86to99/archive/action-comics-684-december-1992/"
+      ]
+    }
+  ],
+  "canon_cautions": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "risk": "Saying Superman died in 1993.",
+        "what_the_issues_show": "Superman #75 has a January 1993 cover date but shipped on Tuesday, November 17, 1992, by DC's own shipping lists. Wikipedia says November 18 and GCD gives the November 19 store date; even a 2024 ComicBook.com article calls it a 1993 issue.",
+        "issues": [
+          "sup75"
+        ],
+        "do_not_say": "Superman died in 1993.",
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+          "https://www.comics.org/issue/1251565/",
+          "https://www.comics.org/api/issue/1251565/?format=json",
+          "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27204",
+          "https://comicbook.com/comics/news/dc-superman-doomsday-time-trapper-dcu-future-end-of-time/"
+        ]
+      },
+      {
+        "risk": "Saying Superman fought Doomsday alone.",
+        "what_the_issues_show": "The Justice League fights him first, then Maxima, Guardian, Supergirl, the Special Crimes Unit, Cadmus troopers, Hamilton and Bibbo all try. Superman only decides to finish it himself in Adventures #497.",
+        "issues": [
+          "jla69",
+          "sup74",
+          "adv497",
+          "mos19"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://dc.fandom.com/wiki/Death_of_Superman",
+          "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+          "https://buttondown.com/superman86to99/archive/adventures-of-superman-497-december-1992/"
+        ]
+      },
+      {
+        "risk": "Saying Doomsday came to Earth to hunt Superman.",
+        "what_the_issues_show": "He did not arrive in 1992 at all: he had been buried under Ohio for ages and simply broke out. The 1992 story gives him no origin and no interest in Superman; a wrestling ad sends him toward Metropolis. The Krypton link came later, in Hunter/Prey (1994).",
+        "issues": [
+          "mos18",
+          "act684",
+          "hp3"
+        ],
+        "do_not_say": "Doomsday came to Earth to kill Superman.",
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)",
+          "https://buttondown.com/superman86to99/archive/action-comics-684-december-1992/",
+          "https://buttondown.com/superman86to99/archive/supermandoomsday-hunterprey-3-june-1994/"
+        ]
+      },
+      {
+        "risk": "Saying Superman beat Doomsday, or Doomsday beat Superman, in Superman #75.",
+        "what_the_issues_show": "Their final blows land at the same moment and kill them both.",
+        "issues": [
+          "sup75"
+        ],
+        "do_not_say": "Doomsday beat Superman.",
+        "verification": "single-source",
+        "sources": [
+          "https://dc.fandom.com/wiki/Superman_Vol_2_75",
+          "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+        ]
+      },
+      {
+        "risk": "Calling Doomsday a Kryptonian.",
+        "what_the_issues_show": "Hunter/Prey says an alien scientist, Bertron, made him on prehistoric Krypton, long before Kryptonians as fans know them. Newer comics go further: Superman (2023) #19 (October 2024) ties him to a future Time Trapper, and Justice League: The Omega Act Special (2025) recasts him as Krypton's chosen champion rather than its ultimate weapon. Say which era you mean.",
+        "issues": [
+          "hp2",
+          "hp3"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)",
+          "https://comicbook.com/comics/news/doomsdays-real-origin-is-revealed-and-it-changes-everything/",
+          "https://comicbook.com/comics/news/dc-superman-doomsday-time-trapper-dcu-future-end-of-time/",
+          "https://geekdad.com/2026/02/review-superman-35-doomsday-reborn/"
+        ]
+      },
+      {
+        "risk": "Saying Lex Luthor created Doomsday.",
+        "what_the_issues_show": "That is Batman v Superman (2016) and Superman & Lois. In the comics Doomsday was buried on Earth ages before Lex was born. But years later Lex did have Doomsday's skeleton regrown (Superman #175, December 2001 cover), and in the 2007 animated film LexCorp digs him up. So Lex made him is wrong, and Lex never touched him is wrong too.",
+        "do_not_say": "Lex Luthor made Doomsday.",
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Batman_v_Superman:_Dawn_of_Justice",
+          "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)",
+          "https://en.wikipedia.org/wiki/Superman_%26_Lois_season_3",
+          "https://superman.fandom.com/wiki/Doomsday%27s_Biography_(Modern_Age)",
+          "https://dcuguide.com/Superman_Vol._2_175",
+          "https://en.wikipedia.org/wiki/Superman:_Doomsday"
+        ]
+      },
+      {
+        "risk": "Saying Avengers: Doomsday is about DC's Doomsday.",
+        "what_the_issues_show": "It is a Marvel Studios film, and its title points at Robert Downey Jr.'s Doctor Doom. The two share nothing but a word.",
+        "do_not_say": "Avengers: Doomsday brings Doomsday to the MCU.",
+        "verification": "single-source",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+        ]
+      },
+      {
+        "risk": "Calling Man of Steel #18 Part 1 of the Death of Superman.",
+        "what_the_issues_show": "Part numbers depend on who counts. GCD's unprinted index labels number the seven core chapters 1 to 7 from Man of Steel #18, and DC Database adds Part One to its title, while DC's app counts the four teaser issues as Parts 1 to 4, so Man of Steel #18 is Part 5 and Superman #75 is Part 11. Cite issue numbers, not part numbers.",
+        "issues": [
+          "mos18",
+          "sup75"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://dc.fandom.com/wiki/Superman:_The_Man_of_Steel_Vol_1_18",
+          "https://www.comics.org/issue/52218/",
+          "https://www.comics.org/series/23254/"
+        ]
+      },
+      {
+        "risk": "Saying Superman came back in Adventures of Superman #500.",
+        "what_the_issues_show": "That issue brings back only his spirit and shows the empty tomb. His body leaves the regeneration matrix in Action #689, he reaches Metropolis in Man of Steel #25, and his powers return in Superman #82.",
+        "issues": [
+          "adv500",
+          "act689",
+          "mos25",
+          "sup82"
+        ],
+        "verification": "single-source",
+        "sources": [
+          "https://dc.fandom.com/wiki/Adventures_of_Superman_Vol_1_500",
+          "https://dc.fandom.com/wiki/Action_Comics_Vol_1_689",
+          "https://dc.fandom.com/wiki/Superman_Vol_2_82",
+          "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+        ]
+      },
+      {
+        "risk": "Dating Hunter/Prey to 1995.",
+        "what_the_issues_show": "DC shipped the three issues on April 12, May 10 and June 7, 1994 (GCD's store dates are two days later); 1995 is the collected paperback. Wikipedia's own Death of Superman article labels the series 1995, which is why this caution exists.",
+        "issues": [
+          "hp1",
+          "hp2",
+          "hp3"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Superman/Doomsday:_Hunter/Prey",
+          "https://www.comics.org/issue/55029/",
+          "https://www.comics.org/api/issue/55029/?format=json",
+          "https://www.comics.org/issue/55185/",
+          "https://www.comics.org/api/issue/55185/?format=json",
+          "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27664",
+          "https://www.mikesamazingworld.com/mikes/features/comic.php?comicid=27666"
+        ]
+      },
+      {
+        "risk": "Dating the first animated adaptation to 2006.",
+        "what_the_issues_show": "Superman: Doomsday premiered at Comic-Con on July 26, 2007 and came out on DVD on September 18, 2007. The Slashfilm article cited here is an example of the wrong 2006 date.",
+        "verification": "verified",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Superman:_Doomsday",
+          "https://www.slashfilm.com/2058055/dc-cryptic-2026-plans-point-superman-dying-again/",
+          "https://icv2.com/articles/comics/view/10179/superman-doomsday-dvd-out-sept-18th"
+        ]
+      }
+    ]
+  },
+  "doom_in_canon": {
+    "outcome": "absent",
+    "summary": "Doctor Doom is a Marvel character and is not in this DC story; he meets Doomsday only as a cross-publisher matchup on Crossover Clash."
+  },
+  "ruled_out": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "pitch": "Hulk vs Doomsday: Who Wins?",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Crossover Clash published this matchup on Dec 16, 2026 (docs/data.json).",
+        "video_id": "F3ZU7bJy8SA"
+      },
+      {
+        "pitch": "Superman vs Doomsday: who wins?",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "Superman #75 already settles it (the same exchange kills both), and in Hunter/Prey #3 Superman wins the rematch only by stranding Doomsday at the end of time. It is also DC against DC, so it is not a Crossover Clash pairing."
+      },
+      {
+        "pitch": "Darkseid vs Doomsday: who wins?",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "Hunter/Prey #1 already shows Doomsday beating Darkseid on Apokolips."
+      },
+      {
+        "pitch": "What If Doctor Doom Fought Doomsday Instead of Superman?",
+        "reasons": [
+          "standing_rule"
+        ],
+        "evidence": "Under Gabriel's Dec 25 lock (docs/STUDIO_STRATEGY.md section 8) every Multiverse What Ifs What-If spins off a Comics Lane Truth Short, and Comics Lane Truth walks only Secret Wars (2015) (docs/marvel_paired_pipeline.json). This DC story has no source Short, so the matchup lives on Crossover Clash (dos92-clash-01)."
+      },
+      {
+        "pitch": "Lex Luthor builds Doomsday to kill Superman",
+        "reasons": [
+          "film_replay"
+        ],
+        "evidence": "Batman v Superman: Dawn of Justice (2016) and Superman & Lois both have Lex make Doomsday, so the pitch replays the screen versions."
+      }
+    ]
+  },
+  "screen_links": [
+    {
+      "id": "dos92-film-avengers-doomsday",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Marvel's Avengers: Doomsday, with Robert Downey Jr. as Doctor Doom, opened in US cinemas on December 18, 2026.",
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+        "https://www.the-numbers.com/movie/Avengers-Doomsday-(2026)"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "dos92-film-superman-doomsday-2007-dates",
+      "film": "Superman: Doomsday (2007)",
+      "fact": "Film fact: the first animated version of this story premiered at Comic-Con on July 26, 2007 and came out on DVD on September 18, 2007.",
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Doomsday",
+        "https://icv2.com/articles/comics/view/10179/superman-doomsday-dvd-out-sept-18th"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "dos92-film-superman-doomsday-2007-plot",
+      "film": "Superman: Doomsday (2007)",
+      "fact": "Film fact: it keeps the rampage toward Metropolis, the fatal fight and the return, but drops the Justice League; LexCorp diggers unearth Doomsday's ship, he is an engineered super-soldier, and one Luthor-made clone replaces the four new Supermen.",
+      "beats": [
+        "dos92-sup75-b03"
+      ],
+      "spoiler": true,
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman:_Doomsday",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "dos92-film-batman-v-superman",
+      "film": "Batman v Superman: Dawn of Justice (2016)",
+      "fact": "Film fact: Lex Luthor grows Doomsday from General Zod's body and his own blood; Batman and Wonder Woman fight beside Superman, who drives a Kryptonite spear into the creature as it deals him a fatal blow.",
+      "beats": [
+        "dos92-sup75-b03"
+      ],
+      "spoiler": true,
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Batman_v_Superman:_Dawn_of_Justice",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "dos92-film-death-of-superman-2018",
+      "film": "The Death of Superman (2018)",
+      "fact": "Film fact: the animated film follows the comic's shape (the League falls first, the helicopter save, the fight in Metropolis, the death in Lois's arms) but Doomsday lands in the ocean in a meteor, the big-name League falls, Clark tells Lois his secret first, and Lois names the monster.",
+      "beats": [
+        "dos92-jla69-b04",
+        "dos92-sup75-b01",
+        "dos92-sup75-b04"
+      ],
+      "spoiler": true,
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman_(film)",
+        "https://en.wikipedia.org/wiki/Doomsday_(DC_Comics)",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "dos92-film-reign-of-the-supermen-2019",
+      "film": "Reign of the Supermen (2019)",
+      "fact": "Film fact: a condensed animated sequel to the 2018 film with the four replacement Supermen and Superman's return.",
+      "beats": [
+        "dos92-adv501-b01"
+      ],
+      "spoiler": true,
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Reign_of_the_Supermen_(film)",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "dos92-film-superman-and-lois",
+      "film": "Superman & Lois (season 4, 2024)",
+      "fact": "TV fact: in the final season's premiere (October 7, 2024), a Doomsday that Lex Luthor made from Bizarro kills Superman and takes his heart to Luthor; two episodes later, Sam Lane's heart brings him back.",
+      "beats": [
+        "dos92-sup75-b04"
+      ],
+      "spoiler": true,
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Superman_%26_Lois_season_4",
+        "https://en.wikipedia.org/wiki/Superman_%26_Lois_season_3",
+        "https://en.wikipedia.org/wiki/The_Death_of_Superman"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "dos92-film-my-adventures-s3",
+      "film": "My Adventures with Superman (season 3, 2026)",
+      "fact": "TV fact: the animated series' third season, which premiered in the first minutes of June 14, 2026 on Adult Swim, draws on Reign of the Supermen; one episode is titled It's Reigning (Super) Men (aired August 2, 2026). Its version runs in the show's own continuity.",
+      "beats": [
+        "dos92-adv501-b01"
+      ],
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/My_Adventures_with_Superman",
+        "https://www.comicsbeat.com/my-adventures-with-superman-season-3-release-date/"
+      ],
+      "read_on": "2026-12-26"
+    }
+  ],
+  "ideas": [
+    {
+      "idea_id": "dos92-nuvo-01",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "The Other Doomsday Who Killed Superman",
+      "opening_line": "Who is the other Doomsday, the one that killed Superman?",
+      "hero_threat_stakes": "Superman must stop a nameless monster before it reaches Metropolis, or the city is next.",
+      "set_pieces": [
+        "dos92-jla69-b01",
+        "dos92-act684-b02",
+        "dos92-sup75-b03"
+      ],
+      "twist": {
+        "beat": "dos92-act684-b02",
+        "flip": "He never came for Superman: a wrestling ad on a store TV is what sent him to Metropolis."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "DC's Doomsday never hunted Superman. A TV ad sent him to Metropolis, and Superman stood in the way."
+      },
+      "facts_used": [
+        "dos92-film-avengers-doomsday",
+        "dos92-mos18-b01",
+        "dos92-jla69-b01",
+        "dos92-jla69-b04",
+        "dos92-sup74-b02",
+        "dos92-act684-b02",
+        "dos92-sup75-b03",
+        "dos92-sup75-b04"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short (posted Dec 26), no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Film-tied arm of the Nuvo Cuts 2D test. Use the film only as a name check (Marvel's Avengers: Doomsday stars Robert Downey Jr. as Doctor Doom); nothing from its plot. The answer, no motive and a TV ad, is canon from Action #684, not a theory. Steps: the League falls to one free hand, the blasts only free his other arm, the ad, the last punches."
+    },
+    {
+      "idea_id": "dos92-nuvo-02",
+      "channel": "nuvo-cuts",
+      "frame": "feats_list",
+      "title_en": "Why Superman Couldn't Just Beat Doomsday",
+      "opening_line": "Why did it cost Superman his life to stop Doomsday?",
+      "hero_threat_stakes": "Superman must stop Doomsday before he reaches Metropolis without leaving anyone behind, or people die in the monster's wake.",
+      "set_pieces": [
+        "dos92-adv497-b01",
+        "dos92-act684-b01",
+        "dos92-sup75-b01"
+      ],
+      "twist": {
+        "beat": "dos92-sup75-b03",
+        "flip": "He did not lose: both last punches landed at once, and the monster died too."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "Superman never got a clean fight. He spent it saving people, and still took Doomsday down with him."
+      },
+      "facts_used": [
+        "dos92-sup74-b03",
+        "dos92-adv497-b01",
+        "dos92-act684-b01",
+        "dos92-mos19-b04",
+        "dos92-sup75-b01",
+        "dos92-sup75-b03",
+        "dos92-sup75-b04"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short (posted Dec 26), no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Evergreen arm of the Nuvo Cuts 2D test: a loss shown in a new light. Rank the three rescues as the escalating steps (a family in a fire, a driver thrown into the sky, Lois's helicopter in the last round). The rescues are canon; the idea that they cost him the fight is our reading, so the script labels it a theory."
+    },
+    {
+      "idea_id": "dos92-nuvo-03",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Why Four Supermen Showed Up",
+      "opening_line": "Superman was dead, so why did four new Supermen appear?",
+      "hero_threat_stakes": "The real Superman must get his powers back before the Cyborg Superman's Engine City hits Metropolis, or a second city burns.",
+      "set_pieces": [
+        "dos92-adv501-b01",
+        "dos92-sup80-b01",
+        "dos92-sup82-b01"
+      ],
+      "twist": {
+        "beat": "dos92-sup80-b01",
+        "flip": "The one swearing he was the real Superman was the villain who burned Coast City."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "None of the four was him. The real Superman came back powerless and walked into Engine City anyway."
+      },
+      "facts_used": [
+        "dos92-film-my-adventures-s3",
+        "dos92-adv501-b01",
+        "dos92-act689-b01",
+        "dos92-sup80-b01",
+        "dos92-mos25-b01",
+        "dos92-sup82-b01"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short (posted Dec 26), no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Evergreen arm with a TV tie (My Adventures with Superman season 3 draws on this arc), not a Doomsday tie. The show tells its own version, so never mix its details into the comic answer. Jonathan Kent's vision (Adventures #500) is single-source; leave it out until it has a second source."
+    },
+    {
+      "idea_id": "dos92-clash-01",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "Doctor Doom vs Doomsday: Who Wins?",
+      "opening_line": "Doctor Doom or Doomsday: who wins?",
+      "hero_threat_stakes": "Doctor Doom must end Doomsday in one try before the monster adapts, or no weapon of his works a second time.",
+      "versus": {
+        "fighters": [
+          "Doctor Doom",
+          "Doomsday"
+        ],
+        "condition": "n/a",
+        "winner": "Doctor Doom",
+        "basis": "cited_feats"
+      },
+      "set_pieces": [
+        "dos92-hp1-b02",
+        "dos92-hp3-b04"
+      ],
+      "twist": {
+        "beat": "dos92-hp3-b04",
+        "flip": "Superman could not out-punch Doomsday either; he won the rematch by stranding him at the end of time."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "Doctor Doom wins. Doomsday never dies the same way twice, so Doom skips killing him and maroons him in time."
+      },
+      "facts_used": [
+        "dos92-jla69-b01",
+        "dos92-hp1-b02",
+        "dos92-rule-adapts",
+        "dos92-hp3-b01",
+        "dos92-hp3-b04"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 1000,
+          "72h": 2000,
+          "7d": 3000
+        }
+      },
+      "notes": "Doom's side is not cited yet. Before scripting, add his time platform and armor from a Marvel record in the bank to facts_used (bod-02-b02 in books-of-doom is a verified time-platform beat); the verdict rests on the time platform. Same matchup as adroots-clash-01 (God Emperor Doom vs Doomsday): make one Short from the two cards, not two. Never say the two met in the comics: no official fight was found (see open_questions). Demand: a long-form Dr Doom vs Doomsday matchup on another channel passed 71,000 public views in its first 15 days (audience_demand)."
+    },
+    {
+      "idea_id": "dos92-clash-02",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "Thanos vs Doomsday: Who Wins?",
+      "opening_line": "Thanos with the Infinity Stones or Doomsday: who wins?",
+      "hero_threat_stakes": "Thanos must end Doomsday for good before he climbs back up immune, or the fight never ends.",
+      "versus": {
+        "fighters": [
+          "Thanos",
+          "Doomsday"
+        ],
+        "condition": "stones",
+        "winner": "Thanos",
+        "basis": "thanos_rule"
+      },
+      "set_pieces": [
+        "dos92-sup74-b02",
+        "dos92-hp1-b02"
+      ],
+      "twist": {
+        "beat": "dos92-hp3-b01",
+        "flip": "Whatever kills Doomsday once can never kill him again, so Thanos gets exactly one shot."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "Thanos wins. Doomsday never dies the same way twice, but the Stones only need one try."
+      },
+      "facts_used": [
+        "dos92-rule-adapts",
+        "dos92-hp3-b01",
+        "dos92-hp1-b02",
+        "dos92-sup74-b02"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 1000,
+          "72h": 2000,
+          "7d": 3000
+        }
+      },
+      "notes": "One condition, with the Stones, so Thanos wins (Crossover Clash style guide). A no-Stones version is a separate card and needs Thanos's feats cited from a Marvel record."
+    }
+  ],
+  "audience_demand": [
+    {
+      "title": "Supervillain Origins: Doomsday",
+      "url": "https://www.youtube.com/watch?v=OZjFEUCv_64",
+      "channel": "WatchMojo.com",
+      "views": 2836496,
+      "published": "2013-09-09",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "The Death and Return of Superman",
+      "url": "https://www.youtube.com/watch?v=0PlwDbSYicM",
+      "channel": "AdjacentTV",
+      "views": 3655860,
+      "published": "2012-02-03",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "History Of Doomsday",
+      "url": "https://www.youtube.com/watch?v=o3MD2CDNiKs",
+      "channel": "Variant Comics",
+      "views": 1388068,
+      "published": "2016-03-09",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Death of Superman Explained",
+      "url": "https://www.youtube.com/watch?v=QOXJt2NKuUE",
+      "channel": "Comics Explained",
+      "views": 483710,
+      "published": "2016-01-06",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Death of Superman (1992 Doomsday VS Superman) - Complete Story | Comicstorian",
+      "url": "https://www.youtube.com/watch?v=U5VcTGpJFL8",
+      "channel": "Comicstorian",
+      "views": 285761,
+      "published": "2016-04-11",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "How THE DEATH OF SUPERMAN Broke Comics",
+      "url": "https://www.youtube.com/watch?v=vozAgUPayrs",
+      "channel": "Owen Likes Comics",
+      "views": 271501,
+      "published": "2023-07-20",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Doomsday’s new secret origin (DC KO)",
+      "url": "https://www.youtube.com/watch?v=yI1G1lmX69k",
+      "channel": "Comics Explained",
+      "views": 223283,
+      "published": "2026-02-25",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Dr Doom vs Doomsday - Could Dr Doom Survive Superman's Killer?",
+      "url": "https://www.youtube.com/watch?v=mm-kmKEn3v0",
+      "channel": "NerdScience",
+      "views": 71844,
+      "published": "2026-12-11",
+      "read_on": "2026-12-26"
+    }
+  ],
+  "continuity_links": [
+    {
+      "storyline": "crisis-on-infinite-earths",
+      "relation": "related",
+      "note": "This story happens in the DC universe that Crisis on Infinite Earths left behind in 1986."
+    },
+    {
+      "storyline": "Funeral for a Friend (1992-93)",
+      "relation": "follows",
+      "note": "Starts in Adventures of Superman #498, the week after Superman #75; its main beats are in this record."
+    },
+    {
+      "storyline": "Reign of the Supermen! (1993)",
+      "relation": "follows",
+      "note": "Superman's return, Adventures of Superman #500 to #505; its main beats are in this record."
+    },
+    {
+      "storyline": "Superman/Doomsday: Hunter/Prey (1994)",
+      "relation": "follows",
+      "note": "The rematch and Doomsday's origin; covered here as epilogue issues."
+    },
+    {
+      "storyline": "Green Lantern: Emerald Twilight (1994)",
+      "relation": "follows",
+      "note": "Hal Jordan's fall grows out of Coast City's destruction in Superman #80."
+    },
+    {
+      "storyline": "Batman: Knightfall (1993)",
+      "relation": "related",
+      "note": "Wikipedia says DC scheduled Batman's big breaking-point event to follow this one."
+    },
+    {
+      "storyline": "Superman (2023) #19, Justice League: The Omega Act Special (2025) and DC K.O. (2025-26)",
+      "relation": "related",
+      "note": "Newer comics tie Doomsday to the Time Trapper and recast him as Krypton's champion; see canon_cautions."
+    },
+    {
+      "storyline": "Amalgam Comics (1996-97): Doctor Doomsday",
+      "relation": "related",
+      "note": "The joint Marvel and DC Amalgam line fused Doctor Doom and Doomsday into one villain. Single-source: two wiki pages that share their text disagree on his first issue."
+    },
+    {
+      "storyline": "JLA/Avengers (2003-04)",
+      "relation": "related",
+      "note": "Per Marvel Database, Doom and Doomsday both appear in #3 without meeting. Single-source; read the issues before claiming any meeting."
+    }
+  ],
+  "open_questions": [
+    "Justice League America #69: does Superman tell a teenager on Cat Grant's show that dying is what scares him? Only one blog says so (dos92-jla69-b03). Read the page in DC Universe Infinite before scripting it.",
+    "Adventures #497: does Doomsday wreck one or two Army helicopters, and does he leap into the first one? Only DC Database says so. Did Maxima hit Superman on purpose, and was it a gas station, a gas line or spilled fuel that blew up? Did Superman drive Doomsday into the ground or onto a lake floor?",
+    "Hunter/Prey #3: does Doomsday close his own ears against Superman's sonic weapon? One blog only; the weapon itself is confirmed.",
+    "Action #685: is a casualty count for the rampage printed anywhere? DC Database alone says more than 500.",
+    "Which Reign issue shows the Cyborg Superman tying Doomsday's body to an asteroid and launching it into space?",
+    "Did Hamilton's laser cannon hurt Doomsday at all? Sources disagree; the beat says only that it did not stop him.",
+    "Do the 2024-2026 origin changes (the Time Trapper link, Krypton's champion) still stand after DC K.O.? Check the newest issues before calling them current.",
+    "Doom versus Doomsday on the page: no official fight was found. Marvel Database lists Doom, not Doomsday, in the 1996 DC vs. Marvel crossover, and in JLA/Avengers #3 they appear without meeting. Doctor Doomsday's first issue differs between DC Database (X-Patrol #1) and Marvel Database (Marvel Versus DC #3). The issues themselves were not read.",
+    "No page or panel was checked: every beat needs a page-and-panel pass in DC Universe Infinite before a script points at a specific panel.",
+    "Add a non-wiki source for the funeral procession (dos92-mos20-b01), Jonathan Kent's vision (dos92-adv500-b01) and the mutual-kill and Adventures #500 cautions; they are single-source until then.",
+    "The film facts for Batman v Superman, the 2018 and 2019 animated films, Superman & Lois and the 2007 film's plot rest on Wikipedia alone. Add a review or plot summary before a card states them.",
+    "dos92-clash-01: cite Doctor Doom's time platform and armor from a Marvel record in the bank before scripting (bod-02-b02 covers the time platform), and pick one of it and adroots-clash-01, which pitches the same matchup with God Emperor Doom.",
+    "DC Universe Infinite issue pages were dropped as sources because their addresses carry IDs the repo privacy scan flags; every issue still has GCD."
+  ]
+}
