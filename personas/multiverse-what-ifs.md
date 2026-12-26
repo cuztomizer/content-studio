@@ -15,7 +15,7 @@ This channel runs on the shared **4-station production line** with Multiverso ¿
 
 ## Format
 
-Fast-paced hybrid Shorts that blend **official MCU clips**, **real comic panels**, and **short transformative Marvel cartoon/animated clips** with stylized custom visuals.
+Fast-paced hybrid Shorts that blend **short transformative Marvel movie clips**, **classic Marvel cartoon/animated clips**, **real comic panels**, and **custom visuals**. Publish a paired What-If Short only after its source Comics Lane Truth Short is live.
 
 Winning format: **"What If [variant/twist] vs Doctor Doom"**, including proven matchups such as Red Hulk vs Doctor Doom and Superior Iron Man vs Doctor Doom.
 

@@ -34,8 +34,8 @@ Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the
 
 ## Hook, long-form, and framing (Gabriel, Dec 22, 2026)
 - First 2 seconds of every Short name an **MCU household name**. Analytics: 70–71% Stayed-to-Watch for household names vs 49–60% for obscure comic names.
-- Reuse Comics Lane Truth face-safe comic panels from the same issue, plus HD MCU clips.
-- Search for and blend short, transformative Marvel cartoon/animated clips into the storytelling alongside stylized custom visuals. Examples: *Avengers: Earth's Mightiest Heroes*, *X-Men*, *Fantastic Four*, *Spider-Man*.
+- Publish the What-If Short only after the paired Comics Lane Truth canon Short is live.
+- Mix short, transformative Marvel movie clips, classic Marvel cartoon/animated clips, reused Comics Lane Truth face-safe comic panels, and custom visuals. Cartoon examples: *Avengers: Earth's Mightiest Heroes*, *X-Men*, *Fantastic Four*, *Spider-Man*.
 - Face-safe comic-panel framing: never over-zoom so heads or faces are cropped. Zoom out so faces stay clearly visible. Tight zoom-ins stay selective for key dramatic beats.
 - Long-form is **1920×1080**, **30 fps**, clean 16:9, **NO burned-in captions**, with a matching `.srt` track.
 - Every long-form chapter lands the story beat, explains why it matters in plain high-stakes terms, and pumps curiosity into the next chapter.
@@ -56,7 +56,7 @@ Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the
 - Every video description ends with **3 to 5 targeted, niche-relevant hashtags**. Never fewer than 3, never spammy.
 - Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame. Model: Red Hulk vs Doctor Doom.
 - If a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
-- Search for and blend short, transformative Marvel cartoon/animated clips, including *Avengers: Earth's Mightiest Heroes*, *X-Men: The Animated Series* ('92), *X-Men '97*, *Fantastic Four*, and *Spider-Man*, where they make the What-If more dynamic.
+- Mix short, transformative Marvel movie clips and cartoon/animated clips, including *Avengers: Earth's Mightiest Heroes*, *X-Men: The Animated Series* ('92), *X-Men '97*, *Fantastic Four*, and *Spider-Man*, with comic panels and custom visuals.
 - Make a strong custom thumbnail.
 
 ## Don'ts

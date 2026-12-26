@@ -49,6 +49,7 @@ REQUIRED_PHRASES = {
         "100% full-bleed 9:16",
         "Zero blurred bars",
         "official 1080p HD MCU clips",
+        "short transformative Marvel movie clips",
         "real scanned Marvel comic panels",
         "Avengers: Earth's Mightiest Heroes",
         "Comics Lane Truth stays 100% real Marvel Comics / WEBTOON panels",

@@ -82,6 +82,8 @@ class StudioStrategyLockTests(unittest.TestCase):
             "unmistakable What-If divergence",
             "straight canon comic recaps",
             "Avengers: Earth's Mightiest Heroes",
+            "movie clips",
+            "marvel_paired_pipeline.json",
             "100% real Marvel Comics / WEBTOON panels",
             "UC0sx8Nhw-RDfvFj2TK7yDmg",
             "UCRbYHjbJT5u35Bpfda4BSUA",
@@ -105,6 +107,7 @@ class StudioStrategyLockTests(unittest.TestCase):
         self.assertNotIn("straight Marvel comics recaps and explanations first", what_if)
         self.assertIn("Never publish a straight canon comic recap", what_if)
         self.assertIn("Avengers: Earth's Mightiest Heroes", what_if)
+        self.assertIn("movie clips", what_if)
         self.assertIn("unmistakable What-If divergence", spanish)
 
     def test_living_docs_do_not_require_dropped_subscribe_closers(self):

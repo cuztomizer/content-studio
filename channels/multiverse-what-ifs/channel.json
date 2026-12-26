@@ -19,7 +19,7 @@
       "assembly-and-qa"
     ],
     "flywheel_role": "downstream_what_if_reuse",
-    "notes": "Multiverse What Ifs runs on the shared 4-station production line. Script & Story writes genuine-twist What-If scripts only. Visuals & Animation reuses Comics Lane Truth face-safe comic-panel footage plus HD MCU clips and Marvel cartoon/animated clips. The channel bot owns strategy, final QC, metadata, and publishing."
+    "notes": "Multiverse What Ifs runs on the shared 4-station production line. Script & Story writes genuine-twist What-If scripts only. After the paired Comics Lane Truth Short is published, Visuals & Animation mixes short transformative movie clips, Marvel cartoon/animated clips, reused face-safe comic panels, and custom visuals. The channel bot owns strategy, final QC, metadata, and publishing."
   },
   "closer": {
     "type": "story_specific",
@@ -127,7 +127,8 @@
       "Fantastic Four",
       "Spider-Man"
     ],
-    "notes": "Multiverse What Ifs searches for and blends short transformative Marvel cartoon/animated clips with stylized custom visuals, reused comic panels, and HD MCU clips."
+    "allow_movie_clips": true,
+    "notes": "Multiverse What Ifs mixes short transformative Marvel movie clips and cartoon/animated clips with reused comic panels and custom visuals."
   },
   "voices": {
     "require_distinct_character_voices": true,

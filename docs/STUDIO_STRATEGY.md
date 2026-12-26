@@ -38,7 +38,7 @@ Comics Lane Truth, Multiverse What Ifs, and Multiverso ¿Qué Pasaría Si? share
 
 1. **Script & Story writes Comics Lane Truth's straight-canon full-issue walkthroughs and Shorts scripts**, then writes Multiverse What Ifs' genuine-twist What-If scripts. Comics Lane Truth covers real Marvel comic canon **first**, strictly in **issue-by-issue sequential order**. Start with *Secret Wars (2015) #1*, then #2, #3, #4, #5, and the rest of that run in order. Never jump ahead to a later issue before the earlier parts are produced and published. After that run: Battleworld domains, then the 1990s *Age of Apocalypse* series starting with *Legion Quest* and Professor X.
 2. **Visuals & Animation captures and renders the real comic-panel footage once** for the whole flywheel. Capture **untouched real comic panels** from Marvel Comics powered by WEBTOON at [https://www.marvelcomicsapp.com](https://www.marvelcomicsapp.com). Never use AI-generated comic art. Never use legacy `read.marvel.com`. Comics Lane Truth canon comes first.
-3. **Multiverse What Ifs reuses those captured face-safe comic panels** plus HD MCU movie clips and short transformative Marvel cartoon/animated clips to produce a paired What-If episode off the same issue. Every Multiverse What Ifs video is a genuine alternate-timeline twist. Straight canon comic recaps and fights that already happened in Marvel comics stay on Comics Lane Truth.
+3. **Comics Lane Truth publishes the real-canon Short first.** **Multiverse What Ifs then publishes a genuine What-If Short spun off that exact Comics Lane Truth Short**, mixing short transformative Marvel movie clips, classic Marvel cartoon/animated clips, reused face-safe comic panels, and custom visuals. Every Multiverse What Ifs video is a genuine alternate-timeline twist. Straight canon comic recaps and fights that already happened in Marvel comics stay on Comics Lane Truth.
 4. **Multiverso ¿Qué Pasaría Si? strictly mirrors the finished Multiverse What Ifs English What-If video.** Swap only Spanish VO, captions, and thumbnail. **Zero duplicate video generation.**
 5. **The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing** for that channel.
 
@@ -111,14 +111,15 @@ Gabriel locked these Marvel-lane rules on **December 25, 2026**. They sit on top
 
 ### Cross-channel workflow: Comics Lane Truth, then Multiverse What Ifs
 
-1. **Comics Lane Truth** (`@comicslanetruth`, `UC0sx8Nhw-RDfvFj2TK7yDmg`) covers real Marvel comic canon **first**, strictly in **issue-by-issue sequential order**. Example: *Secret Wars* Issue #1, then #2, then #3, then #4, then #5. Never jump ahead to a later issue before the earlier parts are produced and published.
-2. **Multiverse What Ifs** (`@MultiverseWhatIfs`, `UCRbYHjbJT5u35Bpfda4BSUA`) and **Multiverso ¿Qué Pasaría Si?** (`@MultiversoQuePasariaSi`, `UCXJit2g4C45BTTIlIadGiVQ`) strictly spin **genuine alternate-timeline "What If" twists** off those canon stories. They never publish straight canon comic recaps or fights that already happened in Marvel comics. Every Multiverse What Ifs video, and every Multiverso mirror of it, must have an unmistakable What-If divergence.
+1. **Comics Lane Truth** (`@comicslanetruth`, `UC0sx8Nhw-RDfvFj2TK7yDmg`) publishes the real-canon **Short first**, strictly in **issue-by-issue sequential order**. Example: *Secret Wars* Issue #1, then #2, then #3, then #4, then #5. Never jump ahead to a later issue before the earlier parts are produced and published. Picture stays **100% real comic panels**.
+2. **Multiverse What Ifs** (`@MultiverseWhatIfs`, `UCRbYHjbJT5u35Bpfda4BSUA`) then publishes a genuine **"What If"** Short spinning directly off that Comics Lane Truth Short. **Multiverso ¿Qué Pasaría Si?** (`@MultiversoQuePasariaSi`, `UCXJit2g4C45BTTIlIadGiVQ`) mirrors the finished English What-If. They never publish straight canon comic recaps or fights that already happened in Marvel comics. Every Multiverse What Ifs video, and every Multiverso mirror of it, must have an unmistakable What-If divergence. A paired What-If Short cannot publish before its source Comics Lane Truth Short.
 
-### Animated / cartoon clip storytelling mix
+### Movie / cartoon clip storytelling mix
 
-- **Multiverse What Ifs only** (English master): actively search for and blend short, transformative Marvel cartoon/animated clips into the storytelling alongside stylized custom visuals. Examples: *Avengers: Earth's Mightiest Heroes*, *X-Men*, *Fantastic Four*, *Spider-Man*.
-- **Comics Lane Truth:** stays **100% real Marvel Comics / WEBTOON panels**. No cartoon/animated clips, no MCU clips, and no AI-generated comic art.
-- **Multiverso ¿Qué Pasaría Si?:** keeps the approved English picture, including any cartoon clips already in that master. Do not rebuild picture or add a second clip search.
+- **Multiverse What Ifs only** (English master): mix short, transformative Marvel **movie clips** and classic Marvel **cartoon/animated clips** with comic panels and custom visuals. Cartoon examples: *Avengers: Earth's Mightiest Heroes*, *X-Men*, *Fantastic Four*, *Spider-Man*.
+- **Comics Lane Truth:** stays **100% real Marvel Comics / WEBTOON panels**. No movie clips, no cartoon/animated clips, and no AI-generated comic art.
+- **Multiverso ¿Qué Pasaría Si?:** keeps the approved English picture, including any movie or cartoon clips already in that master. Do not rebuild picture or add a second clip search.
+- Sequence and paired spin-offs live in [`docs/marvel_paired_pipeline.json`](marvel_paired_pipeline.json). Validate with `python3 scripts/validate_marvel_pipeline.py`.
 
 ### Standing guardrails on these three Marvel channels
 

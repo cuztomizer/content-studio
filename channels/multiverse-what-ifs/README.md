@@ -14,7 +14,8 @@
 | Comments | Posted from the Multiverse What Ifs channel, never Nuvo Cuts. Thumbnails matter more than pinned comments |
 | Content mix | Genuine alternate-timeline What-If twists off Comics Lane Truth canon, plus funny Doom What-If stories. Never straight canon comic recaps or fights that already happened in Marvel comics |
 | What-If twist | Every video needs an unmistakable What-If divergence. Every pitch starts with a one-line **Canon vs. Twist** check. Never a thin canon retelling with MCU characters swapped in |
-| Picture mix | Reuse Comics Lane Truth face-safe panels, plus HD MCU clips and short transformative Marvel cartoon/animated clips blended with stylized custom visuals |
+| Picture mix | After the paired Comics Lane Truth Short is published, mix short transformative Marvel movie clips, classic Marvel cartoon/animated clips, reused face-safe comic panels, and custom visuals |
+| Pipeline ledger | [docs/marvel_paired_pipeline.json](../../docs/marvel_paired_pipeline.json) |
 
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)
 - Runbook: [RUNBOOK.md](RUNBOOK.md)

@@ -144,6 +144,7 @@ class ChannelConfigTests(unittest.TestCase):
         self.assertTrue(doom["what_if_rules"]["require_what_if_divergence"])
         self.assertTrue(doom["what_if_rules"]["forbid_straight_canon_recaps"])
         self.assertTrue(doom["clip_sources"]["allow_marvel_cartoon_clips"])
+        self.assertTrue(doom["clip_sources"]["allow_movie_clips"])
         self.assertTrue(doom["clip_sources"]["search_and_blend_cartoon_clips"])
         self.assertNotIn("Subscribe... or face my displeasure.", json.dumps(doom["closer"]))
         dub = json.loads(

@@ -278,7 +278,7 @@ These are **adaptation premises**, not published events. Each one starts from a 
 
 Adaptation briefs here carry **no Subscribe CTA copy**. Finished Multiverse What Ifs videos end with a story-specific closer; Doctor Doom gets the win or the final cold word. Multiverso mirrors the finished English video with Spanish VO, captions, and thumbnail only.
 
-Picture: hybrid official MCU / cinematic clips + real comic panels. Doomsday-spoiler Shorts use the two-line `DOOMSDAY / SPOILER ALERT` thumbnail badge.
+Picture: short transformative Marvel movie clips + classic Marvel cartoon clips + real comic panels + custom visuals. Doomsday-spoiler Shorts use the two-line `DOOMSDAY / SPOILER ALERT` thumbnail badge. A paired What-If Short publishes only after the matching Comics Lane Truth canon Short.
 
 ### Comic-canon What-Ifs grounded in #7–#9
 

@@ -18,8 +18,8 @@ Capture and render the real comic-panel footage **once** for the whole flywheel:
 - **100% full-bleed 9:16**, subject-centered framing.
 - **Zero blurred bars, zero letterbox bars, zero pillarbox bars.**
 - Master frame is **1080x1920**.
-- Blend **official 1080p HD MCU clips** with **real scanned Marvel comic panels** on Multiverse What Ifs and Multiverso. Comics Lane Truth stays 100% real Marvel Comics / WEBTOON panels: no cartoon/animated clips, no MCU clips, no AI-generated comic art.
-- On **Multiverse What Ifs only**, search for and blend short, transformative Marvel cartoon/animated clips, including *Avengers: Earth's Mightiest Heroes*, *X-Men: The Animated Series ('92)*, *X-Men '97*, *Fantastic Four*, and *Spider-Man*, alongside stylized custom visuals. Comics Lane Truth stays panels only. Multiverso keeps cartoon clips only when they are already in the English master.
+- Blend **short transformative Marvel movie clips** (**official 1080p HD MCU clips**), **classic Marvel cartoon/animated clips**, **real scanned Marvel comic panels**, and **custom visuals** on Multiverse What Ifs and Multiverso. Comics Lane Truth stays 100% real Marvel Comics / WEBTOON panels: no movie clips, no cartoon/animated clips, no AI-generated comic art.
+- On **Multiverse What Ifs only**, mix short transformative Marvel movie clips and cartoon/animated clips, including *Avengers: Earth's Mightiest Heroes*, *X-Men: The Animated Series ('92)*, *X-Men '97*, *Fantastic Four*, and *Spider-Man*, with comic panels and custom visuals. Comics Lane Truth stays panels only. Multiverso keeps movie and cartoon clips only when they are already in the English master.
 - Comic panels come from `marvelcomicsapp.com`. Never AI-generated comic art. Never legacy `read.marvel.com`.
 - Every shot is subject-centered. Faces, masks, and key action stay in the vertical safe area.
 - **Face-safe comic-panel framing:** never over-zoom so heads or faces are cropped. Zoom out so faces stay clearly visible. Keep tight zoom-ins selective for key dramatic beats.

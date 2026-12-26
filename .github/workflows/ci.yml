@@ -39,6 +39,9 @@ jobs:
       - name: Validate Tests & Evals registry
         run: python3 scripts/validate_evals.py
 
+      - name: Validate Marvel paired pipeline ledger
+        run: python3 scripts/validate_marvel_pipeline.py
+
       - name: Beat-sync validator CLIs expose failing exits
         run: |
           python3 scripts/validate_beats.py --help >/dev/null

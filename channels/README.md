@@ -55,10 +55,11 @@ Long-form 16:9 videos are **1920×1080**, **30 fps**, clean widescreen, **NO bur
 
 ## Marvel workflow lock (Gabriel, Dec 25, 2026)
 
-- **Comics Lane Truth** (`@comicslanetruth`, `UC0sx8Nhw-RDfvFj2TK7yDmg`) covers real Marvel comic canon first, strictly issue-by-issue. Produce and publish *Secret Wars* #1, then #2, then #3, then #4, then #5, and so on. Never jump ahead to a later issue before the earlier parts are live.
-- **Multiverse What Ifs** (`@MultiverseWhatIfs`, `UCRbYHjbJT5u35Bpfda4BSUA`) and **Multiverso ¿Qué Pasaría Si?** (`@MultiversoQuePasariaSi`, `UCXJit2g4C45BTTIlIadGiVQ`) spin genuine alternate-timeline What-If twists off those canon stories. Never publish a straight canon comic recap, or a fight that already happened in Marvel comics, on either What-If channel. Every Multiverse What Ifs video needs an unmistakable What-If divergence.
-- **Multiverse What Ifs only:** search for and blend short, transformative Marvel cartoon/animated clips (*Avengers: Earth's Mightiest Heroes*, *X-Men*, *Fantastic Four*, *Spider-Man*, and similar) with stylized custom visuals. Multiverso keeps those clips only when they are already in the English master.
-- **Comics Lane Truth picture:** 100% real Marvel Comics / WEBTOON panels. No cartoon/animated clips, no MCU clips, no AI-generated comic art.
+- **Comics Lane Truth** (`@comicslanetruth`, `UC0sx8Nhw-RDfvFj2TK7yDmg`) publishes the real-canon Short first, strictly issue-by-issue. Produce and publish *Secret Wars* #1, then #2, then #3, then #4, then #5, and so on. Never jump ahead to a later issue before the earlier parts are live.
+- **Multiverse What Ifs** (`@MultiverseWhatIfs`, `UCRbYHjbJT5u35Bpfda4BSUA`) then publishes a genuine What-If Short spun directly off that Comics Lane Truth Short. **Multiverso ¿Qué Pasaría Si?** (`@MultiversoQuePasariaSi`, `UCXJit2g4C45BTTIlIadGiVQ`) mirrors the finished English What-If. Never publish a straight canon comic recap, or a fight that already happened in Marvel comics, on either What-If channel. Every Multiverse What Ifs video needs an unmistakable What-If divergence. A paired What-If Short cannot publish before its source Comics Lane Truth Short.
+- **Multiverse What Ifs only:** mix short, transformative Marvel movie clips and classic Marvel cartoon/animated clips (*Avengers: Earth's Mightiest Heroes*, *X-Men*, *Fantastic Four*, *Spider-Man*, and similar) with comic panels and custom visuals. Multiverso keeps those clips only when they are already in the English master.
+- **Comics Lane Truth picture:** 100% real Marvel Comics / WEBTOON panels. No movie clips, no cartoon/animated clips, no AI-generated comic art.
+- Sequence ledger: [`docs/marvel_paired_pipeline.json`](../docs/marvel_paired_pipeline.json).
 - Zero Subscribe CTA on these three channels. Titles stay <= 40 characters with zero hashtags. Every description ends with 3 to 5 targeted niche hashtags.
 
 ## Description hashtags (Gabriel, Dec 22, 2026)
