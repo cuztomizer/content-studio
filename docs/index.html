@@ -766,7 +766,7 @@ function setupAnalytics(){
   renderAnalytics();
 }
 
-function chanUploads(slug){ return AN().uploads.filter(u=>slug==='all'||u.channel_slug===slug).sort((a,b)=>a.published_at_et.localeCompare(b.published_at_et)); }
+function chanUploads(slug){ return AN().uploads.filter(u=>u.published_at_et&&(slug==='all'||u.channel_slug===slug)).sort((a,b)=>a.published_at_et.localeCompare(b.published_at_et)); }
 
 function renderAnalytics(){
   const A=AN(); if(!A || typeof Chart==='undefined') return;
