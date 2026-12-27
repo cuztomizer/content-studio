@@ -60,13 +60,14 @@ Each key should say `stored`. The check never shows a key.
 - To replace a key, run the same command again (`-U` updates it).
 - To remove a key: `security delete-generic-password -s content-studio.gemini-api-key` (or `content-studio.kling-api-key`).
 - The tool reads a key only when a live run needs it, and masks any key that appears in an error before printing or saving it.
+- A key is sent only to its own API host. API calls never follow a redirect, so a key can't be passed on to another address.
 
 ## How a live video is made
 
 1. **Estimate.** `python3 scripts/genvideo.py estimate <shotlist> --inputs <frames>` lists every still and clip with its price. It shows two totals: what this run would spend now (the stills), and the clips held until the stills are approved.
 2. **Gabriel says yes to the amount.**
 3. **Stills.** `python3 scripts/genvideo.py run <shotlist> --live --inputs <frames> --approve-usd <amount>`. The run stops before any call that would pass the approved amount.
-4. **Gabriel approves the stills.** Send him the files from `~/Movies/content-studio/<video_id>/stills/`. Record each yes:
+4. **Gabriel approves the stills.** Send Gabriel the files from `~/Movies/content-studio/<video_id>/stills/`. Record each yes:
 
    ```bash
    python3 scripts/genvideo.py approve <shotlist> --stills a-reed,b-thor --by "Gabriel, in chat, Dec 27"
@@ -114,8 +115,8 @@ Write prompts that describe people by how they look ("the masked man in the gree
 ~/Movies/content-studio/<video_id>/
   refs/        reference images (supplied frames are copied in)
   stills/      one still per shot, with a .json note: prompt, inputs, model, tokens, cost
-  clips/       one clip per shot, with a .json note; <id>.task.json while Kling is working
-  old/         every still or clip that was replaced (never overwritten)
+  clips/       one clip per shot, with a .json note; <id>.task.json from the moment a clip is asked for until it is downloaded
+  old/         every still or clip that was replaced, and the records of paid Kling tasks for earlier versions of a clip (never overwritten)
   runs/        a log of each run
   approvals.json  the stills Gabriel approved
   ledger.jsonl    every paid call and its estimated cost
@@ -126,11 +127,13 @@ Write prompts that describe people by how they look ("the masked man in the gree
 ## Money rules built in
 
 - The estimate uses the list prices in [`scripts/genvideo_core/catalog.json`](../scripts/genvideo_core/catalog.json), with the date they were checked and a link to each source. Update that file when prices change.
-- A live run never spends more than `--approve-usd`. It checks before every paid call.
+- A live run never spends more than `--approve-usd`. It checks before every paid call. The approved amount must be at least the estimate shown; anything less, or anything that isn't a number of dollars, is refused.
 - A still or clip made earlier with the same inputs is reused at no cost.
-- A Kling task is recorded the moment Kling accepts it. If a run is stopped or times out, the next run collects that clip instead of paying for it again. If Kling's answer is lost, the tool looks the task up before giving up.
-- Nothing is retried automatically after a model refuses: a safety block on a still, or a failed clip. Change the prompt and run again. Kling charges nothing for a failed clip, and the ledger books it back.
-- "Kling is busy" answers cost nothing and are retried after a pause. If the Kling account has no units left, the run starts no more clips.
+- A Kling task is recorded just before the request is sent, with the tool's own id for it. If a run is stopped, crashes or times out, the next run collects that clip instead of paying for it again.
+- Only a clear refusal from Kling counts as "no clip made". If Kling's answer is lost, cut off or unclear (a server error page, for example), the tool looks the task up by its own id. If it still can't tell, it keeps the charge and the record, and the next run looks again. The clip is booked back only when Kling confirms it has no such task.
+- If a clip's prompt, settings or still changes while its paid Kling task is still running, the estimate lists that task as paid but not collected. The new clip doesn't overwrite it: the task's record moves to `old/clips/`, and its clip is saved there if it finishes while the run is waiting.
+- Nothing is retried automatically after a model refuses: a safety block on a still, or a failed clip. Change the prompt and run again. Kling charges nothing for a failed clip, and the ledger books it back. Nano Banana error answers and blocked prompts aren't billed either, so they are booked back too. A still blocked after it was drawn (`IMAGE_SAFETY`) is billed for its input, so it stays in the ledger.
+- "Kling is busy" answers cost nothing and are retried after a pause. If Kling runs fewer clips at once than `--kling-parallel`, the next clip waits for a running one to finish. If the Kling account has no units left, the run starts no more clips.
 
 **List prices checked Dec 26, 2026 (USD):**
 
@@ -160,7 +163,10 @@ The reference is a fan-made "Christmas movie" recut of a superhero trailer (Prem
 | `Not started: a live run needs --approve-usd` | Give the approved amount, at least the estimate. |
 | `waiting for file` / `no file` | Put the frame in the `--inputs` folder with that exact name. |
 | `approve` in the status column | The clip waits for its still to be approved (`genvideo.py approve`). |
-| `no image: IMAGE_SAFETY` (or another reason) | Nano Banana refused the still. Blocked prompts are not billed. Reword it and run again. |
+| `Not started: the approved amount must be a number` | Give a plain dollar amount, at least the estimate. |
+| `no image: IMAGE_SAFETY` (or another reason) | Nano Banana refused the still. Blocked prompts are not billed; an image blocked after it was drawn is. Reword it and run again. |
 | `Kling task failed` | Kling couldn't make the clip; not charged. Reword it or try another still. |
 | `still running at Kling` | Run the same command again later to collect it. It is not paid twice. |
+| `could not tell whether Kling made` | Kling's answer was lost or unclear. The charge and the record are kept; run again later and the task is looked up by its id, not paid again. |
+| `Paid for, not collected, made from an earlier version` | A paid clip from before the shot changed. It is kept in `old/clips/` when the new clip is made. |
 | `... is missing from the Keychain` | Store the key: see "Store the keys". |

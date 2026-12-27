@@ -255,7 +255,7 @@ def main(argv: list | None = None, *, keystore=None, transport=None, clock=time.
             f"its record is kept in {record}")
     if outcome.held:
         say(f"  clips waiting for still approval: {', '.join(outcome.held)}. Show Gabriel the stills, then "
-            f"record his yes with: genvideo.py approve {args.shotlist} --stills "
+            f"record the approval with: genvideo.py approve {args.shotlist} --stills "
             f"{','.join(outcome.held)} --by \"Gabriel, in chat\"")
     say(f"Saved in {folder.dir} (manifest: {folder.rel(manifest)}).")
     return EXIT_OK if outcome.ok else EXIT_PROBLEMS
