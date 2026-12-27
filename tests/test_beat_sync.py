@@ -990,6 +990,14 @@ class SchemaFileTests(unittest.TestCase):
         for field in ("beat_id", "spoken", "tts_audio", "visual"):
             self.assertIn(field, beat_required)
 
+    def test_visual_kind_enum_matches_the_kinds_the_validator_accepts(self):
+        schema = load_json(REPO_ROOT / "schemas" / "beats.schema.json")
+        enum = set(schema["$defs"]["visual"]["properties"]["kind"]["enum"])
+        accepted = beat_sync.CLIP_KINDS | beat_sync.COMIC_KINDS | beat_sync.BLANK_KINDS
+        # visual_kind() turns "text-only" into "text_only", so hyphenated spellings
+        # are aliases, not separate kinds.
+        self.assertEqual(enum, {kind for kind in accepted if "-" not in kind})
+
 
 if __name__ == "__main__":
     unittest.main()

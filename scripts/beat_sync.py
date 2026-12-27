@@ -639,7 +639,7 @@ def find_video(build_dir: Path, explicit: str | None = None) -> Path | None:
         path = Path(explicit)
         if not path.is_absolute():
             path = build_dir / path
-        return path if path.exists() else path
+        return path
     for name in VIDEO_CANDIDATES:
         candidate = build_dir / name
         if candidate.exists():
