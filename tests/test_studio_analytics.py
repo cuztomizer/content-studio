@@ -4,7 +4,9 @@ import hashlib
 import io
 import json
 import os
+import shutil
 import stat
+import subprocess
 import sys
 import tempfile
 import threading
@@ -412,6 +414,192 @@ class CliTests(TempCase):
             self.assertEqual(yt_analytics_oauth_setup.main(["--slug", "alpha", "--no-browser"]), 0)
         fake_main.assert_called_once_with(["sign-in", "--slug", "alpha", "--no-browser"])
 
+    def test_import_registry_copies_the_list_without_extra_fields(self):
+        registry_path = self.private_dir / sa.REGISTRY_NAME
+        # A channel id confirmed at an earlier sign-in survives a re-import.
+        sa.write_private_json(registry_path, {"channels": [{"slug": "delta", "account": "C", "channel_id": DELTA_GUESS}]})
+        source = self.root / "channels.private.json"
+        source.write_text(
+            json.dumps(
+                {
+                    "about": "names, letters and public ids only",
+                    "channels": [
+                        {"slug": "alpha", "name": "Alpha", "account": "N"},
+                        {"slug": "beta", "name": "Beta", "account": "A"},
+                        {"slug": "delta", "name": "Delta", "account": "C", "channel_id": None},
+                        {"slug": "echo", "name": "Echo", "account": "H", "views": 123},
+                        {"slug": "foxtrot", "name": "Foxtrot", "status": "Terminated"},
+                        {"slug": "Bad Slug!", "account": "C"},
+                    ],
+                }
+            ),
+            encoding="utf-8",
+        )
+        code, _ = self.run_main("import-registry", str(source), "--private-dir", str(self.private_dir))
+        self.assertEqual(code, 0)
+        self.assertEqual(stat.S_IMODE(registry_path.stat().st_mode), 0o600)
+        saved = json.loads(registry_path.read_text(encoding="utf-8"))
+        rows = {row["slug"]: row for row in saved["channels"]}
+        self.assertEqual(rows["alpha"], {"slug": "alpha", "name": "Alpha", "account": "N", "channel_id": ALPHA_ID, "public": True})
+        self.assertEqual(rows["delta"]["channel_id"], DELTA_GUESS)
+        self.assertNotIn("views", rows["echo"])
+        self.assertNotIn("Bad Slug!", rows)
+        logs = self.logs.getvalue()
+        self.assertIn("Saved the channel list: 4 live channels, 2 of them on the dashboard (A 1, C 1, H 1, N 1)", logs)
+        self.assertIn("Skipped 1 row(s)", logs)
+
+        # Without docs/data.json (the daily job's view), the dashboard's channels are still known.
+        channels = sa.load_registry(self.root / "no-data.json", registry_path)
+        by_slug = {c.slug: c for c in channels}
+        self.assertEqual(sorted(by_slug), ["alpha", "beta", "delta", "echo"])
+        self.assertEqual((by_slug["alpha"].channel_id, by_slug["alpha"].account, by_slug["alpha"].public), (ALPHA_ID, "N", True))
+        self.assertFalse(by_slug["echo"].public)
+
+    def test_import_registry_refuses_a_snapshot(self):
+        source = self.root / "snapshot.json"
+        source.write_text(json.dumps({sa.PRIVATE_MARKER_KEY: True, "channels": []}), encoding="utf-8")
+        code, _ = self.run_main("import-registry", str(source), "--private-dir", str(self.private_dir))
+        self.assertEqual(code, 1)
+
+    def file_store_with_tokens(self, *slugs):
+        store = sa.FileStore(self.private_dir / sa.TOKEN_FILE_NAME)
+        store.put(sa.CLIENT_SERVICE, sa.CLIENT_ID_ACCOUNT, fake_client().client_id, "x")
+        store.put(sa.CLIENT_SERVICE, sa.CLIENT_SECRET_ACCOUNT, fake_client().client_secret, "x")
+        for slug in slugs:
+            store.put(sa.TOKEN_SERVICE, slug, sa.DRY_TOKEN_PREFIX + slug, "x")
+        return store
+
+    def fetch_on(self, day, transport):
+        args = sa.build_parser().parse_args(["fetch", "--store", "file", "--private-dir", str(self.private_dir)])
+        with patch.dict(os.environ, {sa.ENV_TOKENS_JSON: ""}):
+            return sa.cmd_fetch(args, transport=transport, now=datetime(2026, 12, day, 9, 15, tzinfo=ET))
+
+    def test_fetch_records_the_run_with_statuses_only(self):
+        self.file_store_with_tokens("alpha")
+        self.assertEqual(self.fetch_on(27, sa.FakeGoogle(self.channels())), 0)
+        run = json.loads((self.private_dir / sa.LAST_RUN_NAME).read_text(encoding="utf-8"))
+        self.assertEqual((run["result"], run["exit_code"], run["statuses"]), ("saved", 0, {"alpha": "ok"}))
+        self.assertEqual(set(run), {"run_id", "finished_at", "exit_code", "result", "statuses", "requests_used", "deleted_after_revoke"})
+        self.assertEqual(stat.S_IMODE((self.private_dir / sa.LAST_RUN_NAME).stat().st_mode), 0o600)
+
+    def test_numbers_of_an_unrefreshable_channel_are_deleted_after_seven_days(self):
+        store = self.file_store_with_tokens("alpha", "delta")
+        fake = sa.FakeGoogle(self.channels())
+        self.assertEqual(self.fetch_on(18, fake), 0)  # alpha and delta both ok
+        invalid_grant = (REPO_ROOT / "tests" / "fixtures" / "yt_analytics" / "error_invalid_grant.json").read_bytes()
+
+        def revoked_alpha(method, url, data, headers):
+            if url == sa.TOKEN_URL and b"refresh-alpha" in (data or b""):
+                return 400, invalid_grant
+            return fake(method, url, data, headers)
+
+        history = self.private_dir / "history"
+        self.fetch_on(19, revoked_alpha)
+        signins = json.loads((self.private_dir / sa.SIGNINS_NAME).read_text(encoding="utf-8"))
+        self.assertEqual(signins["alpha"]["unrefreshable_since"], "2026-12-19")
+        self.assertIn("alpha", json.loads((history / "2026-12-18.json").read_text())["channels"])
+        self.assertIsNotNone(store.get(sa.TOKEN_SERVICE, "alpha"))
+
+        self.fetch_on(25, revoked_alpha)  # 6 days: still kept, room to sign in again
+        self.assertIn("alpha", json.loads((history / "2026-12-18.json").read_text())["channels"])
+
+        self.fetch_on(26, revoked_alpha)  # 7 days: deleted everywhere, and the dead token too
+        for path in sorted(history.glob("*.json")) + [self.private_dir / sa.LATEST_NAME]:
+            self.assertNotIn("alpha", json.loads(path.read_text())["channels"], path.name)
+            self.assertIn("delta", json.loads(path.read_text())["channels"], path.name)
+        self.assertIsNone(store.get(sa.TOKEN_SERVICE, "alpha"))
+        self.assertNotIn("alpha", json.loads((self.private_dir / sa.SIGNINS_NAME).read_text(encoding="utf-8")))
+        run = json.loads((self.private_dir / sa.LAST_RUN_NAME).read_text(encoding="utf-8"))
+        self.assertEqual(run["deleted_after_revoke"], ["alpha"])
+        self.assertIn("alpha: numbers deleted after revoke", self.logs.getvalue())
+
+    def test_a_channel_that_refreshes_again_clears_the_clock(self):
+        self.file_store_with_tokens("alpha")
+        fake = sa.FakeGoogle(self.channels())
+        sa.write_private_json(self.private_dir / sa.SIGNINS_NAME, {"alpha": {"unrefreshable_since": "2026-12-01"}})
+        self.assertEqual(self.fetch_on(27, fake), 0)
+        signins = json.loads((self.private_dir / sa.SIGNINS_NAME).read_text(encoding="utf-8"))
+        self.assertNotIn("unrefreshable_since", signins["alpha"])
+
+
+class ScheduleTests(TempCase):
+    def setUp(self):
+        super().setUp()
+        self.plist_path = self.root / "LaunchAgents" / f"{sa.LAUNCHD_LABEL}.plist"
+        self.calls = []
+        self.job_runs = True
+        patches = (
+            patch.object(sa, "is_macos", return_value=True),
+            patch.object(sa, "launchd_plist_path", return_value=self.plist_path),
+        )
+        for item in patches:
+            item.start()
+            self.addCleanup(item.stop)
+
+    def runner(self, argv, **kwargs):
+        self.calls.append(argv[:2])
+
+        class Result:
+            returncode = 0
+
+        if argv[1] == "kickstart" and self.job_runs:
+            # What the job writes when launchd could start it.
+            sa.record_last_run(self.private_dir, 0, {"result": "saved", "statuses": {"alpha": "ok"}})
+        return Result()
+
+    def schedule(self, *extra):
+        args = sa.build_parser().parse_args(["schedule", "--private-dir", str(self.private_dir), *extra])
+        return sa.cmd_schedule(args, runner=self.runner, sleep=lambda _: None)
+
+    def test_the_job_runs_a_private_copy_and_proves_itself_once(self):
+        self.assertEqual(self.schedule(), 0)
+        plist = sa.plistlib.loads(self.plist_path.read_bytes())
+        script = Path(plist["ProgramArguments"][2])
+        self.assertEqual(script, self.private_dir / sa.JOB_BIN_DIR / "studio_analytics.py")
+        self.assertEqual(script.read_bytes(), (REPO_ROOT / "scripts" / "studio_analytics.py").read_bytes())
+        self.assertEqual(stat.S_IMODE(script.stat().st_mode), 0o600)
+        for value in [*plist["ProgramArguments"][1:], plist["StandardOutPath"]]:
+            self.assertFalse(str(value).startswith(str(REPO_ROOT)), value)
+        # The private registry now carries the dashboard's channels, so the job never reads docs/data.json.
+        channels = sa.load_registry(self.root / "no-data.json", self.private_dir / sa.REGISTRY_NAME)
+        self.assertEqual({c.slug: c.channel_id for c in channels if c.public}, {"alpha": ALPHA_ID, "beta": BETA_ID})
+        self.assertIn(["launchctl", "kickstart"], self.calls)
+        self.assertIn("Test run: alpha: ok", self.logs.getvalue())
+
+    def test_a_job_that_never_runs_is_turned_off_and_reported(self):
+        self.job_runs = False
+        self.assertEqual(self.schedule("--wait", "4"), 1)
+        self.assertEqual(self.calls[-1], ["launchctl", "bootout"])
+        self.assertFalse(self.plist_path.exists())
+        self.assertIn("didn't finish", self.logs.getvalue())
+
+    def test_schedule_needs_the_channel_list(self):
+        (self.private_dir / sa.REGISTRY_NAME).unlink()
+        self.assertEqual(self.schedule(), 1)
+        self.assertEqual(self.calls, [])
+        self.assertFalse(self.plist_path.exists())
+
+
+class OldPythonTests(unittest.TestCase):
+    def test_the_script_starts_on_the_macs_built_in_python(self):
+        candidates = [shutil.which("python3.9")]
+        # On a Mac without the developer tools, /usr/bin/python3 opens an install dialog instead.
+        if sys.platform != "darwin" or Path("/Library/Developer/CommandLineTools/usr/bin/python3").exists():
+            candidates.append("/usr/bin/python3")
+        old = [p for p in candidates if p and Path(p).exists()]
+        versions = {}
+        for python in old:
+            result = subprocess.run([python, "-I", "-c", "import sys; print(sys.version_info[:2] < (3, 10))"], capture_output=True, text=True)
+            if result.stdout.strip() == "True":
+                versions[python] = True
+        if not versions:
+            self.skipTest("no Python older than 3.10 here")
+        for python in versions:
+            result = subprocess.run(
+                [python, "-I", str(REPO_ROOT / "scripts" / "studio_analytics.py"), "--help"], capture_output=True, text=True
+            )
+            self.assertEqual(result.returncode, 0, result.stderr[-400:])
+
 
 class FakeReceiver:
     def __init__(self, state, result=None):
@@ -581,10 +769,59 @@ class SignInTests(TempCase):
         self.assertEqual([c.slug for c in sa.select_channels(args, channels, store)], ["alpha"])
         args = parser.parse_args(["sign-in", "--missing"])
         self.assertEqual([c.slug for c in sa.select_channels(args, channels, store)], ["beta", "delta"])
+        args = parser.parse_args(["sign-in", "--account", "N", "--missing"])
+        self.assertEqual(sa.select_channels(args, channels, store), [])
         with self.assertRaises(sa.StudioError):
             sa.select_channels(parser.parse_args(["sign-in"]), channels, store)
         with self.assertRaises(sa.StudioError):
             sa.select_channels(parser.parse_args(["sign-in", "--slug", "nope"]), channels, store)
+
+    def test_an_account_letter_that_matches_nothing_says_so(self):
+        store = MemoryStore()
+        parser = sa.build_parser()
+        channels = self.channels()
+        with self.assertRaisesRegex(sa.StudioError, r"no channel has account letter B \(letters in the channel list: A, C, N\)"):
+            sa.select_channels(parser.parse_args(["sign-in", "--account", "B"]), channels, store)
+        with self.assertRaisesRegex(sa.StudioError, "none of those channels has account letter C"):
+            sa.select_channels(parser.parse_args(["sign-in", "--slug", "alpha", "--account", "C"]), channels, store)
+        with self.assertRaisesRegex(sa.StudioError, "one letter"):
+            sa.select_channels(parser.parse_args(["sign-in", "--account", "NC"]), channels, store)
+        # The same through the CLI: a reason and exit 1, never "already has a token".
+        self.add_client_to_file_store()
+        with patch.object(sa.webbrowser, "open", side_effect=AssertionError("browser")):
+            code = sa.main(["sign-in", "--account", "B", "--store", "file", "--private-dir", str(self.private_dir)])
+        self.assertEqual(code, 1)
+        self.assertIn("no channel has account letter B", self.logs.getvalue())
+        self.assertNotIn("already has a token", self.logs.getvalue())
+
+    def test_missing_with_every_token_saved_says_nothing_to_do(self):
+        store = self.add_client_to_file_store()
+        for slug in ("alpha", "beta", "delta"):
+            store.put(sa.TOKEN_SERVICE, slug, fake_refresh_token(slug), "x")
+        args = sa.build_parser().parse_args(
+            ["sign-in", "--missing", "--store", "file", "--private-dir", str(self.private_dir)]
+        )
+        self.assertEqual(sa.cmd_sign_in(args, self.deps()), 0)
+        self.assertIn("every selected channel already has a token", self.logs.getvalue())
+        self.assertEqual(self.urls, [])
+
+    def test_sign_in_stops_until_the_channel_list_is_copied(self):
+        self.add_client_to_file_store()
+        (self.private_dir / sa.REGISTRY_NAME).unlink()
+        args = sa.build_parser().parse_args(
+            ["sign-in", "--missing", "--store", "file", "--private-dir", str(self.private_dir)]
+        )
+        self.assertEqual(sa.cmd_sign_in(args, self.deps()), 1)
+        self.assertIn("channel list isn't in the private folder", self.logs.getvalue())
+        self.assertIn("import-registry", self.logs.getvalue())
+        self.assertEqual(self.urls, [])
+        self.assertEqual(self.calls, [])
+
+    def add_client_to_file_store(self):
+        store = sa.FileStore(self.private_dir / sa.TOKEN_FILE_NAME)
+        store.put(sa.CLIENT_SERVICE, sa.CLIENT_ID_ACCOUNT, fake_client().client_id, "x")
+        store.put(sa.CLIENT_SERVICE, sa.CLIENT_SECRET_ACCOUNT, fake_client().client_secret, "x")
+        return store
 
 
 class LoopbackTests(unittest.TestCase):

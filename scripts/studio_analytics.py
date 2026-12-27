@@ -21,13 +21,19 @@ only under that channel.
 
 Commands (the runbook is docs/YT_ANALYTICS_SETUP.md):
   import-client FILE     store the Desktop OAuth client from Google's downloaded JSON
+  import-registry FILE   copy the private channel list (names, account letters,
+                         public channel ids) into the private folder
   sign-in                one Google consent per channel (--slug, --account, --missing)
   status                 which channels are signed in and how the last fetch went
   fetch                  pull Studio numbers for every signed-in channel
                          (--dry-run: recorded fake Google answers, no network, no writes)
   forget --slug S        revoke one channel at Google, delete its token and its numbers
-  schedule / unschedule  turn the daily fetch on or off (macOS launchd)
+  schedule / unschedule  turn the daily fetch on or off (macOS launchd); `schedule`
+                         runs a copy from the private folder and does one test run
   export-secret-json     alternative path only: pipe the token map into `gh secret set`
+
+A channel whose token can't be refreshed for 7 days loses its stored numbers
+and its dead token (Google's developer policy III.D.2.c.2).
 """
 
 from __future__ import annotations
@@ -41,6 +47,7 @@ import os
 import plistlib
 import re
 import secrets
+import shutil
 import subprocess
 import sys
 import time
@@ -52,7 +59,7 @@ from dataclasses import dataclass
 from datetime import date, datetime, timedelta
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
-from typing import Any, Callable, Iterable
+from typing import Any, Callable, Dict, Iterable, Optional, Tuple
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -68,6 +75,11 @@ SIGNINS_NAME = "signins.json"
 LATEST_NAME = "latest.json"
 HISTORY_DIR_NAME = "history"
 LOG_NAME = "fetch.log"
+# What the last real fetch did (statuses only, never a number); `schedule` reads it.
+LAST_RUN_NAME = "last_run.json"
+# The daily job runs a copy of this script from here: launchd jobs can't read
+# ~/Documents, where the checkout lives (macOS privacy protection).
+JOB_BIN_DIR = "bin"
 # Every private snapshot carries this key set to true; check_privacy.py rejects
 # a tracked file or diff that holds it.
 PRIVATE_MARKER_KEY = "content_studio_private_snapshot"
@@ -126,6 +138,12 @@ QUOTA_REASONS = {"quotaExceeded", "rateLimitExceeded", "userRateLimitExceeded", 
 
 LAUNCHD_LABEL = "com.content-studio.studio-analytics"
 DEFAULT_SCHEDULE_HOUR = 9
+SCHEDULE_TEST_WAIT = 300
+SCHEDULE_POLL_SECONDS = 2
+# Google's policy III.D.2.c.2: delete the data of a channel whose token can no
+# longer be refreshed (within 30 days). After 7 days of failed refreshes, the
+# fetch deletes that channel's numbers and its dead token.
+UNREFRESHABLE_DELETE_DAYS = 7
 
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,62}$")
 CHANNEL_ID_RE = re.compile(r"^UC[A-Za-z0-9_-]{22}$")
@@ -137,8 +155,10 @@ SAFE_NAME_RE = re.compile(r"^[A-Za-z0-9._-]{1,128}$")
 DRY_TOKEN_PREFIX = "dry-run-refresh-"
 DRY_ACCESS_PREFIX = "dry-run-access-"
 
-# (method, url, body, headers) -> (HTTP status or None on a network error, body bytes)
-Transport = Callable[[str, str, bytes | None, dict[str, str]], tuple[int | None, bytes]]
+# (method, url, body, headers) -> (HTTP status or None on a network error, body bytes).
+# typing names, not `X | None`: this alias is evaluated at import, and the Mac's
+# built-in python3 is 3.9.
+Transport = Callable[[str, str, Optional[bytes], Dict[str, str]], Tuple[Optional[int], bytes]]
 
 
 def log(message: str) -> None:
@@ -280,10 +300,96 @@ def load_registry(data_path: Path = DATA_PATH, registry_path: Path | None = None
                 str(row.get("name") or slug),
                 channel_id,
                 account=account,
-                public=False,
+                # True for the dashboard's channels that `import-registry` or
+                # `schedule` copied in, so a run outside the checkout still knows them.
+                public=row.get("public") is True,
                 channel_id_guess=guess,
             )
     return list(channels.values())
+
+
+REGISTRY_ROW_KEYS = ("slug", "name", "account", "channel_id", "channel_id_guess", "status", "public")
+
+
+def clean_registry_row(row: Any) -> dict[str, Any] | None:
+    """Keep only the known registry fields, so a Studio number can't ride along."""
+    if not isinstance(row, dict):
+        return None
+    slug = row.get("slug")
+    if not isinstance(slug, str) or not SLUG_RE.fullmatch(slug):
+        return None
+    clean: dict[str, Any] = {"slug": slug}
+    name = row.get("name")
+    if isinstance(name, str) and name.strip():
+        clean["name"] = name.strip()[:200]
+    account = row.get("account")
+    if isinstance(account, str) and ACCOUNT_RE.fullmatch(account):
+        clean["account"] = account
+    for key in ("channel_id", "channel_id_guess"):
+        value = valid_channel_id(row.get(key))
+        if value:
+            clean[key] = value
+    if row.get("status") == "Terminated":
+        clean["status"] = "Terminated"
+    if row.get("public") is True:
+        clean["public"] = True
+    return clean
+
+
+def merge_registry(existing: Any, incoming: list[dict[str, Any]]) -> dict[str, Any]:
+    """Incoming rows win, except that a channel id confirmed at sign-in is kept."""
+    old: dict[str, dict[str, Any]] = {}
+    for raw in (existing.get("channels") if isinstance(existing, dict) else None) or []:
+        row = clean_registry_row(raw)
+        if row is not None:
+            old[row["slug"]] = row
+    merged: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for row in incoming:
+        if row["slug"] in seen:
+            continue
+        seen.add(row["slug"])
+        previous = old.get(row["slug"]) or {}
+        if "channel_id" not in row and previous.get("channel_id"):
+            row = {**row, "channel_id": previous["channel_id"]}
+            row.pop("channel_id_guess", None)
+        merged.append(row)
+    merged.extend(row for slug, row in old.items() if slug not in seen)
+    return {"channels": merged}
+
+
+def sync_public_channels(registry: dict[str, Any], data_path: Path = DATA_PATH) -> int:
+    """Copy the dashboard's channels (name, public channel id, status) into the private registry.
+
+    Then a run outside the checkout, like the daily job, never needs docs/data.json.
+    Returns how many dashboard channels the registry now carries.
+    """
+    data = read_json(data_path) if data_path.exists() else None
+    rows = registry.setdefault("channels", [])
+    by_slug = {row.get("slug"): row for row in rows if isinstance(row, dict)}
+    count = 0
+    for item in (data or {}).get("channels") or []:
+        if not isinstance(item, dict):
+            continue
+        slug = item.get("slug")
+        channel_id = valid_channel_id(item.get("id"))
+        if not isinstance(slug, str) or not SLUG_RE.fullmatch(slug) or not channel_id:
+            continue
+        row = by_slug.get(slug)
+        if item.get("status") == "Terminated":
+            if row is not None:
+                row["status"] = "Terminated"
+            continue
+        if row is None:
+            row = {"slug": slug}
+            rows.append(row)
+            by_slug[slug] = row
+        row["name"] = str(item.get("name") or row.get("name") or slug)
+        row["channel_id"] = channel_id
+        row.pop("channel_id_guess", None)
+        row["public"] = True
+        count += 1
+    return count
 
 
 def record_channel_id(registry_path: Path, channel: Channel, channel_id: str) -> None:
@@ -821,6 +927,55 @@ def save_snapshot(private_dir: Path, snapshot: dict[str, Any]) -> Path:
     return history
 
 
+def expire_unrefreshable(
+    private_dir: Path,
+    snapshot: dict[str, Any],
+    store: Any,
+    as_of: datetime,
+    grace_days: int = UNREFRESHABLE_DELETE_DAYS,
+) -> list[str]:
+    """Delete the numbers of a channel whose token can't be refreshed any more.
+
+    Google's policy III.D.2.c.2 asks for this within 30 days. The first failed
+    refresh starts the clock in signins.json, which leaves room to sign in again;
+    after grace_days the channel's numbers and its dead token are deleted.
+    Returns the slugs whose numbers were deleted.
+    """
+    path = private_dir / SIGNINS_NAME
+    signins = read_json(path) if path.exists() else None
+    signins = signins if isinstance(signins, dict) else {}
+    today = as_of.astimezone(ET_TZ).date()
+    changed = False
+    expired: list[str] = []
+    for slug, row in (snapshot.get("channels") or {}).items():
+        status = (row or {}).get("status")
+        entry = signins.get(slug)
+        if status == "token_revoked_or_expired":
+            if not isinstance(entry, dict):
+                entry = signins[slug] = {}
+            try:
+                since = date.fromisoformat(str(entry.get("unrefreshable_since")))
+            except ValueError:
+                since = today
+                entry["unrefreshable_since"] = today.isoformat()
+                changed = True
+            if (today - since).days >= grace_days:
+                expired.append(slug)
+        elif status in {"ok", "partial"} and isinstance(entry, dict) and "unrefreshable_since" in entry:
+            del entry["unrefreshable_since"]
+            changed = True
+    if changed:
+        write_private_json(path, signins)
+    for slug in expired:
+        forget_channel_data(private_dir, slug)  # also drops its signins.json entry
+        try:
+            store.delete(TOKEN_SERVICE, slug)
+        except StudioError:
+            pass  # the read-only environment store
+        log(f"{slug}: numbers deleted after revoke (its access could not be refreshed for {grace_days} days)")
+    return expired
+
+
 def forget_channel_data(private_dir: Path, slug: str) -> int:
     """Remove one channel from every stored snapshot. Returns how many files changed."""
     changed = 0
@@ -1150,6 +1305,54 @@ def launchd_plist_path() -> Path:
     return Path.home() / "Library" / "LaunchAgents" / f"{LAUNCHD_LABEL}.plist"
 
 
+def is_macos() -> bool:
+    return sys.platform == "darwin"
+
+
+def install_job_script(private_dir: Path) -> Path:
+    """Copy this script into the private folder for the daily job.
+
+    macOS privacy protection keeps launchd jobs out of ~/Documents, where the
+    checkout lives, so the job runs this copy and reads only the private folder.
+    """
+    bin_dir = private_dir / JOB_BIN_DIR
+    if git_worktree_of(bin_dir) is not None:
+        raise StudioError("refusing to put the daily job inside a git work tree")
+    ensure_private_dir(bin_dir)
+    target = bin_dir / Path(__file__).name
+    tmp = target.with_name(f".{target.name}.{os.getpid()}.tmp")
+    try:
+        shutil.copyfile(Path(__file__).resolve(), tmp)
+        os.chmod(tmp, 0o600)
+        os.replace(tmp, target)
+    finally:
+        if tmp.exists():
+            tmp.unlink()
+    return target
+
+
+def read_last_run(private_dir: Path) -> dict[str, Any] | None:
+    path = private_dir / LAST_RUN_NAME
+    run = read_json(path) if path.exists() else None
+    return run if isinstance(run, dict) else None
+
+
+def record_last_run(private_dir: Path, code: int, summary: dict[str, Any]) -> None:
+    """Statuses only, never a number: what the last real fetch did."""
+    try:
+        write_private_json(
+            private_dir / LAST_RUN_NAME,
+            {
+                "run_id": secrets.token_hex(8),
+                "finished_at": datetime.now(ET_TZ).replace(microsecond=0).isoformat(),
+                "exit_code": code,
+                **summary,
+            },
+        )
+    except (OSError, StudioError) as exc:
+        log(f"Could not record the run: {exc.__class__.__name__}")
+
+
 # ---------------------------------------------------------------------------
 # CLI
 # ---------------------------------------------------------------------------
@@ -1199,19 +1402,66 @@ def cmd_import_client(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_import_registry(args: argparse.Namespace) -> int:
+    """Copy the private channel list (names, account letters, public channel ids) into the private folder."""
+    private_dir = resolve_private_dir(args.private_dir)
+    payload = read_json(Path(args.file).expanduser())
+    if not isinstance(payload, dict) or not isinstance(payload.get("channels"), list):
+        log('That file is not a channel list: it needs a "channels" array.')
+        return 1
+    if PRIVATE_MARKER_KEY in payload:
+        log("That file is a Studio snapshot, not a channel list.")
+        return 1
+    rows = [row for row in (clean_registry_row(raw) for raw in payload["channels"]) if row is not None]
+    skipped = len(payload["channels"]) - len(rows)
+    if not rows:
+        log("No valid channel rows; nothing saved.")
+        return 1
+    registry_path = private_dir / REGISTRY_NAME
+    existing = read_json(registry_path) if registry_path.exists() else None
+    merged = merge_registry(existing, rows)
+    public = sync_public_channels(merged, DATA_PATH)
+    write_private_json(registry_path, merged)
+
+    channels = load_registry(DATA_PATH, registry_path)
+    per_account: dict[str, int] = {}
+    for channel in channels:
+        per_account[channel.account or "?"] = per_account.get(channel.account or "?", 0) + 1
+    counts = ", ".join(f"{letter} {count}" for letter, count in sorted(per_account.items()))
+    log(f"Saved the channel list: {len(channels)} live channels, {public} of them on the dashboard ({counts}).")
+    if skipped:
+        log(f"Skipped {skipped} row(s) with no valid slug.")
+    no_letter = [c.slug for c in channels if not c.account]
+    if no_letter:
+        log("No account letter yet (--account won't find these): " + ", ".join(no_letter))
+    no_id = [c.slug for c in channels if not c.channel_id]
+    if no_id:
+        log(f"{len(no_id)} channel(s) have no confirmed channel id; the sign-in asks and records it.")
+    return 0
+
+
 def select_channels(args: argparse.Namespace, channels: list[Channel], store: Any) -> list[Channel]:
     slugs = split_slugs(args.slug)
+    if not slugs and not args.account and not args.missing:
+        raise StudioError("say which channels: --slug SLUG, --account LETTER, or --missing")
     by_slug = {c.slug: c for c in channels}
     unknown = [slug for slug in slugs if slug not in by_slug]
     if unknown:
         raise StudioError(f"not in the channel registry: {', '.join(unknown)}")
     selected = [by_slug[slug] for slug in slugs] if slugs else list(channels)
     if args.account:
-        selected = [c for c in selected if c.account == args.account.upper()]
+        letter = args.account.strip().upper()
+        if not ACCOUNT_RE.fullmatch(letter):
+            raise StudioError(f"an account letter is one letter, like N; got {args.account!r}")
+        matching = [c for c in selected if c.account == letter]
+        if not matching:
+            if slugs:
+                raise StudioError(f"none of those channels has account letter {letter}")
+            letters = ", ".join(sorted({c.account for c in channels if c.account})) or "none"
+            raise StudioError(f"no channel has account letter {letter} (letters in the channel list: {letters})")
+        selected = matching
     if args.missing:
         selected = [c for c in selected if not store.has(TOKEN_SERVICE, c.slug)]
-    if not slugs and not args.account and not args.missing:
-        raise StudioError("say which channels: --slug SLUG, --account LETTER, or --missing")
     return selected
 
 
@@ -1220,12 +1470,19 @@ def cmd_sign_in(args: argparse.Namespace, deps: SignInDeps | None = None) -> int
     if args.no_browser:
         deps.open_url = lambda url: False
     private_dir, channels, store = context(args)
+    if not (private_dir / REGISTRY_NAME).exists():
+        log(
+            "The channel list isn't in the private folder yet, so only the dashboard's channels are known "
+            "and none has an account letter. Nothing was signed in. Claude copies the list first "
+            "(docs/YT_ANALYTICS_SETUP.md, step 9: import-registry)."
+        )
+        return 1
     client = load_client(store)
     if client is None:
         log("No OAuth client yet. Run: python3 scripts/studio_analytics.py import-client <downloaded client JSON>")
         return 1
     selected = select_channels(args, channels, store)
-    if not selected:
+    if not selected:  # only --missing can empty a selection; the other filters stop with a reason
         log("Nothing to sign in: every selected channel already has a token.")
         return 0
     log(f"{len(selected)} sign-in(s), one per channel. Tokens go to the {store.name}; none is shown.")
@@ -1259,8 +1516,12 @@ def cmd_status(args: argparse.Namespace) -> int:
     client = load_client(store)
     latest = read_json(private_dir / LATEST_NAME) if (private_dir / LATEST_NAME).exists() else None
     last = (latest or {}).get("channels") or {}
+    signins = read_json(private_dir / SIGNINS_NAME) if (private_dir / SIGNINS_NAME).exists() else None
+    signins = signins if isinstance(signins, dict) else {}
     print(f"OAuth client: {'stored' if client else 'missing'} ({store.name})")
     print(f"Private folder: {private_dir}")
+    if not (private_dir / REGISTRY_NAME).exists():
+        print("Channel list: not in the private folder yet (import-registry); only the dashboard's channels show.")
     per_account: dict[str, list[int]] = {}
     for channel in channels:
         signed = store.has(TOKEN_SERVICE, channel.slug)
@@ -1268,14 +1529,19 @@ def cmd_status(args: argparse.Namespace) -> int:
         bucket[0] += int(signed)
         bucket[1] += 1
         status = (last.get(channel.slug) or {}).get("status") or "-"
+        since = (signins.get(channel.slug) or {}).get("unrefreshable_since")
+        note = f"  access lost since {since}: sign in again within {UNREFRESHABLE_DELETE_DAYS} days" if since else ""
         print(
             f"{channel.slug:34} account {channel.account or '?'}  "
-            f"{'signed in' if signed else 'not signed in':14} last fetch: {status}"
+            f"{'signed in' if signed else 'not signed in':14} last fetch: {status}{note}"
         )
     summary = ", ".join(f"{account}: {done}/{total}" for account, (done, total) in sorted(per_account.items()))
     print(f"Signed in per account: {summary}")
     if latest:
         print(f"Last fetch: {latest.get('pulled_at')}, {latest.get('requests_used')} requests")
+    run = read_last_run(private_dir)
+    if run:
+        print(f"Last run: {run.get('finished_at')}, {run.get('result')}, exit code {run.get('exit_code')}")
     return 0
 
 
@@ -1302,18 +1568,48 @@ def cmd_fetch(args: argparse.Namespace, transport: Transport | None = None, now:
         log(f"Dry run finished: {ok} of {len(channels)} channels ok, {snapshot['requests_used']} fake requests.")
         return 0 if ok == len(channels) else 1
 
-    private_dir, channels, store = context(args)
+    private_dir = resolve_private_dir(args.private_dir)
+    summary: dict[str, Any] = {"result": "stopped"}
+    code = 1
+    try:
+        code = fetch_into(args, private_dir, transport, as_of, summary)
+        return code
+    except StudioError as exc:
+        summary["result"] = f"stopped: {exc}"
+        raise
+    finally:
+        record_last_run(private_dir, code, summary)
+
+
+def fetch_into(
+    args: argparse.Namespace,
+    private_dir: Path,
+    transport: Transport | None,
+    as_of: datetime,
+    summary: dict[str, Any],
+) -> int:
+    channels = load_registry(DATA_PATH, private_dir / REGISTRY_NAME)
+    store = make_store(args.store, private_dir, getattr(args, "keychain", None))
     client = load_client(store)
     if client is None:
+        summary["result"] = "no_oauth_client"
         log("No OAuth client yet; nothing fetched. See docs/YT_ANALYTICS_SETUP.md.")
         return 1
     signed = [c for c in channels if store.has(TOKEN_SERVICE, c.slug)]
     if not signed:
+        summary["result"] = "no_channel_signed_in"
         log("No channel is signed in yet; nothing fetched.")
         return 0
     snapshot = run_fetch(signed, store, client, transport or urllib_transport, as_of, args.max_requests)
     save_snapshot(private_dir, snapshot)
+    deleted = expire_unrefreshable(private_dir, snapshot, store, as_of)
     ok = sum(1 for row in snapshot["channels"].values() if row["status"] in {"ok", "partial"})
+    summary.update(
+        result="saved",
+        statuses={slug: row["status"] for slug, row in snapshot["channels"].items()},
+        requests_used=snapshot["requests_used"],
+        deleted_after_revoke=deleted,
+    )
     log(f"Saved the private snapshot ({ok} of {len(signed)} channels, {snapshot['requests_used']} requests).")
     return 0 if ok else 1
 
@@ -1341,23 +1637,69 @@ def cmd_forget(args: argparse.Namespace, transport: Transport | None = None) -> 
     return 0
 
 
-def cmd_schedule(args: argparse.Namespace) -> int:
-    if sys.platform != "darwin":
+def cmd_schedule(
+    args: argparse.Namespace,
+    runner: Callable[..., Any] = subprocess.run,
+    sleep: Callable[[float], None] = time.sleep,
+) -> int:
+    """Install the daily job, then start one run now and report how it went.
+
+    The job runs a copy of this script from the private folder and reads only
+    that folder, because launchd jobs can't read ~/Documents (inferred: macOS
+    privacy protection), where the checkout lives.
+    """
+    if not is_macos():
         log("The daily switch uses macOS launchd.")
         return 1
     private_dir = resolve_private_dir(args.private_dir)
-    ensure_private_dir(private_dir)
-    plist = launchd_plist(private_dir, args.hour, Path(__file__).resolve(), sys.executable, args.store)
+    registry_path = private_dir / REGISTRY_NAME
+    registry = read_json(registry_path) if registry_path.exists() else None
+    if not isinstance(registry, dict):
+        log("The channel list isn't in the private folder yet (import-registry); nothing is scheduled.")
+        return 1
+    sync_public_channels(registry, DATA_PATH)
+    write_private_json(registry_path, registry)
+    script = install_job_script(private_dir)
+    plist = launchd_plist(private_dir, args.hour, script, sys.executable, args.store)
     path = launchd_plist_path()
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(plistlib.dumps(plist))
     domain = f"gui/{os.getuid()}"
-    subprocess.run(["launchctl", "bootout", f"{domain}/{LAUNCHD_LABEL}"], capture_output=True, check=False)
-    result = subprocess.run(["launchctl", "bootstrap", domain, str(path)], capture_output=True, text=True, check=False)
+    job = f"{domain}/{LAUNCHD_LABEL}"
+    runner(["launchctl", "bootout", job], capture_output=True, check=False)
+    result = runner(["launchctl", "bootstrap", domain, str(path)], capture_output=True, text=True, check=False)
     if result.returncode != 0:
+        path.unlink(missing_ok=True)
         log("launchctl refused the daily job; nothing is scheduled.")
         return 1
-    log(f"The daily fetch is on: every day at {args.hour}:15 local time. Turn it off with: unschedule")
+
+    before = (read_last_run(private_dir) or {}).get("run_id")
+    runner(["launchctl", "kickstart", job], capture_output=True, check=False)
+    run = None
+    for _ in range(max(1, int(args.wait // SCHEDULE_POLL_SECONDS))):
+        sleep(SCHEDULE_POLL_SECONDS)
+        latest = read_last_run(private_dir)
+        if latest and latest.get("run_id") != before:
+            run = latest
+            break
+    log_path = private_dir / LOG_NAME
+    if run is None:
+        runner(["launchctl", "bootout", job], capture_output=True, check=False)
+        path.unlink(missing_ok=True)
+        log(
+            f"The test run didn't finish within {args.wait:g} seconds, so the daily job is off again. "
+            f"Its output is in {log_path}. 'Operation not permitted' there means macOS blocked a file it needed."
+        )
+        return 1
+    statuses = run.get("statuses") or {}
+    outcome = ", ".join(f"{slug}: {status}" for slug, status in statuses.items()) or str(run.get("result"))
+    if run.get("exit_code") != 0:
+        log(
+            f"The daily job is on (every day at {args.hour}:15), but its test run failed: {outcome}. "
+            f"See {log_path}. Turn it off with: unschedule"
+        )
+        return 1
+    log(f"The daily fetch is on: every day at {args.hour}:15 local time. Test run: {outcome}. Turn it off with: unschedule")
     return 0
 
 
@@ -1404,6 +1746,10 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("file", help="the client JSON downloaded from Google Cloud")
     p.set_defaults(func=cmd_import_client)
 
+    p = sub.add_parser("import-registry", parents=[common], help="copy the private channel list into the private folder")
+    p.add_argument("file", help="the channel list: names, account letters and public channel ids, no Studio numbers")
+    p.set_defaults(func=cmd_import_registry)
+
     p = sub.add_parser("sign-in", parents=[common], help="one Google consent per channel")
     p.add_argument("--slug", action="append", help="channel slug; repeat or comma-separate for several")
     p.add_argument("--account", help="every registry channel on this account letter")
@@ -1427,6 +1773,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("schedule", parents=[common], help="turn the daily fetch on (macOS)")
     p.add_argument("--hour", type=int, default=DEFAULT_SCHEDULE_HOUR, choices=range(24))
+    p.add_argument("--wait", type=float, default=SCHEDULE_TEST_WAIT, help="seconds to wait for the test run")
     p.set_defaults(func=cmd_schedule)
 
     p = sub.add_parser("unschedule", parents=[common], help="turn the daily fetch off")
