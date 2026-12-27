@@ -2188,10 +2188,22 @@ def write_data(data: dict[str, Any]) -> None:
     tmp_path.replace(DATA_PATH)
 
 
+def videos_held_back(channel: dict[str, Any]) -> bool:
+    """A row with "list_videos": false shows the channel's own numbers but none of its videos."""
+    return channel.get("list_videos") is False
+
+
 def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
     reset_analytics_state()
     pulled_at = now_et()
-    existing_videos = {video["id"]: video for video in data.get("videos") or [] if video.get("id")}
+    held_back_slugs = {
+        channel.get("slug") for channel in data.get("channels") or [] if videos_held_back(channel)
+    }
+    existing_videos = {
+        video["id"]: video
+        for video in data.get("videos") or []
+        if video.get("id") and video.get("channel_slug") not in held_back_slugs
+    }
     previous_uploads = {
         upload["id"]: upload
         for upload in ((data.get("analytics") or {}).get("uploads") or [])
@@ -2255,6 +2267,12 @@ def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
             )
         if scraped.get("joined"):
             channel["joined"] = scraped["joined"]
+        if videos_held_back(channel):
+            # Channel numbers only: its videos stay off the page until Gabriel says so.
+            channel["tracked_videos"] = 0
+            channel["sum_video_views"] = None
+            channel["sum_likes"] = None
+            continue
 
         discovered_ids = list(
             dict.fromkeys(
@@ -2329,7 +2347,12 @@ def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
     uploads = []
     for video in sorted(public_videos, key=lambda item: (item.get("published") or "", item.get("published_time") or "")):
         helper = refreshed_videos[video["id"]]
-        uploads.append(rebuild_analytics_upload(helper, previous_uploads.get(video["id"])))
+        upload = rebuild_analytics_upload(helper, previous_uploads.get(video["id"]))
+        if not upload.get("published_at_et"):
+            # The charts place each upload by its publish time. An undated upload
+            # stays in the video table and joins the charts once a run dates it.
+            continue
+        uploads.append(upload)
     analytics["uploads"] = uploads
     analytics["pulled_at_et"] = pulled_at.replace(microsecond=0).isoformat()
     analytics["source"] = (
@@ -2454,7 +2477,7 @@ def validate(original: dict[str, Any], updated: dict[str, Any]) -> None:
     if original_slugs != updated_slugs:
         raise RuntimeError("channel order or grouping changed")
     for before, after in zip(original["channels"], updated["channels"]):
-        for key in ("slug", "name", "handle", "id", "status", "production_mode", "platform", "schedule", "approval", "style_guide", "runbook"):
+        for key in ("slug", "name", "handle", "id", "status", "production_mode", "platform", "schedule", "approval", "style_guide", "runbook", "list_videos"):
             if before.get(key) != after.get(key):
                 raise RuntimeError(f"channel metadata changed for {before.get('slug')}: {key}")
         if isinstance(after.get("video_count"), int) and isinstance(after.get("tracked_videos"), int):
@@ -2462,6 +2485,22 @@ def validate(original: dict[str, Any], updated: dict[str, Any]) -> None:
                 raise RuntimeError(
                     f"video_count for {after.get('slug')} fell below tracked_videos"
                 )
+    held_back_slugs = {channel["slug"] for channel in updated["channels"] if videos_held_back(channel)}
+    for video in updated["videos"]:
+        if video.get("channel_slug") in held_back_slugs:
+            raise RuntimeError(
+                f"video {video.get('id')} is listed for {video.get('channel_slug')}, "
+                "whose videos are held back (list_videos false)"
+            )
+    for upload in (updated.get("analytics") or {}).get("uploads") or []:
+        if not upload.get("published_at_et"):
+            # docs/index.html sorts the charts by this field; a null breaks the page.
+            raise RuntimeError(f"analytics upload {upload.get('id')} has no publish time")
+        if upload.get("channel_slug") in held_back_slugs:
+            raise RuntimeError(
+                f"analytics upload {upload.get('id')} belongs to {upload.get('channel_slug')}, "
+                "whose videos are held back (list_videos false)"
+            )
     competition = updated["production_competition"]
     original_comp = original["production_competition"]
     for side in ("four_station_production_line", "self_contained_bots"):
