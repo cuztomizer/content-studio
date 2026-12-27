@@ -53,6 +53,7 @@ Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the
 - Keep Doom's lines short, flat and certain.
 - Use approved character designs and reuse the same references across shots.
 - Keep titles short, punchy, enticing and thrilling, **<= 40 characters**, spoiler-free, fully readable without truncating. Same rule for long-form. Never put hashtags in the title.
+- No "Part N" in this channel's titles, Shorts or long-form. Lead with a famous name or a premise readable at a glance, as a claim or a question: our "(Part 1)" and "(Part 2)" Shorts sat at the plateau, and issue-numbered uploads elsewhere have a median of 240 views ([WHAT_WORKS.md](WHAT_WORKS.md), section 2, item 6). Run preflight on every upload, ambience long-forms included; a 97-character title went public on Dec 25.
 - Every video description ends with **3 to 5 targeted, niche-relevant hashtags**. Never fewer than 3, never spammy.
 - Shorts thumbnails keep every title word, badge, and key face inside the desktop-safe center vertical zone, at least **18%** from the top and bottom of the 9:16 frame. Model: Red Hulk vs Doctor Doom.
 - If a Short promotes a paired long-form episode, the closer pumps that same full episode, not a future Part 2 that is not live yet.
@@ -72,3 +73,7 @@ Funny, cinematic Marvel stories in a painterly anime style. **Doctor Doom is the
 - Don't let a narrator steal Doom's final cold word.
 - Don't over-zoom comic panels so faces are cropped.
 - Don't publish a straight canon comic recap or a fight that already happened in Marvel comics. Those stay on Comics Lane Truth.
+
+## Evidence
+- What has brought views and subscribers on this channel, with public numbers at fixed ages: [WHAT_WORKS.md](WHAT_WORKS.md). It informs choices inside these rules; it never overrides them.
+- Where the evidence disagrees with a rule here, the disagreement is a proposal for Gabriel in [docs/MWI_1000_SUBSCRIBERS_PLAN.md](../../docs/MWI_1000_SUBSCRIBERS_PLAN.md). The rule holds until Gabriel says otherwise.
