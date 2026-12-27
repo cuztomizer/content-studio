@@ -2,7 +2,7 @@
 
 Non-PII map of which channels share a Google account. Accounts are named by safe labels only. This file intentionally contains **no email addresses, vault IDs, tokens or internal bot IDs**.
 
-Last updated: Dec 23, 2026.
+Last updated: Dec 27, 2026.
 
 ## Studio Account A: Primary Multiverse & Hollywood Brand Hub
 
@@ -11,7 +11,7 @@ Last updated: Dec 23, 2026.
 | [Multiverse What Ifs](../channels/multiverse-what-ifs/README.md) | @MultiverseWhatIfs | Active | Flagship; Marvel what-if battles, recaps and stories |
 | [Multiverso ¿Qué Pasaría Si?](../channels/multiverso-que-pasaria-si/README.md) | @MultiversoQuePasariaSi | Active | Spanish dubs of Multiverse What Ifs |
 | [Crossover Clash](../channels/crossover-clash/README.md) | @CrossoverClashes | Halted (Dec 23, 2026 — format overhaul pending) | Crossover battles; posts need Gabriel's OK |
-| [Nuvo Cuts](../channels/nuvo-cuts/README.md) | @Nuvocuts | On hold | Clips and original story series |
+| [Nuvo Cuts](../channels/nuvo-cuts/README.md) | @Nuvocuts | Active (since Dec 27, 2026) | The official 2D fan-animation Shorts channel ([playbook](FAN_ANIMATION_SHORTS.md)). A new, experimental lane on the flagship's account. Under the isolation rule below ("must never") it can stay only with Gabriel's exception; the playbook asks for a time-limited one (section 9) |
 | [Untold Files](../channels/untold-files/README.md) | @getuntoldfiles (Instagram & X) | Active brand | Hollywood Studio; shares this account by choice; no YouTube channel yet |
 | [Comics Lane Truth](../channels/comic-panel-recaps/README.md) | [@comicslanetruth](https://www.youtube.com/@comicslanetruth) | Live | Real-comic-panel Shorts and daily long-form. Channel ID `UC0sx8Nhw-RDfvFj2TK7yDmg`. Upstream source of the comic-panel reuse flywheel. Shorts end with a story-specific closer, no Subscribe CTA, and no Doom closer |
 

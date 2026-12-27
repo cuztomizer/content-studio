@@ -1,6 +1,6 @@
 {
   "channel_slug": "nuvo-cuts",
-  "episode_id": "titans-kael-example",
+  "episode_id": "fan-animation-2d-example",
   "language": "en",
   "format": "story",
   "speakers": [
@@ -10,22 +10,29 @@
       "voice_id": "en-US-BrianMultilingualNeural"
     },
     {
-      "speaker": "Kael",
+      "speaker": "Doctor Doom",
       "role": "character",
-      "voice_id": "en-US-AndrewNeural"
+      "voice_id": "en-US-ChristopherNeural"
     }
   ],
   "dialogue": [
     {
       "speaker": "Narrator",
-      "text": "Kael reached the frozen gate before the ash fell."
+      "text": "Doctor Doom had the Hulk beaten, and he walked away."
     },
     {
-      "speaker": "Kael",
-      "text": "If we turn back now, the city burns."
+      "speaker": "Doctor Doom",
+      "text": "Not today."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "He only fights certainties."
     }
   ],
-  "closer": null,
+  "closer": {
+    "text": "He only fights certainties.",
+    "speaker": "Narrator"
+  },
   "video": {
     "resolution": "1080x1920",
     "fps": 30,
@@ -36,8 +43,8 @@
     "widescreen_framing": "full_bleed_9x16_subject_centered",
     "clips": [
       {
-        "id": "wide-01",
-        "source_aspect": "16:9",
+        "id": "b01-hook",
+        "source_aspect": "9:16",
         "framing": "full_bleed_9x16_subject_centered"
       }
     ]
@@ -46,11 +53,12 @@
     "music_source": "youtube_audio_library",
     "qa_report": {
       "passed": true,
-      "integrated_lufs": -14.2,
+      "integrated_lufs": -14.1,
       "true_peak_dbtp": -1.3
     }
   },
-  "title": "Kael at the Frozen Gate",
+  "title": "Why Doom Walked Away From Hulk",
+  "description": "The fight was won. So why leave?\n\nUnofficial fan-made animation.\n\n#DoctorDoom #Hulk #FanAnimation",
   "thumbnail": {
     "desktop_safe_center_zone": true,
     "top_margin_pct": 18,
