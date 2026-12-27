@@ -22,11 +22,17 @@ RETRY_WAITS = (20, 60)  # seconds before the 2nd and 3rd attempt
 
 
 class StillRefused(RuntimeError):
-    """The model answered but gave no image (safety block, text-only answer)."""
+    """The model answered but gave no image (safety block, text-only answer).
 
-    def __init__(self, reason: str, detail: str = ""):
+    `billed` is False only for a blocked prompt (promptFeedback.blockReason), which
+    Google does not bill. A block after generation (finishReason IMAGE_SAFETY and
+    the like) still bills the input, so it counts as billed.
+    """
+
+    def __init__(self, reason: str, detail: str = "", billed: bool = True):
         self.reason = reason
         self.detail = detail
+        self.billed = billed
         super().__init__(f"{reason}{': ' + detail if detail else ''}")
 
 
@@ -107,7 +113,7 @@ def parse_response(resp: dict) -> StillResult:
         raise StillRefused("BAD_RESPONSE", "the answer was not JSON")
     feedback = resp.get("promptFeedback") or {}
     if feedback.get("blockReason"):  # prompt blocked: not billed
-        raise StillRefused(str(feedback["blockReason"]), str(feedback.get("blockReasonMessage", "")))
+        raise StillRefused(str(feedback["blockReason"]), str(feedback.get("blockReasonMessage", "")), billed=False)
     candidates = resp.get("candidates") or []
     if not candidates:
         raise StillRefused("NO_CANDIDATES", "the model returned nothing")

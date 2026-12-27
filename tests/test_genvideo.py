@@ -487,9 +487,11 @@ class NanoBananaTests(unittest.TestCase):
         with self.assertRaises(StillRefused) as ctx:
             parse_response({"promptFeedback": {"blockReason": "PROHIBITED_CONTENT"}})
         self.assertEqual(ctx.exception.reason, "PROHIBITED_CONTENT")
+        self.assertFalse(ctx.exception.billed)
         with self.assertRaises(StillRefused) as ctx:
             parse_response({"candidates": [{"finishReason": "IMAGE_SAFETY", "finishMessage": "no"}]})
         self.assertEqual(ctx.exception.reason, "IMAGE_SAFETY")
+        self.assertTrue(ctx.exception.billed)
 
     def test_request_shape_and_retry_on_429(self):
         clock = FakeClock()
@@ -771,6 +773,30 @@ class RunTests(unittest.TestCase):
         self.assertIn("IMAGE_SAFETY", text)
         self.assertIn("s02 still: skipped", text)
         self.assertTrue((self.out / "test-video" / "stills" / "s03.png").is_file())
+
+    def test_unbilled_still_failures_are_booked_back(self):
+        self.svc.gemini_errors = [HttpError(503, {"error": {"status": "UNAVAILABLE", "message": "busy"}})] * 3
+        code, text = self.cli("run", "--live", "--approve-usd", f"{STILLS_USD}")
+        self.assertEqual(code, 1, text)
+        self.assertIn("hero failed: HTTP 503", text)
+        rows = [(r["id"], r["step"], r["usd"]) for r in self.ledger()]
+        self.assertIn(("hero", "still refund", -0.1), rows)
+        self.assertIn("estimated spend $0.10", text, "only s03 was billed (s01 and s02 build on the hero)")
+
+        raw = raw_shotlist()
+        raw["shots"][2]["still"]["prompt"] = "[[fake-prompt-block]] night"
+        code, text = self.cli("run", "--live", "--approve-usd", f"{STILLS_USD}",
+                              shotlist=write_shotlist(self.tmp, raw))
+        self.assertIn("PROHIBITED_CONTENT", text)
+        self.assertIn(("s03", "still refund", -0.1), [(r["id"], r["step"], r["usd"]) for r in self.ledger()])
+
+    def test_a_still_blocked_after_generation_stays_booked(self):
+        raw = raw_shotlist()
+        raw["shots"][2]["still"]["prompt"] = "[[fake-block]] night"
+        code, text = self.cli("run", "--live", "--approve-usd", f"{STILLS_USD}",
+                              shotlist=write_shotlist(self.tmp, raw))
+        self.assertIn("IMAGE_SAFETY", text)
+        self.assertFalse([r for r in self.ledger() if r["usd"] < 0], "the input is billed, so nothing is booked back")
 
     def test_failed_kling_task_is_reported_and_booked_back(self):
         raw = raw_shotlist()

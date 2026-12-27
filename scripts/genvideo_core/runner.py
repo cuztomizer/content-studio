@@ -198,11 +198,19 @@ class Runner:
             result = self.nano.make(model.api_model, spec.prompt, images, self.sl.aspect_ratio,
                                     spec.size if model.sends_size else None)
         except StillRefused as exc:
+            if not exc.billed:
+                self._refund(node.id, "still", spec.model, usd, "a blocked prompt is not billed")
             self.out.problems.append((node.id, "still", f"no image: {exc}"))
             self.say(f"  no image for {node.id}: {exc}. Change the prompt and run again.")
             known[node.id] = None
             return False
-        except (StillApiError, NetworkError, HttpError) as exc:
+        except StillApiError as exc:
+            self._refund(node.id, "still", spec.model, usd, "Google does not bill an HTTP error answer")
+            self.out.problems.append((node.id, "still", str(exc)))
+            self.say(f"  {node.id} failed: {exc}")
+            known[node.id] = None
+            return False
+        except (NetworkError, HttpError) as exc:  # the call may have been billed: the charge stays
             self.out.problems.append((node.id, "still", str(exc)))
             self.say(f"  {node.id} failed: {exc}")
             known[node.id] = None
