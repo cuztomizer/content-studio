@@ -78,6 +78,30 @@ Where the two files disagree, the short design wins and this file gets fixed.
 | `reason`, `note`, `ref` | The hold reason, a free note, and the ledger id |
 | `room_session` | `{id, points, score_10, runner_up}`. The public file drops `runner_up` until release |
 
+**What the console and Marketiz plans need, taken into 1.0.0.** Both plans are written (console 0ba70ac, Marketiz
+432e955). No file has been published yet, so their asks go into the first version instead of a later minor one:
+- **Versions:** `schema_version` starts at `1.0.0`. Its first number is always the major, with no `0.x` exception. The
+  mock-up's `0.2.0-mockup` is not a contract version.
+- **Platform and format:**
+  - each entry may carry `platform` (`youtube`, `instagram`, `tiktok`, `x`);
+  - `format` also allows `post`, for anything that isn't a video.
+- **Time zone:**
+  - `time_zone` may be any IANA zone, with `day` and `window` in that zone. content-studio's own file stays
+    `America/New_York`.
+  - An optional `time_zone_source` (`workspace` or `default`) lets a screen say the zone was assumed.
+- **Open strings:** `source` and `id` are open strings.
+  - The values above are content-studio's own. Readers show a source they don't know as it is.
+  - Marketiz adds `marketiz`, `by_hand` and `youtube_api`, and `mk:` ids.
+- **Extra fields:** the schema accepts fields it doesn't list, so Marketiz's `workspace_id`, `content_item_id`,
+  `post_id` and `unavailable` fit. content-studio's own builder test checks that its file writes only the fields
+  above.
+- **Channel id:** each channel may carry `youtube_channel_id`, the public channel id that `data.json` `channels[].id`
+  already holds. The console links its private YouTube Studio read by this id alone. A connection to a channel that
+  isn't on the roster shows nothing.
+- **Session index:** `docs/writers_room/index.json` lists the room's sessions (id, lane, date, targets, pick card id,
+  released video id).
+- **Size:** the builder fails if `calendar.json` passes 400 KiB. The console refuses a file over 512 KiB.
+
 Wording rule: no screen says a video "will go public" or "auto-publishes". On main, Gabriel approves every video.
 - A scheduled row reads "waiting for your OK" until an approval is recorded.
 - A test fails if "auto" or "goes public" appears on an entry with no recorded approval.
