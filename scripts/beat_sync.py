@@ -27,6 +27,9 @@ SHEET_SIDECAR_NAME = "sync_qa_sheet.json"
 BEATS_NAME = "beats.json"
 MAX_SENTENCES_PER_BEAT = 3
 PNG_TEXT_KEYWORD = "SpokenBeats"
+# QA writes these into beats.json after looking at the sheet, so they are left out
+# of the hash that ties the sheet to beats.json.
+SIGNOFF_KEYS = ("sync_qa_verified", "sync_qa_signed_by", "sync_qa_signed_at")
 CLIP_KINDS = {"clip", "movie_clip", "animated_clip", "mcu_clip", "trailer_clip"}
 COMIC_KINDS = {"comic_panel", "comic", "panel"}
 BLANK_KINDS = {
@@ -103,6 +106,14 @@ def sha256_file(path: Path) -> str:
         for chunk in iter(lambda: handle.read(1024 * 1024), b""):
             digest.update(chunk)
     return digest.hexdigest()
+
+
+def beats_content_sha256(data: Any) -> str:
+    """Hash of beats.json content, ignoring QA sign-off keys and JSON formatting."""
+    if isinstance(data, dict):
+        data = {key: value for key, value in data.items() if key not in SIGNOFF_KEYS}
+    canonical = json.dumps(data, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+    return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
 
 
 def normalize(text: Any) -> str:
@@ -828,6 +839,24 @@ def read_png_text(path: Path, keyword: str) -> str | None:
     return None
 
 
+def sheet_spoken_lines(path: Path) -> list[str] | None:
+    """The spoken lines embedded in a sheet, one per beat.
+
+    Sheets store a JSON list, so a line break inside a spoken line survives.
+    Sheets made before that stored the lines joined with newlines.
+    """
+    embedded = read_png_text(path, PNG_TEXT_KEYWORD)
+    if embedded is None:
+        return None
+    try:
+        parsed = json.loads(embedded)
+    except json.JSONDecodeError:
+        parsed = None
+    if isinstance(parsed, list) and all(isinstance(item, str) for item in parsed):
+        return parsed
+    return embedded.split("\n")
+
+
 def generate_sync_qa_sheet(
     *,
     beats_path: Path,
@@ -887,7 +916,7 @@ def generate_sync_qa_sheet(
             spoken_lines.append(spoken)
         output_path.parent.mkdir(parents=True, exist_ok=True)
         tile_sheet(tiles, output_path, columns=min(4, len(tiles)))
-        embed_png_text(output_path, PNG_TEXT_KEYWORD, "\n".join(spoken_lines))
+        embed_png_text(output_path, PNG_TEXT_KEYWORD, json.dumps(spoken_lines, ensure_ascii=True))
     finally:
         shutil.rmtree(scratch, ignore_errors=True)
 
@@ -895,6 +924,7 @@ def generate_sync_qa_sheet(
         "sheet": output_path.name,
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "beats_sha256": sha256_file(beats_path),
+        "beats_content_sha256": beats_content_sha256(data),
         "video_sha256": sha256_file(video_path),
         "video": video_path.name,
         "beats": sidecar_beats,
@@ -929,15 +959,8 @@ def validate_sync_qa_sheet(
     if sheet_path.stat().st_size < 32:
         errors.append("SYNC QA SHEET CHECK FAILED: sync_qa_sheet.png is empty or truncated.")
 
-    if beats_path.exists() and sheet_path.stat().st_mtime < beats_path.stat().st_mtime:
-        errors.append(
-            "SYNC QA SHEET CHECK FAILED: sync_qa_sheet.png is out of date versus beats.json."
-        )
-    if video_path is not None and video_path.exists():
-        if sheet_path.stat().st_mtime < video_path.stat().st_mtime:
-            errors.append(
-                "SYNC QA SHEET CHECK FAILED: sync_qa_sheet.png is out of date versus the video."
-            )
+    # Freshness is judged by the hashes in the sidecar, not file times: QA signs off
+    # in beats.json after looking at the sheet, and copies change file times.
 
     if not sidecar_path.exists():
         errors.append(
@@ -952,14 +975,13 @@ def validate_sync_qa_sheet(
             sidecar = None
 
     expected_spoken = [spoken_text(beat) for beat in iter_beats(beats_data)]
-    embedded = read_png_text(sheet_path, PNG_TEXT_KEYWORD)
-    if embedded is None:
+    embedded_lines = sheet_spoken_lines(sheet_path)
+    if embedded_lines is None:
         errors.append(
             "SYNC QA SHEET CHECK FAILED: sync_qa_sheet.png is missing the exact spoken "
             "sentences under each timestamped frame."
         )
     else:
-        embedded_lines = [line for line in embedded.split("\n")]
         if embedded_lines != expected_spoken:
             errors.append(
                 "SYNC QA SHEET CHECK FAILED: sync_qa_sheet.png spoken sentences do not "
@@ -967,7 +989,11 @@ def validate_sync_qa_sheet(
             )
 
     if isinstance(sidecar, dict):
-        if beats_path.exists() and sidecar.get("beats_sha256") != sha256_file(beats_path):
+        if "beats_content_sha256" in sidecar:
+            beats_stale = sidecar.get("beats_content_sha256") != beats_content_sha256(beats_data)
+        else:  # sheet made before sign-off keys were left out of the hash
+            beats_stale = beats_path.exists() and sidecar.get("beats_sha256") != sha256_file(beats_path)
+        if beats_stale:
             errors.append(
                 "SYNC QA SHEET CHECK FAILED: sync_qa_sheet.png is out of date versus beats.json."
             )

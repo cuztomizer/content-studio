@@ -5,11 +5,13 @@ from __future__ import annotations
 import json
 import os
 import shutil
+import struct
 import subprocess
 import sys
 import tempfile
 import time
 import unittest
+import zlib
 from pathlib import Path
 from unittest import mock
 
@@ -369,10 +371,8 @@ class SyncQaSheetAndShippableGateTests(unittest.TestCase):
             sheet = build / "sync_qa_sheet.png"
             self.assertTrue(sheet.exists())
             self.assertGreater(sheet.stat().st_size, 100)
-            spoken = beat_sync.read_png_text(sheet, beat_sync.PNG_TEXT_KEYWORD)
-            expected = "\n".join(
-                beat["spoken"] for beat in load_json(build / "beats.json")["beats"]
-            )
+            spoken = beat_sync.sheet_spoken_lines(sheet)
+            expected = [beat["spoken"] for beat in load_json(build / "beats.json")["beats"]]
             self.assertEqual(spoken, expected)
             sidecar = load_json(build / "sync_qa_sheet.json")
             self.assertEqual(
@@ -423,6 +423,78 @@ class SyncQaSheetAndShippableGateTests(unittest.TestCase):
             output = result.stdout + result.stderr
             self.assertNotEqual(result.returncode, 0, output)
             self.assertIn("out of date", output)
+
+    @requires_sheet_tools
+    def test_qa_can_sign_off_after_looking_at_the_sheet(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            build = self._build_dir(tmp, "valid_clip_beats.json")
+            beats_path = build / "beats.json"
+            data = load_json(beats_path)
+            data["sync_qa_verified"] = False
+            write_json(beats_path, data)
+            sheet = run_cli(SHEET, "--build-dir", str(build))
+            self.assertEqual(sheet.returncode, 0, sheet.stdout + sheet.stderr)
+
+            blocked = run_cli(GATE, "--build-dir", str(build))
+            self.assertNotEqual(blocked.returncode, 0, blocked.stdout)
+            self.assertIn("sync_qa_verified: true", blocked.stdout)
+
+            # QA looks at the sheet, then signs off in beats.json (re-indented, too).
+            data["sync_qa_verified"] = True
+            data["sync_qa_signed_by"] = "Assembly & QA"
+            data["sync_qa_signed_at"] = "2026-12-27T15:00:00Z"
+            beats_path.write_text(json.dumps(data, indent=4) + "\n", encoding="utf-8")
+            later = time.time() + 5
+            os.utime(beats_path, (later, later))
+            os.utime(build / "final.mp4", (later, later))  # e.g. the build folder was copied
+
+            result = run_cli(GATE, "--build-dir", str(build), "--require-audio-files")
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            self.assertIn("SHIPPABLE PASS", result.stdout)
+
+    @requires_sheet_tools
+    def test_signing_off_does_not_hide_a_changed_beat(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            build = self._build_dir(tmp, "valid_clip_beats.json")
+            beats_path = build / "beats.json"
+            sheet = run_cli(SHEET, "--build-dir", str(build))
+            self.assertEqual(sheet.returncode, 0, sheet.stdout + sheet.stderr)
+            data = load_json(beats_path)
+            data["beats"][1]["visual"]["page"] = 9  # picture changed after the sheet
+            write_json(beats_path, data)
+            result = run_cli(GATE, "--build-dir", str(build))
+            self.assertNotEqual(result.returncode, 0, result.stdout)
+            self.assertIn("out of date versus beats.json", result.stdout)
+
+    @requires_sheet_tools
+    def test_line_break_inside_a_spoken_line_passes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            build = self._build_dir(tmp, "valid_clip_beats.json")
+            data = load_json(build / "beats.json")
+            data["beats"][1]["spoken"] = "Take a number.\nDoom does not wait."
+            write_json(build / "beats.json", data)
+            sheet = run_cli(SHEET, "--build-dir", str(build))
+            self.assertEqual(sheet.returncode, 0, sheet.stdout + sheet.stderr)
+            result = run_cli(GATE, "--build-dir", str(build))
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    @requires_sheet_tools
+    def test_sheet_from_before_the_content_hash_still_checks_the_file_hash(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            build = self._build_dir(tmp, "valid_clip_beats.json")
+            sheet = run_cli(SHEET, "--build-dir", str(build))
+            self.assertEqual(sheet.returncode, 0, sheet.stdout + sheet.stderr)
+            sidecar_path = build / "sync_qa_sheet.json"
+            sidecar = load_json(sidecar_path)
+            sidecar.pop("beats_content_sha256")
+            write_json(sidecar_path, sidecar)
+            self.assertEqual(run_cli(GATE, "--build-dir", str(build)).returncode, 0)
+            data = load_json(build / "beats.json")
+            data["sync_qa_signed_by"] = "Assembly & QA"
+            write_json(build / "beats.json", data)
+            result = run_cli(GATE, "--build-dir", str(build))
+            self.assertNotEqual(result.returncode, 0, result.stdout)
+            self.assertIn("out of date versus beats.json", result.stdout)
 
     @requires_sheet_tools
     def test_missing_qa_signoff_blocks_shippable(self):
@@ -719,6 +791,47 @@ class SheetToolsTests(unittest.TestCase):
             self.assertEqual(result.returncode, 1, output)
             self.assertIn("has no drawtext filter", output)
             self.assertFalse((build / "sync_qa_sheet.png").exists())
+
+
+def tiny_png(path: Path) -> None:
+    """A valid 1x1 grey PNG, built without ffmpeg."""
+    header = struct.pack(">IIBBBBB", 1, 1, 8, 0, 0, 0, 0)
+    pixels = zlib.compress(b"\x00\x80")
+    path.write_bytes(
+        b"\x89PNG\r\n\x1a\n"
+        + beat_sync.png_chunk(b"IHDR", header)
+        + beat_sync.png_chunk(b"IDAT", pixels)
+        + beat_sync.png_chunk(b"IEND", b"")
+    )
+
+
+class SheetTextTests(unittest.TestCase):
+    def test_spoken_lines_round_trip_with_line_breaks_and_accents(self):
+        lines = ["Take a number.\nDoom does not wait.", "¿Qué pasaría si Doom ganara?"]
+        with tempfile.TemporaryDirectory() as tmp:
+            png = Path(tmp) / "sheet.png"
+            tiny_png(png)
+            beat_sync.embed_png_text(png, beat_sync.PNG_TEXT_KEYWORD, json.dumps(lines))
+            self.assertEqual(beat_sync.sheet_spoken_lines(png), lines)
+
+    def test_older_newline_joined_sheets_still_read(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            png = Path(tmp) / "sheet.png"
+            tiny_png(png)
+            beat_sync.embed_png_text(png, beat_sync.PNG_TEXT_KEYWORD, "One line.\nTwo line.")
+            self.assertEqual(beat_sync.sheet_spoken_lines(png), ["One line.", "Two line."])
+
+    def test_content_hash_ignores_signoff_and_formatting_only(self):
+        data = load_json(FIXTURES / "valid_clip_beats.json")
+        base = beat_sync.beats_content_sha256(data)
+        signed = dict(data, sync_qa_verified=False, sync_qa_signed_by="QA")
+        self.assertEqual(beat_sync.beats_content_sha256(signed), base)
+        self.assertEqual(
+            beat_sync.beats_content_sha256(json.loads(json.dumps(data, indent=7))), base
+        )
+        changed = json.loads(json.dumps(data))
+        changed["beats"][0]["spoken"] = "What if Doctor Doom ran the DMV tonight?"
+        self.assertNotEqual(beat_sync.beats_content_sha256(changed), base)
 
 
 class SchemaFileTests(unittest.TestCase):
