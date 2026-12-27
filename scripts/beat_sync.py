@@ -720,21 +720,39 @@ def render_tile(
 
 
 def tile_sheet(tile_paths: list[Path], dest: Path, columns: int) -> None:
+    """Lay the tiles out left to right, top to bottom, one beat per cell.
+
+    Tiles differ in height (captions wrap to more or fewer lines), so every tile is
+    padded to the tallest one and placed at pixel offsets. Empty cells in the last
+    row stay black; no beat is repeated.
+    """
     if not tile_paths:
         raise BeatSyncError("Cannot build a contact sheet with zero beats.")
     columns = max(1, min(columns, len(tile_paths)))
-    rows = (len(tile_paths) + columns - 1) // columns
-    padded = list(tile_paths)
-    while len(padded) < columns * rows:
-        padded.append(tile_paths[-1])
+    sizes = [video_size(path) for path in tile_paths]
+    cell_w = max(width for width, _height in sizes)
+    cell_h = max(height for _width, height in sizes)
+    if cell_w <= 0 or cell_h <= 0:
+        raise BeatSyncError("ffprobe could not read the size of a QA tile.")
     inputs: list[str] = []
-    for path in padded:
+    graph: list[str] = []
+    labels: list[str] = []
+    positions: list[str] = []
+    for index, path in enumerate(tile_paths):
         inputs.extend(["-i", str(path)])
-    positions = []
-    for index in range(len(padded)):
+        graph.append(f"[{index}:v]pad={cell_w}:{cell_h}:0:0:black[t{index}]")
+        labels.append(f"[t{index}]")
         col = index % columns
         row = index // columns
-        positions.append(f"{col}*w0_{row}*h0")
+        positions.append(f"{col * cell_w}_{row * cell_h}")
+    if len(tile_paths) == 1:
+        # xstack needs at least two inputs; one padded tile is the whole sheet.
+        graph[0] = f"[0:v]pad={cell_w}:{cell_h}:0:0:black"
+    else:
+        graph.append(
+            "".join(labels)
+            + f"xstack=inputs={len(tile_paths)}:layout={'|'.join(positions)}:fill=black"
+        )
     result = run_cmd(
         [
             "ffmpeg",
@@ -744,7 +762,9 @@ def tile_sheet(tile_paths: list[Path], dest: Path, columns: int) -> None:
             "-y",
             *inputs,
             "-filter_complex",
-            f"xstack=inputs={len(padded)}:layout={'|'.join(positions)}:fill=black",
+            ";".join(graph),
+            "-frames:v",
+            "1",
             str(dest),
         ]
     )

@@ -102,6 +102,74 @@ def make_video(path: Path, *, seconds: float = 3.0, size: str = "240x426") -> No
         raise AssertionError(f"ffmpeg could not build test video: {result.stderr}")
 
 
+def make_color_video(path: Path, colors: list[str], *, seconds_each: float = 1.0, size: str = "240x426") -> None:
+    """One solid colour per segment, so each beat's frame is easy to tell apart."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    inputs: list[str] = []
+    for color in colors:
+        inputs.extend(["-f", "lavfi", "-i", f"color=c={color}:s={size}:d={seconds_each}:r=30"])
+    labels = "".join(f"[{index}:v]" for index in range(len(colors)))
+    result = subprocess.run(
+        [
+            "ffmpeg",
+            "-hide_banner",
+            "-loglevel",
+            "error",
+            "-y",
+            *inputs,
+            "-filter_complex",
+            f"{labels}concat=n={len(colors)}:v=1:a=0",
+            "-c:v",
+            "libx264",
+            "-pix_fmt",
+            "yuv420p",
+            str(path),
+        ],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    if result.returncode != 0 or not path.exists():
+        raise AssertionError(f"ffmpeg could not build colour test video: {result.stderr}")
+
+
+def decode_rgb(path: Path) -> tuple[int, int, bytes]:
+    """Width, height and raw RGB bytes of an image, read with ffmpeg."""
+    width, height = beat_sync.video_size(path)
+    result = subprocess.run(
+        ["ffmpeg", "-v", "error", "-i", str(path), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+        capture_output=True,
+        check=True,
+    )
+    return width, height, result.stdout
+
+
+def pixel(image: tuple[int, int, bytes], x: int, y: int) -> tuple[int, int, int]:
+    width, _height, raw = image
+    offset = (y * width + x) * 3
+    return raw[offset], raw[offset + 1], raw[offset + 2]
+
+
+def timed_beats(count: int, seconds_each: float = 1.0) -> dict:
+    """The comic fixture stretched to `count` beats, back to back on the timeline."""
+    data = load_json(FIXTURES / "valid_comic_beats.json")
+    template = data["beats"][0]
+    beats = []
+    for index in range(count):
+        beat = json.loads(json.dumps(template))
+        beat["beat_id"] = f"b{index + 1:02d}"
+        beat["spoken"] = f"Beat number {index + 1} is on screen now."
+        beat["tts_audio"] = f"tts/b{index + 1:02d}.wav"
+        beat["start_sec"] = round(index * seconds_each, 3)
+        beat["end_sec"] = round((index + 1) * seconds_each, 3)
+        beat["visual"]["page"] = index + 1
+        beats.append(beat)
+    beats[-1]["is_closer"] = True
+    data["beats"] = beats
+    data["closer"] = {"text": beats[-1]["spoken"], "speaker": "Narrator"}
+    return data
+
+
 def make_wav(path: Path, seconds: float = 0.4) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     result = subprocess.run(
@@ -419,6 +487,65 @@ def write_fake_ffmpeg(bin_dir: Path, filters_listing: str) -> None:
 
 
 @unittest.skipIf(os.name == "nt", "stand-in ffmpeg scripts need a POSIX shell")
+@requires_sheet_tools
+class ContactSheetLayoutTests(unittest.TestCase):
+    """Every beat must have its own tile on the sheet, laid out in a grid."""
+
+    TILE_W = 240  # portrait tile width in beat_sync.generate_sync_qa_sheet
+    FRAME_H = 426  # portrait frame height inside a tile
+
+    def _sheet(self, build: Path, data: dict) -> tuple[int, int, bytes]:
+        write_json(build / "beats.json", data)
+        result = run_cli(SHEET, "--build-dir", str(build))
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        return decode_rgb(build / "sync_qa_sheet.png")
+
+    def test_three_beats_show_three_different_frames_side_by_side(self):
+        colors = ["red", "lime", "blue"]
+        with tempfile.TemporaryDirectory() as tmp:
+            build = Path(tmp)
+            make_color_video(build / "final.mp4", colors)
+            image = self._sheet(build, timed_beats(3))
+            width, height, _raw = image
+            self.assertEqual(width, 3 * self.TILE_W)
+            self.assertGreater(height, self.FRAME_H)
+            for col, channel in enumerate((0, 1, 2)):
+                with self.subTest(beat=col + 1):
+                    rgb = pixel(image, col * self.TILE_W + self.TILE_W // 2, self.FRAME_H // 2)
+                    self.assertGreater(rgb[channel], 150, rgb)
+                    for other in {0, 1, 2} - {channel}:
+                        self.assertLess(rgb[other], 90, rgb)
+
+    def test_five_beats_wrap_to_a_second_row_without_repeating_the_last_beat(self):
+        colors = ["red", "lime", "blue", "yellow", "magenta"]
+        with tempfile.TemporaryDirectory() as tmp:
+            build = Path(tmp)
+            make_color_video(build / "final.mp4", colors, seconds_each=0.6)
+            image = self._sheet(build, timed_beats(5, seconds_each=0.6))
+            width, height, _raw = image
+            self.assertEqual(width, 4 * self.TILE_W)
+            self.assertEqual(height % 2, 0)
+            row_h = height // 2
+            self.assertGreater(row_h, self.FRAME_H)
+            fifth = pixel(image, self.TILE_W // 2, row_h + self.FRAME_H // 2)
+            self.assertGreater(fifth[0], 150, fifth)  # magenta: red and blue high
+            self.assertGreater(fifth[2], 150, fifth)
+            self.assertLess(fifth[1], 90, fifth)
+            for col in (1, 2, 3):
+                with self.subTest(empty_slot=col):
+                    rgb = pixel(image, col * self.TILE_W + self.TILE_W // 2, row_h + self.FRAME_H // 2)
+                    self.assertEqual(rgb, (0, 0, 0))
+
+    def test_one_beat_sheet_is_one_tile(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            build = Path(tmp)
+            make_color_video(build / "final.mp4", ["red"])
+            image = self._sheet(build, timed_beats(1))
+            self.assertEqual(image[0], self.TILE_W)
+            rgb = pixel(image, self.TILE_W // 2, self.FRAME_H // 2)
+            self.assertGreater(rgb[0], 150, rgb)
+
+
 class SheetToolsTests(unittest.TestCase):
     """The sheet must explain a missing font or drawtext filter in plain words."""
 
