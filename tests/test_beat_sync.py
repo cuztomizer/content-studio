@@ -285,6 +285,154 @@ class BeatsSchemaValidatorTests(unittest.TestCase):
             self.assertIn("BEATS FAIL", result.stdout)
 
 
+def timing_errors(data: dict) -> list[str]:
+    return [
+        error
+        for error in beat_sync.validate_beats_document(data)
+        if error.startswith("BEAT TIMING CHECK FAILED")
+    ]
+
+
+class BeatTimingTests(unittest.TestCase):
+    """Beat-level start_sec/end_sec place each beat on the final video's timeline."""
+
+    def test_fixtures_are_in_order(self):
+        for name in ("valid_comic_beats.json", "valid_clip_beats.json"):
+            with self.subTest(fixture=name):
+                self.assertEqual(timing_errors(load_json(FIXTURES / name)), [])
+
+    def test_overlapping_beats_fail(self):
+        data = load_json(FIXTURES / "valid_clip_beats.json")
+        data["beats"][1]["start_sec"] = 0.5  # b01 runs to 1.0
+        errors = timing_errors(data)
+        self.assertEqual(len(errors), 1, errors)
+        self.assertIn("b02 starts at 0.50 s, before b01 ends at 1.00 s", errors[0])
+
+    def test_beats_out_of_order_fail(self):
+        data = load_json(FIXTURES / "valid_clip_beats.json")
+        data["beats"][2]["start_sec"] = 0.2
+        data["beats"][2]["end_sec"] = 0.8
+        errors = timing_errors(data)
+        self.assertTrue(any("b03 starts at 0.20 s, before b02 ends" in e for e in errors), errors)
+
+    def test_rounding_overlap_within_tolerance_passes(self):
+        data = load_json(FIXTURES / "valid_clip_beats.json")
+        data["beats"][1]["start_sec"] = 0.97
+        self.assertEqual(timing_errors(data), [])
+
+    def test_half_timed_beat_fails(self):
+        data = load_json(FIXTURES / "valid_clip_beats.json")
+        data["beats"][1].pop("end_sec")
+        errors = timing_errors(data)
+        self.assertTrue(any("b02 has only one of start_sec/end_sec" in e for e in errors), errors)
+
+    def test_untimed_beat_among_timed_beats_fails(self):
+        data = load_json(FIXTURES / "valid_clip_beats.json")
+        data["beats"][1].pop("start_sec")
+        data["beats"][1].pop("end_sec")
+        errors = timing_errors(data)
+        self.assertTrue(any("b02 has no start_sec/end_sec while other beats do" in e for e in errors), errors)
+
+    def test_untimed_build_has_no_timing_errors(self):
+        data = load_json(FIXTURES / "valid_clip_beats.json")
+        for beat in data["beats"]:
+            beat.pop("start_sec")
+            beat.pop("end_sec")
+        self.assertEqual(beat_sync.validate_beats_document(data), [])
+
+    def test_negative_start_fails(self):
+        data = load_json(FIXTURES / "valid_clip_beats.json")
+        data["beats"][0]["start_sec"] = -0.5
+        errors = timing_errors(data)
+        self.assertTrue(any("b01 starts before 0 s" in e for e in errors), errors)
+
+    def test_flattened_clip_times_are_clip_times_not_the_timeline(self):
+        data = load_json(FIXTURES / "valid_clip_beats.json")
+        beat = data["beats"][0]
+        beat.update(beat.pop("visual"))  # clip_path, start_sec 12.0, end_sec 13.4 on the beat
+        self.assertIsNone(beat_sync.timeline_window(beat))
+        self.assertEqual(beat_sync.validate_beats_document(data), [])
+        self.assertEqual(beat_sync.beat_timestamp(beat, 3.0, 0, 3), 0.5)
+
+    def test_beat_past_the_end_of_the_video_fails(self):
+        data = load_json(FIXTURES / "valid_clip_beats.json")
+        self.assertEqual(beat_sync.beats_fit_video_errors(data, 3.0), [])
+        self.assertEqual(beat_sync.beats_fit_video_errors(data, 2.9), [])  # within 0.15 s
+        data["beats"][2]["start_sec"] = 8.0
+        data["beats"][2]["end_sec"] = 9.0
+        errors = beat_sync.beats_fit_video_errors(data, 3.0)
+        self.assertEqual(len(errors), 1, errors)
+        self.assertIn("b03 runs 8.00-9.00 s, past the end of the 3.00 s video", errors[0])
+
+    @unittest.skipIf(os.name == "nt", "needs a POSIX PATH")
+    def test_tts_length_check_needs_ffprobe(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            build = Path(tmp)
+            write_json(build / "beats.json", load_json(FIXTURES / "valid_clip_beats.json"))
+            for name in ("b01", "b02", "b03"):
+                (build / "tts").mkdir(exist_ok=True)
+                (build / "tts" / f"{name}.wav").write_bytes(b"RIFF")
+            empty_bin = build / "empty-bin"
+            empty_bin.mkdir()
+            result = subprocess.run(
+                [sys.executable, str(VALIDATE), "--build-dir", str(build), "--require-audio-files"],
+                capture_output=True,
+                text=True,
+                check=False,
+                cwd=REPO_ROOT,
+                env={**os.environ, "PATH": str(empty_bin)},
+            )
+            self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+            self.assertIn("ffprobe is required", result.stdout)
+
+
+@unittest.skipUnless(FFMPEG_AVAILABLE, "ffmpeg and ffprobe are required")
+class BeatTimingMediaTests(unittest.TestCase):
+    def _build(self, tmp: str, tts_seconds: float) -> Path:
+        build = Path(tmp)
+        write_json(build / "beats.json", load_json(FIXTURES / "valid_clip_beats.json"))
+        make_video(build / "final.mp4", seconds=3.0)
+        for name in ("b01", "b02", "b03"):
+            make_wav(build / "tts" / f"{name}.wav", seconds=tts_seconds)
+        return build
+
+    def test_tts_longer_than_its_beat_fails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            build = self._build(tmp, tts_seconds=2.5)
+            result = run_cli(VALIDATE, "--build-dir", str(build), "--require-audio-files")
+            self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+            self.assertIn("b01 TTS audio tts/b01.wav runs 2.50 s, longer than its 1.00 s beat", result.stdout)
+
+    def test_tts_that_fits_passes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            build = self._build(tmp, tts_seconds=1.1)  # 0.1 s over, inside the tolerance
+            result = run_cli(VALIDATE, "--build-dir", str(build), "--require-audio-files")
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    @requires_sheet_tools
+    def test_sheet_refuses_a_beat_past_the_end_of_the_video(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            build = self._build(tmp, tts_seconds=0.4)
+            data = load_json(build / "beats.json")
+            data["beats"][2]["start_sec"] = 8.0
+            data["beats"][2]["end_sec"] = 9.0
+            write_json(build / "beats.json", data)
+            result = run_cli(SHEET, "--build-dir", str(build))
+            self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+            self.assertIn("past the end of the", result.stderr)
+            self.assertFalse((build / "sync_qa_sheet.png").exists())
+
+    def test_gate_refuses_a_beat_past_the_end_of_the_video(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            build = self._build(tmp, tts_seconds=0.4)
+            data = load_json(build / "beats.json")
+            data["beats"][2]["start_sec"] = 8.0
+            data["beats"][2]["end_sec"] = 9.0
+            write_json(build / "beats.json", data)
+            errors = beat_sync.validate_build(build, require_shippable=True)
+            self.assertTrue(any("past the end of the" in e for e in errors), errors)
+
+
 class BannedFailureModeTests(unittest.TestCase):
     def test_blind_trailer_slice_without_frames_verified_fails(self):
         data = load_json(FIXTURES / "valid_clip_beats.json")

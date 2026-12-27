@@ -69,6 +69,9 @@ FREEZE_HOLD_KEYS = {
     "reuse_previous_visual_for_closer",
 }
 SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?])\s+")
+# Beat timing. Beat-level start_sec/end_sec place a beat on the final video's timeline.
+OVERLAP_TOLERANCE_SEC = 0.05  # neighbouring beats may overlap this much (rounding)
+FIT_TOLERANCE_SEC = 0.15  # a beat's end past the video end, or TTS past its beat (as PR #34's duration check)
 VIDEO_CANDIDATES = ("final.mp4", "video.mp4", "export.mp4", "master.mp4")
 FONT_ENV = "BEAT_SYNC_FONT"
 FONT_CANDIDATES = (
@@ -286,6 +289,103 @@ def present(value: Any) -> bool:
     return True
 
 
+def timeline_window(beat: dict[str, Any]) -> tuple[float | None, float | None] | None:
+    """A beat's (start, end) on the final video's timeline, from beat-level keys.
+
+    Returns None for a flattened clip beat (no visual object, clip_path on the beat):
+    there start_sec/end_sec are the clip's source times, not the timeline.
+    """
+    if not isinstance(beat.get("visual"), dict) and clip_path_value(beat):
+        return None
+    return numeric(beat.get("start_sec")), numeric(beat.get("end_sec"))
+
+
+def beat_timing_errors(beats: list[dict[str, Any]]) -> list[str]:
+    """Timed beats must all be timed, start at 0 or later, and run in order without overlap."""
+    errors: list[str] = []
+    windows: list[tuple[str, float | None, float | None]] = []
+    for index, beat in enumerate(beats, start=1):
+        window = timeline_window(beat)
+        if window is None:
+            continue
+        label = beat_label(beat, index)
+        start, end = window
+        if (start is None) != (end is None):
+            errors.append(
+                f"BEAT TIMING CHECK FAILED: {label} has only one of start_sec/end_sec. "
+                "Give both, or neither."
+            )
+            continue
+        windows.append((label, start, end))
+
+    timed = [(label, start, end) for label, start, end in windows if start is not None]
+    untimed = [label for label, start, _end in windows if start is None]
+    if timed and untimed:
+        errors.append(
+            f"BEAT TIMING CHECK FAILED: {', '.join(untimed)} "
+            f"{'has' if len(untimed) == 1 else 'have'} no start_sec/end_sec while other "
+            "beats do. Time every beat on the video timeline, or none."
+        )
+
+    previous: tuple[str, float, float] | None = None
+    for label, start, end in timed:
+        assert start is not None and end is not None
+        if start < 0:
+            errors.append(f"BEAT TIMING CHECK FAILED: {label} starts before 0 s ({start:.2f} s).")
+        if previous is not None and start < previous[2] - OVERLAP_TOLERANCE_SEC:
+            errors.append(
+                f"BEAT TIMING CHECK FAILED: {label} starts at {start:.2f} s, before "
+                f"{previous[0]} ends at {previous[2]:.2f} s. Beats must run in order "
+                "without overlapping."
+            )
+        previous = (label, start, end)
+    return errors
+
+
+def beats_fit_video_errors(data: Any, duration: float) -> list[str]:
+    """Every timed beat must sit inside the video."""
+    errors: list[str] = []
+    if not isinstance(data, dict) or duration <= 0:
+        return errors
+    for index, beat in enumerate(iter_beats(data), start=1):
+        window = timeline_window(beat)
+        if window is None or window[0] is None or window[1] is None:
+            continue
+        start, end = window
+        if start >= duration or end > duration + FIT_TOLERANCE_SEC:
+            errors.append(
+                f"BEAT TIMING CHECK FAILED: {beat_label(beat, index)} runs "
+                f"{start:.2f}-{end:.2f} s, past the end of the {duration:.2f} s video. "
+                "Its sheet frame would be the video's last frame, not its own picture."
+            )
+    return errors
+
+
+def media_duration(path: Path) -> float:
+    if shutil.which("ffprobe") is None:
+        raise BeatSyncError("ffprobe is required to measure per-beat TTS audio length.")
+    return video_duration(path)
+
+
+def tts_fit_errors(beat: dict[str, Any], label: str, audio: str, audio_file: Path) -> list[str]:
+    """A timed beat's TTS file must fit inside the beat, or the voice runs over the next picture."""
+    window = timeline_window(beat)
+    if window is None or window[0] is None or window[1] is None or window[1] <= window[0]:
+        return []
+    start, end = window
+    try:
+        length = media_duration(audio_file)
+    except BeatSyncError as exc:
+        return [f"BEAT TIMING CHECK FAILED: cannot measure {label} TTS audio {audio}: {exc}"]
+    if length > (end - start) + FIT_TOLERANCE_SEC:
+        return [
+            f"BEAT TIMING CHECK FAILED: {label} TTS audio {audio} runs {length:.2f} s, "
+            f"longer than its {end - start:.2f} s beat ({start:.2f}-{end:.2f} s). The voice "
+            "would run over the next beat's picture."
+        ]
+    return []
+
+
 def validate_beats_document(
     data: Any,
     *,
@@ -363,6 +463,8 @@ def validate_beats_document(
                     errors.append(
                         f"BEAT SYNC CHECK FAILED: {label} TTS audio is missing: {audio}."
                     )
+                else:
+                    errors.extend(tts_fit_errors(raw, label, audio, audio_file))
 
         visual = visual_block(raw)
         if not visual:
@@ -465,6 +567,8 @@ def validate_beats_document(
             errors.append(
                 f"BEAT SYNC CHECK FAILED: {label} end_sec must be greater than start_sec."
             )
+
+    errors.extend(beat_timing_errors(iter_beats(data)))
 
     closer_text = ""
     closer = data.get("closer")
@@ -614,8 +718,7 @@ def video_size(path: Path) -> tuple[int, int]:
 
 
 def beat_timestamp(beat: dict[str, Any], duration: float, index: int, total: int) -> float:
-    start = numeric(beat.get("start_sec"))
-    end = numeric(beat.get("end_sec"))
+    start, end = timeline_window(beat) or (None, None)
     if start is not None and end is not None and end > start:
         stamp = (start + end) / 2.0
     elif start is not None:
@@ -878,6 +981,12 @@ def generate_sync_qa_sheet(
 
     beats = iter_beats(data)
     duration = video_duration(video_path)
+    fit_errors = beats_fit_video_errors(data, duration)
+    if fit_errors:
+        raise BeatSyncError(
+            "Cannot generate sync_qa_sheet.png until beats fit the video:\n- "
+            + "\n- ".join(fit_errors)
+        )
     width, height = video_size(video_path)
     portrait = height >= width
     tile_w, tile_h = (240, 426) if portrait else (320, 180)
@@ -1054,6 +1163,13 @@ def validate_build(
             errors.append(
                 "ASSEMBLY SYNC CHECK FAILED: video build is missing the assembled video file."
             )
+        elif shutil.which("ffprobe") is not None:
+            # The sheet step already refuses beats past the video's end; this repeats it
+            # for sheets made before that check. Without ffprobe the sheet's hashes cover it.
+            try:
+                errors.extend(beats_fit_video_errors(data, video_duration(video)))
+            except BeatSyncError as exc:
+                errors.append(f"BEAT TIMING CHECK FAILED: {exc}")
         if isinstance(data, dict):
             errors.extend(
                 validate_sync_qa_sheet(
