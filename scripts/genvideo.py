@@ -33,6 +33,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import sys
 import time
 from pathlib import Path
@@ -176,15 +177,22 @@ def main(argv: list | None = None, *, keystore=None, transport=None, clock=time.
         elif stdin.isatty():
             say(f"Type the most this run may spend in USD (at least {total:.2f}), or press Enter to stop:")
             answer = stdin.readline().strip().lstrip("$")
+            if not answer:
+                say("Not started: no amount was approved.")
+                return EXIT_REFUSED
             try:
-                approved = float(answer) if answer else -1.0
+                approved = float(answer)
             except ValueError:
-                approved = -1.0
+                approved = math.nan
         else:
             say(f"Not started: a live run needs --approve-usd (this run's estimate is ${total:.2f}).")
             return EXIT_REFUSED
-        if round(approved, 2) < total:
-            say(f"Not started: approved ${max(approved, 0):.2f} is less than this run's estimate ${total:.2f}.")
+        if not math.isfinite(approved) or approved < 0:
+            say("Not started: the approved amount must be a number of USD, 0 or more.")
+            return EXIT_REFUSED
+        # No rounding: an approval below the shown estimate, even by a fraction of a cent, is refused.
+        if approved + 1e-9 < total:
+            say(f"Not started: approved ${approved:.4f} is less than this run's estimate ${total:.2f}.")
             return EXIT_REFUSED
     else:
         approved = total + plan.after_approval_usd()  # a fake run "spends" the estimate, at $0

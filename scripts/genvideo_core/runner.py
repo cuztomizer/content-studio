@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import base64
 import hashlib
+import math
 import shutil
 import subprocess
 import tempfile
@@ -86,13 +87,15 @@ class Runner:
                  say: Callable[[str], None], clock: Callable[[], float] = time.time,
                  sleep: Callable[[float], None] = time.sleep, run_id: str = "",
                  kling_parallel: int = 3, poll_seconds: float = 30.0, wait_minutes: float = 30.0):
+        if not isinstance(approved_usd, (int, float)) or not math.isfinite(approved_usd) or approved_usd < 0:
+            raise ValueError(f"the approved amount must be a finite number of USD, 0 or more, not {approved_usd!r}")
         self.sl = sl
         self.catalog = catalog
         self.folder = folder
         self.plan = plan
         self.nano = nano
         self.kling = kling
-        self.approved = approved_usd
+        self.approved = float(approved_usd)
         self.say = say
         self.clock = clock
         self.sleep = sleep
@@ -105,7 +108,8 @@ class Runner:
 
     # -- money ----------------------------------------------------------------
     def _charge(self, node_id: str, step: str, model: str, usd: float, extra: dict | None = None) -> None:
-        if round(self.out.spent_usd + usd, 4) > round(self.approved, 4) + 1e-9:
+        # Written so that anything odd (NaN) stops the run instead of passing the check.
+        if not round(self.out.spent_usd + usd, 4) <= round(self.approved, 4) + 1e-9:
             self.out.stopped_for_budget = True
             raise BudgetStop(
                 f"{node_id} {step} would bring this run to ${self.out.spent_usd + usd:.2f}, "

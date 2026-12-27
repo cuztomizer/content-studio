@@ -629,6 +629,27 @@ class RunTests(unittest.TestCase):
         self.assertEqual(code, 3)
         self.assertEqual(self.svc.calls, [], "nothing is called before approval")
 
+    def test_odd_approval_amounts_are_refused(self):
+        for value in ("nan", "inf", "-1", "0.426"):  # the estimate is $0.43
+            with self.subTest(value):
+                code, text = self.cli("run", "--live", "--approve-usd", value)
+                self.assertEqual(code, 3, text)
+                self.assertIn("Not started", text)
+        for typed in ("nan\n", "inf\n", "\n"):
+            code, text = self.cli("run", "--live", stdin_text=typed)
+            self.assertEqual(code, 3, text)
+        self.assertEqual(self.svc.calls, [])
+        code, text = self.cli("run", "--live", "--approve-usd", "0.43")
+        self.assertEqual(code, 0, text)
+
+    def test_the_runner_refuses_a_budget_that_is_not_a_finite_amount(self):
+        sl = load_shotlist(self.shotlist, TEST_CATALOG)
+        folder = VideoFolder(self.out, sl.video_id, MODE_LIVE, Redactor())
+        plan = build_plan(sl, TEST_CATALOG, folder)
+        for bad in (math.nan, math.inf, -1.0):
+            with self.assertRaises(ValueError):
+                Runner(sl, TEST_CATALOG, folder, plan, None, None, approved_usd=bad, say=lambda m: None)
+
     def test_live_run_without_keys_stops_before_any_call(self):
         code, text = self.cli("run", "--live", "--approve-usd", "5", keys={})
         self.assertEqual(code, 3)
