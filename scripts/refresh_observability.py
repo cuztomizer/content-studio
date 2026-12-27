@@ -204,6 +204,18 @@ CHANNEL_SECTORS = {
     "history-after-dark": "history",
     "stillwater-after-dark": "other",
     "flipped-classics": "other",
+    # Added Dec 27, 2026 from Gabriel's channel list. How to add a channel:
+    # docs/DASHBOARD_CHANNELS.md.
+    "melodic": "other",
+    "zibylline-game-on": "gaming",
+    "synapse": "other",
+    "abuelita-cuenta-cuentos": "other",
+    "serene-serenity-sounds": "other",
+    "xybersphere": "other",
+    "mysitc-retreat": "other",
+    "timeless-nocturne": "other",
+    "strategiz-ai": "finance",
+    "smart-investing": "finance",
 }
 
 OTHER_SECTOR = {
