@@ -3,40 +3,94 @@
   "currency": "USD",
   "gemini_base_url": "https://generativelanguage.googleapis.com/v1beta",
   "kling_base_url": "https://api-test.klingai.com",
-  "defaults": {"still_model": "nb-test", "clip_model": "kling-test", "clip_mode": "std", "clip_duration": 5},
-  "kling_image_max_bytes": 10485760,
-  "kling_prompt_max_chars": 2500,
-  "caveats": ["Test catalog with round prices."],
+  "defaults": {
+    "still_model": "nb-test",
+    "clip_model": "kling-test",
+    "clip_resolution": "720p",
+    "clip_duration": 5
+  },
+  "caveats": [
+    "Test catalog with round prices."
+  ],
   "still_models": {
     "nb-test": {
       "api_model": "gemini-test-image",
-      "size_usd": {"1K": 0.10, "2K": 0.20},
+      "size_usd": {
+        "1K": 0.1,
+        "2K": 0.2
+      },
       "default_size": "1K",
       "sends_size": true,
       "max_inputs": 3,
       "input_image_usd": 0.01,
-      "aspect_ratios": ["16:9", "9:16", "1:1"],
+      "aspect_ratios": [
+        "16:9",
+        "9:16",
+        "1:1"
+      ],
       "status": "test",
-      "source": "test"
+      "source": "test",
+      "thinking_allowance_usd": 0.0
     },
     "nb-nosize": {
       "api_model": "gemini-test-nosize",
-      "size_usd": {"1K": 0.05},
+      "size_usd": {
+        "1K": 0.05
+      },
       "default_size": "1K",
       "sends_size": false,
       "max_inputs": 1,
       "input_image_usd": 0.0,
-      "aspect_ratios": ["16:9"],
+      "aspect_ratios": [
+        "16:9"
+      ],
       "status": "test",
-      "source": "test"
+      "source": "test",
+      "thinking_allowance_usd": 0.0
     }
   },
   "clip_models": {
     "kling-test": {
       "api_model": "kling-test-model",
-      "prices": {"std": {"5": 1.00, "10": 2.00}, "pro": {"5": 1.50, "10": 3.00}},
-      "end_frame_modes": ["pro"],
-      "takes_cfg_scale": true,
+      "per_second_usd": {
+        "720p": 0.2,
+        "1080p": 0.3
+      },
+      "audio_per_second_usd": {
+        "1080p": 0.5
+      },
+      "durations": [
+        5,
+        10
+      ],
+      "last_frame_resolutions": [
+        "1080p"
+      ],
+      "audio_blocks_last_frame": true,
+      "settings": {
+        "multi_shot": false
+      },
+      "image_max_mb": 10,
+      "prompt_max_chars": 2500,
+      "package": "the test pack",
+      "status": "test",
+      "source": "test"
+    },
+    "kling-silent": {
+      "api_model": "kling-silent-model",
+      "per_second_usd": {
+        "720p": 0.1
+      },
+      "durations": [
+        3,
+        4,
+        5
+      ],
+      "last_frame_resolutions": [],
+      "settings": {},
+      "image_max_mb": 10,
+      "prompt_max_chars": 100,
+      "package": "the other pack",
       "status": "test",
       "source": "test"
     }

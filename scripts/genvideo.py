@@ -3,20 +3,24 @@
 
 Each shot's still is made or edited with Nano Banana (Gemini API), then turned into a
 clip with Kling (image-to-video). Everything is saved per video. The estimated cost
-is shown before every run, and a live run needs the amount approved first.
+is shown before every run, a live run needs the amount approved first, and live clips
+are made only from stills that have been approved.
 
 Usage:
-  python3 scripts/genvideo.py check    <shotlist.json>
-  python3 scripts/genvideo.py estimate <shotlist.json> [--fake] [--only s01,s02] [--stills-only]
+  python3 scripts/genvideo.py check    <shotlist.json> [--inputs DIR]
+  python3 scripts/genvideo.py estimate <shotlist.json> [--inputs DIR] [--only IDS] [--stills-only] [--fake]
   python3 scripts/genvideo.py run      <shotlist.json> --fake
-  python3 scripts/genvideo.py run      <shotlist.json> --live [--approve-usd 4.50]
+  python3 scripts/genvideo.py run      <shotlist.json> --live --stills-only [--approve-usd N]
+  python3 scripts/genvideo.py approve  <shotlist.json> --stills a,b --by "Gabriel, in chat"
+  python3 scripts/genvideo.py run      <shotlist.json> --live [--approve-usd N]
   python3 scripts/genvideo.py keys
 
-Options for estimate and run:
+Options:
+  --inputs DIR       folder with the images the shot list supplies ("file" stills);
+                     default: the shot list's own folder
   --out DIR          where video folders go (default ~/Movies/content-studio)
   --only IDS         only these shots or references, plus the stills they need
   --stills-only      make stills, no clips
-Options for run:
   --approve-usd N    the most this run may spend, in USD (a live run asks when missing)
   --kling-parallel N Kling tasks at a time (default 3)
   --wait-minutes N   how long to wait for Kling before leaving tasks to collect later
@@ -28,6 +32,7 @@ Python 3 standard library only.
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 import time
 from pathlib import Path
@@ -37,15 +42,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from genvideo_core.catalog import load_catalog  # noqa: E402
 from genvideo_core.fakes import FakeService, ffmpeg_clip_maker  # noqa: E402
 from genvideo_core.http import UrllibTransport  # noqa: E402
-from genvideo_core.keychain import (ALL_KEYS, FAKE_KEY_VALUES, GEMINI, KLING_ACCESS, KLING_SECRET,  # noqa: E402
-                                    KeychainStore, KeyMissing, StaticKeyStore)
+from genvideo_core.keychain import (ALL_KEYS, FAKE_KEY_VALUES, GEMINI, KLING, KeychainStore,  # noqa: E402
+                                    KeyMissing, StaticKeyStore)
 from genvideo_core.kling import Kling  # noqa: E402
 from genvideo_core.nano_banana import NanoBanana  # noqa: E402
-from genvideo_core.plan import build_plan, render_estimate  # noqa: E402
+from genvideo_core.plan import WAIT_APPROVAL, build_plan, render_estimate  # noqa: E402
 from genvideo_core.redact import Redactor  # noqa: E402
 from genvideo_core.runner import Runner, write_manifest  # noqa: E402
 from genvideo_core.shotlist import ShotListError, load_shotlist  # noqa: E402
-from genvideo_core.store import DEFAULT_ROOT, MODE_FAKE, MODE_LIVE, VideoFolder  # noqa: E402
+from genvideo_core.store import DEFAULT_ROOT, MODE_FAKE, MODE_LIVE, VideoFolder, sha256_file  # noqa: E402
 
 EXIT_OK = 0
 EXIT_PROBLEMS = 1
@@ -69,7 +74,7 @@ class Console:
                 fh.write(text + "\n")
 
 
-def _parse_only(value: str | None) -> list | None:
+def _ids(value: str | None) -> list | None:
     if not value:
         return None
     return [x.strip() for x in value.split(",") if x.strip()]
@@ -77,29 +82,41 @@ def _parse_only(value: str | None) -> list | None:
 
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="genvideo.py", description=__doc__.split("\n\n")[0],
+                                epilog="Guide: docs/GENVIDEO.md",
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="command", required=True)
 
-    c = sub.add_parser("check", help="check a shot list; no network, no cost")
-    c.add_argument("shotlist", type=Path)
-
-    for name, help_text in (("estimate", "show what a run would make and cost; no network"),
-                            ("run", "make the stills and clips")):
-        s = sub.add_parser(name, help=help_text)
+    def common(s):
         s.add_argument("shotlist", type=Path)
-        s.add_argument("--out", type=Path, default=DEFAULT_ROOT)
-        s.add_argument("--only")
-        s.add_argument("--stills-only", action="store_true")
-        if name == "estimate":
-            s.add_argument("--fake", action="store_true", help="look at the fake run's folder")
-        else:
-            mode = s.add_mutually_exclusive_group(required=True)
-            mode.add_argument("--fake", action="store_true", help="fake servers, no keys, $0")
-            mode.add_argument("--live", action="store_true", help="real, paid calls")
-            s.add_argument("--approve-usd", type=float)
-            s.add_argument("--kling-parallel", type=int, default=3)
-            s.add_argument("--wait-minutes", type=float, default=30.0)
-            s.add_argument("--poll-seconds", type=float, default=15.0, help=argparse.SUPPRESS)
+        s.add_argument("--inputs", type=Path, help="folder with the supplied images")
+        s.add_argument("--out", type=Path, default=DEFAULT_ROOT, help="where video folders go")
+
+    c = sub.add_parser("check", help="check a shot list; no network, no cost")
+    common(c)
+
+    e = sub.add_parser("estimate", help="show what a run would make and cost; no network")
+    common(e)
+    e.add_argument("--only")
+    e.add_argument("--stills-only", action="store_true")
+    e.add_argument("--fake", action="store_true", help="look at the fake run's folder")
+
+    r = sub.add_parser("run", help="make the stills and clips")
+    common(r)
+    r.add_argument("--only")
+    r.add_argument("--stills-only", action="store_true")
+    mode = r.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--fake", action="store_true", help="fake servers, no keys, $0")
+    mode.add_argument("--live", action="store_true", help="real, paid calls")
+    r.add_argument("--approve-usd", type=float)
+    r.add_argument("--kling-parallel", type=int, default=3)
+    r.add_argument("--wait-minutes", type=float, default=30.0)
+    r.add_argument("--poll-seconds", type=float, default=30.0, help=argparse.SUPPRESS)
+
+    a = sub.add_parser("approve", help="record that Gabriel approved these stills (live folder)")
+    common(a)
+    a.add_argument("--stills", required=True, help="comma-separated shot or reference ids")
+    a.add_argument("--by", required=True, help='who approved and where, e.g. "Gabriel, in chat"')
+    a.add_argument("--note", default="")
 
     sub.add_parser("keys", help="check which keys are stored in the Keychain (never shows them)")
     return p
@@ -114,23 +131,11 @@ def main(argv: list | None = None, *, keystore=None, transport=None, clock=time.
     stdin = stdin or sys.stdin
 
     if args.command == "keys":
-        store = keystore or KeychainStore(redactor)
-        missing = 0
-        for item in ALL_KEYS:
-            try:
-                found = store.has(item)
-            except KeyMissing as exc:
-                say(str(exc))
-                return EXIT_REFUSED
-            missing += 0 if found else 1
-            say(f"{item.label:<30} {'stored' if found else 'MISSING'}  (Keychain service {item.service})")
-        if missing:
-            say("Store the missing keys by hand: docs/GENVIDEO.md, section 'Store the keys'.")
-        return EXIT_OK if not missing else EXIT_PROBLEMS
+        return _keys(keystore or KeychainStore(redactor), say)
 
     catalog = catalog or load_catalog()
     try:
-        sl = load_shotlist(args.shotlist, catalog)
+        sl = load_shotlist(args.shotlist, catalog, args.inputs)
     except ShotListError as exc:
         say(f"{args.shotlist}: {len(exc.errors)} problem{'s' if len(exc.errors) != 1 else ''}")
         for e in exc.errors:
@@ -142,25 +147,29 @@ def main(argv: list | None = None, *, keystore=None, transport=None, clock=time.
         clips = sum(1 for i in sl.shot_order if sl.nodes[i].clip)
         say(f"OK: {sl.video_id}, {refs} reference{'s' if refs != 1 else ''}, {len(sl.shot_order)} shots, "
             f"{clips} clip{'s' if clips != 1 else ''}, {sl.aspect_ratio}")
+        for node_id, name in sl.missing_files:
+            say(f"  waiting for file: {name} (for {node_id}) in {sl.inputs_dir}")
         return EXIT_OK
+
+    if args.command == "approve":
+        return _approve(args, sl, catalog, redactor, say, clock)
 
     live = args.command == "run" and args.live
     mode = MODE_LIVE if (args.command == "estimate" and not args.fake) or live else MODE_FAKE
     folder = VideoFolder(args.out, sl.video_id, mode, redactor)
     try:
-        plan = build_plan(sl, catalog, folder, _parse_only(args.only), args.stills_only)
+        plan = build_plan(sl, catalog, folder, _ids(args.only), args.stills_only)
     except ValueError as exc:
         say(str(exc))
         return EXIT_USAGE
-    say(render_estimate(sl, catalog, plan, folder, live=(mode == MODE_LIVE)))
+    say(render_estimate(sl, catalog, plan, folder))
 
     if args.command == "estimate":
         return EXIT_OK
 
     total = plan.total_usd()
-    nothing_to_do = not plan.to_make() and not plan.resumes()
     if live:
-        if nothing_to_do:
+        if not plan.to_make() and not plan.resumes():
             approved = 0.0
         elif args.approve_usd is not None:
             approved = args.approve_usd
@@ -172,46 +181,53 @@ def main(argv: list | None = None, *, keystore=None, transport=None, clock=time.
             except ValueError:
                 approved = -1.0
         else:
-            say(f"Not started: a live run needs --approve-usd (the estimate is ${total:.2f}).")
+            say(f"Not started: a live run needs --approve-usd (this run's estimate is ${total:.2f}).")
             return EXIT_REFUSED
         if approved < total - 1e-9:
-            say(f"Not started: approved ${max(approved, 0):.2f} is less than the estimate ${total:.2f}.")
+            say(f"Not started: approved ${max(approved, 0):.2f} is less than this run's estimate ${total:.2f}.")
             return EXIT_REFUSED
     else:
-        approved = total  # a fake run "spends" exactly the estimate, at $0
+        approved = total + plan.after_approval_usd()  # a fake run "spends" the estimate, at $0
 
     run_id = time.strftime("%Y%m%dT%H%M%SZ", time.gmtime(clock()))
     folder.ensure()
     say.log_path = folder.dir / "runs" / f"{run_id}.log"
-    folder.write_json(folder.dir / "shotlist.json", _raw_shotlist(args.shotlist))
+    folder.write_json(folder.dir / "shotlist.json", json.loads(args.shotlist.read_text(encoding="utf-8")))
 
     if live:
         store = keystore or KeychainStore(redactor)
         t = transport or UrllibTransport()
-        need_still = bool(plan.to_make("still"))
-        need_clip = bool(plan.to_make("clip") or plan.resumes())
+        poll = args.poll_seconds
+    else:
+        # Fake runs never read the Keychain. Tests may inject their own store and fake server.
+        store = keystore or StaticKeyStore(redactor, FAKE_KEY_VALUES)
+        if transport is None:
+            t = FakeService(FAKE_KEY_VALUES[GEMINI.service], FAKE_KEY_VALUES[KLING.service], clock=clock,
+                            clip_maker=ffmpeg_clip_maker())
+            sleep = lambda seconds: None  # noqa: E731 - nothing to wait for
+            poll = 0.0
+        else:
+            t = transport
+            poll = args.poll_seconds
+
+    def key(item):
+        """Every key read is registered with this run's redactor, whatever store it came from."""
+        value = store.get(item)
+        redactor.add(value)
+        return value
+
+    if live:
         try:
-            if need_still:
-                store.get(GEMINI)
-            if need_clip:
-                store.get(KLING_ACCESS)
-                store.get(KLING_SECRET)
+            if plan.to_make("still"):
+                key(GEMINI)
+            if plan.to_make("clip") or plan.resumes():
+                key(KLING)
         except KeyMissing as exc:
             say(f"Not started: {exc}")
             return EXIT_REFUSED
-        poll = args.poll_seconds
-    else:
-        store = StaticKeyStore(redactor, FAKE_KEY_VALUES)
-        t = transport or FakeService(
-            FAKE_KEY_VALUES[GEMINI.service], FAKE_KEY_VALUES[KLING_ACCESS.service],
-            FAKE_KEY_VALUES[KLING_SECRET.service], clock=clock, clip_maker=ffmpeg_clip_maker(),
-        )
-        sleep = (lambda s: None) if transport is None else sleep
-        poll = 0.0 if transport is None else args.poll_seconds
 
-    nano = NanoBanana(t, catalog.gemini_base_url, lambda: store.get(GEMINI), sleep=sleep, log=say)
-    kling = Kling(t, catalog.kling_base_url, lambda: store.get(KLING_ACCESS), lambda: store.get(KLING_SECRET),
-                  clock=clock, on_token=redactor.add)
+    nano = NanoBanana(t, catalog.gemini_base_url, lambda: key(GEMINI), sleep=sleep, log=say)
+    kling = Kling(t, catalog.kling_base_url, lambda: key(KLING))
     runner = Runner(sl, catalog, folder, plan, nano, kling, approved, say, clock=clock, sleep=sleep,
                     run_id=run_id, kling_parallel=args.kling_parallel, poll_seconds=poll,
                     wait_minutes=args.wait_minutes)
@@ -226,13 +242,53 @@ def main(argv: list | None = None, *, keystore=None, transport=None, clock=time.
         say(f"  problem: {node_id} {step}: {message}")
     for node_id, task_id in outcome.pending:
         say(f"  still at Kling: {node_id} (task {task_id}); run again to collect it")
+    if outcome.held:
+        say(f"  clips waiting for still approval: {', '.join(outcome.held)}. Show Gabriel the stills, then "
+            f"record his yes with: genvideo.py approve {args.shotlist} --stills "
+            f"{','.join(outcome.held)} --by \"Gabriel, in chat\"")
     say(f"Saved in {folder.dir} (manifest: {folder.rel(manifest)}).")
     return EXIT_OK if outcome.ok else EXIT_PROBLEMS
 
 
-def _raw_shotlist(path: Path):
-    import json
-    return json.loads(path.read_text(encoding="utf-8"))
+def _keys(store, say) -> int:
+    missing = 0
+    for item in ALL_KEYS:
+        try:
+            found = store.has(item)
+        except KeyMissing as exc:
+            say(str(exc))
+            return EXIT_REFUSED
+        missing += 0 if found else 1
+        say(f"{item.label:<30} {'stored' if found else 'MISSING'}  (Keychain service {item.service})")
+    if missing:
+        say("Store the missing keys by hand: docs/GENVIDEO.md, section 'Store the keys'.")
+    return EXIT_OK if not missing else EXIT_PROBLEMS
+
+
+def _approve(args, sl, catalog, redactor, say, clock) -> int:
+    """Approval is bound to the still's exact bytes: remaking the still voids it."""
+    folder = VideoFolder(args.out, sl.video_id, MODE_LIVE, redactor)
+    wanted = _ids(args.stills) or []
+    unknown = [i for i in wanted if i not in sl.nodes]
+    if unknown:
+        say(f"Unknown ids: {', '.join(unknown)}")
+        return EXIT_USAGE
+    when = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(clock()))
+    code = EXIT_OK
+    for still_id in wanted:
+        path = folder.still_file(sl.nodes[still_id].role, still_id)
+        note = folder.read_json(folder.still_note(sl.nodes[still_id].role, still_id)) or {}
+        if path is None or note.get("mode") != MODE_LIVE:
+            say(f"{still_id}: there is no live still to approve yet (make it with run --live --stills-only)")
+            code = EXIT_PROBLEMS
+            continue
+        folder.record_approval(still_id, sha256_file(path), when, args.by, args.note)
+        say(f"{still_id}: approved ({folder.rel(path)}), by {args.by}")
+    plan = build_plan(sl, catalog, folder)
+    held = plan.waiting(WAIT_APPROVAL)
+    if held:
+        say(f"Clips still waiting for approval: {', '.join(i.node_id for i in held)}")
+    return code
 
 
 if __name__ == "__main__":

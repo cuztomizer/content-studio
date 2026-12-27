@@ -29,7 +29,7 @@ from .catalog import Catalog
 from .http import HttpError, NetworkError
 from .kling import DONE, FAILED, ClipApiError, Kling
 from .nano_banana import NanoBanana, StillApiError, StillRefused
-from .plan import (COPY, MAKE, RESUME, SAVED, SUPPLIED, WAIT_APPROVAL, WAIT_FILE, Plan, clip_cost,
+from .plan import (COPY, RESUME, SAVED, SUPPLIED, WAIT_APPROVAL, WAIT_FILE, Plan, approved_hashes, clip_cost,
                    clip_fingerprint, decide_clip, decide_still, still_cost, still_fingerprint)
 from .shotlist import ShotList
 from .store import MODE_FAKE, MODE_LIVE, VideoFolder, sha256_file
@@ -198,6 +198,9 @@ class Runner:
     # -- clips -------------------------------------------------------------------
     def _make_clips(self, known: dict, failed: set) -> None:
         approvals = self.folder.approvals()
+        # A clip the estimate held for approval stays held for this whole run, so a run
+        # never spends more than the estimate it was approved on.
+        held_by_plan = {i.node_id for i in self.plan.items if i.step == "clip" and i.status == WAIT_APPROVAL}
         queue = []
         for node_id in self.sl.shot_order:
             if node_id not in self.plan.clip_selected:
@@ -210,7 +213,7 @@ class Runner:
             item = decide_clip(node, self.catalog, self.folder, known, approvals)
             if item.status == SAVED:
                 continue
-            if item.status == WAIT_APPROVAL:
+            if item.status == WAIT_APPROVAL or (node_id in held_by_plan and item.status != RESUME):
                 self.out.held.append(node_id)
                 continue
             queue.append([node, item, 0])  # node, plan item, busy retries so far
@@ -393,13 +396,13 @@ def _iso(t: float) -> str:
 
 def write_manifest(sl: ShotList, catalog: Catalog, folder: VideoFolder, outcome: Outcome | None,
                    clock: Callable[[], float], run_id: str = "") -> Path:
-    approvals = folder.approvals()
+    ok_hashes = approved_hashes(folder.approvals())
     shots = []
     for node_id in sl.shot_order:
         node = sl.nodes[node_id]
         still = folder.still_file(node.role, node_id)
         clip = folder.clip_file(node_id)
-        approved = bool(still) and (approvals.get(node_id) or {}).get("sha256") == sha256_file(still)
+        approved = bool(still) and sha256_file(still) in ok_hashes
         shots.append({
             "id": node_id,
             "beat_ids": node.beat_ids,

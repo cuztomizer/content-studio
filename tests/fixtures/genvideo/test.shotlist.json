@@ -6,28 +6,63 @@
   "aspect_ratio": "16:9",
   "look": "Test look.",
   "defaults": {
-    "still": {"model": "nb-test", "size": "1K"},
-    "clip": {"model": "kling-test", "mode": "std", "duration": 5, "negative_prompt": "blur"}
+    "still": {
+      "model": "nb-test",
+      "size": "1K"
+    },
+    "clip": {
+      "model": "kling-test",
+      "resolution": "720p",
+      "duration": 5,
+      "avoid": "blur"
+    }
   },
   "references": {
-    "hero": {"prompt": "Character sheet of an armored hero.", "note": "front and side"},
-    "logo": {"file": "supplied.png"}
+    "hero": {
+      "prompt": "Character sheet of an armored hero.",
+      "note": "front and side"
+    },
+    "logo": {
+      "file": "supplied.png"
+    }
   },
   "shots": [
     {
       "id": "s01",
-      "beat_ids": ["b01"],
-      "still": {"prompt": "The hero in a snowy courtyard.", "refs": ["hero"]},
-      "clip": {"prompt": "Slow push-in, snow falling."}
+      "beat_ids": [
+        "b01"
+      ],
+      "still": {
+        "prompt": "The hero in a snowy courtyard.",
+        "refs": [
+          "hero"
+        ]
+      },
+      "clip": {
+        "prompt": "Slow push-in, snow falling."
+      }
     },
     {
       "id": "s02",
-      "still": {"edit": "s01", "prompt": "Same shot, now wearing a red hat.", "refs": ["hero"]},
-      "clip": {"prompt": "The hat flops as he turns.", "mode": "pro", "duration": 10, "end_frame": "s03"}
+      "still": {
+        "edit": "s01",
+        "prompt": "Same shot, now wearing a red hat.",
+        "refs": [
+          "hero"
+        ]
+      },
+      "clip": {
+        "prompt": "The hat flops as he turns.",
+        "resolution": "1080p",
+        "duration": 10,
+        "end_frame": "s03"
+      }
     },
     {
       "id": "s03",
-      "still": {"prompt": "Wide shot of the courtyard at night."},
+      "still": {
+        "prompt": "Wide shot of the courtyard at night."
+      },
       "clip": null
     }
   ]

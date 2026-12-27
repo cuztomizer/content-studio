@@ -143,8 +143,10 @@ class FakeService:
             }
         aspect = (body.get("generationConfig", {}).get("imageConfig", {}) or {}).get("aspectRatio", "16:9")
         w, h = fake_dims(aspect)
-        n_images = sum(1 for p in parts if "inline_data" in p or "inlineData" in p)
-        png = tiny_png(w, h, text + str(n_images))
+        images = [(p.get("inline_data") or p.get("inlineData") or {}).get("data", "") for p in parts
+                  if "inline_data" in p or "inlineData" in p]
+        # Like the real model, a different input image gives a different result.
+        png = tiny_png(w, h, text + "".join(hashlib.sha256(d.encode()).hexdigest() for d in images))
         return {
             "candidates": [{
                 "content": {"role": "model", "parts": [
@@ -153,7 +155,7 @@ class FakeService:
                 "finishReason": "STOP",
                 "index": 0,
             }],
-            "usageMetadata": {"promptTokenCount": 30 + 1120 * n_images, "candidatesTokenCount": 1680,
+            "usageMetadata": {"promptTokenCount": 30 + 1120 * len(images), "candidatesTokenCount": 1680,
                               "thoughtsTokenCount": 400},
             "modelVersion": url.rsplit("/", 1)[-1].split(":")[0],
         }

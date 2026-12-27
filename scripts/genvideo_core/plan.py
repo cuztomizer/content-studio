@@ -158,16 +158,21 @@ def decide_still(node: Node, sl: ShotList, catalog: Catalog, folder: VideoFolder
     return item
 
 
+def approved_hashes(approvals: dict) -> set:
+    return {a.get("sha256") for a in approvals.values() if isinstance(a, dict) and a.get("sha256")}
+
+
 def stills_approved(node: Node, folder: VideoFolder, known: dict, approvals: dict) -> bool:
-    """Live runs: the clip's start still and end frame must be approved as they are now."""
+    """Live runs: the clip's start still and end frame must be approved exactly as they are now.
+
+    Approval is by image bytes, so a shot that reuses another shot's still ("use") is
+    covered by that still's approval, and remaking a still voids its approval.
+    """
     if folder.mode != MODE_LIVE:
         return True
+    ok = approved_hashes(approvals)
     needed = [node.id] + ([node.clip.end_frame] if node.clip.end_frame else [])
-    for still_id in needed:
-        sha = known.get(still_id)
-        if not sha or (approvals.get(still_id) or {}).get("sha256") != sha:
-            return False
-    return True
+    return all(known.get(still_id) and known[still_id] in ok for still_id in needed)
 
 
 def decide_clip(node: Node, catalog: Catalog, folder: VideoFolder, known: dict, approvals: dict) -> Item:
@@ -241,10 +246,14 @@ def render_estimate(sl: ShotList, catalog: Catalog, plan: Plan, folder: VideoFol
     lines.append(f"{head}: {sl.video_id}, {sl.aspect_ratio}, saving to {folder.dir}")
     lines.append(f"List prices checked {catalog.checked}, in {catalog.currency}.")
     lines.append("")
-    lines.append(f"  {'id':<16} {'step':<5} {'model':<16} {'detail':<34} {'status':<8} {'USD':>7}")
+    wid = max([len("id")] + [len(i.node_id) for i in plan.items])
+    wmod = max([len("model")] + [len(i.model) for i in plan.items])
+    wdet = min(48, max([len("detail")] + [len(i.detail) for i in plan.items]))
+    lines.append(f"  {'id':<{wid}} {'step':<5} {'model':<{wmod}} {'detail':<{wdet}} {'status':<8} {'USD':>7}")
     for i in plan.items:
         usd = f"{i.usd:.3f}" if i.status in (MAKE, WAIT_APPROVAL) else "-"
-        lines.append(f"  {i.node_id:<16} {i.step:<5} {i.model:<16} {i.detail[:34]:<34} {i.status:<8} {usd:>7}")
+        lines.append(f"  {i.node_id:<{wid}} {i.step:<5} {i.model:<{wmod}} {i.detail[:wdet]:<{wdet}} "
+                     f"{i.status:<8} {usd:>7}")
     stills = plan.to_make("still")
     clips = plan.to_make("clip")
     s_usd = sum(i.usd for i in stills)
