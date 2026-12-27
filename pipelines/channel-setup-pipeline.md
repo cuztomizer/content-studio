@@ -166,7 +166,7 @@ Hand off to **Content Creation Lead** and the 4-station production line:
 
 Then register the channel in observability:
 
-- Add or update the channel object in [`docs/data.json`](../docs/data.json) (`slug`, `name`, `handle`, `id`, `status`, `platform`, `schedule`, `approval`, `url`, `style_guide`, `runbook`). Use `null` for metrics that are not public yet. Do not invent subscriber or view counts.
+- Add or update the channel object in [`docs/data.json`](../docs/data.json) (`slug`, `name`, `handle`, `id`, `status`, `platform`, `schedule`, `approval`, `url`, `style_guide`, `runbook`). Use `null` for metrics that are not public yet. Do not invent subscriber or view counts. Step by step, with a row template, the status labels and the `CHANNEL_SECTORS` line: [`docs/DASHBOARD_CHANNELS.md`](../docs/DASHBOARD_CHANNELS.md).
 - Keep [`docs/ACCOUNT_GROUPINGS.md`](../docs/ACCOUNT_GROUPINGS.md) in sync.
 
 The Channel & Profile Setup bot's job ends here. Video production starts at Station 1.
