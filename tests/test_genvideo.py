@@ -33,6 +33,7 @@ from genvideo_core.kling import ClipApiError, Kling  # noqa: E402
 from genvideo_core.nano_banana import NanoBanana, StillApiError, StillRefused, parse_response  # noqa: E402
 from genvideo_core.plan import COPY, MAKE, SAVED, SUPPLIED, WAIT_APPROVAL, WAIT_FILE, build_plan  # noqa: E402
 from genvideo_core.redact import MASK, Redactor  # noqa: E402
+from genvideo_core import runner as genvideo_runner  # noqa: E402
 from genvideo_core.runner import Runner, external_task_id  # noqa: E402
 from genvideo_core.shotlist import VOICE_RULE, ShotListError, load_shotlist, parse_shotlist  # noqa: E402
 from genvideo_core.store import MODE_LIVE, VideoFolder  # noqa: E402
@@ -567,6 +568,17 @@ class RunTests(unittest.TestCase):
     def posts(self, fragment: str) -> int:
         return sum(1 for c in self.svc.calls if c[0] == "POST" and fragment in c[1])
 
+    def lookups(self) -> int:
+        return sum(1 for c in self.svc.calls if c[0] == "GET" and "external_task_ids" in c[1])
+
+    def ledger(self) -> list:
+        path = self.out / "test-video" / "ledger.jsonl"
+        return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
+
+    def task_record(self, shot: str = "s01") -> dict | None:
+        path = self.out / "test-video" / "clips" / f"{shot}.task.json"
+        return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else None
+
     def make_and_approve_stills(self, approve=("s01", "s02", "s03")):
         code, text = self.cli("run", "--live", "--approve-usd", f"{STILLS_USD}")
         self.assertEqual(code, 0, text)
@@ -786,6 +798,102 @@ class RunTests(unittest.TestCase):
         self.assertIn("the answer was lost", text)
         self.assertEqual(self.posts("image-to-video"), 2)
         self.assertEqual(len(self.svc.tasks), 2)
+
+    def test_unknown_create_outcome_keeps_the_charge_and_the_next_run_looks_it_up(self):
+        self.make_and_approve_stills()
+        self.svc.lose_create_answers = 1  # Kling makes s01, the answer is lost...
+        self.svc.fail_lookups = 2  # ...and both lookups after it fail too
+        code, text = self.cli("run", "--live", "--approve-usd", f"{CLIPS_USD}")
+        self.assertEqual(code, 1, text)
+        self.assertIn("could not tell whether Kling made s01", text)
+        record = self.task_record("s01")
+        self.assertEqual((record["status"], record["task_id"]), ("creating", ""))
+        self.assertRegex(record["external_task_id"], r"^gv-[0-9a-f]{40}$")
+        self.assertFalse([r for r in self.ledger() if r["id"] == "s01" and r["usd"] < 0], "the charge is kept")
+
+        code, text = self.cli("estimate")
+        self.assertIn("already paid for, to collect: 1", text)
+        self.assertIn("no clear answer when these were created: s01", text)
+        self.assertIn("= $0.00", text)
+        code, text = self.cli("run", "--live", "--approve-usd", "0")
+        self.assertEqual(code, 0, text)
+        self.assertEqual(self.posts("image-to-video"), 2, "s01 is looked up, not created again")
+        self.assertEqual(len(self.svc.tasks), 2)
+        self.assertTrue((self.out / "test-video" / "clips" / "s01.mp4").is_file())
+        self.assertIsNone(self.task_record("s01"))
+        folder = VideoFolder(self.out, "test-video", MODE_LIVE, Redactor())
+        self.assertAlmostEqual(folder.spent_usd(MODE_LIVE), STILLS_USD + CLIPS_USD)
+
+    def test_a_run_stopped_mid_create_leaves_a_record_and_is_not_paid_twice(self):
+        self.make_and_approve_stills()
+        self.svc.after_create = [KeyboardInterrupt()]  # Ctrl-C after Kling made s01's task
+        with self.assertRaises(KeyboardInterrupt):
+            self.cli("run", "--live", "--approve-usd", f"{CLIPS_USD}")
+        self.assertEqual(self.task_record("s01")["status"], "creating")
+        code, text = self.cli("run", "--live", "--approve-usd", "3")  # only s02 is still to make
+        self.assertEqual(code, 0, text)
+        self.assertEqual(self.posts("image-to-video"), 2)
+        self.assertEqual(len(self.svc.tasks), 2, "one Kling task per clip")
+        self.assertTrue((self.out / "test-video" / "clips" / "s01.mp4").is_file())
+
+    def test_a_create_kling_confirms_it_never_made_is_booked_back(self):
+        self.make_and_approve_stills()
+        self.svc.before_create = [NetworkError("fake: connection refused")]
+        code, text = self.cli("run", "--live", "--approve-usd", f"{CLIPS_USD}")
+        self.assertEqual(code, 1, text)
+        self.assertIn("Kling did not make s01", text)
+        self.assertEqual(self.lookups(), len(genvideo_runner.LOOKUP_WAITS))
+        self.assertIsNone(self.task_record("s01"))
+        self.assertEqual([r["usd"] for r in self.ledger() if r["id"] == "s01" and r["step"].startswith("clip")],
+                         [1.0, -1.0])
+        code, text = self.cli("estimate")
+        self.assertIn("= $1.00", text, "s01 is to be made again")
+
+    def test_unclear_create_answers_are_looked_up_not_taken_as_refusals(self):
+        unclear = {
+            "gateway 504 page": HttpError(504, "<html><body>504 Gateway Time-out</body></html>"),
+            "200 with no task id": {"code": 0, "message": "SUCCEED", "data": {}},
+            "Kling 5000": HttpError(500, {"code": 5000, "message": "server internal error"}),
+            "Kling 5002 (busy)": HttpError(504, {"code": 5002, "message": "server timeout"}),
+        }
+        for n, (name, answer) in enumerate(unclear.items()):
+            with self.subTest(name):
+                self.out = self.tmp / f"out-{n}"
+                self.svc = FakeService(TEST_GEMINI, TEST_KLING, clock=self.clock)
+                self.make_and_approve_stills()
+                self.svc.after_create = [answer]  # Kling made s01's task, then answered this
+                code, text = self.cli("run", "--live", "--approve-usd", f"{CLIPS_USD}")
+                self.assertEqual(code, 0, text)
+                self.assertIn("the answer was lost or unclear", text)
+                self.assertEqual(self.posts("image-to-video"), 2, "no second create for s01")
+                self.assertEqual(len(self.svc.tasks), 2)
+                self.assertGreaterEqual(self.lookups(), 1)
+                self.assertFalse([r for r in self.ledger() if r["usd"] < 0], "nothing booked back")
+
+    def test_busy_5001_is_looked_up_then_retried_when_no_task_exists(self):
+        self.make_and_approve_stills()
+        self.svc.before_create = [HttpError(503, {"code": 5001, "message": "server busy"})]
+        code, text = self.cli("run", "--live", "--approve-usd", f"{CLIPS_USD}")
+        self.assertEqual(code, 0, text)
+        self.assertIn("Kling is busy", text)
+        self.assertEqual(self.lookups(), len(genvideo_runner.LOOKUP_WAITS), "looked up before trying again")
+        self.assertEqual(self.posts("image-to-video"), 3)
+        self.assertEqual(len(self.svc.tasks), 2)
+        folder = VideoFolder(self.out, "test-video", MODE_LIVE, Redactor())
+        self.assertAlmostEqual(folder.spent_usd(MODE_LIVE), STILLS_USD + CLIPS_USD)
+
+    def test_an_explicit_refusal_is_booked_back_without_a_lookup(self):
+        raw = raw_shotlist()
+        raw["shots"][0]["clip"]["prompt"] = "[[fake-reject]] push in"
+        self.shotlist = write_shotlist(self.tmp, raw)
+        self.make_and_approve_stills()
+        code, text = self.cli("run", "--live", "--approve-usd", f"{CLIPS_USD}")
+        self.assertEqual(code, 1, text)
+        self.assertIn("Kling refused s01", text)
+        self.assertEqual(self.lookups(), 0)
+        self.assertIsNone(self.task_record("s01"))
+        self.assertEqual([r["usd"] for r in self.ledger() if r["id"] == "s01" and r["step"].startswith("clip")],
+                         [1.0, -1.0])
 
     def test_interrupted_kling_task_is_collected_not_paid_again(self):
         self.make_and_approve_stills()

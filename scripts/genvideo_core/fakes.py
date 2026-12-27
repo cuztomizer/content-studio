@@ -7,10 +7,15 @@ runs only).
 
 Test switches, written anywhere in a prompt:
   [[fake-block]]     Nano Banana refuses the still (finishReason IMAGE_SAFETY)
+  [[fake-prompt-block]]  Nano Banana blocks the prompt (promptFeedback.blockReason)
   [[fake-text]]      Nano Banana answers with text and no image
   [[fake-fail]]      the Kling task fails
   [[fake-reject]]    Kling refuses to create the task (HTTP 400, content policy)
   [[fake-echo-key]]  the server echoes the auth headers in an error, to test masking
+
+Attributes tests set on a FakeService (see __init__): busy_creates,
+lose_create_answers, before_create, after_create, fail_lookups, gemini_errors,
+max_running.
 """
 from __future__ import annotations
 
@@ -98,6 +103,14 @@ class FakeService:
         self.tasks: dict = {}
         self.busy_creates = 0  # answer this many creates with code 1303 (too many tasks)
         self.lose_create_answers = 0  # accept this many creates, then fail as if the answer was lost
+        # Each create pops one item: before_create items are raised before any task is
+        # made; after_create items are raised (an exception) or answered (a dict) after
+        # the task is made, in place of the normal answer.
+        self.before_create: list = []
+        self.after_create: list = []
+        self.fail_lookups = 0  # fail this many lookups by external id with a network error
+        self.gemini_errors: list = []  # raise these (in order) for the next generateContent calls
+        self.max_running = 0  # Kling's concurrency limit: more running tasks answer 1303 (0 = no limit)
         self._next_task = 1
 
     # -- Transport interface ---------------------------------------------
@@ -127,10 +140,15 @@ class FakeService:
     def _gemini(self, url, headers, body):
         if headers.get("x-goog-api-key") != self.gemini_key:
             raise HttpError(400, {"error": {"code": 400, "message": "API key not valid.", "status": "INVALID_ARGUMENT"}})
+        if self.gemini_errors:
+            raise self.gemini_errors.pop(0)
         parts = body["contents"][0]["parts"]
         text = " ".join(p.get("text", "") for p in parts if "text" in p)
         if "[[fake-echo-key]]" in text:
             raise HttpError(500, {"error": {"message": f"echo {json.dumps(headers)}"}})
+        if "[[fake-prompt-block]]" in text:
+            return {"promptFeedback": {"blockReason": "PROHIBITED_CONTENT"},
+                    "usageMetadata": {"promptTokenCount": 20, "totalTokenCount": 20}}
         if "[[fake-block]]" in text:
             return {
                 "candidates": [{"finishReason": "IMAGE_SAFETY", "index": 0}],
@@ -181,6 +199,10 @@ class FakeService:
         if self.busy_creates > 0:
             self.busy_creates -= 1
             raise HttpError(429, {"code": 1303, "message": "parallel task over resource pack limit"})
+        if self.max_running and self.running() >= self.max_running:
+            raise HttpError(429, {"code": 1303, "message": "parallel task over resource pack limit"})
+        if self.before_create:
+            raise self.before_create.pop(0)
         if not prompt or not first or not first[0].get("url"):
             raise HttpError(400, {"code": 1201, "message": "Invalid parameter: contents"})
         if first[0]["url"].startswith("data:"):
@@ -198,9 +220,18 @@ class FakeService:
         if self.lose_create_answers > 0:
             self.lose_create_answers -= 1
             raise NetworkError("fake: the answer to the create call was lost")
+        if self.after_create:
+            answer = self.after_create.pop(0)
+            if isinstance(answer, BaseException):
+                raise answer
+            return answer
         return {"code": 0, "message": "SUCCEED", "request_id": f"req-{task_id}",
                 "data": {"id": task_id, "status": "submitted", "create_time": now, "update_time": now,
                          "external_id": external}}
+
+    def running(self) -> int:
+        """Tasks Kling has not yet reported as finished."""
+        return sum(1 for task in self.tasks.values() if task["polls"] < self.polls_until_done)
 
     def _task_row(self, task_id, task):
         task["polls"] += 1
@@ -227,6 +258,9 @@ class FakeService:
                 if task_id in self.tasks:
                     rows.append(self._task_row(task_id, self.tasks[task_id]))
         elif "external_task_ids" in params:
+            if self.fail_lookups > 0:
+                self.fail_lookups -= 1
+                raise NetworkError("fake: the lookup got no answer")
             wanted = set(params["external_task_ids"][0].split(","))
             for task_id, task in self.tasks.items():
                 if task["external"] in wanted:

@@ -193,8 +193,10 @@ def decide_clip(node: Node, catalog: Catalog, folder: VideoFolder, known: dict, 
             item.status, item.usd = SAVED, 0.0
             return item
         task = folder.read_json(folder.task_file(node.id))
-        if task and task.get("task_id") and folder.usable(task, item.fp):
-            item.status, item.usd, item.task_id = RESUME, 0.0, str(task["task_id"])
+        # A task file is written before the create call. Without a task id, the answer
+        # never came: the run looks the task up by our external id instead of paying again.
+        if task and (task.get("task_id") or task.get("external_task_id")) and folder.usable(task, item.fp):
+            item.status, item.usd, item.task_id = RESUME, 0.0, str(task.get("task_id") or "")
             return item
     if not stills_approved(node, folder, known, approvals):
         item.status = WAIT_APPROVAL
@@ -278,6 +280,10 @@ def render_estimate(sl: ShotList, catalog: Catalog, plan: Plan, folder: VideoFol
         lines.append(f"Reused, supplied or copied at no cost: {free}.")
     if plan.resumes():
         lines.append(f"Kling tasks already paid for, to collect: {len(plan.resumes())}.")
+        unclear = [i.node_id for i in plan.resumes() if not i.task_id]
+        if unclear:
+            lines.append(f"  Kling gave no clear answer when these were created: {', '.join(unclear)}. "
+                         "The run looks them up by their own id first; none is paid for again.")
     for node_id, name in sl.missing_files:
         lines.append(f"Waiting for file: {name} (for {node_id}) in {sl.inputs_dir}")
     for caveat in catalog.caveats:

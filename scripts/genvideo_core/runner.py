@@ -6,9 +6,14 @@ Money rules, enforced here:
   approval, the run stops there.
 - Live clips are made only from stills recorded as approved (approvals.json), with
   the exact bytes that were approved.
-- A Kling task is written to clips/<id>.task.json the moment Kling accepts it, so an
-  interrupted run collects the paid task instead of paying twice. If the answer to a
-  create call is lost, the runner looks the task up by its own id before giving up.
+- A Kling task is written to clips/<id>.task.json (status "creating", with our own
+  external id) before the create call is sent, and gets Kling's task id once Kling
+  answers. An interrupted run (lost answer, cut-off answer, Ctrl-C, crash) therefore
+  leaves a record, and the next run collects the task instead of paying twice.
+- Only an explicit Kling refusal (a 1xxx code) means "no task". Any other failed
+  answer to a create is unclear: the runner looks the task up by its external id.
+  It books the clip back only when a lookup confirms Kling has no such task; if it
+  cannot tell, it keeps the charge and the record for the next run to look up.
 - Nothing is retried automatically when a model refuses (safety block, failed task).
   Kling "busy" answers (nothing charged) are retried after a pause.
 - A Kling task that fails is not charged, so the ledger books it back.
@@ -37,6 +42,7 @@ from .store import MODE_FAKE, MODE_LIVE, VideoFolder, sha256_file
 
 MIME_BY_SUFFIX = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp"}
 BUSY_WAITS = (30, 60, 120)  # seconds to wait when Kling is busy, then give up on that clip for this run
+LOOKUP_WAITS = (5, 20)  # seconds before each lookup by external id after an unclear create answer
 
 
 class BudgetStop(RuntimeError):
@@ -273,9 +279,7 @@ class Runner:
     def _start_clip(self, node, item, known: dict):
         """Create (or resume) a Kling task. Returns (task id, fingerprint, usd, charged here) or None."""
         if item.status == RESUME:
-            self.say(f"shot {node.id}: collecting Kling task {item.task_id}, already paid")
-            task = self.folder.read_json(self.folder.task_file(node.id)) or {}
-            return item.task_id, item.fp, float(task.get("usd", 0.0)), False
+            return self._resume_clip(node, item)
         clip = node.clip
         model = self.catalog.clip_models[clip.model]
         start_path = self.folder.still_file(node.role, node.id)
@@ -298,32 +302,103 @@ class Runner:
         self._charge(node.id, "clip", clip.model, usd,
                      {"resolution": clip.resolution, "seconds": clip.duration, "audio": clip.audio})
         self.say(f"shot {node.id}: clip, {clip.model} {clip_label(clip)} (${usd:.3f})")
-        try:
-            task_id = self.kling.create(model.api_model, body)
-        except ClipApiError:
-            self._refund(node.id, "clip", clip.model, usd, "Kling did not accept the task")
-            raise
-        except (NetworkError, HttpError) as exc:
-            # The answer may be lost after Kling accepted the task: look it up before giving up.
-            found = None
-            try:
-                found = self.kling.find_by_external_id(external_id)
-            except (ClipApiError, NetworkError, HttpError):
-                pass
-            if found is None:
-                self._refund(node.id, "clip", clip.model, usd, "no task was created")
-                self.out.problems.append((node.id, "clip", f"could not reach Kling: {exc}"))
-                self.say(f"  could not reach Kling for {node.id}: {exc}")
-                return None
-            task_id = found.task_id
-            self.say(f"  the answer was lost, but Kling has task {task_id}; continuing with it")
-        self.folder.write_json(self.folder.task_file(node.id), {
-            "id": node.id, "task_id": task_id, "external_task_id": external_id, "fingerprint": fp,
-            "mode": self.folder.mode, "model": clip.model, "api_model": model.api_model,
+        # Written before the call: if the answer never arrives (or the run is stopped
+        # mid-call), the next run finds this record and looks the task up by its id.
+        record = {
+            "id": node.id, "status": "creating", "task_id": "", "external_task_id": external_id,
+            "fingerprint": fp, "mode": self.folder.mode, "model": clip.model, "api_model": model.api_model,
             "resolution": clip.resolution, "seconds": clip.duration, "audio": clip.audio, "usd": usd,
             "run_id": self.run_id, "created_at": _iso(self.clock()),
-        })
-        return task_id, fp, usd, True
+        }
+        task_path = self.folder.task_file(node.id)
+        self.folder.write_json(task_path, record)
+        try:
+            task_id = self.kling.create(model.api_model, body)
+        except ClipApiError as exc:
+            if exc.refused:  # Kling said no: there is no task and nothing is charged
+                task_path.unlink(missing_ok=True)
+                self._refund(node.id, "clip", clip.model, usd, "Kling did not accept the task")
+                raise
+            failure: Exception = exc
+        except (NetworkError, HttpError) as exc:
+            failure = exc
+        else:
+            self._record_task(task_path, record, task_id)
+            return task_id, fp, usd, True
+        return self._settle_unclear_create(node, record, failure)
+
+    def _settle_unclear_create(self, node, record: dict, failure: Exception):
+        """The create call got no clear answer, so Kling may have made (and billed) the task."""
+        task_path = self.folder.task_file(node.id)
+        found, checked = self._lookup(record["external_task_id"], LOOKUP_WAITS)
+        if found is not None:
+            self.say(f"  the answer was lost or unclear ({failure}), but Kling has task {found.task_id}; "
+                     "continuing with it")
+            self._record_task(task_path, record, found.task_id)
+            return found.task_id, record["fingerprint"], record["usd"], True
+        if checked:  # Kling confirms it has no task under our id: nothing was made or billed
+            task_path.unlink(missing_ok=True)
+            self._refund(node.id, "clip", record["model"], record["usd"], "Kling has no task under this id")
+            if isinstance(failure, ClipApiError) and failure.busy:
+                raise failure  # 5001/5002 with no task made: try again after a pause, like any busy answer
+            self.out.problems.append((node.id, "clip", f"Kling did not make the task: {failure}"))
+            self.say(f"  Kling did not make {node.id}: {failure}")
+            return None
+        self.out.problems.append((node.id, "clip", f"unclear whether Kling made the task ({failure}); the charge "
+                                  "and its record are kept, and the next run looks it up instead of paying again"))
+        self.say(f"  could not tell whether Kling made {node.id} ({failure}). Keeping the charge and "
+                 f"{self.folder.rel(task_path)}; run again later and the task is looked up by its id.")
+        return None
+
+    def _resume_clip(self, node, item):
+        """A task an earlier run paid for: collect it, or find it by our id if Kling never answered."""
+        task_path = self.folder.task_file(node.id)
+        record = self.folder.read_json(task_path) or {}
+        usd = float(record.get("usd", 0.0))
+        if item.task_id:
+            self.say(f"shot {node.id}: collecting Kling task {item.task_id}, already paid")
+            return item.task_id, item.fp, usd, False
+        external_id = str(record.get("external_task_id", ""))
+        self.say(f"shot {node.id}: Kling gave no clear answer when an earlier run created it; "
+                 f"looking up task {external_id}")
+        found, checked = self._lookup(external_id, (0,))
+        if found is not None:
+            self._record_task(task_path, record, found.task_id)
+            self.say(f"  Kling has task {found.task_id}, already paid; collecting it")
+            return found.task_id, item.fp, usd, False
+        if checked:
+            task_path.unlink(missing_ok=True)
+            self._refund(node.id, "clip", str(record.get("model", node.clip.model)), usd,
+                         "Kling has no task under this id: the earlier create never went through", this_run=False)
+            self.out.problems.append((node.id, "clip", "Kling never made the task an earlier run asked for, so it "
+                                      "is booked back. Run again to make it (the estimate shows the cost)."))
+            self.say(f"  Kling has no task for {node.id}; the earlier charge is booked back. Run again to make it.")
+            return None
+        self.out.problems.append((node.id, "clip", f"could not look up Kling task {external_id}; its record "
+                                  "is kept, run again later"))
+        self.say(f"  could not look up {node.id} at Kling; keeping {self.folder.rel(task_path)} for the next run")
+        return None
+
+    def _lookup(self, external_id: str, waits: tuple):
+        """Find a task by our external id. Returns (task or None, whether the last lookup answered clearly)."""
+        checked = False
+        for wait in waits:
+            if wait:
+                self.sleep(wait)
+            try:
+                found = self.kling.find_by_external_id(external_id)
+            except (ClipApiError, NetworkError, HttpError) as exc:
+                self.say(f"  looking up Kling task {external_id} failed ({exc})")
+                checked = False
+                continue
+            if found is not None:
+                return found, True
+            checked = True
+        return None, checked
+
+    def _record_task(self, task_path: Path, record: dict, task_id: str) -> None:
+        record.update({"task_id": task_id, "status": "created"})
+        self.folder.write_json(task_path, record)
 
     def _poll(self, inflight: dict) -> None:
         try:

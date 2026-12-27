@@ -17,7 +17,8 @@ from .http import HttpError, Transport
 
 DONE = "succeeded"
 FAILED = "failed"
-# Codes that mean "not accepted, try later": nothing was charged.
+# Codes that mean "try later". 1302/1303 are refusals (nothing made, nothing charged);
+# 5001/5002 are server errors, so the task may exist: look it up before trying again.
 BUSY_CODES = {1302, 1303, 5001, 5002}
 # Codes that mean the account cannot pay: stop making clips.
 NO_FUNDS_CODES = {1100, 1101, 1102}
@@ -32,6 +33,16 @@ class ClipApiError(RuntimeError):
     @property
     def busy(self) -> bool:
         return _int(self.code) in BUSY_CODES
+
+    @property
+    def refused(self) -> bool:
+        """Kling's 1xxx codes refuse the request, so no task exists and nothing is charged.
+
+        Any other failed answer to a create (HTTP 5xx, codes 5000-5002, no code at all,
+        or a 200 with no task id) leaves it unknown whether Kling made the task.
+        """
+        code = _int(self.code)
+        return code is not None and 1000 <= code < 2000
 
     @property
     def no_funds(self) -> bool:
