@@ -11,6 +11,7 @@ import tempfile
 import time
 import unittest
 from pathlib import Path
+from unittest import mock
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -25,6 +26,28 @@ import beat_sync  # noqa: E402
 
 
 FFMPEG_AVAILABLE = shutil.which("ffmpeg") is not None and shutil.which("ffprobe") is not None
+
+
+def sheet_tools_problem() -> str | None:
+    """Why this machine cannot draw sync_qa_sheet.png, or None when it can."""
+    if not FFMPEG_AVAILABLE:
+        return "ffmpeg and ffprobe are required"
+    if not beat_sync.ffmpeg_has_drawtext():
+        return beat_sync.DRAWTEXT_MISSING
+    try:
+        beat_sync.find_font()
+    except beat_sync.BeatSyncError as exc:
+        return str(exc)
+    return None
+
+
+SHEET_TOOLS_PROBLEM = sheet_tools_problem()
+# CI must always draw the sheet. Only a local machine without the tools
+# (for example a Mac with Homebrew's ffmpeg 8.1) skips these tests, with the reason.
+requires_sheet_tools = unittest.skipIf(
+    SHEET_TOOLS_PROBLEM is not None and os.environ.get("CI", "").lower() != "true",
+    f"cannot draw sync_qa_sheet.png here: {SHEET_TOOLS_PROBLEM}",
+)
 
 
 def run_cli(script: Path, *args: str) -> subprocess.CompletedProcess[str]:
@@ -269,6 +292,7 @@ class SyncQaSheetAndShippableGateTests(unittest.TestCase):
             make_wav(build / beat["tts_audio"])
         return build
 
+    @requires_sheet_tools
     def test_contact_sheet_renders_exact_spoken_sentences(self):
         with tempfile.TemporaryDirectory() as tmp:
             build = self._build_dir(tmp)
@@ -288,6 +312,7 @@ class SyncQaSheetAndShippableGateTests(unittest.TestCase):
                 [beat["spoken"] for beat in load_json(FIXTURES / "valid_comic_beats.json")["beats"]],
             )
 
+    @requires_sheet_tools
     def test_shippable_gate_passes_when_all_three_gates_pass(self):
         with tempfile.TemporaryDirectory() as tmp:
             build = self._build_dir(tmp, "valid_clip_beats.json")
@@ -314,6 +339,7 @@ class SyncQaSheetAndShippableGateTests(unittest.TestCase):
             self.assertIn("sync_qa_sheet.png is missing", output)
             self.assertIn("Refusing to finalize", output)
 
+    @requires_sheet_tools
     def test_outdated_contact_sheet_blocks_shippable(self):
         with tempfile.TemporaryDirectory() as tmp:
             build = self._build_dir(tmp)
@@ -330,6 +356,7 @@ class SyncQaSheetAndShippableGateTests(unittest.TestCase):
             self.assertNotEqual(result.returncode, 0, output)
             self.assertIn("out of date", output)
 
+    @requires_sheet_tools
     def test_missing_qa_signoff_blocks_shippable(self):
         with tempfile.TemporaryDirectory() as tmp:
             build = self._build_dir(tmp)
@@ -378,6 +405,90 @@ class SyncQaSheetAndShippableGateTests(unittest.TestCase):
             result = run_cli(SHEET, "--build-dir", str(build))
             self.assertNotEqual(result.returncode, 0)
             self.assertIn("SYNC QA SHEET FAIL", result.stdout + result.stderr)
+
+
+def write_fake_ffmpeg(bin_dir: Path, filters_listing: str) -> None:
+    """Put stand-in ffmpeg and ffprobe scripts in bin_dir that print filters_listing."""
+    bin_dir.mkdir(parents=True, exist_ok=True)
+    for name in ("ffmpeg", "ffprobe"):
+        script = bin_dir / name
+        # Only shell builtins: the tests run these with PATH set to bin_dir alone.
+        quoted = " ".join("'" + line + "'" for line in filters_listing.splitlines())
+        script.write_text(f"#!/bin/sh\nprintf '%s\\n' {quoted}\n", encoding="utf-8")
+        script.chmod(0o755)
+
+
+@unittest.skipIf(os.name == "nt", "stand-in ffmpeg scripts need a POSIX shell")
+class SheetToolsTests(unittest.TestCase):
+    """The sheet must explain a missing font or drawtext filter in plain words."""
+
+    NO_DRAWTEXT = "Filters:\n .S xstack            N->V       Stack video inputs into custom layout."
+    WITH_DRAWTEXT = NO_DRAWTEXT + (
+        "\n T. drawtext          V->V       Draw text on top of video frames using libfreetype library."
+    )
+
+    def test_font_override_wins(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            font = Path(tmp) / "Studio Sans.ttf"
+            font.write_bytes(b"not really a font")
+            with mock.patch.dict(os.environ, {beat_sync.FONT_ENV: str(font)}):
+                self.assertEqual(beat_sync.find_font(), font)
+
+    def test_missing_override_font_fails_plainly(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            missing = str(Path(tmp) / "nope.ttf")
+            with mock.patch.dict(os.environ, {beat_sync.FONT_ENV: missing}):
+                with self.assertRaises(beat_sync.BeatSyncError) as ctx:
+                    beat_sync.find_font()
+            self.assertIn(beat_sync.FONT_ENV, str(ctx.exception))
+            self.assertIn(missing, str(ctx.exception))
+
+    def test_no_font_found_names_the_override(self):
+        env = {key: value for key, value in os.environ.items() if key != beat_sync.FONT_ENV}
+        with mock.patch.dict(os.environ, env, clear=True), mock.patch.object(
+            beat_sync, "FONT_CANDIDATES", (Path("/no/such/font.ttf"),)
+        ):
+            with self.assertRaises(beat_sync.BeatSyncError) as ctx:
+                beat_sync.find_font()
+        self.assertIn("No TrueType font found", str(ctx.exception))
+        self.assertIn(beat_sync.FONT_ENV, str(ctx.exception))
+
+    def test_macos_fonts_are_candidates(self):
+        self.assertIn(
+            Path("/System/Library/Fonts/Supplemental/Arial.ttf"), beat_sync.FONT_CANDIDATES
+        )
+
+    def test_drawtext_detection_reads_the_filter_list(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            bin_dir = Path(tmp) / "bin"
+            write_fake_ffmpeg(bin_dir, self.NO_DRAWTEXT)
+            with mock.patch.dict(os.environ, {"PATH": str(bin_dir)}):
+                self.assertFalse(beat_sync.ffmpeg_has_drawtext())
+            write_fake_ffmpeg(bin_dir, self.WITH_DRAWTEXT)
+            with mock.patch.dict(os.environ, {"PATH": str(bin_dir)}):
+                self.assertTrue(beat_sync.ffmpeg_has_drawtext())
+
+    def test_sheet_without_drawtext_fails_with_a_plain_reason(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            bin_dir = root / "bin"
+            write_fake_ffmpeg(bin_dir, self.NO_DRAWTEXT)
+            build = root / "build"
+            build.mkdir()
+            write_json(build / "beats.json", load_json(FIXTURES / "valid_comic_beats.json"))
+            (build / "final.mp4").write_bytes(b"placeholder")
+            result = subprocess.run(
+                [sys.executable, str(SHEET), "--build-dir", str(build)],
+                capture_output=True,
+                text=True,
+                check=False,
+                cwd=REPO_ROOT,
+                env={**os.environ, "PATH": str(bin_dir)},
+            )
+            output = result.stdout + result.stderr
+            self.assertEqual(result.returncode, 1, output)
+            self.assertIn("has no drawtext filter", output)
+            self.assertFalse((build / "sync_qa_sheet.png").exists())
 
 
 class SchemaFileTests(unittest.TestCase):

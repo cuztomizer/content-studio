@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import shutil
 import struct
@@ -66,10 +67,20 @@ FREEZE_HOLD_KEYS = {
 }
 SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?])\s+")
 VIDEO_CANDIDATES = ("final.mp4", "video.mp4", "export.mp4", "master.mp4")
+FONT_ENV = "BEAT_SYNC_FONT"
 FONT_CANDIDATES = (
+    # Linux (CI and the bots' runners)
     Path("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"),
     Path("/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"),
     Path("/usr/share/fonts/truetype/freefont/FreeSans.ttf"),
+    # macOS
+    Path("/System/Library/Fonts/Supplemental/Arial.ttf"),
+    Path("/Library/Fonts/Arial Unicode.ttf"),
+)
+DRAWTEXT_MISSING = (
+    "this ffmpeg has no drawtext filter (it needs libfreetype), so "
+    "sync_qa_sheet.png cannot show the spoken sentences. Homebrew's ffmpeg 8.1 "
+    "lacks it. Put an ffmpeg built with libfreetype first on PATH."
 )
 
 
@@ -522,10 +533,35 @@ def find_video(build_dir: Path, explicit: str | None = None) -> Path | None:
 
 
 def find_font() -> Path:
+    override = os.environ.get(FONT_ENV, "").strip()
+    if override:
+        path = Path(override).expanduser()
+        if path.is_file():
+            return path
+        raise BeatSyncError(
+            f"{FONT_ENV} is set to {override}, but no font file is there."
+        )
     for candidate in FONT_CANDIDATES:
-        if candidate.exists():
+        if candidate.is_file():
             return candidate
-    raise BeatSyncError("No TrueType font found for sync_qa_sheet.png captions.")
+    raise BeatSyncError(
+        "No TrueType font found for sync_qa_sheet.png captions. "
+        f"Set {FONT_ENV} to the path of a .ttf font."
+    )
+
+
+def ffmpeg_has_drawtext() -> bool:
+    """True when the ffmpeg on PATH lists the drawtext filter."""
+    if shutil.which("ffmpeg") is None:
+        return False
+    result = run_cmd(["ffmpeg", "-hide_banner", "-filters"])
+    if result.returncode != 0:
+        return False
+    for line in result.stdout.splitlines():
+        fields = line.split()
+        if len(fields) >= 2 and fields[1] == "drawtext":
+            return True
+    return False
 
 
 def run_cmd(cmd: list[str]) -> subprocess.CompletedProcess[str]:
@@ -768,13 +804,15 @@ def generate_sync_qa_sheet(
         raise BeatSyncError(f"Video file not found: {video_path}")
     if shutil.which("ffmpeg") is None or shutil.which("ffprobe") is None:
         raise BeatSyncError("ffmpeg and ffprobe are required to generate sync_qa_sheet.png.")
+    if not ffmpeg_has_drawtext():
+        raise BeatSyncError(DRAWTEXT_MISSING[0].upper() + DRAWTEXT_MISSING[1:])
+    font = find_font()
 
     beats = iter_beats(data)
     duration = video_duration(video_path)
     width, height = video_size(video_path)
     portrait = height >= width
     tile_w, tile_h = (240, 426) if portrait else (320, 180)
-    font = find_font()
     scratch = work_dir or (output_path.parent / ".sync_qa_work")
     if scratch.exists():
         shutil.rmtree(scratch)
