@@ -21,7 +21,7 @@ Several locked files in this repo still describe an earlier operating model. Thi
 
 | Older file | What it still says | Current operating picture (this handbook) |
 |---|---|---|
-| [`README.md`](../README.md), [`docs/STUDIO_STRATEGY.md`](STUDIO_STRATEGY.md), [`docs/ARCHITECTURE.md`](ARCHITECTURE.md), [`personas/`](../personas/README.md), channel `channel.json` files | Shared **4-station** line: Script & Story, Visuals & Animation, Audio & Lip-Sync, Assembly & QA. Shorts at **7:00 AM ET** and **5:00 PM ET**. **Never auto-publish.** | **12-bot roster** with Writers' Room + 6-phase pipeline. Unified publishing clock: **12:10 PM ET** and **8:10 PM ET**, auto-publish unless Gabriel holds. Review packages go out at **8:00 PM ET** the evening before. |
+| [`README.md`](../README.md), [`docs/STUDIO_STRATEGY.md`](STUDIO_STRATEGY.md), [`docs/ARCHITECTURE.md`](ARCHITECTURE.md), [`personas/`](../personas/README.md), channel `channel.json` files | Shared **4-station** line: Script & Story, Visuals & Animation, Audio & Lip-Sync, Assembly & QA. Shorts at **7:00 AM ET** and **5:00 PM ET**. **Never auto-publish.** Pre-publish approval in chat. | **12-bot roster** with Writers' Room + 6-phase pipeline. Dec 26 brief records a **12:10 PM ET** / **8:10 PM ET** clock. That auto-publish clock is **unapproved / pending Gabriel's written decision**. Until he changes the rule in writing, **pre-publish approval in chat stays the default**. Review packages go out at **8:00 PM ET** the evening before. |
 | [`channels/nuvo-cuts/README.md`](../channels/nuvo-cuts/README.md), [`docs/ACCOUNT_GROUPINGS.md`](ACCOUNT_GROUPINGS.md) | Nuvo Cuts **On hold**; older AI-story / clip identity. | **Active** as of the **Dec 26, 2026** rebrand: dedicated flat **2D vector chibi superhero Shorts**. Older 11 Shorts set to **Private**. Zero deleted. |
 | [`docs/ACCOUNT_GROUPINGS.md`](ACCOUNT_GROUPINGS.md) | Studio Account A / B labels; Music Studio still “planned”. | Three isolated Google accounts (labels below). Ambience & Music channels are live or paused on the third account. |
 | [`wiki/channel-phone-map.md`](../wiki/channel-phone-map.md) | Last updated Dec 23, 2026. | Comics Lane Truth and Multiverso remain **not phone-verified**. Hold verification until Gabriel runs it. |
@@ -200,10 +200,24 @@ Never write a raw phone number into this repo.
 | **2. Script Lock & Gate 2 Debate** | **4–5** | **2** | Content Creation Lead + 3 Writers' Room bots + relevant Channel Bot (Marvel). Ambience: Lead + Ambience Studio Lead. | Retention Critic: 1 premise, 1 clean two-sided build, 1 punchy payoff. Zero 3-faction politics in a ~50s Short. |
 | **3. Voice, Audio & Visual Assembly** | **2–3** | **2** | Marvel/Nuvo: Lead + Channel Bot and/or Visuals & Animation. Ambience: Content Creation Lead + Ambience Studio Lead. | Channel format locks (panels vs What-If mix vs Spanish dub vs 2D chibi vs 3h20m loop). |
 | **4. Hard QA & Pre-Upload Duplicate Gate** | **1–2** | **2** | Lead + Channel Bot, or Lead + Ambience Studio Lead. | Audio QA, caption safe-margin, ambience animation-realism QA, **Hard Pre-Upload Duplicate-Topic/Title Gate**. |
-| **5. Review & Unified Publishing Clock** | **1–2** | **2** | Content Creation Lead + Channel Bot or Ambience Studio Lead. | Review package timing + auto-publish clock unless Gabriel holds. |
+| **5. Review & Unified Publishing Clock** | **1–2** | **2** | Content Creation Lead + Channel Bot or Ambience Studio Lead. | Review package timing. **Default: pre-publish approval in chat.** The 12:10 PM / 8:10 PM auto-publish clock is **unapproved / pending Gabriel's written decision**. |
 | **6. Archiving, Tracking & Observability** | **2–3** | **2–3** | Content Creation Lead + PR Reviewer + Ambience Studio Lead (when ambience shipped). | Linear board, YouTube Scheduled previews, OneDrive archive, GitHub Pages dashboard. |
 
 Human owner **Gabriel** is outside the bot counts. He still owns: Scene-First still approval, duplicate keep-vs-replace decisions, phone verification, paid-credit spend, live-stream protection, any hold on the publishing clock, and the still-open question of whether a video may go Public without his explicit OK.
+
+### Mapping: 6-phase model ↔ older 4-station line
+
+The 6-phase model and the older 4-station line describe the same Marvel work at different zoom levels:
+
+| 6-phase | Older 4-station equivalent |
+|---|---|
+| Phase 1 Concept + Phase 2 Script Lock | Station 1 Script & Story, plus the Writers' Room debate that now sits in front of drafting |
+| Phase 3 Voice, Audio & Visual Assembly | Station 2 Visuals & Animation + Station 3 Audio & Lip-Sync + Station 4 Assembly |
+| Phase 4 Hard QA | Station 4 Assembly & QA gates, plus the duplicate-topic stop |
+| Phase 5 Review & Publishing | Pre-publish approval in chat, then publish |
+| Phase 6 Archive & Observability | After-publish tracking; not a production station |
+
+Ambience stays off the Marvel 4-station line. Channel & Profile Setup stays a separate 7-stage pipeline.
 
 ---
 
@@ -356,10 +370,10 @@ Also run channel preflight: `python3 scripts/preflight_check.py --channel <slug>
 |---|---|
 | **8:00 PM ET**, evening before | Next-day QA-passed videos are sent for review. |
 | **9:00 AM ET**, day-of | Day-of package is ready. |
-| **12:10 PM ET** | Auto-publish **Public**: Slot 1 + long-forms + morning ambience, unless Gabriel holds. |
-| **8:10 PM ET** | Auto-publish **Public**: Slot 2 + evening ambience, unless Gabriel holds. |
+| **12:10 PM ET** | **Unapproved / pending Gabriel's written decision.** Dec 26 brief: auto-publish **Public** for Slot 1 + long-forms + morning ambience, unless Gabriel holds. **Default until that written change: do not publish; wait for Gabriel's OK in chat.** |
+| **8:10 PM ET** | **Unapproved / pending Gabriel's written decision.** Dec 26 brief: auto-publish **Public** for Slot 2 + evening ambience, unless Gabriel holds. **Default until that written change: do not publish; wait for Gabriel's OK in chat.** |
 
-The Dec 26 operating brief records the table above. Older repo files, CI tests, and every `channels/*/channel.json` still say 7:00 AM / 5:00 PM and require owner pre-publish approval. Public publish timestamps in `docs/data.json` for Dec 23–26 do not cluster at 12:10 PM or 8:10 PM ET. **Gabriel must confirm the approval model** before a successor auto-publishes. Until that confirmation, treat silence as hold.
+The Dec 26 operating brief records the 12:10 PM / 8:10 PM auto-publish clock. That clock is **unapproved / pending Gabriel's decision**. Older repo files, CI tests, and every `channels/*/channel.json` still say 7:00 AM / 5:00 PM and require owner pre-publish approval. Public publish timestamps in `docs/data.json` for Dec 23–26 do not cluster at 12:10 PM or 8:10 PM ET. **Pre-publish approval in chat stays the default** until Gabriel changes the rule in writing. Silence is a hold.
 
 #### Hard publishing rules (all channels)
 
@@ -374,7 +388,7 @@ The Dec 26 operating brief records the table above. Older repo files, CI tests, 
 - Comics Lane Truth stays panels only. What-If channels never publish straight canon recaps.
 
 **Inputs:** QA-passed package.  
-**Outputs:** Scheduled or Public YouTube upload, Linear card moved to `Scheduled` / `Published`.
+**Outputs:** After Gabriel's chat OK, a Scheduled or Public YouTube upload, Linear card moved to `Scheduled` / `Published`. Auto-publish without that OK stays blocked until Gabriel approves the clock in writing.
 
 ---
 
