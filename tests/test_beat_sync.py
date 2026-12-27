@@ -315,10 +315,26 @@ class BeatTimingTests(unittest.TestCase):
         errors = timing_errors(data)
         self.assertTrue(any("b03 starts at 0.20 s, before b02 ends" in e for e in errors), errors)
 
-    def test_rounding_overlap_within_tolerance_passes(self):
+    def test_touching_beats_pass(self):
         data = load_json(FIXTURES / "valid_clip_beats.json")
-        data["beats"][1]["start_sec"] = 0.97
+        self.assertEqual(data["beats"][1]["start_sec"], data["beats"][0]["end_sec"])
         self.assertEqual(timing_errors(data), [])
+
+    def test_any_overlap_fails_as_in_audio_qa_timeline(self):
+        # PR #34's audio_qa.py --timeline fails any overlap on the same beat times.
+        data = load_json(FIXTURES / "valid_clip_beats.json")
+        data["beats"][1]["start_sec"] = 0.97  # b01 runs to 1.0
+        errors = timing_errors(data)
+        self.assertTrue(any("b02 starts at 0.97 s, before b01 ends at 1.00 s" in e for e in errors), errors)
+
+    def test_beat_without_length_fails(self):
+        for start, end in ((1.0, 1.0), (1.5, 1.2)):
+            with self.subTest(start=start, end=end):
+                data = load_json(FIXTURES / "valid_clip_beats.json")
+                data["beats"][1]["start_sec"] = start
+                data["beats"][1]["end_sec"] = end
+                errors = timing_errors(data)
+                self.assertTrue(any("b02 ends at" in e and "Every beat needs a length" in e for e in errors), errors)
 
     def test_half_timed_beat_fails(self):
         data = load_json(FIXTURES / "valid_clip_beats.json")

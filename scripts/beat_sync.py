@@ -70,7 +70,7 @@ FREEZE_HOLD_KEYS = {
 }
 SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?])\s+")
 # Beat timing. Beat-level start_sec/end_sec place a beat on the final video's timeline.
-OVERLAP_TOLERANCE_SEC = 0.05  # neighbouring beats may overlap this much (rounding)
+# Neighbouring beats may touch but never overlap, and every beat has a length, as in PR #34's --timeline check.
 FIT_TOLERANCE_SEC = 0.15  # a beat's end past the video end, or TTS past its beat (as PR #34's duration check)
 VIDEO_CANDIDATES = ("final.mp4", "video.mp4", "export.mp4", "master.mp4")
 FONT_ENV = "BEAT_SYNC_FONT"
@@ -301,7 +301,7 @@ def timeline_window(beat: dict[str, Any]) -> tuple[float | None, float | None] |
 
 
 def beat_timing_errors(beats: list[dict[str, Any]]) -> list[str]:
-    """Timed beats must all be timed, start at 0 or later, and run in order without overlap."""
+    """Timed beats must all be timed, start at 0 or later, have a length, and run in order without overlap."""
     errors: list[str] = []
     windows: list[tuple[str, float | None, float | None]] = []
     for index, beat in enumerate(beats, start=1):
@@ -332,7 +332,12 @@ def beat_timing_errors(beats: list[dict[str, Any]]) -> list[str]:
         assert start is not None and end is not None
         if start < 0:
             errors.append(f"BEAT TIMING CHECK FAILED: {label} starts before 0 s ({start:.2f} s).")
-        if previous is not None and start < previous[2] - OVERLAP_TOLERANCE_SEC:
+        if end <= start:
+            errors.append(
+                f"BEAT TIMING CHECK FAILED: {label} ends at {end:.2f} s, not after its start "
+                f"at {start:.2f} s. Every beat needs a length."
+            )
+        if previous is not None and start < previous[2]:
             errors.append(
                 f"BEAT TIMING CHECK FAILED: {label} starts at {start:.2f} s, before "
                 f"{previous[0]} ends at {previous[2]:.2f} s. Beats must run in order "
