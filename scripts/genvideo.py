@@ -46,7 +46,7 @@ from genvideo_core.keychain import (ALL_KEYS, FAKE_KEY_VALUES, GEMINI, KLING, Ke
                                     KeyMissing, StaticKeyStore)
 from genvideo_core.kling import Kling  # noqa: E402
 from genvideo_core.nano_banana import NanoBanana  # noqa: E402
-from genvideo_core.plan import WAIT_APPROVAL, build_plan, render_estimate  # noqa: E402
+from genvideo_core.plan import WAIT_APPROVAL, build_plan, cents_up, render_estimate  # noqa: E402
 from genvideo_core.redact import Redactor  # noqa: E402
 from genvideo_core.runner import Runner, write_manifest  # noqa: E402
 from genvideo_core.shotlist import ShotListError, load_shotlist  # noqa: E402
@@ -167,7 +167,7 @@ def main(argv: list | None = None, *, keystore=None, transport=None, clock=time.
     if args.command == "estimate":
         return EXIT_OK
 
-    total = plan.total_usd()
+    total = cents_up(plan.total_usd())  # what the estimate shows; covers the exact cost
     if live:
         if not plan.to_make() and not plan.resumes():
             approved = 0.0
@@ -183,7 +183,7 @@ def main(argv: list | None = None, *, keystore=None, transport=None, clock=time.
         else:
             say(f"Not started: a live run needs --approve-usd (this run's estimate is ${total:.2f}).")
             return EXIT_REFUSED
-        if approved < total - 1e-9:
+        if round(approved, 2) < total:
             say(f"Not started: approved ${max(approved, 0):.2f} is less than this run's estimate ${total:.2f}.")
             return EXIT_REFUSED
     else:

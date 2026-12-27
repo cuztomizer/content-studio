@@ -8,6 +8,7 @@ end frame) is recorded in approvals.json with the exact bytes Gabriel approved.
 """
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass, field
 
 from .catalog import Catalog
@@ -59,6 +60,11 @@ class Plan:
 
     def resumes(self) -> list:
         return self.waiting(RESUME)
+
+
+def cents_up(usd: float) -> float:
+    """Round up to the next cent, so an approval of the shown total always covers the run."""
+    return math.ceil(round(usd * 100, 6)) / 100
 
 
 def still_fingerprint(node: Node, catalog: Catalog, aspect_ratio: str, input_hashes: list) -> str:
@@ -259,13 +265,14 @@ def render_estimate(sl: ShotList, catalog: Catalog, plan: Plan, folder: VideoFol
     s_usd = sum(i.usd for i in stills)
     c_usd = sum(i.usd for i in clips)
     lines.append("")
-    lines.append(f"This run: {len(stills)} still{'s' if len(stills) != 1 else ''} (${s_usd:.2f}) + "
-                 f"{len(clips)} clip{'s' if len(clips) != 1 else ''} (${c_usd:.2f}) = ${plan.total_usd():.2f}")
+    lines.append(f"This run: {len(stills)} still{'s' if len(stills) != 1 else ''} (${s_usd:.3f}) + "
+                 f"{len(clips)} clip{'s' if len(clips) != 1 else ''} (${c_usd:.3f}) = "
+                 f"${cents_up(plan.total_usd()):.2f}")
     held = plan.waiting(WAIT_APPROVAL)
     if held:
         lines.append(f"Held until the stills are approved: {len(held)} clip{'s' if len(held) != 1 else ''} "
-                     f"(${plan.after_approval_usd():.2f}). Whole video: "
-                     f"${plan.total_usd() + plan.after_approval_usd():.2f}.")
+                     f"(${cents_up(plan.after_approval_usd()):.2f}). Whole video: "
+                     f"${cents_up(plan.total_usd() + plan.after_approval_usd()):.2f}.")
     free = sum(1 for i in plan.items if i.status in (SAVED, SUPPLIED, COPY))
     if free:
         lines.append(f"Reused, supplied or copied at no cost: {free}.")
@@ -280,6 +287,6 @@ def render_estimate(sl: ShotList, catalog: Catalog, plan: Plan, folder: VideoFol
     if packages:
         lines.append(f"Kling clips here draw on {' and '.join(packages)}.")
     if not live:
-        lines.append(f"A live run would cost about ${plan.total_usd() + plan.after_approval_usd():.2f} "
+        lines.append(f"A live run would cost about ${cents_up(plan.total_usd() + plan.after_approval_usd()):.2f} "
                      "for everything listed. This fake run costs $0.")
     return "\n".join(lines)
