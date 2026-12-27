@@ -176,7 +176,7 @@ PER_VIDEO_STUDIO_KEYS = (
 # subscribers_target) don't match.
 SUBSCRIBER_FLOW_KEY_RE = re.compile(r"(?i)subscri\w*?(?:gained|lost|net)|net_?subscri")
 # Review warnings only: a Studio-style percentage written as prose, number before
-# or after the term ("71% Stayed-to-Watch", "CTR of 6.1%").
+# or after the term ("<n>% Stayed-to-Watch", "CTR of <n>%").
 _STUDIO_FIGURE_TERM = (
     r"(?:stayed[- ]to[- ]watch|swiped?[- ]away|average (?:percentage )?viewed|average view percentage"
     r"|avg\.? ?%? ?viewed|retention|click[- ]through(?: rate)?|CTR)"
