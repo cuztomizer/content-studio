@@ -46,6 +46,7 @@ class TaskState:
     video_url: str = ""
     video_duration: str = ""
     billing: list = field(default_factory=list)
+    external_id: str = ""  # our own id for the task, as Kling reports it
 
 
 def _int(code):
@@ -99,8 +100,18 @@ class Kling:
         return self._query("task_ids", task_ids)
 
     def find_by_external_id(self, external_id: str) -> TaskState | None:
+        """The task Kling holds under exactly this id of ours, or None when it has none.
+
+        Only an exact match counts. If Kling lists tasks without showing their
+        external ids, no match can be confirmed, so this raises instead of guessing.
+        """
         found = self._query("external_task_ids", [external_id])
-        return next(iter(found.values()), None)
+        exact = [state for state in found.values() if state.external_id == external_id]
+        if exact:
+            return exact[0]
+        if any(not state.external_id for state in found.values()):
+            raise ClipApiError(200, None, "Kling listed tasks without their external ids; no exact match to confirm")
+        return None
 
     def _query(self, param: str, ids: list) -> dict:
         query = urllib.parse.urlencode({param: ",".join(ids)})
@@ -123,6 +134,7 @@ class Kling:
                 video_url=str(first.get("url", "")),
                 video_duration=str(first.get("duration", "")),
                 billing=list(row.get("billing") or []),
+                external_id=str(row.get("external_task_id") or row.get("external_id") or ""),
             )
         return out
 

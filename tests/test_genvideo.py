@@ -33,7 +33,7 @@ from genvideo_core.kling import ClipApiError, Kling  # noqa: E402
 from genvideo_core.nano_banana import NanoBanana, StillApiError, StillRefused, parse_response  # noqa: E402
 from genvideo_core.plan import COPY, MAKE, SAVED, SUPPLIED, WAIT_APPROVAL, WAIT_FILE, build_plan  # noqa: E402
 from genvideo_core.redact import MASK, Redactor  # noqa: E402
-from genvideo_core.runner import Runner  # noqa: E402
+from genvideo_core.runner import Runner, external_task_id  # noqa: E402
 from genvideo_core.shotlist import VOICE_RULE, ShotListError, load_shotlist, parse_shotlist  # noqa: E402
 from genvideo_core.store import MODE_LIVE, VideoFolder  # noqa: E402
 
@@ -404,6 +404,35 @@ class KlingClientTests(unittest.TestCase):
         self.assertEqual(ctx.exception.status, 401)
 
 
+    def test_external_ids_are_fixed_length_and_never_collide(self):
+        video = "multiverse-what-ifs-christmas-santa-doom"  # 40 characters, the longest allowed
+        a = external_task_id(video, "thor-and-doom-close-up-a", "20270115T080010Z", "f" * 64)
+        b = external_task_id(video, "thor-and-doom-close-up-b", "20270115T080010Z", "f" * 64)
+        later = external_task_id(video, "thor-and-doom-close-up-a", "20270215T080010Z", "f" * 64)
+        remade = external_task_id(video, "thor-and-doom-close-up-a", "20270115T080010Z", "e" * 64)
+        self.assertEqual(len({a, b, later, remade}), 4)
+        for value in (a, b, later, remade):
+            self.assertRegex(value, r"^gv-[0-9a-f]{40}$")
+
+    def test_lookup_by_external_id_takes_only_an_exact_match(self):
+        class Rows:
+            def __init__(self, rows):
+                self.rows = rows
+
+            def request(self, *a, **k):
+                return {"code": 0, "data": self.rows}
+
+        def kling(rows):
+            return Kling(Rows(rows), "https://api-test.klingai.com", lambda: TEST_KLING)
+
+        self.assertIsNone(kling([{"id": "1", "external_id": "gv-abc-other"}]).find_by_external_id("gv-abc"))
+        self.assertEqual(kling([{"id": "1", "external_id": "gv-abc-other"},
+                                {"id": "2", "external_task_id": "gv-abc"}]).find_by_external_id("gv-abc").task_id,
+                         "2")
+        self.assertIsNone(kling([]).find_by_external_id("gv-abc"))
+        with self.assertRaises(ClipApiError):
+            kling([{"id": "3", "status": "processing"}]).find_by_external_id("gv-abc")
+
     def test_an_echoed_key_in_a_non_json_error_is_masked_before_it_is_shortened(self):
         red = Redactor()
         red.add(TEST_KLING)
@@ -631,6 +660,7 @@ class RunTests(unittest.TestCase):
         self.assertEqual(s02["settings"], {"multi_shot": False, "audio": "off", "resolution": "1080p",
                                            "duration": 10})
         self.assertEqual([c["type"] for c in s02["contents"]], ["prompt", "first_frame", "last_frame"])
+        self.assertRegex(s02["options"]["external_task_id"], r"^gv-[0-9a-f]{40}$")
         edit = [c for c in self.svc.calls if c[0] == "POST" and ":generateContent" in c[1]][2][3]
         self.assertEqual(len(edit["contents"][0]["parts"]), 3, "edit sends text + source still + hero ref")
 

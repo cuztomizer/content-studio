@@ -17,6 +17,7 @@ Money rules, enforced here:
 from __future__ import annotations
 
 import base64
+import hashlib
 import shutil
 import subprocess
 import tempfile
@@ -278,7 +279,7 @@ class Runner:
         settings = dict(model.settings)
         if model.audio_per_second_usd:
             settings["audio"] = "native" if clip.audio else "off"
-        external_id = f"{self.sl.video_id}-{node.id}-{self.run_id}"[:64]
+        external_id = external_task_id(self.sl.video_id, node.id, self.run_id, fp)
         body = Kling.build_request(clip.prompt, first, clip.resolution, clip.duration, settings, last, external_id)
         self._charge(node.id, "clip", clip.model, usd,
                      {"resolution": clip.resolution, "seconds": clip.duration, "audio": clip.audio})
@@ -368,6 +369,15 @@ class Runner:
         if len(data) > limit:
             data = _to_jpeg(path, limit)
         return base64.b64encode(data).decode("ascii")
+
+
+def external_task_id(video_id: str, node_id: str, run_id: str, fp: str) -> str:
+    """Our own id for a Kling task: fixed length, and unique per video, shot, run and clip inputs.
+
+    Kling can look a task up by it when the answer to the create call is lost.
+    """
+    digest = hashlib.sha256(f"{video_id}|{node_id}|{run_id}|{fp}".encode("utf-8")).hexdigest()
+    return "gv-" + digest[:40]
 
 
 def clip_label(clip) -> str:
