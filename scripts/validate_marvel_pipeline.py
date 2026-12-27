@@ -124,10 +124,12 @@ def validate_ledger(data: Any) -> list[str]:
         issue = row.get("issue")
         if part != issue:
             errors.append(f"{prefix} part must match issue in the Secret Wars sequence")
-        if isinstance(part, int):
+        if isinstance(part, int) and not isinstance(part, bool):
             if part in seen_parts:
                 errors.append(f"duplicate Comics Lane Truth part {part}")
             seen_parts.add(part)
+        else:
+            errors.append(f"{prefix} part must be a whole number, not {part!r}")
         if row.get("format") != "Short":
             errors.append(f"{prefix} format must be Short")
         if row.get("status") not in STATUSES:
@@ -145,8 +147,11 @@ def validate_ledger(data: Any) -> list[str]:
         for row in clt_rows
         if isinstance(row, dict) and row.get("status") == "published"
     ]
+    published_parts = [
+        part for part in published_parts if isinstance(part, int) and not isinstance(part, bool)
+    ]
     if published_parts:
-        highest = max(part for part in published_parts if isinstance(part, int))
+        highest = max(published_parts)
         for part in range(1, highest + 1):
             match = next(
                 (

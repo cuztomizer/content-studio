@@ -65,6 +65,14 @@ class MarvelPairedPipelineTests(unittest.TestCase):
         sources = {row["source_clt_episode"] for row in ledger["multiverse_what_ifs"]}
         self.assertEqual(sources, {row["id"] for row in ledger["comics_lane_truth"]})
 
+    def test_part_written_as_text_fails_with_a_message_not_a_crash(self):
+        ledger = load_ledger()
+        for row in ledger["comics_lane_truth"]:
+            row["part"] = str(row["part"])
+            row["issue"] = row["part"]
+        errors = validate_marvel_pipeline.validate_ledger(ledger)
+        self.assertIn("comics_lane_truth[0] part must be a whole number, not '1'", errors)
+
     def test_missing_what_if_premise_fails(self):
         ledger = load_ledger()
         ledger["multiverse_what_ifs"][0]["what_if_premise"] = "   "
