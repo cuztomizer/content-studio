@@ -12,7 +12,7 @@
 | Publishing | Never auto-publish. Every video goes to Gabriel in chat for approval first |
 | Closer | Story-specific last line. Doctor Doom gets the win or the final cold word. Zero Subscribe CTA. Never use `"Subscribe... or face my displeasure."` |
 | Comments | Posted from the Multiverse What Ifs channel, never Nuvo Cuts. Thumbnails matter more than pinned comments |
-| Content mix | Genuine alternate-timeline What-If twists off Comics Lane Truth canon. Comedy and Doom sitcom slots were retired on Dec 22, 2026 ([pilot](PILOT_2026-12_RANKINGS_AND_PAYOFFS.md)); gag Shorts outside the ledger are open question P1 for Gabriel ([plan](../../docs/MWI_1000_SUBSCRIBERS_PLAN.md)). Never straight canon comic recaps or fights that already happened in Marvel comics |
+| Content mix | Genuine alternate-timeline What-If twists off Comics Lane Truth canon, plus funny Doom What-If stories. Never straight canon comic recaps or fights that already happened in Marvel comics |
 | Goal | 1,000 subscribers: [plan](../../docs/MWI_1000_SUBSCRIBERS_PLAN.md) |
 | What-If twist | Every video needs an unmistakable What-If divergence. Every pitch starts with a one-line **Canon vs. Twist** check. Never a thin canon retelling with MCU characters swapped in |
 | Picture mix | After the paired Comics Lane Truth Short is published, mix short transformative Marvel movie clips, classic Marvel cartoon/animated clips, reused face-safe comic panels, and custom visuals |

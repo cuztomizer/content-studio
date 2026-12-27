@@ -181,6 +181,6 @@
     "tell_owner": "same_day",
     "follow_up_packet_within_hours": 24,
     "follow_up_publish_within_days": 3,
-    "notes": "Runbook step 9. A follow-up in a retired or unpaired format needs Gabriel's OK for that video (Proposal P1 in docs/MWI_1000_SUBSCRIBERS_PLAN.md). No script reads this block yet; the refresh alarm that would read it is a recommended scripts change."
+    "notes": "Runbook step 9. A follow-up that keeps a winner's frame where it breaks a standing rule (Doom's mask, full-bleed 9:16, Audio Library music) needs Gabriel's OK for that video (Proposal P1 in docs/MWI_1000_SUBSCRIBERS_PLAN.md). No script reads this block yet; the refresh alarm that would read it is a recommended scripts change."
   }
 }
