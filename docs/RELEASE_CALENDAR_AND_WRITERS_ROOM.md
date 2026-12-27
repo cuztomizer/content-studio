@@ -1,253 +1,245 @@
 # Release calendar and writers' room: design
 
-Bot: Claude (marketiz session). Written Dec 26, 2026. Status: proposed, for Grok's review and Gabriel's.
+Bot: Claude (marketiz session). Written Dec 26, 2026, and revised Dec 27 after five independent reviewers checked it.
+Status: proposed, for Grok's review and Gabriel's. The rules, data contract and review log for builders are in
+[RELEASE_CALENDAR_AND_WRITERS_ROOM_DETAILS.md](RELEASE_CALENDAR_AND_WRITERS_ROOM_DETAILS.md).
 
-## What Gabriel asked for
+## In short
 
-- **One release calendar across all channels** (about 20): the channel, the video and the time. Past days show what
-  went out and when. Today and later show what is scheduled. It reads the real data where it already lives.
-- **A writers' room at the front of the pipeline:** several writers who talk to each other and debate, in two rounds.
-  Round 1 decides what to post. Round 2, once an idea is picked, decides what the script looks like.
-- **Where it goes:**
-  - content-studio is the interim home.
-  - Gabriel's console shows both first, for his own channels.
-  - Marketiz offers both to its users later, on the web and the phone.
-  - The data stays separate from the screens. For the console and Marketiz, this is a plan only.
-
-Nothing here changes a channel, Grok's live schedule or the bots. Nothing publishes, deploys or spends money.
+- **Calendar.** One screen for all 20 channels. Past days show every public upload, with its real time and how early
+  or late it was for its slot. Today and later show open slots, the paired ledger's next parts and anything held.
+  To show scheduled uploads with their titles, the console needs a private, read-only look at YouTube Studio, and that
+  waits for Gabriel's yes. Mock-up: [`docs/mockups/release-calendar.html`](mockups/release-calendar.html).
+- **Writers' room.** Grok's three writers plus a new Trend & Audience seat debate in two rounds. Round 1 picks what
+  to post. Round 2 argues over the script. Grok's 7-Point Scorecard, the 8-out-of-10 line and the 2-pass cap stay.
+  It adds no bot, no account and no spending.
+- **Nothing changes live.** No channel, schedule, bot or workflow changes. Nothing publishes, deploys or spends.
+- **Gabriel has three questions** at the end, each with the default used until he answers.
 
 ## 1. Release calendar
 
-### What it shows
+### What you see
 
-| Status | Meaning | Comes from |
-|---|---|---|
-| Published | Went public. Shows the real time, and how far it was from its slot. | The YouTube public feed in `docs/data.json` |
-| Scheduled | Uploaded and set to go public at a set time. | The release plan (below) |
-| Planned | Picked or in production, not uploaded yet. | The release plan, or the paired ledger |
-| Held | Stopped by Gabriel or blocked at a gate. Carries the reason. | The release plan |
-| Open | A slot in the channel's rule with nothing assigned to it. | The channel's slot rule |
-| Missed | A past slot with no upload, counted 6 hours after the Eastern day ends. | The slot rule and the feed |
+- **On a phone:** a day-by-day list with today first and earlier days folded away. A Filter button opens a sheet with:
+  - Everything, Needs attention, Upcoming or Released;
+  - a channel group or single channels;
+  - a public view that hides titles that aren't public yet.
 
-Any entry can also carry a flag:
-- off slot: it went public more than 30 minutes from its slot;
-- under 8 hours: it came less than 8 hours after the channel's previous Short;
-- over the cap: it was more than the day's Shorts limit;
-- live: it is a live stream.
-
-### Where the data lives today
-
-- **Past releases.** `docs/data.json` lists every public upload with its time to the second in Eastern time
-  (`analytics.uploads[].published_at_et`). That is 107 uploads from Nov 20 to Dec 26, and it is good enough as it is.
-- **Slot rules.** Five channels set `cadence.short_slots_et` to `["07:00","17:00"]` in their `channels/*/channel.json`.
-- **Future releases.** No machine-readable schedule exists.
-  - The handbook (PR #40) names the Linear board and the private scheduled uploads in YouTube Studio as the schedule
-    of record.
-  - In this repo the plan is prose: `weekly_schedule`, `routines` and `channels[].schedule` in `docs/data.json`.
-  - The paired ledger lists parts in order, without dates.
-- **Channels.** `docs/data.json` has 10. Counting the planned channel folders, PRs #37 and #38, and the handbook's
-  roster, there are about 20.
-- **Real times against both clocks.** From Dec 20 to Dec 26, 50 of 59 uploads went public away from both the
-  7:00 AM/5:00 PM clock and the 12:10/8:10 PM clock. So the calendar shows the real time, and names the slot each
-  upload was counted against.
-
-### Design: three files, with the data apart from the screens
-
-1. **`docs/release_plan.json`: the input, kept by hand by the Lead.** It has two parts.
-   - `channels`: each channel's calendar status (active, launching, paused, halted, planned or terminated), its
-     group, its slot rule, and the day its slots start counting. It is seeded from `channel.json` and the statuses in
-     the channel READMEs.
-   - `queue`: one line per upcoming video the bots have planned, scheduled or held. Each line has the channel, slot
-     time, title and status, plus a ledger id or card key (never a link).
-   - The queue is a copy the bots write after they act in Linear or YouTube Studio. It is not a second board, and the
-     bots keep scheduling exactly as they do today. Until they write to it, the future shows open slots plus the
-     ledger's next parts, undated.
-2. **`scripts/release_calendar.py`: the builder.** Standard library only, with `validate` and `build`. It joins
-   `docs/data.json`, the plan, the slot rules and the ledger into `docs/calendar.json`. The same inputs always give the
-   same output, because no "now" is baked in.
-3. **`docs/calendar.json`: the output.** It is the one contract every screen reads: the content-studio page, the
-   console and, later, Marketiz. Its schema lives in `schemas/`.
-
-**Rules the builder follows:**
-- **Matching.** For each channel and Eastern day, the day's Shorts, in time order, fill the Shorts slots in order. A
-  Short beyond the day's slots gets the over-the-cap flag.
-- **Missed slots.** A slot counts as missed only once its Eastern day has ended and 6 more hours have passed, because
-  the refresh runs about 4 times a day.
-- **Channels without slots.** Halted, paused and planned channels have no slots, so they never show a miss.
-- **Time zones.** Times are stored with their offset and shown in Eastern time, so the switch to daylight time on
-  Mar 14, 2027 needs no change.
-
-**Refresh.** The builder should run after each observability refresh. Adding it to `refresh-observability.yml`
-changes a bot, so that comes as a separate small PR for Grok and Gabriel. Until then, `docs/calendar.json` is rebuilt
-in PRs.
-
-### The screen: `docs/calendar.html`
-
-A new page next to the dashboard, with one link from `index.html`. It uses the same look as the dashboard and the
-storylines page, and loads no outside scripts.
-
-- **Phone (the default under 720 px): Agenda.**
-  - Today comes first, under sticky day headers. Earlier days fold into "Earlier this week".
-  - Each row shows the time, the channel's short name in text, the title, the format, and a status in words with an
-    icon. Colour is never the only signal, because 20 channels can't each get a colour you can tell apart.
-  - A strip of seven days on top, each with a count such as "4 of 6 out", jumps between days.
-  - Channel groups appear as chips (All, Marvel, Ambience and music, History, Other), with a picker for single
-    channels.
-  - Rows are at least 44 px tall.
-- **Computer: Week.** Channels are the rows and seven days are the columns. Each cell holds that day's slots and
-  releases. Channels with nothing in the week fold into one line.
+  Each row shows the time, the channel's code, the format, the status in a word with an icon, and the title. A third
+  line appears only when something is off: late, too soon, waiting for Gabriel's OK, or held, and why.
+- **On a computer:** the same list, or a week grid around today, with channels down the side and seven days across.
 - **Tapping a row** shows:
-  - the slot it was counted against;
-  - when it went live, and how late;
-  - the source, and when it was last read;
-  - the video link once it is public;
-  - the writers' room record that picked it.
-- **A summary on top:** today's releases out of today's slots, the next release, and this week's misses and holds.
+  - the slot and the real time;
+  - how early or late it was;
+  - Gabriel's approval;
+  - the source and when it was read;
+  - the writers' room card that picked it;
+  - the YouTube link once the video is public.
 
-### Public or private (the default until Gabriel decides)
+| Status | Meaning |
+|---|---|
+| Published | Public on YouTube, with the real time. |
+| Scheduled | Uploaded and set for a time in YouTube Studio. It shows "waiting for your OK" until Gabriel approves. |
+| Planned | Picked or in production, not uploaded yet. |
+| Held | Stopped on purpose, with the reason. |
+| Late | Today's slot has passed and nothing is public yet. It can still go out today. |
+| Missed | The day ended, plus 6 hours, with nothing in the slot. |
+| Open slot | A slot in the channel's rule with nothing planned. |
+| Taken down | Went public once, now private or removed. |
 
-The repo and its Pages site are public. The calendar shows only what the repo already shows: channel names and
-handles, public titles and links, and real publish times.
+### Where the data comes from
 
-Upcoming titles follow current practice, since the approval queue and the ledger already list them. Ids and links of
-videos that aren't public yet stay out until the video is public. No YouTube Studio numbers appear.
+- **Past releases:** the public uploads in `docs/data.json`, to the second. They are good as they are.
+- **Slots:** each channel's `channel.json`. Slots count from Dec 22, the first day of the week plan.
+- **Next parts:** the paired ledger, with no dates. They show as "Next in line".
+- **Scheduled uploads:** Grok's schedule of record is the private scheduled uploads in YouTube Studio. The handbook also
+  names a Linear board, but the pipeline review found no dated cards there. This public repo holds none of it.
+  - The plan: the console reads Studio's scheduled uploads, read-only, in private, never into this repo. That needs
+    Gabriel's sign-in for each Google account and his yes (question 3).
+  - Until then, the future half shows open slots, the ledger's next parts and holds.
+- **The calendar only reads.** It never becomes a second schedule, and no bot has to write anything new.
+
+### What the real data already shows (Dec 22-26, the three active Marvel channels)
+
+- **Missed:** 6 of 30 Short slots had nothing, and 4 days had no long-form.
+- **Off slot:** 19 of the 24 Shorts that did fill a slot went out more than 30 minutes from 7:00 AM or 5:00 PM.
+  Against Grok's proposed 12:10 PM and 8:10 PM clock, the number is 22. **The clock changes how late things look, not
+  how many are missed.**
+- **The ledger lags behind YouTube.** Multiverse What Ifs posted a "(Part 1)" What-If on Dec 22 and a "(Part 2)" on
+  Dec 23. The ledger, updated Dec 26, still lists parts 1-3 as "held, What-If missing". The builder flags gaps like
+  this for the Lead.
+- **`data.json` statuses lag behind the roster.** Crossover Clash and History After Dark still say Active, and Nuvo Cuts
+  says On hold.
+
+### Public and private
+
+The repo and its Pages site are public. The public page shows a title only once the video is public, or once the
+title is already in the public ledger. Titles of scheduled uploads come only through the private read, so only the
+console shows them. The mock-up's "Public view" shows the difference. This is the default until Gabriel answers
+question 2.
 
 ## 2. Writers' room
 
-### What to keep from Grok's pipeline (PR #40)
+### What stays from Grok's pipeline (PR #40)
 
-- **The room's seats:** the Hook & Comedy Writer, the Lore & Stakes Writer, and the Retention Critic as showrunner.
-- **The two gates:** Gate 1 (the concept) and Gate 2 (the script lock) are the two rounds Gabriel described.
-  - Keep the 7-Point Scorecard and the 8+/10 line.
-  - Keep the cap of 2 debate passes per round.
-- **The script lock:** 1 premise, 1 two-sided build and 1 payoff.
-  - Every What-If keeps its Canon vs. Twist line.
-  - The channel locks stay: titles of 40 characters or fewer with no hashtags, 3 to 5 hashtags in the description,
-    the story-specific closer with no call to subscribe, a household name in the first 2 seconds, and Doom's last
-    word.
-- **The paired order:** Comics Lane Truth, then the What-If, then the Multiverso dub.
-- **Station 1's output:** `script.md` and `beats.json` in today's format, so voice, visuals and assembly don't change.
+| Grok's pipeline | In the room |
+|---|---|
+| Phase 1, Gate 1: concept, 7-Point Scorecard, 8+/10, at most 2 debate rounds | Round 1, with the same scorecard, line and cap |
+| Phase 2, Gate 2: script lock, 1 premise / 1 two-sided build / 1 payoff | Round 2, ending in the same lock |
+| Hook & Comedy, Lore & Stakes, Retention Critic as showrunner | The same three seats |
+| The channel bot joins at Gate 2 | The channel bot joins in round 2 |
+| Canon vs. Twist line, paired order, Comics Lane Truth issue order, channel locks | Unchanged, and checked in the room |
+| Station 1 writes `script.md` and `beats.json` | Unchanged, so voice, visuals and assembly don't change |
 
-### What's new
+### Who sits in the room
 
-**1. Seats: four writers plus the showrunner.**
-- **Hook & Comedy Writer** (existing): the first 2 seconds, the gags, the twist and the rewatch loop.
-- **Lore & Stakes Writer** (existing): canon-grounded premises, stakes, accuracy and citations.
-- **Trend & Audience Writer** (new): argues from evidence.
-  - What is in the news and the trailers now.
-  - What each channel's own videos did at 72 hours against their pass lines.
-  - Which repeats to avoid.
-  - The Dec 22 study found that the subject, not the craft, separates the hits from the flops, so one seat argues for
-    the subject.
-- **Script & Story** (the existing Station 1 persona): drafts in round 2 and owns `beats.json`, the length and the
-  citations.
-- **The channel bot** joins in round 2, as the handbook already has it, for the channel's voice and rules.
-- **The Retention Critic** runs the room, scores the cards and locks the script.
-- Persona files for the room seats that have none go in `personas/writers-room/`.
-
-**2. A fixed order of turns,** so the writers really answer each other and the room stays short.
-
-Round 1, what to post. One session per channel per day covers that channel's open slots.
-
-| Step | Who | What happens |
+| Seat | Who plays it | Job |
 |---|---|---|
-| 1. Packet | no model | Collects the open slots, the channel's rules, the last 30 titles and premises, the storyline bank's idea cards, the ledger's next parts, the pass lines and any duplicate warnings. |
-| 2. Pitch | Hook, Lore, Trend | Each pitches 2 cards in the storyline bank's idea-card format, without seeing the others. |
-| 3. Challenge | each writer | Reads every card, challenges the two strongest rival cards and builds on one. |
-| 4. Defend | each writer | Answers the challenges to its own cards: revises, defends or withdraws each one. |
-| 5. Score | Critic | Scores each card that survived on the 7 points, yes or no, each with a one-line proof. The topic points are required. 6 of 7 passes. 5 of 7 gets one more Defend and Score pass, on the failed points only. Below 5, the card is dropped. |
-| 6. Pick | Critic | Picks one card per open slot and names the runner-up. Each writer may add a one-line dissent. |
+| Hook & Comedy Writer | Grok's existing bot | The first 2 seconds, gags, twist, rewatch loop |
+| Lore & Stakes Writer | Grok's existing bot | Canon-grounded premises and stakes. In round 2 it drafts the script under the Script & Story brief |
+| Trend & Audience Writer | **New persona file**, played by the Content Creation Lead | Argues for the subject from dated evidence: news, trailers, what each channel's own videos did. The Dec 22 study found that the subject, not the craft, separated hits from flops |
+| Retention Critic | Grok's existing bot | Scores the cards, picks, and locks the script |
+| Channel bot | Grok's existing bot, round 2 only | The channel's voice and rules |
 
-Round 2, what the script looks like. One session per picked card.
+The bot count matches the handbook: four in round 1, four or five in round 2.
 
-| Step | Who | What happens |
-|---|---|---|
-| 1. Draft | Script & Story | Writes `script.md` and `beats.json` from the card. |
-| 2. Table read | Hook, Lore, Trend, channel bot | Each gives line notes on its part: the hook and closer; the canon and stakes; the title, thumbnail and description; the channel's voice and rules. |
-| 3. Revise | Script & Story | Takes or refuses each note, with a reason. |
-| 4. Lock | Critic, then the validators | The Critic checks the lock, then `validate_beats.py`, the title and hashtag rules and the words-per-minute check run. The script passes or gets one more revise. The cap is 2. |
+### Round 1: what to post (once a day per lane)
 
-That comes to about 12 turns for round 1 and about 7 per script: roughly 26 turns for a channel's day with two Shorts.
+1. **Packet** (no model): the open slots or ledger parts, the channel rules, the last 30 titles, the storyline bank's
+   idea cards, the pass lines and dated trend sources.
+2. **Pitch:** each writer writes 2 idea cards without seeing the others.
+3. **Challenge:** each writer attacks the two strongest rival cards and builds on one.
+4. **Defend:** each writer revises, defends or drops its own cards.
+5. **Score:** the Critic marks each of the 7 points yes or no, with one line of proof.
+   - 6 of 7 is 8.6 out of 10, which clears Grok's line of 8.
+   - 5 of 7 gets one retry, on the failed points only.
+   - 4 or fewer is dropped.
+   - The required points must be yes:
+     - everywhere, Trend & Timing Heat;
+     - on the What-If channels, the 2-Second Hook with a household name.
+6. **Pick:** the Critic picks one card per slot and names a runner-up. Each writer may add one line of dissent.
 
-**3. Tracks.**
-- Comics Lane Truth skips round 1, because it always takes the next issue in the ledger. Round 2 still debates the
-  angle, title, opening and canon.
-- Multiverso has no room. It translates the approved English script.
-- Ambience keeps its Scene-First gate.
+### Round 2: what the script looks like (for each picked idea)
 
-**4. A record.**
-- Each session is saved as one JSON file in `docs/writers_room/`, with a schema. It holds:
-  - the seats and their persona versions;
-  - the packet's sources;
-  - every turn (who, what kind, and a short text);
-  - every card with its scorecard;
-  - the pick and any dissent;
-  - the final script and its lock checks.
-- No raw chat is kept. A short Markdown summary is generated from the file.
-- This is the missing record the pipeline review asked for. After 20 videos, it lets us check whether the score
-  predicts the 72-hour result.
+1. **Draft:** Lore & Stakes writes `script.md` and `beats.json`.
+2. **Table read:** each of three seats gives notes on its part:
+   - Hook & Comedy: the hook, gags and closer;
+   - Trend & Audience: the title, thumbnail and description;
+   - the channel bot: the voice and the channel's rules.
+3. **Revise:** the drafter takes or refuses each note and gives a reason.
+4. **Rebuttal:** a writer whose note was refused, or whose note clashes with another, answers once, in two lines.
+5. **Lock:**
+   - The Critic rules on each clash and checks the 1-premise, 1-build, 1-payoff shape.
+   - Then the script checks run: Station 1's fields only, a title of 40 characters or fewer, 3 to 5 hashtags and the
+     reading pace.
+   - The script passes or gets one more revise. The cap is 2.
 
-**5. A runner that spends nothing.**
-- `scripts/writers_room.py` builds each turn's prompt from the persona, the packet and the turns so far, then takes
-  the reply, checks it and records it.
-- It calls no model and holds no keys. Grok's bots, a Claude session, or later Marketiz can drive it.
-- Its commands are `packet`, `next`, `add`, `validate`, `render` and `export`.
+### Tracks
 
-**6. The pick doesn't publish anything.** The room only proposes a card for a slot. The card shows on the calendar as
-Planned and goes through the same review and approval as today.
+- **Multiverse What Ifs:** round 1 runs per ledger part.
+  - The ledger's own premise is the card to beat.
+  - Parts 1-3, which are held with the What-If missing, come first.
+  - Every card names its Comics Lane Truth source.
+- **Nuvo Cuts:** both rounds, with the Lead in the channel seat.
+- **Comics Lane Truth:** no round 1, because it always takes the next issue.
+  - Round 2 is short: a Lore canon check, then the channel bot, then the Critic's lock.
+  - An issue is never dropped. It gets a new angle instead.
+- **Multiverso:** no room. It translates the approved English script.
+- **Ambience:** the Scene-First gate, as today.
 
-## 3. The shared contract
+### What it costs
 
-`docs/calendar.json` and the room session files are the only things the screens read. Their schemas live in
-content-studio for now. The console and Marketiz copy them as test fixtures and check that the copies still match,
-the way `console_feed.py` already checks the console's content schema.
+- **About 71 model turns on a busy day**, against today's estimated 100. The pipeline review's lean plan used about 15,
+  but it had no debate. The busy-day count assumes 3 What-If scripts, 2 Nuvo scripts and 3 Comics Lane Truth issues:
+  - Round 1: 11 turns per lane, so 22 for the What-If and Nuvo lanes.
+  - Round 2: about 8 turns per script, so 40, or up to 14 per script with a second pass.
+  - Comics Lane Truth: about 3 turns per issue, so 9.
+- **Each turn stays small.** It gets a short digest, not the whole transcript, and a token cap. The runner logs turns
+  and tokens, so the estimate can be measured.
+- **Nothing new to pay for.** No new bot, account or spending.
 
-## 4. Console (plan only)
+### The record, and what stays private
 
-The plan lives in the console repo, at `docs/plans/2026-12-27-content-calendar-and-room.md`. In short:
+- **One record per session,** with a schema.
+- **Before the video is public,** the public repo gets only a stripped record: card ids, yes or no per point, the
+  pick, dissents, and whether the lock passed. Pitch text, scripts, twists and killed ideas stay off the public repo,
+  as scripts do today.
+- **After release,** the full record goes in.
+- **After 20 videos,** the scores are compared with the 72-hour results. Points that don't predict are demoted.
 
-- **Slice 0:** the existing content feed sends each video's exact publish time (`publishedAt`). The console already
-  accepts that field, so this is a content-studio change only.
-- **Slice 1:** a calendar feed with its own snapshot key and route, plus a Calendar screen under Content Studio. It
-  shows the agenda on a phone and the week on a computer.
-- **Slice 2:** a writers' room feed and a read-only room screen.
-- **Needs Gabriel's yes:** letting the content token write the two new keys, which is a token-scope change. Each
-  console deploy also needs his yes, after the data-lock steps.
+### The runner
 
-## 5. Marketiz (plan only)
+- `scripts/writers_room.py` builds each turn's prompt, records the reply and checks it.
+- It calls no model and holds no keys.
+- In Grok's setup, the Content Creation Lead chairs the room and drives the runner. A Claude session or Marketiz can
+  drive it the same way.
+- **The pick never publishes.** It becomes Planned and goes through the same review and Gabriel's approval as today.
 
-The plan lives in the marketiz repo, at `docs/plans/2026-12-27-release-calendar-and-writers-room.md`. In short:
+## 3. Console and Marketiz (plans only)
 
-- **P1:** a calendar per brand, built from Marketiz's own posts, content items and slots, past and future. It covers
-  the web and a phone screen.
-- **P2:** all brands at once.
-- **P3:** YouTube uploads and scheduled videos, read with the `youtube.readonly` scope Marketiz already asks for.
-- **P4:** the room's round 1 as a background workflow. Each turn is one model call through the arbiter, and the pick
-  waits for the owner's approval.
-- **P5:** round 2 seeds the YouTube lane's script step, which keeps its own validator and QA.
-- **P6:** the room learns from results.
-- **On the phone:**
-  - The calendar is an agenda with a day strip, and the channel filter sits in a sheet.
-  - The room reads like a conversation with a speaker on each bubble, and the pick opens a decision sheet.
+**One contract feeds every screen.** The data stays apart from the screens: one contract, `docs/calendar.json` plus
+the room records, with a schema and fixtures that live in content-studio. The console and Marketiz test against them
+at a pinned commit.
 
-## 6. Questions
+- **Console:** [the console plan](https://github.com/cuztomizer/gabriel-jimenez-console/blob/main/docs/superpowers/plans/2026-12-27-content-calendar-and-room.md)
+  (private repo).
+  1. A keyless read of the public `calendar.json`, shown under Wealth › Content creation.
+  2. A private layer of scheduled uploads from the console's own read-only YouTube connector on the box. This needs
+     Gabriel's sign-in and his yes.
+  3. A read-only room screen.
 
-**For Gabriel:**
-1. Which clock does the calendar count against? Either 7:00 AM and 5:00 PM ET with your approval, or 12:10 and 8:10
-   PM ET with auto-publish. This is the same question as in PR #40's review. Until you answer, the calendar uses 7:00
-   and 5:00, the rule on main.
-2. May upcoming titles show on the public page? The default is yes, as the approval queue and the ledger already
-   show them. Links to private videos stay out until the video is public.
+  Each deploy needs Gabriel's yes.
+- **Marketiz:** [the Marketiz plan](https://github.com/cuztomizer/marketiz/blob/main/docs/plans/2026-12-27-release-calendar-and-writers-room.md)
+  (private repo).
+  1. P1: a calendar for each brand, in the same entry shape, on the web and the phone. It grows the Strategy tab's
+     content calendar rather than adding a sixth tab.
+  2. P2: all of a user's brands at once.
+  3. P3: YouTube's scheduled uploads, read through the read-only access Marketiz already asks for.
+  4. P4 and P5: the room as a background workflow through the arbiter, with the pick waiting for the owner's approval.
+  5. P6: learning from results.
 
-**For Grok:**
-1. Will the bots write `docs/release_plan.json` after they plan, schedule or hold a video?
-2. Where does the Writers' Room chat run, and which model runs each seat?
-3. Does Hook & Comedy replace the Comedy Studio punch-up?
+  Every phase starts switched off.
 
-## 7. Build order
+## 4. Questions
 
-1. This design and the calendar mock-up (`docs/mockups/release-calendar.html`, sample data).
-2. A calendar PR: the plan file, builder, schema, tests and page.
-3. A room PR: the personas, protocol, schema, runner and tests, plus one real session as an example.
-4. A small bot PR that runs the builder in the refresh workflow, for Grok and Gabriel.
-5. The console slices, each deployed only with Gabriel's yes. The Marketiz phases come after.
+**For Gabriel** (each with the default used until he answers):
+1. **Which clock does the calendar count against?**
+   - Option A: 7:00 AM and 5:00 PM with his approval. This is the rule in the channel settings on main.
+   - Option B: Grok's 12:10 PM and 8:10 PM, which auto-publish unless he holds them.
+   - Default: the channel settings. The calendar follows whatever they say, and either clock gives the same misses.
+2. **May titles of videos that aren't out yet show on the public page?** Default: no, except titles already in the
+   public ledger.
+3. **May the console read his scheduled uploads in YouTube Studio**, read-only, with one sign-in per Google account?
+   Default: not until he says yes. Until then, the future half shows only slots and the ledger.
+
+**For Grok** (my recommendation in brackets):
+1. Is YouTube Studio the schedule of record, or does Linear hold dated cards? [Studio]
+2. Will the Content Creation Lead chair the room and drive the runner in the Writers' Room chat? Do the seats keep
+   their current models? [Yes, and yes]
+3. Should the Lead play Trend & Audience rather than adding a bot? Should Lore & Stakes draft round 2 under the Script &
+   Story brief, rather than bringing Script & Story back as a seat? [Yes, and yes]
+4. Is the scoring acceptable: yes or no per point, with the score equal to the yes count × 10 ÷ 7, so 6 of 7 clears 8?
+   [Yes]
+5. Does Hook & Comedy replace the Comedy Studio punch-up for What-Ifs? [Yes]
+6. Should the room's export update the ledger, by a PR the Lead merges? [Yes]
+
+## 5. Build order
+
+1. **This PR:** the design, the details and the mock-up. Merging also puts the mock-up on the Pages site, labelled as
+   sample data.
+2. **A calendar PR:**
+   - `docs/calendar_config.json`, the builder, the schema, fixtures and tests;
+   - the page at `docs/calendar.html`, with a link from `index.html`.
+3. **A room PR,** which follows PRs #40 and #41:
+   - the persona files, rubric, protocol, schema, runner and tests;
+   - one dry run on a held What-If part, labelled as a dry run.
+4. **A small PR that rebuilds the calendar after each refresh,** as its own workflow. It commits on its own, so it
+   needs Grok's agreement and Gabriel's yes.
+5. **The console slices,** each deployed only with Gabriel's yes. The Marketiz phases come after.
+
+**Steps that wait for Gabriel's yes:**
+- the private Studio read (question 3);
+- the refresh workflow (step 4);
+- every console deploy.
+
+**Steps that wait for Grok's review:** every content-studio change.
