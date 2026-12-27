@@ -226,8 +226,8 @@ def main(argv: list | None = None, *, keystore=None, transport=None, clock=time.
             say(f"Not started: {exc}")
             return EXIT_REFUSED
 
-    nano = NanoBanana(t, catalog.gemini_base_url, lambda: key(GEMINI), sleep=sleep, log=say)
-    kling = Kling(t, catalog.kling_base_url, lambda: key(KLING))
+    nano = NanoBanana(t, catalog.gemini_base_url, lambda: key(GEMINI), sleep=sleep, log=say, redact=redactor)
+    kling = Kling(t, catalog.kling_base_url, lambda: key(KLING), redact=redactor)
     runner = Runner(sl, catalog, folder, plan, nano, kling, approved, say, clock=clock, sleep=sleep,
                     run_id=run_id, kling_parallel=args.kling_parallel, poll_seconds=poll,
                     wait_minutes=args.wait_minutes)

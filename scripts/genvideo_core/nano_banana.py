@@ -50,12 +50,16 @@ class StillResult:
 
 class NanoBanana:
     def __init__(self, transport: Transport, base_url: str, key: Callable[[], str],
-                 sleep: Callable[[float], None], log: Callable[[str], None] = lambda msg: None):
+                 sleep: Callable[[float], None], log: Callable[[str], None] = lambda msg: None,
+                 redact: Callable[[str], str] = lambda text: text):
         self._t = transport
         self._base = base_url.rstrip("/")
         self._key = key
         self._sleep = sleep
         self._log = log
+        # Error text is masked whole, before it is shortened: a cut that falls inside an
+        # echoed key would leave a piece of it that no longer matches the key.
+        self._redact = redact
 
     def build_request(self, prompt: str, images: list, aspect_ratio: str, image_size: str | None) -> dict:
         parts: list = [{"text": prompt}]
@@ -79,13 +83,14 @@ class NanoBanana:
                 resp = self._t.request("POST", url, headers={"x-goog-api-key": self._key()}, body=body, timeout=600)
                 return parse_response(resp)
             except HttpError as exc:
+                message = self._redact(_google_message(exc.body))
                 if exc.status in RETRY_STATUSES and attempt < len(RETRY_WAITS):
                     wait = RETRY_WAITS[attempt]
-                    self._log(f"  Nano Banana answered HTTP {exc.status} ({_google_message(exc.body)[:120]}); "
+                    self._log(f"  Nano Banana answered HTTP {exc.status} ({message[:120]}); "
                               f"not billed, trying again in {wait} s")
                     self._sleep(wait)
                     continue
-                raise StillApiError(exc.status, _google_message(exc.body)) from None
+                raise StillApiError(exc.status, message[:300]) from None
         raise AssertionError("unreachable")
 
 
@@ -94,7 +99,7 @@ def _google_message(body) -> str:
         err = body.get("error")
         if isinstance(err, dict):
             return f"{err.get('status', '')} {err.get('message', '')}".strip()
-    return str(body)[:300]
+    return str(body)
 
 
 def parse_response(resp: dict) -> StillResult:

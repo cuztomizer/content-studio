@@ -404,6 +404,20 @@ class KlingClientTests(unittest.TestCase):
         self.assertEqual(ctx.exception.status, 401)
 
 
+    def test_an_echoed_key_in_a_non_json_error_is_masked_before_it_is_shortened(self):
+        red = Redactor()
+        red.add(TEST_KLING)
+
+        class Echo:
+            def request(self, *a, **k):
+                raise HttpError(502, "<html>" + "z" * 270 + " token " + TEST_KLING + "</html>")
+
+        kling = Kling(Echo(), "https://api-test.klingai.com", lambda: TEST_KLING, redact=red)
+        with self.assertRaises(ClipApiError) as ctx:
+            kling.create("m", Kling.build_request("x", "QUJD", "720p", 5))
+        self.assertNotIn(TEST_KLING[:10], red(str(ctx.exception)))
+
+
 class NanoBananaTests(unittest.TestCase):
     def test_takes_the_last_image_that_is_not_a_thought(self):
         a = base64.b64encode(b"thought").decode()
@@ -454,6 +468,27 @@ class NanoBananaTests(unittest.TestCase):
         self.assertEqual(body["generationConfig"]["imageConfig"], {"aspectRatio": "9:16", "imageSize": "2K"})
         self.assertEqual(body["contents"][0]["parts"][0], {"text": "a still"})
         self.assertIn("inline_data", body["contents"][0]["parts"][1])
+
+    def test_an_echoed_key_is_masked_before_the_message_is_shortened(self):
+        clock = FakeClock()
+        red = Redactor()
+        red.add(TEST_GEMINI)
+        logged: list = []
+        # The 120-character log cut falls inside the echoed key.
+        message = "y" * 87 + " echo " + TEST_GEMINI
+
+        class Echo:
+            def request(self, *a, **k):
+                raise HttpError(503, {"error": {"status": "UNAVAILABLE", "message": message}})
+
+        nb = NanoBanana(Echo(), "https://generativelanguage.googleapis.com/v1beta", lambda: TEST_GEMINI,
+                        sleep=clock.sleep, log=lambda m: logged.append(red(m)), redact=red)
+        with self.assertRaises(StillApiError) as ctx:
+            nb.make("m", "p", [], "16:9")
+        self.assertEqual(len(logged), 2)
+        for text in logged + [red(str(ctx.exception))]:
+            self.assertNotIn(TEST_GEMINI[:10], text)
+        self.assertIn(MASK, logged[0])
 
     def test_402_is_not_retried(self):
         clock = FakeClock()

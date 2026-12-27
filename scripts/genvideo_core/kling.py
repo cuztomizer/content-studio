@@ -56,10 +56,12 @@ def _int(code):
 
 
 class Kling:
-    def __init__(self, transport: Transport, base_url: str, key: Callable[[], str]):
+    def __init__(self, transport: Transport, base_url: str, key: Callable[[], str],
+                 redact: Callable[[str], str] = lambda text: text):
         self._t = transport
         self._base = base_url.rstrip("/")
         self._key = key
+        self._redact = redact  # applied to error text before it is shortened
 
     def _headers(self) -> dict:
         return {"Authorization": f"Bearer {self._key()}"}
@@ -86,7 +88,7 @@ class Kling:
         try:
             resp = self._t.request("POST", url, headers=self._headers(), body=body, timeout=180)
         except HttpError as exc:
-            raise _error(exc) from None
+            raise _error(exc, self._redact) from None
         data = _ok(resp, 200)
         if not isinstance(data, dict) or not data.get("id"):
             raise ClipApiError(200, None, "Kling accepted the request but returned no task id")
@@ -105,7 +107,7 @@ class Kling:
         try:
             resp = self._t.request("GET", f"{self._base}/tasks?{query}", headers=self._headers(), timeout=60)
         except HttpError as exc:
-            raise _error(exc) from None
+            raise _error(exc, self._redact) from None
         data = _ok(resp, 200)
         rows = data if isinstance(data, list) else [data] if isinstance(data, dict) else []
         out = {}
@@ -138,8 +140,9 @@ def _ok(resp, status: int):
     return resp.get("data")
 
 
-def _error(exc: HttpError) -> ClipApiError:
+def _error(exc: HttpError, redact: Callable[[str], str]) -> ClipApiError:
+    """Mask first, then shorten: a cut inside an echoed key would hide it from the mask."""
     body = exc.body
     if isinstance(body, dict):
-        return ClipApiError(exc.status, body.get("code"), str(body.get("message", "")))
-    return ClipApiError(exc.status, None, str(body)[:300])
+        return ClipApiError(exc.status, body.get("code"), redact(str(body.get("message", ""))))
+    return ClipApiError(exc.status, None, redact(str(body))[:300])
