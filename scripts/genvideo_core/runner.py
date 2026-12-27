@@ -17,7 +17,9 @@ Money rules, enforced here:
 - Nothing is retried automatically when a model refuses (safety block, failed task).
   Kling "busy" answers (nothing charged) are retried after a pause.
 - A Kling task that fails is not charged, so the ledger books it back.
-- Superseded stills and clips move to old/ instead of being overwritten.
+- Superseded stills and clips move to old/ instead of being overwritten. So does the
+  record of a paid Kling task made from an earlier version of a clip; its clip is
+  saved in old/clips/ if it finishes while the run is waiting.
 """
 from __future__ import annotations
 
@@ -57,6 +59,7 @@ class _Flight:
     began: float
     usd: float
     charged_here: bool  # False for a task an earlier run paid for (resumed)
+    old_path: Path | None = None  # set for a superseded task: its archived record in old/clips/
 
 
 @dataclass
@@ -65,6 +68,7 @@ class Outcome:
     made_clips: list = field(default_factory=list)
     problems: list = field(default_factory=list)  # (id, step, message)
     pending: list = field(default_factory=list)  # (id, task id) still running when we stopped waiting
+    old_pending: list = field(default_factory=list)  # (id, task id, record) superseded tasks still running
     held: list = field(default_factory=list)  # clips waiting for still approval
     spent_usd: float = 0.0
     stopped_for_budget: bool = False
@@ -95,6 +99,7 @@ class Runner:
         self.poll_seconds = poll_seconds
         self.wait_seconds = wait_minutes * 60
         self.out = Outcome()
+        self.inflight: dict = {}  # task id -> _Flight
 
     # -- money ----------------------------------------------------------------
     def _charge(self, node_id: str, step: str, model: str, usd: float, extra: dict | None = None) -> None:
@@ -239,7 +244,7 @@ class Runner:
             queue.append([node, item, 0])  # node, plan item, busy retries so far
         if not queue:
             return
-        inflight: dict = {}  # task id -> _Flight
+        inflight = self.inflight
         no_funds = False
         while queue or inflight:
             while queue and len(inflight) < self.parallel and not no_funds:
@@ -308,8 +313,10 @@ class Runner:
             "id": node.id, "status": "creating", "task_id": "", "external_task_id": external_id,
             "fingerprint": fp, "mode": self.folder.mode, "model": clip.model, "api_model": model.api_model,
             "resolution": clip.resolution, "seconds": clip.duration, "audio": clip.audio, "usd": usd,
-            "run_id": self.run_id, "created_at": _iso(self.clock()),
+            "prompt": clip.prompt, "end_frame": clip.end_frame, "run_id": self.run_id,
+            "created_at": _iso(self.clock()),
         }
+        self._supersede(node)
         task_path = self.folder.task_file(node.id)
         self.folder.write_json(task_path, record)
         try:
@@ -326,6 +333,35 @@ class Runner:
             self._record_task(task_path, record, task_id)
             return task_id, fp, usd, True
         return self._settle_unclear_create(node, record, failure)
+
+    def _supersede(self, node) -> None:
+        """A paid task for an earlier version of this clip: never overwrite its record.
+
+        The record moves to old/clips/<id>.v<n>.task.json, and the task is polled with
+        this run's tasks so its clip is saved next to it if it finishes in time.
+        """
+        old_path = self.folder.archive_task(node.id)
+        if old_path is None:
+            return
+        record = self.folder.read_json(old_path) or {}
+        task_id = str(record.get("task_id") or "")
+        external_id = str(record.get("external_task_id") or "")
+        self.say(f"  {node.id} has a paid Kling task for an earlier version ({task_id or external_id}); "
+                 f"its record is kept in {self.folder.rel(old_path)}")
+        if not task_id and external_id:
+            found, checked = self._lookup(external_id, (0,))
+            if found is not None:
+                task_id = found.task_id
+                self._record_task(old_path, record, task_id)
+            elif checked:
+                self._refund(node.id, "clip", str(record.get("model", node.clip.model)), float(record.get("usd", 0.0)),
+                             "Kling has no task under this id: the earlier create never went through", this_run=False)
+                record["status"] = "not made"
+                self.folder.write_json(old_path, record)
+                return
+        if task_id and task_id not in self.inflight:
+            self.inflight[task_id] = _Flight(node, str(record.get("fingerprint", "")), self.clock(),
+                                             float(record.get("usd", 0.0)), False, old_path)
 
     def _settle_unclear_create(self, node, record: dict, failure: Exception):
         """The create call got no clear answer, so Kling may have made (and billed) the task."""
@@ -409,6 +445,10 @@ class Runner:
         for task_id, flight in list(inflight.items()):
             node = flight.node
             state = states.get(task_id)
+            if flight.old_path is not None:
+                if self._poll_old(task_id, flight, state):
+                    del inflight[task_id]
+                continue
             if state is not None and state.status == DONE:
                 if self._save_clip(node, flight.fp, task_id, state):
                     del inflight[task_id]
@@ -427,6 +467,41 @@ class Runner:
                 self.say(f"  {node.id} is still running at Kling (task {task_id}). Run again later to collect "
                          "it; it will not be paid for twice.")
                 del inflight[task_id]
+
+    def _poll_old(self, task_id: str, flight: _Flight, state) -> bool:
+        """A superseded task: save its clip in old/clips/, never as the shot's clip. True when settled."""
+        node, record = flight.node, self.folder.read_json(flight.old_path) or {}
+        stem = flight.old_path.name[: -len(".task.json")]
+        if state is not None and state.status == DONE and state.video_url:
+            try:
+                data = self.kling.download(state.video_url)
+            except (NetworkError, HttpError) as exc:
+                self.say(f"  download of the earlier version of {node.id} failed ({exc}); will try again")
+                data = None
+            if data is not None:
+                path = flight.old_path.with_name(f"{stem}.mp4")
+                self.folder.write_bytes(path, data)
+                note = {k: record.get(k) for k in ("id", "model", "api_model", "resolution", "seconds", "audio",
+                                                    "prompt", "end_frame", "task_id", "external_task_id",
+                                                    "fingerprint", "mode", "usd", "run_id")}
+                note.update({"kling_duration": state.video_duration, "kling_billing": state.billing,
+                             "bytes": len(data), "superseded": True, "made_at": _iso(self.clock())})
+                self.folder.write_json(flight.old_path.with_name(f"{stem}.json"), note)
+                record.update({"status": "collected", "clip": path.name})
+                self.folder.write_json(flight.old_path, record)
+                self.say(f"  saved {self.folder.rel(path)}: the earlier version of {node.id}, already paid")
+                return True
+        elif state is not None and state.status == FAILED:
+            self._refund(node.id, "clip", str(record.get("model", node.clip.model)), flight.usd,
+                         "Kling does not charge for a failed clip", this_run=flight.charged_here)
+            record.update({"status": "failed", "message": state.message})
+            self.folder.write_json(flight.old_path, record)
+            self.say(f"  the earlier version of {node.id} failed at Kling (not charged)")
+            return True
+        if self.clock() - flight.began >= self.wait_seconds:
+            self.out.old_pending.append((node.id, task_id, self.folder.rel(flight.old_path)))
+            return True
+        return False
 
     def _save_clip(self, node, fp: str, task_id: str, state) -> bool:
         if not state.video_url:
@@ -540,6 +615,8 @@ def write_manifest(sl: ShotList, catalog: Catalog, folder: VideoFolder, outcome:
             "clips_waiting_for_still_approval": outcome.held,
             "problems": [{"id": i, "step": s, "message": m} for i, s, m in outcome.problems],
             "pending_kling_tasks": [{"id": i, "task_id": t} for i, t in outcome.pending],
+            "earlier_versions_still_at_kling": [{"id": i, "task_id": t, "record": r}
+                                                for i, t, r in outcome.old_pending],
             "stopped_for_budget": outcome.stopped_for_budget,
         }
     path = folder.dir / "manifest.json"

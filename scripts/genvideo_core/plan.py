@@ -36,6 +36,7 @@ class Item:
     usd: float = 0.0
     fp: str = ""
     task_id: str = ""
+    old_task: str = ""  # a paid Kling task for an earlier version of this clip, not collected
 
 
 @dataclass
@@ -186,18 +187,22 @@ def decide_clip(node: Node, catalog: Catalog, folder: VideoFolder, known: dict, 
     item = Item(node.id, node.role, "clip", clip.model, clip_detail(node), MAKE, clip_cost(node, catalog))
     start = known.get(node.id)
     end = known.get(clip.end_frame) if clip.end_frame else ""
+    task = folder.read_json(folder.task_file(node.id))
+    task_ref = str((task or {}).get("task_id") or (task or {}).get("external_task_id") or "")
     if start and end is not None:
         item.fp = clip_fingerprint(node, catalog, start, end)
         note = folder.read_json(folder.clip_note(node.id))
         if folder.clip_file(node.id).is_file() and folder.usable(note, item.fp):
             item.status, item.usd = SAVED, 0.0
             return item
-        task = folder.read_json(folder.task_file(node.id))
         # A task file is written before the create call. Without a task id, the answer
         # never came: the run looks the task up by our external id instead of paying again.
-        if task and (task.get("task_id") or task.get("external_task_id")) and folder.usable(task, item.fp):
+        if task_ref and folder.usable(task, item.fp):
             item.status, item.usd, item.task_id = RESUME, 0.0, str(task.get("task_id") or "")
             return item
+    # A task for other inputs (the prompt, settings or still changed) was paid for and
+    # is not collected; making the new clip keeps its record and collects it into old/.
+    item.old_task = task_ref
     if not stills_approved(node, folder, known, approvals):
         item.status = WAIT_APPROVAL
     return item
@@ -284,6 +289,17 @@ def render_estimate(sl: ShotList, catalog: Catalog, plan: Plan, folder: VideoFol
         if unclear:
             lines.append(f"  Kling gave no clear answer when these were created: {', '.join(unclear)}. "
                          "The run looks them up by their own id first; none is paid for again.")
+    superseded = [i for i in plan.items if i.step == "clip" and i.old_task]
+    if superseded:
+        lines.append("Paid for, not collected, made from an earlier version of the clip: "
+                     + ", ".join(f"{i.node_id} (Kling task {i.old_task})" for i in superseded)
+                     + ". Making the new clip keeps that task's record in old/clips/ and saves its clip "
+                     "there if it finishes during the run.")
+    old_records = folder.old_task_records()
+    if old_records:
+        lines.append("Earlier paid Kling tasks kept in old/clips/, never collected: "
+                     + ", ".join(f"{r.get('id', '?')} (task {r.get('task_id') or r.get('external_task_id', '?')})"
+                                 for _, r in old_records) + ".")
     for node_id, name in sl.missing_files:
         lines.append(f"Waiting for file: {name} (for {node_id}) in {sl.inputs_dir}")
     for caveat in catalog.caveats:

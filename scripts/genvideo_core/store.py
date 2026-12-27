@@ -6,6 +6,7 @@
   stills/<id>.png + <id>.json shot stills and their notes
   clips/<id>.mp4 + <id>.json  Kling clips and their notes
   clips/<id>.task.json        a Kling task that was paid for but not downloaded yet
+  old/                        superseded stills, clips and task records (never overwritten)
   approvals.json              stills Gabriel approved, by their exact bytes (live only)
   manifest.json               every shot with its files, status and cost, for assembly
   ledger.jsonl                one line per paid (or, in a fake run, simulated) call
@@ -29,6 +30,9 @@ from .redact import Redactor
 MODE_LIVE = "live"
 MODE_FAKE = "fake"
 MIME_SUFFIX = {"image/png": ".png", "image/jpeg": ".jpg", "image/webp": ".webp"}
+# Task record statuses: "creating" (create sent, no answer yet), "created" (Kling's
+# task id known), then, for archived records only, one of these settled ones.
+TASK_SETTLED = ("collected", "failed", "not made")
 DEFAULT_ROOT = Path.home() / "Movies" / "content-studio"
 
 
@@ -155,6 +159,30 @@ class VideoFolder:
         if note.is_file():
             os.replace(note, dest_dir / f"{path.stem}.v{n}.json")
         return dest
+
+    def archive_task(self, node_id: str) -> Path | None:
+        """Move clips/<id>.task.json to old/clips/<id>.v<n>.task.json: a paid task's record is
+        never overwritten. Its clip, if collected later, goes next to it as <id>.v<n>.mp4."""
+        path = self.task_file(node_id)
+        if not path.is_file():
+            return None
+        dest_dir = self.dir / "old" / "clips"
+        dest_dir.mkdir(parents=True, exist_ok=True)
+        dest = dest_dir / f"{node_id}.v{self.next_version(dest_dir, node_id)}.task.json"
+        os.replace(path, dest)
+        return dest
+
+    def old_task_records(self) -> list:
+        """Archived task records in old/clips/ whose clip was never collected: [(path, record)]."""
+        folder = self.dir / "old" / "clips"
+        if not folder.is_dir():
+            return []
+        out = []
+        for path in sorted(folder.glob("*.task.json")):
+            record = self.read_json(path)
+            if record and record.get("status") not in TASK_SETTLED:
+                out.append((path, record))
+        return out
 
     def save_still(self, role: str, node_id: str, data: bytes, mime: str) -> Path:
         suffix = MIME_SUFFIX.get(mime, ".png")

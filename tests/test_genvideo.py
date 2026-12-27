@@ -937,6 +937,46 @@ class RunTests(unittest.TestCase):
         self.assertTrue((self.out / "test-video" / "clips" / "s01.mp4").is_file())
         self.assertFalse(task.exists())
 
+    def _leave_both_clips_running_then_change_s01(self) -> Path:
+        self.make_and_approve_stills()
+        self.svc.polls_until_done = 10_000
+        code, text = self.cli("run", "--live", "--approve-usd", f"{CLIPS_USD}", "--wait-minutes", "1")
+        self.assertIn("still running at Kling", text)
+        self.old_task = self.task_record("s01")["task_id"]
+        raw = raw_shotlist()
+        raw["shots"][0]["clip"]["prompt"] = "Slow push-in, heavier snow."
+        return write_shotlist(self.tmp, raw, name="changed.json")
+
+    def test_a_paid_task_for_an_earlier_version_is_kept_and_collected_into_old(self):
+        changed = self._leave_both_clips_running_then_change_s01()
+        code, text = self.cli("estimate", shotlist=changed)
+        self.assertIn(f"Paid for, not collected, made from an earlier version of the clip: s01 (Kling task "
+                      f"{self.old_task})", text)
+        self.assertIn("= $1.00", text)
+        self.svc.polls_until_done = 2
+        code, text = self.cli("run", "--live", "--approve-usd", "1", shotlist=changed)
+        self.assertEqual(code, 0, text)
+        old = self.out / "test-video" / "old" / "clips"
+        record = json.loads((old / "s01.v1.task.json").read_text())
+        self.assertEqual((record["task_id"], record["status"]), (self.old_task, "collected"))
+        self.assertTrue((old / "s01.v1.mp4").is_file(), "the earlier paid clip is saved in old/")
+        self.assertEqual(json.loads((old / "s01.v1.json").read_text())["task_id"], self.old_task)
+        note = json.loads((self.out / "test-video" / "clips" / "s01.json").read_text())
+        self.assertNotEqual(note["task_id"], self.old_task, "the shot's clip comes from the new task")
+        self.assertEqual(note["prompt"], "Slow push-in, heavier snow. Avoid: blur.")
+        self.assertEqual(self.posts("image-to-video"), 3)
+
+    def test_an_earlier_version_still_running_keeps_its_record(self):
+        changed = self._leave_both_clips_running_then_change_s01()
+        code, text = self.cli("run", "--live", "--approve-usd", "1", "--wait-minutes", "1", shotlist=changed)
+        self.assertIn(f"an earlier version of s01 (task {self.old_task}, already paid) was still at Kling", text)
+        record = json.loads((self.out / "test-video" / "old" / "clips" / "s01.v1.task.json").read_text())
+        self.assertEqual((record["task_id"], record["status"]), (self.old_task, "created"))
+        self.assertNotEqual(self.task_record("s01")["task_id"], self.old_task, "the new task has its own record")
+        code, text = self.cli("estimate", shotlist=changed)
+        self.assertIn(f"Earlier paid Kling tasks kept in old/clips/, never collected: s01 (task {self.old_task})",
+                      text)
+
     def test_keys_never_reach_the_screen_or_any_file(self):
         raw = raw_shotlist()
         raw["shots"][2]["still"]["prompt"] = "[[fake-echo-key]] night"

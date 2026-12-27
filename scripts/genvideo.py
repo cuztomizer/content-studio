@@ -242,6 +242,9 @@ def main(argv: list | None = None, *, keystore=None, transport=None, clock=time.
         say(f"  problem: {node_id} {step}: {message}")
     for node_id, task_id in outcome.pending:
         say(f"  still at Kling: {node_id} (task {task_id}); run again to collect it")
+    for node_id, task_id, record in outcome.old_pending:
+        say(f"  an earlier version of {node_id} (task {task_id}, already paid) was still at Kling; "
+            f"its record is kept in {record}")
     if outcome.held:
         say(f"  clips waiting for still approval: {', '.join(outcome.held)}. Show Gabriel the stills, then "
             f"record his yes with: genvideo.py approve {args.shotlist} --stills "
