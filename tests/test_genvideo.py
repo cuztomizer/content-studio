@@ -6,13 +6,18 @@ Everything runs against FakeService: no network, no keys, no cost.
 from __future__ import annotations
 
 import base64
+import email.message
+import http.client
 import io
 import json
+import math
 import shutil
 import subprocess
 import sys
 import tempfile
 import unittest
+import urllib.request
+import urllib.response
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -22,7 +27,7 @@ sys.path.insert(0, str(REPO_ROOT / "scripts"))
 import genvideo  # noqa: E402
 from genvideo_core import catalog as catalog_mod  # noqa: E402
 from genvideo_core.fakes import FakeService, png_size  # noqa: E402
-from genvideo_core.http import HttpError  # noqa: E402
+from genvideo_core.http import HttpError, NetworkError, UrllibTransport  # noqa: E402
 from genvideo_core.keychain import GEMINI, KLING, KeychainStore, KeyMissing, StaticKeyStore  # noqa: E402
 from genvideo_core.kling import ClipApiError, Kling  # noqa: E402
 from genvideo_core.nano_banana import NanoBanana, StillApiError, StillRefused, parse_response  # noqa: E402
@@ -269,6 +274,87 @@ class RedactorTests(unittest.TestCase):
         self.assertNotIn(jwt_like, text)
         self.assertNotIn("abcdefghijkl0123", text)
         self.assertEqual(red("AIza" + "B" * 35), MASK)
+
+
+def _answer(code: int, body: bytes = b"", headers: dict | None = None, fp=None):
+    """A canned urllib response for _FakeHttps."""
+
+    def make(req):
+        hdrs = email.message.Message()
+        for name, value in (headers or {}).items():
+            hdrs[name] = value
+        resp = urllib.response.addinfourl(fp or io.BytesIO(body), hdrs, req.full_url, code)
+        resp.msg = "test"
+        return resp
+
+    return make
+
+
+class _FakeHttps(urllib.request.HTTPSHandler):
+    """Plays the HTTPS servers for UrllibTransport: no network. Records every request it gets."""
+
+    def __init__(self, answers: list):
+        super().__init__()
+        self.answers = list(answers)
+        self.seen: list = []  # (url, headers)
+
+    def https_open(self, req):
+        self.seen.append((req.full_url, {k.lower(): v for k, v in req.header_items()}))
+        return self.answers.pop(0)(req)
+
+
+class _CutOff(io.BytesIO):
+    def read(self, *args):
+        raise http.client.IncompleteRead(b"partial", 50)
+
+
+class TransportTests(unittest.TestCase):
+    """UrllibTransport against a fake HTTPS handler: no network."""
+
+    def test_api_calls_never_follow_a_redirect(self):
+        for target in ("http://other-host.invalid/x", "https://other-host.invalid/x"):
+            fake = _FakeHttps([_answer(302, headers={"Location": target}), _answer(200, b"{}")])
+            t = UrllibTransport(handlers=(fake,))
+            with self.assertRaises(HttpError) as ctx:
+                t.request("GET", "https://api-test.klingai.com/tasks?task_ids=1",
+                          headers={"Authorization": "Bearer " + TEST_KLING})
+            self.assertEqual(ctx.exception.status, 302)
+            self.assertEqual(len(fake.seen), 1, "the key must not be sent on to the redirect's host")
+            fake = _FakeHttps([_answer(301, headers={"Location": target}), _answer(200, b"{}")])
+            with self.assertRaises(HttpError):
+                UrllibTransport(handlers=(fake,)).request(
+                    "POST", "https://generativelanguage.googleapis.com/v1beta/models/m:generateContent",
+                    headers={"x-goog-api-key": TEST_GEMINI}, body={"a": 1})
+            self.assertEqual([url for url, _ in fake.seen],
+                             ["https://generativelanguage.googleapis.com/v1beta/models/m:generateContent"])
+
+    def test_downloads_follow_https_redirects_only(self):
+        fake = _FakeHttps([_answer(302, headers={"Location": "https://cdn-2.invalid/clip.mp4"}),
+                           _answer(200, b"VIDEO")])
+        self.assertEqual(UrllibTransport(handlers=(fake,)).fetch("https://cdn.invalid/clip.mp4"), b"VIDEO")
+        self.assertEqual(fake.seen[1][0], "https://cdn-2.invalid/clip.mp4")
+        self.assertNotIn("authorization", fake.seen[1][1])
+        fake = _FakeHttps([_answer(302, headers={"Location": "http://cdn-2.invalid/clip.mp4"}),
+                           _answer(200, b"VIDEO")])
+        with self.assertRaises(HttpError):
+            UrllibTransport(handlers=(fake,)).fetch("https://cdn.invalid/clip.mp4")
+        self.assertEqual(len(fake.seen), 1)
+
+    def test_a_cut_off_answer_is_a_network_error(self):
+        for method in ("request", "fetch"):
+            fake = _FakeHttps([_answer(200, fp=_CutOff())])
+            t = UrllibTransport(handlers=(fake,))
+            with self.assertRaises(NetworkError):
+                if method == "request":
+                    t.request("POST", "https://api-test.klingai.com/image-to-video/m", body={"x": 1})
+                else:
+                    t.fetch("https://cdn.invalid/clip.mp4")
+
+    def test_error_bodies_are_parsed(self):
+        fake = _FakeHttps([_answer(400, json.dumps({"code": 1201, "message": "bad"}).encode())])
+        with self.assertRaises(HttpError) as ctx:
+            UrllibTransport(handlers=(fake,)).request("GET", "https://api-test.klingai.com/tasks?task_ids=1")
+        self.assertEqual(ctx.exception.body, {"code": 1201, "message": "bad"})
 
 
 class KlingClientTests(unittest.TestCase):
