@@ -15,7 +15,9 @@ Money rules, enforced here:
   It books the clip back only when a lookup confirms Kling has no such task; if it
   cannot tell, it keeps the charge and the record for the next run to look up.
 - Nothing is retried automatically when a model refuses (safety block, failed task).
-  Kling "busy" answers (nothing charged) are retried after a pause.
+  Kling "busy" answers (nothing charged) are retried after a pause. While some of this
+  run's clips are running, a busy answer means Kling's limit on running tasks is lower
+  than --kling-parallel: the clip waits for a running one to finish instead.
 - A Kling task that fails is not charged, so the ledger books it back.
 - Superseded stills and clips move to old/ instead of being overwritten. So does the
   record of a paid Kling task made from an earlier version of a clip; its clip is
@@ -254,13 +256,22 @@ class Runner:
             return
         inflight = self.inflight
         no_funds = False
+        limit = self.parallel  # lowered when Kling's own limit on running tasks is lower
         while queue or inflight:
-            while queue and len(inflight) < self.parallel and not no_funds:
+            while queue and len(inflight) < limit and not no_funds:
                 entry = queue.pop(0)
                 node, item, tries = entry
                 try:
                     started = self._start_clip(node, item, known)
                 except ClipApiError as exc:
+                    if exc.busy and inflight:
+                        # Kling runs fewer tasks at once than we asked for. Wait for one of
+                        # ours to finish; that is not a busy retry, so it never gives up here.
+                        limit = max(1, len(inflight))
+                        self.say(f"  Kling is busy ({exc}); nothing charged, {node.id} starts when a running "
+                                 f"clip finishes (now {limit} at a time)")
+                        queue.insert(0, entry)
+                        break
                     if exc.busy and tries < len(BUSY_WAITS):
                         wait = BUSY_WAITS[tries]
                         self.say(f"  Kling is busy ({exc}); nothing charged, trying {node.id} again in {wait} s")

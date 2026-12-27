@@ -838,6 +838,20 @@ class RunTests(unittest.TestCase):
         folder = VideoFolder(self.out, "test-video", MODE_LIVE, Redactor())
         self.assertAlmostEqual(folder.spent_usd(MODE_LIVE), STILLS_USD + CLIPS_USD)
 
+    def test_kling_running_fewer_tasks_than_asked_makes_clips_wait_not_fail(self):
+        self.make_and_approve_stills()
+        self.svc.max_running = 1  # the account runs one task at a time; --kling-parallel is 3
+        self.svc.polls_until_done = 20  # a clip takes 20 polls of 30 s, longer than all busy waits
+        code, text = self.cli("run", "--live", "--approve-usd", f"{CLIPS_USD}")
+        self.assertEqual(code, 0, text)
+        self.assertNotIn("refused", text)
+        self.assertIn("s02 starts when a running clip finishes", text)
+        self.assertEqual(len(self.svc.tasks), 2)
+        for shot in ("s01", "s02"):
+            self.assertTrue((self.out / "test-video" / "clips" / f"{shot}.mp4").is_file(), shot)
+        folder = VideoFolder(self.out, "test-video", MODE_LIVE, Redactor())
+        self.assertAlmostEqual(folder.spent_usd(MODE_LIVE), STILLS_USD + CLIPS_USD)
+
     def test_lost_create_answer_is_recovered_not_paid_twice(self):
         self.make_and_approve_stills()
         self.svc.lose_create_answers = 1
