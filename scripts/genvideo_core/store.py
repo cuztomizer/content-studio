@@ -6,6 +6,7 @@
   stills/<id>.png + <id>.json shot stills and their notes
   clips/<id>.mp4 + <id>.json  Kling clips and their notes
   clips/<id>.task.json        a Kling task that was paid for but not downloaded yet
+  approvals.json              stills Gabriel approved, by their exact bytes (live only)
   manifest.json               every shot with its files, status and cost, for assembly
   ledger.jsonl                one line per paid (or, in a fake run, simulated) call
   runs/<run_id>.log           what each run did, with keys masked
@@ -99,6 +100,20 @@ class VideoFolder:
         if not note or note.get("fingerprint") != fp:
             return False
         return self.mode == MODE_FAKE or note.get("mode") == MODE_LIVE
+
+    def approvals(self) -> dict:
+        """still id -> {"sha256", "approved_at", "by", "note"}; empty for fake runs."""
+        if self.mode != MODE_LIVE:
+            return {}
+        data = self.read_json(self.dir / "approvals.json") or {}
+        stills = data.get("stills")
+        return stills if isinstance(stills, dict) else {}
+
+    def record_approval(self, still_id: str, sha: str, when: str, by: str, note: str = "") -> None:
+        data = self.read_json(self.dir / "approvals.json") or {}
+        stills = data.get("stills") if isinstance(data.get("stills"), dict) else {}
+        stills[still_id] = {"sha256": sha, "approved_at": when, "by": by, "note": note}
+        self.write_json(self.dir / "approvals.json", {"stills": stills})
 
     # -- writing ----------------------------------------------------------
     def ensure(self) -> None:

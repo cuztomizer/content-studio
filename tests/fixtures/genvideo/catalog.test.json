@@ -1,0 +1,44 @@
+{
+  "checked": "2026-01-01",
+  "currency": "USD",
+  "gemini_base_url": "https://generativelanguage.googleapis.com/v1beta",
+  "kling_base_url": "https://api-test.klingai.com",
+  "defaults": {"still_model": "nb-test", "clip_model": "kling-test", "clip_mode": "std", "clip_duration": 5},
+  "kling_image_max_bytes": 10485760,
+  "kling_prompt_max_chars": 2500,
+  "caveats": ["Test catalog with round prices."],
+  "still_models": {
+    "nb-test": {
+      "api_model": "gemini-test-image",
+      "size_usd": {"1K": 0.10, "2K": 0.20},
+      "default_size": "1K",
+      "sends_size": true,
+      "max_inputs": 3,
+      "input_image_usd": 0.01,
+      "aspect_ratios": ["16:9", "9:16", "1:1"],
+      "status": "test",
+      "source": "test"
+    },
+    "nb-nosize": {
+      "api_model": "gemini-test-nosize",
+      "size_usd": {"1K": 0.05},
+      "default_size": "1K",
+      "sends_size": false,
+      "max_inputs": 1,
+      "input_image_usd": 0.0,
+      "aspect_ratios": ["16:9"],
+      "status": "test",
+      "source": "test"
+    }
+  },
+  "clip_models": {
+    "kling-test": {
+      "api_model": "kling-test-model",
+      "prices": {"std": {"5": 1.00, "10": 2.00}, "pro": {"5": 1.50, "10": 3.00}},
+      "end_frame_modes": ["pro"],
+      "takes_cfg_scale": true,
+      "status": "test",
+      "source": "test"
+    }
+  }
+}

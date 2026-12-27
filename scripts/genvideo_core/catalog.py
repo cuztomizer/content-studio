@@ -22,6 +22,7 @@ class StillModel:
     sends_size: bool  # whether the API takes imageConfig.imageSize
     max_inputs: int
     input_image_usd: float
+    thinking_allowance_usd: float  # assumed; thinking tokens are billed on top of the image
     aspect_ratios: tuple
     status: str
     source: str
@@ -30,19 +31,22 @@ class StillModel:
 @dataclass(frozen=True)
 class ClipModel:
     name: str
-    api_model: str
-    prices: dict  # mode -> {duration seconds (str) -> USD}
-    end_frame_modes: tuple
-    takes_cfg_scale: bool
+    api_model: str  # the path segment in POST /image-to-video/<api_model>
+    per_second_usd: dict  # resolution -> USD per second of video
+    durations: tuple
+    last_frame_resolutions: tuple
+    settings: dict  # fixed settings sent with every request (e.g. multi_shot off)
+    audio_per_second_usd: dict  # resolution -> USD per second with native audio; empty = no audio option
+    audio_blocks_last_frame: bool
+    image_max_bytes: int
+    prompt_max_chars: int
+    package: str
     status: str
     source: str
-    notes: str = ""
 
-    def durations(self, mode: str) -> list:
-        return sorted(int(d) for d in self.prices.get(mode, {}))
-
-    def price(self, mode: str, duration: int) -> float:
-        return float(self.prices[mode][str(duration)])
+    def price(self, resolution: str, duration: int, audio: bool = False) -> float:
+        rate = self.audio_per_second_usd[resolution] if audio else self.per_second_usd[resolution]
+        return round(rate * duration, 4)
 
 
 @dataclass(frozen=True)
@@ -55,16 +59,14 @@ class Catalog:
     clip_models: dict = field(default_factory=dict)
     default_still_model: str = ""
     default_clip_model: str = ""
-    default_clip_mode: str = "std"
+    default_clip_resolution: str = "720p"
     default_clip_duration: int = 5
-    kling_image_max_bytes: int = 10 * 1024 * 1024
-    kling_prompt_max_chars: int = 2500
     sources: dict = field(default_factory=dict)
     caveats: tuple = ()
 
 
 def load_catalog(path: Path = CATALOG_PATH) -> Catalog:
-    raw: dict[str, Any] = json.loads(path.read_text(encoding="utf-8"))
+    raw: dict[str, Any] = json.loads(Path(path).read_text(encoding="utf-8"))
     stills = {
         name: StillModel(
             name=name,
@@ -74,6 +76,7 @@ def load_catalog(path: Path = CATALOG_PATH) -> Catalog:
             sends_size=bool(m.get("sends_size", False)),
             max_inputs=int(m["max_inputs"]),
             input_image_usd=float(m.get("input_image_usd", 0.0)),
+            thinking_allowance_usd=float(m.get("thinking_allowance_usd", 0.0)),
             aspect_ratios=tuple(m["aspect_ratios"]),
             status=m.get("status", ""),
             source=m.get("source", ""),
@@ -84,12 +87,17 @@ def load_catalog(path: Path = CATALOG_PATH) -> Catalog:
         name: ClipModel(
             name=name,
             api_model=m["api_model"],
-            prices={mode: {str(d): float(p) for d, p in per.items()} for mode, per in m["prices"].items()},
-            end_frame_modes=tuple(m.get("end_frame_modes", [])),
-            takes_cfg_scale=bool(m.get("takes_cfg_scale", False)),
+            per_second_usd={k: float(v) for k, v in m["per_second_usd"].items()},
+            durations=tuple(int(d) for d in m["durations"]),
+            last_frame_resolutions=tuple(m.get("last_frame_resolutions", [])),
+            settings=dict(m.get("settings", {})),
+            audio_per_second_usd={k: float(v) for k, v in m.get("audio_per_second_usd", {}).items()},
+            audio_blocks_last_frame=bool(m.get("audio_blocks_last_frame", False)),
+            image_max_bytes=int(float(m.get("image_max_mb", 10)) * 1024 * 1024),
+            prompt_max_chars=int(m.get("prompt_max_chars", 2500)),
+            package=m.get("package", ""),
             status=m.get("status", ""),
             source=m.get("source", ""),
-            notes=m.get("notes", ""),
         )
         for name, m in raw["clip_models"].items()
     }
@@ -103,10 +111,8 @@ def load_catalog(path: Path = CATALOG_PATH) -> Catalog:
         clip_models=clips,
         default_still_model=defaults.get("still_model", next(iter(stills))),
         default_clip_model=defaults.get("clip_model", next(iter(clips))),
-        default_clip_mode=defaults.get("clip_mode", "std"),
+        default_clip_resolution=defaults.get("clip_resolution", "720p"),
         default_clip_duration=int(defaults.get("clip_duration", 5)),
-        kling_image_max_bytes=int(raw.get("kling_image_max_bytes", 10 * 1024 * 1024)),
-        kling_prompt_max_chars=int(raw.get("kling_prompt_max_chars", 2500)),
         sources=raw.get("sources", {}),
         caveats=tuple(raw.get("caveats", [])),
     )

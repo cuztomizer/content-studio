@@ -1,9 +1,17 @@
 """Load and check a genvideo shot list (schemas/genvideo_shotlist.schema.json).
 
-A shot list names a video, its look and aspect ratio, optional reference images
-(character sheets, sets) and the shots. Each shot has a still, made with Nano
-Banana from a prompt, an edit of an earlier still, or a file you supply, and an
-optional clip that Kling animates from that still.
+A shot list names a video, its look and aspect ratio, optional references (frames,
+character sheets, sets) and the shots. Each shot has a still and an optional clip.
+A still is one of:
+  {"prompt": ..., "refs": [...]}          made new by Nano Banana
+  {"edit": "<id>", "prompt": ..., ...}    an edit of another still by Nano Banana
+  {"file": "frame.png"}                   an image you supply (read from the inputs folder)
+  {"use": "<id>"}                         the same still as another shot (free)
+A clip is Kling image-to-video from that still, optionally ending on another still.
+
+Supplied files are read from the inputs folder (--inputs, default: the shot list's
+folder), so film frames and other media never need to be in the repo. A missing
+file is a warning for check and estimate, and an error only when a run needs it.
 
 All errors are collected, so one check lists every problem at once.
 """
@@ -21,6 +29,9 @@ SCHEMA_VERSION = "genvideo/1"
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{0,39}$")
 IMAGE_SUFFIXES = (".png", ".jpg", ".jpeg", ".webp")
 MAX_STILL_PROMPT = 8000
+VOICE_RULE = "An original invented voice, not an imitation of any real actor or person."
+# Asking for a real person's voice breaks the studio's voice rule.
+_COPY_VOICE_RE = re.compile(r"(?i)\b(sounds? like|voice of|impersonat\w*|imitat\w*|impression of|soundalike)\b")
 
 
 class ShotListError(ValueError):
@@ -31,23 +42,23 @@ class ShotListError(ValueError):
 
 @dataclass
 class StillSpec:
-    kind: str  # "generate" | "edit" | "file"
+    kind: str  # "generate" | "edit" | "file" | "use"
     prompt: str = ""  # the full prompt sent (look + shot prompt)
     refs: list = field(default_factory=list)  # ids of references or shots used as extra images
-    edit_of: str = ""  # id whose still is edited
-    file: Path | None = None  # supplied image
+    source: str = ""  # for "edit": the still edited; for "use": the still reused
+    file: Path | None = None  # for "file": the supplied image
+    file_name: str = ""  # as written in the shot list
     model: str = ""
     size: str = ""
 
 
 @dataclass
 class ClipSpec:
-    prompt: str
+    prompt: str  # the full prompt sent: motion, avoid sentence, voice sentence
     model: str
-    mode: str
+    resolution: str
     duration: int
-    negative_prompt: str = ""
-    cfg_scale: float | None = None
+    audio: bool = False
     end_frame: str = ""  # id whose still is the last frame
 
 
@@ -63,9 +74,11 @@ class Node:
     def inputs(self) -> list:
         """Ids whose stills must exist before this still can be made, in send order."""
         if self.still.kind == "edit":
-            return [self.still.edit_of] + [r for r in self.still.refs if r != self.still.edit_of]
+            return [self.still.source] + [r for r in self.still.refs if r != self.still.source]
         if self.still.kind == "generate":
             return list(self.still.refs)
+        if self.still.kind == "use":
+            return [self.still.source]
         return []
 
 
@@ -79,27 +92,27 @@ class ShotList:
     look: str
     nodes: dict  # id -> Node, in a safe build order (inputs first)
     shot_order: list  # shot ids in the order written
-
-    @property
-    def base_dir(self) -> Path:
-        return self.path.parent
+    inputs_dir: Path = Path(".")
+    missing_files: list = field(default_factory=list)  # (node id, file name) not found yet
 
     def node(self, node_id: str) -> Node:
         return self.nodes[node_id]
 
 
-def load_shotlist(path: Path, catalog: Catalog) -> ShotList:
+def load_shotlist(path: Path, catalog: Catalog, inputs_dir: Path | None = None) -> ShotList:
     try:
         raw = json.loads(Path(path).read_text(encoding="utf-8"))
     except FileNotFoundError:
         raise ShotListError([f"{path}: file not found"]) from None
     except ValueError as exc:
         raise ShotListError([f"{path}: not valid JSON ({exc})"]) from None
-    return parse_shotlist(raw, Path(path), catalog)
+    return parse_shotlist(raw, Path(path), catalog, inputs_dir)
 
 
-def parse_shotlist(raw: Any, path: Path, catalog: Catalog) -> ShotList:
+def parse_shotlist(raw: Any, path: Path, catalog: Catalog, inputs_dir: Path | None = None) -> ShotList:
     errors: list = []
+    missing: list = []
+    inputs = Path(inputs_dir).expanduser() if inputs_dir else Path(path).parent
     if not isinstance(raw, dict):
         raise ShotListError(["the shot list must be a JSON object"])
 
@@ -152,37 +165,47 @@ def parse_shotlist(raw: Any, path: Path, catalog: Catalog) -> ShotList:
     nodes: dict = {}
     shot_order: list = []
 
-    def parse_still(obj: Any, where: str, allow_edit: bool) -> StillSpec | None:
+    def parse_still(obj: Any, where: str, node_id: str, is_shot: bool) -> StillSpec | None:
         if not isinstance(obj, dict):
             errors.append(f"{where}: must be an object")
             return None
-        allowed = {"prompt", "refs", "edit", "file", "model", "size", "use_look"}
+        allowed = {"prompt", "refs", "edit", "file", "use", "model", "size", "use_look"}
         for key in obj:
             if key not in allowed:
                 errors.append(f"{where}.{key}: unknown field (allowed: {', '.join(sorted(allowed))})")
-        has_file, has_edit = "file" in obj, "edit" in obj
-        if has_file and (has_edit or "prompt" in obj or "refs" in obj):
-            errors.append(f"{where}: a 'file' still takes no prompt, edit or refs")
-        if has_edit and not allow_edit:
-            errors.append(f"{where}.edit: references cannot be edits; give a prompt or a file")
-        if has_file:
+        kinds = [k for k in ("edit", "file", "use") if k in obj]
+        if len(kinds) > 1:
+            errors.append(f"{where}: give only one of edit, file or use")
+            return None
+        if kinds and kinds[0] in ("file", "use") and ({"prompt", "refs", "model", "size"} & set(obj)):
+            errors.append(f"{where}: a '{kinds[0]}' still takes no prompt, refs, model or size")
+        if not is_shot and kinds and kinds[0] in ("edit", "use"):
+            errors.append(f"{where}.{kinds[0]}: references cannot be edits or copies; give a prompt or a file")
+            return None
+        if "use" in obj:
+            source = obj.get("use")
+            if not isinstance(source, str) or not source:
+                errors.append(f"{where}.use: must be the id of another shot or reference")
+                return None
+            return StillSpec(kind="use", source=source)
+        if "file" in obj:
             rel = obj.get("file")
             if not isinstance(rel, str) or not rel.strip():
-                errors.append(f"{where}.file: must be a path relative to the shot list")
+                errors.append(f"{where}.file: must be a file name in the inputs folder")
                 return None
             p = Path(rel)
             if p.is_absolute() or ".." in p.parts:
-                errors.append(f"{where}.file: use a path inside the shot list's folder (no '..', not absolute)")
+                errors.append(f"{where}.file: use a path inside the inputs folder (no '..', not absolute)")
                 return None
             if p.suffix.lower() not in IMAGE_SUFFIXES:
                 errors.append(f"{where}.file: must be one of {', '.join(IMAGE_SUFFIXES)}")
-            full = path.parent / p
+            full = inputs / p
             if not full.is_file():
-                errors.append(f"{where}.file: {rel} does not exist next to the shot list")
-            return StillSpec(kind="file", file=full)
+                missing.append((node_id, rel))
+            return StillSpec(kind="file", file=full, file_name=rel)
         prompt = obj.get("prompt")
         if not isinstance(prompt, str) or not prompt.strip():
-            errors.append(f"{where}.prompt: required unless the still is a 'file'")
+            errors.append(f"{where}.prompt: required unless the still is a 'file' or 'use'")
             prompt = ""
         refs = obj.get("refs", [])
         if not isinstance(refs, list) or not all(isinstance(r, str) for r in refs):
@@ -195,11 +218,9 @@ def parse_shotlist(raw: Any, path: Path, catalog: Catalog) -> ShotList:
             errors.append(f"{where}.use_look: must be true or false")
             use_look = True
         model = obj.get("model") or d_still.get("model") or catalog.default_still_model
-        if model not in catalog.still_models:
+        spec_model = catalog.still_models.get(model)
+        if spec_model is None:
             errors.append(f"{where}.model: '{model}' is not in the catalog ({', '.join(catalog.still_models)})")
-            spec_model = None
-        else:
-            spec_model = catalog.still_models[model]
         size = obj.get("size") or d_still.get("size") or (spec_model.default_size if spec_model else "")
         if spec_model and size not in spec_model.size_usd:
             errors.append(f"{where}.size: '{size}' is not offered by {model} ({', '.join(spec_model.size_usd)})")
@@ -208,20 +229,14 @@ def parse_shotlist(raw: Any, path: Path, catalog: Catalog) -> ShotList:
             full_prompt = f"{look.strip()} {full_prompt}"
         if len(full_prompt) > MAX_STILL_PROMPT:
             errors.append(f"{where}.prompt: longer than {MAX_STILL_PROMPT} characters with the look added")
-        edit_of = ""
-        if has_edit:
-            edit_of = obj.get("edit")
-            if not isinstance(edit_of, str) or not edit_of:
-                errors.append(f"{where}.edit: must be the id of an earlier shot or a reference")
-                edit_of = ""
-        return StillSpec(
-            kind="edit" if has_edit else "generate",
-            prompt=full_prompt,
-            refs=list(refs),
-            edit_of=edit_of,
-            model=model,
-            size=size,
-        )
+        source = ""
+        if "edit" in obj:
+            source = obj.get("edit")
+            if not isinstance(source, str) or not source:
+                errors.append(f"{where}.edit: must be the id of another shot or a reference")
+                source = ""
+        return StillSpec(kind="edit" if "edit" in obj else "generate", prompt=full_prompt, refs=list(refs),
+                         source=source, model=model, size=size)
 
     def parse_clip(obj: Any, where: str) -> ClipSpec | None:
         if obj is None:
@@ -229,7 +244,7 @@ def parse_shotlist(raw: Any, path: Path, catalog: Catalog) -> ShotList:
         if not isinstance(obj, dict):
             errors.append(f"{where}: must be an object or null")
             return None
-        allowed = {"prompt", "model", "mode", "duration", "negative_prompt", "cfg_scale", "end_frame"}
+        allowed = {"prompt", "avoid", "voice", "audio", "model", "resolution", "duration", "end_frame"}
         for key in obj:
             if key not in allowed:
                 errors.append(f"{where}.{key}: unknown field (allowed: {', '.join(sorted(allowed))})")
@@ -237,47 +252,65 @@ def parse_shotlist(raw: Any, path: Path, catalog: Catalog) -> ShotList:
         if not isinstance(prompt, str) or not prompt.strip():
             errors.append(f"{where}.prompt: describe the motion (required)")
             prompt = ""
-        if len(prompt) > catalog.kling_prompt_max_chars:
-            errors.append(f"{where}.prompt: longer than Kling's {catalog.kling_prompt_max_chars} characters")
-        merged_negative = obj.get("negative_prompt", d_clip.get("negative_prompt", ""))
-        if not isinstance(merged_negative, str):
-            errors.append(f"{where}.negative_prompt: must be a string")
-            merged_negative = ""
-        if len(merged_negative) > catalog.kling_prompt_max_chars:
-            errors.append(f"{where}.negative_prompt: longer than {catalog.kling_prompt_max_chars} characters")
+        avoid = obj.get("avoid", d_clip.get("avoid", ""))
+        if not isinstance(avoid, str):
+            errors.append(f"{where}.avoid: must be a string")
+            avoid = ""
+        audio = obj.get("audio", d_clip.get("audio", False))
+        if not isinstance(audio, bool):
+            errors.append(f"{where}.audio: must be true or false")
+            audio = False
+        voice = obj.get("voice", "")
+        if not isinstance(voice, str):
+            errors.append(f"{where}.voice: must be a string")
+            voice = ""
+        if audio and not voice.strip():
+            errors.append(f"{where}.voice: required when audio is on; describe an invented voice "
+                          "(for example: deep, slow, cold)")
+        if voice.strip() and not audio:
+            errors.append(f"{where}.voice: only used when audio is on")
+        if _COPY_VOICE_RE.search(voice) or _COPY_VOICE_RE.search(prompt or ""):
+            errors.append(f"{where}: describe an invented voice; never ask for a real person's voice "
+                          "('sounds like', 'voice of', 'impersonate', 'imitate')")
+        full = prompt.strip()
+        if avoid.strip() and full:
+            full = f"{full} Avoid: {avoid.strip().rstrip('.')}."
+        if audio and voice.strip() and full:
+            full = f"{full} Voice: {voice.strip().rstrip('.')}. {VOICE_RULE}"
         model = obj.get("model") or d_clip.get("model") or catalog.default_clip_model
-        mode = obj.get("mode") or d_clip.get("mode") or catalog.default_clip_mode
+        resolution = obj.get("resolution") or d_clip.get("resolution") or catalog.default_clip_resolution
         duration = obj.get("duration", d_clip.get("duration", catalog.default_clip_duration))
-        cm = catalog.clip_models.get(model)
-        if cm is None:
-            errors.append(f"{where}.model: '{model}' is not in the catalog ({', '.join(catalog.clip_models)})")
-        else:
-            if mode not in cm.prices:
-                errors.append(f"{where}.mode: '{mode}' is not offered by {model} ({', '.join(cm.prices)})")
-            elif not isinstance(duration, int) or isinstance(duration, bool) or duration not in cm.durations(mode):
-                allowed_d = ", ".join(str(d) for d in cm.durations(mode))
-                errors.append(f"{where}.duration: {duration!r} seconds is not offered by {model} {mode} ({allowed_d})")
-        cfg = obj.get("cfg_scale", d_clip.get("cfg_scale"))
-        if cfg is not None:
-            if not isinstance(cfg, (int, float)) or isinstance(cfg, bool) or not 0 <= cfg <= 1:
-                errors.append(f"{where}.cfg_scale: must be a number from 0 to 1")
-                cfg = None
-            elif cm is not None and not cm.takes_cfg_scale:
-                errors.append(f"{where}.cfg_scale: {model} does not take cfg_scale; remove it")
         end_frame = obj.get("end_frame", "")
         if end_frame and not isinstance(end_frame, str):
             errors.append(f"{where}.end_frame: must be a shot or reference id")
             end_frame = ""
-        if end_frame and cm is not None and mode not in cm.end_frame_modes:
-            modes = ", ".join(cm.end_frame_modes) or "no mode"
-            errors.append(f"{where}.end_frame: {model} takes an end frame only in {modes}")
+        cm = catalog.clip_models.get(model)
+        if cm is None:
+            errors.append(f"{where}.model: '{model}' is not in the catalog ({', '.join(catalog.clip_models)})")
+        else:
+            if resolution not in cm.per_second_usd:
+                errors.append(f"{where}.resolution: '{resolution}' is not offered by {model} "
+                              f"({', '.join(cm.per_second_usd)})")
+            elif audio and resolution not in cm.audio_per_second_usd:
+                where_ok = ", ".join(cm.audio_per_second_usd) or "no resolution"
+                errors.append(f"{where}.audio: {model} makes audio only at {where_ok}")
+            if not isinstance(duration, int) or isinstance(duration, bool) or duration not in cm.durations:
+                allowed_d = ", ".join(str(d) for d in cm.durations)
+                errors.append(f"{where}.duration: {duration!r} seconds is not offered by {model} ({allowed_d})")
+            if len(full) > cm.prompt_max_chars:
+                errors.append(f"{where}.prompt: {len(full)} characters with 'avoid' and 'voice' added; "
+                              f"{model} takes at most {cm.prompt_max_chars}")
+            if end_frame and resolution not in cm.last_frame_resolutions:
+                where_ok = ", ".join(cm.last_frame_resolutions) or "no resolution"
+                errors.append(f"{where}.end_frame: {model} takes an end frame only at {where_ok}")
+            if end_frame and audio and cm.audio_blocks_last_frame:
+                errors.append(f"{where}.end_frame: {model} cannot use an end frame with audio on")
         return ClipSpec(
-            prompt=prompt.strip(),
+            prompt=full,
             model=model,
-            mode=mode,
-            duration=duration if isinstance(duration, int) else 0,
-            negative_prompt=merged_negative.strip(),
-            cfg_scale=float(cfg) if cfg is not None else None,
+            resolution=resolution,
+            duration=duration if isinstance(duration, int) and not isinstance(duration, bool) else 0,
+            audio=audio,
             end_frame=end_frame or "",
         )
 
@@ -290,7 +323,7 @@ def parse_shotlist(raw: Any, path: Path, catalog: Catalog) -> ShotList:
             continue
         note = ref.get("note", "")
         still_obj = {k: v for k, v in ref.items() if k != "note"}
-        still = parse_still(still_obj, where, allow_edit=False)
+        still = parse_still(still_obj, where, ref_id, is_shot=False)
         if still is not None:
             nodes[ref_id] = Node(id=ref_id, role="reference", still=still, note=note if isinstance(note, str) else "")
 
@@ -318,7 +351,7 @@ def parse_shotlist(raw: Any, path: Path, catalog: Catalog) -> ShotList:
         if "still" not in shot:
             errors.append(f"{where}.still: required")
             continue
-        still = parse_still(shot["still"], f"{where}.still", allow_edit=True)
+        still = parse_still(shot["still"], f"{where}.still", shot_id, is_shot=True)
         clip = parse_clip(shot.get("clip"), f"{where}.clip")
         if still is None:
             continue
@@ -335,7 +368,7 @@ def parse_shotlist(raw: Any, path: Path, catalog: Catalog) -> ShotList:
                 errors.append(f"{where}: uses '{dep}', which is not a shot or reference id")
             if dep == node.id:
                 errors.append(f"{where}: cannot use its own still as an input")
-        spec = catalog.still_models.get(node.still.model) if node.still.kind != "file" else None
+        spec = catalog.still_models.get(node.still.model) if node.still.kind in ("generate", "edit") else None
         if spec is not None:
             if len(node.inputs()) > spec.max_inputs:
                 errors.append(f"{where}: sends {len(node.inputs())} images; {spec.name} takes at most {spec.max_inputs}")
@@ -347,12 +380,20 @@ def parse_shotlist(raw: Any, path: Path, catalog: Catalog) -> ShotList:
             elif node.clip.end_frame == node.id:
                 errors.append(f"{where}.clip.end_frame: the end frame must be a different still")
 
+    if aspect and any(n.clip for n in nodes.values()):
+        try:
+            w, h = (float(x) for x in aspect.split(":"))
+            if not 1 / 2.5 <= w / h <= 2.5:
+                errors.append(f"aspect_ratio: Kling takes images from 1:2.5 to 2.5:1, not {aspect}")
+        except ValueError:
+            errors.append(f"aspect_ratio: '{aspect}' is not of the form W:H")
+
     order = _build_order(nodes, errors)
     if errors:
         raise ShotListError(_dedupe(errors))
     ordered = {node_id: nodes[node_id] for node_id in order}
     return ShotList(
-        path=path,
+        path=Path(path),
         video_id=video_id,
         title=title,
         channel=channel,
@@ -360,6 +401,8 @@ def parse_shotlist(raw: Any, path: Path, catalog: Catalog) -> ShotList:
         look=look,
         nodes=ordered,
         shot_order=shot_order,
+        inputs_dir=inputs,
+        missing_files=missing,
     )
 
 

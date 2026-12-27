@@ -1,24 +1,26 @@
 """Kling: turn a still into a clip with the official image-to-video API.
 
-Auth is a short-lived JWT (HS256) signed with the secret key, issuer = access key,
-sent as an Authorization Bearer header to Kling's API host only. The download of the
-finished clip goes to Kling's file host with no auth header at all.
+Uses Kling's current API design (docs checked 2026-12-26):
+  POST {base}/image-to-video/{model}        create a task, answer data.id
+  GET  {base}/tasks?task_ids=a,b            check tasks, answer data[] with status and outputs
+  GET  {base}/tasks?external_task_ids=x     find a task by our own id
+Auth is one API key sent as "Authorization: Bearer <key>", to Kling's API host only.
+The finished clip is downloaded from Kling's file host with no auth header at all.
 """
 from __future__ import annotations
 
-import base64
-import hashlib
-import hmac
-import json
-from dataclasses import dataclass
+import urllib.parse
+from dataclasses import dataclass, field
 from typing import Callable
 
 from .http import HttpError, Transport
 
-TOKEN_TTL_SECONDS = 1800
-TOKEN_NOT_BEFORE_SKEW = 5
-DONE = "succeed"
+DONE = "succeeded"
 FAILED = "failed"
+# Codes that mean "not accepted, try later": nothing was charged.
+BUSY_CODES = {1302, 1303, 5001, 5002}
+# Codes that mean the account cannot pay: stop making clips.
+NO_FUNDS_CODES = {1100, 1101, 1102}
 
 
 class ClipApiError(RuntimeError):
@@ -27,113 +29,113 @@ class ClipApiError(RuntimeError):
         self.code = code
         super().__init__(f"HTTP {status}, Kling code {code}: {message}")
 
+    @property
+    def busy(self) -> bool:
+        return _int(self.code) in BUSY_CODES
+
+    @property
+    def no_funds(self) -> bool:
+        return _int(self.code) in NO_FUNDS_CODES
+
 
 @dataclass
 class TaskState:
     task_id: str
-    status: str  # submitted | processing | succeed | failed
+    status: str  # submitted | processing | succeeded | failed
     message: str = ""
     video_url: str = ""
     video_duration: str = ""
+    billing: list = field(default_factory=list)
 
 
-def _b64url(data: bytes) -> str:
-    return base64.urlsafe_b64encode(data).rstrip(b"=").decode("ascii")
-
-
-def make_jwt(access: str, secret: str, now: float, ttl: int = TOKEN_TTL_SECONDS) -> str:
-    header = {"alg": "HS256", "typ": "JWT"}
-    payload = {"iss": access, "exp": int(now) + ttl, "nbf": int(now) - TOKEN_NOT_BEFORE_SKEW}
-    signing_input = (
-        _b64url(json.dumps(header, separators=(",", ":")).encode())
-        + "."
-        + _b64url(json.dumps(payload, separators=(",", ":")).encode())
-    )
-    sig = hmac.new(secret.encode("utf-8"), signing_input.encode("ascii"), hashlib.sha256).digest()
-    return f"{signing_input}.{_b64url(sig)}"
+def _int(code):
+    try:
+        return int(code)
+    except (TypeError, ValueError):
+        return None
 
 
 class Kling:
-    def __init__(self, transport: Transport, base_url: str, access: Callable[[], str],
-                 secret: Callable[[], str], clock: Callable[[], float], on_token: Callable[[str], None]):
+    def __init__(self, transport: Transport, base_url: str, key: Callable[[], str]):
         self._t = transport
         self._base = base_url.rstrip("/")
-        self._access = access
-        self._secret = secret
-        self._clock = clock
-        self._on_token = on_token  # registers each token with the redactor
+        self._key = key
 
     def _headers(self) -> dict:
-        token = make_jwt(self._access(), self._secret(), self._clock())
-        self._on_token(token)
-        return {"Authorization": f"Bearer {token}"}
+        return {"Authorization": f"Bearer {self._key()}"}
 
     @staticmethod
-    def build_request(api_model: str, mode: str, duration: int, image_b64: str, prompt: str,
-                      negative_prompt: str = "", cfg_scale: float | None = None,
-                      tail_b64: str | None = None, external_task_id: str = "") -> dict:
-        body = {
-            "model_name": api_model,
-            "mode": mode,
-            "duration": str(duration),
-            "image": image_b64,
-            "prompt": prompt,
-        }
-        if negative_prompt:
-            body["negative_prompt"] = negative_prompt
-        if cfg_scale is not None:
-            body["cfg_scale"] = cfg_scale
-        if tail_b64:
-            body["image_tail"] = tail_b64
+    def build_request(prompt: str, first_frame_b64: str, resolution: str, duration: int,
+                      fixed_settings: dict | None = None, last_frame_b64: str | None = None,
+                      external_task_id: str = "") -> dict:
+        contents = [
+            {"type": "prompt", "text": prompt},
+            {"type": "first_frame", "url": first_frame_b64},
+        ]
+        if last_frame_b64:
+            contents.append({"type": "last_frame", "url": last_frame_b64})
+        settings = dict(fixed_settings or {})
+        settings.update({"resolution": resolution, "duration": int(duration)})
+        body = {"contents": contents, "settings": settings}
         if external_task_id:
-            body["external_task_id"] = external_task_id
+            body["options"] = {"external_task_id": external_task_id}
         return body
 
-    def create(self, body: dict) -> str:
-        url = f"{self._base}/v1/videos/image2video"
+    def create(self, api_model: str, body: dict) -> str:
+        url = f"{self._base}/image-to-video/{urllib.parse.quote(api_model, safe='.-_')}"
         try:
-            resp = self._t.request("POST", url, headers=self._headers(), body=body, timeout=120)
+            resp = self._t.request("POST", url, headers=self._headers(), body=body, timeout=180)
         except HttpError as exc:
             raise _error(exc) from None
-        data = _ok_data(resp, 200)
-        task_id = data.get("task_id")
-        if not task_id:
-            raise ClipApiError(200, None, "Kling accepted the request but returned no task_id")
-        return str(task_id)
+        data = _ok(resp, 200)
+        if not isinstance(data, dict) or not data.get("id"):
+            raise ClipApiError(200, None, "Kling accepted the request but returned no task id")
+        return str(data["id"])
 
-    def get(self, task_id: str) -> TaskState:
-        url = f"{self._base}/v1/videos/image2video/{task_id}"
+    def get_many(self, task_ids: list) -> dict:
+        """task id -> TaskState for every id Kling knows."""
+        return self._query("task_ids", task_ids)
+
+    def find_by_external_id(self, external_id: str) -> TaskState | None:
+        found = self._query("external_task_ids", [external_id])
+        return next(iter(found.values()), None)
+
+    def _query(self, param: str, ids: list) -> dict:
+        query = urllib.parse.urlencode({param: ",".join(ids)})
         try:
-            resp = self._t.request("GET", url, headers=self._headers(), timeout=60)
+            resp = self._t.request("GET", f"{self._base}/tasks?{query}", headers=self._headers(), timeout=60)
         except HttpError as exc:
             raise _error(exc) from None
-        data = _ok_data(resp, 200)
-        status = str(data.get("task_status", ""))
-        videos = ((data.get("task_result") or {}).get("videos")) or []
-        first = videos[0] if videos else {}
-        return TaskState(
-            task_id=str(data.get("task_id", task_id)),
-            status=status,
-            message=str(data.get("task_status_msg", "")),
-            video_url=str(first.get("url", "")),
-            video_duration=str(first.get("duration", "")),
-        )
+        data = _ok(resp, 200)
+        rows = data if isinstance(data, list) else [data] if isinstance(data, dict) else []
+        out = {}
+        for row in rows:
+            if not isinstance(row, dict) or not row.get("id"):
+                continue
+            videos = [o for o in (row.get("outputs") or []) if isinstance(o, dict) and o.get("url")]
+            first = videos[0] if videos else {}
+            out[str(row["id"])] = TaskState(
+                task_id=str(row["id"]),
+                status=str(row.get("status", "")),
+                message=str(row.get("message", "")),
+                video_url=str(first.get("url", "")),
+                video_duration=str(first.get("duration", "")),
+                billing=list(row.get("billing") or []),
+            )
+        return out
 
     def download(self, url: str) -> bytes:
         # No auth header: the file host is not Kling's API.
         return self._t.fetch(url, timeout=900)
 
 
-def _ok_data(resp, status: int) -> dict:
+def _ok(resp, status: int):
     if not isinstance(resp, dict):
         raise ClipApiError(status, None, "the answer was not JSON")
     code = resp.get("code")
-    if code not in (0, "0"):
+    if _int(code) != 0:
         raise ClipApiError(status, code, str(resp.get("message", "")))
-    data = resp.get("data")
-    if not isinstance(data, dict):
-        raise ClipApiError(status, code, "the answer had no data")
-    return data
+    return resp.get("data")
 
 
 def _error(exc: HttpError) -> ClipApiError:

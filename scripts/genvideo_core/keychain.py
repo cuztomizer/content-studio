@@ -28,9 +28,8 @@ class KeyItem:
 
 
 GEMINI = KeyItem("gemini", "content-studio.gemini-api-key", "Gemini API key (Nano Banana)")
-KLING_ACCESS = KeyItem("kling-access", "content-studio.kling-access-key", "Kling access key")
-KLING_SECRET = KeyItem("kling-secret", "content-studio.kling-secret-key", "Kling secret key")
-ALL_KEYS = (GEMINI, KLING_ACCESS, KLING_SECRET)
+KLING = KeyItem("kling", "content-studio.kling-api-key", "Kling API key")
+ALL_KEYS = (GEMINI, KLING)
 
 
 class KeyMissing(RuntimeError):
@@ -104,6 +103,5 @@ class StaticKeyStore:
 
 FAKE_KEY_VALUES = {
     GEMINI.service: "fake-gemini-key-for-dry-runs",
-    KLING_ACCESS.service: "fake-kling-access-for-dry-runs",
-    KLING_SECRET.service: "fake-kling-secret-for-dry-runs",
+    KLING.service: "fake-kling-key-for-dry-runs",
 }

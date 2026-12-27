@@ -9,19 +9,19 @@ Test switches, written anywhere in a prompt:
   [[fake-block]]     Nano Banana refuses the still (finishReason IMAGE_SAFETY)
   [[fake-text]]      Nano Banana answers with text and no image
   [[fake-fail]]      the Kling task fails
-  [[fake-reject]]    Kling refuses to create the task (HTTP 400)
+  [[fake-reject]]    Kling refuses to create the task (HTTP 400, content policy)
   [[fake-echo-key]]  the server echoes the auth headers in an error, to test masking
 """
 from __future__ import annotations
 
 import base64
 import hashlib
-import hmac
 import json
 import shutil
 import struct
 import subprocess
 import tempfile
+import urllib.parse
 import zlib
 from pathlib import Path
 from typing import Any, Callable
@@ -84,24 +84,20 @@ def ffmpeg_clip_maker() -> Callable[[str, int], bytes]:
     return make
 
 
-def _b64url_decode(seg: str) -> bytes:
-    return base64.urlsafe_b64decode(seg + "=" * (-len(seg) % 4))
-
-
 class FakeService:
     """One object that plays both Google's and Kling's servers."""
 
-    def __init__(self, gemini_key: str, kling_access: str, kling_secret: str,
-                 clock: Callable[[], float], clip_maker: Callable[[str, int], bytes] | None = None,
-                 polls_until_done: int = 2):
+    def __init__(self, gemini_key: str, kling_key: str, clock: Callable[[], float],
+                 clip_maker: Callable[[str, int], bytes] | None = None, polls_until_done: int = 2):
         self.gemini_key = gemini_key
-        self.kling_access = kling_access
-        self.kling_secret = kling_secret
+        self.kling_key = kling_key
         self.clock = clock
         self.clip_maker = clip_maker or (lambda image_b64, duration: FAKE_PLACEHOLDER_MP4)
         self.polls_until_done = polls_until_done
         self.calls: list = []  # (method, url, headers, body) for tests
         self.tasks: dict = {}
+        self.busy_creates = 0  # answer this many creates with code 1303 (too many tasks)
+        self.lose_create_answers = 0  # accept this many creates, then fail as if the answer was lost
         self._next_task = 1
 
     # -- Transport interface ---------------------------------------------
@@ -110,12 +106,12 @@ class FakeService:
         self.calls.append((method, url, headers, body))
         if "generativelanguage.googleapis.com" in url and url.endswith(":generateContent") and method == "POST":
             return self._gemini(url, headers, body)
-        if "/v1/videos/image2video" in url:
-            if method == "POST":
-                return self._kling_create(headers, body)
-            if method == "GET":
-                return self._kling_get(url, headers)
-        raise HttpError(404, {"error": "fake service: unknown URL"})
+        path = url.split("://", 1)[-1].split("/", 1)[-1]
+        if method == "POST" and path.startswith("image-to-video/"):
+            return self._kling_create(path.split("/", 1)[1], headers, body)
+        if method == "GET" and path.startswith("tasks?"):
+            return self._kling_query(path.split("?", 1)[1], headers)
+        raise HttpError(404, {"code": 1202, "message": "fake service: unknown URL"})
 
     def fetch(self, url, timeout=600.0):
         self.calls.append(("FETCH", url, {}, None))
@@ -137,7 +133,7 @@ class FakeService:
             raise HttpError(500, {"error": {"message": f"echo {json.dumps(headers)}"}})
         if "[[fake-block]]" in text:
             return {
-                "candidates": [{"finishReason": "IMAGE_SAFETY", "content": {"parts": []}, "index": 0}],
+                "candidates": [{"finishReason": "IMAGE_SAFETY", "index": 0}],
                 "usageMetadata": {"promptTokenCount": 20, "totalTokenCount": 20},
             }
         if "[[fake-text]]" in text:
@@ -157,72 +153,82 @@ class FakeService:
                 "finishReason": "STOP",
                 "index": 0,
             }],
-            "usageMetadata": {"promptTokenCount": 30 + 258 * n_images, "candidatesTokenCount": 1290},
+            "usageMetadata": {"promptTokenCount": 30 + 1120 * n_images, "candidatesTokenCount": 1680,
+                              "thoughtsTokenCount": 400},
             "modelVersion": url.rsplit("/", 1)[-1].split(":")[0],
         }
 
-    # -- Kling --------------------------------------------------------------
-    def _check_jwt(self, headers) -> dict | None:
-        auth = headers.get("Authorization", "")
-        scheme, _, token = auth.partition(" ")
-        if scheme != "Bearer" or token.count(".") != 2:
-            return {"code": 1000, "message": "Authentication failed"}
-        head, payload, sig = token.split(".")
-        expect = hmac.new(self.kling_secret.encode(), f"{head}.{payload}".encode(), hashlib.sha256).digest()
-        if not hmac.compare_digest(_b64url_decode(sig), expect):
-            return {"code": 1000, "message": "Authentication failed: signature"}
-        claims = json.loads(_b64url_decode(payload))
-        now = self.clock()
-        if claims.get("iss") != self.kling_access:
-            return {"code": 1000, "message": "Authentication failed: issuer"}
-        if not (claims.get("nbf", now) <= now < claims.get("exp", 0)):
-            return {"code": 1004, "message": "Authentication failed: token expired or not yet valid"}
-        return None
+    # -- Kling (current API design) ----------------------------------------
+    def _check_key(self, headers) -> None:
+        scheme, _, token = headers.get("Authorization", "").partition(" ")
+        if scheme != "Bearer" or not token:
+            raise HttpError(401, {"code": 1001, "message": "Authorization is empty"})
+        if token != self.kling_key:
+            raise HttpError(401, {"code": 1002, "message": "Authorization is invalid"})
 
-    def _kling_create(self, headers, body):
-        bad = self._check_jwt(headers)
-        if bad:
-            raise HttpError(401, bad)
-        prompt = body.get("prompt", "")
+    def _kling_create(self, model, headers, body):
+        self._check_key(headers)
+        contents = body.get("contents") or []
+        prompt = " ".join(c.get("text", "") for c in contents if c.get("type") == "prompt")
+        first = [c for c in contents if c.get("type") == "first_frame"]
+        settings = body.get("settings") or {}
         if "[[fake-echo-key]]" in prompt:
             raise HttpError(500, {"code": 5000, "message": f"echo {json.dumps(headers)}"})
         if "[[fake-reject]]" in prompt:
-            raise HttpError(400, {"code": 1201, "message": "fake: invalid request parameters"})
-        for required in ("model_name", "image", "mode", "duration"):
-            if not body.get(required):
-                raise HttpError(400, {"code": 1201, "message": f"fake: {required} is required"})
-        if body["image"].startswith("data:"):
+            raise HttpError(400, {"code": 1301, "message": "Trigger the platform's content security policy"})
+        if self.busy_creates > 0:
+            self.busy_creates -= 1
+            raise HttpError(429, {"code": 1303, "message": "parallel task over resource pack limit"})
+        if not prompt or not first or not first[0].get("url"):
+            raise HttpError(400, {"code": 1201, "message": "Invalid parameter: contents"})
+        if first[0]["url"].startswith("data:"):
             raise HttpError(400, {"code": 1201, "message": "fake: send raw base64 without a data: prefix"})
-        task_id = f"fake-task-{self._next_task:04d}"
+        if not isinstance(settings.get("duration"), int) or not settings.get("resolution"):
+            raise HttpError(400, {"code": 1201, "message": "Invalid parameter: settings"})
+        task_id = f"9{self._next_task:017d}"
         self._next_task += 1
+        external = (body.get("options") or {}).get("external_task_id", "")
+        now = int(self.clock() * 1000)
         self.tasks[task_id] = {
-            "polls": 0,
-            "fail": "[[fake-fail]]" in prompt,
-            "image": body["image"],
-            "duration": body["duration"],
-            "created": int(self.clock() * 1000),
+            "polls": 0, "fail": "[[fake-fail]]" in prompt, "image": first[0]["url"],
+            "duration": settings["duration"], "created": now, "external": external, "model": model,
         }
+        if self.lose_create_answers > 0:
+            self.lose_create_answers -= 1
+            raise NetworkError("fake: the answer to the create call was lost")
         return {"code": 0, "message": "SUCCEED", "request_id": f"req-{task_id}",
-                "data": {"task_id": task_id, "task_status": "submitted",
-                         "created_at": self.tasks[task_id]["created"], "updated_at": self.tasks[task_id]["created"]}}
+                "data": {"id": task_id, "status": "submitted", "create_time": now, "update_time": now,
+                         "external_id": external}}
 
-    def _kling_get(self, url, headers):
-        bad = self._check_jwt(headers)
-        if bad:
-            raise HttpError(401, bad)
-        task_id = url.rstrip("/").rsplit("/", 1)[-1]
-        task = self.tasks.get(task_id)
-        if task is None:
-            raise HttpError(404, {"code": 1203, "message": "task not found"})
+    def _task_row(self, task_id, task):
         task["polls"] += 1
-        data: dict[str, Any] = {"task_id": task_id, "created_at": task["created"], "updated_at": int(self.clock() * 1000)}
+        row = {"id": task_id, "external_id": task["external"], "create_time": task["created"],
+               "update_time": int(self.clock() * 1000), "message": ""}
         if task["polls"] < self.polls_until_done:
-            data["task_status"] = "processing"
+            row["status"] = "processing"
         elif task["fail"]:
-            data["task_status"] = "failed"
-            data["task_status_msg"] = "fake: generation failed"
+            row["status"] = "failed"
+            row["message"] = "fake: generation failed"
         else:
-            data["task_status"] = "succeed"
-            data["task_result"] = {"videos": [{"id": f"vid-{task_id}", "url": f"{FAKE_VIDEO_HOST}{task_id}.mp4",
-                                               "duration": str(task["duration"])}]}
-        return {"code": 0, "message": "SUCCEED", "request_id": f"req-get-{task_id}", "data": data}
+            row["status"] = "succeeded"
+            row["outputs"] = [{"type": "video", "id": f"vid-{task_id}", "url": f"{FAKE_VIDEO_HOST}{task_id}.mp4",
+                               "duration": str(task["duration"])}]
+            row["billing"] = [{"charge_type": "unit", "amount": 0.3 * task["duration"]}]
+        return row
+
+    def _kling_query(self, query, headers):
+        self._check_key(headers)
+        params = urllib.parse.parse_qs(query)
+        rows = []
+        if "task_ids" in params:
+            for task_id in params["task_ids"][0].split(","):
+                if task_id in self.tasks:
+                    rows.append(self._task_row(task_id, self.tasks[task_id]))
+        elif "external_task_ids" in params:
+            wanted = set(params["external_task_ids"][0].split(","))
+            for task_id, task in self.tasks.items():
+                if task["external"] in wanted:
+                    rows.append(self._task_row(task_id, task))
+        else:
+            raise HttpError(400, {"code": 1201, "message": "task_ids or external_task_ids is required"})
+        return {"code": 0, "message": "SUCCEED", "request_id": "req-query", "data": rows}

@@ -4,10 +4,14 @@ Money rules, enforced here:
 - A live run spends at most the approved amount. Before every paid call the runner
   adds that call's list price to what this run has spent; if it would pass the
   approval, the run stops there.
+- Live clips are made only from stills recorded as approved (approvals.json), with
+  the exact bytes that were approved.
 - A Kling task is written to clips/<id>.task.json the moment Kling accepts it, so an
-  interrupted run picks the paid task up again instead of paying twice.
-- Nothing paid is retried automatically when the model refuses (safety block, failed
-  task). Run again after changing the prompt.
+  interrupted run collects the paid task instead of paying twice. If the answer to a
+  create call is lost, the runner looks the task up by its own id before giving up.
+- Nothing is retried automatically when a model refuses (safety block, failed task).
+  Kling "busy" answers (nothing charged) are retried after a pause.
+- A Kling task that fails is not charged, so the ledger books it back.
 - Superseded stills and clips move to old/ instead of being overwritten.
 """
 from __future__ import annotations
@@ -25,12 +29,13 @@ from .catalog import Catalog
 from .http import HttpError, NetworkError
 from .kling import DONE, FAILED, ClipApiError, Kling
 from .nano_banana import NanoBanana, StillApiError, StillRefused
-from .plan import (MAKE, RESUME, SAVED, SUPPLIED, Plan, clip_cost, clip_fingerprint, decide_clip,
-                   decide_still, still_cost)
+from .plan import (COPY, MAKE, RESUME, SAVED, SUPPLIED, WAIT_APPROVAL, WAIT_FILE, Plan, clip_cost,
+                   clip_fingerprint, decide_clip, decide_still, still_cost, still_fingerprint)
 from .shotlist import ShotList
 from .store import MODE_FAKE, MODE_LIVE, VideoFolder, sha256_file
 
 MIME_BY_SUFFIX = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp"}
+BUSY_WAITS = (30, 60, 120)  # seconds to wait when Kling is busy, then give up on that clip for this run
 
 
 class BudgetStop(RuntimeError):
@@ -42,7 +47,8 @@ class Outcome:
     made_stills: list = field(default_factory=list)
     made_clips: list = field(default_factory=list)
     problems: list = field(default_factory=list)  # (id, step, message)
-    pending: list = field(default_factory=list)  # Kling tasks still running when we stopped waiting
+    pending: list = field(default_factory=list)  # (id, task id) still running when we stopped waiting
+    held: list = field(default_factory=list)  # clips waiting for still approval
     spent_usd: float = 0.0
     stopped_for_budget: bool = False
 
@@ -56,7 +62,7 @@ class Runner:
                  nano: NanoBanana | None, kling: Kling | None, approved_usd: float,
                  say: Callable[[str], None], clock: Callable[[], float] = time.time,
                  sleep: Callable[[float], None] = time.sleep, run_id: str = "",
-                 kling_parallel: int = 3, poll_seconds: float = 15.0, wait_minutes: float = 30.0):
+                 kling_parallel: int = 3, poll_seconds: float = 30.0, wait_minutes: float = 30.0):
         self.sl = sl
         self.catalog = catalog
         self.folder = folder
@@ -82,6 +88,13 @@ class Runner:
                 f"over the approved ${self.approved:.2f}. Stopping here."
             )
         self.out.spent_usd = round(self.out.spent_usd + usd, 4)
+        self._ledger(node_id, step, model, usd, extra)
+
+    def _refund(self, node_id: str, model: str, usd: float, why: str) -> None:
+        self.out.spent_usd = round(self.out.spent_usd - usd, 4)
+        self._ledger(node_id, "clip refund", model, -usd, {"why": why})
+
+    def _ledger(self, node_id, step, model, usd, extra=None) -> None:
         row = {"run_id": self.run_id, "time": _iso(self.clock()), "mode": self.folder.mode, "id": node_id,
                "step": step, "model": model, "usd": usd}
         row.update(extra or {})
@@ -98,14 +111,19 @@ class Runner:
                     continue
                 if any(dep in failed for dep in node.inputs()):
                     failed.add(node.id)
-                    self.out.problems.append((node.id, "still", "skipped: an image it builds on failed"))
+                    self.out.problems.append((node.id, "still", "skipped: an image it builds on is missing"))
                     known[node.id] = None
                     continue
                 item = decide_still(node, self.sl, self.catalog, self.folder, known)
                 if item.status == SAVED:
                     continue
-                if item.status == SUPPLIED:
-                    self._copy_supplied(node, item.fp)
+                if item.status == WAIT_FILE:
+                    failed.add(node.id)
+                    self.out.problems.append((node.id, "still", f"{node.still.file_name} is not in "
+                                              f"{self.sl.inputs_dir} yet"))
+                    continue
+                if item.status in (SUPPLIED, COPY):
+                    self._copy_still(node, item.fp, known)
                     continue
                 if not self._make_still(node, known):
                     failed.add(node.id)
@@ -115,20 +133,25 @@ class Runner:
             self.say(str(stop))
         return self.out
 
-    def _copy_supplied(self, node, fp: str) -> None:
-        src = node.still.file
-        dest_dir = self.folder.still_dir(node.role)
-        dest = dest_dir / f"{node.id}{src.suffix.lower().replace('.jpeg', '.jpg')}"
+    def _copy_still(self, node, fp: str, known: dict) -> None:
+        """A supplied file, or the same still as another shot: copied in, no cost."""
+        if node.still.kind == "file":
+            src = node.still.file
+        else:
+            src = self.folder.still_file(self.sl.nodes[node.still.source].role, node.still.source)
+            fp = still_fingerprint(node, self.catalog, self.sl.aspect_ratio, [sha256_file(src)])
+        current = self.folder.still_file(node.role, node.id)
         note = self.folder.read_json(self.folder.still_note(node.role, node.id))
-        if dest.is_file() and note and note.get("fingerprint") == fp:
-            return
-        mime = MIME_BY_SUFFIX.get(src.suffix.lower(), "image/png")
-        self.folder.save_still(node.role, node.id, src.read_bytes(), mime)
-        self.folder.write_json(self.folder.still_note(node.role, node.id), {
-            "id": node.id, "role": node.role, "kind": "file", "source": src.name, "fingerprint": fp,
-            "mode": MODE_LIVE,  # a supplied file is real in either mode
-            "usd": 0.0, "run_id": self.run_id, "made_at": _iso(self.clock()),
-        })
+        if current is None or not note or note.get("fingerprint") != fp:
+            mime = MIME_BY_SUFFIX.get(src.suffix.lower(), "image/png")
+            current = self.folder.save_still(node.role, node.id, src.read_bytes(), mime)
+            self.folder.write_json(self.folder.still_note(node.role, node.id), {
+                "id": node.id, "role": node.role, "kind": node.still.kind,
+                "source": node.still.file_name or node.still.source, "fingerprint": fp,
+                "mode": MODE_LIVE,  # a copied image is the same in fake and live runs
+                "usd": 0.0, "run_id": self.run_id, "made_at": _iso(self.clock()),
+            })
+        known[node.id] = sha256_file(current)
 
     def _make_still(self, node, known: dict) -> bool:
         spec = node.still
@@ -137,18 +160,15 @@ class Runner:
         images = []
         for dep in inputs:
             path = self.folder.still_file(self.sl.nodes[dep].role, dep)
-            if path is None:
+            if path is None or not known.get(dep):
                 self.out.problems.append((node.id, "still", f"input still '{dep}' is missing"))
                 known[node.id] = None
                 return False
             images.append((path.read_bytes(), MIME_BY_SUFFIX.get(path.suffix, "image/png")))
-        input_hashes = [known[d] for d in inputs]
-        from .plan import still_fingerprint  # local import keeps the module graph flat
-        fp = still_fingerprint(node, self.catalog, self.sl.aspect_ratio, input_hashes)
+        fp = still_fingerprint(node, self.catalog, self.sl.aspect_ratio, [known[d] for d in inputs])
         usd = still_cost(node, self.catalog)
-        what = f"{node.role} {node.id}: {spec.kind} still with {spec.model} {spec.size}"
         self._charge(node.id, "still", spec.model, usd, {"size": spec.size, "inputs": len(images)})
-        self.say(f"{what} (${usd:.3f})")
+        self.say(f"{node.role} {node.id}: {spec.kind} still, {spec.model} {spec.size} (${usd:.3f})")
         try:
             result = self.nano.make(model.api_model, spec.prompt, images, self.sl.aspect_ratio,
                                     spec.size if model.sends_size else None)
@@ -172,10 +192,12 @@ class Runner:
         })
         known[node.id] = sha256_file(path)
         self.out.made_stills.append(node.id)
+        self.say(f"  saved {self.folder.rel(path)}")
         return True
 
     # -- clips -------------------------------------------------------------------
     def _make_clips(self, known: dict, failed: set) -> None:
+        approvals = self.folder.approvals()
         queue = []
         for node_id in self.sl.shot_order:
             if node_id not in self.plan.clip_selected:
@@ -185,120 +207,172 @@ class Runner:
             if node_id in failed or (end and end in failed) or not known.get(node_id) or (end and not known.get(end)):
                 self.out.problems.append((node_id, "clip", "skipped: its still or end frame is missing"))
                 continue
-            item = decide_clip(node, self.catalog, self.folder, known)
+            item = decide_clip(node, self.catalog, self.folder, known, approvals)
             if item.status == SAVED:
                 continue
-            queue.append((node, item))
+            if item.status == WAIT_APPROVAL:
+                self.out.held.append(node_id)
+                continue
+            queue.append([node, item, 0])  # node, plan item, busy retries so far
         if not queue:
             return
-        inflight: dict = {}  # node id -> (node, fp, task_id, started)
+        inflight: dict = {}  # task id -> (node, fingerprint, began, usd)
+        no_funds = False
         while queue or inflight:
-            while queue and len(inflight) < self.parallel:
-                node, item = queue.pop(0)
-                started = self._start_clip(node, item, known)
+            while queue and len(inflight) < self.parallel and not no_funds:
+                entry = queue.pop(0)
+                node, item, tries = entry
+                try:
+                    started = self._start_clip(node, item, known)
+                except ClipApiError as exc:
+                    if exc.busy and tries < len(BUSY_WAITS):
+                        wait = BUSY_WAITS[tries]
+                        self.say(f"  Kling is busy ({exc}); nothing charged, trying {node.id} again in {wait} s")
+                        entry[2] += 1
+                        queue.insert(0, entry)
+                        self.sleep(wait)
+                        break
+                    self.out.problems.append((node.id, "clip", f"Kling refused the task: {exc}"))
+                    self.say(f"  Kling refused {node.id}: {exc}")
+                    if exc.no_funds:
+                        no_funds = True
+                        self.say("  The Kling account has no units left (or is not funded); "
+                                 "no more clips this run.")
+                    continue
                 if started:
-                    inflight[node.id] = (node, item.fp, started, self.clock())
+                    inflight[started[0]] = (node, started[1], self.clock(), started[2])
+            if no_funds:
+                for node, _item, _tries in queue:
+                    self.out.problems.append((node.id, "clip", "not started: the Kling account has no units"))
+                queue.clear()
             if not inflight:
+                if queue:
+                    continue
                 break
             self.sleep(self.poll_seconds)
-            for node_id, (node, fp, task_id, began) in list(inflight.items()):
-                if self._poll_clip(node, fp, task_id, began):
-                    del inflight[node_id]
+            self._poll(inflight)
 
-    def _start_clip(self, node, item, known: dict) -> str:
+    def _start_clip(self, node, item, known: dict):
+        """Create (or resume) a Kling task. Returns (task id, fingerprint, usd) or None."""
         if item.status == RESUME:
             self.say(f"shot {node.id}: collecting Kling task {item.task_id}, already paid")
-            return item.task_id
+            task = self.folder.read_json(self.folder.task_file(node.id)) or {}
+            return item.task_id, item.fp, float(task.get("usd", 0.0))
         clip = node.clip
         model = self.catalog.clip_models[clip.model]
         start_path = self.folder.still_file(node.role, node.id)
-        end_path = self.folder.still_file(self.sl.nodes[clip.end_frame].role, clip.end_frame) if clip.end_frame else None
+        end_path = None
+        if clip.end_frame:
+            end_path = self.folder.still_file(self.sl.nodes[clip.end_frame].role, clip.end_frame)
         try:
-            image_b64 = self._kling_image(start_path)
-            tail_b64 = self._kling_image(end_path) if end_path else None
+            first = self._image_b64(start_path, model.image_max_bytes)
+            last = self._image_b64(end_path, model.image_max_bytes) if end_path else None
         except ValueError as exc:
             self.out.problems.append((node.id, "clip", str(exc)))
-            return ""
+            return None
         fp = clip_fingerprint(node, self.catalog, known[node.id], known.get(clip.end_frame, "") if clip.end_frame else "")
-        item.fp = fp
         usd = clip_cost(node, self.catalog)
-        body = Kling.build_request(model.api_model, clip.mode, clip.duration, image_b64, clip.prompt,
-                                   clip.negative_prompt, clip.cfg_scale, tail_b64,
-                                   external_task_id=f"{self.sl.video_id}-{node.id}-{fp[:12]}")
-        self._charge(node.id, "clip", clip.model, usd, {"mode": clip.mode, "seconds": clip.duration})
-        self.say(f"shot {node.id}: clip with {clip.model} {clip.mode} {clip.duration} s (${usd:.3f})")
+        settings = dict(model.settings)
+        if model.audio_per_second_usd:
+            settings["audio"] = "native" if clip.audio else "off"
+        external_id = f"{self.sl.video_id}-{node.id}-{self.run_id}"[:64]
+        body = Kling.build_request(clip.prompt, first, clip.resolution, clip.duration, settings, last, external_id)
+        self._charge(node.id, "clip", clip.model, usd,
+                     {"resolution": clip.resolution, "seconds": clip.duration, "audio": clip.audio})
+        self.say(f"shot {node.id}: clip, {clip.model} {clip_label(clip)} (${usd:.3f})")
         try:
-            task_id = self.kling.create(body)
-        except (ClipApiError, NetworkError, HttpError) as exc:
-            self.out.problems.append((node.id, "clip", f"Kling refused the task: {exc}"))
-            self.say(f"  Kling refused {node.id}: {exc}")
-            return ""
-        self.folder.write_json(self.folder.task_file(node.id), {
-            "id": node.id, "task_id": task_id, "fingerprint": fp, "mode": self.folder.mode,
-            "model": clip.model, "api_model": model.api_model, "clip_mode": clip.mode,
-            "seconds": clip.duration, "usd": usd, "run_id": self.run_id, "created_at": _iso(self.clock()),
-        })
-        return task_id
-
-    def _poll_clip(self, node, fp: str, task_id: str, began: float) -> bool:
-        """True when this task is finished with (saved, failed, or given up on)."""
-        try:
-            state = self.kling.get(task_id)
+            task_id = self.kling.create(model.api_model, body)
+        except ClipApiError:
+            self._refund(node.id, clip.model, usd, "Kling did not accept the task")
+            raise
         except (NetworkError, HttpError) as exc:
-            self.say(f"  checking {node.id} failed ({exc}); will check again")
-            return self._timed_out(node, task_id, began)
-        except ClipApiError as exc:
-            self.out.problems.append((node.id, "clip", f"Kling task {task_id}: {exc}"))
-            return True
-        if state.status == DONE:
-            if not state.video_url:
-                self.out.problems.append((node.id, "clip", f"Kling task {task_id} finished without a video URL"))
-                return True
+            # The answer may be lost after Kling accepted the task: look it up before giving up.
+            found = None
             try:
-                data = self.kling.download(state.video_url)
-            except (NetworkError, HttpError) as exc:
-                self.say(f"  download of {node.id} failed ({exc}); will try again")
-                return self._timed_out(node, task_id, began)
-            path = self.folder.save_clip(node.id, data)
-            task = self.folder.read_json(self.folder.task_file(node.id)) or {}
-            self.folder.write_json(self.folder.clip_note(node.id), {
-                "id": node.id, "model": node.clip.model, "api_model": task.get("api_model", ""),
-                "clip_mode": node.clip.mode, "seconds": node.clip.duration, "prompt": node.clip.prompt,
-                "negative_prompt": node.clip.negative_prompt, "end_frame": node.clip.end_frame,
-                "task_id": task_id, "kling_duration": state.video_duration, "fingerprint": fp,
-                "mode": self.folder.mode, "usd": task.get("usd", 0.0), "bytes": path.stat().st_size,
-                "run_id": self.run_id, "made_at": _iso(self.clock()),
-            })
-            self.folder.task_file(node.id).unlink(missing_ok=True)
-            self.out.made_clips.append(node.id)
-            self.say(f"  clip {node.id} saved ({path.stat().st_size // 1024} KB)")
-            return True
-        if state.status == FAILED:
-            self.folder.task_file(node.id).unlink(missing_ok=True)
-            self.out.problems.append((node.id, "clip", f"Kling task failed: {state.message or 'no reason given'}"))
-            self.say(f"  Kling could not make {node.id}: {state.message or 'no reason given'}")
-            return True
-        return self._timed_out(node, task_id, began)
+                found = self.kling.find_by_external_id(external_id)
+            except (ClipApiError, NetworkError, HttpError):
+                pass
+            if found is None:
+                self._refund(node.id, clip.model, usd, "no task was created")
+                self.out.problems.append((node.id, "clip", f"could not reach Kling: {exc}"))
+                self.say(f"  could not reach Kling for {node.id}: {exc}")
+                return None
+            task_id = found.task_id
+            self.say(f"  the answer was lost, but Kling has task {task_id}; continuing with it")
+        self.folder.write_json(self.folder.task_file(node.id), {
+            "id": node.id, "task_id": task_id, "external_task_id": external_id, "fingerprint": fp,
+            "mode": self.folder.mode, "model": clip.model, "api_model": model.api_model,
+            "resolution": clip.resolution, "seconds": clip.duration, "audio": clip.audio, "usd": usd,
+            "run_id": self.run_id, "created_at": _iso(self.clock()),
+        })
+        return task_id, fp, usd
 
-    def _timed_out(self, node, task_id: str, began: float) -> bool:
-        if self.clock() - began < self.wait_seconds:
+    def _poll(self, inflight: dict) -> None:
+        try:
+            states = self.kling.get_many(list(inflight))
+        except (ClipApiError, NetworkError, HttpError) as exc:
+            self.say(f"  checking Kling failed ({exc}); will check again")
+            states = {}
+        for task_id, (node, fp, began, usd) in list(inflight.items()):
+            state = states.get(task_id)
+            if state is not None and state.status == DONE:
+                if self._save_clip(node, fp, task_id, state):
+                    del inflight[task_id]
+                    continue
+            elif state is not None and state.status == FAILED:
+                self.folder.task_file(node.id).unlink(missing_ok=True)
+                self._refund(node.id, node.clip.model, usd, "Kling does not charge for a failed clip")
+                reason = state.message or "no reason given"
+                self.out.problems.append((node.id, "clip", f"Kling task failed: {reason}"))
+                self.say(f"  Kling could not make {node.id}: {reason}")
+                del inflight[task_id]
+                continue
+            if self.clock() - began >= self.wait_seconds:
+                self.out.pending.append((node.id, task_id))
+                self.say(f"  {node.id} is still running at Kling (task {task_id}). Run again later to collect "
+                         "it; it will not be paid for twice.")
+                del inflight[task_id]
+
+    def _save_clip(self, node, fp: str, task_id: str, state) -> bool:
+        if not state.video_url:
+            self.say(f"  Kling says {node.id} is done but gave no video link yet; will check again")
             return False
-        self.out.pending.append((node.id, task_id))
-        self.say(f"  {node.id} is still running at Kling (task {task_id}). Run again later to collect it; "
-                 "it will not be paid for twice.")
+        try:
+            data = self.kling.download(state.video_url)
+        except (NetworkError, HttpError) as exc:
+            self.say(f"  download of {node.id} failed ({exc}); will try again")
+            return False
+        path = self.folder.save_clip(node.id, data)
+        task = self.folder.read_json(self.folder.task_file(node.id)) or {}
+        self.folder.write_json(self.folder.clip_note(node.id), {
+            "id": node.id, "model": node.clip.model, "api_model": task.get("api_model", ""),
+            "resolution": node.clip.resolution, "seconds": node.clip.duration, "audio": node.clip.audio,
+            "prompt": node.clip.prompt, "end_frame": node.clip.end_frame, "task_id": task_id,
+            "external_task_id": task.get("external_task_id", ""), "kling_duration": state.video_duration,
+            "kling_billing": state.billing, "fingerprint": fp, "mode": self.folder.mode,
+            "usd": task.get("usd", 0.0), "bytes": path.stat().st_size, "run_id": self.run_id,
+            "made_at": _iso(self.clock()),
+        })
+        self.folder.task_file(node.id).unlink(missing_ok=True)
+        self.out.made_clips.append(node.id)
+        self.say(f"  saved {self.folder.rel(path)} ({path.stat().st_size // 1024} KB)")
         return True
 
-    def _kling_image(self, path: Path | None) -> str:
+    def _image_b64(self, path: Path | None, limit: int) -> str:
         if path is None or not path.is_file():
             raise ValueError("the still for this clip is missing")
         data = path.read_bytes()
-        if len(data) > self.catalog.kling_image_max_bytes:
-            data = _to_jpeg(path, self.catalog.kling_image_max_bytes)
+        if len(data) > limit:
+            data = _to_jpeg(path, limit)
         return base64.b64encode(data).decode("ascii")
 
 
+def clip_label(clip) -> str:
+    return f"{clip.resolution}, {clip.duration} s, {'audio' if clip.audio else 'silent'}"
+
+
 def _to_jpeg(path: Path, limit: int) -> bytes:
-    """Kling takes images up to 10 MB: re-encode a large still as JPEG (ffmpeg or macOS sips)."""
+    """Re-encode a still that is over Kling's size limit as JPEG (ffmpeg or macOS sips)."""
     with tempfile.TemporaryDirectory(prefix="genvideo-") as tmp:
         out = Path(tmp) / "still.jpg"
         if shutil.which("ffmpeg"):
@@ -319,18 +393,22 @@ def _iso(t: float) -> str:
 
 def write_manifest(sl: ShotList, catalog: Catalog, folder: VideoFolder, outcome: Outcome | None,
                    clock: Callable[[], float], run_id: str = "") -> Path:
+    approvals = folder.approvals()
     shots = []
     for node_id in sl.shot_order:
         node = sl.nodes[node_id]
         still = folder.still_file(node.role, node_id)
         clip = folder.clip_file(node_id)
+        approved = bool(still) and (approvals.get(node_id) or {}).get("sha256") == sha256_file(still)
         shots.append({
             "id": node_id,
             "beat_ids": node.beat_ids,
             "note": node.note,
             "still": folder.rel(still),
+            "still_approved": approved if folder.mode == MODE_LIVE else None,
             "clip": folder.rel(clip) if clip.is_file() else "",
             "clip_seconds": node.clip.duration if node.clip else 0,
+            "clip_audio": node.clip.audio if node.clip else False,
             "clip_pending_task": folder.task_file(node_id).is_file(),
         })
     refs = [{"id": n.id, "still": folder.rel(folder.still_file("reference", n.id)), "note": n.note}
@@ -355,6 +433,7 @@ def write_manifest(sl: ShotList, catalog: Catalog, folder: VideoFolder, outcome:
             "estimated_usd": outcome.spent_usd,
             "made_stills": outcome.made_stills,
             "made_clips": outcome.made_clips,
+            "clips_waiting_for_still_approval": outcome.held,
             "problems": [{"id": i, "step": s, "message": m} for i, s, m in outcome.problems],
             "pending_kling_tasks": [{"id": i, "task_id": t} for i, t in outcome.pending],
             "stopped_for_budget": outcome.stopped_for_budget,
