@@ -9,7 +9,10 @@ The scanner looks for:
 - API keys and tokens
 - bot UUIDs
 - actual YouTube Studio revenue or earnings
-- per-video watch time and other Studio-only metrics in docs/data.json
+- per-video watch time, per-video subscribers and other Studio-only metrics
+  in docs/data.json
+- a private Studio snapshot written by scripts/studio_analytics.py (its
+  marker key set to true), in any file
 
 Channel-level YouTube Analytics watch-hour totals in docs/data.json are
 explicitly allowed. Secrets, tokens, emails, PII, revenue, and earnings stay
@@ -153,7 +156,14 @@ PER_VIDEO_STUDIO_KEYS = (
     "impressions",
     "click_through_rate",
     "ctr",
+    "subscribersGained",
+    "subscribersLost",
+    "subscribers_gained",
+    "subscribers_lost",
+    "net_subscribers",
 )
+# scripts/studio_analytics.py marks every private snapshot with this key.
+PRIVATE_SNAPSHOT_RE = re.compile(r'"content_studio_private_snapshot"\s*:\s*true\b')
 ACTUAL_STUDIO_MONEY_KEYS = (
     "revenue_usd",
     "shorts_rpm_usd",
@@ -414,6 +424,16 @@ def scan_text(path: str, text: str) -> list[Finding]:
                     Finding(path, line_no, "bot_uuid", f"uuid-like identifier {redact(value)}")
                 )
 
+        if PRIVATE_SNAPSHOT_RE.search(line):
+            findings.append(
+                Finding(
+                    path,
+                    line_no,
+                    "studio_metric",
+                    "private YouTube Studio snapshot; it belongs in the private folder, never in this repo",
+                )
+            )
+
         revenue_match = ACTUAL_REVENUE_RE.search(line)
         if revenue_match:
             findings.append(
@@ -445,7 +465,8 @@ def scan_data_json(path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    for video in data.get("videos") or []:
+    uploads = (data.get("analytics") or {}).get("uploads") or []
+    for video in [*(data.get("videos") or []), *(uploads if isinstance(uploads, list) else [])]:
         if not isinstance(video, dict):
             continue
         video_id = video.get("id") or "unknown"

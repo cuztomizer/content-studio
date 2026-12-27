@@ -341,6 +341,33 @@ class CheckPrivacyTests(unittest.TestCase):
         self.assertEqual(len(findings), 1)
         self.assertEqual(findings[0].kind, "studio_metric")
 
+    def test_per_video_subscribers_in_data_json_are_rejected(self):
+        payload = {
+            "videos": [{"id": "vid1", "subscribers_gained": 4, "subscribers_lost": None}],
+            "analytics": {"uploads": [{"id": "vid2", "subscribersGained": 3}]},
+            "monetization": {"channels": []},
+            "revenue": {"channels": []},
+        }
+        findings = check_privacy.scan_text("docs/data.json", json.dumps(payload))
+        self.assertEqual(len(findings), 2)
+        self.assertTrue(all(finding.kind == "studio_metric" for finding in findings))
+
+    def test_null_per_video_subscribers_in_data_json_are_allowed(self):
+        payload = {
+            "videos": [{"id": "vid1", "subscribers_gained": None, "net_subscribers": None}],
+            "monetization": {"channels": []},
+            "revenue": {"channels": []},
+        }
+        self.assertEqual(check_privacy.scan_text("docs/data.json", json.dumps(payload)), [])
+
+    def test_private_studio_snapshot_is_rejected_anywhere(self):
+        marker = "content_studio" + "_private_snapshot"
+        snapshot = json.dumps({marker: True, "channels": {}}, indent=1)
+        for path in ("docs/studio.json", "handoffs/notes.json", "notes/anything.txt"):
+            findings = check_privacy.scan_text(path, snapshot)
+            self.assertEqual([finding.kind for finding in findings], ["studio_metric"], path)
+        self.assertEqual(check_privacy.scan_text("docs/x.json", json.dumps({marker: False})), [])
+
     def test_actual_studio_revenue_in_data_json_is_rejected(self):
         payload = {
             "videos": [],
