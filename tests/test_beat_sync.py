@@ -546,6 +546,109 @@ class ContactSheetLayoutTests(unittest.TestCase):
             self.assertGreater(rgb[0], 150, rgb)
 
 
+def decode_gray(path: Path) -> tuple[int, int, bytes]:
+    width, height = beat_sync.video_size(path)
+    result = subprocess.run(
+        ["ffmpeg", "-v", "error", "-i", str(path), "-f", "rawvideo", "-pix_fmt", "gray", "-"],
+        capture_output=True,
+        check=True,
+    )
+    return width, height, result.stdout
+
+
+def bright_in(image: tuple[int, int, bytes], x0: int, x1: int, y0: int, y1: int) -> int:
+    """Count near-white pixels in the box [x0, x1) x [y0, y1) of a grey image."""
+    width, _height, raw = image
+    return sum(
+        1
+        for y in range(y0, y1)
+        for value in raw[y * width + x0 : y * width + x1]
+        if value > 200
+    )
+
+
+@requires_sheet_tools
+class CaptionRenderingTests(unittest.TestCase):
+    """The spoken line must be drawn, exactly, in the caption strip under the frame."""
+
+    TRICKY = "What if Doom's DMV ran Thor's license? 100% Doom: the end, [sic]; ok"
+    TILE_W, TILE_H = 240, 426
+
+    def _frame(self, folder: Path) -> Path:
+        frame = folder / "frame.png"
+        result = subprocess.run(
+            [
+                "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+                "-f", "lavfi", "-i", f"color=c=navy:s={self.TILE_W}x{self.TILE_H}",
+                "-frames:v", "1", str(frame),
+            ],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        return frame
+
+    def test_apostrophes_and_filter_characters_land_in_the_caption_strip(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            tile = folder / "tile.png"
+            beat_sync.render_tile(
+                self._frame(folder),
+                tile,
+                timestamp=1.5,
+                spoken=self.TRICKY,
+                tile_w=self.TILE_W,
+                tile_h=self.TILE_H,
+                font=beat_sync.find_font(),
+            )
+            lines = beat_sync.wrap_caption(self.TRICKY, beat_sync.caption_chars(self.TILE_W))
+            self.assertGreaterEqual(len(lines), 3)
+            gray = decode_gray(tile)
+            self.assertEqual(gray[0], self.TILE_W)
+            for index in range(len(lines)):
+                top = self.TILE_H + 6 + 20 * index
+                with self.subTest(caption_line=index + 1):
+                    self.assertGreater(bright_in(gray, 0, self.TILE_W, top, top + 18), 20)
+            strip = (self.TILE_H, gray[1])
+            # Nothing reaches the tile's right edge.
+            self.assertEqual(bright_in(gray, self.TILE_W - 4, self.TILE_W, *strip), 0)
+            # The frame below the timestamp is untouched navy: no text drawn over it.
+            rgb = decode_rgb(tile)
+            navy = pixel(rgb, self.TILE_W // 2, self.TILE_H // 2)
+            for y in range(40, self.TILE_H, 7):
+                for x in range(0, self.TILE_W, 5):
+                    got = pixel(rgb, x, y)
+                    self.assertTrue(
+                        all(abs(a - b) <= 6 for a, b in zip(got, navy)),
+                        f"pixel {x},{y} is {got}, frame is {navy}",
+                    )
+
+    def test_sheet_builds_in_a_folder_with_filter_characters_in_its_name(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            font_dir = root / "fonts, 'odd' [dir]; a:b"
+            font_dir.mkdir()
+            font = font_dir / "Studio Sans.ttf"
+            shutil.copyfile(beat_sync.find_font(), font)
+            build = root / "Doom's build, v2: [final]; ok"
+            build.mkdir()
+            data = load_json(FIXTURES / "valid_comic_beats.json")
+            data["beats"][0]["spoken"] = self.TRICKY
+            write_json(build / "beats.json", data)
+            make_video(build / "final.mp4", seconds=2.0)
+            result = subprocess.run(
+                [sys.executable, str(SHEET), "--build-dir", str(build)],
+                capture_output=True,
+                text=True,
+                check=False,
+                cwd=REPO_ROOT,
+                env={**os.environ, beat_sync.FONT_ENV: str(font)},
+            )
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            self.assertTrue((build / "sync_qa_sheet.png").exists())
+
+
 class SheetToolsTests(unittest.TestCase):
     """The sheet must explain a missing font or drawtext filter in plain words."""
 

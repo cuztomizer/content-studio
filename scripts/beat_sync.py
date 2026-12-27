@@ -618,17 +618,24 @@ def beat_timestamp(beat: dict[str, Any], duration: float, index: int, total: int
     return round(stamp, 3)
 
 
-def escape_drawtext(text: str) -> str:
-    return (
-        str(text)
-        .replace("\\", "\\\\")
-        .replace(":", "\\:")
-        .replace("'", "\\'")
-        .replace("%", "\\%")
-    )
+def filter_value(value: str) -> str:
+    """Escape one option value for an ffmpeg filtergraph.
+
+    ffmpeg unescapes twice: once when it splits the graph into filters (special:
+    backslash, quote, brackets, comma, semicolon) and once when it splits a filter's
+    options (special: backslash, quote, colon). Escape for the inner level first,
+    then the outer one. Used for file paths; caption text never goes into the graph.
+    """
+    inner = "".join("\\" + ch if ch in "\\':" else ch for ch in str(value))
+    return "".join("\\" + ch if ch in "\\'[],;" else ch for ch in inner)
 
 
-def wrap_caption(text: str, width: int = 34) -> list[str]:
+def caption_chars(tile_w: int) -> int:
+    """Characters per caption line that fit a tile at the 14 px caption size."""
+    return max(16, (tile_w - 16) // 8)
+
+
+def wrap_caption(text: str, width: int = 28) -> list[str]:
     words = str(text).split()
     if not words:
         return [""]
@@ -680,25 +687,37 @@ def render_tile(
     tile_h: int,
     font: Path,
 ) -> None:
-    caption_lines = wrap_caption(spoken)
+    """Draw one tile: the frame, its timestamp, and the spoken line under it.
+
+    The stamp and every caption line are written to text files and drawn with
+    drawtext's textfile option and expansion=none, so apostrophes, colons, commas,
+    brackets and percent signs in a script line are drawn as typed.
+    """
+    caption_lines = wrap_caption(spoken, caption_chars(tile_w))
     caption_h = 28 + (22 * len(caption_lines))
-    stamp = f"{timestamp:.2f}s"
+    text_dir = dest.parent
+    text_dir.mkdir(parents=True, exist_ok=True)
+
+    def text_file(suffix: str, text: str) -> str:
+        path = text_dir / f"{dest.stem}_{suffix}.txt"
+        path.write_text(text, encoding="utf-8")
+        return filter_value(str(path))
+
+    font_value = filter_value(str(font))
     filters = [
         f"scale={tile_w}:{tile_h}:force_original_aspect_ratio=decrease",
         f"pad={tile_w}:{tile_h}:(ow-iw)/2:(oh-ih)/2:black",
         f"pad={tile_w}:{tile_h + caption_h}:0:0:black",
         (
-            "drawtext="
-            f"fontfile={font}:text='{escape_drawtext(stamp)}':"
-            "x=8:y=8:fontsize=16:fontcolor=white:box=1:boxcolor=black@0.6"
+            f"drawtext=fontfile={font_value}:textfile={text_file('stamp', f'{timestamp:.2f}s')}:"
+            "expansion=none:x=8:y=8:fontsize=16:fontcolor=white:box=1:boxcolor=black@0.6"
         ),
     ]
     y = tile_h + 6
-    for line in caption_lines:
+    for number, line in enumerate(caption_lines):
         filters.append(
-            "drawtext="
-            f"fontfile={font}:text='{escape_drawtext(line)}':"
-            f"x=8:y={y}:fontsize=14:fontcolor=white"
+            f"drawtext=fontfile={font_value}:textfile={text_file(f'line{number}', line)}:"
+            f"expansion=none:x=8:y={y}:fontsize=14:fontcolor=white"
         )
         y += 20
     result = run_cmd(
