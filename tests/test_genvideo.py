@@ -751,6 +751,23 @@ class RunTests(unittest.TestCase):
         folder = VideoFolder(self.out, "test-video", MODE_LIVE, Redactor())
         self.assertAlmostEqual(folder.spent_usd(MODE_LIVE), STILLS_USD + 3.00, msg="the failed clip is booked back")
 
+    def test_booking_back_a_task_an_earlier_run_paid_keeps_this_runs_spend_at_zero(self):
+        raw = raw_shotlist()
+        raw["shots"][0]["clip"]["prompt"] = "[[fake-fail]] push in"
+        self.shotlist = write_shotlist(self.tmp, raw)
+        self.make_and_approve_stills()
+        self.svc.polls_until_done = 10_000
+        code, text = self.cli("run", "--live", "--approve-usd", f"{CLIPS_USD}", "--wait-minutes", "1")
+        self.assertIn("still running at Kling", text)
+        self.svc.polls_until_done = 0
+        code, text = self.cli("run", "--live", "--approve-usd", "0")
+        self.assertIn("Kling task failed", text)
+        self.assertIn("estimated spend $0.00", text)
+        manifest = json.loads((self.out / "test-video" / "manifest.json").read_text())
+        self.assertEqual(manifest["last_run"]["estimated_usd"], 0.0)
+        folder = VideoFolder(self.out, "test-video", MODE_LIVE, Redactor())
+        self.assertAlmostEqual(folder.spent_usd(MODE_LIVE), STILLS_USD + 3.00, msg="the ledger still books it back")
+
     def test_busy_kling_is_retried_without_charge(self):
         self.make_and_approve_stills()
         self.svc.busy_creates = 2

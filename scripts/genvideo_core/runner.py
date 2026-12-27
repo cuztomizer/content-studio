@@ -44,6 +44,16 @@ class BudgetStop(RuntimeError):
 
 
 @dataclass
+class _Flight:
+    """A Kling task this run is waiting for."""
+    node: object
+    fp: str
+    began: float
+    usd: float
+    charged_here: bool  # False for a task an earlier run paid for (resumed)
+
+
+@dataclass
 class Outcome:
     made_stills: list = field(default_factory=list)
     made_clips: list = field(default_factory=list)
@@ -91,9 +101,12 @@ class Runner:
         self.out.spent_usd = round(self.out.spent_usd + usd, 4)
         self._ledger(node_id, step, model, usd, extra)
 
-    def _refund(self, node_id: str, model: str, usd: float, why: str) -> None:
-        self.out.spent_usd = round(self.out.spent_usd - usd, 4)
-        self._ledger(node_id, "clip refund", model, -usd, {"why": why})
+    def _refund(self, node_id: str, step: str, model: str, usd: float, why: str, this_run: bool = True) -> None:
+        """Book back a charge that was not billed. The ledger row is always written, so
+        totals across runs stay right; this run's spend drops only for its own charges."""
+        if this_run:
+            self.out.spent_usd = round(self.out.spent_usd - usd, 4)
+        self._ledger(node_id, f"{step} refund", model, -usd, {"why": why})
 
     def _ledger(self, node_id, step, model, usd, extra=None) -> None:
         row = {"run_id": self.run_id, "time": _iso(self.clock()), "mode": self.folder.mode, "id": node_id,
@@ -220,7 +233,7 @@ class Runner:
             queue.append([node, item, 0])  # node, plan item, busy retries so far
         if not queue:
             return
-        inflight: dict = {}  # task id -> (node, fingerprint, began, usd)
+        inflight: dict = {}  # task id -> _Flight
         no_funds = False
         while queue or inflight:
             while queue and len(inflight) < self.parallel and not no_funds:
@@ -244,7 +257,8 @@ class Runner:
                                  "no more clips this run.")
                     continue
                 if started:
-                    inflight[started[0]] = (node, started[1], self.clock(), started[2])
+                    task_id, fp, usd, charged_here = started
+                    inflight[task_id] = _Flight(node, fp, self.clock(), usd, charged_here)
             if no_funds:
                 for node, _item, _tries in queue:
                     self.out.problems.append((node.id, "clip", "not started: the Kling account has no units"))
@@ -257,11 +271,11 @@ class Runner:
             self._poll(inflight)
 
     def _start_clip(self, node, item, known: dict):
-        """Create (or resume) a Kling task. Returns (task id, fingerprint, usd) or None."""
+        """Create (or resume) a Kling task. Returns (task id, fingerprint, usd, charged here) or None."""
         if item.status == RESUME:
             self.say(f"shot {node.id}: collecting Kling task {item.task_id}, already paid")
             task = self.folder.read_json(self.folder.task_file(node.id)) or {}
-            return item.task_id, item.fp, float(task.get("usd", 0.0))
+            return item.task_id, item.fp, float(task.get("usd", 0.0)), False
         clip = node.clip
         model = self.catalog.clip_models[clip.model]
         start_path = self.folder.still_file(node.role, node.id)
@@ -287,7 +301,7 @@ class Runner:
         try:
             task_id = self.kling.create(model.api_model, body)
         except ClipApiError:
-            self._refund(node.id, clip.model, usd, "Kling did not accept the task")
+            self._refund(node.id, "clip", clip.model, usd, "Kling did not accept the task")
             raise
         except (NetworkError, HttpError) as exc:
             # The answer may be lost after Kling accepted the task: look it up before giving up.
@@ -297,7 +311,7 @@ class Runner:
             except (ClipApiError, NetworkError, HttpError):
                 pass
             if found is None:
-                self._refund(node.id, clip.model, usd, "no task was created")
+                self._refund(node.id, "clip", clip.model, usd, "no task was created")
                 self.out.problems.append((node.id, "clip", f"could not reach Kling: {exc}"))
                 self.say(f"  could not reach Kling for {node.id}: {exc}")
                 return None
@@ -309,7 +323,7 @@ class Runner:
             "resolution": clip.resolution, "seconds": clip.duration, "audio": clip.audio, "usd": usd,
             "run_id": self.run_id, "created_at": _iso(self.clock()),
         })
-        return task_id, fp, usd
+        return task_id, fp, usd, True
 
     def _poll(self, inflight: dict) -> None:
         try:
@@ -317,21 +331,23 @@ class Runner:
         except (ClipApiError, NetworkError, HttpError) as exc:
             self.say(f"  checking Kling failed ({exc}); will check again")
             states = {}
-        for task_id, (node, fp, began, usd) in list(inflight.items()):
+        for task_id, flight in list(inflight.items()):
+            node = flight.node
             state = states.get(task_id)
             if state is not None and state.status == DONE:
-                if self._save_clip(node, fp, task_id, state):
+                if self._save_clip(node, flight.fp, task_id, state):
                     del inflight[task_id]
                     continue
             elif state is not None and state.status == FAILED:
                 self.folder.task_file(node.id).unlink(missing_ok=True)
-                self._refund(node.id, node.clip.model, usd, "Kling does not charge for a failed clip")
+                self._refund(node.id, "clip", node.clip.model, flight.usd, "Kling does not charge for a failed clip",
+                             this_run=flight.charged_here)
                 reason = state.message or "no reason given"
                 self.out.problems.append((node.id, "clip", f"Kling task failed: {reason}"))
                 self.say(f"  Kling could not make {node.id}: {reason}")
                 del inflight[task_id]
                 continue
-            if self.clock() - began >= self.wait_seconds:
+            if self.clock() - flight.began >= self.wait_seconds:
                 self.out.pending.append((node.id, task_id))
                 self.say(f"  {node.id} is still running at Kling (task {task_id}). Run again later to collect "
                          "it; it will not be paid for twice.")
