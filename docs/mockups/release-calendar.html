@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Release Calendar</title>
+<style>
+/* One calendar for every channel. Phone: a day-by-day agenda with a filter sheet. Computer: the agenda or a
+   channel-by-day week grid around today. The page only draws calendar.json; every rule lives in the builder. */
+:root {
+  --bg: #0b0f17; --panel: #121826; --panel2: #182033; --text: #e6eaf2; --muted: #8b95a8; --line: #243049;
+  --accent: #8f74ff; --accent-ink: #0b0f17; --link: #5fd8ee;
+  --ok: #34c77b; --ok-bg: #12301f; --sched: #5fd8ee; --sched-bg: #0f2a33; --plan: #b9a6ff; --plan-bg: #221b3d;
+  --hold: #f5b54a; --hold-bg: #33260e; --late: #ff9f5a; --late-bg: #3a2210; --miss: #ff6b6b; --miss-bg: #3a1618;
+  --open: #8b95a8; --open-bg: #182033;
+  --font: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --hdr: 0px;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #f5f7fb; --panel: #ffffff; --panel2: #eef2f9; --text: #0f172a; --muted: #566174; --line: #d9e0ec;
+    --accent: #5b3df5; --accent-ink: #ffffff; --link: #0b6e86;
+    --ok: #0f7542; --ok-bg: #e3f5ea; --sched: #0b6e86; --sched-bg: #e0f3f8; --plan: #5b3df5; --plan-bg: #ece8ff;
+    --hold: #8a5000; --hold-bg: #fdf0d9; --late: #a04400; --late-bg: #ffeadb; --miss: #c42828; --miss-bg: #fde6e6;
+    --open: #566174; --open-bg: #eef2f9;
+    color-scheme: light;
+  }
+}
+:root[data-theme="light"] {
+  --bg: #f5f7fb; --panel: #ffffff; --panel2: #eef2f9; --text: #0f172a; --muted: #566174; --line: #d9e0ec;
+  --accent: #5b3df5; --accent-ink: #ffffff; --link: #0b6e86;
+  --ok: #0f7542; --ok-bg: #e3f5ea; --sched: #0b6e86; --sched-bg: #e0f3f8; --plan: #5b3df5; --plan-bg: #ece8ff;
+  --hold: #8a5000; --hold-bg: #fdf0d9; --late: #a04400; --late-bg: #ffeadb; --miss: #c42828; --miss-bg: #fde6e6;
+  --open: #566174; --open-bg: #eef2f9;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--text); font-family: var(--font); font-size: 15px; line-height: 1.45; }
+body.locked { overflow: hidden; }
+a { color: var(--link); }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.num { font-variant-numeric: tabular-nums; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Header: sticky on a computer, static on a phone so the list gets the screen. */
+header.top { background: var(--bg); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top, 0px); }
+@media (min-width: 721px) { header.top { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 94%, transparent); backdrop-filter: blur(10px); } }
+header.top .wrap { padding-block: 10px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.bar { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.bar h1 { margin: 0; font-size: 1.15rem; letter-spacing: -0.01em; white-space: nowrap; }
+.bar .tz { color: var(--muted); font-size: .82rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.bar .spacer { flex: 1; }
+.btn { background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; min-height: 40px; cursor: pointer; white-space: nowrap; }
+.btn:hover { border-color: var(--muted); }
+.btn.on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--panel2)); }
+.btn .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); margin-left: 6px; vertical-align: middle; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; flex: none; }
+.seg button { background: transparent; border: 0; padding: 8px 14px; min-height: 40px; cursor: pointer; color: var(--muted); }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; min-height: 36px; cursor: pointer; font-size: .85rem; color: var(--muted); white-space: nowrap; }
+.chip[aria-pressed="true"] { color: var(--text); border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--panel)); }
+.chip .n { color: var(--muted); margin-left: 4px; }
+.desk { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.active-filter { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; color: var(--muted); font-size: .82rem; }
+.active-filter[hidden] { display: none; }
+.active-filter button { background: none; border: 0; color: var(--link); cursor: pointer; padding: 6px 4px; min-height: 44px; min-width: 44px; }
+@media (max-width: 720px) { .desk, .only-desk { display: none !important; } }
+@media (max-width: 430px) { .bar .tz { display: none; } }
+@media (min-width: 721px) { .only-phone { display: none !important; } }
+
+/* Mock-up note and summary */
+details.note { margin: 12px 0 0; border: 1px dashed var(--line); border-radius: 10px; color: var(--muted); font-size: .84rem; }
+details.note summary { padding: 9px 12px; cursor: pointer; min-height: 40px; }
+details.note summary b { color: var(--text); }
+details.note p { margin: 0; padding: 0 12px 10px; }
+.summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+.tile { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; min-width: 0; text-align: left; cursor: pointer; display: grid; gap: 2px; }
+.tile:hover { border-color: var(--muted); }
+.tile .l { color: var(--muted); font-size: .74rem; text-transform: uppercase; letter-spacing: .07em; }
+.tile .v { font-size: 1.3rem; font-weight: 700; }
+.tile .s { color: var(--muted); font-size: .82rem; overflow-wrap: anywhere; }
+@media (max-width: 900px) { .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .summary { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin-top: 10px; }
+  .summary::-webkit-scrollbar { display: none; }
+  .tile { flex: none; padding: 7px 12px; border-radius: 999px; display: flex; gap: 6px; align-items: baseline; min-height: 40px; }
+  .tile .l { font-size: .72rem; letter-spacing: .04em; }
+  .tile .v { font-size: .95rem; }
+  .tile .s { display: none; }
+}
+
+/* Day strip */
+.strip { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin-top: 12px; padding-bottom: 2px; }
+.strip::-webkit-scrollbar { display: none; }
+.daybtn { flex: none; width: 66px; min-height: 60px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 5px 4px; cursor: pointer; display: grid; justify-items: center; gap: 0; }
+.daybtn .dw { font-size: .7rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.daybtn .dd { font-size: 1.02rem; font-weight: 700; }
+.daybtn .dc { font-size: .68rem; color: var(--muted); }
+.daybtn[aria-current="date"] { border-color: var(--accent); }
+.daybtn[aria-current="date"] .dw { color: var(--accent); }
+.daybtn.miss .dc { color: var(--miss); }
+
+/* Agenda */
+main { padding-bottom: 56px; }
+.day { margin-top: 16px; }
+.dayhead { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 8px 0 6px; display: flex; align-items: baseline; gap: 10px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+@media (min-width: 721px) { .dayhead { top: var(--hdr); } }
+.dayhead h2 { margin: 0; font-size: 1rem; }
+.dayhead .tag { font-size: .72rem; font-weight: 700; color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 1px 8px; }
+.dayhead .cnt { color: var(--muted); font-size: .82rem; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows > li { border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent); }
+.rowbtn { appearance: none; background: none; border: 0; font: inherit; color: inherit; text-align: left; display: grid; grid-template-columns: 70px minmax(0, 1fr) auto; gap: 1px 10px; align-items: start; width: 100%; padding: 9px 4px 9px 0; min-height: 44px; cursor: pointer; }
+.rowbtn:hover { background: color-mix(in srgb, var(--panel) 70%, transparent); }
+.rowbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.rowbtn .t { font-family: var(--mono); font-size: .84rem; padding-top: 1px; grid-row: 1; }
+.rowbtn .t.allday { font-family: var(--font); font-size: .76rem; color: var(--muted); }
+.rowbtn .l1 { display: flex; gap: 6px; align-items: center; min-width: 0; font-size: .8rem; color: var(--muted); grid-column: 2; grid-row: 1; padding-top: 1px; }
+.rowbtn .pillcell { grid-column: 3; grid-row: 1; justify-self: end; }
+.rowbtn .title { grid-column: 2 / 4; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rowbtn .title.empty { font-weight: 400; color: var(--muted); font-style: italic; }
+.rowbtn .title.hidden { font-weight: 400; color: var(--muted); }
+.rowbtn .ex { grid-column: 2 / 4; color: var(--muted); font-size: .8rem; overflow-wrap: anywhere; }
+.rowbtn .ex.warn { color: var(--hold); }
+@media (min-width: 721px) { .rowbtn .title { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; } }
+.code { font-family: var(--mono); font-size: .72rem; font-weight: 700; letter-spacing: .03em; color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; }
+.fmt { font-size: .72rem; border-radius: 6px; padding: 0 6px; background: var(--panel2); color: var(--muted); white-space: nowrap; }
+.pill { display: inline-flex; align-items: center; gap: 5px; border-radius: 999px; padding: 2px 9px 2px 6px; font-size: .76rem; font-weight: 600; white-space: nowrap; }
+.pill svg, .mini svg { width: 14px; height: 14px; flex: none; }
+.s-published { color: var(--ok); background: var(--ok-bg); }
+.s-scheduled { color: var(--sched); background: var(--sched-bg); }
+.s-planned { color: var(--plan); background: var(--plan-bg); }
+.s-held { color: var(--hold); background: var(--hold-bg); }
+.s-late { color: var(--late); background: var(--late-bg); }
+.s-missed { color: var(--miss); background: var(--miss-bg); }
+.s-open, .s-taken_down { color: var(--open); background: var(--open-bg); }
+.openrow { display: flex; gap: 8px; align-items: center; padding: 8px 0; color: var(--muted); font-size: .84rem; min-height: 44px; flex-wrap: wrap; }
+.openrow svg { width: 14px; height: 14px; color: var(--open); }
+.openrow button { background: none; border: 0; color: var(--link); cursor: pointer; padding: 6px 4px; min-height: 40px; min-width: 44px; }
+.earlier { margin-top: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+.earlier > button { width: 100%; text-align: left; background: none; border: 0; padding: 12px 14px; min-height: 48px; cursor: pointer; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.earlier > button .caret { transition: transform .15s; display: inline-block; }
+.earlier[data-open="true"] > button .caret { transform: rotate(90deg); }
+.earlier .inner { padding: 0 14px 6px; }
+.empty-day { color: var(--muted); font-size: .85rem; padding: 10px 0; }
+.box { margin-top: 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 12px 14px; }
+.box h2 { margin: 0 0 6px; font-size: .95rem; }
+.box ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.box li { font-size: .86rem; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.box .m { color: var(--muted); font-size: .8rem; }
+
+/* Week grid (computer) */
+.weeknav { display: flex; gap: 8px; align-items: center; margin-top: 14px; }
+.weeknav .btn { min-width: 44px; }
+.gridwrap { margin-top: 10px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+table.week { border-collapse: collapse; width: 100%; min-width: 980px; table-layout: fixed; }
+.week th, .week td { border-bottom: 1px solid var(--line); border-right: 1px solid color-mix(in srgb, var(--line) 60%, transparent); vertical-align: top; padding: 7px; }
+.week thead th { background: var(--panel2); font-size: .8rem; text-align: left; font-weight: 600; }
+.week thead th.today { box-shadow: inset 0 -3px 0 var(--accent); }
+.week thead th .cnt { display: block; color: var(--muted); font-weight: 400; font-size: .74rem; }
+.week th.chn { text-align: left; font-size: .84rem; font-weight: 600; }
+.week th.chn .st { display: block; color: var(--muted); font-weight: 400; font-size: .74rem; }
+.week td.today { background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.cellitems { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; }
+.mini { min-width: 0; overflow: hidden; display: flex; gap: 4px; align-items: center; font-size: .74rem; border-radius: 6px; padding: 2px 5px; cursor: pointer; border: 0; text-align: left; width: 100%; min-height: 28px; }
+.mini .mt { font-family: var(--mono); flex: none; }
+.mini .mo { font-family: var(--mono); flex: none; font-weight: 700; }
+.mini .mx { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.quiet td { color: var(--muted); font-size: .84rem; }
+
+.legend { display: flex; gap: 8px 12px; flex-wrap: wrap; margin-top: 18px; color: var(--muted); font-size: .8rem; align-items: center; }
+
+/* Sheets: bottom sheet on a phone, side panel on a computer */
+.scrim { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 40; }
+.sheet { position: fixed; z-index: 41; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 20px 60px rgba(0,0,0,.35); overflow-y: auto; overscroll-behavior: contain; }
+@media (min-width: 721px) { .sheet { top: 16px; right: 16px; bottom: 16px; width: 420px; border-radius: 16px; } }
+@media (max-width: 720px) { .sheet { left: 0; right: 0; bottom: 0; max-height: 86vh; border-radius: 18px 18px 0 0; padding-bottom: env(safe-area-inset-bottom, 0px); } }
+.sheet .grab { width: 40px; height: 4px; border-radius: 2px; background: var(--line); margin: 8px auto 0; }
+@media (min-width: 721px) { .sheet .grab { display: none; } }
+.sheet .in { padding: 12px max(18px, env(safe-area-inset-left, 0px)) 18px max(18px, env(safe-area-inset-right, 0px)); display: grid; gap: 12px; }
+.sheet .head { display: flex; gap: 10px; align-items: flex-start; }
+.sheet h3 { margin: 0; font-size: 1.08rem; overflow-wrap: anywhere; flex: 1; padding-top: 6px; }
+.sheet h4 { margin: 4px 0 0; font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .07em; font-weight: 600; }
+.kv { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 6px 12px; font-size: .88rem; margin: 0; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; overflow-wrap: anywhere; }
+.roomcard { border: 1px solid var(--line); border-radius: 12px; padding: 12px; background: var(--panel2); font-size: .86rem; display: grid; gap: 4px; }
+.roomcard .l { color: var(--muted); font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; }
+.roomcard .m { color: var(--muted); }
+.radio { display: grid; gap: 6px; }
+.radio button { text-align: left; background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; min-height: 44px; cursor: pointer; }
+.radio button[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--panel2)); }
+.radio button .m { display: block; color: var(--muted); font-size: .8rem; }
+.chlist { display: grid; gap: 0; }
+.chlist button { display: grid; grid-template-columns: 22px 56px minmax(0, 1fr); gap: 8px; align-items: center; text-align: left; background: none; border: 0; border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent); padding: 8px 0; min-height: 44px; cursor: pointer; }
+.chlist .box2 { width: 18px; height: 18px; border: 1.5px solid var(--muted); border-radius: 5px; display: grid; place-items: center; font-size: 12px; }
+.chlist button[aria-pressed="true"] .box2 { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.chlist .m { display: block; color: var(--muted); font-size: .78rem; }
+.sheetfoot { display: flex; gap: 8px; justify-content: flex-end; position: sticky; bottom: 0; background: var(--panel); padding: 10px 0 2px; }
+
+@media (pointer: coarse) { .btn, .chip, .seg button, .mini, .daybtn { min-height: 44px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-published" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="currentColor" opacity=".2"/><path d="M4.5 8.2l2.3 2.3 4.7-4.9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-scheduled" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4.6V8l2.4 1.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-planned" viewBox="0 0 16 16"><path d="M8 1.8l6.2 6.2L8 14.2 1.8 8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-held" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.4 5.4v5.2M9.6 5.4v5.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-late" viewBox="0 0 16 16"><path d="M8 1.6l6.6 11.6H1.4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 6v3.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="11.3" r=".95" fill="currentColor"/></symbol>
+  <symbol id="i-missed" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5.7 5.7l4.6 4.6M10.3 5.7l-4.6 4.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-open" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2.6 2.2"/></symbol>
+  <symbol id="i-taken_down" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.8 12.2l8.4-8.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <div class="bar">
+      <h1>Release calendar</h1>
+      <span class="tz" id="tz"></span>
+      <span class="spacer"></span>
+      <div class="seg only-desk" role="group" aria-label="View">
+        <button type="button" id="v-agenda" data-key="v-agenda" aria-pressed="true">Agenda</button>
+        <button type="button" id="v-week" data-key="v-week" aria-pressed="false">Week</button>
+      </div>
+      <button type="button" class="btn" id="today-btn" data-key="today">Today</button>
+      <button type="button" class="btn" id="filter-btn" data-key="filter" aria-haspopup="dialog">Filter</button>
+    </div>
+    <div class="desk" id="desk-controls"></div>
+    <div class="active-filter only-phone" id="active-filter" hidden></div>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <details class="note" id="note">
+    <summary><b>Mock-up with sample data.</b> <span id="note-short"></span></summary>
+    <p id="note-long"></p>
+  </details>
+  <section class="summary" id="summary" aria-label="Summary"></section>
+  <div id="agenda"></div>
+  <div id="weekview" hidden></div>
+  <div id="after"></div>
+  <div class="legend" id="legend" aria-label="What the statuses mean"></div>
+</main>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden><div class="grab" aria-hidden="true"></div><div class="in" id="sheet-in"></div></aside>
+
+<script type="application/json" id="calendar-data">{"schema_version":"0.2.0-mockup","as_of":"2026-12-27T02:20:36Z","time_zone":"America/New_York","window":{"from":"2026-12-20","to":"2027-01-02"},"sources":[{"id":"youtube_public","label":"YouTube public feed (docs/data.json)","as_of":"2026-12-27T02:20:36Z"},{"id":"slot_rule","label":"Slot rule (channel.json cadence, counted from Dec 22)"},{"id":"ledger","label":"Paired ledger (docs/marvel_paired_pipeline.json)","as_of":"2026-12-26"},{"id":"youtube_studio","label":"Scheduled uploads in YouTube Studio (private read; sample here)"}],"groups":[{"id":"marvel","label":"Marvel"},{"id":"originals","label":"Originals"},{"id":"ambience","label":"Ambience and music"},{"id":"history","label":"History"},{"id":"brands","label":"Brands"}],"channels":[{"key":"multiverse-what-ifs","code":"MWI","name":"Multiverse What Ifs","group":"marvel","status":"active","status_note":"","platforms":[{"platform":"youtube","tracked":"public_feed"}],"slot_rule":{"short_slots_local":["07:00","17:00"],"long_per_day":1,"min_gap_hours":8,"counting_from":"2026-12-22","source":"channel.json cadence (main)"}},{"key":"comics-lane-truth","code":"CLT","name":"Comics Lane Truth","group":"marvel","status":"active","status_note":"","platforms":[{"platform":"youtube","tracked":"public_feed"}],"slot_rule":{"short_slots_local":["07:00","17:00"],"long_per_day":1,"min_gap_hours":8,"counting_from":"2026-12-22","source":"channel.json cadence (main)"}},{"key":"multiverso-que-pasaria-si","code":"MQPS","name":"Multiverso ¿Qué Pasaría Si?","group":"marvel","status":"active","status_note":"Spanish version of each What-If, after the English one is out","platforms":[{"platform":"youtube","tracked":"public_feed"}],"slot_rule":{"short_slots_local":["07:00","17:00"],"long_per_day":1,"min_gap_hours":8,"counting_from":"2026-12-22","source":"channel.json cadence (main)"}},{"key":"crossover-clash","code":"CC","name":"Crossover Clash","group":"marvel","status":"halted","status_note":"Halted for a format overhaul (Dec 25 roster); data.json still says Active","platforms":[{"platform":"youtube","tracked":"public_feed"}],"slot_rule":null},{"key":"nuvo-cuts","code":"NUVO","name":"Nuvo Cuts","group":"originals","status":"active","status_note":"Rebranded Dec 26 (handbook); data.json still says On hold; no slot rule yet","platforms":[{"platform":"youtube","tracked":"public_feed"}],"slot_rule":null},{"key":"what-if-you","code":"WIY","name":"What If You","group":"originals","status":"planned","status_note":"Planned: Mon, Wed and Fri at noon","platforms":[{"platform":"youtube","tracked":"none"}],"slot_rule":null},{"key":"streamer-clips","code":"SC","name":"Streamer Clips","group":"originals","status":"planned","status_note":"Planned","platforms":[{"platform":"youtube","tracked":"none"},{"platform":"tiktok","tracked":"none"},{"platform":"instagram","tracked":"none"}],"slot_rule":null},{"key":"untold-files","code":"UF","name":"Untold Files","group":"originals","status":"active","status_note":"No confirmed schedule","platforms":[{"platform":"instagram","tracked":"none"},{"platform":"x","tracked":"none"}],"slot_rule":null},{"key":"stillwater-after-dark","code":"SWAD","name":"StillWaterAfterDark","group":"ambience","status":"launching","status_note":"No slots counted yet: channel.json says 2 Shorts a day, the README says the Shorts only point to the long videos","platforms":[{"platform":"youtube","tracked":"public_feed"}],"slot_rule":null},{"key":"melodic","code":"MEL","name":"Melodic Sessions","group":"ambience","status":"launching","status_note":"Launching (PR #37)","platforms":[{"platform":"youtube","tracked":"none"}],"slot_rule":null},{"key":"serene-serenity-sounds","code":"SSS","name":"Serene Serenity Sounds","group":"ambience","status":"launching","status_note":"Launching (PR #38)","platforms":[{"platform":"youtube","tracked":"none"}],"slot_rule":null},{"key":"timeless-nocturne","code":"TN","name":"Timeless Nocturne","group":"ambience","status":"paused","status_note":"Paused","platforms":[{"platform":"youtube","tracked":"none"}],"slot_rule":null},{"key":"synapse","code":"SYN","name":"Synapse","group":"ambience","status":"paused","status_note":"Paused","platforms":[{"platform":"youtube","tracked":"none"}],"slot_rule":null},{"key":"mystic-retreat","code":"MR","name":"Mystic Retreat","group":"ambience","status":"paused","status_note":"Paused","platforms":[{"platform":"youtube","tracked":"none"}],"slot_rule":null},{"key":"mythic-sanctums","code":"MS","name":"Mythic Sanctums","group":"ambience","status":"planned","status_note":"Not created yet","platforms":[{"platform":"youtube","tracked":"none"}],"slot_rule":null},{"key":"flipped-classics","code":"FC","name":"Flipped Classics","group":"ambience","status":"terminated","status_note":"Terminated","platforms":[{"platform":"youtube","tracked":"public_feed"}],"slot_rule":null},{"key":"history-after-dark","code":"HAD","name":"History After Dark with Scarlett","group":"history","status":"paused","status_note":"Paused (Dec 25 roster); data.json still says Active","platforms":[{"platform":"youtube","tracked":"public_feed"},{"platform":"instagram","tracked":"none"},{"platform":"tiktok","tracked":"none"},{"platform":"x","tracked":"none"}],"slot_rule":null},{"key":"dumbest-day-in-history","code":"DDH","name":"Dumbest Day in History","group":"history","status":"planned","status_note":"Planned","platforms":[{"platform":"youtube","tracked":"none"}],"slot_rule":null},{"key":"unsolved-history","code":"UH","name":"Unsolved History","group":"history","status":"planned","status_note":"Planned","platforms":[{"platform":"youtube","tracked":"none"}],"slot_rule":null},{"key":"miami-moms","code":"MM","name":"Miami Moms","group":"brands","status":"onboarding","status_note":"Weekly events roundup planned","platforms":[{"platform":"instagram","tracked":"none"}],"slot_rule":null}],"entries":[{"id":"yt:b_y4Vr-v3ek","channel":"multiverse-what-ifs","format":"short","status":"published","day":"2026-12-20","at":"2026-12-20T12:00:16Z","title":"Red Hulk vs Doom on Battleworld?! #Shorts","title_public":true,"video_id":"b_y4Vr-v3ek","url":"https://www.youtube.com/shorts/b_y4Vr-v3ek","fp":"cfc5ff170d85e0d4","source":"youtube_public","flags":["before_counting"]},{"id":"yt:n15KaDiZT8M","channel":"multiverso-que-pasaria-si","format":"short","status":"published","day":"2026-12-20","at":"2026-12-20T13:25:08Z","title":"¿Red Hulk vs Doom en Battleworld? 🔥","title_public":true,"video_id":"n15KaDiZT8M","url":"https://www.youtube.com/shorts/n15KaDiZT8M","fp":"f9f5332591b8ac69","source":"youtube_public","flags":["before_counting"]},{"id":"yt:5M6tQriS3LQ","channel":"crossover-clash","format":"short","status":"published","day":"2026-12-20","at":"2026-12-20T13:28:34Z","title":"Spider-Man vs Batman: Who Wins? 💥","title_public":true,"video_id":"5M6tQriS3LQ","url":"https://www.youtube.com/shorts/5M6tQriS3LQ","fp":"6d6efada4a81e7da","source":"youtube_public","flags":[]},{"id":"yt:gal9mz0FYYo","channel":"multiverse-what-ifs","format":"short","status":"published","day":"2026-12-20","at":"2026-12-20T22:00:20Z","title":"Rune King Thor vs Doom?! #Shorts","title_public":true,"video_id":"gal9mz0FYYo","url":"https://www.youtube.com/shorts/gal9mz0FYYo","fp":"9401f55cfe4ee019","source":"youtube_public","flags":["before_counting"]},{"id":"yt:5bUdCvK4R2w","channel":"multiverse-what-ifs","format":"short","status":"published","day":"2026-12-21","at":"2026-12-21T12:00:09Z","title":"Doom vs the Beyonder: Secret Wars","title_public":true,"video_id":"5bUdCvK4R2w","url":"https://www.youtube.com/shorts/5bUdCvK4R2w","fp":"da11f29c267d05cb","source":"youtube_public","flags":["before_counting"]},{"id":"yt:Yru_FGKSw0I","channel":"multiverse-what-ifs","format":"short","status":"published","day":"2026-12-22","at":"2026-12-22T14:20:00Z","title":"Maestro vs God Emperor Doom! #Shorts","title_public":true,"video_id":"Yru_FGKSw0I","url":"https://www.youtube.com/shorts/Yru_FGKSw0I","fp":"2987d522a1399057","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-22T12:00:00Z","offset_minutes":140},{"id":"yt:kWJa6bBO7WM","channel":"multiverso-que-pasaria-si","format":"short","status":"published","day":"2026-12-22","at":"2026-12-22T14:22:13Z","title":"¡Superior Iron Man vs Doom?! 💀 #Shorts","title_public":true,"video_id":"kWJa6bBO7WM","url":"https://www.youtube.com/shorts/kWJa6bBO7WM","fp":"07cce87f93f2f29e","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-22T12:00:00Z","offset_minutes":142},{"id":"yt:2tOZDvqZtlM","channel":"crossover-clash","format":"short","status":"published","day":"2026-12-22","at":"2026-12-22T14:25:13Z","title":"Deadpool vs Deathstroke: Who Wins? 💥","title_public":true,"video_id":"2tOZDvqZtlM","url":"https://www.youtube.com/shorts/2tOZDvqZtlM","fp":"ace012c3c4d427b7","source":"youtube_public","flags":[]},{"id":"yt:elgpE_srxo4","channel":"multiverse-what-ifs","format":"long","status":"published","day":"2026-12-22","at":"2026-12-22T19:29:23Z","title":"What If the MCU Avengers Were Dropped Into Secret Wars? (Part 1)","title_public":true,"video_id":"elgpE_srxo4","url":"https://www.youtube.com/watch?v=elgpE_srxo4","fp":"2490142cdd08db4c","source":"youtube_public","flags":[],"slot":"long"},{"id":"yt:6GRAs-Bbb94","channel":"comics-lane-truth","format":"long","status":"published","day":"2026-12-22","at":"2026-12-22T20:23:08Z","title":"Secret Wars (2015) #1 Explained: The Day Marvel Died","title_public":true,"video_id":"6GRAs-Bbb94","url":"https://www.youtube.com/watch?v=6GRAs-Bbb94","fp":"4a35431f8abfad54","source":"youtube_public","flags":[],"slot":"long"},{"id":"yt:zFbQQkJUWTM","channel":"comics-lane-truth","format":"short","status":"published","day":"2026-12-22","at":"2026-12-22T20:49:16Z","title":"What Really Started Secret Wars?","title_public":true,"video_id":"zFbQQkJUWTM","url":"https://www.youtube.com/shorts/zFbQQkJUWTM","fp":"f8c517c77c12cc3a","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-22T12:00:00Z","offset_minutes":529},{"id":"yt:ijpb-8zcG0I","channel":"multiverse-what-ifs","format":"long","status":"published","day":"2026-12-22","at":"2026-12-22T21:41:22Z","title":"Secret Wars Prologue: Battleworld","title_public":true,"video_id":"ijpb-8zcG0I","url":"https://www.youtube.com/watch?v=ijpb-8zcG0I","fp":"788b1860f18e5d7a","source":"youtube_public","flags":[]},{"id":"yt:6eD2a4290ZE","channel":"multiverso-que-pasaria-si","format":"long","status":"published","day":"2026-12-22","at":"2026-12-22T21:44:53Z","title":"Secret Wars: Prólogo a Battleworld","title_public":true,"video_id":"6eD2a4290ZE","url":"https://www.youtube.com/watch?v=6eD2a4290ZE","fp":"732c6238f2e324a2","source":"youtube_public","flags":[],"slot":"long"},{"id":"yt:boRrz0CGaPA","channel":"crossover-clash","format":"long","status":"published","day":"2026-12-22","at":"2026-12-22T21:46:43Z","title":"Avengers vs Justice League: Who Wins?","title_public":true,"video_id":"boRrz0CGaPA","url":"https://www.youtube.com/watch?v=boRrz0CGaPA","fp":"cfe14b058c01413f","source":"youtube_public","flags":[]},{"id":"slot:comics-lane-truth:2026-12-22:short-2","channel":"comics-lane-truth","format":"short","status":"missed","day":"2026-12-22","at":"2026-12-22T22:00:00Z","slot":"short-2","slot_at":"2026-12-22T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"yt:e-4wco5E0cY","channel":"multiverso-que-pasaria-si","format":"short","status":"published","day":"2026-12-22","at":"2026-12-22T22:30:20Z","title":"¡Rune King Thor vs Doom?! ⚡ #Shorts","title_public":true,"video_id":"e-4wco5E0cY","url":"https://www.youtube.com/shorts/e-4wco5E0cY","fp":"883456fa4d13035f","source":"youtube_public","flags":[],"slot":"short-2","slot_at":"2026-12-22T22:00:00Z","offset_minutes":30},{"id":"yt:pNtQjploTr8","channel":"multiverse-what-ifs","format":"short","status":"published","day":"2026-12-22","at":"2026-12-22T22:30:26Z","title":"The Maker vs Doctor Doom (Part 1)","title_public":true,"video_id":"pNtQjploTr8","url":"https://www.youtube.com/shorts/pNtQjploTr8","fp":"7593e3d1eaed44e4","source":"youtube_public","flags":[],"slot":"short-2","slot_at":"2026-12-22T22:00:00Z","offset_minutes":30},{"id":"yt:pTj6FBYPHDQ","channel":"comics-lane-truth","format":"short","status":"published","day":"2026-12-23","at":"2026-12-23T14:45:29Z","title":"Welcome to Battleworld (Part 2)","title_public":true,"video_id":"pTj6FBYPHDQ","url":"https://www.youtube.com/shorts/pTj6FBYPHDQ","fp":"3dc4006148b49c42","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-23T12:00:00Z","offset_minutes":165},{"id":"yt:jSgvLiWqn_k","channel":"multiverso-que-pasaria-si","format":"short","status":"published","day":"2026-12-23","at":"2026-12-23T14:46:04Z","title":"¿El Maker vs Doctor Doom?","title_public":true,"video_id":"jSgvLiWqn_k","url":"https://www.youtube.com/shorts/jSgvLiWqn_k","fp":"b102b129927f7469","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-23T12:00:00Z","offset_minutes":166},{"id":"yt:VPfkfL6b7q4","channel":"comics-lane-truth","format":"long","status":"published","day":"2026-12-23","at":"2026-12-23T14:58:35Z","title":"SECRET WARS PART 2: God Emperor Doom","title_public":true,"video_id":"VPfkfL6b7q4","url":"https://www.youtube.com/watch?v=VPfkfL6b7q4","fp":"d49b1fb604310c58","source":"youtube_public","flags":[],"slot":"long"},{"id":"yt:il5y8u9Pekw","channel":"multiverse-what-ifs","format":"short","status":"published","day":"2026-12-23","at":"2026-12-23T15:10:51Z","title":"Doctor Doom Hosts an Open House?!","title_public":true,"video_id":"il5y8u9Pekw","url":"https://www.youtube.com/shorts/il5y8u9Pekw","fp":"f6c4f297d8d2a90c","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-23T12:00:00Z","offset_minutes":191},{"id":"yt:nvObMpmIJRE","channel":"stillwater-after-dark","format":"long","status":"published","day":"2026-12-23","at":"2026-12-23T21:53:54Z","title":"Cozy Christmas Chalet Fireplace | 3 Hours","title_public":true,"video_id":"nvObMpmIJRE","url":"https://www.youtube.com/watch?v=nvObMpmIJRE","fp":"e9a083d59e74b6a6","source":"youtube_public","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-23:short-2","channel":"multiverso-que-pasaria-si","format":"short","status":"missed","day":"2026-12-23","at":"2026-12-23T22:00:00Z","slot":"short-2","slot_at":"2026-12-23T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"yt:fsWdso-eUqg","channel":"multiverse-what-ifs","format":"short","status":"published","day":"2026-12-23","at":"2026-12-23T22:29:51Z","title":"What If Thanos Killed Doom? (Part 2)","title_public":true,"video_id":"fsWdso-eUqg","url":"https://www.youtube.com/shorts/fsWdso-eUqg","fp":"f1374b90966cfa41","source":"youtube_public","flags":["gap_under_8h"],"slot":"short-2","slot_at":"2026-12-23T22:00:00Z","offset_minutes":30,"gap_hours":7.3},{"id":"yt:TuOx6i7xtXc","channel":"comics-lane-truth","format":"short","status":"published","day":"2026-12-23","at":"2026-12-23T22:30:41Z","title":"Did Sinister Really Win?","title_public":true,"video_id":"TuOx6i7xtXc","url":"https://www.youtube.com/shorts/TuOx6i7xtXc","fp":"b97416dfc09c4af1","source":"youtube_public","flags":["gap_under_8h"],"slot":"short-2","slot_at":"2026-12-23T22:00:00Z","offset_minutes":31,"gap_hours":7.8},{"id":"slot:multiverse-what-ifs:2026-12-23:long","channel":"multiverse-what-ifs","format":"long","status":"missed","day":"2026-12-23","at":"2026-12-24T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-23:long","channel":"multiverso-que-pasaria-si","format":"long","status":"missed","day":"2026-12-23","at":"2026-12-24T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"yt:08Hy_DJ5k6Q","channel":"comics-lane-truth","format":"long","status":"published","day":"2026-12-24","at":"2026-12-24T15:40:07Z","title":"SECRET WARS PART 3: The Eye of Doom","title_public":true,"video_id":"08Hy_DJ5k6Q","url":"https://www.youtube.com/watch?v=08Hy_DJ5k6Q","fp":"4f598d64feb393a1","source":"youtube_public","flags":[],"slot":"long"},{"id":"yt:j6dBGFlnTmU","channel":"comics-lane-truth","format":"short","status":"published","day":"2026-12-24","at":"2026-12-24T15:44:34Z","title":"SECRET WARS PART 3: The Hidden Raft","title_public":true,"video_id":"j6dBGFlnTmU","url":"https://www.youtube.com/shorts/j6dBGFlnTmU","fp":"2e56a461b1fa93a5","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-24T12:00:00Z","offset_minutes":225},{"id":"yt:ghRLtht6IZo","channel":"multiverse-what-ifs","format":"short","status":"published","day":"2026-12-24","at":"2026-12-24T15:46:52Z","title":"Will Iron Man Meet Thanos's Fate?","title_public":true,"video_id":"ghRLtht6IZo","url":"https://www.youtube.com/shorts/ghRLtht6IZo","fp":"95e1888314996b77","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-24T12:00:00Z","offset_minutes":227},{"id":"yt:aokRPxuvbss","channel":"multiverso-que-pasaria-si","format":"short","status":"published","day":"2026-12-24","at":"2026-12-24T15:49:13Z","title":"¿Doctor Doom Hace Casa Abierta?!","title_public":true,"video_id":"aokRPxuvbss","url":"https://www.youtube.com/shorts/aokRPxuvbss","fp":"7d252eaab79180db","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-24T12:00:00Z","offset_minutes":229},{"id":"yt:0v2dWr2G8ME","channel":"multiverse-what-ifs","format":"long","status":"published","day":"2026-12-24","at":"2026-12-24T16:40:50Z","title":"What If Thanos Killed God Emperor Doom?","title_public":true,"video_id":"0v2dWr2G8ME","url":"https://www.youtube.com/watch?v=0v2dWr2G8ME","fp":"c40c1e41fc950b08","source":"youtube_public","flags":[],"slot":"long"},{"id":"yt:I1HVesnweGk","channel":"stillwater-after-dark","format":"long","status":"published","day":"2026-12-24","at":"2026-12-24T18:11:40Z","title":"Christmas Eve Snowfall & Fireplace — 3 Hours","title_public":true,"video_id":"I1HVesnweGk","url":"https://www.youtube.com/watch?v=I1HVesnweGk","fp":"7a86bd410d4693e2","source":"youtube_public","flags":[]},{"id":"yt:k1gNmNDos0I","channel":"stillwater-after-dark","format":"short","status":"published","day":"2026-12-24","at":"2026-12-24T18:16:01Z","title":"Christmas Eve Snowfall & Fireplace","title_public":true,"video_id":"k1gNmNDos0I","url":"https://www.youtube.com/shorts/k1gNmNDos0I","fp":"73647a3e0c5b3758","source":"youtube_public","flags":[]},{"id":"slot:comics-lane-truth:2026-12-24:short-2","channel":"comics-lane-truth","format":"short","status":"missed","day":"2026-12-24","at":"2026-12-24T22:00:00Z","slot":"short-2","slot_at":"2026-12-24T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"yt:q8BsPm2faiE","channel":"multiverse-what-ifs","format":"short","status":"published","day":"2026-12-24","at":"2026-12-24T22:50:02Z","title":"Red Hulk Absorbs Beyonder Power?!","title_public":true,"video_id":"q8BsPm2faiE","url":"https://www.youtube.com/shorts/q8BsPm2faiE","fp":"4c98324f5780e7ba","source":"youtube_public","flags":["gap_under_8h"],"slot":"short-2","slot_at":"2026-12-24T22:00:00Z","offset_minutes":50,"gap_hours":7.0},{"id":"yt:6uOhfiwEL8E","channel":"multiverso-que-pasaria-si","format":"short","status":"published","day":"2026-12-24","at":"2026-12-24T22:51:56Z","title":"¿Red Hulk Absorbe Poder Beyonder?!","title_public":true,"video_id":"6uOhfiwEL8E","url":"https://www.youtube.com/shorts/6uOhfiwEL8E","fp":"c071da2109bb3fcb","source":"youtube_public","flags":["gap_under_8h"],"slot":"short-2","slot_at":"2026-12-24T22:00:00Z","offset_minutes":52,"gap_hours":7.0},{"id":"yt:cJ7BY9hAw2U","channel":"stillwater-after-dark","format":"long","status":"published","day":"2026-12-24","at":"2026-12-25T01:14:54Z","title":"Christmas Classics | 1 Hour Instrumental","title_public":true,"video_id":"cJ7BY9hAw2U","url":"https://www.youtube.com/watch?v=cJ7BY9hAw2U","fp":"f80a6919cb62079e","source":"youtube_public","flags":[]},{"id":"yt:DMQ9Wo0Czvk","channel":"stillwater-after-dark","format":"long","status":"published","day":"2026-12-24","at":"2026-12-25T02:54:40Z","title":"Christmas Carols | 1 Hour Choir & Vocals","title_public":true,"video_id":"DMQ9Wo0Czvk","url":"https://www.youtube.com/watch?v=DMQ9Wo0Czvk","fp":"814e3c819a7d6867","source":"youtube_public","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-24:long","channel":"multiverso-que-pasaria-si","format":"long","status":"missed","day":"2026-12-24","at":"2026-12-25T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"yt:aOf3ujIpl3I","channel":"multiverso-que-pasaria-si","format":"short","status":"published","day":"2026-12-25","at":"2026-12-25T12:00:19Z","title":"¿Red Hulk vs World Breaker Hulk?!","title_public":true,"video_id":"aOf3ujIpl3I","url":"https://www.youtube.com/shorts/aOf3ujIpl3I","fp":"ba5c8834cd631e45","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-25T12:00:00Z","offset_minutes":0},{"id":"yt:EEHCPxV_bLI","channel":"multiverse-what-ifs","format":"short","status":"published","day":"2026-12-25","at":"2026-12-25T12:00:26Z","title":"Red Hulk vs World Breaker Hulk?!","title_public":true,"video_id":"EEHCPxV_bLI","url":"https://www.youtube.com/shorts/EEHCPxV_bLI","fp":"c5adaad52a21a12a","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-25T12:00:00Z","offset_minutes":0},{"id":"yt:-jU186f3AB0","channel":"stillwater-after-dark","format":"long","status":"published","day":"2026-12-25","at":"2026-12-25T16:07:25Z","title":"Snowy Balcony Christmas Village ❄️ Soft Piano Instrumental & Fireplace for Deep Sleep & Calm","title_public":true,"video_id":"-jU186f3AB0","url":"https://www.youtube.com/watch?v=-jU186f3AB0","fp":"f2895996c312bc6d","source":"youtube_public","flags":[]},{"id":"yt:7mclWE-9ZN0","channel":"multiverso-que-pasaria-si","format":"long","status":"published","day":"2026-12-25","at":"2026-12-25T17:12:47Z","title":"Historia de Origen de Sinister (Parte 1)","title_public":true,"video_id":"7mclWE-9ZN0","url":"https://www.youtube.com/watch?v=7mclWE-9ZN0","fp":"94606a67f123cb92","source":"youtube_public","flags":[],"slot":"long"},{"id":"yt:b6_TZwh97KE","channel":"stillwater-after-dark","format":"long","status":"published","day":"2026-12-25","at":"2026-12-25T17:39:00Z","title":"Cozy Christmas Ambience Live: Piano, Fireplace & Snowfall","title_public":true,"video_id":"b6_TZwh97KE","url":"https://www.youtube.com/watch?v=b6_TZwh97KE","fp":"5592255138980f0e","source":"youtube_public","flags":[]},{"id":"yt:JQrcVxwRepA","channel":"stillwater-after-dark","format":"long","status":"published","day":"2026-12-25","at":"2026-12-25T19:27:23Z","title":"Cozy Christmas Ambience Live: Piano, Fireplace & Snowfall","title_public":true,"video_id":"JQrcVxwRepA","url":"https://www.youtube.com/watch?v=JQrcVxwRepA","fp":"97e74361fbbf3d24","source":"youtube_public","flags":[]},{"id":"yt:hbXoTysmOFk","channel":"stillwater-after-dark","format":"long","status":"published","day":"2026-12-25","at":"2026-12-25T20:02:52Z","title":"Gothic Castle Christmas Fireplace ❄️ Soft Piano Instrumental & Snow for Deep Sleep & Calm","title_public":true,"video_id":"hbXoTysmOFk","url":"https://www.youtube.com/watch?v=hbXoTysmOFk","fp":"1450d8b7e3519cd7","source":"youtube_public","flags":[]},{"id":"yt:83FIi_6iFwc","channel":"multiverse-what-ifs","format":"long","status":"published","day":"2026-12-25","at":"2026-12-25T21:32:17Z","title":"(No Ads) What If You Spent Christmas in Castle Doom? ❄️ Soft Christmas Piano & Fireplace Ambience","title_public":true,"video_id":"83FIi_6iFwc","url":"https://www.youtube.com/watch?v=83FIi_6iFwc","fp":"ea2510d610c957ca","source":"youtube_public","flags":[],"slot":"long"},{"id":"slot:comics-lane-truth:2026-12-25:short-2","channel":"comics-lane-truth","format":"short","status":"missed","day":"2026-12-25","at":"2026-12-25T22:00:00Z","slot":"short-2","slot_at":"2026-12-25T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2026-12-25:short-2","channel":"multiverse-what-ifs","format":"short","status":"missed","day":"2026-12-25","at":"2026-12-25T22:00:00Z","slot":"short-2","slot_at":"2026-12-25T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-25:short-2","channel":"multiverso-que-pasaria-si","format":"short","status":"missed","day":"2026-12-25","at":"2026-12-25T22:00:00Z","slot":"short-2","slot_at":"2026-12-25T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"yt:_gOpYy2nw4M","channel":"stillwater-after-dark","format":"live","status":"published","day":"2026-12-25","at":"2026-12-25T23:28:30Z","title":"(No Ads) Christmas Snowfall & Crackling Fireplace Live ❄️ Winter Ambience for Deep Sleep","title_public":true,"video_id":"_gOpYy2nw4M","url":"https://www.youtube.com/watch?v=_gOpYy2nw4M","fp":"394c944b32074f2b","source":"youtube_public","flags":[]},{"id":"yt:RPt-hAho584","channel":"comics-lane-truth","format":"short","status":"published","day":"2026-12-25","at":"2026-12-26T01:55:53Z","title":"SECRET WARS PART 4: Doom vs Phoenix","title_public":true,"video_id":"RPt-hAho584","url":"https://www.youtube.com/shorts/RPt-hAho584","fp":"ed788f51ad61a20c","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-25T12:00:00Z","offset_minutes":836},{"id":"yt:m4DNUKjGCRA","channel":"stillwater-after-dark","format":"live","status":"published","day":"2026-12-25","at":"2026-12-26T04:04:09Z","title":"(No Ads) Christmas Snowfall & Crackling Fireplace Live ❄️ Winter Ambience for Deep Sleep","title_public":true,"video_id":"m4DNUKjGCRA","url":"https://www.youtube.com/watch?v=m4DNUKjGCRA","fp":"89aa0855bd32e22c","source":"youtube_public","flags":[]},{"id":"yt:qgFbkq7YnYU","channel":"stillwater-after-dark","format":"live","status":"published","day":"2026-12-25","at":"2026-12-26T04:14:19Z","title":"(No Ads) Snowy Balcony Christmas Village Live ❄️ Soft Piano Instrumental & Fireplace for Deep Sleep","title_public":true,"video_id":"qgFbkq7YnYU","url":"https://www.youtube.com/watch?v=qgFbkq7YnYU","fp":"4da4e79019ec3568","source":"youtube_public","flags":[]},{"id":"slot:comics-lane-truth:2026-12-25:long","channel":"comics-lane-truth","format":"long","status":"missed","day":"2026-12-25","at":"2026-12-26T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"yt:-iR-s-KpL1s","channel":"stillwater-after-dark","format":"live","status":"published","day":"2026-12-25","at":"2026-12-26T04:59:41Z","title":"(No Ads) Snowy Balcony Christmas Village Live ❄️ Soft Piano Instrumental & Fireplace for Deep Sleep","title_public":true,"video_id":"-iR-s-KpL1s","url":"https://www.youtube.com/watch?v=-iR-s-KpL1s","fp":"45e429dcb02edcc9","source":"youtube_public","flags":[]},{"id":"yt:0UG6-YddTqE","channel":"multiverse-what-ifs","format":"short","status":"published","day":"2026-12-26","at":"2026-12-26T06:22:24Z","title":"What If Chipmunks Entered Battleworld?!","title_public":true,"video_id":"0UG6-YddTqE","url":"https://www.youtube.com/shorts/0UG6-YddTqE","fp":"dd47825300334b1e","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-26T12:00:00Z","offset_minutes":-338},{"id":"yt:FuP6BeCB2p4","channel":"stillwater-after-dark","format":"live","status":"published","day":"2026-12-26","at":"2026-12-26T09:45:45Z","title":"🔴 24/7 Gothic Castle Christmas Fireplace ❄️ Soft Piano Instrumental & Snow for Deep Sleep & Calm","title_public":true,"video_id":"FuP6BeCB2p4","url":"https://www.youtube.com/watch?v=FuP6BeCB2p4","fp":"3891b1472f7411d3","source":"youtube_public","flags":[]},{"id":"yt:qjlGOXEFZ1U","channel":"multiverso-que-pasaria-si","format":"short","status":"published","day":"2026-12-26","at":"2026-12-26T13:25:18Z","title":"¿Ardillas en Battleworld?! 💀","title_public":true,"video_id":"qjlGOXEFZ1U","url":"https://www.youtube.com/shorts/qjlGOXEFZ1U","fp":"d6d7197d09eb1e14","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-26T12:00:00Z","offset_minutes":85},{"id":"yt:A5zYryHwTjs","channel":"comics-lane-truth","format":"short","status":"published","day":"2026-12-26","at":"2026-12-26T15:18:18Z","title":"How Did Doom Build Battleworld? (Doom's Secret)","title_public":true,"video_id":"A5zYryHwTjs","url":"https://www.youtube.com/shorts/A5zYryHwTjs","fp":"c12304a6281c2017","source":"youtube_public","flags":[],"slot":"short-1","slot_at":"2026-12-26T12:00:00Z","offset_minutes":198},{"id":"yt:PgH_xUzxzsc","channel":"comics-lane-truth","format":"long","status":"published","day":"2026-12-26","at":"2026-12-26T15:40:36Z","title":"SECRET WARS PART 4: Doom vs Phoenix","title_public":true,"video_id":"PgH_xUzxzsc","url":"https://www.youtube.com/watch?v=PgH_xUzxzsc","fp":"9bb2a24bbb656e33","source":"youtube_public","flags":[],"slot":"long"},{"id":"yt:8gVnRcBtFlg","channel":"multiverse-what-ifs","format":"long","status":"published","day":"2026-12-26","at":"2026-12-26T16:02:51Z","title":"What If Phoenix Cyclops Killed Doom?","title_public":true,"video_id":"8gVnRcBtFlg","url":"https://www.youtube.com/watch?v=8gVnRcBtFlg","fp":"9e76ae6138f5bd00","source":"youtube_public","flags":[],"slot":"long"},{"id":"yt:EgzfUnHHRzQ","channel":"multiverse-what-ifs","format":"short","status":"published","day":"2026-12-26","at":"2026-12-26T16:25:43Z","title":"What If Phoenix Cyclops Killed Doom?!","title_public":true,"video_id":"EgzfUnHHRzQ","url":"https://www.youtube.com/shorts/EgzfUnHHRzQ","fp":"147efedd7d0625c7","source":"youtube_public","flags":[],"slot":"short-2","slot_at":"2026-12-26T22:00:00Z","offset_minutes":-334},{"id":"yt:4VjWeHDVTtc","channel":"multiverso-que-pasaria-si","format":"long","status":"published","day":"2026-12-26","at":"2026-12-26T16:56:34Z","title":"¿Qué Pasaría Si Thanos Matara al Dios Emperador Doom? (Parte 2)","title_public":true,"video_id":"4VjWeHDVTtc","url":"https://www.youtube.com/watch?v=4VjWeHDVTtc","fp":"642e47247d78041c","source":"youtube_public","flags":[],"slot":"long"},{"id":"yt:LDEqDmSlBOw","channel":"nuvo-cuts","format":"short","status":"published","day":"2026-12-26","at":"2026-12-26T16:57:48Z","title":"Why Villains Fear a Quiet Spider-Man","title_public":true,"video_id":"LDEqDmSlBOw","url":"https://www.youtube.com/shorts/LDEqDmSlBOw","fp":"4082f321bb9b21ee","source":"youtube_public","flags":[]},{"id":"yt:-6tdza-PdAA","channel":"stillwater-after-dark","format":"live","status":"published","day":"2026-12-26","at":"2026-12-26T19:12:47Z","title":"🔴 24/7 Gothic Castle Christmas Fireplace ❄️ Soft Piano Instrumental & Snow for Deep Sleep & Calm","title_public":true,"video_id":"-6tdza-PdAA","url":"https://www.youtube.com/watch?v=-6tdza-PdAA","fp":"a17894ecd2f23db8","source":"youtube_public","flags":[]},{"id":"yt:doG1ZSyC_dU","channel":"multiverso-que-pasaria-si","format":"short","status":"published","day":"2026-12-26","at":"2026-12-27T01:15:06Z","title":"¿Iron Man Sufrirá Como Thanos?","title_public":true,"video_id":"doG1ZSyC_dU","url":"https://www.youtube.com/shorts/doG1ZSyC_dU","fp":"94447ef598b35cc3","source":"youtube_public","flags":[],"slot":"short-2","slot_at":"2026-12-26T22:00:00Z","offset_minutes":195},{"id":"yt:MtcTB7ElRPE","channel":"comics-lane-truth","format":"short","status":"published","day":"2026-12-26","at":"2026-12-27T01:15:28Z","title":"SECRET WARS PART 6: The Shield Shatters","title_public":true,"video_id":"MtcTB7ElRPE","url":"https://www.youtube.com/shorts/MtcTB7ElRPE","fp":"25b9066b9e1007a9","source":"youtube_public","flags":[],"slot":"short-2","slot_at":"2026-12-26T22:00:00Z","offset_minutes":195},{"id":"plan:comics-lane-truth:2026-12-27:short-07:00","channel":"comics-lane-truth","format":"short","status":"scheduled","day":"2026-12-27","at":"2026-12-27T12:00:00Z","title":"Secret Wars #4: Even a Phoenix Can Die","title_public":true,"source":"youtube_studio","flags":[],"sample":true,"slot":"short-1","slot_at":"2026-12-27T12:00:00Z","ref":"clt-sw2015-part-4","approval":{"state":"approved","by":"Gabriel","at":"2026-12-26T20:05:00-05:00"}},{"id":"plan:multiverse-what-ifs:2026-12-27:short-07:00","channel":"multiverse-what-ifs","format":"short","status":"scheduled","day":"2026-12-27","at":"2026-12-27T12:00:00Z","title":"What If Galactus Said No to Doom?","title_public":false,"source":"youtube_studio","flags":[],"sample":true,"slot":"short-1","slot_at":"2026-12-27T12:00:00Z","ref":"mwi-sw2015-part-2","approval":{"state":"awaiting"},"room_session":{"id":"room-2026-12-26-what-if-lane","points":6,"score_10":8.6,"runner_up":"What If Galactus Turned on Doom?","runner_up_note":"the ledger's own premise for part 2, which the pick beat"}},{"id":"plan:multiverso-que-pasaria-si:2026-12-27:short-07:00","channel":"multiverso-que-pasaria-si","format":"short","status":"scheduled","day":"2026-12-27","at":"2026-12-27T12:00:00Z","title":"¿Y si Cíclope Fénix matara a Doom?","title_public":false,"source":"youtube_studio","flags":[],"sample":true,"slot":"short-1","slot_at":"2026-12-27T12:00:00Z","note":"Spanish version of the Dec 26 What-If, which is already out","approval":{"state":"awaiting"}},{"id":"plan:nuvo-cuts:2026-12-27:short-12:00","channel":"nuvo-cuts","format":"short","status":"planned","day":"2026-12-27","at":"2026-12-27T17:00:00Z","title":"Nuvo Cuts 2D test Short, arm A","title_public":false,"source":"youtube_studio","flags":[],"sample":true,"note":"EVAL-003 test; no slot rule yet"},{"id":"plan:comics-lane-truth:2026-12-27:short-17:00","channel":"comics-lane-truth","format":"short","status":"scheduled","day":"2026-12-27","at":"2026-12-27T22:00:00Z","title":"Secret Wars #5: Owen Reece Died","title_public":true,"source":"youtube_studio","flags":[],"sample":true,"slot":"short-2","slot_at":"2026-12-27T22:00:00Z","ref":"clt-sw2015-part-5","approval":{"state":"awaiting"}},{"id":"plan:multiverse-what-ifs:2026-12-27:short-17:00","channel":"multiverse-what-ifs","format":"short","status":"planned","day":"2026-12-27","at":"2026-12-27T22:00:00Z","title":"What If the Phoenix Unseated Doom?","title_public":true,"source":"ledger","flags":[],"sample":true,"slot":"short-2","slot_at":"2026-12-27T22:00:00Z","ref":"mwi-sw2015-part-4","note":"Can go out only after Comics Lane Truth part 4 (7:00 AM)"},{"id":"slot:multiverso-que-pasaria-si:2026-12-27:short-2","channel":"multiverso-que-pasaria-si","format":"short","status":"open","day":"2026-12-27","at":"2026-12-27T22:00:00Z","slot":"short-2","slot_at":"2026-12-27T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"plan:comics-lane-truth:2026-12-27:long-day","channel":"comics-lane-truth","format":"long","status":"planned","day":"2026-12-27","at":"2026-12-28T04:59:00Z","title":"Secret Wars (2015): the story so far","title_public":false,"source":"youtube_studio","flags":[],"sample":true,"slot":"long","all_day":true,"note":"Sunday long-form from the week plan"},{"id":"slot:multiverse-what-ifs:2026-12-27:long","channel":"multiverse-what-ifs","format":"long","status":"open","day":"2026-12-27","at":"2026-12-28T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-27:long","channel":"multiverso-que-pasaria-si","format":"long","status":"open","day":"2026-12-27","at":"2026-12-28T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"plan:comics-lane-truth:2026-12-28:short-07:00","channel":"comics-lane-truth","format":"short","status":"planned","day":"2026-12-28","at":"2026-12-28T12:00:00Z","title":"Secret Wars #6","title_public":true,"source":"ledger","flags":[],"sample":true,"slot":"short-1","slot_at":"2026-12-28T12:00:00Z","ref":"clt-sw2015-part-6"},{"id":"plan:multiverse-what-ifs:2026-12-28:short-07:00","channel":"multiverse-what-ifs","format":"short","status":"planned","day":"2026-12-28","at":"2026-12-28T12:00:00Z","title":"What If Molecule Man Switched Sides?","title_public":true,"source":"ledger","flags":[],"sample":true,"slot":"short-1","slot_at":"2026-12-28T12:00:00Z","ref":"mwi-sw2015-part-5","note":"Waits for Comics Lane Truth part 5"},{"id":"slot:multiverso-que-pasaria-si:2026-12-28:short-1","channel":"multiverso-que-pasaria-si","format":"short","status":"open","day":"2026-12-28","at":"2026-12-28T12:00:00Z","slot":"short-1","slot_at":"2026-12-28T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2026-12-28:short-2","channel":"comics-lane-truth","format":"short","status":"open","day":"2026-12-28","at":"2026-12-28T22:00:00Z","slot":"short-2","slot_at":"2026-12-28T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"plan:multiverse-what-ifs:2026-12-28:short-17:00","channel":"multiverse-what-ifs","format":"short","status":"held","day":"2026-12-28","at":"2026-12-28T22:00:00Z","title":"What If the Maker Reached Doom First?","title_public":true,"source":"ledger","flags":[],"sample":true,"slot":"short-2","slot_at":"2026-12-28T22:00:00Z","ref":"mwi-sw2015-part-6","reason":"Comics Lane Truth part 6 is only planned; the What-If waits until it is out (paired order)"},{"id":"plan:multiverso-que-pasaria-si:2026-12-28:short-17:00","channel":"multiverso-que-pasaria-si","format":"short","status":"held","day":"2026-12-28","at":"2026-12-28T22:00:00Z","title":null,"title_public":false,"source":"ledger","flags":[],"sample":true,"slot":"short-2","slot_at":"2026-12-28T22:00:00Z","reason":"Held with its English What-If (paired order)"},{"id":"slot:comics-lane-truth:2026-12-28:long","channel":"comics-lane-truth","format":"long","status":"open","day":"2026-12-28","at":"2026-12-29T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2026-12-28:long","channel":"multiverse-what-ifs","format":"long","status":"open","day":"2026-12-28","at":"2026-12-29T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-28:long","channel":"multiverso-que-pasaria-si","format":"long","status":"open","day":"2026-12-28","at":"2026-12-29T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2026-12-29:short-1","channel":"comics-lane-truth","format":"short","status":"open","day":"2026-12-29","at":"2026-12-29T12:00:00Z","slot":"short-1","slot_at":"2026-12-29T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2026-12-29:short-1","channel":"multiverse-what-ifs","format":"short","status":"open","day":"2026-12-29","at":"2026-12-29T12:00:00Z","slot":"short-1","slot_at":"2026-12-29T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-29:short-1","channel":"multiverso-que-pasaria-si","format":"short","status":"open","day":"2026-12-29","at":"2026-12-29T12:00:00Z","slot":"short-1","slot_at":"2026-12-29T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2026-12-29:short-2","channel":"comics-lane-truth","format":"short","status":"open","day":"2026-12-29","at":"2026-12-29T22:00:00Z","slot":"short-2","slot_at":"2026-12-29T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2026-12-29:short-2","channel":"multiverse-what-ifs","format":"short","status":"open","day":"2026-12-29","at":"2026-12-29T22:00:00Z","slot":"short-2","slot_at":"2026-12-29T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-29:short-2","channel":"multiverso-que-pasaria-si","format":"short","status":"open","day":"2026-12-29","at":"2026-12-29T22:00:00Z","slot":"short-2","slot_at":"2026-12-29T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2026-12-29:long","channel":"comics-lane-truth","format":"long","status":"open","day":"2026-12-29","at":"2026-12-30T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2026-12-29:long","channel":"multiverse-what-ifs","format":"long","status":"open","day":"2026-12-29","at":"2026-12-30T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-29:long","channel":"multiverso-que-pasaria-si","format":"long","status":"open","day":"2026-12-29","at":"2026-12-30T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2026-12-30:short-1","channel":"comics-lane-truth","format":"short","status":"open","day":"2026-12-30","at":"2026-12-30T12:00:00Z","slot":"short-1","slot_at":"2026-12-30T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2026-12-30:short-1","channel":"multiverse-what-ifs","format":"short","status":"open","day":"2026-12-30","at":"2026-12-30T12:00:00Z","slot":"short-1","slot_at":"2026-12-30T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-30:short-1","channel":"multiverso-que-pasaria-si","format":"short","status":"open","day":"2026-12-30","at":"2026-12-30T12:00:00Z","slot":"short-1","slot_at":"2026-12-30T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2026-12-30:short-2","channel":"comics-lane-truth","format":"short","status":"open","day":"2026-12-30","at":"2026-12-30T22:00:00Z","slot":"short-2","slot_at":"2026-12-30T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2026-12-30:short-2","channel":"multiverse-what-ifs","format":"short","status":"open","day":"2026-12-30","at":"2026-12-30T22:00:00Z","slot":"short-2","slot_at":"2026-12-30T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-30:short-2","channel":"multiverso-que-pasaria-si","format":"short","status":"open","day":"2026-12-30","at":"2026-12-30T22:00:00Z","slot":"short-2","slot_at":"2026-12-30T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2026-12-30:long","channel":"comics-lane-truth","format":"long","status":"open","day":"2026-12-30","at":"2026-12-31T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2026-12-30:long","channel":"multiverse-what-ifs","format":"long","status":"open","day":"2026-12-30","at":"2026-12-31T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-30:long","channel":"multiverso-que-pasaria-si","format":"long","status":"open","day":"2026-12-30","at":"2026-12-31T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2026-12-31:short-1","channel":"comics-lane-truth","format":"short","status":"open","day":"2026-12-31","at":"2026-12-31T12:00:00Z","slot":"short-1","slot_at":"2026-12-31T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2026-12-31:short-1","channel":"multiverse-what-ifs","format":"short","status":"open","day":"2026-12-31","at":"2026-12-31T12:00:00Z","slot":"short-1","slot_at":"2026-12-31T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-31:short-1","channel":"multiverso-que-pasaria-si","format":"short","status":"open","day":"2026-12-31","at":"2026-12-31T12:00:00Z","slot":"short-1","slot_at":"2026-12-31T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2026-12-31:short-2","channel":"comics-lane-truth","format":"short","status":"open","day":"2026-12-31","at":"2026-12-31T22:00:00Z","slot":"short-2","slot_at":"2026-12-31T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2026-12-31:short-2","channel":"multiverse-what-ifs","format":"short","status":"open","day":"2026-12-31","at":"2026-12-31T22:00:00Z","slot":"short-2","slot_at":"2026-12-31T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-31:short-2","channel":"multiverso-que-pasaria-si","format":"short","status":"open","day":"2026-12-31","at":"2026-12-31T22:00:00Z","slot":"short-2","slot_at":"2026-12-31T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2026-12-31:long","channel":"comics-lane-truth","format":"long","status":"open","day":"2026-12-31","at":"2027-01-01T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2026-12-31:long","channel":"multiverse-what-ifs","format":"long","status":"open","day":"2026-12-31","at":"2027-01-01T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2026-12-31:long","channel":"multiverso-que-pasaria-si","format":"long","status":"open","day":"2026-12-31","at":"2027-01-01T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2027-01-01:short-1","channel":"comics-lane-truth","format":"short","status":"open","day":"2027-01-01","at":"2027-01-01T12:00:00Z","slot":"short-1","slot_at":"2027-01-01T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2027-01-01:short-1","channel":"multiverse-what-ifs","format":"short","status":"open","day":"2027-01-01","at":"2027-01-01T12:00:00Z","slot":"short-1","slot_at":"2027-01-01T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2027-01-01:short-1","channel":"multiverso-que-pasaria-si","format":"short","status":"open","day":"2027-01-01","at":"2027-01-01T12:00:00Z","slot":"short-1","slot_at":"2027-01-01T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2027-01-01:short-2","channel":"comics-lane-truth","format":"short","status":"open","day":"2027-01-01","at":"2027-01-01T22:00:00Z","slot":"short-2","slot_at":"2027-01-01T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2027-01-01:short-2","channel":"multiverse-what-ifs","format":"short","status":"open","day":"2027-01-01","at":"2027-01-01T22:00:00Z","slot":"short-2","slot_at":"2027-01-01T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2027-01-01:short-2","channel":"multiverso-que-pasaria-si","format":"short","status":"open","day":"2027-01-01","at":"2027-01-01T22:00:00Z","slot":"short-2","slot_at":"2027-01-01T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2027-01-01:long","channel":"comics-lane-truth","format":"long","status":"open","day":"2027-01-01","at":"2027-01-02T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2027-01-01:long","channel":"multiverse-what-ifs","format":"long","status":"open","day":"2027-01-01","at":"2027-01-02T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2027-01-01:long","channel":"multiverso-que-pasaria-si","format":"long","status":"open","day":"2027-01-01","at":"2027-01-02T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2027-01-02:short-1","channel":"comics-lane-truth","format":"short","status":"open","day":"2027-01-02","at":"2027-01-02T12:00:00Z","slot":"short-1","slot_at":"2027-01-02T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2027-01-02:short-1","channel":"multiverse-what-ifs","format":"short","status":"open","day":"2027-01-02","at":"2027-01-02T12:00:00Z","slot":"short-1","slot_at":"2027-01-02T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2027-01-02:short-1","channel":"multiverso-que-pasaria-si","format":"short","status":"open","day":"2027-01-02","at":"2027-01-02T12:00:00Z","slot":"short-1","slot_at":"2027-01-02T12:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2027-01-02:short-2","channel":"comics-lane-truth","format":"short","status":"open","day":"2027-01-02","at":"2027-01-02T22:00:00Z","slot":"short-2","slot_at":"2027-01-02T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2027-01-02:short-2","channel":"multiverse-what-ifs","format":"short","status":"open","day":"2027-01-02","at":"2027-01-02T22:00:00Z","slot":"short-2","slot_at":"2027-01-02T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2027-01-02:short-2","channel":"multiverso-que-pasaria-si","format":"short","status":"open","day":"2027-01-02","at":"2027-01-02T22:00:00Z","slot":"short-2","slot_at":"2027-01-02T22:00:00Z","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:comics-lane-truth:2027-01-02:long","channel":"comics-lane-truth","format":"long","status":"open","day":"2027-01-02","at":"2027-01-03T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverse-what-ifs:2027-01-02:long","channel":"multiverse-what-ifs","format":"long","status":"open","day":"2027-01-02","at":"2027-01-03T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]},{"id":"slot:multiverso-que-pasaria-si:2027-01-02:long","channel":"multiverso-que-pasaria-si","format":"long","status":"open","day":"2027-01-02","at":"2027-01-03T04:59:00Z","all_day":true,"slot":"long","title":null,"title_public":true,"source":"slot_rule","flags":[]}],"next_in_line":[{"channel":"comics-lane-truth","ref":"clt-sw2015-part-7","title":"Secret Wars #7","ledger_status":"queued"},{"channel":"comics-lane-truth","ref":"clt-sw2015-part-8","title":"Secret Wars #8","ledger_status":"queued"},{"channel":"comics-lane-truth","ref":"clt-sw2015-part-9","title":"Secret Wars #9: Reed Takes the Power","ledger_status":"queued"},{"channel":"multiverse-what-ifs","ref":"mwi-sw2015-part-1","title":"What If MCU Heroes Hit Secret Wars?","ledger_status":"held_missing_what_if"},{"channel":"multiverse-what-ifs","ref":"mwi-sw2015-part-3","title":"What If Strange Led the Survivors?","ledger_status":"held_missing_what_if"},{"channel":"multiverse-what-ifs","ref":"mwi-sw2015-part-7","title":"What If Maestro Merged With Destroyer?","ledger_status":"planned"},{"channel":"multiverse-what-ifs","ref":"mwi-sw2015-part-8","title":"What If the Thing Reached Doom?","ledger_status":"planned"},{"channel":"multiverse-what-ifs","ref":"mwi-sw2015-part-9","title":"What If Reed Never Took the Power?","ledger_status":"planned"}],"clock_compare":{"days":"2026-12-22 to 2026-12-26","main_7_17":{"missed":6,"far_off":19,"slots":30},"pr40_1210_2010":{"missed":6,"far_off":22,"slots":30}}}</script>
+<script>
+(function () {
+  "use strict";
+  const DATA = JSON.parse(document.getElementById("calendar-data").textContent);
+  const TZ = DATA.time_zone || "America/New_York";
+  const AS_OF = new Date(DATA.as_of); // the data's own "now"; never the device clock
+  const STATUS = {
+    published: { label: "Published", icon: "i-published", why: "Public on YouTube." },
+    scheduled: { label: "Scheduled", icon: "i-scheduled", why: "Uploaded and set for a time in YouTube Studio." },
+    planned: { label: "Planned", icon: "i-planned", why: "Picked or in production; not uploaded yet." },
+    held: { label: "Held", icon: "i-held", why: "Stopped on purpose, with a reason." },
+    late: { label: "Late", icon: "i-late", why: "Its slot has passed today and nothing is public yet. It can still go out today." },
+    missed: { label: "Missed", icon: "i-missed", why: "The day ended (plus 6 hours) with nothing in this slot." },
+    open: { label: "Open slot", icon: "i-open", why: "A slot in the channel's rule with nothing planned for it." },
+    taken_down: { label: "Taken down", icon: "i-taken_down", why: "Went public once, now private or removed." },
+  };
+  const ORDER = ["published", "scheduled", "planned", "held", "late", "missed", "open", "taken_down"];
+  const FORMAT = { short: "Short", long: "Long-form", live: "Live stream" };
+  const SHOW = {
+    all: { label: "Everything", m: "All releases, plans and slots" },
+    attention: { label: "Needs attention", m: "Missed, late, held, waiting for your OK, far from the slot, too soon" },
+    upcoming: { label: "Upcoming", m: "Scheduled, planned, held and open slots" },
+    released: { label: "Released", m: "What went public, and when" },
+  };
+  const CH = new Map(DATA.channels.map((c) => [c.key, c]));
+  const GROUP = new Map(DATA.groups.map((g) => [g.id, g.label]));
+
+  const fmtDay = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" });
+  const fmtTime = new Intl.DateTimeFormat("en-US", { timeZone: TZ, hour: "numeric", minute: "2-digit" });
+  const fmtStamp = new Intl.DateTimeFormat("en-US", { timeZone: TZ, weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+  const fmtLong = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "long", month: "short", day: "numeric" });
+  const fmtWd = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "short" });
+  const fmtMd = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "short", day: "numeric" });
+  const keyDate = (k) => new Date(k + "T12:00:00Z");
+  const addDays = (k, n) => new Date(keyDate(k).getTime() + n * 86400000).toISOString().slice(0, 10);
+  const TODAY = fmtDay.format(AS_OF);
+  const T = (iso) => fmtTime.format(new Date(iso));
+  const dayLabel = (k) => fmtLong.format(keyDate(k));
+
+  const entries = DATA.entries.map((e) => Object.assign({}, e, { _d: new Date(e.at) }));
+  const days = [];
+  for (let k = DATA.window.from; k <= DATA.window.to; k = addDays(k, 1)) days.push(k);
+
+  function clampWeek(k) { const last = addDays(DATA.window.to, -6); return k < DATA.window.from ? DATA.window.from : k > last ? last : k; }
+  const state = {
+    view: matchMedia("(min-width: 900px) and (pointer: fine)").matches ? "week" : "agenda",
+    show: "all", group: "all", channels: new Set(), publicView: false,
+    weekStart: clampWeek(addDays(TODAY, -2)), earlierOpen: false, openDays: new Set(), lastOpener: null,
+  };
+
+  function el(tag, attrs, ...kids) {
+    const n = document.createElement(tag);
+    if (attrs) for (const [k, v] of Object.entries(attrs)) {
+      if (v === null || v === undefined || v === false) continue;
+      if (k === "class") n.className = v;
+      else if (k === "text") n.textContent = v;
+      else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+      else n.setAttribute(k, v === true ? "" : v);
+    }
+    for (const k of kids.flat(Infinity)) if (k !== null && k !== undefined && k !== false) n.append(k.nodeType ? k : document.createTextNode(String(k)));
+    return n;
+  }
+  function icon(id) {
+    const ns = "http://www.w3.org/2000/svg";
+    const s = document.createElementNS(ns, "svg");
+    s.setAttribute("aria-hidden", "true");
+    const u = document.createElementNS(ns, "use");
+    u.setAttribute("href", "#" + id);
+    s.append(u);
+    return s;
+  }
+  const pill = (st) => el("span", { class: "pill s-" + st }, icon(STATUS[st].icon), STATUS[st].label);
+  function dur(mins) {
+    const m = Math.abs(mins), h = Math.floor(m / 60), r = m % 60;
+    return h && r ? h + " h " + r + " min" : h ? h + " h" : r + " min";
+  }
+  const far = (e) => typeof e.offset_minutes === "number" && Math.abs(e.offset_minutes) > 30;
+  const needsOk = (e) => e.status === "scheduled" && (!e.approval || e.approval.state !== "approved");
+  function titleOf(e) {
+    if (e.title && (!state.publicView || e.title_public)) return { text: e.title, cls: "" };
+    if (e.title) return { text: "Title hidden until it is public", cls: " hidden" };
+    if (e.status === "missed") return { text: "Nothing went out", cls: " empty" };
+    if (e.status === "late" || e.status === "open") return { text: "Nothing planned yet", cls: " empty" };
+    return { text: "No title yet", cls: " empty" };
+  }
+
+  function inScope(e) {
+    const c = CH.get(e.channel);
+    if (!c) return false;
+    if (state.group !== "all" && c.group !== state.group) return false;
+    if (state.channels.size && !state.channels.has(e.channel)) return false;
+    return true;
+  }
+  function visible(e) {
+    if (!inScope(e)) return false;
+    switch (state.show) {
+      case "attention": return ["missed", "late", "held"].includes(e.status) || needsOk(e) || far(e) || (e.flags || []).some((f) => f === "gap_under_8h" || f === "over_cap");
+      case "upcoming": return ["scheduled", "planned", "held", "open", "late"].includes(e.status);
+      case "released": return e.status === "published" || e.status === "taken_down";
+      default: return true;
+    }
+  }
+  function dayStats(k) {
+    const list = entries.filter((e) => e.day === k && inScope(e));
+    const slots = list.filter((e) => e.slot);
+    const posted = slots.filter((e) => e.status === "published").length;
+    const filled = slots.filter((e) => e.status === "scheduled" || e.status === "planned").length;
+    const held = slots.filter((e) => e.status === "held").length;
+    const missed = list.filter((e) => e.status === "missed").length;
+    const late = list.filter((e) => e.status === "late").length;
+    const extra = list.filter((e) => e.status === "published" && !e.slot).length;
+    return { list, slots: slots.length, posted, filled, held, missed, late, extra };
+  }
+  function countText(k, s) {
+    if (!s.slots) return s.extra ? s.extra + " posted, no slot rule" : "nothing due";
+    if (k <= TODAY) return s.posted + " of " + s.slots + " posted" + (s.missed ? " · " + s.missed + " missed" : "") + (s.late ? " · " + s.late + " late" : "");
+    return s.filled + " of " + s.slots + " filled" + (s.held ? " · " + s.held + " held" : "");
+  }
+  const shortCount = (k, s) => !s.slots ? (s.extra ? s.extra + " out" : "–") : k <= TODAY ? s.posted + "/" + s.slots + " posted" : s.filled + "/" + s.slots + " filled";
+
+  function exception(e) {
+    const slot = e.slot_at ? T(e.slot_at) : null;
+    const fl = e.flags || [];
+    const out = [];
+    let warn = false;
+    if (e.status === "published") {
+      if (e.slot === "long") out.push("Counted as the day's long-form");
+      else if (slot && far(e)) { out.push(slot + " slot · " + dur(e.offset_minutes) + (e.offset_minutes > 0 ? " late" : " early")); warn = true; }
+      if (fl.includes("before_counting")) out.push("Before slots started counting (Dec 22)");
+      else if (!e.slot && !fl.includes("over_cap") && e.format !== "live" && !CH.get(e.channel).slot_rule) out.push("No slot rule for this channel");
+      if (fl.includes("over_cap")) { out.push("More than the day's slots"); warn = true; }
+      if (fl.includes("gap_under_8h")) { out.push("Too soon: " + e.gap_hours + " h after the last Short"); warn = true; }
+    } else if (e.status === "scheduled") {
+      const a = e.approval || { state: "unknown" };
+      if (a.state === "approved") out.push("Approved" + (a.by ? " by " + a.by : "") + " · set for " + T(e.at));
+      else if (a.state === "awaiting") { out.push("Set for " + T(e.at) + " · waiting for your OK"); warn = true; }
+      else out.push("Set for " + T(e.at) + " · approval not recorded");
+      if (e.room_session) out.push("picked by the writers' room");
+    } else if (e.status === "held") { out.push("Held: " + (e.reason || "no reason given")); warn = true; }
+    else if (e.status === "planned") out.push(e.room_session ? "Picked by the writers' room · " + e.room_session.points + " of 7" : (e.note || "Not uploaded yet"));
+    else if (e.status === "late") { out.push(e.all_day ? "No long-form yet today" : "The " + slot + " slot passed · nothing public yet"); warn = true; }
+    else if (e.status === "missed") out.push(e.all_day ? "Long-form missed" : "Nothing went out for the " + slot + " slot");
+    if (fl.includes("time_unknown")) out.push("Out, time unknown");
+    return out.length ? { text: out.join(" · "), warn } : null;
+  }
+
+  function row(e) {
+    const c = CH.get(e.channel);
+    const tt = titleOf(e);
+    const ex = exception(e);
+    return el("li", null, el("button", { type: "button", class: "rowbtn", "data-key": "row:" + e.id, "aria-haspopup": "dialog", onclick: (ev) => openDetail(e, ev.currentTarget) },
+      el("span", { class: "t num" + (e.all_day ? " allday" : ""), text: e.all_day ? "Any time" : T(e.at) }),
+      el("span", { class: "l1" }, el("span", { class: "code", text: c.code }), el("span", { class: "sr", text: c.name + "," }), el("span", { class: "fmt", text: FORMAT[e.format] }), e.sample ? el("span", { class: "fmt", text: "sample" }) : null),
+      el("span", { class: "pillcell" }, pill(e.status)),
+      el("span", { class: "title" + tt.cls, text: tt.text }),
+      ex ? el("span", { class: "ex" + (ex.warn ? " warn" : ""), text: ex.text }) : null));
+  }
+
+  function dayBlock(k) {
+    const s = dayStats(k);
+    const list = s.list.filter(visible).sort((a, b) => (a.all_day === b.all_day ? a._d - b._d : a.all_day ? 1 : -1));
+    const sec = el("section", { class: "day", id: "day-" + k, "aria-labelledby": "h-" + k });
+    sec.append(el("div", { class: "dayhead" }, el("h2", { id: "h-" + k, text: dayLabel(k) }), k === TODAY ? el("span", { class: "tag", text: "Today" }) : null, el("span", { class: "cnt num", text: countText(k, s) })));
+    const ul = el("ul", { class: "rows" });
+    const opens = list.filter((e) => e.status === "open");
+    list.filter((e) => e.status !== "open").forEach((e) => ul.append(row(e)));
+    if (opens.length) {
+      if (state.openDays.has(k)) opens.forEach((e) => ul.append(row(e)));
+      else ul.append(el("li", { class: "openrow" }, icon("i-open"), el("span", { text: opens.length + (opens.length === 1 ? " open slot: " : " open slots: ") + opens.slice(0, 3).map((e) => CH.get(e.channel).code + " " + (e.all_day ? "long-form" : T(e.at))).join(", ") + (opens.length > 3 ? ", …" : "") }), el("button", { type: "button", "data-key": "show:" + k, text: "Show", onclick: () => { state.openDays.add(k); render(); } })));
+    }
+    if (!list.length) ul.append(el("li", { class: "empty-day", text: state.show === "all" ? "Nothing for these channels on this day." : "Nothing here matches the filter." }));
+    sec.append(ul);
+    return sec;
+  }
+
+  function strip(keys, onPick) {
+    const wrap = el("div", { class: "strip", role: "group", "aria-label": "Jump to a day" });
+    keys.forEach((k) => {
+      const s = dayStats(k);
+      wrap.append(el("button", { type: "button", class: "daybtn" + (s.missed ? " miss" : ""), "data-key": "strip:" + k, "aria-current": k === TODAY ? "date" : null, "aria-label": dayLabel(k) + ", " + countText(k, s), onclick: () => onPick(k) },
+        el("span", { class: "dw", text: k === TODAY ? "Today" : fmtWd.format(keyDate(k)) }),
+        el("span", { class: "dd num", text: String(keyDate(k).getUTCDate()) }),
+        el("span", { class: "dc num", text: shortCount(k, s) })));
+    });
+    return wrap;
+  }
+
+  function renderAgenda() {
+    const root = document.getElementById("agenda");
+    root.replaceChildren(strip(days, (k) => { if (k < TODAY) state.earlierOpen = true; render(); requestAnimationFrame(() => scrollToDay(k)); }));
+    const earlier = days.filter((k) => k < TODAY);
+    if (earlier.length) {
+      const st = earlier.map(dayStats);
+      const out = st.reduce((a, s) => a + s.posted + s.extra, 0), missed = st.reduce((a, s) => a + s.missed, 0);
+      const box = el("div", { class: "earlier", "data-open": state.earlierOpen ? "true" : "false" },
+        el("button", { type: "button", "data-key": "earlier", "aria-expanded": state.earlierOpen ? "true" : "false", onclick: () => { state.earlierOpen = !state.earlierOpen; render(); } },
+          el("span", { class: "caret", "aria-hidden": "true", text: "▸" }),
+          el("strong", { text: "Earlier: " + fmtMd.format(keyDate(earlier[0])) + " to " + fmtMd.format(keyDate(earlier[earlier.length - 1])) }),
+          el("span", { class: "num", style: "color:var(--muted)", text: out + " posted · " + missed + " missed" })));
+      if (state.earlierOpen) box.append(el("div", { class: "inner" }, earlier.map(dayBlock)));
+      root.append(box);
+    }
+    days.filter((k) => k >= TODAY).forEach((k) => root.append(dayBlock(k)));
+  }
+
+  function renderWeek() {
+    const root = document.getElementById("weekview");
+    const wk = [0, 1, 2, 3, 4, 5, 6].map((i) => addDays(state.weekStart, i));
+    const shift = (n) => { state.weekStart = clampWeek(addDays(state.weekStart, n)); render(); };
+    root.replaceChildren(el("div", { class: "weeknav" },
+      el("button", { type: "button", class: "btn", "data-key": "wk-prev", "aria-label": "Earlier week", disabled: state.weekStart === DATA.window.from, onclick: () => shift(-7) }, "‹"),
+      el("strong", { class: "num", text: fmtMd.format(keyDate(wk[0])) + " to " + fmtMd.format(keyDate(wk[6])) }),
+      el("button", { type: "button", class: "btn", "data-key": "wk-next", "aria-label": "Later week", disabled: state.weekStart === clampWeek(DATA.window.to), onclick: () => shift(7) }, "›")));
+    const chans = DATA.channels.filter((c) => (state.group === "all" || c.group === state.group) && (!state.channels.size || state.channels.has(c.key)));
+    const active = chans.filter((c) => entries.some((e) => e.channel === c.key && wk.includes(e.day) && visible(e)));
+    const quiet = chans.filter((c) => !active.includes(c));
+    const table = el("table", { class: "week" }, el("caption", { class: "sr", text: "Releases by channel and day" }), el("colgroup", null, el("col", { style: "width:170px" }), wk.map(() => el("col"))));
+    table.append(el("thead", null, el("tr", null, el("th", { scope: "col", text: "Channel" }), wk.map((k) => { const s = dayStats(k); return el("th", { scope: "col", class: k === TODAY ? "today" : null }, (k === TODAY ? "Today, " : "") + fmtWd.format(keyDate(k)) + " " + keyDate(k).getUTCDate(), el("span", { class: "cnt num", text: countText(k, s) })); }))));
+    const tb = el("tbody");
+    active.forEach((c) => {
+      tb.append(el("tr", null, el("th", { scope: "row", class: "chn" }, el("span", { class: "code", text: c.code }), " ", c.name, el("span", { class: "st", text: GROUP.get(c.group) + " · " + c.status })),
+        wk.map((k) => el("td", { class: k === TODAY ? "today" : null }, el("div", { class: "cellitems" },
+          entries.filter((e) => e.channel === c.key && e.day === k && visible(e)).sort((a, b) => (a.all_day === b.all_day ? a._d - b._d : a.all_day ? 1 : -1)).map((e) =>
+            el("button", { type: "button", class: "mini s-" + e.status, "data-key": "mini:" + e.id, "aria-haspopup": "dialog", title: STATUS[e.status].label + ": " + titleOf(e).text, onclick: (ev) => openDetail(e, ev.currentTarget) },
+              icon(STATUS[e.status].icon),
+              el("span", { class: "mt num", text: e.all_day ? "Long" : T(e.at).replace(":00", "").replace(" ", "") }),
+              far(e) ? el("span", { class: "mo num", text: (e.offset_minutes > 0 ? "+" : "−") + Math.round(Math.abs(e.offset_minutes) / 60) + "h" }) : null,
+              el("span", { class: "sr", text: STATUS[e.status].label }),
+              el("span", { class: "mx", text: e.title ? titleOf(e).text : STATUS[e.status].label }))))))));
+    });
+    const tracked = quiet.filter((c) => c.platforms.some((p) => p.tracked !== "none"));
+    const untracked = quiet.filter((c) => !tracked.includes(c));
+    if (tracked.length) tb.append(el("tr", { class: "quiet" }, el("td", { colspan: "8" }, "Tracked, nothing this week: " + tracked.map((c) => c.name + " (" + c.status + ")").join(", ") + ".")));
+    if (untracked.length) tb.append(el("tr", { class: "quiet" }, el("td", { colspan: "8" }, "Not tracked yet, so releases can't show: " + untracked.map((c) => c.name).join(", ") + ".")));
+    table.append(tb);
+    root.append(el("div", { class: "gridwrap" }, table));
+  }
+
+  function renderAfter() {
+    const root = document.getElementById("after");
+    root.replaceChildren();
+    const nil = (DATA.next_in_line || []).filter((n) => inScope({ channel: n.channel }) && state.show !== "released");
+    if (nil.length) root.append(el("section", { class: "box", "aria-labelledby": "nil-h" }, el("h2", { id: "nil-h", text: "Next in line, no date yet" }),
+      el("ul", null, nil.map((n) => el("li", null, el("span", { class: "code", text: CH.get(n.channel).code }), el("span", { text: n.title || n.ref }), el("span", { class: "m", text: (n.ledger_status || "").replace(/_/g, " ") + " in the ledger" }))))));
+    const scoped = DATA.channels.filter((c) => (state.group === "all" || c.group === state.group) && (!state.channels.size || state.channels.has(c.key)));
+    const notTracked = scoped.filter((c) => !c.platforms.some((p) => p.tracked !== "none"));
+    if (notTracked.length && !(state.view === "week" && matchMedia("(min-width: 721px)").matches)) root.append(el("section", { class: "box", "aria-labelledby": "nt-h" }, el("h2", { id: "nt-h", text: notTracked.length + " of " + scoped.length + " channels aren't tracked yet" }),
+      el("p", { style: "margin:0 0 6px;color:var(--muted);font-size:.82rem", text: "Their releases can't show until a feed reads them." }),
+      el("ul", null, notTracked.map((c) => el("li", null, el("span", { class: "code", text: c.code }), el("span", { text: c.name }), el("span", { class: "m", text: c.status + " · " + c.platforms.map((p) => p.platform).join(", ") }))))));
+  }
+
+  function renderSummary() {
+    const s = dayStats(TODAY);
+    const sc = entries.filter((e) => inScope(e));
+    const next = sc.filter((e) => e._d > AS_OF && (e.status === "scheduled" || e.status === "planned") && !e.all_day).sort((a, b) => a._d - b._d);
+    const nextSame = next.filter((e) => +e._d === +(next[0] || {})._d);
+    const last7 = days.filter((k) => k <= TODAY && k > addDays(TODAY, -7));
+    const missed = sc.filter((e) => e.status === "missed" && last7.includes(e.day)).length;
+    const farN = sc.filter((e) => far(e) && last7.includes(e.day)).length;
+    const held = sc.filter((e) => e.status === "held").length;
+    const waiting = sc.filter(needsOk).length;
+    const tile = (key, l, v, sub, act) => el("button", { type: "button", class: "tile", "data-key": key, onclick: act }, el("span", { class: "l", text: l }), el("span", { class: "v num", text: v }), el("span", { class: "s", text: sub }));
+    document.getElementById("summary").replaceChildren(
+      tile("t-today", "Today", s.slots ? s.posted + " of " + s.slots + " posted" : (s.extra ? s.extra + " posted" : "nothing due"), (s.extra && s.slots ? s.extra + " more without a slot · " : "") + (s.late ? s.late + " late" : "nothing late"), () => { state.view = "agenda"; render(); requestAnimationFrame(() => scrollToDay(TODAY)); }),
+      tile("t-next", "Next", next.length ? T(next[0].at) + " " + fmtWd.format(keyDate(next[0].day)) : "None", nextSame.map((e) => CH.get(e.channel).code).join(", ") + (waiting ? " · " + waiting + " waiting for your OK" : ""), () => { state.show = "upcoming"; render(); }),
+      tile("t-missed", "Missed, 7 days", String(missed), farN + " more went out far from their slot", () => { state.show = "attention"; state.earlierOpen = true; render(); }),
+      tile("t-held", "Held", String(held), held ? "each has a reason" : "nothing held", () => { state.show = "attention"; render(); }));
+  }
+
+  function renderControls() {
+    document.getElementById("desk-controls").replaceChildren(
+      el("div", { class: "chips", role: "group", "aria-label": "Show" }, Object.entries(SHOW).map(([k, v]) => el("button", { type: "button", class: "chip", "data-key": "show-" + k, "aria-pressed": state.show === k ? "true" : "false", title: v.m, onclick: () => { state.show = k; render(); } }, v.label))),
+      el("div", { class: "chips", role: "group", "aria-label": "Channel group" },
+        el("button", { type: "button", class: "chip", "data-key": "g-all", "aria-pressed": state.group === "all" ? "true" : "false", onclick: () => { state.group = "all"; render(); } }, "All", el("span", { class: "n num", text: String(DATA.channels.length) })),
+        DATA.groups.map((g) => el("button", { type: "button", class: "chip", "data-key": "g-" + g.id, "aria-pressed": state.group === g.id ? "true" : "false", onclick: () => { state.group = g.id; render(); } }, g.label, el("span", { class: "n num", text: String(DATA.channels.filter((c) => c.group === g.id).length) })))),
+      el("button", { type: "button", class: "chip", "data-key": "pub", "aria-pressed": state.publicView ? "true" : "false", title: "Hide titles that aren't public yet, as the public page would", onclick: () => { state.publicView = !state.publicView; render(); } }, "Public view"));
+    const parts = [];
+    if (state.show !== "all") parts.push(SHOW[state.show].label);
+    if (state.group !== "all") parts.push(GROUP.get(state.group));
+    if (state.channels.size) parts.push(state.channels.size + (state.channels.size === 1 ? " channel" : " channels"));
+    if (state.publicView) parts.push("public view");
+    const af = document.getElementById("active-filter");
+    af.hidden = !parts.length;
+    af.replaceChildren(el("span", { text: "Showing: " + parts.join(" · ") }), el("button", { type: "button", "data-key": "clear", text: "Clear", onclick: clearFilters }));
+    const fb = document.getElementById("filter-btn");
+    fb.replaceChildren(...["Filter"].concat(parts.length ? [el("span", { class: "dot", "aria-hidden": "true" })] : []));
+    fb.classList.toggle("on", !!parts.length);
+    fb.setAttribute("aria-label", parts.length ? "Filter, on: " + parts.join(", ") : "Filter");
+  }
+  function clearFilters() { state.show = "all"; state.group = "all"; state.channels.clear(); state.publicView = false; render(); }
+
+  // Sheets
+  const sheet = document.getElementById("sheet"), scrim = document.getElementById("scrim");
+  function openSheet(kids, opener) {
+    state.lastOpener = opener ? opener.getAttribute("data-key") : null;
+    document.getElementById("sheet-in").replaceChildren(...kids);
+    sheet.hidden = false; scrim.hidden = false;
+    document.getElementById("top").inert = true; document.getElementById("main").inert = true;
+    document.body.classList.add("locked");
+    const f = sheet.querySelector("[data-autofocus]") || sheet.querySelector("button");
+    if (f) f.focus();
+  }
+  function closeSheet() {
+    if (sheet.hidden) return;
+    sheet.hidden = true; scrim.hidden = true;
+    document.getElementById("top").inert = false; document.getElementById("main").inert = false;
+    document.body.classList.remove("locked");
+    const back = state.lastOpener && document.querySelector('[data-key="' + CSS.escape(state.lastOpener) + '"]');
+    if (back) back.focus();
+  }
+  scrim.addEventListener("click", closeSheet);
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") closeSheet(); });
+  const head = (title) => el("div", { class: "head" }, el("h3", { id: "sheet-title", text: title }), el("button", { type: "button", class: "btn", "data-autofocus": true, onclick: closeSheet }, "Close"));
+
+  function openDetail(e, opener) {
+    const c = CH.get(e.channel);
+    const kv = el("dl", { class: "kv" });
+    const add = (k, v) => { if (v) kv.append(el("dt", { text: k }), el("dd", null, v)); };
+    add("Status", el("span", null, pill(e.status), " ", STATUS[e.status].why));
+    add("Channel", c.code + " · " + c.name);
+    add("Format", FORMAT[e.format]);
+    add("Day", dayLabel(e.day));
+    if (e.slot_at) add("Slot", T(e.slot_at) + " ET");
+    else if (e.slot === "long") add("Slot", "The day's long-form (any time)");
+    if (e.status === "published") add("Went public", fmtStamp.format(e._d) + " ET");
+    if (far(e)) add(e.offset_minutes > 0 ? "Late by" : "Early by", dur(e.offset_minutes));
+    if (e.status === "scheduled") add("Set for", fmtStamp.format(e._d) + " ET");
+    if (e.approval) add("Your OK", e.approval.state === "approved" ? "Approved" + (e.approval.by ? " by " + e.approval.by : "") + (e.approval.at ? ", " + fmtStamp.format(new Date(e.approval.at)) : "") : e.approval.state === "awaiting" ? "Waiting for your OK. Nothing goes public without it." : "Not recorded");
+    if (e.reason) add("Why held", e.reason);
+    if (e.note) add("Note", e.note);
+    if (e.ref) add("Ledger", e.ref);
+    if ((e.flags || []).includes("gap_under_8h")) add("Too soon", e.gap_hours + " h after this channel's previous Short; the rule is at least 8 h.");
+    if ((e.flags || []).includes("over_cap")) add("Over the cap", "More Shorts than the channel's slots that day.");
+    const src = DATA.sources.find((s) => s.id === e.source);
+    add("Source", (src ? src.label : e.source) + (src && src.as_of ? ", read " + fmtStamp.format(new Date(src.as_of)) + " ET" : ""));
+    if (e.sample) add("Sample", "Made up to show this state. Not a real plan.");
+    const kids = [head(titleOf(e).text), kv];
+    if (e.room_session) kids.push(el("div", { class: "roomcard" }, el("div", { class: "l", text: "Writers' room" }),
+      el("div", null, "Picked in session ", el("span", { class: "code", text: e.room_session.id })),
+      el("div", { text: "Critic's card: " + e.room_session.points + " of 7 points (" + e.room_session.score_10 + " out of 10; the line is 8)" }),
+      state.publicView ? el("div", { class: "m", text: "Runner-up hidden until the video is public." }) : el("div", { text: "Runner-up: " + e.room_session.runner_up + (e.room_session.runner_up_note ? " (" + e.room_session.runner_up_note + ")" : "") })));
+    if (e.url && e.status === "published") kids.push(el("a", { href: e.url, target: "_blank", rel: "noopener noreferrer", class: "btn", style: "text-align:center;text-decoration:none" }, "Open on YouTube"));
+    openSheet(kids, opener);
+  }
+
+  function openFilter(opener) {
+    const draft = { show: state.show, group: state.group, channels: new Set(state.channels), publicView: state.publicView };
+    const body = el("div", { style: "display:grid;gap:12px" });
+    function paint() {
+      body.replaceChildren(
+        el("h4", { text: "Show" }),
+        el("div", { class: "radio", role: "group", "aria-label": "Show" }, Object.entries(SHOW).map(([k, v]) => el("button", { type: "button", "aria-pressed": draft.show === k ? "true" : "false", onclick: () => { draft.show = k; paint(); } }, v.label, el("span", { class: "m", text: v.m })))),
+        el("h4", { text: "Group" }),
+        el("div", { class: "chips", role: "group", "aria-label": "Group" },
+          el("button", { type: "button", class: "chip", "aria-pressed": draft.group === "all" ? "true" : "false", onclick: () => { draft.group = "all"; paint(); } }, "All"),
+          DATA.groups.map((g) => el("button", { type: "button", class: "chip", "aria-pressed": draft.group === g.id ? "true" : "false", onclick: () => { draft.group = g.id; paint(); } }, g.label))),
+        el("h4", { text: "Channels" + (draft.channels.size ? " (" + draft.channels.size + " picked)" : " (all)") }),
+        el("div", { class: "chlist" }, DATA.channels.filter((c) => draft.group === "all" || c.group === draft.group).map((c) => el("button", { type: "button", "aria-pressed": draft.channels.has(c.key) ? "true" : "false", onclick: () => { if (draft.channels.has(c.key)) draft.channels.delete(c.key); else draft.channels.add(c.key); paint(); } },
+          el("span", { class: "box2", "aria-hidden": "true", text: draft.channels.has(c.key) ? "✓" : "" }), el("span", { class: "code", text: c.code }),
+          el("span", null, c.name, el("span", { class: "m", text: c.status + (c.platforms.some((p) => p.tracked !== "none") ? "" : " · not tracked yet") }))))),
+        el("h4", { text: "Titles" }),
+        el("div", { class: "radio" }, el("button", { type: "button", "aria-pressed": draft.publicView ? "true" : "false", onclick: () => { draft.publicView = !draft.publicView; paint(); } }, "Public view", el("span", { class: "m", text: "Hide titles that aren't public yet, as the public page would" }))),
+        el("div", { class: "sheetfoot" },
+          el("button", { type: "button", class: "btn", onclick: () => { draft.show = "all"; draft.group = "all"; draft.channels.clear(); draft.publicView = false; paint(); } }, "Clear"),
+          el("button", { type: "button", class: "btn on", onclick: () => { Object.assign(state, { show: draft.show, group: draft.group, channels: draft.channels, publicView: draft.publicView }); closeSheet(); render(); } }, "Show results")));
+    }
+    paint();
+    openSheet([head("Filter"), body], opener);
+  }
+
+  function scrollToDay(k) {
+    const n = document.getElementById("day-" + k);
+    if (!n) return;
+    const off = matchMedia("(min-width: 721px)").matches ? document.getElementById("top").offsetHeight : 0;
+    window.scrollTo({ top: n.getBoundingClientRect().top + window.scrollY - off - 6, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  }
+
+  function render() {
+    const focusKey = document.activeElement && document.activeElement.getAttribute ? document.activeElement.getAttribute("data-key") : null;
+    document.getElementById("v-agenda").setAttribute("aria-pressed", state.view === "agenda" ? "true" : "false");
+    document.getElementById("v-week").setAttribute("aria-pressed", state.view === "week" ? "true" : "false");
+    const week = state.view === "week" && matchMedia("(min-width: 721px)").matches;
+    document.getElementById("agenda").hidden = week;
+    document.getElementById("weekview").hidden = !week;
+    renderControls();
+    renderSummary();
+    if (week) renderWeek(); else renderAgenda();
+    renderAfter();
+    document.documentElement.style.setProperty("--hdr", document.getElementById("top").offsetHeight + "px");
+    if (focusKey) { const n = document.querySelector('[data-key="' + CSS.escape(focusKey) + '"]'); if (n) n.focus({ preventScroll: true }); }
+  }
+
+  document.getElementById("v-agenda").addEventListener("click", () => { state.view = "agenda"; render(); });
+  document.getElementById("v-week").addEventListener("click", () => { state.view = "week"; render(); });
+  document.getElementById("filter-btn").addEventListener("click", (ev) => openFilter(ev.currentTarget));
+  document.getElementById("today-btn").addEventListener("click", () => {
+    if (state.view === "week" && matchMedia("(min-width: 721px)").matches) { state.weekStart = clampWeek(addDays(TODAY, -2)); render(); }
+    else scrollToDay(TODAY);
+  });
+
+  const cc = DATA.clock_compare;
+  document.getElementById("tz").textContent = DATA.channels.length + " channels · Eastern time · checked " + fmtStamp.format(AS_OF);
+  document.getElementById("note-short").textContent = "Dec 20 to 26 are real; later days are samples.";
+  document.getElementById("note-long").textContent = "Dec 20 to 26 are the real public uploads, read " + fmtStamp.format(AS_OF) + " ET. Shorts are counted against the 7:00 AM and 5:00 PM slots in the channels' settings, from Dec 22. Grok's handbook proposes 12:10 PM and 8:10 PM instead, which is your call." + (cc ? " Either clock gives the same " + cc.main_7_17.missed + " missed Shorts; only how far off the rest look changes (" + cc.main_7_17.far_off + " against " + cc.pr40_1210_2010.far_off + " more than 30 minutes off)." : "") + " Everything after Dec 26 is sample data, marked “sample”. The Scheduled rows stand in for a private, read-only check of YouTube Studio, which needs your yes.";
+  document.getElementById("legend").append(...ORDER.filter((k) => k !== "taken_down").map((k) => pill(k)), el("span", { text: "Each status is a word and a shape, never colour alone." }));
+  window.addEventListener("resize", () => document.documentElement.style.setProperty("--hdr", document.getElementById("top").offsetHeight + "px"));
+  render();
+})();
+</script>
+</body>
+</html>
