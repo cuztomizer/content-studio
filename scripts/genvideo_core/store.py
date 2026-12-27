@@ -20,6 +20,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 from typing import Any
 
@@ -133,15 +134,21 @@ class VideoFolder:
         tmp.write_text(text, encoding="utf-8")
         os.replace(tmp, path)
 
+    @staticmethod
+    def next_version(dest_dir: Path, stem: str) -> int:
+        """One version counter per id across every file type (image, note, task record),
+        so a still that changes from PNG to JPEG and back never lands on an older note."""
+        pattern = re.compile(rf"^{re.escape(stem)}\.v(\d+)\.")
+        used = [int(m.group(1)) for m in (pattern.match(p.name) for p in dest_dir.iterdir()) if m]
+        return max(used, default=0) + 1
+
     def archive(self, path: Path) -> Path | None:
         """Move a superseded paid file (and its note) to old/ instead of overwriting it."""
         if not path.is_file():
             return None
         dest_dir = self.dir / "old" / path.parent.name
         dest_dir.mkdir(parents=True, exist_ok=True)
-        n = 1
-        while (dest_dir / f"{path.stem}.v{n}{path.suffix}").exists():
-            n += 1
+        n = self.next_version(dest_dir, path.stem)
         dest = dest_dir / f"{path.stem}.v{n}{path.suffix}"
         os.replace(path, dest)
         note = path.with_suffix(".json")

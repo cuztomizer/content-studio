@@ -358,6 +358,28 @@ class TransportTests(unittest.TestCase):
         self.assertEqual(ctx.exception.body, {"code": 1201, "message": "bad"})
 
 
+class VideoFolderTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def test_archived_versions_are_numbered_per_id_across_file_types(self):
+        folder = VideoFolder(self.tmp, "v", MODE_LIVE, Redactor())
+        folder.ensure()
+        for run, mime in enumerate(("image/png", "image/jpeg", "image/png"), start=1):
+            folder.save_still("shot", "s01", f"bytes-{run}".encode(), mime)
+            folder.write_json(folder.still_note("shot", "s01"), {"run": run})
+        old = self.tmp / "v" / "old" / "stills"
+        self.assertEqual(sorted(p.name for p in old.iterdir()),
+                         ["s01.v1.json", "s01.v1.png", "s01.v2.jpg", "s01.v2.json"])
+        self.assertEqual(json.loads((old / "s01.v1.json").read_text())["run"], 1)
+        self.assertEqual(json.loads((old / "s01.v2.json").read_text())["run"], 2)
+        self.assertEqual((old / "s01.v1.png").read_bytes(), b"bytes-1")
+        self.assertEqual(folder.still_file("shot", "s01").read_bytes(), b"bytes-3")
+
+
 class KlingClientTests(unittest.TestCase):
     def setUp(self):
         self.clock = FakeClock()
