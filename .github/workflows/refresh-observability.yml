@@ -18,6 +18,8 @@ jobs:
     env:
       # "true" once the CONSOLE_INGEST_URL and CONSOLE_INGEST_TOKEN secrets are set; until then the console step is skipped.
       CONSOLE_FEED_ENABLED: ${{ secrets.CONSOLE_INGEST_URL != '' && secrets.CONSOLE_INGEST_TOKEN != '' }}
+      # Off unless the repo variable is "true" (Gabriel's yes): Studio watch hours stay out of public data.json.
+      YT_ANALYTICS_PUBLIC_WATCH_HOURS: ${{ vars.YT_ANALYTICS_PUBLIC_WATCH_HOURS }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
