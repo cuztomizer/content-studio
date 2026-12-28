@@ -1,0 +1,21 @@
+{
+ "about": "Published on another day. The row was set for Jan 11, 5:00 PM; the video went out on Jan 13. The upload absorbs the row and says when it was set for. Jan 11's 5:00 PM slot stays as the builder counted it.",
+ "calendar": "../week/expected_calendar.json",
+ "read_at": "2027-01-14T18:55:00Z",
+ "ledger_refs": {},
+ "rows": [
+  {
+   "video_id": "wkEvening08",
+   "channel": "alpha",
+   "format": "short",
+   "scheduled_at": "2027-01-11T22:00:00Z",
+   "title": "The 4:30 PM Short",
+   "approval": {
+    "state": "approved",
+    "by": "owner",
+    "at": "2027-01-11T15:00:00Z"
+   },
+   "hold_reason": null
+  }
+ ]
+}

@@ -77,6 +77,46 @@ Mar 14, 2027. Eastern time is UTC-5 on Saturday and UTC-4 on Sunday. "Now" is Mo
 - Sunday is 23 hours long. Its 6-hour grace ends at 10:00 UTC, so at 10:30 UTC Sunday's empty 5:00 PM slot is
   `missed`. Arithmetic on Eastern wall-clock times would still call it late.
 
+## `join/`: a private reader's scheduled rows, joined
+
+The public calendar never holds a scheduled upload. The console and Marketiz each lay their own private read of
+scheduled uploads over it. The rule for that join is in DETAILS A3 and is written once, as a pure function, in
+`scripts/release_calendar_join.py`. Each case here is a pair that both readers test their own join against:
+
+- `<case>.private.json`: made-up private rows, the public calendar they are joined to (`calendar`, one of the
+  expected files above), when the private source was read (`read_at`), and the ledger's video ids (`ledger_refs`).
+- `<case>.expected.json`: the calendar the join must give, byte for byte.
+
+Nothing here was read from a private source. The video ids, titles and approvals are invented.
+
+| Case | What it shows |
+|---|---|
+| `same_slot` | Published in the same slot. One row is the upload itself, found by its fingerprint: the upload gains "Was scheduled for 7:00 AM" and the approval, and no scheduled row is left beside it. The other row's video was uploaded again under a new id, so only its slot key finds the upload that sits in its slot. |
+| `another_day` | Published on another day. The row was set for Jan 11, 5:00 PM and the video went out on Jan 13. The upload says "Was scheduled for Jan 11, 5:00 PM". Jan 11's slot stays `missed`. |
+| `changed_title` | A changed title. The row carries a working title and the video is public under another. The fingerprint joins them, the public title stays, and the working title is written nowhere. |
+| `never_published` | Never published. A row whose slot day is over is `missed` ("never went public"). One whose slot passed this morning is `late`, on the slot's own clock. A row with a hold is `held`. A row set for this evening is `scheduled` with the approval `awaiting`, which screens word as "waiting for your OK". A scheduled long-form takes the day's `long` slot. A row for a channel that isn't on the roster shows nothing. |
+| `ledger_id` | The ledger id. The public ledger's `youtube_id` names the row's video as part 4, so the row carries `ref` and part 4 leaves `next_in_line`. A row on a channel with no slots stands on its day with an `fp:` id and no slot. |
+
+In every result a video that isn't public is named by `fp` only, with `video_id` null and `title_public` false. A
+joined calendar holds private titles, so it is for a private screen and never for `docs/`.
+
+Rebuild an expected file after a deliberate change to the join (run from the repo root):
+
+```bash
+python3 - <<'PY'
+import json, sys
+from pathlib import Path
+sys.path.insert(0, "scripts")
+import release_calendar as rc, release_calendar_join as rj
+folder = Path("tests/fixtures/calendar/join")
+for private in sorted(folder.glob("*.private.json")):
+    case = json.loads(private.read_text(encoding="utf-8"))
+    calendar = json.loads((folder / case["calendar"]).read_text(encoding="utf-8"))
+    joined = rj.join_private_rows(calendar, case["rows"], case["read_at"], case["ledger_refs"])
+    private.with_name(private.name.replace(".private.", ".expected.")).write_text(rc.serialize(joined), encoding="utf-8")
+PY
+```
+
 ## `contract/`: files a reader must accept or refuse
 
 These are written by hand, not built. They show the parts of the contract that content-studio's own builder never

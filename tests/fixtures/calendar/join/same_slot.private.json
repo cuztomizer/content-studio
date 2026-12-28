@@ -1,0 +1,30 @@
+{
+ "about": "Published in the same slot. Row 1 is the upload itself, found by fingerprint. Row 2 was re-uploaded under another id, so only its slot key finds the upload that went out in its slot.",
+ "calendar": "../week/expected_calendar.json",
+ "read_at": "2027-01-14T18:55:00Z",
+ "ledger_refs": {},
+ "rows": [
+  {
+   "video_id": "wkOnTime002",
+   "channel": "alpha",
+   "format": "short",
+   "scheduled_at": "2027-01-11T12:00:00Z",
+   "title": "On time",
+   "approval": {
+    "state": "approved",
+    "by": "owner",
+    "at": "2027-01-10T23:30:00Z"
+   },
+   "hold_reason": null
+  },
+  {
+   "video_id": "jnOldUpload1",
+   "channel": "alpha",
+   "format": "short",
+   "scheduled_at": "2027-01-12T22:00:00Z",
+   "title": "The first upload of the late-night Short",
+   "approval": null,
+   "hold_reason": null
+  }
+ ]
+}
