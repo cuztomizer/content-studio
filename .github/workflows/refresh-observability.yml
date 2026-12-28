@@ -18,6 +18,8 @@ jobs:
     env:
       # "true" once the CONSOLE_INGEST_URL and CONSOLE_INGEST_TOKEN secrets are set; until then the console step is skipped.
       CONSOLE_FEED_ENABLED: ${{ secrets.CONSOLE_INGEST_URL != '' && secrets.CONSOLE_INGEST_TOKEN != '' }}
+      # Off unless the repo variable is "true" (Gabriel's yes): Studio watch hours stay out of public data.json.
+      YT_ANALYTICS_PUBLIC_WATCH_HOURS: ${{ vars.YT_ANALYTICS_PUBLIC_WATCH_HOURS }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -31,6 +33,11 @@ jobs:
           YT_OAUTH_CLIENT_SECRET: ${{ secrets.YT_OAUTH_CLIENT_SECRET }}
           YT_ANALYTICS_REFRESH_TOKENS_JSON: ${{ secrets.YT_ANALYTICS_REFRESH_TOKENS_JSON }}
         run: python3 scripts/refresh_observability.py
+
+      # This bot's commits carry [skip ci], so CI's privacy scan never sees them. Scan here:
+      # a finding (a Studio number, an address, a token) fails the job and nothing is committed.
+      - name: Privacy scan of the refreshed docs/data.json
+        run: python3 -I scripts/check_privacy.py --paths docs/data.json
 
       - name: Commit and push when metrics changed
         id: commit

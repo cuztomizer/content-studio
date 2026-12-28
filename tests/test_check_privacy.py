@@ -341,6 +341,88 @@ class CheckPrivacyTests(unittest.TestCase):
         self.assertEqual(len(findings), 1)
         self.assertEqual(findings[0].kind, "studio_metric")
 
+    def test_per_video_subscribers_in_data_json_are_rejected(self):
+        payload = {
+            "videos": [{"id": "vid1", "subscribers_gained": 4, "subscribers_lost": None}],
+            "analytics": {"uploads": [{"id": "vid2", "subscribersGained": 3}]},
+            "monetization": {"channels": []},
+            "revenue": {"channels": []},
+        }
+        findings = check_privacy.scan_text("docs/data.json", json.dumps(payload))
+        self.assertEqual(len(findings), 2)
+        self.assertTrue(all(finding.kind == "studio_metric" for finding in findings))
+
+    def test_null_per_video_subscribers_in_data_json_are_allowed(self):
+        payload = {
+            "videos": [{"id": "vid1", "subscribers_gained": None, "net_subscribers": None}],
+            "monetization": {"channels": []},
+            "revenue": {"channels": []},
+        }
+        self.assertEqual(check_privacy.scan_text("docs/data.json", json.dumps(payload)), [])
+
+    def test_subscriber_numbers_under_any_key_in_data_json_are_rejected(self):
+        style_row = {"style_type": "Ranking", "avg_views": 120, "avg_net_subscribers": 1.5}
+        payload = {
+            "channels": [{"slug": "alpha", "subscribers": 443, "subscribers_text": "443 subscribers"}],
+            "kpis": {"combined_subscribers": 450},
+            "videos": [{"id": "vid1", "stayed_to_watch_pct": 71.0, "avg_pct_viewed": None}],
+            "analytics": {
+                "channels": {"alpha": {"style_breakdown": [style_row], "subscriber_metrics_status": "youtube_analytics"}},
+                "all": {"style_breakdown": [{"avg_net_subscribers": 0.2}]},
+                "uploads": [{"id": "vid2", "subscribers_gained": 2}],
+            },
+            "monetization": {"channels": [], "subscribers_target": 1000},
+            "revenue": {"channels": []},
+        }
+        findings = check_privacy.scan_text("docs/data.json", json.dumps(payload))
+        details = sorted(finding.detail for finding in findings)
+        self.assertEqual(
+            details,
+            [
+                "Studio subscriber number analytics.all.style_breakdown[0].avg_net_subscribers must stay null",
+                "Studio subscriber number analytics.channels.alpha.style_breakdown[0].avg_net_subscribers must stay null",
+                "per-video stayed_to_watch_pct is not allowed for vid1",
+                "per-video subscribers_gained is not allowed for vid2",
+            ],
+        )
+        self.assertTrue(all(finding.kind == "studio_metric" for finding in findings))
+
+        style_row["avg_net_subscribers"] = None
+        payload["analytics"]["all"]["style_breakdown"][0]["avg_net_subscribers"] = None
+        payload["analytics"]["uploads"][0]["subscribers_gained"] = None
+        payload["videos"][0]["stayed_to_watch_pct"] = None
+        self.assertEqual(check_privacy.scan_text("docs/data.json", json.dumps(payload)), [])
+
+    def test_studio_percentages_in_prose_are_review_warnings(self):
+        lines = [
+            # Split so this file's own source doesn't trip the warning in a PR diff.
+            (1, "Analytics: **70–71% Stayed-to-" "Watch** for household names."),
+            (2, "Our C" "TR of 6.1% beat the channel average."),
+            (3, "Average percentage " "viewed: 58 %"),
+            (4, "Retention matters more than views."),
+            (5, "We posted 3 Shorts at 7:00 and 100% of them were Rankings."),
+        ]
+        warnings = check_privacy.prose_warnings("handoffs/note.md", lines)
+        self.assertEqual([warning.line for warning in warnings], [1, 2, 3])
+        for warning in warnings:
+            self.assertNotRegex(warning.detail, r"\d")  # CI logs are public: never echo the figure
+
+        with tempfile.TemporaryDirectory() as tmp:
+            note = Path(tmp) / "note.md"
+            note.write_text(lines[0][1] + "\n", encoding="utf-8")
+            result = run_cli("--root", tmp, "--paths", "note.md")
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("possible YouTube Studio figure(s) in prose (not blocking)", result.stdout)
+        self.assertIn("note.md:1: studio_figure_in_prose", result.stdout)
+
+    def test_private_studio_snapshot_is_rejected_anywhere(self):
+        marker = "content_studio" + "_private_snapshot"
+        snapshot = json.dumps({marker: True, "channels": {}}, indent=1)
+        for path in ("docs/studio.json", "handoffs/notes.json", "notes/anything.txt"):
+            findings = check_privacy.scan_text(path, snapshot)
+            self.assertEqual([finding.kind for finding in findings], ["studio_metric"], path)
+        self.assertEqual(check_privacy.scan_text("docs/x.json", json.dumps({marker: False})), [])
+
     def test_actual_studio_revenue_in_data_json_is_rejected(self):
         payload = {
             "videos": [],

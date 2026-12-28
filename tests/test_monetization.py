@@ -21,6 +21,7 @@ ANALYTICS_ENV_KEYS = (
     "YT_OAUTH_CLIENT_ID",
     "YT_OAUTH_CLIENT_SECRET",
     "YT_ANALYTICS_REFRESH_TOKENS_JSON",
+    "YT_ANALYTICS_PUBLIC_WATCH_HOURS",
 )
 
 
@@ -45,6 +46,7 @@ def analytics_env(slug: str = "alpha") -> dict[str, str]:
         "YT_OAUTH_CLIENT_ID": fixture_client_id(),
         "YT_OAUTH_CLIENT_SECRET": fixture_client_secret(),
         "YT_ANALYTICS_REFRESH_TOKENS_JSON": json.dumps({slug: fixture_refresh_token()}),
+        "YT_ANALYTICS_PUBLIC_WATCH_HOURS": "true",
     }
 
 
@@ -409,7 +411,7 @@ class WatchHoursAnalyticsTests(unittest.TestCase):
             self.assertTrue(url.startswith(refresh.YT_ANALYTICS_REPORTS_URL))
             self.assertIn("ids=channel%3D%3DMINE", url)
             self.assertIn("metrics=estimatedMinutesWatched", url)
-            self.assertIn("creatorContentType%3D%3DvideoOnDemand", url)
+            self.assertIn("creatorContentType%3D%3DVIDEO_ON_DEMAND", url)
             self.assertIn("startDate=2025-12-22", url)
             self.assertIn("endDate=2026-12-22", url)
             self.assertEqual((headers or {}).get("Authorization"), "Bearer " + fixture_access_token())
@@ -476,6 +478,22 @@ class WatchHoursAnalyticsTests(unittest.TestCase):
         self.assertIsNone(slot["hours"])
         self.assertEqual(slot["display"], "N/A — public API")
         self.assertEqual(slot["basis"], "public_api_does_not_expose_watch_hours")
+
+    def test_public_switch_off_keeps_studio_numbers_out_without_http(self):
+        videos = [video(), video(id="lf1", type="Video", views=80)]
+        captured = io.StringIO()
+        env = dict(analytics_env(), YT_ANALYTICS_PUBLIC_WATCH_HOURS="")
+        with patch.dict(os.environ, env), patch.object(
+            refresh, "analytics_http", side_effect=AssertionError("network should not be used")
+        ), patch("sys.stderr", captured):
+            self.assertIsNone(refresh.fetch_channel_analytics_watch_hours(channel(), videos, AS_OF))
+            slot = refresh.compute_channel_monetization(channel(), videos, AS_OF)["watch_hours"]
+        self.assertEqual(slot["source"], "public API")
+        self.assertEqual(slot["display"], "N/A — public API")
+        logs = captured.getvalue()
+        self.assertIn("switched off", logs)
+        self.assertNotIn(fixture_refresh_token(), logs)
+        self.assertNotIn(fixture_client_secret(), logs)
 
     def test_missing_channel_slug_falls_back_without_leaking_secrets(self):
         captured = io.StringIO()
@@ -568,13 +586,16 @@ class YoutubeAnalyticsOauthHelperTests(unittest.TestCase):
         sys.path.insert(0, str(REPO_ROOT / "scripts"))
         import yt_analytics_oauth_setup as oauth
 
-        url = oauth.authorization_url("fixture-client-id", "fixture-state")
+        # The old command name now runs studio_analytics.py sign-in (PKCE, account chooser, any loopback port).
+        url = oauth.studio_analytics.authorization_url(
+            "fixture-client-id", "http://127.0.0.1:54321", "fixture-state", "fixture-challenge"
+        )
         self.assertIn("access_type=offline", url)
-        self.assertIn("prompt=consent", url)
-        self.assertIn("127.0.0.1%3A8765", url)
+        self.assertIn("prompt=consent+select_account", url)
+        self.assertIn("127.0.0.1%3A54321", url)
         self.assertIn("yt-analytics.readonly", url)
-        self.assertEqual(oauth.REDIRECT_URI, "http://127.0.0.1:8765")
-        self.assertEqual(oauth.LISTEN_PORT, 8765)
+        self.assertIn("youtube.readonly", url)
+        self.assertIn("code_challenge_method=S256", url)
 
 
 if __name__ == "__main__":

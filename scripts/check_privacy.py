@@ -9,7 +9,16 @@ The scanner looks for:
 - API keys and tokens
 - bot UUIDs
 - actual YouTube Studio revenue or earnings
-- per-video watch time and other Studio-only metrics in docs/data.json
+- per-video watch time, per-video subscribers and other Studio-only metrics
+  in docs/data.json
+- Studio subscriber numbers (gained, lost, net, and averages of them) anywhere
+  in docs/data.json
+- a private Studio snapshot written by scripts/studio_analytics.py (its
+  marker key set to true), in any file
+
+With --diff or --paths it also prints review warnings, which never fail the
+run, for Studio-style percentages written as prose (Stayed-to-Watch, average
+percentage viewed, retention, click-through rate).
 
 Channel-level YouTube Analytics watch-hour totals in docs/data.json are
 explicitly allowed. Secrets, tokens, emails, PII, revenue, and earnings stay
@@ -25,6 +34,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import subprocess
 import sys
@@ -153,7 +163,30 @@ PER_VIDEO_STUDIO_KEYS = (
     "impressions",
     "click_through_rate",
     "ctr",
+    "subscribersGained",
+    "subscribersLost",
+    "subscribers_gained",
+    "subscribers_lost",
+    "net_subscribers",
+    "stayed_to_watch_pct",
+    "avg_pct_viewed",
 )
+# Studio-only subscriber numbers: gained, lost, net, and averages of them, under
+# any key in docs/data.json. Public counts (subscribers, combined_subscribers,
+# subscribers_target) don't match.
+SUBSCRIBER_FLOW_KEY_RE = re.compile(r"(?i)subscri\w*?(?:gained|lost|net)|net_?subscri")
+# Review warnings only: a Studio-style percentage written as prose, number before
+# or after the term ("<n>% Stayed-to-Watch", "CTR of <n>%").
+_STUDIO_FIGURE_TERM = (
+    r"(?:stayed[- ]to[- ]watch|swiped?[- ]away|average (?:percentage )?viewed|average view percentage"
+    r"|avg\.? ?%? ?viewed|retention|click[- ]through(?: rate)?|CTR)"
+)
+PROSE_STUDIO_FIGURE_RE = re.compile(
+    rf"(?i)\b(?P<term>{_STUDIO_FIGURE_TERM})\b[^\d\n]{{0,20}}\d+(?:[.,]\d+)?\s?%"
+    rf"|\d+(?:[.,]\d+)?\s?%[^\d%\n]{{0,15}}?\b(?P<term2>{_STUDIO_FIGURE_TERM})\b"
+)
+# scripts/studio_analytics.py marks every private snapshot with this key.
+PRIVATE_SNAPSHOT_RE = re.compile(r'"content_studio_private_snapshot"\s*:\s*true\b')
 ACTUAL_STUDIO_MONEY_KEYS = (
     "revenue_usd",
     "shorts_rpm_usd",
@@ -414,6 +447,16 @@ def scan_text(path: str, text: str) -> list[Finding]:
                     Finding(path, line_no, "bot_uuid", f"uuid-like identifier {redact(value)}")
                 )
 
+        if PRIVATE_SNAPSHOT_RE.search(line):
+            findings.append(
+                Finding(
+                    path,
+                    line_no,
+                    "studio_metric",
+                    "private YouTube Studio snapshot; it belongs in the private folder, never in this repo",
+                )
+            )
+
         revenue_match = ACTUAL_REVENUE_RE.search(line)
         if revenue_match:
             findings.append(
@@ -445,9 +488,14 @@ def scan_data_json(path: str, text: str) -> list[Finding]:
         return []
 
     findings: list[Finding] = []
-    for video in data.get("videos") or []:
-        if not isinstance(video, dict):
-            continue
+    analytics = data.get("analytics") if isinstance(data.get("analytics"), dict) else {}
+    uploads = analytics.get("uploads") or []
+    video_rows = [
+        video
+        for video in [*(data.get("videos") or []), *(uploads if isinstance(uploads, list) else [])]
+        if isinstance(video, dict)
+    ]
+    for video in video_rows:
         video_id = video.get("id") or "unknown"
         for key in PER_VIDEO_STUDIO_KEYS:
             if key in video and video.get(key) not in (None, ""):
@@ -459,6 +507,22 @@ def scan_data_json(path: str, text: str) -> list[Finding]:
                         f"per-video {key} is not allowed for {video_id}",
                     )
                 )
+
+    # Subscriber numbers under any other key (per-channel or per-style averages, too).
+    covered = {id(video) for video in video_rows}
+    for where, parent, key, value in iter_json_keys(data):
+        if id(parent) in covered and key in PER_VIDEO_STUDIO_KEYS:
+            continue  # already reported above
+        if value in (None, "", [], {}) or not SUBSCRIBER_FLOW_KEY_RE.search(key):
+            continue
+        findings.append(
+            Finding(
+                DATA_JSON_PATH,
+                1,
+                "studio_metric",
+                f"Studio subscriber number {where} must stay null",
+            )
+        )
 
     monetization = data.get("monetization") or {}
     for row in monetization.get("channels") or []:
@@ -498,6 +562,39 @@ def scan_data_json(path: str, text: str) -> list[Finding]:
     return findings
 
 
+def iter_json_keys(node: object, where: str = "") -> Iterable[tuple[str, dict, str, object]]:
+    """Yield (path, parent, key, value) for every object key in a JSON document."""
+    if isinstance(node, dict):
+        for key, value in node.items():
+            child = f"{where}.{key}" if where else str(key)
+            yield child, node, str(key), value
+            yield from iter_json_keys(value, child)
+    elif isinstance(node, list):
+        for index, value in enumerate(node):
+            yield from iter_json_keys(value, f"{where}[{index}]")
+
+
+def prose_warnings(path: str, lines: Iterable[tuple[int, str]]) -> list[Finding]:
+    """Review warnings for Studio-style percentages in prose. They never fail the scan.
+
+    The detail names the term, never the number, because CI logs are public.
+    """
+    warnings: list[Finding] = []
+    for line_no, line in lines:
+        for match in PROSE_STUDIO_FIGURE_RE.finditer(line):
+            term = match.group("term") or match.group("term2") or "Studio metric"
+            warnings.append(
+                Finding(
+                    path,
+                    line_no,
+                    "studio_figure_in_prose",
+                    f"a percentage next to '{term}': if it came from YouTube Studio, take it out "
+                    "(Studio numbers stay out of this public repo)",
+                )
+            )
+    return warnings
+
+
 def read_text(path: Path) -> str | None:
     if path.suffix.lower() in SKIP_SUFFIXES:
         return None
@@ -531,7 +628,8 @@ def scan_paths(root: Path, paths: Iterable[str]) -> list[Finding]:
     return findings
 
 
-def scan_diff(root: Path, base_ref: str) -> list[Finding]:
+def diff_added_lines(root: Path, base_ref: str) -> dict[str, list[tuple[int, str]]]:
+    """The lines added since base_ref, per path, with their line numbers."""
     result = subprocess.run(
         ["git", "diff", "--unified=0", f"{base_ref}...HEAD"],
         cwd=root,
@@ -542,10 +640,9 @@ def scan_diff(root: Path, base_ref: str) -> list[Finding]:
     if result.returncode != 0:
         raise RuntimeError(result.stderr.strip() or f"git diff failed against {base_ref}")
 
-    findings: list[Finding] = []
     current_path = "diff"
     current_line = 0
-    added_buffer: list[tuple[str, int, str]] = []
+    added: dict[str, list[tuple[int, str]]] = {}
 
     for raw in result.stdout.splitlines():
         if raw.startswith("+++ b/"):
@@ -556,18 +653,16 @@ def scan_diff(root: Path, base_ref: str) -> list[Finding]:
             current_line = int(match.group(1)) if match else 0
             continue
         if raw.startswith("+") and not raw.startswith("+++"):
-            added_buffer.append((current_path, current_line, raw[1:]))
+            added.setdefault(current_path, []).append((current_line, raw[1:]))
             current_line += 1
+    return added
 
-    grouped: dict[str, list[str]] = {}
-    line_maps: dict[str, list[int]] = {}
-    for path, line_no, content in added_buffer:
-        grouped.setdefault(path, []).append(content)
-        line_maps.setdefault(path, []).append(line_no)
 
-    for path, lines in grouped.items():
-        scanned = scan_text(path, "\n".join(lines))
-        mapping = line_maps[path]
+def scan_diff(root: Path, base_ref: str) -> list[Finding]:
+    findings: list[Finding] = []
+    for path, numbered in diff_added_lines(root, base_ref).items():
+        scanned = scan_text(path, "\n".join(content for _, content in numbered))
+        mapping = [line_no for line_no, _ in numbered]
         for finding in scanned:
             original_line = mapping[finding.line - 1] if 0 < finding.line <= len(mapping) else finding.line
             findings.append(Finding(path, original_line, finding.kind, finding.detail))
@@ -601,21 +696,44 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
+def print_warnings(warnings: list[Finding]) -> None:
+    """Review warnings: printed (as GitHub annotations in Actions), never a failure."""
+    unique = list(dict.fromkeys(warnings))
+    if not unique:
+        return
+    in_actions = os.environ.get("GITHUB_ACTIONS") == "true"
+    print(f"review: {len(unique)} possible YouTube Studio figure(s) in prose (not blocking)")
+    for warning in unique:
+        if in_actions:
+            print(f"::warning file={warning.path},line={warning.line}::{warning.detail}")
+        else:
+            print(warning.render())
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
     root = args.root.resolve() if args.root else repo_root()
 
+    warnings: list[Finding] = []
     try:
         if args.paths:
             findings = scan_paths(root, args.paths)
+            for relative in args.paths:
+                text = read_text(root / relative) if (root / relative).is_file() else None
+                if text is not None:
+                    warnings.extend(prose_warnings(relative.replace("\\", "/"), enumerate(text.splitlines(), start=1)))
         else:
             findings = scan_paths(root, git_tracked_files(root))
         if args.diff:
             findings.extend(scan_diff(root, args.diff))
+            for path, numbered in diff_added_lines(root, args.diff).items():
+                warnings.extend(prose_warnings(path, numbered))
     except (subprocess.CalledProcessError, RuntimeError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return EXIT_USAGE
+
+    print_warnings(warnings)
 
     # Deduplicate identical findings from the tree scan plus the diff scan.
     unique: list[Finding] = []

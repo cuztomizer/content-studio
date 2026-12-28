@@ -1,0 +1,8 @@
+{
+ "error": {
+  "code": 403,
+  "message": "Fake quota error for tests.",
+  "errors": [{"message": "Fake quota error for tests.", "domain": "usageLimits", "reason": "quotaExceeded"}],
+  "status": "PERMISSION_DENIED"
+ }
+}

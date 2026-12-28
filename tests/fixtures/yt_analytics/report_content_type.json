@@ -1,0 +1,15 @@
+{
+ "kind": "youtubeAnalytics#resultTable",
+ "columnHeaders": [
+  {"name": "creatorContentType", "columnType": "DIMENSION", "dataType": "STRING"},
+  {"name": "views", "columnType": "METRIC", "dataType": "INTEGER"},
+  {"name": "estimatedMinutesWatched", "columnType": "METRIC", "dataType": "INTEGER"},
+  {"name": "averageViewDuration", "columnType": "METRIC", "dataType": "INTEGER"},
+  {"name": "averageViewPercentage", "columnType": "METRIC", "dataType": "FLOAT"}
+ ],
+ "rows": [
+  ["SHORTS", 900, 600, 40, 80.0],
+  ["VIDEO_ON_DEMAND", 80, 540, 405, 30.0],
+  ["LIVE_STREAM", 20, 360, 1080, 10.0]
+ ]
+}

@@ -71,15 +71,17 @@ WATCH_HOURS_ANALYTICS_BASIS = "youtube_analytics_365d_long_form"
 WATCH_HOURS_ANALYTICS_PER_VIDEO_BASIS = "youtube_analytics_365d_long_form_per_video"
 YT_OAUTH_TOKEN_URL = "https://oauth2.googleapis.com/token"
 YT_ANALYTICS_REPORTS_URL = "https://youtubeanalytics.googleapis.com/v2/reports"
-YT_ANALYTICS_CONTENT_TYPE_FILTERS = (
-    "creatorContentType==videoOnDemand",
-    "creatorContentType==VIDEO_ON_DEMAND",
-    "creatorContentType==video_on_demand",
-)
+# VIDEO_ON_DEMAND is the documented value (developers.google.com/youtube/analytics/dimensions,
+# read Dec 27, 2026). Live streams (LIVE_STREAM) are left out of this public figure.
+YT_ANALYTICS_CONTENT_TYPE_FILTERS = ("creatorContentType==VIDEO_ON_DEMAND",)
 YT_ANALYTICS_VIDEO_FILTER_LIMIT = 500
 YT_OAUTH_CLIENT_ID_ENV = "YT_OAUTH_CLIENT_ID"
 YT_OAUTH_CLIENT_SECRET_ENV = "YT_OAUTH_CLIENT_SECRET"
 YT_ANALYTICS_REFRESH_TOKENS_ENV = "YT_ANALYTICS_REFRESH_TOKENS_JSON"
+# Studio numbers stay private by default. Only "true" here (a repo variable that
+# needs Gabriel's yes) lets this public refresh write channel watch hours to
+# docs/data.json. The private path is scripts/studio_analytics.py.
+YT_ANALYTICS_PUBLIC_SWITCH_ENV = "YT_ANALYTICS_PUBLIC_WATCH_HOURS"
 JOINED_DATE_FORMATS = ("%b %d, %Y", "%B %d, %Y")
 LONG_FORM_8MIN_SECONDS = 8 * 60
 SHORTS_CREATOR_SHARE = 0.45
@@ -1235,12 +1237,24 @@ def oauth_error_code(payload: Any) -> str | None:
 
 
 def load_analytics_credentials() -> tuple[str, str, dict[str, str]] | None:
-    """Return OAuth client credentials and per-slug refresh tokens, or None."""
+    """Return OAuth client credentials and per-slug refresh tokens, or None.
+
+    None unless YT_ANALYTICS_PUBLIC_WATCH_HOURS is "true": this refresh publishes
+    what it reads, so Studio numbers stay out of it until Gabriel says yes.
+    """
     global _ANALYTICS_CONFIG_WARNING_LOGGED
     client_id = (os.environ.get(YT_OAUTH_CLIENT_ID_ENV) or "").strip()
     oauth_secret = (os.environ.get(YT_OAUTH_CLIENT_SECRET_ENV) or "").strip()
     raw_tokens = (os.environ.get(YT_ANALYTICS_REFRESH_TOKENS_ENV) or "").strip()
     if not client_id or not oauth_secret or not raw_tokens:
+        return None
+    if (os.environ.get(YT_ANALYTICS_PUBLIC_SWITCH_ENV) or "").strip().lower() != "true":
+        if not _ANALYTICS_CONFIG_WARNING_LOGGED:
+            log(
+                "YouTube Analytics skipped: publishing Studio watch hours is switched off "
+                f"({YT_ANALYTICS_PUBLIC_SWITCH_ENV} is not true)"
+            )
+            _ANALYTICS_CONFIG_WARNING_LOGGED = True
         return None
     try:
         parsed = json.loads(raw_tokens)

@@ -1,0 +1,18 @@
+{
+ "kind": "youtube#channelListResponse",
+ "etag": "fake-etag",
+ "pageInfo": {"totalResults": 1, "resultsPerPage": 5},
+ "items": [
+  {
+   "kind": "youtube#channel",
+   "etag": "fake-etag",
+   "id": "UCfakefakefakefakefake00",
+   "snippet": {
+    "title": "Fake Channel",
+    "description": "",
+    "customUrl": "@fakechannel",
+    "publishedAt": "2026-01-01T00:00:00Z"
+   }
+  }
+ ]
+}
