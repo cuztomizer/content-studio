@@ -1,0 +1,196 @@
+{
+ "schema_version": "1.2.0",
+ "as_of": "2027-02-03T17:00:00Z",
+ "time_zone": "Europe/Madrid",
+ "window": {
+  "from": "2027-02-01",
+  "to": "2027-02-05"
+ },
+ "sources": [
+  {
+   "id": "youtube_studio",
+   "label": "Scheduled uploads (private read)",
+   "as_of": "2027-02-03T16:55:00Z"
+  },
+  {
+   "id": "marketiz",
+   "label": "Marketiz content items"
+  },
+  {
+   "id": "a_source_added_later",
+   "label": "Readers show a source they don't know as it is",
+   "as_of": null
+  }
+ ],
+ "groups": [
+  {
+   "id": "stories",
+   "label": "Stories"
+  }
+ ],
+ "channels": [
+  {
+   "key": "alpha",
+   "code": "ALP",
+   "name": "Alpha Stories",
+   "group": "stories",
+   "status": "active",
+   "status_note": "",
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "api"
+    },
+    {
+     "platform": "instagram",
+     "tracked": "api"
+    }
+   ],
+   "slot_rule": {
+    "short_slots_local": [
+     "07:00",
+     "17:00"
+    ],
+    "long_per_day": 1,
+    "min_gap_hours": 8,
+    "counting_from": "2027-01-11",
+    "reason": "Made-up rule."
+   },
+   "youtube_channel_id": "UCaaaaaaaaaaaaaaaaaaaaaa"
+  }
+ ],
+ "entries": [
+  {
+   "id": "yt:rdPublic001",
+   "channel": "alpha",
+   "platform": "youtube",
+   "format": "short",
+   "status": "published",
+   "day": "2027-02-03",
+   "at": "2027-02-03T06:02:00Z",
+   "all_day": false,
+   "slot": "short-1",
+   "slot_at": "2027-02-03T06:00:00Z",
+   "offset_minutes": 2,
+   "title": "Out, and it was scheduled",
+   "title_public": true,
+   "video_id": "rdPublic001",
+   "url": "https://www.youtube.com/shorts/rdPublic001",
+   "fp": "265af9cbc413ba8f",
+   "source": "youtube_public",
+   "flags": [],
+   "gap_hours": null,
+   "approval": {
+    "state": "approved",
+    "by": "owner",
+    "at": "2027-02-02T19:00:00Z"
+   },
+   "reason": null,
+   "note": "Was scheduled for 7:00 AM",
+   "ref": null,
+   "room_session": null
+  },
+  {
+   "id": "slot:alpha:2027-02-03:short-2",
+   "channel": "alpha",
+   "platform": "youtube",
+   "format": "short",
+   "status": "scheduled",
+   "day": "2027-02-03",
+   "at": "2027-02-03T16:00:00Z",
+   "all_day": false,
+   "slot": "short-2",
+   "slot_at": "2027-02-03T16:00:00Z",
+   "offset_minutes": 0,
+   "title": "A scheduled title only the private reader knows",
+   "title_public": false,
+   "video_id": null,
+   "url": null,
+   "fp": "0a1b2c3d4e5f6071",
+   "source": "youtube_studio",
+   "flags": [],
+   "gap_hours": null,
+   "approval": {
+    "state": "awaiting",
+    "by": null,
+    "at": null
+   },
+   "reason": null,
+   "note": null,
+   "ref": null,
+   "room_session": {
+    "id": "room-2027-02-02-alpha",
+    "points": 6,
+    "score_10": 8.6,
+    "runner_up": "The idea that came second"
+   }
+  },
+  {
+   "id": "mk:post_0042",
+   "channel": "alpha",
+   "platform": "instagram",
+   "format": "post",
+   "status": "planned",
+   "day": "2027-02-04",
+   "at": "2027-02-04T11:30:00Z",
+   "all_day": false,
+   "slot": null,
+   "slot_at": null,
+   "offset_minutes": null,
+   "title": "A carousel post",
+   "title_public": true,
+   "video_id": null,
+   "url": null,
+   "fp": null,
+   "source": "marketiz",
+   "flags": [],
+   "gap_hours": null,
+   "approval": {
+    "state": "not_needed"
+   },
+   "reason": null,
+   "note": null,
+   "ref": null,
+   "room_session": null,
+   "workspace_id": "ws_example",
+   "content_item_id": "ci_0042",
+   "post_id": null,
+   "unavailable": false
+  },
+  {
+   "id": "mk:hand_0007",
+   "channel": "alpha",
+   "platform": "x",
+   "format": "post",
+   "status": "held",
+   "day": "2027-02-05",
+   "at": "2027-02-05T22:59:00Z",
+   "all_day": true,
+   "slot": null,
+   "slot_at": null,
+   "offset_minutes": null,
+   "title": null,
+   "title_public": false,
+   "video_id": null,
+   "url": null,
+   "fp": null,
+   "source": "by_hand",
+   "flags": [],
+   "gap_hours": null,
+   "approval": {
+    "state": "held",
+    "by": "owner",
+    "at": "2027-02-03T10:00:00Z"
+   },
+   "reason": "Waiting for the launch date",
+   "note": null,
+   "ref": null,
+   "room_session": null
+  }
+ ],
+ "next_in_line": [],
+ "time_zone_source": "workspace",
+ "a_field_added_in_a_later_minor_version": {
+  "readers": "ignore fields they don't know"
+ }
+}
