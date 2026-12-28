@@ -2,7 +2,11 @@
 """Checks for the release calendar page on the observability site (docs/calendar.html).
 
 These are static checks of the page's house rules: what it loads, what it may never do, and the names it reads
-from docs/calendar.json. How the page looks and behaves is checked in a browser, by hand, when it changes.
+from docs/calendar.json. They read the page as text, so several of them pin a line or a list exactly: a change to
+that line has to be made here too, on purpose.
+
+How the page looks and behaves can't be tested with the standard library. It is checked in a browser, by hand, when
+the page changes, with tests/browser/calendar_page_check.mjs (the file's first lines say how to run it).
 Rules: docs/RELEASE_CALENDAR_AND_WRITERS_ROOM_DETAILS.md, section B.
 """
 from __future__ import annotations
@@ -18,6 +22,7 @@ PAGE_PATH = REPO_ROOT / "docs" / "calendar.html"
 DASHBOARD_PATH = REPO_ROOT / "docs" / "index.html"
 FEED_PATH = REPO_ROOT / "docs" / "calendar.json"
 SCHEMA_PATH = REPO_ROOT / "schemas" / "calendar.schema.json"
+BROWSER_CHECK_PATH = REPO_ROOT / "tests" / "browser" / "calendar_page_check.mjs"
 
 # Ways a page can turn text into markup or code. The page builds every node with textContent, so none of these
 # may appear in its script. (Split so that code scanners don't mistake the list itself for a use.)
@@ -29,8 +34,54 @@ HTML_SINKS = (
 # Ways to reach the network other than the one fetch of calendar.json.
 OTHER_LOADERS = ("XMLHttp" "Request", "WebSocket", "EventSource", "sendBeacon", "import(", "importScripts", "new Image")
 # No screen says a video is going out by itself: Gabriel approves every video (DETAILS, A2).
-RELEASE_PROMISES = ("will go public", "goes public", "go public", "auto-publish", "auto publish", "autopublish",
+RELEASE_PROMISES = ("will go public", "goes public", "go public", "going public", "publishes at", "publish at",
+                    "will publish", "will be published", "auto-publish", "auto publish", "autopublish",
                     "automatically", "publishes itself")
+# The only elements the script may build. Nothing here can load a file, run code or send a form.
+BUILT_TAGS = {"a", "button", "caption", "col", "colgroup", "dd", "div", "dl", "dt", "h2", "h3", "li", "p", "section",
+              "span", "strong", "table", "tbody", "td", "th", "thead", "tr", "ul"}
+# Every height the stylesheet sets, as (media query, selectors, property, value). Pinned whole, so a tap target
+# can't be made smaller, or a status icon squeezed away, without this list being changed on purpose.
+HEIGHTS = [
+    (None, ".sr", "height", "1px"),
+    (None, ".sprite", "height", "0"),
+    (None, ".btn", "min-height", "40px"),
+    (None, ".btn .dot", "height", "7px"),
+    (None, ".seg button", "min-height", "40px"),
+    (None, ".chip", "min-height", "36px"),
+    (None, ".active-filter button", "min-height", "44px"),
+    (None, ".fresh.stale svg", "height", "16px"),
+    ("@media (max-width: 720px)", ".tile", "min-height", "44px"),
+    (None, ".daybtn", "min-height", "60px"),
+    (None, ".rowbtn", "min-height", "44px"),
+    (None, ".pill svg, .mini svg", "height", "14px"),
+    (None, ".openrow", "min-height", "44px"),
+    (None, ".openrow svg", "height", "14px"),
+    (None, ".openrow button", "min-height", "44px"),
+    (None, ".earlier > button", "min-height", "48px"),
+    (None, ".mini", "min-height", "28px"),
+    (None, "footer.foot a", "min-height", "44px"),
+    ("@media (max-width: 720px)", ".sheet", "max-height", "86vh"),
+    (None, ".sheet .grab", "height", "4px"),
+    (None, ".radio button", "min-height", "44px"),
+    (None, ".chlist button", "min-height", "44px"),
+    (None, ".chlist .box2", "height", "18px"),
+    ("@media (max-width: 720px), (pointer: coarse)", ".btn, .chip, .seg button, .mini, .daybtn, .tile", "min-height",
+     "44px"),
+    ("@media (max-width: 720px), (pointer: coarse)", ".bar .back", "min-height", "44px"),
+]
+# Everything the stylesheet takes off the screen. No status word and no status icon is among them.
+HIDDEN = [
+    (None, "[hidden]"),
+    ("@media (max-width: 720px)", ".desk, .only-desk"),
+    ("@media (min-width: 721px)", ".only-phone"),
+    ("@media (max-width: 720px)", ".summary::-webkit-scrollbar"),
+    ("@media (max-width: 720px)", ".tile .s"),
+    (None, ".strip::-webkit-scrollbar"),
+    (None, ".fmt .fs"),
+    ("@media (max-width: 380px)", ".fmt .fl"),
+    ("@media (min-width: 721px)", ".sheet .grab"),
+]
 # What only made sense in the mock-up.
 MOCKUP_LEFTOVERS = ("mock-up", "mockup", "sample", "public view", "publicview", "__calendar_data__", "clock_compare",
                     "calendar-data")
@@ -129,6 +180,40 @@ class CalendarPageTests(unittest.TestCase):
         # The only absolute address in the file is the SVG namespace, which is a name and is never fetched.
         self.assertEqual(set(re.findall(r"https?://[^\s\"')]+", self.html)), {"http://www.w3.org/2000/svg"})
 
+    def test_page_has_one_link_tag_and_no_address_that_leaves_the_site(self):
+        # The one <link> is the empty icon, which stops the browser asking for a favicon. No preload, no font.
+        self.assertEqual(re.findall(r"(?i)<link\b[^>]*>", self.html), ['<link rel="icon" href="data:,">'])
+        self.assertIsNone(re.search(r"(?i)<(?:meta[^>]+http-equiv|form|input|source|track|picture|style[^>]+src)\b", self.html))
+        self.assertEqual(len(re.findall(r"(?i)<style\b", self.html)), 1)
+        # No protocol-relative address either ("//host/file"), in the markup or in a script string.
+        self.assertIsNone(re.search(r"""["'(]\s*//[A-Za-z0-9]""", self.html))
+        self.assertIsNone(re.search(r"(?i)\b(?:src|srcset|action|formaction|poster|ping)\s*=", self.markup))
+
+    def test_script_builds_no_element_that_loads_or_runs_anything(self):
+        # One helper makes every element, and only from this list of tags: no script, image, frame, link, style,
+        # media, form or object can be made, so nothing can be fetched or run by building it.
+        self.assertEqual(self.script.count("createElement("), 1)
+        self.assertIn("const n = document.createElement(tag);", self.script)
+        self.assertEqual(self.script.count("createElementNS("), 2)  # the status icons: <svg><use href="#i-..."></svg>
+        self.assertEqual(set(re.findall(r"createElementNS\(ns, \"([a-z]+)\"\)", self.script)), {"svg", "use"})
+        self.assertEqual(set(re.findall(r"""\bel\(\s*["']([A-Za-z0-9]+)["']""", self.script)), BUILT_TAGS)
+        self.assertEqual(len(re.findall(r"\bel\(", self.script)), len(re.findall(r"""\bel\("[a-z0-9]+\"""", self.script)) + 1,
+                         "el() is called with a tag that is not a plain string")
+        for banned in ("cloneNode", "importNode", "adoptNode", "attachShadow", "createHTMLDocument", "document.adoptedStyleSheets",
+                       "insertRule", "navigator.", "window.open", "location.href", "location.assign",
+                       "location.replace", "location =", "postMessage", "serviceWorker", "Worker("):
+            self.assertNotIn(banned, self.script, banned)
+        # Two addresses are ever set: the icon's "#i-..." inside the page, and the one checked link out.
+        self.assertEqual(len(re.findall(r"href", self.script)), 2)
+        self.assertIn('u.setAttribute("href", "#" + id);', self.script)
+        self.assertIn('kids.push(el("a", { href: e.url, target: "_blank", rel: "noopener noreferrer", class: "btn" }',
+                      self.script)
+        self.assertIsNone(re.search(r"""\b(?:src|srcset|action|formaction|srcdoc|data|style)["']?\s*:""", self.script))
+        self.assertIsNone(re.search(r"""setAttribute\(\s*["'](?:src|srcset|action|formaction|style|on\w+)["']""", self.script))
+        self.assertIsNone(re.search(r"\.(?:src|href|action|cssText)\s*=[^=]", self.script))
+        # The only style the script sets is the header's height, for the sticky day headings.
+        self.assertEqual(re.findall(r"\.style\b(\.\w+\([^,)]*)?", self.script), ['.setProperty("--hdr"'] * 2)
+
     def test_page_never_reads_file_text_as_markup_or_code(self):
         for sink in HTML_SINKS:
             self.assertNotIn(sink, self.script, sink)
@@ -165,16 +250,61 @@ class CalendarPageTests(unittest.TestCase):
             self.assertNotIn(leftover, self.html.lower(), leftover)
 
     # ---------------------------------------------------------------- the clock and the file's age
-    def test_the_device_clock_only_says_how_old_the_file_is(self):
-        # Late, Missed and Today come from the file's as_of. The device clock is read in one place, for the age.
-        self.assertEqual(self.script.count("Date.now("), 1)
-        self.assertIn("const AGE_MS = Date.now() - AS_OF.getTime();", self.script)
-        self.assertNotIn("new Date()", self.script)
+    def test_the_device_clock_only_words_two_labels(self):
+        # Late, Missed and the day shown first come from the file's as_of. The device clock is read in one place,
+        # for two labels: how old the file is, and whether the file's day is still today on this device.
+        self.assertEqual(self.script.count("Date.now"), 1)
+        self.assertIn("const NOW_MS = Date.now();", self.script)
+        self.assertIn("const AGE_MS = NOW_MS - AS_OF.getTime();", self.script)
         self.assertNotIn("performance.now", self.script)
+        self.assertNotIn("timeOrigin", self.script)
         self.assertIn("const AS_OF = new Date(DATA.as_of);", self.script)
         self.assertIn("const TODAY = fmtDay.format(AS_OF);", self.script)
+        # Every `new Date` is given the time to stand for. With no argument, or called as a plain function, it
+        # would be the device's clock.
+        made = re.findall(r"new\s+Date\b\s*(\(\s*[^\s)])?", self.script)
+        self.assertTrue(made)
+        self.assertNotIn("", made)
+        self.assertIsNone(re.search(r"(?<![\w.$])Date\s*\(", self.script.replace("new Date(", "")))
         # No status is ever worked out on the page: the status words are only read from the file.
         self.assertIsNone(re.search(r"\.status\s*=[^=]", self.script))
+        self.assertIsNone(re.search(r"\bstatus:\s", self.script.replace('status: c.status || "unknown"', "")))
+
+    def test_the_device_clock_names_stay_on_the_label_lines(self):
+        # The names that carry the device clock, and every line each one is on. None of them decides, filters or
+        # recolours a row: a line that mentions one may not mention a status.
+        def lines(name):
+            found = [line.strip() for line in self.script.splitlines()
+                     if re.search(r"(?<![A-Za-z_])" + name + r"(?![A-Za-z_])", line)]
+            for line in found:
+                if not line.startswith("fresh.replaceChildren("):  # the sentence that says statuses have not moved
+                    self.assertIsNone(re.search(r"status|\"(?:late|missed|open|published|scheduled)\"", line), line)
+            return found
+
+        self.assertEqual(lines("NOW_MS"), [
+            "const NOW_MS = Date.now();",
+            "const AGE_MS = NOW_MS - AS_OF.getTime();",
+            "const SAME_DAY = fmtDay.format(new Date(NOW_MS)) === TODAY;"])
+        self.assertEqual(lines("AGE_MS"), [
+            "const AGE_MS = NOW_MS - AS_OF.getTime();",
+            "const STALE = AGE_MS > STALE_AFTER_HOURS * HOUR;",
+            "const age = ageText(AGE_MS);"])
+        self.assertEqual(lines("STALE"), [
+            "const STALE = AGE_MS > STALE_AFTER_HOURS * HOUR;",
+            "const IS_TODAY = SAME_DAY && !STALE;",
+            "if (STALE) {"])
+        self.assertEqual(lines("SAME_DAY"), [
+            "const SAME_DAY = fmtDay.format(new Date(NOW_MS)) === TODAY;",
+            "const IS_TODAY = SAME_DAY && !STALE;"])
+        today = lines("IS_TODAY")
+        self.assertEqual(len(today), 5, today)
+        self.assertEqual(today[:2], ["const IS_TODAY = SAME_DAY && !STALE;",
+                                     'const NOW_WORD = IS_TODAY ? "Today" : "Day checked";'])
+        self.assertIn('"aria-current": now && IS_TODAY ? "date" : null', today[2])
+        self.assertIn('text: now && IS_TODAY ? "Today" : fmtWd.format(keyDate(k))', today[3])
+        self.assertTrue(today[4].startswith("fresh.replaceChildren("), today[4])
+        self.assertEqual(len(lines("NOW_WORD")), 6)  # the button, the day's tag, the tile, the strip, the week head
+        self.assertEqual(len(lines("age")), 3)  # worked out once, then said in the fresh line or the old-file box
 
     def test_page_says_when_it_was_checked_and_when_that_is_too_long_ago(self):
         self.assertIn("const STALE_AFTER_HOURS = 26;", self.script)
@@ -182,8 +312,15 @@ class CalendarPageTests(unittest.TestCase):
         self.assertIn('"Checked " + stamp(AS_OF)', self.script)
         self.assertIn("Out of date. ", self.script)
         self.assertIn('"Last checked " + stamp(AS_OF)', self.script)
-        # An old file's day is not called Today.
-        self.assertIn('const NOW_WORD = STALE ? "Day checked" : "Today";', self.script)
+        # The file's day is called Today only while it is still today on this device, in the file's time zone:
+        # not once the file is old, and not after midnight there.
+        self.assertIn("const SAME_DAY = fmtDay.format(new Date(NOW_MS)) === TODAY;", self.script)
+        self.assertIn("const IS_TODAY = SAME_DAY && !STALE;", self.script)
+        self.assertIn('const NOW_WORD = IS_TODAY ? "Today" : "Day checked";', self.script)
+        self.assertEqual(self.script.count('"Today"'), 2)  # NOW_WORD and the day strip, both behind IS_TODAY
+        self.assertNotIn(">Today<", self.markup.replace('<button type="button" class="btn" id="today-btn" data-key="today" hidden>Today</button>', ""))
+        self.assertIn('$("today-btn").textContent = NOW_WORD;', self.script)
+        self.assertIn('(IS_TODAY ? "" : ". Late, Missed and Open are as they stood then")', self.script)
 
     # ---------------------------------------------------------------- when the file can't be shown
     def test_page_shows_a_plain_message_when_the_file_cannot_be_used(self):
@@ -199,6 +336,26 @@ class CalendarPageTests(unittest.TestCase):
         self.assertIn("try { data = JSON.parse(text); } catch (err) { fail(\"json\"); return; }", self.script)
         # A reader ignores fields it doesn't know, so the page never checks for extra keys.
         self.assertNotIn("Object.keys(data)", self.script)
+
+    def test_a_draw_that_fails_later_gives_the_same_message(self):
+        # A row the page can't draw may sit in a folded part and only come up on a later tap. Every redraw and
+        # every detail sheet goes through the same catch as the first draw.
+        self.assertIn('try { start(data); } catch (err) { fail("draw"); return; }', self.script)
+        self.assertIn('try { draw(); } catch (err) { refocus = true; fail("draw"); }', self.script)
+        self.assertIn('try { detail(e, opener); } catch (err) { refocus = true; fail("draw"); }', self.script)
+        self.assertEqual(len(re.findall(r"\bdraw\(\)", self.script)), 2)  # its definition, and the one guarded call
+        self.assertEqual(len(re.findall(r"\bdetail\(e, opener\)", self.script)), 2)
+        # A slot time that is not a time is dropped where the rows are read, so it is never formatted.
+        self.assertIn("slot_at: okTime(e.slot_at) ? e.slot_at : null", self.script)
+        self.assertIn('const okTime = (s) => typeof s === "string" && !Number.isNaN(Date.parse(s));', self.script)
+
+    def test_try_again_keeps_the_keyboard_focus(self):
+        self.assertIn("refocus = !!ev;", self.script)
+        self.assertIn("""if (refocus) { const again = document.querySelector('[data-key="retry"]'); """
+                      "if (again) again.focus(); }", self.script)
+        self.assertIn('if (refocus && app) $("filter-btn").focus({ preventScroll: true });', self.script)
+        self.assertIn('"data-key": "retry", onclick: load }', self.script)
+        self.assertTrue(self.script.rstrip().endswith("load();\n})();"))  # the page's own first load passes no event
 
     # ---------------------------------------------------------------- the contract's names
     def test_page_reads_only_names_the_contract_has(self):
@@ -218,6 +375,49 @@ class CalendarPageTests(unittest.TestCase):
         self.assertLessEqual(self.read_names("r"), set(defs["room_session"]["properties"]))
         for name in ("ledger_status", "next_in_line", "time_zone", "time_zone_source", "window", "sources", "groups"):
             self.assertIn(name, self.script)
+
+    def test_page_reads_the_contracts_names_on_every_object(self):
+        defs = self.schema["$defs"]
+        # The approval. (`a` is also the first of two rows being sorted, which reads these three of its own.)
+        self.assertEqual(self.read_names("a") - {"all_day", "_d", "id"}, set(defs["approval"]["properties"]))
+        self.assertIn('a.state === "approved"', self.script)
+        self.assertIn('["approved", "not_needed"].includes(e.approval.state)', self.script)
+        self.assertEqual(self.read_names("p"), {"platform", "tracked"})
+        self.assertEqual(self.read_names("src"), set(defs["source"]["properties"]))
+        self.assertEqual(self.read_names("g"), {"id", "label"})
+        self.assertEqual(set(re.findall(r"DATA\.window\.(\w+)", self.script)), {"from", "to"})
+        self.assertEqual(set(re.findall(r"(?<![\w$.])w\.(from|to|[a-z_]+)\b(?!\()", self.script)) - {"char"}, {"from", "to"})
+        # Next in line: `n` is a ledger part on these lines and nowhere else.
+        part_lines = [line for line in self.script.splitlines() if "heldInLedger = " in line or "nextInLine = " in line
+                      or "nil.map(" in line]
+        self.assertEqual(len(part_lines), 3)
+        names = set(re.findall(r"(?<![\w$.])n\.([a-z_]+)", "\n".join(part_lines)))
+        self.assertEqual(names, set(defs["next_in_line"]["properties"]))
+
+    def test_a_title_that_is_not_public_is_never_drawn(self):
+        # Two places draw a title, and both stand behind the same check. Everything else asks titleOf().
+        self.assertIn('if (e.title && e.title_public !== false) return { text: String(e.title), cls: "" };', self.script)
+        self.assertIn('if (e.title_public === false) return { text: "Title not public yet", cls: " hidden" };', self.script)
+        self.assertIn('text: e.title && e.title_public !== false ? titleOf(e).text : statusOf(e.status).label', self.script)
+        self.assertEqual(self.script.count("String(e.title)"), 1)
+        self.assertEqual(len(re.findall(r"\be\.title\b(?!_)", self.script)), 4)  # the three above, and one yes-or-no
+        self.assertIn('e.status === "missed" && e.title)', self.script)
+        self.assertEqual(self.script.count("title_public"), 3)
+
+    def test_page_draws_only_the_rows_the_file_holds(self):
+        # The list is made once, from the file, by leaving rows out. Nothing is ever put into it.
+        self.assertEqual(len(re.findall(r"\bentries\s*=[^=]", self.script)), 1)
+        self.assertIn("const entries = DATA.entries\n", self.script)
+        self.assertIn('.filter((e) => e && typeof e.id === "string" && CH.has(e.channel) && typeof e.day === "string" '
+                      "&& dayRe.test(e.day) && inWindow(e.day) && okTime(e.at))", self.script)
+        self.assertIn("const inWindow = (k) => k >= DATA.window.from && k <= DATA.window.to;", self.script)
+        self.assertIn("DATA.next_in_line.filter((n) => n && CH.has(n.channel) && inScope({ channel: n.channel }))",
+                      self.script)
+        for grown in ("entries.push", "entries.unshift", "entries.splice", "entries.concat", "entries.length =",
+                      "DATA.entries.push", "DATA.next_in_line.push", "DATA.next_in_line.concat", "DATA.channels.push"):
+            self.assertNotIn(grown, self.script, grown)
+        self.assertEqual(self.script.count("DATA.entries"), 1)
+        self.assertEqual(self.script.count("DATA.next_in_line"), 1)
 
     def test_every_status_is_a_word_and_its_own_icon_shape(self):
         statuses = self.schema["$defs"]["entry"]["properties"]["status"]["enum"]
@@ -253,8 +453,22 @@ class CalendarPageTests(unittest.TestCase):
         text = self.html.lower()
         for phrase in RELEASE_PROMISES:
             self.assertNotIn(phrase, text, phrase)
-        self.assertIn("waiting for your OK", self.script)
         self.assertIn("Gabriel approves every video", self.script)
+        # A scheduled row says "waiting for your OK" until an approval is recorded. The row and its detail sheet
+        # use the same words for each approval state.
+        self.assertIn('else { out.push("Set for " + T(e.at) + " · waiting for your OK"); warn = true; }', self.script)
+        self.assertIn('else if (a.state === "not_needed") out.push("Set for " + T(e.at) + " · no approval needed");',
+                      self.script)
+        self.assertIn('if (a.state === "approved") out.push("Approved" + (a.by ? " by " + a.by : "") + " · set for " + T(e.at));',
+                      self.script)
+        self.assertIn('const needsOk = (e) => e.status === "scheduled" && !(e.approval && ["approved", "not_needed"]'
+                      ".includes(e.approval.state));", self.script)
+        self.assertIn(': a.state === "not_needed" ? "No approval needed"', self.script)
+        self.assertIn(': e.status === "scheduled" ? "Not recorded, so it is waiting for your OK. Nothing is published '
+                      'without it." : "Not recorded");', self.script)
+        self.assertIn('} else if (e.status === "scheduled") add("Approval", "Waiting for your OK. Nothing is published '
+                      'without it.");', self.script)
+        self.assertEqual(self.script.count('"Set for " + T(e.at)'), 3)  # held, not needed, waiting: nothing else
 
     # ---------------------------------------------------------------- what the screen keeps
     def test_page_has_the_parts_of_the_screen(self):
@@ -277,6 +491,22 @@ class CalendarPageTests(unittest.TestCase):
         self.assertIn('matchMedia("(min-width: 900px) and (pointer: fine)").matches ? "week" : "agenda"', self.script)
         # The phone header is static and the computer's is sticky.
         self.assertIn("@media (min-width: 721px) { header.top { position: sticky;", self.css)
+        # The week grid scrolls inside its own box. Its hidden screen-reader labels are placed against that box
+        # (position: relative), or they would make the whole page scroll sideways at tablet widths.
+        wrap = [body for media, head, body in self.rules if head == ".gridwrap" and media is None]
+        self.assertEqual(len(wrap), 1)
+        self.assertIn("position: relative", wrap[0])
+        self.assertIn("overflow-x: auto", wrap[0])
+        self.assertIn('root.append(el("div", { class: "gridwrap" }, table));', self.script)
+        # On the narrowest phones the format chip shows its short word and a time stays on one line.
+        self.assertIn('const FORMAT_SHORT = { long: "Long", live: "Live" };', self.script)
+        self.assertIn('el("span", { class: "fmt" }, el("span", { class: "fl", text: formatOf(e.format) }), '
+                      'el("span", { class: "fs", text: formatShort(e.format) }))', self.script)
+        narrow = "\n".join(f"{head} {{{body}}}" for media, head, body in self.rules if media == "@media (max-width: 380px)")
+        self.assertIn(".fmt .fl { display: none; }", narrow)
+        self.assertIn(".fmt .fs { display: inline; }", narrow)
+        time_cell = [body for media, head, body in self.rules if head == ".rowbtn .t" and media is None]
+        self.assertIn("white-space: nowrap", time_cell[0])
 
     def test_the_writers_room_card_needs_a_room_session(self):
         self.assertEqual(self.script.count('"roomcard"'), 1)
@@ -311,8 +541,10 @@ class CalendarPageTests(unittest.TestCase):
                                       r'aria-labelledby="sheet-title" hidden>')
         self.assertIn('id: "sheet-title"', self.script)
         # The page behind is inert and doesn't scroll; the sheet and its scrim sit outside it.
+        self.assertIn('const sheet = $("sheet"), scrim = $("scrim"), page = $("page");', self.script)
         self.assertIn("page.inert = true;", self.script)
         self.assertIn("page.inert = false;", self.script)
+        self.assertEqual(len(re.findall(r"\binert\b", self.script)), 2)
         page = self.markup.split('<div id="page">', 1)[1]
         self.assertLess(page.index("</footer>"), page.index('id="scrim"'))
         self.assertLess(page.index("</footer>\n</div>"), page.index('id="sheet"'))
@@ -331,12 +563,48 @@ class CalendarPageTests(unittest.TestCase):
                          ".earlier > button", "footer.foot a", ".daybtn"):
             self.assertGreaterEqual(self.min_height(selector), 44, selector)
         touch = "@media (max-width: 720px), (pointer: coarse)"
-        for selector in (".btn", ".chip", ".seg button", ".mini", ".daybtn", ".tile"):
+        for selector in (".btn", ".chip", ".seg button", ".mini", ".daybtn", ".tile", ".bar .back"):
             self.assertGreaterEqual(self.min_height(selector, touch), 44, selector)
+        # The header's link back is a flex box, so its 44 px takes effect on a tablet (an inline link ignores it).
+        back = [body for media, head, body in self.rules if head == ".bar .back" and media is None]
+        self.assertIn("display: inline-flex", back[0])
         for selector in (".btn", ".chip", ".openrow button", ".active-filter button"):
             widths = [int(w) for media, head, body in self.rules if selector in [p.strip() for p in head.split(",")]
                       for w in re.findall(r"min-width:\s*(\d+)px", body)]
             self.assertTrue(widths and max(widths) >= 44, selector)
+
+    def test_every_height_in_the_stylesheet_is_pinned(self):
+        found = [(media, head, prop, value.strip()) for media, head, body in self.rules
+                 for prop, value in re.findall(r"(?<![\w-])((?:min-|max-)?height):\s*([^;]+)", body)]
+        self.assertEqual(found, HEIGHTS)
+        # ...and no size is set from the script or in the markup.
+        self.assertNotIn("style=", self.markup)
+        self.assertIsNone(re.search(r"line-height:\s*0|font-size:\s*0(?![.\d])|transform:\s*scale\(0", self.css))
+
+    def test_nothing_hides_a_status_word_or_icon(self):
+        hidden = [(media, head) for media, head, body in self.rules
+                  if re.search(r"display:\s*none|visibility:\s*(?:hidden|collapse)|content-visibility", body)]
+        self.assertEqual(hidden, HIDDEN)
+        for media, head in hidden:
+            self.assertIsNone(re.search(r"pill|mini|svg|\.s-|\.sr\b|legend|title|\.ex\b", head), head)
+        for trick in (r"visibility:", r"opacity:\s*0(?![.\d])", r"text-indent", r"clip-path", r"color:\s*transparent",
+                      r"font-size:\s*0(?![.\d])", r"(?<![\w-])width:\s*0(?![.\d])(?!;\s*height: 0)", r"mask"):
+            self.assertIsNone(re.search(trick, self.css), trick)
+        self.assertEqual(self.css.count("clip:"), 1)  # the screen-reader-only class, which hides from sight only
+        self.assertEqual(re.findall(r"opacity:\s*([^;]+)", self.css), [".5"])  # a week arrow at the window's end
+        # The status classes set a colour and a background, nothing else.
+        for media, head, body in self.rules:
+            if ".s-" in head:
+                self.assertEqual(sorted(re.findall(r"([a-z-]+):", body)), ["background", "color"], head)
+
+    def test_the_browser_check_is_kept_with_the_tests(self):
+        # Behaviour is checked in a browser by hand. The script is in the repo so the check can be repeated.
+        text = BROWSER_CHECK_PATH.read_text(encoding="utf-8")
+        for part in ("docs/calendar.html", "calendar_page_check.mjs", "127.0.0.1", "320", "390", "1360", "768",
+                     "Day checked", "sideways", "tap targets under 44px", "after a failed Try again"):
+            self.assertIn(part, text, part)
+        self.assertEqual(set(re.findall(r"https?://[^\s'\"`)]+", text)), {"http://x", "http://127.0.0.1:"})
+        self.assertIsNone(re.search(r"/Users/|/home/|\\Users\\", text))  # no path from anyone's machine
 
     def test_reduced_motion_is_respected(self):
         calm = [body for media, head, body in self.rules if media == "@media (prefers-reduced-motion: reduce)"]

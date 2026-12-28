@@ -59,7 +59,7 @@ header.top { background: var(--bg); border-bottom: 1px solid var(--line); paddin
 header.top .wrap { padding-block: 10px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
 .bar { display: flex; align-items: center; gap: 8px; min-width: 0; flex-wrap: wrap; }
 .bar h1 { margin: 0; font-size: 1.15rem; letter-spacing: -0.01em; white-space: nowrap; }
-.bar .back { font-size: .84rem; white-space: nowrap; margin-left: 6px; }
+.bar .back { font-size: .84rem; white-space: nowrap; margin-left: 6px; display: inline-flex; align-items: center; }
 /* The buttons sit at the right; when the title and the buttons do not fit one line, the buttons drop below. */
 .bar .acts { display: flex; align-items: center; gap: 8px; flex: none; margin-left: auto; }
 .btn { background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; min-height: 40px; min-width: 44px; cursor: pointer; white-space: nowrap; flex: none; }
@@ -132,7 +132,7 @@ main { padding-bottom: 24px; }
 .rowbtn { appearance: none; background: none; border: 0; font: inherit; color: inherit; text-align: left; display: grid; grid-template-columns: 70px minmax(0, 1fr) auto; gap: 1px 10px; align-items: start; width: 100%; padding: 9px 4px 9px 0; min-height: 44px; cursor: pointer; }
 .rowbtn:hover { background: color-mix(in srgb, var(--panel2) 70%, transparent); }
 .rowbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-.rowbtn .t { font-family: var(--mono); font-size: .84rem; padding-top: 1px; grid-row: 1; }
+.rowbtn .t { font-family: var(--mono); font-size: .84rem; padding-top: 1px; grid-row: 1; white-space: nowrap; }
 .rowbtn .t.allday { font-family: var(--font); font-size: .76rem; color: var(--muted); }
 .rowbtn .l1 { display: flex; gap: 6px; align-items: center; min-width: 0; overflow: hidden; font-size: .8rem; color: var(--muted); grid-column: 2; grid-row: 1; padding-top: 1px; }
 .rowbtn .pillcell { grid-column: 3; grid-row: 1; justify-self: end; }
@@ -144,6 +144,8 @@ main { padding-bottom: 24px; }
 @media (min-width: 721px) { .rowbtn .title { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; } }
 .code { font-family: var(--mono); font-size: .72rem; font-weight: 700; letter-spacing: .03em; color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; white-space: nowrap; flex: none; }
 .fmt { font-size: .72rem; border-radius: 6px; padding: 0 6px; background: var(--panel2); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+/* The format has a long word and a short one. The narrowest phones show the short one, so it is never cut. */
+.fmt .fs { display: none; }
 .pill { display: inline-flex; align-items: center; gap: 5px; border-radius: 999px; padding: 2px 9px 2px 6px; font-size: .76rem; font-weight: 600; white-space: nowrap; }
 .pill svg, .mini svg { width: 14px; height: 14px; flex: none; }
 .s-published { color: var(--ok); background: var(--ok-bg); }
@@ -164,10 +166,13 @@ main { padding-bottom: 24px; }
 .earlier[data-open="true"] > button .caret { transform: rotate(90deg); }
 .earlier .inner { padding: 0 14px 6px; }
 .empty-day { color: var(--muted); font-size: .85rem; padding: 10px 0; }
-/* The narrowest phones: a tighter row, so the channel, the format and the status never run into each other. */
+/* The narrowest phones: a tighter row, so the channel, the format and the status never run into each other,
+   and a time such as 10:40 AM stays on one line. */
 @media (max-width: 380px) {
-  .rowbtn { grid-template-columns: 58px minmax(0, 1fr) auto; gap: 1px 8px; }
-  .rowbtn .t { font-size: .78rem; }
+  .rowbtn { grid-template-columns: 62px minmax(0, 1fr) auto; gap: 1px 6px; }
+  .rowbtn .t { font-size: .76rem; }
+  .fmt .fl { display: none; }
+  .fmt .fs { display: inline; }
   .pill { font-size: .72rem; padding: 2px 7px 2px 5px; gap: 4px; }
   .earlier .inner { padding: 0 8px 6px; }
 }
@@ -182,7 +187,9 @@ main { padding-bottom: 24px; }
 
 /* Week grid (computer) */
 .weeknav { display: flex; gap: 8px; align-items: center; margin-top: 14px; }
-.gridwrap { margin-top: 10px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+/* position: relative keeps the grid's hidden screen-reader labels inside its own scroll box. Without it they
+   are placed against the page and make the whole page scroll sideways on a narrow computer or a tablet. */
+.gridwrap { position: relative; margin-top: 10px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
 table.week { border-collapse: collapse; width: 100%; min-width: 980px; table-layout: fixed; }
 table.week col.chcol { width: 170px; }
 .week th, .week td { border-bottom: 1px solid var(--line); border-right: 1px solid color-mix(in srgb, var(--line) 60%, transparent); vertical-align: top; padding: 7px; }
@@ -235,7 +242,7 @@ footer.foot .spacer { flex: 1; }
 .sheetfoot { display: flex; gap: 8px; justify-content: flex-end; position: sticky; bottom: 0; background: var(--panel); padding: 10px 0 2px; }
 
 /* Touch: every tap target is at least 44 px. Phone widths get the same sizes whatever the pointer says. */
-@media (max-width: 720px), (pointer: coarse) { .btn, .chip, .seg button, .mini, .daybtn, .tile { min-height: 44px; } }
+@media (max-width: 720px), (pointer: coarse) { .btn, .chip, .seg button, .mini, .daybtn, .tile { min-height: 44px; } .bar .back { min-height: 44px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
 </style>
 </head>
@@ -378,6 +385,7 @@ footer.foot .spacer { flex: 1; }
 
   // ---------------------------------------------------------------- loading, and what to say when it fails
   let app = null; // the drawn calendar, once a good file is in
+  let refocus = false; // true when the control that had focus is about to be replaced by a message
   const CONTROLS = ["view-seg", "today-btn", "filter-btn", "desk-controls"];
   const PROBLEMS = {
     load: "The calendar file (calendar.json) could not be loaded. Check the connection and try again.",
@@ -397,6 +405,9 @@ footer.foot .spacer { flex: 1; }
   function fail(kind, detail) {
     say([el("h2", { text: "The calendar can't be shown right now" }), el("p", { text: detail || PROBLEMS[kind] }),
       el("button", { type: "button", class: "btn", "data-key": "retry", onclick: load }, "Try again")]);
+    // "Try again" replaces itself, and a failed redraw removes the control that was used. Focus goes to the new
+    // button, never to nowhere.
+    if (refocus) { const again = document.querySelector('[data-key="retry"]'); if (again) again.focus(); }
   }
   function check(data) {
     if (!data || typeof data !== "object" || Array.isArray(data)) return { kind: "shape" };
@@ -414,7 +425,8 @@ footer.foot .spacer { flex: 1; }
     try { new Intl.DateTimeFormat("en-US", { timeZone: data.time_zone }); } catch (err) { return { kind: "zone" }; }
     return null;
   }
-  async function load() {
+  async function load(ev) {
+    refocus = !!ev; // called by "Try again", not by the page opening
     say([el("p", { text: "Loading the calendar…" })]);
     let text;
     try {
@@ -426,7 +438,8 @@ footer.foot .spacer { flex: 1; }
     try { data = JSON.parse(text); } catch (err) { fail("json"); return; }
     const problem = check(data);
     if (problem) { fail(problem.kind, problem.detail); return; }
-    try { start(data); } catch (err) { fail("draw"); }
+    try { start(data); } catch (err) { fail("draw"); return; }
+    if (refocus && app) $("filter-btn").focus({ preventScroll: true });
   }
 
   // ---------------------------------------------------------------- the calendar
@@ -435,11 +448,12 @@ footer.foot .spacer { flex: 1; }
     const EASTERN = TZ === "America/New_York";
     const TZ_SHORT = EASTERN ? "ET" : TZ;
     const TZ_LONG = (EASTERN ? "Eastern time" : TZ + " time") + (DATA.time_zone_source === "default" ? " (assumed)" : "");
-    const AS_OF = new Date(DATA.as_of); // the file's own "now". Late, Missed and Today all come from it.
-    // The device clock is read once, only to say how old the file is. It never decides a status.
-    const AGE_MS = Date.now() - AS_OF.getTime();
+    const AS_OF = new Date(DATA.as_of); // the file's own "now". Late, Missed and the day shown first all come from it.
+    // The device clock is read once, for two labels: how old the file is, and whether the file's day is still
+    // today on this device. It never decides a status.
+    const NOW_MS = Date.now();
+    const AGE_MS = NOW_MS - AS_OF.getTime();
     const STALE = AGE_MS > STALE_AFTER_HOURS * HOUR;
-    const NOW_WORD = STALE ? "Day checked" : "Today";
 
     const STATUS = {
       published: { label: "Published", icon: "i-published", why: "Public, with the real time." },
@@ -459,6 +473,8 @@ footer.foot .spacer { flex: 1; }
     const statusClass = (st) => "s-" + (STATUS[st] ? st : "other");
     const FORMAT = { short: "Short", long: "Long-form", live: "Live stream", post: "Post" };
     const formatOf = (f) => FORMAT[f] || cap(f);
+    const FORMAT_SHORT = { long: "Long", live: "Live" };
+    const formatShort = (f) => FORMAT_SHORT[f] || formatOf(f);
     const PLATFORM = { youtube: "YouTube", instagram: "Instagram", tiktok: "TikTok", x: "X" };
     const platformOf = (p) => PLATFORM[p] || cap(p);
     const LEDGER = { held_missing_what_if: "Held: the What-If is missing", in_production: "In production", queued: "Queued", planned: "Planned" };
@@ -488,6 +504,11 @@ footer.foot .spacer { flex: 1; }
     const keyDate = (k) => new Date(k + "T12:00:00Z");
     const addDays = (k, n) => new Date(keyDate(k).getTime() + n * 24 * HOUR).toISOString().slice(0, 10);
     const TODAY = fmtDay.format(AS_OF); // the day the file was checked, in the file's time zone
+    // That day is called Today only while it is still today on this device, in the file's time zone. After
+    // midnight there, or once the file is old, it is the day checked.
+    const SAME_DAY = fmtDay.format(new Date(NOW_MS)) === TODAY;
+    const IS_TODAY = SAME_DAY && !STALE;
+    const NOW_WORD = IS_TODAY ? "Today" : "Day checked";
     const T = (iso) => fmtTime.format(new Date(iso));
     const dayLabel = (k) => fmtLong.format(keyDate(k));
     const stamp = (d) => fmtStamp.format(d) + " " + TZ_SHORT;
@@ -500,11 +521,14 @@ footer.foot .spacer { flex: 1; }
       return Number.isNaN(ms) ? ", " + s : ", read " + stamp(new Date(ms));
     }
 
-    // Only rows the file holds are drawn. A row for a channel that isn't on the roster, or with no usable day or
-    // time, is left out; nothing is ever added.
+    // Only rows the file holds are drawn. A row for a channel that isn't on the roster, with no usable day or
+    // time, or on a day outside the file's window is left out, so no count includes a row that can't be found.
+    // Nothing is ever added. A slot time that isn't a time is dropped, not the row.
+    const okTime = (s) => typeof s === "string" && !Number.isNaN(Date.parse(s));
+    const inWindow = (k) => k >= DATA.window.from && k <= DATA.window.to;
     const entries = DATA.entries
-      .filter((e) => e && typeof e.id === "string" && CH.has(e.channel) && typeof e.day === "string" && dayRe.test(e.day) && typeof e.at === "string" && !Number.isNaN(Date.parse(e.at)))
-      .map((e) => Object.assign({}, e, { _d: new Date(e.at), flags: Array.isArray(e.flags) ? e.flags : [] }));
+      .filter((e) => e && typeof e.id === "string" && CH.has(e.channel) && typeof e.day === "string" && dayRe.test(e.day) && inWindow(e.day) && okTime(e.at))
+      .map((e) => Object.assign({}, e, { _d: new Date(e.at), slot_at: okTime(e.slot_at) ? e.slot_at : null, flags: Array.isArray(e.flags) ? e.flags : [] }));
     const days = [];
     for (let k = DATA.window.from; k <= DATA.window.to; k = addDays(k, 1)) days.push(k);
 
@@ -523,7 +547,8 @@ footer.foot .spacer { flex: 1; }
     }
     const hasOffset = (e) => typeof e.offset_minutes === "number" && Number.isFinite(e.offset_minutes);
     const far = (e) => hasOffset(e) && Math.abs(e.offset_minutes) > 30;
-    const needsOk = (e) => e.status === "scheduled" && (!e.approval || e.approval.state !== "approved");
+    // A scheduled row waits for Gabriel's OK until an approval is recorded: approved, or not needed for that row.
+    const needsOk = (e) => e.status === "scheduled" && !(e.approval && ["approved", "not_needed"].includes(e.approval.state));
     const timeUnknown = (e) => e.flags.includes("time_unknown");
     function titleOf(e) {
       if (e.title && e.title_public !== false) return { text: String(e.title), cls: "" };
@@ -587,12 +612,13 @@ footer.foot .spacer { flex: 1; }
         const a = e.approval || { state: "unknown" };
         if (a.state === "approved") out.push("Approved" + (a.by ? " by " + a.by : "") + " · set for " + T(e.at));
         else if (a.state === "held") { out.push("Set for " + T(e.at) + " · held"); warn = true; }
+        else if (a.state === "not_needed") out.push("Set for " + T(e.at) + " · no approval needed");
         else { out.push("Set for " + T(e.at) + " · waiting for your OK"); warn = true; }
         if (e.room_session) out.push("picked by the writers' room");
       } else if (e.status === "held") { out.push("Held: " + (e.reason || "no reason given")); warn = true; }
       else if (e.status === "planned") out.push(e.room_session ? "Picked by the writers' room" : "Not uploaded yet");
-      else if (e.status === "late") { out.push(e.all_day ? "The day ended with no long-form · not counted as missed yet" : "The " + (slot || "slot's") + " slot has passed"); warn = true; }
-      else if (e.status === "missed" && e.title) out.push(e.all_day ? "No long-form went out" : "Nothing went out for the " + (slot || "slot's") + " slot");
+      else if (e.status === "late") { out.push(e.slot === "long" ? "The day ended with no long-form · not counted as missed yet" : e.all_day ? "The day ended with nothing out · not counted as missed yet" : "The " + (slot || "slot's") + " slot has passed"); warn = true; }
+      else if (e.status === "missed" && e.title) out.push(e.slot === "long" ? "No long-form went out" : e.all_day ? "Nothing went out that day" : "Nothing went out for the " + (slot || "slot's") + " slot");
       else if (e.status === "taken_down") out.push("Was public, now private or removed");
       if (timeUnknown(e)) out.push("Out, time unknown");
       if (e.note) out.push(String(e.note));
@@ -605,7 +631,7 @@ footer.foot .spacer { flex: 1; }
       const ex = exception(e);
       return el("li", null, el("button", { type: "button", class: "rowbtn", "data-key": "row:" + e.id, "aria-haspopup": "dialog", onclick: (ev) => openDetail(e, ev.currentTarget) },
         el("span", { class: "t num" + (e.all_day || timeUnknown(e) ? " allday" : ""), text: timeCell(e) }),
-        el("span", { class: "l1" }, el("span", { class: "code", text: c.code }), el("span", { class: "sr", text: c.name + "," }), el("span", { class: "fmt", text: formatOf(e.format) })),
+        el("span", { class: "l1" }, el("span", { class: "code", text: c.code }), el("span", { class: "sr", text: c.name + "," }), el("span", { class: "fmt" }, el("span", { class: "fl", text: formatOf(e.format) }), el("span", { class: "fs", text: formatShort(e.format) }))),
         el("span", { class: "pillcell" }, pill(e.status)),
         el("span", { class: "title" + tt.cls, text: tt.text }),
         ex ? el("span", { class: "ex" + (ex.warn ? " warn" : ""), text: ex.text }) : null));
@@ -640,8 +666,8 @@ footer.foot .spacer { flex: 1; }
       keys.forEach((k) => {
         const s = dayStats(k);
         const now = k === TODAY;
-        wrap.append(el("button", { type: "button", class: "daybtn" + (now ? " now" : "") + (s.missed ? " miss" : ""), "data-key": "strip:" + k, "aria-current": now && !STALE ? "date" : null, "aria-label": dayLabel(k) + (now ? ", " + NOW_WORD.toLowerCase() : "") + ", " + countText(k, s), onclick: () => onPick(k) },
-          el("span", { class: "dw", text: now && !STALE ? "Today" : fmtWd.format(keyDate(k)) }),
+        wrap.append(el("button", { type: "button", class: "daybtn" + (now ? " now" : "") + (s.missed ? " miss" : ""), "data-key": "strip:" + k, "aria-current": now && IS_TODAY ? "date" : null, "aria-label": dayLabel(k) + (now ? ", " + NOW_WORD.toLowerCase() : "") + ", " + countText(k, s), onclick: () => onPick(k) },
+          el("span", { class: "dw", text: now && IS_TODAY ? "Today" : fmtWd.format(keyDate(k)) }),
           el("span", { class: "dd num", text: String(keyDate(k).getUTCDate()) }),
           el("span", { class: "dc num", text: shortCount(k, s) })));
       });
@@ -789,6 +815,9 @@ footer.foot .spacer { flex: 1; }
     }
 
     function openDetail(e, opener) {
+      try { detail(e, opener); } catch (err) { refocus = true; fail("draw"); }
+    }
+    function detail(e, opener) {
       const c = CH.get(e.channel);
       const kv = el("dl", { class: "kv" });
       const add = (k, v) => { if (v) kv.append(el("dt", { text: k }), el("dd", null, v)); };
@@ -810,7 +839,8 @@ footer.foot .spacer { flex: 1; }
         add("Approval", a.state === "approved" ? "Approved" + (a.by ? " by " + a.by : "") + when
           : a.state === "awaiting" ? "Waiting for your OK. Nothing is published without it."
           : a.state === "held" ? "Held" + (a.by ? " by " + a.by : "") + when
-          : a.state === "not_needed" ? "Not needed" : "Not recorded");
+          : a.state === "not_needed" ? "No approval needed"
+          : e.status === "scheduled" ? "Not recorded, so it is waiting for your OK. Nothing is published without it." : "Not recorded");
       } else if (e.status === "scheduled") add("Approval", "Waiting for your OK. Nothing is published without it.");
       if (e.reason) add("Why held", String(e.reason));
       if (e.note) add("Note", String(e.note));
@@ -875,7 +905,12 @@ footer.foot .spacer { flex: 1; }
     }
     function setView(v) { state.view = v; render(); }
 
+    // A row that can't be drawn may sit in a folded part and only come up on a later tap. Any redraw that fails
+    // ends in the same plain message as a first draw that fails, never in a blank page.
     function render() {
+      try { draw(); } catch (err) { refocus = true; fail("draw"); }
+    }
+    function draw() {
       const focusKey = document.activeElement && document.activeElement.getAttribute ? document.activeElement.getAttribute("data-key") : null;
       $("v-agenda").setAttribute("aria-pressed", state.view === "agenda" ? "true" : "false");
       $("v-week").setAttribute("aria-pressed", state.view === "week" ? "true" : "false");
@@ -908,7 +943,7 @@ footer.foot .spacer { flex: 1; }
         "Last checked " + stamp(AS_OF) + (age ? ", " + age : "") + ". Everything here is as it stood then: later uploads are missing, and Late, Missed and Open have not moved since. " + facts + "."));
     } else {
       fresh.className = "fresh";
-      fresh.replaceChildren(txt("Checked " + stamp(AS_OF) + (age ? " (" + age + ")" : "") + " · " + facts));
+      fresh.replaceChildren(txt("Checked " + stamp(AS_OF) + (age ? " (" + age + ")" : "") + (IS_TODAY ? "" : ". Late, Missed and Open are as they stood then") + " · " + facts));
     }
     $("today-btn").textContent = NOW_WORD;
     $("legend").replaceChildren(...ORDER.filter((k) => k !== "taken_down" || entries.some((e) => e.status === "taken_down")).map((k) => pill(k)), el("span", { text: "Each status is a word and a shape, never colour alone." }));
