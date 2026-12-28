@@ -15,6 +15,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 PAGE_PATH = REPO_ROOT / "docs" / "calendar.html"
+DASHBOARD_PATH = REPO_ROOT / "docs" / "index.html"
 FEED_PATH = REPO_ROOT / "docs" / "calendar.json"
 SCHEMA_PATH = REPO_ROOT / "schemas" / "calendar.schema.json"
 
@@ -367,6 +368,10 @@ class CalendarPageTests(unittest.TestCase):
         self.assertIn('localStorage.getItem("cs-theme")', self.script)
 
     # ---------------------------------------------------------------- the rest of the site
+    def test_dashboard_links_to_the_page_once(self):
+        html = DASHBOARD_PATH.read_text(encoding="utf-8")
+        self.assertEqual(html.count('href="calendar.html"'), 1)
+
     def test_feed_has_what_the_page_needs_to_draw(self):
         self.assertTrue(self.feed["schema_version"].startswith("1."))
         for key in ("as_of", "time_zone", "window", "sources", "groups", "channels", "entries", "next_in_line"):
