@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Content Studio · Storyline Bank</title>
+<style>
+:root{--bg:#0b0f17;--panel:#121826;--panel2:#182033;--text:#e6eaf2;--muted:#8b95a8;--line:#243049;--accent:#7c5cff;--accent2:#22d3ee;--good:#22c55e;--warn:#f59e0b;--bad:#ef4444;--hold:#64748b}
+[data-theme=light]{--bg:#f5f7fb;--panel:#ffffff;--panel2:#eef2f9;--text:#0f172a;--muted:#5b6678;--line:#dde3ee;--accent:#5b3df5}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.45}
+a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 85%,transparent);border-bottom:1px solid var(--line)}
+.bar{max-width:1280px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.2px}
+.logo span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.86rem}
+nav a{color:var(--muted)}
+.spacer{flex:1}
+button,select,input{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font:inherit;font-size:.9rem}
+button{cursor:pointer}
+main{max-width:1280px;margin:auto;padding:20px}
+h2{font-size:1.15rem;margin:34px 0 12px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+h2 small{color:var(--muted);font-weight:400;font-size:.85rem}
+[id]{scroll-margin-top:84px}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-width:0}
+.kpi .l{color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+.kpi .v{font-size:1.7rem;font-weight:800;margin-top:4px}
+.kpi .s{color:var(--muted);font-size:.78rem;margin-top:2px}
+a.kpi{display:block;color:inherit}a.kpi:hover{border-color:var(--accent2);text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;min-width:0}
+.card h3{margin:0;font-size:1.02rem;min-width:0;overflow-wrap:anywhere}
+.card .handle{color:var(--muted);font-size:.85rem}
+.card-head{display:flex;justify-content:space-between;gap:8px;align-items:start}
+.badges{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.card-head .badges{justify-content:flex-end}
+.badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.03em;white-space:nowrap}
+.b-pass{background:rgba(34,197,94,.15);color:var(--good)}
+.b-warn{background:rgba(245,158,11,.15);color:var(--warn)}
+.b-fail{background:rgba(239,68,68,.15);color:var(--bad)}
+.b-hold{background:rgba(100,116,139,.2);color:var(--hold)}
+.b-live{background:rgba(34,211,238,.15);color:var(--accent2)}
+.b-line{background:rgba(124,92,255,.16);color:#c4b5fd}
+.b-solo{background:rgba(34,211,238,.15);color:var(--accent2)}
+.b-kind{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+.b-marvel{background:rgba(239,68,68,.14);color:#fca5a5}
+.b-dc{background:rgba(59,130,246,.18);color:#93c5fd}
+.vb-ok{background:rgba(34,197,94,.15);color:var(--good)}
+.vb-panel{background:rgba(34,211,238,.15);color:var(--accent2)}
+.vb-single{background:rgba(245,158,11,.15);color:var(--warn)}
+.vb-unv{background:rgba(239,68,68,.15);color:var(--bad)}
+[data-theme=light] .b-line{background:rgba(91,61,245,.12);color:#4c1d95}
+[data-theme=light] .b-solo,[data-theme=light] .b-live,[data-theme=light] .vb-panel{background:rgba(8,145,178,.16);color:#155e75}
+[data-theme=light] .b-marvel{color:#b91c1c}
+[data-theme=light] .b-dc{color:#1d4ed8}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}
+.stats div{background:var(--panel2);border-radius:10px;padding:8px;text-align:center;min-width:0}
+.stats b{display:block;font-size:1.02rem}
+.stats span{color:var(--muted);font-size:.72rem}
+.meta{font-size:.82rem;color:var(--muted);margin:4px 0;overflow-wrap:anywhere}
+.meta b{color:var(--text);font-weight:600}
+.note{color:var(--muted);font-size:.84rem;margin:10px 0 12px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent2);border-radius:10px;padding:9px 12px}
+.note b{color:var(--text)}
+.empty{background:var(--panel);border:1px dashed var(--line);border-radius:14px;padding:22px;text-align:center;color:var(--muted);margin-top:12px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--panel2);border-radius:999px;padding:3px 10px;font-size:.76rem;color:var(--text)}
+.tablewrap{overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:.85rem}
+th,td{padding:8px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--panel2);font-size:.74rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.nw{white-space:nowrap}
+td.t{min-width:220px}
+footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);font-size:.8rem;border-top:1px solid var(--line)}
+.muted{color:var(--muted)}
+.sub2{color:var(--muted);font-size:.74rem;margin-top:4px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.76rem;color:var(--muted);overflow-wrap:anywhere}
+mark{background:rgba(34,211,238,.25);color:inherit;border-radius:3px;padding:0 1px}
+.mbar{height:9px;background:var(--panel);border-radius:999px;overflow:hidden;margin:8px 0 5px}
+.mbar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.mbar.ok i{background:var(--good)}
+/* toolbar and search */
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.toolbar #q{flex:3 1 300px;min-width:0}
+.toolbar select,.toolbar #fChar{flex:1 1 150px;min-width:0}
+.check{display:inline-flex;gap:6px;align-items:center;font-size:.88rem;white-space:nowrap;cursor:pointer}
+.check input{margin:0;padding:0;width:16px;height:16px;accent-color:var(--accent)}
+.hits{display:grid;gap:8px}
+a.hit{display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;color:var(--text)}
+a.hit:hover,a.hit:focus-visible{border-color:var(--accent2);text-decoration:none}
+.hit-head{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.hit-head b{font-size:.92rem;overflow-wrap:anywhere}
+.hit-snip{font-size:.88rem;margin-top:4px}
+.hit-meta{font-size:.75rem;color:var(--muted);margin-top:3px;overflow-wrap:anywhere}
+.morebtn{margin-top:10px}
+/* storyline cards and detail */
+a.story-card{display:block;color:var(--text)}
+a.story-card:hover,a.story-card:focus-visible{border-color:var(--accent2);text-decoration:none}
+a.story-card.sel{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.story-card .handle{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px}
+.logline{margin:10px 0 0;font-size:.9rem}
+.detail{margin-top:16px;background:var(--panel);border:1px solid var(--accent);border-radius:16px;padding:18px 20px;min-width:0}
+.detail>.card-head h3{font-size:1.3rem}
+.detail .lead{font-size:1.02rem;margin:10px 0 4px}
+.dsec{margin-top:22px}
+.dsec>h4,.dsec>summary{font-size:.8rem;color:var(--accent2);text-transform:uppercase;letter-spacing:.06em;margin:0 0 8px;font-weight:700}
+.dsec>summary{cursor:pointer}
+.dsec>summary .muted{text-transform:none;letter-spacing:0;font-weight:400}
+.issue-h{margin:16px 0 2px;font-size:.92rem;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.beat,.item{background:var(--panel2);border-radius:10px;padding:9px 12px;margin:8px 0;border-left:3px solid var(--line);min-width:0}
+.beat.v-ok,.item.v-ok{border-left-color:var(--good)}
+.beat.v-panel,.item.v-panel{border-left-color:var(--accent2)}
+.beat.v-single,.item.v-single{border-left-color:var(--warn)}
+.beat.v-unv,.item.v-unv{border-left-color:var(--bad)}
+.beat p,.item p{margin:5px 0;font-size:.92rem}
+.beat-head{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.kind{font-size:.7rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 7px}
+a.ref{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.76rem}
+.castgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:8px}
+.castgrid .item{margin:0}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:10px}
+.dgrid .item{margin:0}
+.flash{animation:flash 2.2s ease-out}
+@keyframes flash{0%{box-shadow:0 0 0 3px var(--accent2)}100%{box-shadow:0 0 0 0 transparent}}
+.closebtn{flex:none}
+/* idea cards */
+.idea-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.idea h3{margin:8px 0 0;font-size:1.04rem}
+.idea h3 small{font-weight:400}
+.idea .alt{color:var(--muted);font-size:.82rem;margin-top:1px}
+.idea.mirror{border-style:dashed}
+.fld{margin-top:9px;font-size:.88rem}
+.fld .l{display:block;color:var(--muted);font-size:.7rem;text-transform:uppercase;letter-spacing:.05em;margin-bottom:1px}
+.say{font-style:italic}
+.pass{margin-top:11px;background:var(--panel2);border-radius:10px;padding:8px 10px}
+.pass .l{color:var(--muted);font-size:.7rem;text-transform:uppercase;letter-spacing:.05em}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:4px;text-align:center}
+.pgrid span{display:block;color:var(--muted);font-size:.7rem}
+.pgrid b{font-size:.98rem;font-variant-numeric:tabular-nums}
+.pgrid small{display:block;color:var(--muted);font-size:.68rem}
+.pgrid .dec b{color:var(--accent2)}
+details.more{margin-top:10px;font-size:.86rem}
+details.more>summary{cursor:pointer;color:var(--accent2);font-size:.8rem}
+details.group{margin:0 0 16px}
+details.group>summary{cursor:pointer;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding:6px 0 10px;list-style:none}
+details.group>summary::-webkit-details-marker{display:none}
+details.group>summary h3{margin:0;font-size:1.05rem}
+details.group>summary h3::before{content:"▾ ";color:var(--muted)}
+details.group:not([open])>summary h3::before{content:"▸ "}
+.lane{color:var(--muted);font-size:.78rem}
+/* Nuvo Cuts watch */
+.nuvo .nstats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.nuvo .nstats>div{background:var(--panel2);border-radius:10px;padding:8px 10px;min-width:0}
+.nuvo .nstats>div>span{display:block;color:var(--muted);font-size:.72rem}
+.nuvo .nstats b{font-size:1.1rem;font-variant-numeric:tabular-nums}
+.wins{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.win{background:var(--panel2);border-radius:12px;padding:12px 14px;min-width:0;border:1px solid transparent}
+.win.dec{border-color:var(--accent2)}
+.win h4{margin:0;font-size:.95rem;display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.win h4 small{color:var(--muted);font-weight:400;font-size:.74rem}
+.win .due{color:var(--muted);font-size:.78rem;margin-top:2px}
+.win .lineq{font-size:.86rem;margin-top:8px}
+.win .prog{display:flex;justify-content:space-between;gap:8px;font-size:.8rem;color:var(--muted)}
+.win .prog b{color:var(--text);font-variant-numeric:tabular-nums}
+.win .st{margin-top:8px;font-size:.8rem;color:var(--muted)}
+.win .st .badge{margin-right:6px}
+.win .bands{margin-top:6px;font-size:.74rem;color:var(--muted)}
+@media(max-width:1000px){.kpis{grid-template-columns:repeat(3,1fr)}.nuvo .nstats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.wins{grid-template-columns:1fr}}
+@media(max-width:560px){header{position:static}[id]{scroll-margin-top:12px}.bar{padding:10px 14px;gap:10px}main{padding:14px}.kpis{grid-template-columns:repeat(2,1fr)}.kpi .v{font-size:1.4rem}.detail{padding:14px 12px}.toolbar #q{flex-basis:100%}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <div class="logo"><span>Content Studio</span> · Storyline Bank</div>
+  <nav><a href="index.html">← Observability</a><a href="#search" data-jump>Search</a><a href="#storylines" data-jump>Storylines</a><a href="#ideas" data-jump>Ideas board</a><a href="#nuvo" data-jump>Nuvo Cuts watch</a></nav>
+  <div class="spacer"></div>
+  <a href="https://github.com/cuztomizer/content-studio/blob/main/docs/STORYLINE_BANK.md" target="_blank" rel="noopener">Field guide ↗</a>
+  <button id="themeBtn" type="button" aria-label="Toggle theme">☀ Light</button>
+</div></header>
+<main>
+  <section class="kpis" id="kpis"><div id="kpiBank" style="display:contents"></div><a class="kpi" id="kpiNuvo" href="#nuvo" data-jump><div class="l">Nuvo Cuts watch</div><div class="v">…</div><div class="s">loading data.json</div></a></section>
+  <div class="note" id="bankNote"><b>Comic storylines as script material.</b> Every fact carries its issue, a source and a verification level. Story text is in our own words: no dialogue, no captions, and no comic panels on this page. Only <b>verified</b> or <b>panel-checked</b> facts may be stated in a script; <b>single-source</b> and <b>unverified</b> items are leads to check.</div>
+
+  <h2 id="search">Search the bank <small id="resultCount">storylines, issues, beats, cast, world rules, cautions, film facts, parts, idea cards, ruled-out pitches</small></h2>
+  <div class="toolbar" role="search">
+    <input id="q" type="search" placeholder="Search… try: doom kills strange" autocomplete="off" spellcheck="false" aria-label="Search the storyline bank">
+    <select id="fPub" aria-label="Publisher"><option value="">All publishers</option></select>
+    <select id="fCh" aria-label="Channel"><option value="">All channels</option></select>
+    <select id="fFr" aria-label="Frame"><option value="">All frames</option></select>
+    <input id="fChar" list="charList" placeholder="Character…" autocomplete="off" spellcheck="false" aria-label="Character">
+    <datalist id="charList"></datalist>
+    <select id="fKind" aria-label="Result type"><option value="">All result types</option></select>
+    <label class="check"><input type="checkbox" id="fV"> Verified only</label>
+    <button id="clearBtn" type="button">Clear</button>
+  </div>
+  <div class="sub2" id="filterHelp">Search ignores case and accents and ranks like <code>scripts/storylines.py search</code>. Filters also narrow the storyline cards and the ideas board. Channel and frame keep the idea cards for that lane and the storylines that feed it. <b>Verified only</b> hides single-source and unverified facts.</div>
+  <div id="results" hidden></div>
+
+  <h2 id="storylines">Storylines <small id="storyCount"></small></h2>
+  <div class="grid" id="storyGrid"></div>
+  <section id="detail" class="detail" hidden aria-live="polite"></section>
+
+  <h2 id="ideas">Ideas board <small id="ideaCount"></small></h2>
+  <div class="note"><b>One scenario card per video idea</b>, grouped by channel. Each card shows the spoken opening line, the one late twist, the story-specific closer (never a Subscribe line), the titles (40 characters at most) and its pass lines in public views. The 72-hour read decides. Multiverse What Ifs cards with a Spanish title also appear under Multiverso as mirrors.</div>
+  <div id="ideaBoard"></div>
+
+  <h2 id="nuvo">Nuvo Cuts watch <small>the first 2D "why" Short against its pass lines · public views only</small></h2>
+  <div id="nuvoPanel"></div>
+</main>
+<footer id="foot">Storyline bank · generated by <code>scripts/storylines.py build</code> from <code>storylines/*.json</code>.</footer>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const REPO = 'https://github.com/cuztomizer/content-studio/blob/main/';
+
+// DOM builder: strings always become text nodes, so feed text is never parsed as HTML.
+function el(tag, props, ...kids){
+  const n = document.createElement(tag);
+  if(props){
+    for(const [k, v] of Object.entries(props)){
+      if(v === null || v === undefined || v === false) continue;
+      if(k === 'class') n.className = v;
+      else if(k === 'href'){ const h = safeHref(v); if(h) n.setAttribute('href', h); }
+      else if(k === 'data'){ for(const [dk, dv] of Object.entries(v)) n.dataset[dk] = String(dv); }
+      else if(k === 'hidden') n.hidden = true;
+      else if(k === 'open') n.open = true;
+      else n.setAttribute(k, v === true ? '' : String(v));
+    }
+  }
+  return add(n, kids);
+}
+function add(n, kids){
+  for(const k of [kids].flat(Infinity)){
+    if(k === null || k === undefined || k === false || k === '') continue;
+    n.append(k instanceof Node ? k : document.createTextNode(String(k)));
+  }
+  return n;
+}
+function safeHref(v){
+  const s = String(v);
+  if(/^https?:\/\//i.test(s) || s.startsWith('#') || /^[\w.-]+\.html(#.*)?$/.test(s)) return s;
+  return null;
+}
+function ext(url, text, cls){
+  return safeHref(url) && /^https?:/i.test(url) ? el('a', {href:url, target:'_blank', rel:'noopener', class:cls}, text) : el('span', null, text);
+}
+
+const fmt = n => (n === null || n === undefined || n === '' || Number.isNaN(Number(n))) ? '—' : Number(n).toLocaleString('en-US');
+const human = s => String(s ?? '').replace(/_/g, ' ');
+const fold = s => String(s ?? '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
+const cmp = (a, b) => a < b ? -1 : (a > b ? 1 : 0);
+const clip = (s, n) => { s = String(s ?? '').split(/\s+/).filter(Boolean).join(' '); return s.length <= n ? s : s.slice(0, n - 1).trimEnd() + '…'; };
+const plural = (n, word, many) => fmt(n) + ' ' + (n === 1 ? word : (many || word + 's'));
+
+// Same tokens as scripts/storylines.py: accent and case blind, one-letter words dropped, simple plural s removed.
+function tokens(text){
+  const out = [];
+  for(let t of fold(text).match(/[a-z0-9]+/g) || []){
+    if(t.length === 1 && !/[0-9]/.test(t)) continue;
+    if(t.length > 3 && t.endsWith('s') && !t.endsWith('ss')) t = t.slice(0, -1);
+    out.push(t);
+  }
+  return out;
+}
+function nameInText(name, text){
+  const needle = fold(name).trim();
+  if(!needle) return false;
+  const re = new RegExp('(^|[^a-z0-9])' + needle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![a-z0-9])');
+  return re.test(fold(text));
+}
+
+const SCRIPTABLE = new Set(['panel_checked', 'verified']);
+const VLABEL = {panel_checked:'Panel checked', verified:'Verified', 'single-source':'Single source', unverified:'Unverified'};
+const VKEY = {panel_checked:'panel', verified:'ok', 'single-source':'single', unverified:'unv'};
+const KIND_LABEL = {storyline:'Storyline', issue:'Issue', beat:'Beat', cast:'Cast', rule:'World rule', caution:'Canon caution', film:'Film fact', part:'CLT part', idea:'Idea card', ruled_out:'Ruled out'};
+const DOC_KINDS = Object.keys(KIND_LABEL);
+const FRAME_SHORT = {canon_part:'Canon part', what_if:'What-If', film_question:'Film question', film_gap_story:'Film gap story', versus:'Versus', feats_list:'Feats list'};
+const DOOM_CLASS = {wins:'b-pass', loses:'b-fail', mixed:'b-warn', absent:'b-hold'};
+const PUBLISHERS = ['Marvel', 'DC'];
+
+let F = null;
+const REC = new Map();
+const FACTS = new Map();
+let DOCS = [], DF = new Map(), AVGDL = 1;
+const S = {q:'', pub:'', ch:'', fr:'', char:'', kind:'', v:false, story:'', at:''};
+let SR = null;      // search result for the current state
+let shown = 25;
+let detailKey = '';               // story and verified-only state the detail was last drawn for
+const closedGroups = new Set();   // idea-board channel groups the reader collapsed
+
+// ---------------------------------------------------------------- theme
+const themeBtn = $('themeBtn');
+function applyTheme(t){
+  document.documentElement.dataset.theme = t;
+  themeBtn.textContent = t === 'dark' ? '☀ Light' : '🌙 Dark';
+  try{ localStorage.setItem('cs-theme', t); }catch(e){}
+}
+themeBtn.addEventListener('click', () => applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
+{ let t = 'dark'; try{ t = localStorage.getItem('cs-theme') || 'dark'; }catch(e){} applyTheme(t); }
+
+// ---------------------------------------------------------------- small views
+const chName = slug => (F && F.labels && F.labels.channels && F.labels.channels[slug] && F.labels.channels[slug].name) || slug;
+const vbadge = level => level ? el('span', {class:'badge vb-' + (VKEY[level] || 'unv'), title:(F && F.labels.verification[level]) || ''}, VLABEL[level] || level) : null;
+const pubBadge = p => el('span', {class:'badge ' + (p === 'DC' ? 'b-dc' : 'b-marvel')}, p);
+const field = (label, ...kids) => el('div', {class:'fld'}, el('span', {class:'l'}, label), ...kids);
+const metaLine = (label, ...kids) => el('div', {class:'meta'}, el('b', null, label + ': '), ...kids);
+
+function hostOf(url){
+  try{
+    const m = String(url).match(/^https?:\/\/(?:www\.)?web\.archive\.org\/web\/[^/]+\/(https?:\/\/.+)$/);
+    if(m) return hostOf(m[1]);
+    return new URL(url).hostname.replace(/^www\./, '');
+  }catch(e){ return String(url); }
+}
+function sources(urls){
+  const list = (urls || []).filter(u => typeof u === 'string');
+  if(!list.length) return null;
+  return metaLine('Sources', list.map((u, i) => [i ? ', ' : '', ext(u, hostOf(u))]));
+}
+function stateHash(extra){
+  const s = Object.assign({}, S, extra || {});
+  const p = new URLSearchParams();
+  for(const k of ['q', 'pub', 'ch', 'fr', 'char', 'kind']) if(s[k]) p.set(k, s[k]);
+  if(s.v) p.set('v', '1');
+  if(s.story) p.set('story', s.story);
+  if(s.at) p.set('at', s.at);
+  return p.toString();
+}
+function storyLink(recId, at, text, props){
+  return el('a', Object.assign({href:'#' + stateHash({story:recId, at:at || ''}), data:{story:recId, at:at || ''}}, props || {}), text);
+}
+function factAnchor(f){ return (f.kind === 'beat' ? 'b-' : f.kind === 'rule' ? 'r-' : 'f-') + f.id; }
+function ref(id){
+  const f = FACTS.get(id);
+  if(!f) return el('code', null, id);
+  return el('span', {class:'refwrap'}, storyLink(f.rec.id, factAnchor(f), id, {class:'ref', title:(f.label ? f.label + ': ' : '') + clip(f.text, 220)}),
+    SCRIPTABLE.has(f.verification) ? null : [' ', vbadge(f.verification)]);
+}
+const refs = ids => (ids || []).map((id, i) => [i ? ', ' : '', ref(id)]);
+function refWithText(id){
+  const f = FACTS.get(id);
+  return el('span', null, ref(id), f ? [' ', el('span', {style:'color:var(--text)'}, f.text)] : null);
+}
+
+// ---------------------------------------------------------------- loading
+fetch('storylines.json', {cache:'no-store'})
+  .then(r => { if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+  .then(feed => { F = feed; initBank(); })
+  .catch(err => {
+    $('kpiBank').replaceChildren(el('div', {class:'kpi', style:'grid-column:span 5'}, el('div', {class:'l'}, 'Storyline bank'), el('div', {class:'v'}, '—'), el('div', {class:'s'}, 'Could not load storylines.json (' + err.message + ')')));
+  });
+fetch('data.json', {cache:'no-store'})
+  .then(r => { if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+  .then(d => renderNuvo(d, null))
+  .catch(err => renderNuvo(null, err));
+
+function initBank(){
+  F.storylines = Array.isArray(F.storylines) ? F.storylines : [];
+  F.ideas = Array.isArray(F.ideas) ? F.ideas : [];
+  F.labels = F.labels || {channels:{}, frames:{}, verification:{}};
+  for(const r of F.storylines){
+    REC.set(r.id, r);
+    r._labels = new Map((r.issues || []).map(i => [String(i.key), i.label || String(i.key)]));
+    r._cast = new Map((r.cast || []).map(c => [c.id, c]));
+    r._beats = new Map((r.story_beats || []).map(b => [b.id, b]));
+    r._frames = new Set();
+    for(const b of r.story_beats || []) FACTS.set(b.id, {kind:'beat', id:b.id, rec:r, text:b.text, verification:b.verification, label:b.issue_label});
+    for(const x of r.world_rules || []) FACTS.set(x.id, {kind:'rule', id:x.id, rec:r, text:x.rule, verification:x.verification, label:'World rule, ' + (r._labels.get(String(x.issue)) || x.issue)});
+    for(const x of r.screen_links || []) FACTS.set(x.id, {kind:'film', id:x.id, rec:r, text:x.fact, verification:x.verification, label:x.film});
+  }
+  for(const i of F.ideas){ const r = REC.get(i.storyline_id); if(r) r._frames.add(i.frame); }
+  buildDocs();
+  populateFilters();
+  readState();
+  syncInputs();
+  renderKpis();
+  renderAll();
+  wire();
+  if(S.story) focusDetail();
+  else if(location.hash.length > 1 && !location.hash.includes('=')) jump(decodeURIComponent(location.hash.slice(1)));
+  $('foot').replaceChildren(
+    'Storyline bank · ', fmt(F.counts && F.counts.storylines), ' storylines, ', fmt(F.counts && F.counts.story_beats), ' story beats, ', fmt(F.counts && F.counts.ideas), ' idea cards · generated by ',
+    el('code', null, F.generated_by || 'scripts/storylines.py build'), ' from ', el('code', null, F.source || 'storylines/*.json'), ' · schema ', F.schema_version || '—', ' · ',
+    ext(REPO + (F.docs || 'docs/STORYLINE_BANK.md'), 'Field guide'), ' · ', ext(REPO + 'wiki/storylines/index.md', 'Wiki pages'),
+    ' · Story text is in our own words; comic panels are never embedded. View counts are public numbers only.'
+  );
+}
+
+// ---------------------------------------------------------------- search index (a port of make_docs in scripts/storylines.py)
+function buildDocs(){
+  DOCS = [];
+  const recs = F.storylines.slice().sort((a, b) => cmp(a.id, b.id));
+  for(const r of recs){
+    const names = ids => (ids || []).map(id => { const m = r._cast.get(id) || {}; return [m.on_air_name || '', m.household_name || ''].concat(m.aliases || []).join(' '); }).join(' ');
+    const lab = k => r._labels.get(String(k)) || '';
+    const push = (kind, id, heading, parts, extra) => DOCS.push(Object.assign({kind, id, rec:r, heading, text:parts.filter(Boolean).join(' '), verification:null, cast:new Set(), channel:null, frame:null, mirrors:[], at:'', snippet:''}, extra));
+    push('storyline', r.id, r.title, [r.title, r.title, r.logline, r.continuity, r.publisher], {cast:new Set(r._cast.keys()), snippet:r.logline});
+    for(const i of r.issues || []){
+      push('issue', r.id + ':' + i.key, lab(i.key), [lab(i.key), i.issue_title, (i.writers || []).join(' '), (i.artists || []).join(' '), i.role],
+        {verification:i.verification, at:'i-' + r.id + '-' + i.key, snippet:lab(i.key) + (i.issue_title ? ': ' + i.issue_title : '') + ' (' + i.role + ', on sale ' + i.on_sale + ')'});
+    }
+    for(const b of r.story_beats || []){
+      push('beat', b.id, lab(b.issue), [b.text, b.picture, lab(b.issue), names(b.cast), (b.kinds || []).join(' '), b.counterpoint, b.safe_framing],
+        {verification:b.verification, cast:new Set(b.cast || []), at:'b-' + b.id, snippet:b.text});
+    }
+    for(const c of r.cast || []){
+      let snip = c.on_air_name + ' (' + c.kind + ')' + (c.version ? ': ' + c.version : '');
+      if((c.aliases || []).length) snip += '. Also: ' + c.aliases.join(', ');
+      push('cast', r.id + ':' + c.id, c.on_air_name, [names([c.id]), c.version, c.wants, c.look, c.note, c.kind], {cast:new Set([c.id]), at:'c-' + r.id + '-' + c.id, snippet:snip});
+    }
+    for(const x of r.world_rules || []){
+      push('rule', x.id, lab(x.issue), [x.rule, lab(x.issue)], {verification:x.verification, at:'r-' + x.id, snippet:x.rule});
+    }
+    ((r.canon_cautions || {}).items || []).forEach((x, n) => {
+      push('caution', r.id + ':caution-' + (n + 1), 'Canon caution', [x.risk, x.what_the_issues_show, x.do_not_say],
+        {verification:x.verification, at:'cau-' + r.id + '-' + (n + 1), snippet:x.risk + ' Truth: ' + x.what_the_issues_show});
+    });
+    for(const x of r.screen_links || []){
+      push('film', x.id, x.film, [x.film, x.fact], {verification:x.verification, at:'f-' + x.id, snippet:x.film + ': ' + x.fact});
+    }
+    for(const p of r.clt_parts || []){
+      const cl = p.checklist || {};
+      const label = lab(p.issue);
+      const ids = new Set([cl.title_character]);
+      for(const bid of p.short_beats || []) for(const c of ((r._beats.get(bid) || {}).cast || [])) ids.add(c);
+      const heading = 'Part ' + p.part + ': ' + label;
+      push('part', r.id + ':part-' + p.part, heading,
+        ['Comics Lane Truth part ' + p.part, label, cl.stakes_aloud, (p.cold_open || {}).why_strangest, (p.cliffhanger || {}).tease, names([cl.title_character])],
+        {cast:ids, at:'p-' + r.id + '-' + p.part, snippet:heading + '. Cold open: ' + ((p.cold_open || {}).why_strangest || '')});
+    }
+    ((r.ruled_out || {}).items || []).forEach((x, n) => {
+      push('ruled_out', r.id + ':ruled-out-' + (n + 1), 'Ruled out', [x.pitch, x.evidence, (x.reasons || []).map(human).join(' ')],
+        {at:'ro-' + r.id + '-' + (n + 1), snippet:x.pitch + ' (' + (x.reasons || []).join(', ') + '): ' + x.evidence});
+    });
+  }
+  for(const i of F.ideas){
+    const r = REC.get(i.storyline_id);
+    if(!r) continue;
+    const ids = new Set();
+    const beatRefs = (i.set_pieces || []).filter(p => typeof p === 'string').concat(i.facts_used || [], [(i.twist || {}).beat, i.canon_beat_id]);
+    for(const bid of beatRefs) for(const c of ((r._beats.get(bid || '') || {}).cast || [])) ids.add(c);
+    const pieces = (i.set_pieces || []).filter(p => p && typeof p === 'object').map(p => p.picture).join(' ');
+    DOCS.push({kind:'idea', id:i.idea_id, rec:r, idea:i, heading:i.title_en, verification:null, cast:ids, channel:i.channel, frame:i.frame, mirrors:i.mirrors_to || [], at:'di-' + i.idea_id,
+      text:[i.title_en, i.title_en, i.title_es, i.opening_line, i.hero_threat_stakes, (i.twist || {}).flip, (i.closer || {}).line, i.what_if_premise, i.canon_vs_twist,
+        ((i.versus || {}).fighters || []).join(' '), pieces, chName(i.channel), human(i.frame)].filter(Boolean).join(' '),
+      snippet:i.title_en + ' | ' + i.opening_line + ' | twist: ' + ((i.twist || {}).flip || '')});
+  }
+  DF = new Map();
+  let total = 0;
+  for(const d of DOCS){
+    const toks = tokens(d.text + ' ' + d.heading + ' ' + d.id);
+    d.len = toks.length || 1;
+    total += toks.length;
+    d.counts = new Map();
+    for(const t of toks) d.counts.set(t, (d.counts.get(t) || 0) + 1);
+    for(const t of d.counts.keys()) DF.set(t, (DF.get(t) || 0) + 1);
+    d.flat = fold(d.text).split(/\s+/).filter(Boolean).join(' ');
+    d.snippet = clip(d.snippet || d.text, 220);
+  }
+  AVGDL = DOCS.length ? total / DOCS.length : 1;
+}
+
+const castCache = new Map();
+function matchingCast(r, name){
+  const key = r.id + '\u0000' + name;
+  if(castCache.has(key)) return castCache.get(key);
+  const needle = fold(name).trim();
+  const out = new Set();
+  if(needle) for(const c of r.cast || []){
+    const fields = [c.id, c.on_air_name, c.household_name || ''].concat(c.aliases || []);
+    if(fields.some(f => fold(f).includes(needle))) out.add(c.id);
+  }
+  castCache.set(key, out);
+  return out;
+}
+function castHit(r, castIds, text){
+  if(!S.char) return true;
+  const ids = matchingCast(r, S.char);
+  for(const id of castIds) if(ids.has(id)) return true;
+  return nameInText(S.char, text);
+}
+function docPasses(d){
+  const r = d.rec;
+  if(S.pub && r.publisher !== S.pub) return false;
+  if(S.ch){
+    if(d.kind === 'idea'){ if(d.channel !== S.ch && !d.mirrors.includes(S.ch)) return false; }
+    else if(!(r.channels || []).includes(S.ch)) return false;
+  }
+  if(S.fr){
+    if(d.kind === 'idea'){ if(d.frame !== S.fr) return false; }
+    else if(!r._frames.has(S.fr)) return false;
+  }
+  if(S.v && d.verification && !SCRIPTABLE.has(d.verification)) return false;
+  if(S.char && !castHit(r, d.cast, d.text)) return false;
+  return true;
+}
+function computeSearch(){
+  const qt = tokens(S.q);
+  if(!qt.length) return null;
+  const phrase = fold(S.q).split(/\s+/).filter(Boolean).join(' ');
+  const N = DOCS.length;
+  const all = [];
+  for(const d of DOCS){
+    if(!docPasses(d)) continue;
+    let score = 0;
+    for(const t of qt){
+      const f = d.counts.get(t) || 0;
+      if(!f) continue;
+      const df = DF.get(t) || 0;
+      const idf = Math.log((N - df + 0.5) / (df + 0.5) + 1);
+      score += idf * (f * 2.5) / (f + 1.5 * (0.25 + 0.75 * d.len / AVGDL));
+    }
+    if(score && qt.length > 1 && d.flat.includes(phrase)) score += 2;
+    if(score > 0) all.push([score, d]);
+  }
+  all.sort((a, b) => (b[0] - a[0]) || (DOC_KINDS.indexOf(a[1].kind) - DOC_KINDS.indexOf(b[1].kind)) || cmp(a[1].rec.id, b[1].rec.id) || cmp(a[1].id, b[1].id));
+  const perStory = new Map(), ideas = new Set();
+  for(const [, d] of all){
+    perStory.set(d.rec.id, (perStory.get(d.rec.id) || 0) + 1);
+    if(d.kind === 'idea') ideas.add(d.id);
+  }
+  return {qset:new Set(qt), hits:S.kind ? all.filter(h => h[1].kind === S.kind) : all, perStory, ideas};
+}
+
+// ---------------------------------------------------------------- state and wiring
+function readState(){
+  const h = location.hash.slice(1);
+  const p = new URLSearchParams(h.includes('=') ? h : '');
+  const pick = (k, ok) => { const v = p.get(k) || ''; return ok(v) ? v : ''; };
+  S.q = p.get('q') || '';
+  S.pub = pick('pub', v => PUBLISHERS.includes(v));
+  S.ch = pick('ch', v => Object.prototype.hasOwnProperty.call(F.labels.channels, v));
+  S.fr = pick('fr', v => Object.prototype.hasOwnProperty.call(FRAME_SHORT, v));
+  S.kind = pick('kind', v => DOC_KINDS.includes(v));
+  S.char = p.get('char') || '';
+  S.v = p.get('v') === '1';
+  S.story = pick('story', v => REC.has(v));
+  S.at = S.story ? (p.get('at') || '') : '';
+}
+function writeState(){
+  const s = stateHash();
+  history.replaceState(null, '', s ? '#' + s : location.pathname + location.search);
+}
+function syncInputs(){
+  $('q').value = S.q; $('fPub').value = S.pub; $('fCh').value = S.ch; $('fFr').value = S.fr;
+  $('fChar').value = S.char; $('fKind').value = S.kind; $('fV').checked = S.v;
+}
+function populateFilters(){
+  const opt = (sel, value, text) => $(sel).append(el('option', {value}, text));
+  for(const p of PUBLISHERS) if(F.storylines.some(r => r.publisher === p)) opt('fPub', p, p);
+  for(const [slug, info] of Object.entries(F.labels.channels || {})) opt('fCh', slug, info.name);
+  for(const f of Object.keys(FRAME_SHORT)) opt('fFr', f, FRAME_SHORT[f]);
+  for(const k of DOC_KINDS) opt('fKind', k, KIND_LABEL[k] + (k === 'ruled_out' ? ' pitches' : k === 'cast' ? ' entries' : 's'));
+  const names = new Map();
+  for(const r of F.storylines) for(const c of r.cast || []) if(c.kind === 'character'){
+    const n = c.on_air_name; names.set(n, (names.get(n) || 0) + 1);
+  }
+  const list = [...names.keys()].sort((a, b) => (names.get(b) - names.get(a)) || cmp(fold(a).replace(/^the /, ''), fold(b).replace(/^the /, '')));
+  $('charList').replaceChildren(...list.map(n => el('option', {value:n})));
+}
+let qTimer = null, cTimer = null;
+function wire(){
+  $('q').addEventListener('input', () => { clearTimeout(qTimer); qTimer = setTimeout(() => { S.q = $('q').value; shown = 25; changed(); }, 90); });
+  $('fChar').addEventListener('input', () => { clearTimeout(cTimer); cTimer = setTimeout(() => { S.char = $('fChar').value.trim(); castCache.clear(); changed(); }, 200); });
+  for(const [id, key] of [['fPub', 'pub'], ['fCh', 'ch'], ['fFr', 'fr'], ['fKind', 'kind']]){
+    $(id).addEventListener('change', () => { S[key] = $(id).value; shown = 25; changed(); });
+  }
+  $('fV').addEventListener('change', () => { S.v = $('fV').checked; changed(); });
+  $('clearBtn').addEventListener('click', () => {
+    Object.assign(S, {q:'', pub:'', ch:'', fr:'', char:'', kind:'', v:false});
+    syncInputs(); shown = 25; changed();
+  });
+  window.addEventListener('hashchange', () => {
+    const h = location.hash.slice(1);
+    if(h && !h.includes('=')){ jump(decodeURIComponent(h)); return; }
+    const had = S.story;
+    readState(); syncInputs(); renderAll();
+    if(S.story) focusDetail();
+    else if(had) $('storylines').scrollIntoView({block:'start'});
+  });
+}
+document.addEventListener('click', e => {
+  if(e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const a = e.target.closest('a[data-story]');
+  if(a && F){
+    e.preventDefault();
+    openStory(a.dataset.story, a.dataset.at || '');
+    return;
+  }
+  const j = e.target.closest('a[data-jump]');
+  if(j){ e.preventDefault(); jump(j.getAttribute('href').slice(1)); }
+});
+function openStory(id, at){
+  const next = '#' + stateHash({story:id, at});
+  if(location.hash === next){ focusDetail(); return; }
+  location.hash = next;   // fires hashchange, which renders and scrolls
+}
+function closeStory(){
+  S.story = ''; S.at = '';
+  writeState(); renderGrid(); renderDetail();
+  $('storylines').scrollIntoView({behavior:'smooth', block:'start'});
+}
+function jump(id){
+  const t = $(id);
+  if(t) t.scrollIntoView({behavior:'smooth', block:'start'});
+}
+function changed(){ writeState(); renderAll(); }
+function renderAll(){
+  SR = computeSearch();
+  renderResults();
+  renderGrid();
+  renderDetail();
+  renderIdeas();
+}
+function focusDetail(){
+  if(!S.story) return;
+  const target = (S.at && $(S.at)) || $('detail');
+  for(let p = target.parentElement; p; p = p.parentElement) if(p.tagName === 'DETAILS') p.open = true;
+  requestAnimationFrame(() => {
+    target.scrollIntoView({behavior:'smooth', block:target.id === 'detail' ? 'start' : 'center'});
+    if(target.id !== 'detail'){ target.classList.remove('flash'); void target.offsetWidth; target.classList.add('flash'); }
+  });
+}
+
+// ---------------------------------------------------------------- KPIs
+function renderKpis(){
+  const beats = F.storylines.flatMap(r => r.story_beats || []);
+  const good = beats.filter(b => SCRIPTABLE.has(b.verification)).length;
+  const pubs = PUBLISHERS.map(p => p + ' ' + F.storylines.filter(r => r.publisher === p).length).join(' · ');
+  const mirrors = F.ideas.reduce((n, i) => n + (i.mirrors_to || []).length, 0);
+  const parts = F.storylines.reduce((n, r) => n + (r.clt_parts || []).length, 0);
+  const issues = F.storylines.reduce((n, r) => n + (r.issues || []).length, 0);
+  const tile = (l, v, s, href) => el(href ? 'a' : 'div', {class:'kpi', href, data:href ? {jump:''} : null}, el('div', {class:'l'}, l), el('div', {class:'v'}, v), el('div', {class:'s'}, s));
+  $('kpiBank').replaceChildren(
+    tile('Storylines', fmt(F.storylines.length), pubs, '#storylines'),
+    tile('Story beats', fmt(beats.length), fmt(good) + ' verified or better (' + (beats.length ? Math.round(100 * good / beats.length) : 0) + '%)'),
+    tile('Idea cards', fmt(F.ideas.length), '+' + fmt(mirrors) + ' Spanish mirrors', '#ideas'),
+    tile('Issues', fmt(issues), 'every issue cited, in reading order'),
+    tile('CLT parts', fmt(parts), 'Comics Lane Truth part inputs, one per issue'),
+  );
+}
+
+// ---------------------------------------------------------------- search results
+function highlight(text, qset){
+  const frag = document.createDocumentFragment();
+  if(!qset || !qset.size){ frag.append(String(text)); return frag; }
+  for(const piece of String(text).split(/([\p{L}\p{N}]+)/u)){
+    if(!piece) continue;
+    const t = tokens(piece);
+    if(t.length === 1 && qset.has(t[0])) frag.append(el('mark', null, piece));
+    else frag.append(piece);
+  }
+  return frag;
+}
+function renderResults(){
+  const box = $('results');
+  box.replaceChildren();
+  if(!SR){ box.hidden = true; $('resultCount').textContent = 'storylines, issues, beats, cast, world rules, cautions, film facts, parts, idea cards, ruled-out pitches'; return; }
+  box.hidden = false;
+  const hits = SR.hits;
+  $('resultCount').textContent = plural(hits.length, 'match', 'matches') + ' for “' + clip(S.q, 60) + '”';
+  if(!hits.length){ box.append(el('div', {class:'empty'}, 'No matches. Try fewer words, or clear a filter.')); return; }
+  const list = el('div', {class:'hits'});
+  for(const [, d] of hits.slice(0, shown)){
+    list.append(storyLink(d.rec.id, d.at, [
+      el('div', {class:'hit-head'}, el('span', {class:'badge b-kind'}, KIND_LABEL[d.kind]), el('b', null, highlight(d.heading, SR.qset)),
+        vbadge(d.verification), d.kind === 'idea' ? el('span', {class:'badge b-line'}, chName(d.channel)) : null,
+        d.kind === 'idea' ? el('span', {class:'badge b-hold'}, FRAME_SHORT[d.frame] || human(d.frame)) : null),
+      el('div', {class:'hit-snip'}, highlight(d.snippet, SR.qset)),
+      el('div', {class:'hit-meta'}, d.rec.title + ' · ' + d.rec.publisher + (d.kind === 'storyline' ? '' : ' · ' + d.id)),
+    ], {class:'hit'}));
+  }
+  box.append(list);
+  if(hits.length > shown){
+    box.append(el('button', {type:'button', class:'morebtn', id:'moreBtn'}, 'Show more (' + fmt(hits.length - shown) + ' left)'));
+    $('moreBtn').addEventListener('click', () => { shown += 25; renderResults(); });
+  }
+}
+
+// ---------------------------------------------------------------- storyline grid
+function storyPasses(r){
+  if(S.pub && r.publisher !== S.pub) return false;
+  if(S.ch && !(r.channels || []).includes(S.ch)) return false;
+  if(S.fr && !r._frames.has(S.fr)) return false;
+  if(S.char && !matchingCast(r, S.char).size) return false;
+  if(SR && !SR.perStory.has(r.id)) return false;
+  return true;
+}
+function renderGrid(){
+  const grid = $('storyGrid');
+  const list = F.storylines.filter(storyPasses);
+  $('storyCount').textContent = list.length === F.storylines.length ? plural(list.length, 'record') + ' · tap one to open it' : fmt(list.length) + ' of ' + plural(F.storylines.length, 'record') + ' match';
+  if(!list.length){ grid.replaceChildren(el('div', {class:'empty', style:'grid-column:1/-1'}, 'No storyline matches these filters.')); return; }
+  grid.replaceChildren(...list.map(r => {
+    const bv = (r.counts || {}).beats_by_verification || {};
+    const good = (bv.verified || 0) + (bv.panel_checked || 0);
+    const doom = r.doom_in_canon;
+    const matches = SR ? SR.perStory.get(r.id) : 0;
+    return storyLink(r.id, '', [
+      el('div', {class:'card-head'},
+        el('div', null, el('h3', null, r.title), el('div', {class:'handle'}, r.continuity)),
+        el('div', {class:'badges'}, pubBadge(r.publisher), doom && doom.outcome !== 'absent' ? el('span', {class:'badge ' + (DOOM_CLASS[doom.outcome] || 'b-hold'), title:doom.summary}, 'Doom ' + doom.outcome) : null)),
+      el('p', {class:'logline'}, r.logline),
+      el('div', {class:'stats'},
+        el('div', null, el('b', null, fmt((r.issues || []).length)), el('span', null, 'Issues')),
+        el('div', null, el('b', null, fmt(good) + ' / ' + fmt((r.story_beats || []).length)), el('span', null, 'Beats verified')),
+        el('div', null, el('b', null, fmt((r.ideas || []).length)), el('span', null, 'Idea cards'))),
+      el('div', {class:'chips'}, (r.channels || []).map(c => el('span', {class:'chip'}, chName(c))),
+        matches ? el('span', {class:'badge b-live'}, plural(matches, 'match', 'matches')) : null),
+    ], {class:'card story-card' + (S.story === r.id ? ' sel' : ''), 'aria-label':'Open ' + r.title});
+  }));
+}
+
+// ---------------------------------------------------------------- storyline detail
+function dsec(title, count, body, opts){
+  opts = opts || {};
+  if(opts.collapsible){
+    return el('details', {class:'dsec', open:!!opts.open, id:opts.id}, el('summary', null, title, count !== null && count !== undefined ? el('span', {class:'muted'}, ' · ' + count) : null), body);
+  }
+  return el('section', {class:'dsec', id:opts.id}, el('h4', null, title, count !== null && count !== undefined ? el('span', {class:'muted', style:'text-transform:none;letter-spacing:0;font-weight:400'}, ' · ' + count) : null), body);
+}
+function hiddenNote(n){ return n ? el('div', {class:'sub2'}, plural(n, 'single-source or unverified item') + ' hidden by Verified only.') : null; }
+function panelText(p){
+  const parts = [];
+  if(p.page !== undefined && p.page !== null) parts.push('page ' + p.page);
+  if(p.panel !== undefined && p.panel !== null) parts.push('panel ' + p.panel);
+  if(p.region) parts.push(p.region);
+  if(p.kind && p.kind !== 'comic_panel') parts.push(human(p.kind));
+  if(p.scene_cue) parts.push('look for: ' + p.scene_cue);
+  if(p.visual_subject) parts.push('shows: ' + p.visual_subject);
+  if(p.gore) parts.push('too gory for a Short, pick another');
+  return parts.join(', ');
+}
+function beatEl(r, b){
+  const cast = (b.cast || []).map(id => (r._cast.get(id) || {}).on_air_name || id);
+  return el('div', {class:'beat v-' + (VKEY[b.verification] || 'unv'), id:'b-' + b.id},
+    el('div', {class:'beat-head'}, el('code', null, b.id), vbadge(b.verification), (b.kinds || []).map(k => el('span', {class:'kind'}, human(k)))),
+    el('p', null, b.text),
+    b.picture ? metaLine('Picture', b.picture) : null,
+    cast.length ? metaLine('Cast', cast.join(', ')) : null,
+    b.safe_framing ? metaLine('Safe framing', b.safe_framing) : null,
+    b.counterpoint ? metaLine('Counterpoint', b.counterpoint) : null,
+    (b.panels || []).length ? metaLine('Panels', b.panels.map(panelText).join('; ')) : null,
+    (b.sets_up || []).length ? metaLine('Sets up', refs(b.sets_up)) : null,
+    (b.pays_off || []).length ? metaLine('Pays off', refs(b.pays_off)) : null,
+    sources(b.sources));
+}
+function renderDetail(force){
+  const box = $('detail');
+  const r = S.story ? REC.get(S.story) : null;
+  const key = r ? r.id + '|' + (S.v ? 1 : 0) : '';
+  if(!force && key === detailKey) return;   // typing a query never redraws an open storyline
+  detailKey = key;
+  if(!r){ box.hidden = true; box.replaceChildren(); return; }
+  box.hidden = false;
+  const keep = x => !S.v || SCRIPTABLE.has(x.verification);
+  const bv = (r.counts || {}).beats_by_verification || {};
+  const doom = r.doom_in_canon;
+  const kids = [];
+  kids.push(el('div', {class:'card-head'},
+    el('div', null, el('h3', null, r.title), el('div', {class:'handle'}, r.continuity)),
+    el('div', {class:'badges'}, pubBadge(r.publisher), doom ? el('span', {class:'badge ' + (DOOM_CLASS[doom.outcome] || 'b-hold')}, 'Doom ' + doom.outcome) : null,
+      el('button', {type:'button', class:'closebtn', id:'closeDetail', 'aria-label':'Close storyline'}, '✕ Close'))));
+  kids.push(el('p', {class:'lead'}, r.logline));
+  kids.push(el('div', {class:'meta'}, el('b', null, 'Researched: '), r.researched_on || '—', r.updated_on ? ' · updated ' + r.updated_on : '',
+    ' · ', ext(REPO + (r.wiki_page || ('wiki/storylines/' + r.id + '.md')), 'Wiki page ↗'), ' · ', el('code', null, 'storylines/' + r.id + '.json'),
+    r.page_basis ? ' · page numbers: ' + human(r.page_basis) : ''));
+  kids.push(el('div', {class:'stats', style:'grid-template-columns:repeat(auto-fill,minmax(110px,1fr))'},
+    el('div', null, el('b', null, fmt((r.issues || []).length)), el('span', null, 'Issues')),
+    el('div', null, el('b', null, fmt((r.story_beats || []).length)), el('span', null, 'Story beats')),
+    el('div', null, el('b', null, fmt((bv.verified || 0) + (bv.panel_checked || 0))), el('span', null, 'Verified or better')),
+    el('div', null, el('b', null, fmt((bv['single-source'] || 0) + (bv.unverified || 0))), el('span', null, 'Leads to check')),
+    el('div', null, el('b', null, fmt((r.ideas || []).length)), el('span', null, 'Idea cards')),
+    el('div', null, el('b', null, fmt((r.clt_parts || []).length)), el('span', null, 'CLT parts'))));
+  kids.push(el('div', {class:'chips'}, (r.channels || []).map(c => el('span', {class:'chip'}, chName(c)))));
+
+  if(doom){
+    kids.push(dsec('Doom in canon', null, el('div', {class:'item v-ok'},
+      el('div', {class:'beat-head'}, el('span', {class:'badge ' + (DOOM_CLASS[doom.outcome] || 'b-hold')}, human(doom.outcome))),
+      el('p', null, doom.summary),
+      (doom.beats || []).length ? metaLine('Beats', refs(doom.beats)) : null)));
+  }
+
+  // Issues in reading order
+  const issues = (r.issues || []).slice().sort((a, b) => a.reading_order - b.reading_order);
+  kids.push(dsec('Issues in reading order', plural(issues.length, 'issue'), el('div', {class:'tablewrap'}, el('table', null,
+    el('thead', null, el('tr', null, ['#', 'Issue', 'Role', 'On sale', 'Credits', 'Marvel app', 'Check', 'Sources'].map(h => el('th', null, h)))),
+    el('tbody', null, issues.map(i => el('tr', {id:'i-' + r.id + '-' + i.key},
+      el('td', {class:'num'}, fmt(i.reading_order)),
+      el('td', {class:'t'}, el('b', null, i.label), i.issue_title ? el('div', {class:'muted'}, i.issue_title) : null, i.note ? el('div', {class:'sub2'}, i.note) : null),
+      el('td', {class:'nw'}, human(i.role)),
+      el('td', {class:'nw'}, i.on_sale || '—', i.cover_date ? el('div', {class:'sub2'}, 'cover ' + i.cover_date) : null),
+      el('td', {style:'min-width:160px'}, (i.writers || []).length ? el('div', null, 'W: ' + i.writers.join(', ')) : null, (i.artists || []).length ? el('div', {class:'muted'}, 'A: ' + i.artists.join(', ')) : null),
+      el('td', {class:'nw'}, i.in_marvel_app ? human(i.in_marvel_app.status) + (i.in_marvel_app.checked_on ? ' (' + i.in_marvel_app.checked_on + ')' : '') : 'unknown'),
+      el('td', null, vbadge(i.verification)),
+      el('td', {style:'min-width:150px'}, (i.sources || []).map((u, n) => [n ? ', ' : '', ext(u, hostOf(u))])))))))));
+
+  // Story beats, grouped by issue in story order
+  const beats = r.story_beats || [];
+  const shownBeats = beats.filter(keep);
+  const beatBody = [];
+  let lastIssue = null;
+  for(const b of shownBeats){
+    if(b.issue !== lastIssue){
+      lastIssue = b.issue;
+      const iss = (r.issues || []).find(i => String(i.key) === String(b.issue));
+      beatBody.push(el('div', {class:'issue-h'}, el('b', null, b.issue_label || b.issue), iss ? el('span', {class:'kind'}, human(iss.role)) : null, iss && iss.on_sale ? el('span', {class:'muted', style:'font-size:.78rem'}, 'on sale ' + iss.on_sale) : null));
+    }
+    beatBody.push(beatEl(r, b));
+  }
+  kids.push(dsec('Story beats', fmt(shownBeats.length) + (shownBeats.length !== beats.length ? ' of ' + fmt(beats.length) : ''), [hiddenNote(beats.length - shownBeats.length), beatBody.length ? beatBody : el('div', {class:'empty'}, 'No beats to show.')], {id:'beats-' + r.id}));
+
+  // World rules
+  const rules = r.world_rules || [];
+  if(rules.length){
+    const keepRules = rules.filter(keep);
+    kids.push(dsec('World rules', fmt(keepRules.length), [hiddenNote(rules.length - keepRules.length), el('div', {class:'dgrid'}, keepRules.map(x => el('div', {class:'item v-' + (VKEY[x.verification] || 'unv'), id:'r-' + x.id},
+      el('div', {class:'beat-head'}, el('code', null, x.id), vbadge(x.verification), el('span', {class:'kind'}, r._labels.get(String(x.issue)) || x.issue)),
+      el('p', null, x.rule), sources(x.sources))))]));
+  }
+
+  // Cast
+  const cast = r.cast || [];
+  kids.push(dsec('Cast', plural(cast.length, 'entry', 'entries'), el('div', {class:'castgrid'}, cast.map(c => el('div', {class:'item', id:'c-' + r.id + '-' + c.id},
+    el('div', {class:'beat-head'}, el('b', null, c.on_air_name), el('span', {class:'kind'}, c.kind)),
+    c.version ? el('div', {class:'meta'}, c.version) : null,
+    c.household_name ? metaLine('Household name', c.household_name) : null,
+    c.household_bridge ? metaLine('Bridge', 'say ' + c.household_bridge.say + ': ' + c.household_bridge.link) : null,
+    (c.aliases || []).length ? metaLine('Also', c.aliases.join(', ')) : null,
+    c.wants ? metaLine('Wants', c.wants) : null,
+    c.look ? metaLine('Look', c.look) : null,
+    c.pronunciation ? metaLine('Say it', c.pronunciation) : null,
+    c.film_tie ? metaLine('Film', c.film_tie.film + (c.film_tie.appears ? ' shows them' : ' does not show them') + ' (read ' + c.film_tie.read_on + ', ', ext(c.film_tie.source, hostOf(c.film_tie.source)), ')') : null,
+    c.first_seen ? metaLine('First seen', c.first_seen) : null,
+    c.note ? el('div', {class:'sub2'}, c.note) : null))), {collapsible:true, open:cast.length <= 12}));
+
+  // Canon cautions
+  const cautions = ((r.canon_cautions || {}).items || []).map((x, n) => [x, n + 1]);
+  const keepCautions = cautions.filter(([x]) => keep(x));
+  kids.push(dsec('Canon cautions', fmt(keepCautions.length) + ' · checked ' + ((r.canon_cautions || {}).checked_on || '—'), [hiddenNote(cautions.length - keepCautions.length),
+    keepCautions.length ? el('div', {class:'dgrid'}, keepCautions.map(([x, n]) => el('div', {class:'item v-' + (VKEY[x.verification] || 'unv'), id:'cau-' + r.id + '-' + n},
+      el('div', {class:'beat-head'}, vbadge(x.verification), (x.issues || []).map(k => el('span', {class:'kind'}, r._labels.get(String(k)) || k))),
+      el('p', null, el('b', null, 'Risk: '), x.risk),
+      el('p', null, el('b', null, 'What the issues show: '), x.what_the_issues_show),
+      x.do_not_say ? metaLine('Do not say', x.do_not_say) : null,
+      sources(x.sources)))) : el('div', {class:'sub2'}, 'No cautions on record.')]));
+
+  // Ruled out
+  const ruled = ((r.ruled_out || {}).items || []);
+  kids.push(dsec('Ruled out', fmt(ruled.length) + ' · checked ' + ((r.ruled_out || {}).checked_on || '—'),
+    ruled.length ? el('div', {class:'dgrid'}, ruled.map((x, n) => el('div', {class:'item v-unv', id:'ro-' + r.id + '-' + (n + 1)},
+      el('div', {class:'beat-head'}, (x.reasons || []).map(k => el('span', {class:'badge b-fail'}, human(k)))),
+      el('p', null, el('b', null, x.pitch)),
+      el('div', {class:'meta'}, x.evidence),
+      x.video_id && /^[\w-]{6,20}$/.test(x.video_id) ? el('div', {class:'meta'}, ext('https://www.youtube.com/watch?v=' + x.video_id, 'Published video ↗')) : null))) : el('div', {class:'sub2'}, 'Nothing ruled out yet.')));
+
+  // Comics Lane Truth parts
+  const parts = r.clt_parts || [];
+  if(parts.length){
+    kids.push(dsec('Comics Lane Truth parts', plural(parts.length, 'part'), parts.map(p => {
+      const cl = p.checklist || {};
+      const tc = r._cast.get(cl.title_character);
+      return el('div', {class:'item v-panel', id:'p-' + r.id + '-' + p.part},
+        el('div', {class:'beat-head'}, el('b', null, 'Part ' + p.part + ' · ' + (r._labels.get(String(p.issue)) || p.issue)), p.ledger_id ? el('code', null, p.ledger_id) : null, p.final ? el('span', {class:'badge b-pass'}, 'final part') : null),
+        metaLine('Title character', tc ? tc.on_air_name : (cl.title_character || '—')),
+        cl.peak_event ? el('div', {class:'meta'}, el('b', null, 'Peak event: '), refWithText(cl.peak_event)) : null,
+        cl.stakes_aloud ? metaLine('Stakes, said aloud', cl.stakes_aloud) : null,
+        cl.rule_break ? el('div', {class:'meta'}, el('b', null, 'Rule it turns on: '), refWithText(cl.rule_break)) : null,
+        cl.idea_panel ? metaLine('Idea panel', ref(cl.idea_panel)) : null,
+        cl.late_turn ? el('div', {class:'meta'}, el('b', null, 'Late turn (past 70%): '), refWithText(cl.late_turn)) : null,
+        p.cold_open ? el('div', {class:'meta'}, el('b', null, 'Cold open: '), ref(p.cold_open.beat), ' ', el('span', {style:'color:var(--text)'}, p.cold_open.why_strangest)) : null,
+        (p.short_beats || []).length ? el('div', {class:'meta'}, el('b', null, 'Short beats, in order:'), el('ol', {style:'margin:4px 0 0;padding-left:20px'}, p.short_beats.map(id => el('li', null, ref(id), ' ', el('span', {style:'color:var(--text)'}, (FACTS.get(id) || {}).text || ''))))) : null,
+        p.cliffhanger ? el('div', {class:'meta'}, el('b', null, 'Cliffhanger: '), el('span', {style:'color:var(--text)'}, p.cliffhanger.tease), ' (', ref(p.cliffhanger.beat), ')') : null,
+        (p.long_form_chapters || []).length ? el('div', {class:'meta'}, el('b', null, 'Long-form chapters:'), el('ol', {style:'margin:4px 0 0;padding-left:20px'}, p.long_form_chapters.map(c => el('li', null, el('span', {style:'color:var(--text)'}, c.why_it_matters), ' (', refs(c.beats), ')')))) : null);
+    })));
+  }
+
+  // Film facts
+  const films = r.screen_links || [];
+  if(films.length){
+    const keepFilms = films.filter(keep);
+    kids.push(dsec('Film facts', fmt(keepFilms.length), [hiddenNote(films.length - keepFilms.length), el('div', {class:'dgrid'}, keepFilms.map(x => el('div', {class:'item v-' + (VKEY[x.verification] || 'unv'), id:'f-' + x.id},
+      el('div', {class:'beat-head'}, el('code', null, x.id), vbadge(x.verification), x.spoiler ? el('span', {class:'badge b-fail'}, 'spoiler') : null),
+      el('p', null, el('b', null, x.film + ': '), x.fact),
+      (x.beats || []).length ? metaLine('Echoes', refs(x.beats)) : null,
+      el('div', {class:'sub2'}, 'Read ' + (x.read_on || '—')), sources(x.sources))))], {collapsible:true, open:false}));
+  }
+
+  // Idea cards from this storyline
+  const ideas = F.ideas.filter(i => i.storyline_id === r.id);
+  kids.push(dsec('Idea cards from this storyline', plural(ideas.length, 'card'), ideas.length ? el('div', {class:'idea-grid'}, ideas.map(i => ideaCard(i, {prefix:'di-', showChannel:true, showStory:false}))) : el('div', {class:'sub2'}, 'No idea cards yet.')));
+
+  // Demand, continuity, open questions
+  const demand = r.audience_demand || [];
+  if(demand.length){
+    kids.push(dsec('Audience demand', plural(demand.length, 'public video') + ' · public views', el('div', {class:'tablewrap'}, el('table', null,
+      el('thead', null, el('tr', null, el('th', null, 'Video'), el('th', null, 'Channel'), el('th', {class:'num'}, 'Views'), el('th', null, 'Published'), el('th', null, 'Read'))),
+      el('tbody', null, demand.slice().sort((a, b) => (b.views || 0) - (a.views || 0)).map(x => el('tr', null,
+        el('td', {class:'t'}, ext(x.url, x.title)), el('td', null, x.channel || '—'), el('td', {class:'num'}, fmt(x.views)), el('td', {class:'nw'}, x.published), el('td', {class:'nw'}, x.read_on)))))),
+      {collapsible:true, open:false}));
+  }
+  const links = r.continuity_links || [];
+  if(links.length){
+    kids.push(dsec('Continuity', plural(links.length, 'link'), el('div', {class:'dgrid'}, links.map(x => el('div', {class:'item'},
+      el('div', {class:'beat-head'}, el('span', {class:'badge b-hold'}, human(x.relation))),
+      el('p', null, REC.has(x.storyline) ? storyLink(x.storyline, '', REC.get(x.storyline).title) : x.storyline),
+      x.note ? el('div', {class:'meta'}, x.note) : null))), {collapsible:true, open:false}));
+  }
+  const questions = r.open_questions || [];
+  if(questions.length){
+    kids.push(dsec('Open questions', fmt(questions.length), el('ul', {style:'margin:0;padding-left:20px;font-size:.88rem'}, questions.map(q => el('li', {style:'margin:4px 0'}, q))), {collapsible:true, open:false}));
+  }
+  box.replaceChildren(...kids);
+  $('closeDetail').addEventListener('click', closeStory);
+}
+
+// ---------------------------------------------------------------- idea cards
+function passBlock(success){
+  if(!success) return null;
+  const pv = success.pass_views || {}, sv = success.strong_views || {}, base = success.baseline || {};
+  const res = success.result;
+  return el('div', {class:'pass'},
+    el('div', {class:'l'}, 'Pass lines · ' + (success.format || '') + ' · public views'),
+    el('div', {class:'pgrid'}, ['24h', '72h', '7d'].map(w => el('div', {class:w === '72h' ? 'dec' : ''},
+      el('span', null, w === '72h' ? '72h · decides' : w), el('b', null, pv[w] === undefined ? '—' : fmt(pv[w])), sv[w] !== undefined ? el('small', null, 'strong ' + fmt(sv[w])) : null))),
+    el('div', {class:'sub2'}, 'Baseline: ' + (base.label || '—') + (base.views_72h !== null && base.views_72h !== undefined ? ' · 72h ' + fmt(base.views_72h) : '') + (base.views_24h !== null && base.views_24h !== undefined ? ' · 24h ' + fmt(base.views_24h) : '')),
+    res ? el('div', {class:'sub2'}, 'Result: ', res.video_id && /^[\w-]{6,20}$/.test(res.video_id) ? ext('https://www.youtube.com/watch?v=' + res.video_id, res.video_id) : '—',
+      res.views ? ' · ' + ['24h', '72h', '7d'].map(w => w + ' ' + fmt(res.views[w])).join(' · ') : '', res.outcome ? ' · ' + human(res.outcome) : '') : null);
+}
+function setPiece(p){
+  if(typeof p === 'string') return el('li', null, ref(p), ' ', el('span', {style:'color:var(--text)'}, (FACTS.get(p) || {}).text || ''));
+  return el('li', null, el('span', {class:'badge b-warn'}, 'invented'), ' ', el('span', {style:'color:var(--text)'}, (p && p.picture) || ''));
+}
+function ideaCard(i, opts){
+  opts = opts || {};
+  const mirror = !!opts.mirror;
+  const title = mirror ? i.title_es : i.title_en;
+  const twist = i.twist || {}, closer = i.closer || {};
+  const more = [
+    field('Hero, threat, stakes', i.hero_threat_stakes),
+    i.what_if_premise ? field('What-If premise', i.what_if_premise) : null,
+    i.canon_vs_twist ? field('Canon vs. Twist', i.canon_vs_twist) : null,
+    i.canon_beat_id ? field('Canon beat', refWithText(i.canon_beat_id)) : null,
+    i.divergence_type ? field('Divergence', human(i.divergence_type)) : null,
+    i.source_clt_episode ? field('Spins off', el('code', null, i.source_clt_episode)) : null,
+    i.doom_ending ? field('Doom ending · ' + human(i.doom_ending.kind), i.doom_ending.how) : null,
+    i.versus ? field('Versus', (i.versus.fighters || []).join(' vs '), ' · winner ', el('b', null, i.versus.winner), ' · ', human(i.versus.basis), i.versus.condition && i.versus.condition !== 'n/a' ? ' · ' + human(i.versus.condition) : '') : null,
+    i.clt_part ? field('CLT part', 'Part ' + i.clt_part) : null,
+    field('Set pieces', el('ul', {style:'margin:2px 0 0;padding-left:18px'}, (i.set_pieces || []).map(setPiece))),
+    field('Facts used', el('div', {class:'meta'}, refs(i.facts_used))),
+    i.market_check ? field('Market check · ' + i.market_check.checked_on, i.market_check.line, sources(i.market_check.sources)) : null,
+    i.notes ? field('Notes', el('div', {class:'meta', style:'color:var(--text)'}, i.notes)) : null,
+    (i.success || {}).baseline && i.success.baseline.source ? el('div', {class:'sub2'}, 'Pass lines from ', el('code', null, i.success.baseline.source), i.success.eval_id ? ' · eval ' + i.success.eval_id : '') : null,
+  ];
+  return el('article', {class:'card idea' + (mirror ? ' mirror' : ''), id:(opts.prefix || 'idea-') + i.idea_id + (mirror ? '-es' : '')},
+    el('div', {class:'badges'},
+      opts.showChannel ? el('span', {class:'badge b-line'}, chName(i.channel)) : null,
+      el('span', {class:'badge b-hold', title:(F.labels.frames || {})[i.frame] || ''}, FRAME_SHORT[i.frame] || human(i.frame)),
+      mirror ? el('span', {class:'badge b-solo'}, 'Spanish mirror') : null,
+      i.doomsday_spoiler ? el('span', {class:'badge b-fail', title:'The thumbnail carries the DOOMSDAY / SPOILER ALERT badge'}, 'Doomsday spoiler') : null),
+    el('h3', {lang:mirror ? 'es' : 'en'}, title, ' ', el('small', {class:'muted'}, [...String(title)].length + '/40')),
+    mirror ? el('div', {class:'alt'}, 'EN: ' + i.title_en) : (i.title_es ? el('div', {class:'alt', lang:'es'}, 'ES: ' + i.title_es) : null),
+    el('div', {class:'meta'}, opts.showStory === false ? null : [storyLink(i.storyline_id, 'di-' + i.idea_id, i.storyline_title), ' · '], el('code', null, i.idea_id)),
+    field('Opening line', el('span', {class:'say'}, i.opening_line)),
+    field('Twist', twist.flip, ' ', twist.invented ? el('span', {class:'badge b-warn'}, 'invented') : (twist.beat ? ['(', ref(twist.beat), ')'] : null)),
+    field('Closer · ' + human(closer.type), el('span', {class:'say'}, closer.line)),
+    passBlock(i.success),
+    el('details', {class:'more'}, el('summary', null, 'More: stakes, set pieces, facts used'), more));
+}
+function ideaPasses(i){
+  if(S.pub && i.publisher !== S.pub) return false;
+  if(S.fr && i.frame !== S.fr) return false;
+  if(SR && !SR.ideas.has(i.idea_id)) return false;
+  if(S.char){
+    const d = DOCS.find(x => x.kind === 'idea' && x.id === i.idea_id);
+    if(!d || !castHit(d.rec, d.cast, d.text)) return false;
+  }
+  return true;
+}
+function renderIdeas(){
+  const board = $('ideaBoard');
+  const groups = [];
+  let total = 0;
+  for(const [slug, info] of Object.entries(F.labels.channels || {})){
+    if(S.ch && S.ch !== slug) continue;
+    const prim = F.ideas.filter(i => i.channel === slug && ideaPasses(i));
+    const mir = F.ideas.filter(i => (i.mirrors_to || []).includes(slug) && ideaPasses(i));
+    const n = prim.length + mir.length;
+    total += n;
+    if(!n) continue;
+    const group = el('details', {class:'group', open:!closedGroups.has(slug), id:'ideas-' + slug},
+      el('summary', null, el('h3', null, info.name), el('span', {class:'muted'}, [prim.length ? plural(prim.length, 'card') : '', mir.length ? plural(mir.length, 'Spanish mirror') : ''].filter(Boolean).join(' + ')),
+        el('span', {class:'lane'}, 'Frames: ' + (info.frames || []).map(f => FRAME_SHORT[f] || f).join(', ') + ' · Closers: ' + (info.closers || []).map(human).join(', '))),
+      el('div', {class:'idea-grid'}, prim.map(i => ideaCard(i)), mir.map(i => ideaCard(i, {mirror:true}))));
+    group.addEventListener('toggle', () => { if(group.open) closedGroups.delete(slug); else closedGroups.add(slug); });
+    groups.push(group);
+  }
+  const all = F.ideas.length + F.ideas.reduce((n, i) => n + (i.mirrors_to || []).length, 0);
+  $('ideaCount').textContent = total === all ? plural(F.ideas.length, 'card') + ' across ' + plural(Object.keys(F.labels.channels || {}).length, 'channel') : fmt(total) + ' of ' + fmt(all) + ' cards match';
+  board.replaceChildren(...(groups.length ? groups : [el('div', {class:'empty'}, 'No idea cards match these filters.')]));
+}
+
+// ---------------------------------------------------------------- Nuvo Cuts watch
+// Pass lines from docs/MEASURES_OF_SUCCESS.md (Nuvo Cuts 2D Shorts), set on Dec 26, 2026, before the
+// first read. Judge the Short against its own 2-hour read and the studio's stall pattern. Public views only.
+const WATCH = {
+  id: 'LDEqDmSlBOw',
+  channel: 'Nuvo Cuts',
+  title: 'Why Villains Fear a Quiet Spider-Man',
+  published: '2026-12-26T11:57:48-05:00',
+  early: {views: 2309, hours: 1.95},
+  windows: [
+    {key:'24h', hours:24, name:'24 hours', role:'early signal, not a trigger', word:'On track', pass:7000, stall:5000, strong:25000},
+    {key:'72h', hours:72, name:'72 hours', role:'the decision read', word:'Pass', pass:10000, ratio:4, stall:6000, strong:30000},
+    {key:'7d', hours:168, name:'7 days', role:'follow-up read', word:'Pass', pass:15000, stall:7000, strong:50000},
+  ],
+};
+const ET_FMT = new Intl.DateTimeFormat('en-US', {timeZone:'America/New_York', weekday:'short', month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
+const etLabel = ms => Number.isFinite(ms) ? ET_FMT.format(new Date(ms)) + ' ET' : '—';
+function parseIso(s){
+  if(typeof s !== 'string') return NaN;
+  return Date.parse(s.replace(/(\.\d{3})\d+/, '$1'));
+}
+function findWatch(d){
+  const vids = Array.isArray(d && d.videos) ? d.videos : [];
+  const ups = Array.isArray(d && d.analytics && d.analytics.uploads) ? d.analytics.uploads : [];
+  const v = vids.find(x => x && x.id === WATCH.id);
+  const u = ups.find(x => x && x.id === WATCH.id);
+  if(!v && !u) return null;
+  const num = x => (x === null || x === undefined || x === '' || !Number.isFinite(Number(x))) ? null : Number(x);
+  const views = num(v && v.views) !== null ? num(v.views) : num(u && u.views);
+  const likes = num(v && v.likes) !== null ? num(v.likes) : num(u && u.likes);
+  let pub = parseIso(u && u.published_at_et);
+  if(!Number.isFinite(pub)) pub = parseIso(WATCH.published);
+  let readAt = parseIso(d.refreshed_iso);
+  if(!Number.isFinite(readAt)) readAt = parseIso(d.analytics && d.analytics.pulled_at_et);
+  return {views, likes, pub, readAt, refreshed:d.refreshed || null, title:(v && v.title) || (u && u.title) || WATCH.title, url:(v && v.url) || (u && u.url) || null};
+}
+function windowLine(w){ return w.ratio ? Math.max(w.pass, Math.ceil(w.ratio * WATCH.early.views)) : w.pass; }
+function grade(w, views, age){
+  if(views === null || !Number.isFinite(age)) return {cls:'b-hold', text:'No read', why:'No public view count for this Short in data.json yet.'};
+  const meets = views >= w.pass && (!w.ratio || views >= w.ratio * WATCH.early.views);
+  const strong = views >= w.strong;
+  if(age < w.hours){
+    if(meets) return {cls:'b-pass', text:(strong ? 'Strong' : w.word) + ' already', why:'The line is cleared before the window closes, and public views only grow.'};
+    return {cls:'b-live', text:'Pending', why:fmt(windowLine(w) - views) + ' more views needed in the ' + (w.hours - age).toFixed(1) + ' h left.'};
+  }
+  const late = age - w.hours;
+  if(!meets){
+    const stalled = views < w.stall;
+    return {cls:stalled ? 'b-fail' : 'b-warn', text:stalled ? 'Looks stalled' : 'Under the line',
+      why:late <= 1.5 ? 'This refresh is the ' + w.name + ' read.' : 'Views now are still under the line, so the ' + w.name + ' read was too.'};
+  }
+  if(late <= 1.5) return {cls:'b-pass', text:strong ? 'Strong' : w.word, why:'This refresh is the ' + w.name + ' read.'};
+  return {cls:'b-hold', text:'Check the logged read', why:'The line is cleared now, but data.json keeps only the latest count, not the count at ' + w.name + '.'};
+}
+function renderNuvo(d, err){
+  const box = $('nuvoPanel');
+  const tile = $('kpiNuvo');
+  const w = d ? findWatch(d) : null;
+  const pubMs = w ? w.pub : parseIso(WATCH.published);
+  const age = w && Number.isFinite(w.readAt) ? (w.readAt - pubMs) / 3600000 : NaN;
+  const views = w ? w.views : null;
+  const head = el('div', {class:'card-head'},
+    el('div', null, el('h3', null, (w && w.title) || WATCH.title), el('div', {class:'handle'}, WATCH.channel + ' · Short · published ' + etLabel(pubMs))),
+    el('div', {class:'badges'}, el('span', {class:'badge b-line'}, '2D "why" Short'), ext('https://www.youtube.com/shorts/' + WATCH.id, 'Watch ↗')));
+  const kids = [head];
+  if(!w){
+    kids.push(el('div', {class:'empty'}, d
+      ? 'This Short is not in docs/data.json right now' + (d.refreshed ? ' (refreshed ' + d.refreshed + ')' : '') + '. The pass lines below still stand; the next refresh, every 30 minutes, should list it.'
+      : 'Could not load docs/data.json' + (err ? ' (' + err.message + ')' : '') + '. The pass lines below still stand.'));
+  } else {
+    kids.push(el('div', {class:'nstats'},
+      el('div', null, el('span', null, 'Latest public views'), el('b', null, fmt(views))),
+      el('div', null, el('span', null, 'Read at'), el('b', {style:'font-size:.95rem'}, w.refreshed || etLabel(w.readAt)), el('div', {class:'sub2'}, Number.isFinite(age) ? age.toFixed(1) + ' h after publishing' : 'age unknown')),
+      el('div', null, el('span', null, 'Against the 2-hour read'), el('b', null, views === null ? '—' : (views / WATCH.early.views).toFixed(2) + '×'), el('div', {class:'sub2'}, fmt(WATCH.early.views) + ' views at ' + WATCH.early.hours + ' h')),
+      el('div', null, el('span', null, 'Public likes'), el('b', null, fmt(w.likes)), el('div', {class:'sub2'}, w.likes !== null && views ? (1000 * w.likes / views).toFixed(1) + ' per 1,000 views (recorded, not graded)' : ''))));
+  }
+  kids.push(el('div', {class:'wins'}, WATCH.windows.map(win => {
+    const line = windowLine(win);
+    const g = grade(win, views, age);
+    const pct = views === null ? 0 : Math.max(0, Math.min(100, 100 * views / line));
+    return el('div', {class:'win' + (win.ratio ? ' dec' : '')},
+      el('h4', null, win.name, el('small', null, win.role)),
+      el('div', {class:'due'}, 'Read due ' + etLabel(pubMs + win.hours * 3600000)),
+      el('div', {class:'lineq'}, el('b', null, win.word + ': '), fmt(win.pass) + ' views or more',
+        win.ratio ? [' and at least ', win.ratio + '× the 2-hour read (' + fmt(Math.ceil(win.ratio * WATCH.early.views)) + ')'] : ''),
+      el('div', {class:'mbar' + (g.cls === 'b-pass' ? ' ok' : '')}, el('i', {style:'width:' + (pct > 0 && pct < 1.5 ? 1.5 : pct).toFixed(1) + '%'})),
+      el('div', {class:'prog'}, el('span', null, el('b', null, fmt(views)), ' of ' + fmt(line)), el('span', null, views === null ? '' : Math.floor(pct) + '%')),
+      el('div', {class:'st'}, el('span', {class:'badge ' + g.cls}, g.text), g.why),
+      el('div', {class:'bands'}, 'Looks stalled under ' + fmt(win.stall) + ' · strong at ' + fmt(win.strong) + ' or more'));
+  })));
+  kids.push(el('div', {class:'note'}, el('b', null, 'How to read this: '),
+    'the 72-hour read decides; the 24-hour read is an early signal only. Pass lines were set on Dec 26, 2026, before the first read (', ext(REPO + 'docs/MEASURES_OF_SUCCESS.md', 'measures of success'),
+    '): judge each new-style Short against its own 2-hour read and the studio\'s stall pattern (stalled Shorts reach about 2.3× their 2-hour read by 72 hours). ',
+    'Counts are public views from ', el('code', null, 'docs/data.json'), ', which refreshes every 30 minutes and keeps only the latest count, so each window is graded from the first refresh after it.'));
+  box.replaceChildren(el('div', {class:'card nuvo'}, kids));
+
+  // KPI tile
+  const next = WATCH.windows.find(win => !Number.isFinite(age) || age < win.hours);
+  const g72 = grade(WATCH.windows[1], views, age);
+  tile.replaceChildren(
+    el('div', {class:'l'}, 'Nuvo Cuts watch'),
+    el('div', {class:'v'}, w ? fmt(views) : '—'),
+    el('div', {class:'s'}, w ? (Number.isFinite(age) ? age.toFixed(1) + ' h · ' : '') + '72 h: ' + g72.text.toLowerCase() + (next ? ' · next read ' + next.name : ' · all reads past') : (d ? 'Short not in data.json yet' : 'data.json did not load')));
+}
+</script>
+</body>
+</html>

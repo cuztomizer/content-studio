@@ -1,0 +1,3950 @@
+{
+  "schema_version": "1.0.0",
+  "id": "time-runs-out",
+  "prefix": "tro",
+  "title": "Time Runs Out",
+  "publisher": "Marvel",
+  "continuity": "Earth-616, with Earth-1610 (the Ultimate Universe) in the closing issues",
+  "logline": "Eight months after the Illuminati's secret breaks, Earth's heroes split three ways while the multiverse dies, and Doctor Doom is unmasked as the hidden god whose hunt began it.",
+  "researched_on": "2026-12-26",
+  "updated_on": "2026-12-26",
+  "issues": [
+    {
+      "key": "na01",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "1",
+      "issue_title": "Memento Mori",
+      "on_sale": "2013-01-02",
+      "cover_date": "2013-03",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Steve Epting (pencils)",
+        "Rick Magyar (inks)"
+      ],
+      "role": "prelude",
+      "reading_order": 1,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1039533/",
+        "https://www.marvel.com/comics/issue/43512/new_avengers_2013_1",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_1",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/1"
+      ],
+      "note": "GCD and Comic Vine credit the inks to Rick Magyar."
+    },
+    {
+      "key": "na02",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "2",
+      "issue_title": "In Secret, They Rule",
+      "on_sale": "2013-01-16",
+      "cover_date": "2013-03",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Steve Epting (pencils and inks)",
+        "Rick Magyar (inks)"
+      ],
+      "role": "prelude",
+      "reading_order": 2,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1051676/",
+        "https://www.marvel.com/comics/issue/43516/new_avengers_2013_2",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_2",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/2",
+        "https://comicvine.gamespot.com/new-avengers/4050-55330/"
+      ],
+      "note": "GCD prints the title without the comma; Marvel Database and Comic Vine have 'In Secret, They Rule', as here."
+    },
+    {
+      "key": "na03",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "3",
+      "issue_title": "Infinity",
+      "on_sale": "2013-02-06",
+      "cover_date": "2013-04",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Steve Epting (pencils and inks)",
+        "Rick Magyar (inks)"
+      ],
+      "role": "prelude",
+      "reading_order": 3,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1070966/",
+        "https://www.marvel.com/comics/issue/43517/new_avengers_2013_3",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_3",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/3"
+      ]
+    },
+    {
+      "key": "a35",
+      "series": "Avengers",
+      "volume_year": 2012,
+      "number": "35",
+      "issue_title": "The Three Avengers",
+      "on_sale": "2014-09-17",
+      "cover_date": "2014-11",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Jim Cheung (pencils)",
+        "Paco Medina (pencils)",
+        "Nick Bradshaw (pencils and inks)",
+        "Dustin Weaver (pencils and inks)",
+        "Mark Morales (inks)",
+        "Guillermo Ortego (inks)",
+        "Juan Vlasco (inks)"
+      ],
+      "role": "core",
+      "reading_order": 4,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1253444/",
+        "https://www.marvel.com/comics/issue/48389/avengers_2012_35",
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_35",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/avengers-(2012)/35",
+        "https://www.cbr.com/hickman-brevoort-take-avengers-eight-months-into-the-future/",
+        "https://www.cbr.com/avengers-35/",
+        "https://comicvine.gamespot.com/avengers-35-the-three-avengers/4000-465837/",
+        "https://www.marvel.com/comics/collection/52997"
+      ],
+      "note": "GCD files this run as Avengers (Marvel, 2013 series) because its first cover date is 2013. Marvel.com calls it Avengers (2012), which this sheet follows. Marvel.com's credits for the Time Runs Out hardcover and Marvel Database spell the inker Guillermo Ortego, as here; GCD has Ortega."
+    },
+    {
+      "key": "na24",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "24",
+      "issue_title": "The Cabal",
+      "on_sale": "2014-09-24",
+      "cover_date": "2014-11",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Valerio Schiti (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 5,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1256197/",
+        "https://www.marvel.com/comics/issue/50096/new_avengers_2013_24",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_24",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/24",
+        "https://www.cbr.com/new-avengers-24/",
+        "https://retcon-punch.com/2014/09/26/new-avengers-24/",
+        "https://www.penguin.com.au/books/avengers-time-runs-out-marvel-premier-collection-9781302966690"
+      ],
+      "note": "Marvel.com's solicited credit and its reading list name Mike Deodato; GCD, Marvel Database and Comic Vine all credit Valerio Schiti, who drew the book."
+    },
+    {
+      "key": "a36",
+      "series": "Avengers",
+      "volume_year": 2012,
+      "number": "36",
+      "issue_title": "Universal Avengers",
+      "on_sale": "2014-10-08",
+      "cover_date": "2014-12",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Stefano Caselli (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 6,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1261847/",
+        "https://www.marvel.com/comics/issue/48390/avengers_2012_36",
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_36",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/avengers-(2012)/36"
+      ],
+      "note": "GCD also indexes a one-page opener titled 'Eight Months Later'."
+    },
+    {
+      "key": "na25",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "25",
+      "issue_title": "What Happened When the World Woke Up",
+      "on_sale": "2014-10-15",
+      "cover_date": "2014-12",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Kev Walker (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 7,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1263484/",
+        "https://www.marvel.com/comics/issue/50973/new_avengers_2013_25",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_25",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/25",
+        "https://www.cbr.com/new-avengers-25/"
+      ]
+    },
+    {
+      "key": "a37",
+      "series": "Avengers",
+      "volume_year": 2012,
+      "number": "37",
+      "issue_title": "Archangel",
+      "on_sale": "2014-10-22",
+      "cover_date": "2014-12",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Mike Deodato (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 8,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1265641/",
+        "https://www.marvel.com/comics/issue/48391/avengers_2012_37",
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_37",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/avengers-(2012)/37",
+        "https://comicvine.gamespot.com/avengers-37-archangel/4000-468457/"
+      ],
+      "note": "Marvel.com's solicited credit names Stefano Caselli; GCD, Marvel Database and Comic Vine credit Mike Deodato."
+    },
+    {
+      "key": "na26",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "26",
+      "issue_title": "Cages",
+      "on_sale": "2014-11-19",
+      "cover_date": "2015-01",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Kev Walker (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 9,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1281114/",
+        "https://www.marvel.com/comics/issue/52257/new_avengers_2013_26",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_26",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/26"
+      ],
+      "note": "On sale the same day as Avengers #38; Marvel's reading list puts this issue first. Comic Vine also lists Scott Hanna as an inker, while GCD credits Kev Walker alone."
+    },
+    {
+      "key": "a38",
+      "series": "Avengers",
+      "volume_year": 2012,
+      "number": "38",
+      "issue_title": "Origin Sites",
+      "on_sale": "2014-11-19",
+      "cover_date": "2015-01",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Stefano Caselli (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 10,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1281147/",
+        "https://www.marvel.com/comics/issue/48392/avengers_2012_38",
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_38",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/avengers-(2012)/38"
+      ]
+    },
+    {
+      "key": "na27",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "27",
+      "issue_title": "Triage",
+      "on_sale": "2014-11-26",
+      "cover_date": "2015-01",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Szymon Kudranski (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 11,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1284540/",
+        "https://www.marvel.com/comics/issue/52259/new_avengers_2013_27",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_27",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/27",
+        "https://retcon-punch.com/2014/12/01/new-avengers-27/",
+        "https://www.penguin.com.au/books/avengers-time-runs-out-marvel-premier-collection-9781302966690"
+      ],
+      "note": "Marvel.com's solicited credit names Kev Walker; GCD, Marvel Database and Comic Vine credit Szymon Kudranski."
+    },
+    {
+      "key": "a39",
+      "series": "Avengers",
+      "volume_year": 2012,
+      "number": "39",
+      "issue_title": "You Can't Win: Part I",
+      "on_sale": "2014-12-10",
+      "cover_date": "2015-02",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Mike Deodato (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 12,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1288616/",
+        "https://www.marvel.com/comics/issue/48393/avengers_2012_39",
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_39",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/avengers-(2012)/39"
+      ]
+    },
+    {
+      "key": "na28",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "28",
+      "issue_title": "You Can't Win: Part II",
+      "on_sale": "2014-12-24",
+      "cover_date": "2015-02",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Mike Deodato (pencils and inks)",
+        "Mike Perkins (pencils and inks, pages 12 and 14-16)"
+      ],
+      "role": "core",
+      "reading_order": 13,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1297069/",
+        "https://www.marvel.com/comics/issue/51172/new_avengers_2013_28",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_28",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/28"
+      ],
+      "note": "Title punctuation varies by source: GCD has 'You Can't Win Part II' and Comic Vine 'You Can't Win Part 2'."
+    },
+    {
+      "key": "a40",
+      "series": "Avengers",
+      "volume_year": 2012,
+      "number": "40",
+      "issue_title": "We Three Kings",
+      "on_sale": "2015-01-14",
+      "cover_date": "2015-03",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Stefano Caselli (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 14,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1308175/",
+        "https://www.marvel.com/comics/issue/48394/avengers_2012_40",
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_40",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/avengers-(2012)/40",
+        "https://www.cbr.com/avengers-40/"
+      ]
+    },
+    {
+      "key": "na29",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "29",
+      "issue_title": "8 Months Ago...",
+      "on_sale": "2015-01-28",
+      "cover_date": "2015-03",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Kev Walker (pencils and inks)",
+        "Scott Hanna (inks)"
+      ],
+      "role": "core",
+      "reading_order": 15,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1310365/",
+        "https://www.marvel.com/comics/issue/52261/new_avengers_2013_29",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_29",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/29",
+        "https://www.cbr.com/new-avengers-29/"
+      ]
+    },
+    {
+      "key": "a41",
+      "series": "Avengers",
+      "volume_year": 2012,
+      "number": "41",
+      "issue_title": "Over There",
+      "on_sale": "2015-02-04",
+      "cover_date": "2015-04",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Mike Deodato (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 16,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1316775/",
+        "https://www.marvel.com/comics/issue/48395/avengers_2012_41",
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_41",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/avengers-(2012)/41",
+        "https://www.cbr.com/avengers-41/",
+        "https://bamsmackpow.com/2015/02/08/avengers-41-review-take-side",
+        "https://comicvine.gamespot.com/avengers-41-over-there/4000-478606/"
+      ],
+      "note": "Marvel.com's solicited credit names Stefano Caselli; GCD, Marvel Database and Comic Vine credit Mike Deodato."
+    },
+    {
+      "key": "na30",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "30",
+      "issue_title": "Beyonders",
+      "on_sale": "2015-02-25",
+      "cover_date": "2015-04",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Dalibor Talajic (pencils)",
+        "Rick Magyar (inks)"
+      ],
+      "role": "core",
+      "reading_order": 17,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1325174/",
+        "https://www.marvel.com/comics/issue/52263/new_avengers_2013_30",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_30",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/30",
+        "https://retcon-punch.com/2015/03/02/new-avengers-30/",
+        "https://www.penguin.com.au/books/avengers-time-runs-out-marvel-premier-collection-9781302966690"
+      ],
+      "note": "Marvel.com's solicited credit names Kev Walker; GCD, Marvel Database and Comic Vine credit Dalibor Talajic."
+    },
+    {
+      "key": "a42",
+      "series": "Avengers",
+      "volume_year": 2012,
+      "number": "42",
+      "issue_title": "It All Comes Crashing Down",
+      "on_sale": "2015-03-04",
+      "cover_date": "2015-05",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Stefano Caselli (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 18,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1327299/",
+        "https://www.marvel.com/comics/issue/48396/avengers_2012_42",
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_42",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/avengers-(2012)/42",
+        "https://www.cbr.com/avengers-42/"
+      ]
+    },
+    {
+      "key": "na31",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "31",
+      "issue_title": "Rabum Alal",
+      "on_sale": "2015-03-11",
+      "cover_date": "2015-05",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Kev Walker (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 19,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1328095/",
+        "https://www.marvel.com/comics/issue/52265/new_avengers_2013_31",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_31",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/31",
+        "https://www.cbr.com/new-avengers-31/"
+      ]
+    },
+    {
+      "key": "na32",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "32",
+      "issue_title": "The Fall of Gods",
+      "on_sale": "2015-03-25",
+      "cover_date": "2015-05",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Mike Deodato (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 20,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1332105/",
+        "https://www.marvel.com/comics/issue/52266/new_avengers_2013_32",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_32",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/32",
+        "https://blacknerdproblems.com/new-avengers-32-review/"
+      ],
+      "note": "Marvel.com's solicited credit names Kev Walker. GCD, Marvel Database and Comic Vine credit Mike Deodato alone; nothing supports Comic Book Roundup's extra Carlos Pacheco credit."
+    },
+    {
+      "key": "na33",
+      "series": "New Avengers",
+      "volume_year": 2013,
+      "number": "33",
+      "issue_title": "In Latveria, the Flowers Die in Summer",
+      "on_sale": "2015-04-29",
+      "cover_date": "2015-06",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Mike Deodato (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 21,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1343042/",
+        "https://www.marvel.com/comics/issue/52267/new_avengers_2013_33",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/new-avengers-(2013)/33",
+        "https://www.cbr.com/new-avengers-33/",
+        "https://blacknerdproblems.com/new-avengers-33-review/"
+      ],
+      "note": "Out the same day as Avengers #44. Marvel's official reading list and the Vol. 4 collection both place it before Avengers #43. Marvel.com's solicited credit names Kev Walker; GCD, Marvel Database and Comic Vine credit Mike Deodato."
+    },
+    {
+      "key": "a43",
+      "series": "Avengers",
+      "volume_year": 2012,
+      "number": "43",
+      "issue_title": "...And All That's Left Is Ashes",
+      "on_sale": "2015-04-01",
+      "cover_date": "2015-06",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Mike Mayhew (pencils and inks)"
+      ],
+      "role": "core",
+      "reading_order": 22,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1335427/",
+        "https://www.marvel.com/comics/issue/48397/avengers_2012_43",
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_43",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/avengers-(2012)/43",
+        "https://www.penguin.com.au/books/avengers-time-runs-out-marvel-premier-collection-9781302966690",
+        "https://comicvine.gamespot.com/avengers-43-and-all-that-s-left-is-ashes/4000-484889/"
+      ],
+      "note": "Marvel.com lists Stefano Caselli, who drew the cover; GCD, Marvel Database and Comic Vine credit the interior to Mike Mayhew. Marvel Database styles the title with a space and a lower-case 'is'."
+    },
+    {
+      "key": "a44",
+      "series": "Avengers",
+      "volume_year": 2012,
+      "number": "44",
+      "issue_title": "One Was Life, One Was Death",
+      "on_sale": "2015-04-29",
+      "cover_date": "2015-06",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Kev Walker (pencils and inks, pages 1-6 and 27-37)",
+        "Stefano Caselli (pencils and inks, pages 7-26)"
+      ],
+      "role": "core",
+      "reading_order": 23,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1343036/",
+        "https://www.marvel.com/comics/issue/48398/avengers_2012_44",
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_44",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/avengers-(2012)/44",
+        "https://www.cbr.com/avengers-44/",
+        "https://bamsmackpow.com/2015/05/01/avengers-44-review-fiddling-while-reality-burns",
+        "https://comicvine.gamespot.com/avengers-44-one-was-life-one-was-death/4000-487201/"
+      ],
+      "note": "Marvel.com's solicited credit names Mike Deodato. Marvel Database writes the title with full stops instead of a comma."
+    },
+    {
+      "key": "fcbd",
+      "series": "Free Comic Book Day 2015 (Secret Wars)",
+      "volume_year": 2015,
+      "number": "0",
+      "issue_title": "Secret Wars #0",
+      "on_sale": "2015-05-02",
+      "cover_date": "2015-07",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Paul Renaud (pencils and inks, lead story)"
+      ],
+      "role": "tie-in",
+      "reading_order": 24,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1349457/",
+        "https://marvel.fandom.com/wiki/Free_Comic_Book_Day_2015_(Secret_Wars)_Vol_1_1",
+        "https://www.marvel.com/comics/issue/52986/free_comic_book_day_secret_wars_2015",
+        "https://comicvine.gamespot.com/free-comic-book-day-2015-secret-wars-0-secret-wars/4000-487501/"
+      ],
+      "note": "On sale 2015-05-02 per GCD, Marvel.com, Marvel Database and Comic Vine. The cover month is not settled: Marvel Database and Comic Vine say July 2015, GCD says June 2015, and giveaway books often print no month. The cover and credits page number it #0 but the indicia says No. 1, which is why GCD and Marvel Database file it as #1. It also carries an 'Attack on Avengers' backup by Hajime Isayama, C. B. Cebulski and Gerardo Sandoval that is not part of this story. In story terms the lead story sits between Avengers #44 and Secret Wars #1."
+    },
+    {
+      "key": "sw01",
+      "series": "Secret Wars",
+      "volume_year": 2015,
+      "number": "1",
+      "issue_title": "The End Times",
+      "on_sale": "2015-05-06",
+      "cover_date": "2015-07",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Esad Ribić (pencils and inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 25,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1352220/",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_1",
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://www.marvel.com/comics/issue/52447/secret_wars_2015_1"
+      ],
+      "note": "'Epilogue' is the nearest role label available, but this issue holds the Final Incursion itself."
+    },
+    {
+      "key": "sw02",
+      "series": "Secret Wars",
+      "volume_year": 2015,
+      "number": "2",
+      "issue_title": "Doom Messiah",
+      "on_sale": "2015-05-13",
+      "cover_date": "2015-07",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Esad Ribić (pencils and inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 26,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1353563/",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_2",
+        "https://www.marvel.com/comics/issue/52450/secret_wars_2015_2"
+      ]
+    },
+    {
+      "key": "sw03",
+      "series": "Secret Wars",
+      "volume_year": 2015,
+      "number": "3",
+      "issue_title": "The Eye of Doom",
+      "on_sale": "2015-06-03",
+      "cover_date": "2015-08",
+      "writers": [
+        "Jonathan Hickman"
+      ],
+      "artists": [
+        "Esad Ribić (pencils and inks)"
+      ],
+      "role": "epilogue",
+      "reading_order": 27,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/1384511/",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_3",
+        "https://www.marvel.com/comics/issue/52451/secret_wars_2015_3"
+      ]
+    }
+  ],
+  "story_beats": [
+    {
+      "id": "tro-na01-b01",
+      "issue": "na01",
+      "text": "A second Earth hangs in the sky above Wakanda. Raiders from that world, led by a woman calling herself a Black Swan, cut down three of Wakanda's young prodigies.",
+      "kinds": [
+        "setup",
+        "death"
+      ],
+      "cast": [
+        "incursions",
+        "wakanda",
+        "black-swan",
+        "wakandan-prodigies"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_1",
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://www.denofgeek.com/comics/new-avengers-1-marvel-review",
+        "https://www.cgmagonline.com/review/book/new-avengers-1/",
+        "http://web.archive.org/web/2020/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SecretWars2015"
+      ],
+      "safe_framing": "Show the raiders' arrival and the grief afterward, not the killings."
+    },
+    {
+      "id": "tro-na01-b02",
+      "issue": "na01",
+      "text": "The Black Swan sets off a device that blasts the other Earth to pieces, and T'Challa takes her down.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "black-swan",
+        "black-panther"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_1",
+        "https://en.wikipedia.org/wiki/New_Avengers"
+      ]
+    },
+    {
+      "id": "tro-na01-b03",
+      "issue": "na01",
+      "text": "T'Challa, who once argued that the secret council of heroes should never meet, summons it to Wakanda: Iron Man, Steve Rogers, Namor, Mister Fantastic, Doctor Strange and Black Bolt.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "black-panther",
+        "illuminati",
+        "iron-man",
+        "steve",
+        "namor",
+        "reed",
+        "strange",
+        "black-bolt"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_1",
+        "https://en.wikipedia.org/wiki/New_Avengers"
+      ]
+    },
+    {
+      "id": "tro-na02-b01",
+      "issue": "na02",
+      "text": "Using what the captured Black Swan tells him, Reed lays out the danger. The multiverse is shrinking, Earths from different universes keep colliding, and every collision kills both universes unless one of the two Earths is destroyed during an eight-hour window.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "reed",
+        "black-swan",
+        "illuminati",
+        "incursions"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_2",
+        "https://en.wikipedia.org/wiki/New_Avengers",
+        "https://www.slashfilm.com/2335456/multiversal-incursions-marvel-avengers-doomsday-explained/"
+      ]
+    },
+    {
+      "id": "tro-na03-b01",
+      "issue": "na03",
+      "text": "Beast joins, bringing the gem Xavier had hidden. When the next Earth arrives, Steve Rogers puts on the rebuilt Infinity Gauntlet and shoves that world away, but the gems break apart and the Time Gem vanishes, so the trick cannot be repeated.",
+      "kinds": [
+        "turn",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Steve Rogers in the Infinity Gauntlet pushes a second Earth back across the sky",
+      "cast": [
+        "steve",
+        "infinity-gauntlet",
+        "beast",
+        "illuminati"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_3",
+        "https://kotaku.com/the-darkest-avengers-series-ever-ended-this-week-1701583963"
+      ]
+    },
+    {
+      "id": "tro-na03-b02",
+      "issue": "na03",
+      "text": "Steve will not support any plan that ends a world. The others had already settled what to do about him: Doctor Strange wipes his memory of the group and they cast him out.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "steve",
+        "strange",
+        "illuminati"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_3",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/"
+      ],
+      "sets_up": [
+        "tro-a35-b01"
+      ]
+    },
+    {
+      "id": "tro-a35-b01",
+      "issue": "a35",
+      "text": "The story leaps eight months ahead. An aged Steve Rogers leads SHIELD's Avengers in a hunt for the Illuminati, Sunspot now owns A.I.M. and is building his own team, and the Illuminati's new recruit Amadeus Cho is caught by Sue Storm after stealing Tony Stark's files.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "steve",
+        "sunspot",
+        "amadeus-cho",
+        "sue",
+        "illuminati"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_35",
+        "https://www.cbr.com/hickman-brevoort-take-avengers-eight-months-into-the-future/",
+        "https://www.cbr.com/avengers-35/",
+        "https://www.cbr.com/new-avengers-25/"
+      ]
+    },
+    {
+      "id": "tro-na24-b01",
+      "issue": "na24",
+      "text": "Namor, disgusted that the Cabal he created now enjoys the killing, asks Doctor Doom to side with him against it, and Doom turns him away. On another Earth the Cabal stands over that world's slain X-Men and torments their Professor X.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "namor",
+        "doom",
+        "cabal",
+        "thanos",
+        "x-men-71202"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_24",
+        "https://www.cbr.com/new-avengers-24/",
+        "https://retcon-punch.com/2014/09/26/new-avengers-24/"
+      ],
+      "safe_framing": "Keep the X-Men scene off screen or as a single wide shot of the Cabal; no bodies."
+    },
+    {
+      "id": "tro-na24-b02",
+      "issue": "na24",
+      "text": "In wrecked Wakanda, T'Challa and Shuri raid the Necropolis to sabotage the Cabal's planet-killing bombs and spring Maximus's trap. Shuri hands the throne back to her brother and stays to hold off Proxima Midnight so he can teleport out.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "shuri",
+        "black-panther",
+        "proxima-midnight",
+        "maximus",
+        "necropolis"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_24",
+        "https://bamsmackpow.com/2014/09/24/new-avengers-24-review-dinner-with-doom",
+        "https://www.cbr.com/new-avengers-24/"
+      ]
+    },
+    {
+      "id": "tro-na24-b03",
+      "issue": "na24",
+      "text": "Shuri dies facing Proxima Midnight, buying her brother's escape.",
+      "kinds": [
+        "death"
+      ],
+      "cast": [
+        "shuri",
+        "proxima-midnight"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_24",
+        "https://marvel.fandom.com/wiki/Shuri_(Earth-616)",
+        "https://www.marvel.com/articles/comics/black-panther-deadliest-of-the-species",
+        "https://comicbook.com/marvel/news/black-panther-shuri-explained/",
+        "https://en.wikipedia.org/wiki/Shuri_(character)"
+      ],
+      "safe_framing": "Cut away on Shuri raising her guard; show T'Challa landing alone."
+    },
+    {
+      "id": "tro-na24-b04",
+      "issue": "na24",
+      "text": "Back in Latveria, Doom tells Kristoff he is following his own lead: the Mad Thinker has broken into the Mapmakers' network, and Doom has the Molecule Man.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "doom",
+        "kristoff",
+        "mad-thinker",
+        "molecule-man",
+        "latveria"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_24",
+        "https://bamsmackpow.com/2014/09/24/new-avengers-24-review-dinner-with-doom"
+      ],
+      "sets_up": [
+        "tro-na27-b03"
+      ]
+    },
+    {
+      "id": "tro-a36-b01",
+      "issue": "a36",
+      "text": "Sunspot's A.I.M. scientists fire up the Auger and send an away team deep into the multiverse on a trip none of them expect to return from: Odinson, Hyperion, Nightmask, Starbrand, Abyss and the Ex Nihili.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "sunspot",
+        "auger",
+        "thor",
+        "hyperion",
+        "nightmask",
+        "starbrand",
+        "abyss",
+        "ex-nihilo"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_36",
+        "https://retcon-punch.com/2014/10/10/avengers-36/",
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_27"
+      ]
+    },
+    {
+      "id": "tro-na25-b01",
+      "issue": "na25",
+      "text": "The hunted Illuminati, now joined by Captain Britain and the clever Hulk known as Doc Green, decode the stolen files while Sue interrogates Cho. T'Challa teleports in with the news that Wakanda has fallen.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "illuminati",
+        "reed",
+        "beast",
+        "captain-britain",
+        "hulk",
+        "amadeus-cho",
+        "sue",
+        "black-panther"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_25",
+        "https://www.cbr.com/new-avengers-25/"
+      ]
+    },
+    {
+      "id": "tro-a37-b01",
+      "issue": "a37",
+      "text": "A flashback shows how the world learned about incursions at the U.N. After Terrax spoke for the Cabal, the U.N. voted to let it destroy other Earths in the open and gave it Wakanda as payment.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "terrax",
+        "cabal",
+        "wakanda",
+        "steve"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_37",
+        "https://bamsmackpow.com/2014/10/26/avengers-37-review-trust-issues",
+        "https://marvel.fandom.com/wiki/Cabal_(Namor)_(Earth-616)"
+      ]
+    },
+    {
+      "id": "tro-a37-b02",
+      "issue": "a37",
+      "text": "Sue slips off to meet Reed in secret: she has been his agent inside Steve's camp all along. She passes him a note from Valeria whose advice boils down to this: winning is off the table, so find a way not to lose.",
+      "kinds": [
+        "reveal",
+        "turn"
+      ],
+      "cast": [
+        "sue",
+        "reed",
+        "valeria"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_37",
+        "https://bamsmackpow.com/2014/10/26/avengers-37-review-trust-issues",
+        "https://retcon-punch.com/2015/03/10/avengers-42/"
+      ],
+      "sets_up": [
+        "tro-na28-b01"
+      ]
+    },
+    {
+      "id": "tro-na26-b01",
+      "issue": "na26",
+      "text": "Tony Stark, missing for months, turns out to be locked in a Necropolis cell as the Cabal's prisoner, visited every day by the gloating Black Swan. Black Widow and Spider-Woman break in, but when he will not admit he was wrong too, they leave him behind.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "iron-man",
+        "black-swan",
+        "black-widow",
+        "spider-woman",
+        "necropolis"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_26",
+        "https://retcon-punch.com/2014/11/21/avengers-38/"
+      ]
+    },
+    {
+      "id": "tro-na26-b02",
+      "issue": "na26",
+      "text": "Valeria offers Doom the same advice she gave her father, and Doom tells the Molecule Man he believes the two of them can halt the collapse.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "valeria",
+        "doom",
+        "molecule-man"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_26",
+        "http://web.archive.org/web/2019/https://comicvine.gamespot.com/reviews/new-avengers-26/1900-3665/"
+      ]
+    },
+    {
+      "id": "tro-a38-b01",
+      "issue": "a38",
+      "text": "Sunspot tells his recruits their job is to bring the feuding heroes back together. Beast is quietly passing him Illuminati plans, and Black Widow and Spider-Woman have left Steve's side for his.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "sunspot",
+        "beast",
+        "black-widow",
+        "spider-woman"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_38",
+        "https://retcon-punch.com/2014/11/21/avengers-38/"
+      ]
+    },
+    {
+      "id": "tro-a38-b02",
+      "issue": "a38",
+      "text": "Shang-Chi has taken over the origin site in Kobe and learned to copy himself into a whole army.",
+      "kinds": [
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Shang-Chi multiplies into an army of himself at the Kobe origin site",
+      "cast": [
+        "shang-chi"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_38",
+        "https://retcon-punch.com/2014/11/21/avengers-38/"
+      ]
+    },
+    {
+      "id": "tro-na27-b01",
+      "issue": "na27",
+      "text": "The away team reaches a fortress drifting in empty space and battles the Black Priests, who bend reality by chanting syllables in unison; Odinson swaps his axe for the hammer of a cruel Thor from another world. The Priests' leader, the Eye, freezes every hero in place and pulls off his mask: he is Doctor Strange.",
+      "kinds": [
+        "reveal",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Doctor Strange, masked as the Eye, freezes the away team inside a drifting fortress",
+      "cast": [
+        "strange",
+        "black-priests",
+        "thor",
+        "abyss",
+        "starbrand",
+        "nightmask",
+        "hyperion",
+        "ex-nihilo"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_27",
+        "https://retcon-punch.com/2014/12/01/new-avengers-27/",
+        "https://blacknerdproblems.com/new-avengers-27-tro-review/"
+      ]
+    },
+    {
+      "id": "tro-na27-b02",
+      "issue": "na27",
+      "text": "Strange explains that his Priests destroy Earths too, as triage, and are trapped in a war between the Ivory Kings and Rabum Alal. Ex Nihilo flips a two-sided crystal to choose which enemy to go after.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "strange",
+        "black-priests",
+        "ex-nihilo",
+        "starbrand",
+        "beyonders"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_27",
+        "https://retcon-punch.com/2014/12/01/new-avengers-27/"
+      ]
+    },
+    {
+      "id": "tro-na27-b03",
+      "issue": "na27",
+      "text": "In Latveria, Doom shows the Molecule Man a stone that fell from another Earth during an incursion. The Molecule Man senses a tie to himself inside it, snaps his fingers and carries Doom off.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "molecule-man",
+        "mad-thinker"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_27",
+        "https://retcon-punch.com/2014/12/01/new-avengers-27/"
+      ]
+    },
+    {
+      "id": "tro-a39-b01",
+      "issue": "a39",
+      "text": "The Illuminati let SHIELD trail them to Cadiz as bait. Doc Green smashes Steve's War Machine drones and bats Captain Marvel aside, and then Sunspot's ship appears over the helicarrier and he orders Steve's forces to stand down.",
+      "kinds": [
+        "fight",
+        "feat"
+      ],
+      "cast": [
+        "hulk",
+        "captain-marvel",
+        "steve",
+        "sunspot",
+        "illuminati"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_39",
+        "https://retcon-punch.com/2014/12/16/avengers-39/",
+        "http://web.archive.org/web/2016/http://www.comicbookherald.com/avengers-39-review-mr-fantastics-the-art-of-war/",
+        "https://ireadsyou.blogspot.com/2015/03/avengers-39.html"
+      ],
+      "counterpoint": "The fight happens where the Illuminati chose, as bait, and Carol is one of several targets."
+    },
+    {
+      "id": "tro-na28-b01",
+      "issue": "na28",
+      "text": "Steve throws in everything he has, including a remote-controlled Hulk from another world and Sam Wilson's Mighty Avengers. Just as he reaches Reed, Sue's force fields shut the fight down: she has switched sides, and a ship lands bringing her, Medusa, Black Bolt and Namor.",
+      "kinds": [
+        "turn",
+        "fight"
+      ],
+      "cast": [
+        "steve",
+        "reed",
+        "sue",
+        "namor",
+        "black-bolt",
+        "medusa"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_28",
+        "https://www.cbr.com/avengers-40/"
+      ]
+    },
+    {
+      "id": "tro-a40-b01",
+      "issue": "a40",
+      "text": "Under a truce the Illuminati explain their plan. Namor will lure the Cabal onto a dead Mapmaker Earth during the next incursion, and A.I.M.'s force-field platform, the Escutcheon, will hold them there while that world blows up.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "namor",
+        "reed",
+        "beast",
+        "sunspot",
+        "steve",
+        "cabal",
+        "escutcheon"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_40",
+        "https://bamsmackpow.com/2015/01/18/avengers-40-review-an-old-grudge-settled",
+        "https://www.cbr.com/avengers-40/"
+      ]
+    },
+    {
+      "id": "tro-a40-b02",
+      "issue": "a40",
+      "text": "On the platform T'Challa drives his great-grandfather's knife into Namor's heart, and Black Bolt's voice hurls Namor down onto the doomed world. T'Challa, who has palmed the bomb trigger, waits until Namor knows who beat him, then lets the planet explode.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece",
+        "climax"
+      ],
+      "picture": "Black Panther faces Namor, knife drawn, on the Escutcheon's force-field platform",
+      "cast": [
+        "black-panther",
+        "black-bolt",
+        "namor",
+        "escutcheon"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_40",
+        "https://bamsmackpow.com/2015/01/18/avengers-40-review-an-old-grudge-settled",
+        "https://www.cbr.com/avengers-40/",
+        "https://retcon-punch.com/2015/01/21/avengers-40/"
+      ],
+      "safe_framing": "Show the knife drawn and Namor falling, not the wound.",
+      "counterpoint": "Namor was ambushed by two men he trusted, and he survives it in Avengers #41.",
+      "sets_up": [
+        "tro-a41-b02"
+      ]
+    },
+    {
+      "id": "tro-na29-b01",
+      "issue": "na29",
+      "text": "In the Necropolis, Reed tells all three hero factions that the number of living universes has collapsed from hundreds of thousands to fewer than 25 (CBR's count; Marvel Database says a few dozen), leaving one incursion to go. Then Hank Pym, gone for eight months, drops out of a portal with the news that the Ivory Kings are the Beyonders.",
+      "kinds": [
+        "reveal",
+        "return"
+      ],
+      "cast": [
+        "reed",
+        "pym",
+        "black-panther",
+        "steve",
+        "sunspot",
+        "beyonders"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_29",
+        "https://www.cbr.com/new-avengers-29/"
+      ]
+    },
+    {
+      "id": "tro-a41-b01",
+      "issue": "a41",
+      "text": "On Earth-1610, the Ultimate Universe, that world's Reed Richards, the Maker, serves Nick Fury as a doomsday planner and has been destroying incoming Earths on his own. In Earth-616's space, the Shi'ar conclude that Earth has to die to save their universe.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "maker",
+        "ultimate-fury",
+        "gladiator",
+        "earth-1610"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_41",
+        "https://www.cbr.com/avengers-41/",
+        "https://bamsmackpow.com/2015/02/08/avengers-41-review-take-side"
+      ]
+    },
+    {
+      "id": "tro-a41-b02",
+      "issue": "a41",
+      "text": "The Cabal never died. Stranded on the doomed world, they spot a second incursion overlapping the first, slip through it seconds before the blast, and land on Earth-1610 right in front of the Maker.",
+      "kinds": [
+        "reveal",
+        "return"
+      ],
+      "cast": [
+        "cabal",
+        "thanos",
+        "namor",
+        "black-swan",
+        "maximus",
+        "maker",
+        "earth-1610"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_41",
+        "https://bamsmackpow.com/2015/02/08/avengers-41-review-take-side",
+        "https://marvel.fandom.com/wiki/Cabal_(Namor)_(Earth-616)"
+      ],
+      "pays_off": [
+        "tro-a40-b02"
+      ]
+    },
+    {
+      "id": "tro-na30-b01",
+      "issue": "na30",
+      "text": "Pym reveals that the Ivory Kings are the Beyonders, a whole race from outside the multiverse, and that the Beyonder of the 1984 Secret Wars was just a child of their kind.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "pym",
+        "beyonders"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_30",
+        "https://retcon-punch.com/2015/03/02/new-avengers-30/",
+        "https://www.cbr.com/new-avengers-29/"
+      ]
+    },
+    {
+      "id": "tro-na30-b02",
+      "issue": "na30",
+      "text": "Pym recounts what he saw: refugee Builders tracked down the Ivory Kings and were massacred in a trap laid for the Celestials, and the Captain Britain Corps was wiped out within hours.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "pym",
+        "builders",
+        "captain-britain-corps",
+        "beyonders"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_30",
+        "https://retcon-punch.com/2015/03/02/new-avengers-30/"
+      ]
+    },
+    {
+      "id": "tro-na30-b03",
+      "issue": "na30",
+      "text": "The Beyonders kill Celestials across realities, the cosmic abstracts and, at last, the Living Tribunal.",
+      "kinds": [
+        "feat",
+        "set_piece"
+      ],
+      "picture": "The Beyonders stand over the fallen Living Tribunal",
+      "cast": [
+        "beyonders",
+        "celestials",
+        "living-tribunal"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_30",
+        "https://retcon-punch.com/2015/03/02/new-avengers-30/"
+      ]
+    },
+    {
+      "id": "tro-a42-b01",
+      "issue": "a42",
+      "text": "Some of the Illuminati cut skin from the Living Tribunal's body on the Moon to build a ship that can outlast the collapse, and T'Challa designs a lifeboat for the few who could restart humanity. A Shi'ar-led armada arrives, and the Guardians of the Galaxy warn the Avengers.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "reed",
+        "black-panther",
+        "valeria",
+        "life-raft",
+        "living-tribunal",
+        "gladiator",
+        "guardians"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_42",
+        "https://retcon-punch.com/2015/03/10/avengers-42/",
+        "https://www.cbr.com/avengers-42/",
+        "https://marvel.fandom.com/wiki/Future_Foundation's_Life_Raft"
+      ]
+    },
+    {
+      "id": "tro-na31-b01",
+      "issue": "na31",
+      "text": "Strange leads the Black Priests into the Library of Worlds to track down Rabum Alal.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "strange",
+        "black-priests",
+        "library-of-worlds"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_31",
+        "https://comicbookmovie.com/comics/marvel-comics/comics-the-identity-of-rabum-alal-revealed-in-new-avengers-31-a116521",
+        "https://www.cbr.com/new-avengers-31/",
+        "https://bleedingcool.com/comics/recent-updates/finding-out-who-rabum-alal-is-in-new-avengers-just-asks-more-questions/"
+      ]
+    },
+    {
+      "id": "tro-na31-b02",
+      "issue": "na31",
+      "text": "In a chamber where no word can be spoken, the Black Swans overpower Strange, and his Priests are wiped out.",
+      "kinds": [
+        "fight",
+        "death",
+        "turn"
+      ],
+      "cast": [
+        "black-swans",
+        "strange",
+        "black-priests",
+        "library-of-worlds"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_31",
+        "https://comicbookmovie.com/comics/marvel-comics/comics-the-identity-of-rabum-alal-revealed-in-new-avengers-31-a116521",
+        "https://www.cbr.com/new-avengers-31/",
+        "https://bleedingcool.com/comics/recent-updates/finding-out-who-rabum-alal-is-in-new-avengers-just-asks-more-questions/",
+        "http://web.archive.org/web/2016/http://www.comicbookherald.com/new-avengers-31-review-the-man-behind-the-curtain/"
+      ],
+      "safe_framing": "Show the Priests' masks falling in silence, not wounds."
+    },
+    {
+      "id": "tro-na31-b03",
+      "issue": "na31",
+      "text": "Blinded Swans deliver Strange to their god, who walks out of purple smoke. Rabum Alal, the Great Destroyer, is Victor von Doom.",
+      "kinds": [
+        "reveal",
+        "climax",
+        "set_piece"
+      ],
+      "picture": "Doctor Doom steps out of purple smoke to face the captured Doctor Strange",
+      "cast": [
+        "doom",
+        "strange",
+        "black-swans",
+        "library-of-worlds"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_31",
+        "https://comicbookmovie.com/comics/marvel-comics/comics-the-identity-of-rabum-alal-revealed-in-new-avengers-31-a116521",
+        "https://www.cbr.com/new-avengers-31/",
+        "https://bleedingcool.com/comics/recent-updates/finding-out-who-rabum-alal-is-in-new-avengers-just-asks-more-questions/"
+      ]
+    },
+    {
+      "id": "tro-na32-b01",
+      "issue": "na32",
+      "text": "Nightmask's final jump between universes costs him his life but lands the team in front of the Beyonders.",
+      "kinds": [
+        "death",
+        "turn"
+      ],
+      "cast": [
+        "nightmask",
+        "beyonders"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_32",
+        "https://marvel.fandom.com/wiki/Adam_Blackveil_(Earth-616)",
+        "http://web.archive.org/web/2020/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/Avengers2012"
+      ]
+    },
+    {
+      "id": "tro-na32-b02",
+      "issue": "na32",
+      "text": "In a single exchange a Beyonder rips off Odinson's artificial arm, wounds Hyperion and runs Starbrand through.",
+      "kinds": [
+        "feat",
+        "fight"
+      ],
+      "cast": [
+        "beyonders",
+        "thor",
+        "hyperion",
+        "starbrand"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_32",
+        "http://web.archive.org/web/2020/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/Avengers2012"
+      ]
+    },
+    {
+      "id": "tro-na32-b03",
+      "issue": "na32",
+      "text": "Abyss and the Ex Nihili spend their lives to bring down one Beyonder.",
+      "kinds": [
+        "death",
+        "feat"
+      ],
+      "cast": [
+        "abyss",
+        "ex-nihilo",
+        "beyonders"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_32",
+        "http://web.archive.org/web/2020/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/Avengers2012"
+      ]
+    },
+    {
+      "id": "tro-na32-b04",
+      "issue": "na32",
+      "text": "The wounded Starbrand can no longer contain his power. He explodes and takes a Beyonder with him.",
+      "kinds": [
+        "death",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Starbrand bursts into a blinding star against a Beyonder in deep space",
+      "cast": [
+        "starbrand",
+        "beyonders"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_32",
+        "https://marvel.fandom.com/wiki/Kevin_Connor_(Earth-616)",
+        "http://web.archive.org/web/2020/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/Avengers2012"
+      ],
+      "safe_framing": "Show the light swallowing him, not a body."
+    },
+    {
+      "id": "tro-na32-b05",
+      "issue": "na32",
+      "text": "Odinson discovers he can no longer lift the cruel Thor's hammer, a sign that he is worthy again.",
+      "kinds": [
+        "turn",
+        "reveal"
+      ],
+      "cast": [
+        "thor",
+        "hyperion"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_32",
+        "https://blacknerdproblems.com/new-avengers-32-review/",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/"
+      ]
+    },
+    {
+      "id": "tro-na32-b06",
+      "issue": "na32",
+      "text": "Laughing, Odinson and Hyperion race each other toward Valhalla and charge a whole army of Beyonders, and both are killed.",
+      "kinds": [
+        "death",
+        "climax",
+        "set_piece"
+      ],
+      "picture": "Thor and Hyperion charge side by side into an army of Beyonders",
+      "cast": [
+        "thor",
+        "hyperion",
+        "beyonders"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_32",
+        "https://blacknerdproblems.com/new-avengers-32-review/",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/"
+      ],
+      "safe_framing": "End on the two of them flying into the light; no deaths on screen."
+    },
+    {
+      "id": "tro-na33-b01",
+      "issue": "na33",
+      "text": "Doom lays it out for Strange: the Beyonders made every Molecule Man a single being stretched across all realities, a bomb wired to go off everywhere at the same moment.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "doom",
+        "strange",
+        "molecule-man",
+        "beyonders"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+        "https://retcon-punch.com/2015/05/06/avengers-44new-avengers-33/",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "https://bleedingcool.com/comics/doctor-doom-and-molecule-man-on-how-not-to-lose-as-time-runs-out"
+      ]
+    },
+    {
+      "id": "tro-na33-b02",
+      "issue": "na33",
+      "text": "Doom and the 616 Molecule Man had gone back to the moment another universe's Molecule Man gained his powers and started killing them before their time. To keep the hunt going, Doom turned the Black Swans into a religion that worships him as Rabum Alal.",
+      "kinds": [
+        "reveal",
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "molecule-man",
+        "black-swans"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+        "https://retcon-punch.com/2015/05/06/avengers-44new-avengers-33/",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "https://bleedingcool.com/comics/doctor-doom-and-molecule-man-on-how-not-to-lose-as-time-runs-out"
+      ],
+      "pays_off": [
+        "tro-na31-b03"
+      ]
+    },
+    {
+      "id": "tro-na33-b03",
+      "issue": "na33",
+      "text": "The catch: each early death made the multiverse shrink, and that shrinking is what started the incursions.",
+      "kinds": [
+        "reveal",
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "molecule-man",
+        "incursions"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+        "https://retcon-punch.com/2015/05/06/avengers-44new-avengers-33/",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/"
+      ],
+      "pays_off": [
+        "tro-na02-b01"
+      ]
+    },
+    {
+      "id": "tro-na33-b04",
+      "issue": "na33",
+      "text": "With Strange and the Molecule Man beside him, Doom faces the Beyonders on the field where the away team fell and fires his weapon, which the issue never explains.",
+      "kinds": [
+        "climax",
+        "set_piece",
+        "feat"
+      ],
+      "picture": "Doom, Strange and the Molecule Man face the Beyonders where the away team fell",
+      "cast": [
+        "doom",
+        "strange",
+        "molecule-man",
+        "beyonders",
+        "doom-weapon"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+        "https://retcon-punch.com/2015/05/06/avengers-44new-avengers-33/",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/"
+      ],
+      "counterpoint": "The power is borrowed: the strike rests on the Molecule Men, and the issue leaves its result open."
+    },
+    {
+      "id": "tro-na33-b05",
+      "issue": "na33",
+      "text": "A white flash follows, and the count of universes drops below two dozen: the same crash Reed announced in New Avengers #29.",
+      "kinds": [
+        "aftermath",
+        "reveal"
+      ],
+      "cast": [
+        "doom",
+        "beyonders"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+        "https://retcon-punch.com/2015/05/06/avengers-44new-avengers-33/",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/"
+      ],
+      "pays_off": [
+        "tro-na29-b01"
+      ]
+    },
+    {
+      "id": "tro-a43-b01",
+      "issue": "a43",
+      "text": "The Galactic Council gives Earth two hours. A captured Builder warship that Tony rigged for remote control, plus A.I.M.'s cannon fed by the planet's core, pound the fleet until the cannon overloads and the warship is destroyed, so the Illuminati swap Earth's place with a rogue planet held out of phase beside it.",
+      "kinds": [
+        "fight"
+      ],
+      "cast": [
+        "gladiator",
+        "galactic-council",
+        "steve",
+        "sunspot",
+        "reed"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_43",
+        "https://retcon-punch.com/2015/04/07/avengers-43/"
+      ]
+    },
+    {
+      "id": "tro-a43-b02",
+      "issue": "a43",
+      "text": "Two weeks earlier the Illuminati had freed Tony from his cage. Reed tells Steve that Tony planned for an attack like this in his spare time, and Tony is already heading for the sun weapon called Sol's Hammer.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "iron-man",
+        "reed",
+        "steve",
+        "sols-hammer"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_43",
+        "https://retcon-punch.com/2015/04/07/avengers-43/"
+      ],
+      "sets_up": [
+        "tro-a44-b01"
+      ]
+    },
+    {
+      "id": "tro-a44-b01",
+      "issue": "a44",
+      "text": "Tony fires Sol's Hammer and wipes out almost the entire armada in one shot. On Earth-1610 the Maker shows Nick Fury an incursion, Thanos tells him only two universes remain, and Fury prepares Ultimate SHIELD for war.",
+      "kinds": [
+        "climax",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Iron Man fires Sol's Hammer, a beam of sunfire across the armada",
+      "cast": [
+        "iron-man",
+        "sols-hammer",
+        "galactic-council",
+        "maker",
+        "ultimate-fury",
+        "thanos",
+        "earth-1610"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_44",
+        "https://bamsmackpow.com/2015/05/01/avengers-44-review-fiddling-while-reality-burns",
+        "https://www.cbr.com/avengers-44/"
+      ]
+    },
+    {
+      "id": "tro-a44-b02",
+      "issue": "a44",
+      "text": "T'Challa tells the U.S. President that Wakanda, left to the Cabal, has nothing left to offer. The lifeboat crew is chosen; Hulk, Captain Britain and Pym decide to stay behind, and Reed's wish to bring Tony is refused by Steve (bamsmackpow's review adds that Rhodey objects too).",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "black-panther",
+        "reed",
+        "steve",
+        "sue",
+        "life-raft",
+        "hulk",
+        "captain-britain",
+        "pym"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_44",
+        "https://bamsmackpow.com/2015/05/01/avengers-44-review-fiddling-while-reality-burns"
+      ]
+    },
+    {
+      "id": "tro-a44-b03",
+      "issue": "a44",
+      "text": "Steve, wearing modified War Machine armor, tracks Tony down and beats him until Tony admits he lied about having hope, though he insists he would change nothing. Ultimate SHIELD attacks as the last incursion starts, and a helicarrier comes crashing down on both men.",
+      "kinds": [
+        "fight",
+        "feat",
+        "climax",
+        "set_piece"
+      ],
+      "picture": "Steve in War Machine armor stands over Tony as a helicarrier falls",
+      "cast": [
+        "steve",
+        "iron-man",
+        "helicarrier"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Avengers_Vol_5_44",
+        "https://www.cbr.com/avengers-44/",
+        "https://bamsmackpow.com/2015/05/01/avengers-44-review-fiddling-while-reality-burns",
+        "https://retcon-punch.com/2015/05/06/avengers-44new-avengers-33/"
+      ],
+      "counterpoint": "Tony let the fight happen and never fights to win; Steve wears borrowed armor."
+    },
+    {
+      "id": "tro-sw01-b01",
+      "issue": "sw01",
+      "text": "The last incursion: Ultimate forces and the Maker's weapons strike Earth-616 while Manifold teleports chosen heroes onto Reed's raft. A section carrying Sue, Ben Grimm and most of the young Future Foundation tears loose and is lost, and both universes end.",
+      "kinds": [
+        "climax",
+        "death"
+      ],
+      "cast": [
+        "final-incursion",
+        "maker",
+        "manifold",
+        "reed",
+        "sue",
+        "life-raft"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_1",
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)"
+      ]
+    },
+    {
+      "id": "tro-sw03-b01",
+      "issue": "sw03",
+      "text": "Across Secret Wars #2 and #3, the Cabal's raft, built by the Maker from a copied design, is dug up on Doom's Battleworld and the Cabal climb out, with Miles Morales hidden aboard. Strange, who has kept the heroes' raft hidden for years, opens it to find Reed, T'Challa and others still in stasis.",
+      "kinds": [
+        "aftermath",
+        "return"
+      ],
+      "cast": [
+        "cabal",
+        "maker",
+        "miles",
+        "strange",
+        "reed",
+        "black-panther",
+        "life-raft",
+        "battleworld"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_2",
+        "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_3",
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://marvel.fandom.com/wiki/Future_Foundation's_Life_Raft"
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "id": "doom",
+      "kind": "character",
+      "on_air_name": "Doctor Doom",
+      "version": "Victor von Doom of Earth-616",
+      "aliases": [
+        "Victor von Doom",
+        "Rabum Alal",
+        "the Great Destroyer"
+      ],
+      "household_name": "Doctor Doom",
+      "wants": "To stop the Beyonders' Molecule Man bombs by any means, whatever the cost to other worlds.",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "read_on": "2026-12-26"
+      },
+      "note": "Hidden mover: he is Rabum Alal, and his early kills set off the incursions."
+    },
+    {
+      "id": "reed",
+      "kind": "character",
+      "on_air_name": "Mister Fantastic",
+      "version": "Reed Richards of Earth-616",
+      "aliases": [
+        "Reed Richards"
+      ],
+      "household_name": "Mister Fantastic",
+      "wants": "To save a few people from the end, since saving everyone looks impossible.",
+      "note": "Leads the Illuminati in all but name and plans the lifeboat."
+    },
+    {
+      "id": "maker",
+      "kind": "character",
+      "on_air_name": "the Maker",
+      "version": "Reed Richards of Earth-1610 (Ultimate Universe)",
+      "aliases": [
+        "Ultimate Reed Richards"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Mister Fantastic",
+        "link": "an evil Mister Fantastic from the Ultimate Universe"
+      },
+      "note": "Takes in the Cabal and builds their raft."
+    },
+    {
+      "id": "black-panther",
+      "kind": "character",
+      "on_air_name": "Black Panther",
+      "version": "T'Challa of Earth-616",
+      "aliases": [
+        "T'Challa"
+      ],
+      "household_name": "Black Panther",
+      "wants": "Revenge on Namor and a future for the few who survive.",
+      "note": "Loses Wakanda and his sister, then takes revenge on Namor."
+    },
+    {
+      "id": "namor",
+      "kind": "character",
+      "on_air_name": "Namor",
+      "version": "Namor McKenzie of Earth-616",
+      "aliases": [
+        "the Sub-Mariner"
+      ],
+      "household_name": "Namor",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      },
+      "note": "Founded the Cabal, then tries to destroy it."
+    },
+    {
+      "id": "iron-man",
+      "kind": "character",
+      "on_air_name": "Iron Man",
+      "version": "Tony Stark of Earth-616",
+      "aliases": [
+        "Tony Stark"
+      ],
+      "household_name": "Iron Man",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://www.looper.com/2348737/avengers-doomsday-ending-explained-doctor-doom-battleworld-tony-stark/",
+        "read_on": "2026-12-26"
+      },
+      "note": "Cabal prisoner who saves Earth with Sol's Hammer and admits he lied about hope. The film shows Tony Stark variants, not this Tony."
+    },
+    {
+      "id": "steve",
+      "kind": "character",
+      "on_air_name": "Steve Rogers",
+      "version": "Earth-616, an old man commanding SHIELD's Avengers",
+      "aliases": [
+        "Captain America"
+      ],
+      "household_name": "Captain America",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "read_on": "2026-12-26"
+      },
+      "note": "Hunts the Illuminati once his memory comes back."
+    },
+    {
+      "id": "strange",
+      "kind": "character",
+      "on_air_name": "Doctor Strange",
+      "version": "Stephen Strange of Earth-616, the Eye of the Black Priests",
+      "aliases": [
+        "Stephen Strange",
+        "the Eye"
+      ],
+      "household_name": "Doctor Strange",
+      "wants": "To find and stop Rabum Alal, whom his Priests blame for the dying worlds.",
+      "note": "Captured by the Black Swans; ends up beside Doom against the Beyonders."
+    },
+    {
+      "id": "black-bolt",
+      "kind": "character",
+      "on_air_name": "Black Bolt",
+      "version": "Blackagar Boltagon of Earth-616",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Black Panther",
+        "link": "the Inhuman king who helps Black Panther strike Namor"
+      },
+      "note": "Illuminati member whose voice knocks Namor off the platform."
+    },
+    {
+      "id": "beast",
+      "kind": "character",
+      "on_air_name": "Beast",
+      "version": "Hank McCoy of Earth-616",
+      "household_name": "Beast",
+      "note": "Illuminati member and Sunspot's informant."
+    },
+    {
+      "id": "hulk",
+      "kind": "character",
+      "on_air_name": "Hulk",
+      "version": "Bruce Banner of Earth-616 as Doc Green",
+      "aliases": [
+        "Doc Green",
+        "Bruce Banner"
+      ],
+      "household_name": "Hulk",
+      "look": "The green Hulk with Banner's brains, known as Doc Green.",
+      "note": "The fugitive Illuminati's muscle."
+    },
+    {
+      "id": "sue",
+      "kind": "character",
+      "on_air_name": "Invisible Woman",
+      "version": "Sue Storm of Earth-616",
+      "aliases": [
+        "Sue Storm"
+      ],
+      "household_name": "Invisible Woman",
+      "note": "Reed's double agent inside Steve's camp."
+    },
+    {
+      "id": "valeria",
+      "kind": "character",
+      "on_air_name": "Valeria Richards",
+      "version": "Earth-616",
+      "household_name": null,
+      "note": "Her advice about not losing shapes both Reed's lifeboat and Doom's plan."
+    },
+    {
+      "id": "pym",
+      "kind": "character",
+      "on_air_name": "Hank Pym",
+      "version": "Yellowjacket of Earth-616",
+      "aliases": [
+        "Yellowjacket"
+      ],
+      "household_name": "Hank Pym",
+      "note": "Returns with the truth about the Beyonders."
+    },
+    {
+      "id": "captain-britain",
+      "kind": "character",
+      "on_air_name": "Captain Britain",
+      "version": "Brian Braddock of Earth-616",
+      "household_name": null,
+      "note": "Last survivor of his Corps."
+    },
+    {
+      "id": "amadeus-cho",
+      "kind": "character",
+      "on_air_name": "Amadeus Cho",
+      "version": "Earth-616",
+      "household_name": null,
+      "note": "Illuminati recruit caught stealing Tony's files."
+    },
+    {
+      "id": "thanos",
+      "kind": "character",
+      "on_air_name": "Thanos",
+      "version": "Earth-616",
+      "household_name": "Thanos",
+      "note": "Takes over the Cabal from Namor."
+    },
+    {
+      "id": "black-swan",
+      "kind": "character",
+      "on_air_name": "the Black Swan",
+      "version": "Yabbat Ummon Tarru of Earth-1365",
+      "household_name": null,
+      "note": "A renegade servant of Rabum Alal who joins the Cabal."
+    },
+    {
+      "id": "maximus",
+      "kind": "character",
+      "on_air_name": "Maximus",
+      "version": "Maximus Boltagon of Earth-616",
+      "household_name": null,
+      "note": "Cabal member, Black Bolt's brother."
+    },
+    {
+      "id": "terrax",
+      "kind": "character",
+      "on_air_name": "Terrax",
+      "version": "Tyros of Earth-13054",
+      "household_name": null,
+      "note": "Speaks for the Cabal at the U.N."
+    },
+    {
+      "id": "proxima-midnight",
+      "kind": "character",
+      "on_air_name": "Proxima Midnight",
+      "version": "Earth-616, Black Order",
+      "household_name": null,
+      "note": "Cabal member who holds Wakanda's Necropolis."
+    },
+    {
+      "id": "molecule-man",
+      "kind": "character",
+      "on_air_name": "the Molecule Man",
+      "version": "Owen Reece of Earth-616",
+      "aliases": [
+        "Owen Reece"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Doctor Doom",
+        "link": "the reality-bending man Doctor Doom takes back in time"
+      },
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": false,
+        "source": "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "read_on": "2026-12-26"
+      },
+      "note": "One mind spread across every reality, built by the Beyonders as a bomb."
+    },
+    {
+      "id": "sunspot",
+      "kind": "character",
+      "on_air_name": "Sunspot",
+      "version": "Roberto da Costa of Earth-616",
+      "household_name": null,
+      "note": "Owns A.I.M. and leads his own Avengers."
+    },
+    {
+      "id": "thor",
+      "kind": "character",
+      "on_air_name": "Thor",
+      "version": "Odinson of Earth-616, unworthy of Mjolnir for most of this story",
+      "aliases": [
+        "Odinson"
+      ],
+      "household_name": "Thor",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://www.looper.com/2348737/avengers-doomsday-ending-explained-doctor-doom-battleworld-tony-stark/",
+        "read_on": "2026-12-26"
+      },
+      "look": "One artificial arm, carrying a borrowed hammer from another world's Thor.",
+      "note": "Dies charging the Beyonders. Not Jane Foster's Thor."
+    },
+    {
+      "id": "hyperion",
+      "kind": "character",
+      "on_air_name": "Hyperion",
+      "version": "Marcus Milton of Earth-13034",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Thor",
+        "link": "the Superman-style hero who dies charging beside Thor"
+      },
+      "note": "Dies beside Odinson."
+    },
+    {
+      "id": "starbrand",
+      "kind": "character",
+      "on_air_name": "Starbrand",
+      "version": "Kevin Connor of Earth-616",
+      "household_name": null,
+      "note": "Dies against the Beyonders; only wikis say he explodes and takes one with him."
+    },
+    {
+      "id": "nightmask",
+      "kind": "character",
+      "on_air_name": "Nightmask",
+      "version": "Adam Blackveil of Earth-616",
+      "household_name": null,
+      "note": "Guides the away team between universes."
+    },
+    {
+      "id": "abyss",
+      "kind": "character",
+      "on_air_name": "Abyss",
+      "version": "Earth-616",
+      "household_name": null,
+      "note": "Reads the Mapmakers' map to find the Beyonders; how she dies is single-source."
+    },
+    {
+      "id": "ex-nihilo",
+      "kind": "character",
+      "on_air_name": "Ex Nihilo",
+      "version": "Earth-616",
+      "aliases": [
+        "the Ex Nihili"
+      ],
+      "household_name": null,
+      "note": "Leader of the gardener race, the Ex Nihili."
+    },
+    {
+      "id": "black-widow",
+      "kind": "character",
+      "on_air_name": "Black Widow",
+      "version": "Natasha Romanoff of Earth-616",
+      "aliases": [
+        "Natasha Romanoff"
+      ],
+      "household_name": "Black Widow",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": false,
+        "source": "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "read_on": "2026-12-26"
+      },
+      "note": "Leaves Steve for Sunspot's side. The film's Black Widow is Yelena Belova, not Natasha."
+    },
+    {
+      "id": "spider-woman",
+      "kind": "character",
+      "on_air_name": "Spider-Woman",
+      "version": "Jessica Drew of Earth-616",
+      "household_name": null,
+      "note": "Leaves Steve with Black Widow."
+    },
+    {
+      "id": "captain-marvel",
+      "kind": "character",
+      "on_air_name": "Captain Marvel",
+      "version": "Carol Danvers of Earth-616",
+      "aliases": [
+        "Carol Danvers"
+      ],
+      "household_name": "Captain Marvel",
+      "note": "Serves under Steve."
+    },
+    {
+      "id": "shuri",
+      "kind": "character",
+      "on_air_name": "Shuri",
+      "version": "Earth-616, Queen of Wakanda",
+      "household_name": "Shuri",
+      "note": "Holds off the Cabal so T'Challa can escape. Her death is later undone."
+    },
+    {
+      "id": "gladiator",
+      "kind": "character",
+      "on_air_name": "Gladiator",
+      "version": "Kallark, Majestor of the Shi'ar",
+      "household_name": null,
+      "note": "Leads the Galactic Council fleet against Earth."
+    },
+    {
+      "id": "ultimate-fury",
+      "kind": "character",
+      "on_air_name": "Nick Fury",
+      "version": "Earth-1610",
+      "household_name": "Nick Fury",
+      "note": "Leads Ultimate SHIELD against Earth-616. Not the MCU's Fury."
+    },
+    {
+      "id": "living-tribunal",
+      "kind": "character",
+      "on_air_name": "the Living Tribunal",
+      "version": "Multiversal",
+      "household_name": null,
+      "note": "Killed by the Beyonders; its skin goes into the lifeboat."
+    },
+    {
+      "id": "miles",
+      "kind": "character",
+      "on_air_name": "Miles Morales",
+      "version": "Earth-1610",
+      "aliases": [
+        "Spider-Man"
+      ],
+      "household_name": "Spider-Man",
+      "note": "Stows away on the Cabal's raft in Secret Wars."
+    },
+    {
+      "id": "manifold",
+      "kind": "character",
+      "on_air_name": "Manifold",
+      "version": "Eden Fesi of Earth-616",
+      "household_name": null,
+      "note": "Teleports chosen heroes onto Reed's raft."
+    },
+    {
+      "id": "kristoff",
+      "kind": "character",
+      "on_air_name": "Kristoff Vernard",
+      "version": "Earth-616",
+      "household_name": null,
+      "note": "Doom's ward in Latveria."
+    },
+    {
+      "id": "mad-thinker",
+      "kind": "character",
+      "on_air_name": "the Mad Thinker",
+      "version": "Earth-616",
+      "household_name": null,
+      "note": "Cracks the Mapmakers' network for Doom."
+    },
+    {
+      "id": "shang-chi",
+      "kind": "character",
+      "on_air_name": "Shang-Chi",
+      "version": "Earth-616",
+      "household_name": "Shang-Chi",
+      "note": "Joins Sunspot's team."
+    },
+    {
+      "id": "medusa",
+      "kind": "character",
+      "on_air_name": "Medusa",
+      "version": "Earth-616",
+      "household_name": null,
+      "note": "Arrives with Sue, Black Bolt and Namor."
+    },
+    {
+      "id": "wakandan-prodigies",
+      "kind": "team",
+      "on_air_name": "three young Wakandans",
+      "household_name": null,
+      "note": "Wakandan prodigies killed in New Avengers #1."
+    },
+    {
+      "id": "illuminati",
+      "kind": "team",
+      "on_air_name": "the Illuminati",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Black Panther",
+        "link": "the secret council Black Panther called back together"
+      },
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": false,
+        "source": "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "read_on": "2026-12-26"
+      },
+      "note": "Earth-616's top minds and powers, who destroy other Earths to survive; fugitives during this story."
+    },
+    {
+      "id": "cabal",
+      "kind": "team",
+      "on_air_name": "the Cabal",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Thanos",
+        "link": "the team of villains Thanos ends up leading"
+      },
+      "note": "Namor's freed villains (Thanos, Black Swan, Maximus, Terrax, Proxima Midnight, Corvus Glaive)."
+    },
+    {
+      "id": "black-priests",
+      "kind": "team",
+      "on_air_name": "the Black Priests",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Doctor Strange",
+        "link": "the masked sorcerers Doctor Strange secretly leads"
+      },
+      "note": "Masked sorcerers who bend reality by chanting together and kill Earths as triage."
+    },
+    {
+      "id": "black-swans",
+      "kind": "team",
+      "on_air_name": "the Black Swans",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Doctor Doom",
+        "link": "the cult that worships Doctor Doom as Rabum Alal"
+      },
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": false,
+        "source": "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "read_on": "2026-12-26"
+      },
+      "note": "Doom's cult of world-crossing killers; his closest guards blind themselves."
+    },
+    {
+      "id": "beyonders",
+      "kind": "team",
+      "on_air_name": "the Beyonders",
+      "aliases": [
+        "the Ivory Kings"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Doctor Doom",
+        "link": "the race of gods Doctor Doom strikes at the end"
+      },
+      "note": "A whole race; not the single Beyonder of 1984."
+    },
+    {
+      "id": "builders",
+      "kind": "team",
+      "on_air_name": "the Builders",
+      "household_name": null,
+      "note": "An ancient race that shapes universes; refugee Builders hunt the Ivory Kings and die."
+    },
+    {
+      "id": "captain-britain-corps",
+      "kind": "team",
+      "on_air_name": "the Captain Britain Corps",
+      "household_name": null,
+      "note": "Multiversal guardians wiped out by the Ivory Kings."
+    },
+    {
+      "id": "celestials",
+      "kind": "team",
+      "on_air_name": "the Celestials",
+      "household_name": null,
+      "note": "Cosmic giants the Beyonders kill across realities."
+    },
+    {
+      "id": "galactic-council",
+      "kind": "team",
+      "on_air_name": "the Galactic Council",
+      "household_name": null,
+      "note": "The Shi'ar-led alliance that comes to destroy Earth-616."
+    },
+    {
+      "id": "guardians",
+      "kind": "team",
+      "on_air_name": "the Guardians of the Galaxy",
+      "household_name": "Guardians of the Galaxy",
+      "note": "Warn the Avengers about the armada."
+    },
+    {
+      "id": "x-men-71202",
+      "kind": "team",
+      "on_air_name": "another Earth's X-Men",
+      "version": "Earth-71202",
+      "household_name": null,
+      "note": "Killed by the Cabal on their own world."
+    },
+    {
+      "id": "wakanda",
+      "kind": "place",
+      "on_air_name": "Wakanda",
+      "household_name": "Wakanda",
+      "note": "Ruined by the Cabal and handed to it by the U.N."
+    },
+    {
+      "id": "necropolis",
+      "kind": "place",
+      "on_air_name": "the Necropolis",
+      "household_name": null,
+      "note": "Wakanda's city of the dead, the Cabal's base and Tony's prison."
+    },
+    {
+      "id": "latveria",
+      "kind": "place",
+      "on_air_name": "Latveria",
+      "household_name": null,
+      "note": "Doom's country."
+    },
+    {
+      "id": "library-of-worlds",
+      "kind": "place",
+      "on_air_name": "the Library of Worlds",
+      "household_name": null,
+      "note": "A hub between universes where Doom hides as Rabum Alal."
+    },
+    {
+      "id": "earth-1610",
+      "kind": "place",
+      "on_air_name": "the Ultimate Universe",
+      "aliases": [
+        "Earth-1610"
+      ],
+      "household_name": null,
+      "note": "The last other universe, home of the Maker and Ultimate Nick Fury."
+    },
+    {
+      "id": "battleworld",
+      "kind": "place",
+      "on_air_name": "Battleworld",
+      "household_name": "Battleworld",
+      "note": "Doom's patchwork world in Secret Wars."
+    },
+    {
+      "id": "infinity-gauntlet",
+      "kind": "object",
+      "on_air_name": "the Infinity Gauntlet",
+      "household_name": "the Infinity Gauntlet",
+      "note": "Rebuilt by the Illuminati; works once in New Avengers #3."
+    },
+    {
+      "id": "auger",
+      "kind": "object",
+      "on_air_name": "the Auger",
+      "household_name": null,
+      "note": "A.I.M.'s machine in the Savage Land that sends the away team out."
+    },
+    {
+      "id": "escutcheon",
+      "kind": "object",
+      "on_air_name": "the Escutcheon",
+      "household_name": null,
+      "note": "A.I.M.'s giant force-field platform."
+    },
+    {
+      "id": "sols-hammer",
+      "kind": "object",
+      "on_air_name": "Sol's Hammer",
+      "household_name": null,
+      "note": "A weapon that turns the Sun's power on attackers."
+    },
+    {
+      "id": "life-raft",
+      "kind": "object",
+      "on_air_name": "the life raft",
+      "household_name": null,
+      "note": "Lifeboat made with Living Tribunal material; the Maker builds a copy for the Cabal."
+    },
+    {
+      "id": "helicarrier",
+      "kind": "object",
+      "on_air_name": "the helicarrier",
+      "household_name": null,
+      "note": "Sources disagree on whose helicarrier falls on Steve and Tony."
+    },
+    {
+      "id": "doom-weapon",
+      "kind": "object",
+      "on_air_name": "Doom's weapon",
+      "household_name": null,
+      "note": "Unexplained in New Avengers #33; Secret Wars #5 reveals it as a bomb made of gathered Molecule Men."
+    },
+    {
+      "id": "incursions",
+      "kind": "event",
+      "on_air_name": "the incursions",
+      "household_name": null,
+      "note": "Earths of two universes colliding; the multiverse's death spiral."
+    },
+    {
+      "id": "final-incursion",
+      "kind": "event",
+      "on_air_name": "the final incursion",
+      "household_name": null,
+      "note": "Earth-616 against the Ultimate Universe, in Secret Wars #1."
+    }
+  ],
+  "world_rules": [
+    {
+      "id": "tro-rule-incursions",
+      "issue": "na02",
+      "rule": "When the Earths of two universes meet, both universes die unless one of the two Earths is destroyed within an eight-hour overlap.",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_2",
+        "https://en.wikipedia.org/wiki/New_Avengers",
+        "https://www.slashfilm.com/2335456/multiversal-incursions-marvel-avengers-doomsday-explained/"
+      ]
+    },
+    {
+      "id": "tro-rule-gauntlet-once",
+      "issue": "na03",
+      "rule": "The rebuilt Infinity Gauntlet pushed one Earth away, then the gems shattered and the Time Gem vanished, so it cannot stop another incursion.",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_3",
+        "https://kotaku.com/the-darkest-avengers-series-ever-ended-this-week-1701583963"
+      ]
+    },
+    {
+      "id": "tro-rule-priests-chant",
+      "issue": "na27",
+      "rule": "The Black Priests change reality by chanting syllables together; their power is spoken.",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_27",
+        "https://retcon-punch.com/2014/12/01/new-avengers-27/"
+      ]
+    },
+    {
+      "id": "tro-rule-molecule-man-bombs",
+      "issue": "na33",
+      "rule": "Every Molecule Man is one being across all realities, made by the Beyonders as a bomb: each is set to die 25 years after gaining his powers, and when one dies, his universe goes with him.",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+        "https://bleedingcool.com/comics/doctor-doom-and-molecule-man-on-how-not-to-lose-as-time-runs-out",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/"
+      ]
+    },
+    {
+      "id": "tro-rule-early-deaths",
+      "issue": "na33",
+      "rule": "Killing a Molecule Man early still makes the multiverse contract, and those contractions are what set off the incursions.",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/"
+      ]
+    },
+    {
+      "id": "tro-rule-beyonders-linear",
+      "issue": "na33",
+      "rule": "The Beyonders cannot go back in time; they live in a straight line, and Doom's plan to kill them rests on that weakness.",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/"
+      ]
+    }
+  ],
+  "canon_cautions": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "risk": "Saying Doom caused the incursions on purpose to end the multiverse.",
+        "what_the_issues_show": "He did not mean to, but it was no accident either. In New Avengers #33 Doom is trying to defuse the Beyonders' Molecule Man bombs; the Molecule Man warns him that early kills will bring on the incursions, and Doom accepts that price. Only the film has Doom start the collapse deliberately, by killing Loki.",
+        "issues": [
+          "na33"
+        ],
+        "do_not_say": "Doom started the incursions to destroy the multiverse.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+          "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+          "https://bleedingcool.com/comics/doctor-doom-and-molecule-man-on-how-not-to-lose-as-time-runs-out",
+          "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+        ]
+      },
+      {
+        "risk": "Saying Black Panther killed Namor in Avengers #40.",
+        "what_the_issues_show": "Avengers #40 plays it as a death, but in Avengers #41 Namor and the whole Cabal escape through a second incursion into the Ultimate Universe.",
+        "issues": [
+          "a40",
+          "a41"
+        ],
+        "do_not_say": "Black Panther killed Namor.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Avengers_Vol_5_41",
+          "https://bamsmackpow.com/2015/02/08/avengers-41-review-take-side"
+        ]
+      },
+      {
+        "risk": "Treating the Ivory Kings as the same Beyonder from the 1984 Secret Wars.",
+        "what_the_issues_show": "New Avengers #30 makes the Beyonders a whole race and calls the 1984 Beyonder a child of their kind.",
+        "issues": [
+          "na30"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_30",
+          "https://retcon-punch.com/2015/03/02/new-avengers-30/"
+        ]
+      },
+      {
+        "risk": "Saying Doom's strike on the Beyonders failed.",
+        "what_the_issues_show": "New Avengers #33 ends in a white flash that erases most universes and leaves the result open. Secret Wars #5 shows the Molecule Man bomb killed the Beyonders and their power went to Doom.",
+        "issues": [
+          "na33"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+          "https://retcon-punch.com/2015/05/06/avengers-44new-avengers-33/",
+          "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)"
+        ]
+      },
+      {
+        "risk": "Saying Thanos created and led the Cabal from the start.",
+        "what_the_issues_show": "Namor formed the Cabal by freeing the Illuminati's prisoners in New Avengers #23; Thanos took charge of it later.",
+        "issues": [
+          "na24"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_23",
+          "https://marvel.fandom.com/wiki/Cabal_(Namor)_(Earth-616)",
+          "https://thedirect.com/article/avengers-doomsday-source-material-changes"
+        ]
+      },
+      {
+        "risk": "Putting Miles Morales on the heroes' raft.",
+        "what_the_issues_show": "Secret Wars #3 shows Miles hid aboard the Cabal's raft from Earth-1610; the heroes' raft is a different ship. Some film explainers get this wrong.",
+        "issues": [
+          "sw03"
+        ],
+        "do_not_say": "Miles rode out the end with the Avengers.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_3",
+          "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+          "https://www.syfy.com/syfy-wire/what-avengers-doomsdays-ending-means-ahead-of-avengers-secret-wars",
+          "https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/"
+        ]
+      },
+      {
+        "risk": "Calling the Thor who fights the Beyonders Jane Foster.",
+        "what_the_issues_show": "The away team's Thor is Odinson, unworthy of Mjolnir at the time, carrying Jarnbjorn and then an evil Thor's hammer. Jane Foster's Thor is one of the raft survivors in Secret Wars.",
+        "issues": [
+          "a36",
+          "na27",
+          "na32"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Avengers_Vol_5_35",
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_27",
+          "https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/"
+        ]
+      },
+      {
+        "risk": "Saying Franklin Richards died helping Reed in the eight-month gap.",
+        "what_the_issues_show": "CBR's review of New Avengers #29 says so, but Marvel Database only describes Reed's failed attempt to tap Franklin's power, shows Franklin alive in Avengers #37, and has him helping build the raft in the Free Comic Book Day issue. Check the page first.",
+        "issues": [
+          "na29",
+          "a37",
+          "fcbd"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://www.cbr.com/new-avengers-29/",
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_29",
+          "https://marvel.fandom.com/wiki/Avengers_Vol_5_37",
+          "https://marvel.fandom.com/wiki/Free_Comic_Book_Day_2015_(Secret_Wars)_Vol_1_1"
+        ]
+      },
+      {
+        "risk": "Saying Doom traveled 25 years into the past to fight the Beyonders.",
+        "what_the_issues_show": "The years are right, the target is wrong. Each Molecule Man is timed to die 25 years after gaining his powers, so Doom and the 616 Molecule Man went back about that far to start killing Molecule Men early. Doom faces the Beyonders in the present, at the end of New Avengers #33.",
+        "issues": [
+          "na33"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+          "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+          "https://marvel.fandom.com/wiki/Owen_Reece_(Earth-616)"
+        ]
+      },
+      {
+        "risk": "Saying the incursions began with the Illuminati or the Cabal, or giving a firm year count.",
+        "what_the_issues_show": "The Illuminati and the Cabal only react to incursions. Per Marvel Database's summary of New Avengers #33 they started about seven years after Doom began killing Molecule Men, but its Owen Reece page counts differently, so treat the number as soft.",
+        "issues": [
+          "na02",
+          "na33"
+        ],
+        "verification": "single-source",
+        "sources": [
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_2",
+          "https://marvel.fandom.com/wiki/Owen_Reece_(Earth-616)"
+        ]
+      },
+      {
+        "risk": "Treating Shuri's death in New Avengers #24 as permanent.",
+        "what_the_issues_show": "T'Challa and Manifold bring her back in Black Panther (2016); sources disagree on the issue (#8, #9 or #10).",
+        "issues": [
+          "na24"
+        ],
+        "do_not_say": "Shuri stays dead.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Shuri_(Earth-616)",
+          "https://www.marvel.com/articles/comics/black-panther-deadliest-of-the-species",
+          "https://comicbook.com/marvel/news/black-panther-shuri-explained/",
+          "https://en.wikipedia.org/wiki/Shuri_(character)"
+        ]
+      },
+      {
+        "risk": "Treating the away team's deaths in New Avengers #32 as permanent.",
+        "what_the_issues_show": "Per Marvel Database, Odinson, Hyperion, Starbrand and Nightmask are back once the multiverse is rebuilt in Secret Wars #9. No second source was checked.",
+        "issues": [
+          "na32"
+        ],
+        "do_not_say": "Thor died for good in Time Runs Out.",
+        "verification": "single-source",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Thor_Odinson_(Earth-616)",
+          "https://marvel.fandom.com/wiki/Marcus_Milton_(Earth-13034)",
+          "https://marvel.fandom.com/wiki/Kevin_Connor_(Earth-616)",
+          "https://marvel.fandom.com/wiki/Adam_Blackveil_(Earth-616)"
+        ]
+      },
+      {
+        "risk": "Treating the three Wakandan prodigies killed in New Avengers #1 as gone for good.",
+        "what_the_issues_show": "Per Wikipedia, Secret Wars #9 shows T'Challa meeting the same three prodigies in the rebuilt world.",
+        "issues": [
+          "na01"
+        ],
+        "verification": "single-source",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+          "http://web.archive.org/web/2020/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SecretWars2015"
+        ]
+      },
+      {
+        "risk": "Saying Steve and Tony die under the helicarrier, or naming whose helicarrier it is.",
+        "what_the_issues_show": "Avengers #44 leaves their fate open. Marvel Database calls it an Ultimate SHIELD ship; TV Tropes calls it an Earth-616 one.",
+        "issues": [
+          "a44"
+        ],
+        "do_not_say": "Steve and Tony died under the helicarrier.",
+        "verification": "single-source",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Avengers_Vol_5_44",
+          "http://web.archive.org/web/2020/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SecretWars2015"
+        ]
+      },
+      {
+        "risk": "Saying Doctor Strange helped Doom hunt the Molecule Men (the Doctor Doom saga plan's episode 9B says so).",
+        "what_the_issues_show": "Strange leads the Black Priests against Rabum Alal, is captured in New Avengers #31, and only learns Doom's reasons in #33. He joins Doom for the final strike, not the hunt.",
+        "issues": [
+          "na27",
+          "na31",
+          "na33"
+        ],
+        "do_not_say": "Strange helped Doom hunt the Molecule Men.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_27",
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_31",
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+          "https://retcon-punch.com/2014/12/01/new-avengers-27/",
+          "https://comicbookmovie.com/comics/marvel-comics/comics-the-identity-of-rabum-alal-revealed-in-new-avengers-31-a116521"
+        ]
+      },
+      {
+        "risk": "Saying Doom killed thousands of Molecule Men.",
+        "what_the_issues_show": "Only one film explainer (ComicBookMovie) gives a number; no issue summary checked does.",
+        "issues": [
+          "na33"
+        ],
+        "do_not_say": "Doom killed thousands of Molecule Men.",
+        "verification": "single-source",
+        "sources": [
+          "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-appears-to-be-taking-inspiration-from-the-best-comic-book-version-of-doctor-doom---spoilers-a223829"
+        ]
+      },
+      {
+        "risk": "Saying Doom made the first Molecule Man kill.",
+        "what_the_issues_show": "Marvel Database says the 616 Molecule Man killed that first counterpart himself and Doom carried the hunt on. Check the page before scripting a story built on Doom's first kill.",
+        "issues": [
+          "na33"
+        ],
+        "do_not_say": "Doom's first kill started it all.",
+        "verification": "single-source",
+        "sources": [
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33",
+          "https://marvel.fandom.com/wiki/Owen_Reece_(Earth-616)"
+        ]
+      },
+      {
+        "risk": "Mixing up the film and the comic: saying Doom kills Thor in Time Runs Out.",
+        "what_the_issues_show": "Doom kills Thor only in Avengers: Doomsday. In New Avengers #32 Odinson dies charging the Beyonders beside Hyperion.",
+        "issues": [
+          "na32"
+        ],
+        "do_not_say": "Doom killed Thor in the comics.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/New_Avengers_Vol_3_32",
+          "https://blacknerdproblems.com/new-avengers-32-review/",
+          "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+          "https://www.looper.com/2348737/avengers-doomsday-ending-explained-doctor-doom-battleworld-tony-stark/"
+        ]
+      },
+      {
+        "risk": "Saying Ultimate Nick Fury and Hawkeye die in Secret Wars #1.",
+        "what_the_issues_show": "Marvel Database's synopsis kills them but its cast list tags both as apparent deaths; TV Tropes confirms only Hawkeye.",
+        "issues": [
+          "sw01"
+        ],
+        "verification": "single-source",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_1",
+          "http://web.archive.org/web/2020/https://tvtropes.org/pmwiki/pmwiki.php/ComicBook/SecretWars2015",
+          "https://bookriot.com/marvels-secret-wars-1-read-along/"
+        ]
+      }
+    ]
+  },
+  "doom_in_canon": {
+    "outcome": "wins",
+    "summary": "Doom is secretly Rabum Alal. His early Molecule Man kills set off the incursions, and his strike on the Beyonders ends his part of the story; Secret Wars #5 shows it worked and made him a god.",
+    "beats": [
+      "tro-na31-b03",
+      "tro-na33-b02",
+      "tro-na33-b04",
+      "tro-na33-b05"
+    ]
+  },
+  "ruled_out": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "pitch": "Doom vs the Beyonders",
+        "reasons": [
+          "canon_fight",
+          "already_made"
+        ],
+        "evidence": "Doom strikes the Beyonders in New Avengers #33, and Multiverse What Ifs already posted Doom vs the Beyonder: Secret Wars.",
+        "video_id": "5bUdCvK4R2w"
+      },
+      {
+        "pitch": "Someone else absorbs the Beyonders' power",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs already posted Red Hulk Absorbs Beyonder Power, and Doom does it in canon (Secret Wars #5).",
+        "video_id": "q8BsPm2faiE"
+      },
+      {
+        "pitch": "Black Panther vs Namor",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "T'Challa and Black Bolt take Namor down in Avengers #40."
+      },
+      {
+        "pitch": "Captain America vs Iron Man",
+        "reasons": [
+          "canon_fight",
+          "film_replay"
+        ],
+        "evidence": "Steve beats Tony in Avengers #44, and Captain America: Civil War already staged the fight."
+      },
+      {
+        "pitch": "Hulk vs Captain Marvel",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "Doc Green beats Carol in Avengers #39."
+      },
+      {
+        "pitch": "Doom destroys the multiverse on purpose",
+        "reasons": [
+          "film_replay"
+        ],
+        "evidence": "Avengers: Doomsday already has Doom start the collapse deliberately by killing Loki."
+      },
+      {
+        "pitch": "What if Doom killed Thor?",
+        "reasons": [
+          "film_replay"
+        ],
+        "evidence": "Avengers: Doomsday already has Doom kill Thor."
+      },
+      {
+        "pitch": "MCU heroes dropped into the final incursion",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs already posted What If the MCU Avengers Were Dropped Into Secret Wars? (Part 1).",
+        "video_id": "elgpE_srxo4"
+      },
+      {
+        "pitch": "The Maker vs Doom",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs already posted The Maker vs Doctor Doom (Part 1).",
+        "video_id": "pNtQjploTr8"
+      },
+      {
+        "pitch": "What if Thanos killed Doom?",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs already posted What If Thanos Killed Doom? (Part 2).",
+        "video_id": "fsWdso-eUqg"
+      },
+      {
+        "pitch": "Aquaman vs Namor",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Crossover Clash already posted Aquaman vs Namor: Who Rules the Sea?",
+        "video_id": "3ow8mBJZ9SU"
+      },
+      {
+        "pitch": "Doc Green Hulk vs Doomsday",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Crossover Clash already posted Hulk vs Doomsday: Who Wins?",
+        "video_id": "F3ZU7bJy8SA"
+      },
+      {
+        "pitch": "Thanos vs Darkseid",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Crossover Clash already posted Thanos vs Darkseid: Who Wins?",
+        "video_id": "rlXtd_5igxU"
+      },
+      {
+        "pitch": "Thanos with the Stones loses a versus",
+        "reasons": [
+          "standing_rule"
+        ],
+        "evidence": "Crossover Clash rule: Thanos with the Infinity Stones must win."
+      }
+    ]
+  },
+  "screen_links": [
+    {
+      "id": "tro-film-loki-world-heart",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Doom starts the collapse on purpose. He kills Loki, who was keeping the multiverse in one piece as the tree Yggdrasil, and takes his World Heart. The film has no Rabum Alal, Black Swans or Molecule Men.",
+      "beats": [
+        "tro-na33-b02",
+        "tro-na33-b03"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/",
+        "https://www.syfy.com/syfy-wire/what-avengers-doomsdays-ending-means-ahead-of-avengers-secret-wars",
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "tro-film-thor-death",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Doom kills the film's Thor after Thor pulls off his mask and hesitates at a Tony Stark face. In the comics Odinson dies charging the Beyonders beside Hyperion, and Doom is nowhere near.",
+      "beats": [
+        "tro-na32-b06"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.looper.com/2348737/avengers-doomsday-ending-explained-doctor-doom-battleworld-tony-stark/",
+        "https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/",
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "tro-film-last-collision",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: three universes are left near the end, the Avengers', the X-Men's and the Fantastic Four's (Earth-828). Doom wipes out the X-Men's world, so the last collision is the Avengers' Earth against the Fantastic Four's. In the comics it is Earth-616 against the Ultimate Universe.",
+      "beats": [
+        "tro-a44-b01",
+        "tro-sw01-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/",
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "tro-film-multiverse-of-madness",
+      "film": "Doctor Strange in the Multiverse of Madness (Marvel Studios, 2022)",
+      "fact": "Film fact: Strange visits an Earth wrecked by an incursion, meets an Illuminati of Earth-838 that Wanda quickly kills, and at the end Clea tells him he has caused an incursion.",
+      "beats": [
+        "tro-na02-b01"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)",
+        "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+        "https://www.denofgeek.com/movies/kevin-feige-confirms-marvel-comic-inspired-avengers-doomsday/"
+      ],
+      "read_on": "2026-12-26"
+    }
+  ],
+  "clt_parts": [
+    {
+      "part": 1,
+      "issue": "na31",
+      "ledger_id": "clt-tro-part-1",
+      "checklist": {
+        "title_character": "strange",
+        "peak_event": "tro-na31-b03",
+        "stakes_aloud": "If Strange cannot find Rabum Alal, nobody learns who is behind the dying worlds.",
+        "rule_break": "tro-rule-priests-chant",
+        "idea_panel": "tro-na31-b02",
+        "late_turn": "tro-na31-b03"
+      },
+      "cold_open": {
+        "beat": "tro-na31-b03",
+        "why_strangest": "The god a cult of world-killers prays to walks out of purple smoke, and it is Doctor Doom."
+      },
+      "short_beats": [
+        "tro-na27-b01",
+        "tro-na27-b02",
+        "tro-na31-b01",
+        "tro-na31-b02",
+        "tro-na31-b03"
+      ],
+      "cliffhanger": {
+        "beat": "tro-na32-b06",
+        "tease": "Far away, the heroes Strange froze are about to face the Beyonders themselves."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "tro-na27-b01",
+            "tro-na27-b02"
+          ],
+          "why_it_matters": "Who the Eye is, and why his priests kill worlds too."
+        },
+        {
+          "beats": [
+            "tro-na31-b01",
+            "tro-na31-b02"
+          ],
+          "why_it_matters": "Strange walks into the Library, and into the one room where his magic is useless."
+        },
+        {
+          "beats": [
+            "tro-na31-b03"
+          ],
+          "why_it_matters": "The face behind Rabum Alal changes every side of the war."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "issue": "na32",
+      "ledger_id": "clt-tro-part-2",
+      "checklist": {
+        "title_character": "thor",
+        "peak_event": "tro-na32-b06",
+        "stakes_aloud": "The away team is the only force that has ever reached the Beyonders, and it will not come home.",
+        "idea_panel": "tro-na32-b05",
+        "late_turn": "tro-na32-b06"
+      },
+      "cold_open": {
+        "beat": "tro-na32-b06",
+        "why_strangest": "Two doomed heroes laugh and race each other to the afterlife, straight at an army of gods."
+      },
+      "short_beats": [
+        "tro-a36-b01",
+        "tro-na32-b05",
+        "tro-na32-b06"
+      ],
+      "cliffhanger": {
+        "beat": "tro-na33-b04",
+        "tease": "Next, Doctor Doom walks onto the same battlefield where Thor fell."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "tro-a36-b01",
+            "tro-na32-b01"
+          ],
+          "why_it_matters": "A one-way trip ends with Nightmask's last jump (single-source: check the page first)."
+        },
+        {
+          "beats": [
+            "tro-na32-b04"
+          ],
+          "why_it_matters": "Starbrand proves a Beyonder can die, at the cost of his own life (single-source: check the page first)."
+        },
+        {
+          "beats": [
+            "tro-na32-b05",
+            "tro-na32-b06"
+          ],
+          "why_it_matters": "Thor is worthy again at the very end, and spends it on one last charge."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "issue": "na33",
+      "ledger_id": "clt-tro-part-3",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "tro-na33-b04",
+        "stakes_aloud": "If the Molecule Man bombs go off together, every universe still standing dies at once.",
+        "rule_break": "tro-rule-early-deaths",
+        "idea_panel": "tro-na33-b01",
+        "late_turn": "tro-na33-b03"
+      },
+      "cold_open": {
+        "beat": "tro-na33-b02",
+        "why_strangest": "Doctor Doom built a religion around himself just to hunt down every copy of one man."
+      },
+      "short_beats": [
+        "tro-na31-b03",
+        "tro-na33-b01",
+        "tro-na33-b02",
+        "tro-na33-b03",
+        "tro-na33-b04",
+        "tro-na33-b05"
+      ],
+      "cliffhanger": {
+        "beat": "tro-a44-b01",
+        "tease": "Back home, only two universes are left, and they are on a collision course."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "tro-na33-b01"
+          ],
+          "why_it_matters": "What the Molecule Men really are, and who built them."
+        },
+        {
+          "beats": [
+            "tro-na33-b02",
+            "tro-na33-b03"
+          ],
+          "why_it_matters": "Doom's hunt, his cult, and the catch that started the incursions."
+        },
+        {
+          "beats": [
+            "tro-na33-b04",
+            "tro-na33-b05"
+          ],
+          "why_it_matters": "The strike on the Beyonders and the flash that empties the multiverse."
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "idea_id": "tro-clt-01",
+      "channel": "comics-lane-truth",
+      "frame": "canon_part",
+      "title_en": "Doctor Strange Finds Rabum Alal",
+      "opening_line": "Doctor Strange is handed over to the god the Black Swans worship.",
+      "hero_threat_stakes": "Doctor Strange must unmask Rabum Alal before his priests are wiped out, or the god behind the dying worlds stays hidden.",
+      "set_pieces": [
+        "tro-na27-b01",
+        "tro-na31-b03"
+      ],
+      "twist": {
+        "beat": "tro-na31-b03",
+        "flip": "The Great Destroyer the Priests were hunting is Doctor Doom."
+      },
+      "closer": {
+        "type": "lands_final_beat",
+        "line": "The Great Destroyer steps out of the smoke, and he is Victor von Doom."
+      },
+      "facts_used": [
+        "tro-na27-b01",
+        "tro-na27-b02",
+        "tro-na31-b01",
+        "tro-na31-b02",
+        "tro-na31-b03",
+        "tro-rule-priests-chant"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Comics Lane Truth Shorts posted Dec 22-26, median",
+          "views_24h": 1579,
+          "views_72h": 2242,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 3000,
+          "72h": 5000,
+          "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
+        }
+      },
+      "clt_part": 1,
+      "notes": "Cold open on the reveal, then rewind to the Eye freezing the away team. Show the Priests' deaths with the beat's safe framing. Strange is the Eye, not Doom's partner; see the saga-plan caution."
+    },
+    {
+      "idea_id": "tro-clt-02",
+      "channel": "comics-lane-truth",
+      "frame": "canon_part",
+      "title_en": "Thor Charges the Beyonders",
+      "opening_line": "Thor and Hyperion laugh, then race each other toward Valhalla.",
+      "hero_threat_stakes": "Thor must land a blow on the Beyonders before they wipe out the away team, or the heroes die without hurting the gods ending the multiverse.",
+      "set_pieces": [
+        "tro-na32-b06"
+      ],
+      "twist": {
+        "beat": "tro-na32-b05",
+        "flip": "Thor fails to lift the cruel Thor's hammer, which proves he is worthy again, right at the end."
+      },
+      "closer": {
+        "type": "lands_final_beat",
+        "line": "Worthy again at last, Thor spends it on one last charge."
+      },
+      "facts_used": [
+        "tro-a36-b01",
+        "tro-na30-b03",
+        "tro-na32-b05",
+        "tro-na32-b06"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Comics Lane Truth Shorts posted Dec 22-26, median",
+          "views_24h": 1579,
+          "views_72h": 2242,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 3000,
+          "72h": 5000,
+          "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
+        }
+      },
+      "clt_part": 2,
+      "notes": "This is Odinson, not Jane Foster. Keep Nightmask's death, Starbrand's explosion, the arm wound and Abyss's sacrifice out of the script until the page is checked (all single-source). Deaths stay off screen per the safe framing."
+    },
+    {
+      "idea_id": "tro-clt-03",
+      "channel": "comics-lane-truth",
+      "frame": "canon_part",
+      "title_en": "Doctor Doom Strikes the Beyonders",
+      "opening_line": "Every dying world traces back to Doctor Doom's secret hunt.",
+      "hero_threat_stakes": "Doctor Doom must hit the Beyonders before their Molecule Man bombs go off together, or every universe ends at once.",
+      "set_pieces": [
+        "tro-na31-b03",
+        "tro-na33-b04"
+      ],
+      "twist": {
+        "beat": "tro-na33-b03",
+        "flip": "Doom's early kills, meant to defuse the bombs, are what set off the incursions."
+      },
+      "closer": {
+        "type": "lands_final_beat",
+        "line": "One white flash, and fewer than two dozen universes are left."
+      },
+      "facts_used": [
+        "tro-na31-b03",
+        "tro-na33-b01",
+        "tro-na33-b02",
+        "tro-na33-b03",
+        "tro-na33-b04",
+        "tro-na33-b05",
+        "tro-rule-molecule-man-bombs",
+        "tro-rule-early-deaths"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Comics Lane Truth Shorts posted Dec 22-26, median",
+          "views_24h": 1579,
+          "views_72h": 2242,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 3000,
+          "72h": 5000,
+          "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
+        }
+      },
+      "clt_part": 3,
+      "notes": "Do not say Doom made the first kill or killed thousands (both single-source). The issue never names the weapon; leave the Secret Wars #5 answer for the Secret Wars series."
+    },
+    {
+      "idea_id": "tro-mwi-01",
+      "channel": "multiverse-what-ifs",
+      "frame": "what_if",
+      "title_en": "What If Doctor Strange Killed Doom?",
+      "title_es": "¿Y Si Doctor Strange Matara a Doom?",
+      "opening_line": "Doctor Strange finally corners Rabum Alal, and strikes first.",
+      "hero_threat_stakes": "Doctor Strange must kill the Great Destroyer before the Black Swans take him, or his priests die for nothing.",
+      "set_pieces": [
+        {
+          "picture": "Doctor Strange blasts a masked Rabum Alal in the silent Library chamber",
+          "invented": true
+        },
+        {
+          "picture": "The Molecule Man waves a hand, and Doom's armor knits itself back together",
+          "invented": true
+        }
+      ],
+      "twist": {
+        "invented": true,
+        "flip": "The fallen god is Doom, and the Molecule Man at his side simply puts him back together."
+      },
+      "closer": {
+        "type": "doom_last_word",
+        "line": "You killed me, Stephen. It did not take. Save your anger for the Beyonders."
+      },
+      "facts_used": [
+        "tro-na24-b04",
+        "tro-na27-b03",
+        "tro-na31-b01",
+        "tro-na31-b02",
+        "tro-na31-b03"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Multiverse What Ifs Shorts posted Dec 22-26, median",
+          "views_24h": 1198,
+          "views_72h": 1608,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "what_if_premise": "What if Doctor Strange won the fight in the silent chamber and killed Rabum Alal before learning who he was?",
+      "canon_vs_twist": "Canon (New Avengers (2013) #31): the Black Swans overpower Strange and hand him to their god, Doctor Doom. Twist: Strange breaks free and kills Rabum Alal on sight.",
+      "canon_beat_id": "tro-na31-b02",
+      "divergence_type": "outcome",
+      "doom_ending": {
+        "kind": "last_word",
+        "how": "Strange kills Rabum Alal, the Molecule Man rebuilds Doom on the spot, and Doom tells Strange to save his anger for the Beyonders."
+      },
+      "source_clt_episode": "clt-tro-part-1",
+      "market_check": {
+        "checked_on": "2026-12-26",
+        "line": "Avengers: Doomsday has no Rabum Alal, and fans know the comic reveal that Doom is the Great Destroyer; neither shows Strange winning that fight, so this replays neither.",
+        "sources": [
+          "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+          "https://comicbookmovie.com/comics/marvel-comics/comics-the-identity-of-rabum-alal-revealed-in-new-avengers-31-a116521"
+        ]
+      },
+      "notes": "Pairs with Comics Lane Truth Part 1 and publishes after it. The rebuild is our invention; the canon fact is only that the Molecule Man works with Doom (New Avengers #24 and #27). Doom is never shown beaten: the kill does not hold. Leave the Molecule Man bomb explanation to Part 3."
+    },
+    {
+      "idea_id": "tro-mwi-02",
+      "channel": "multiverse-what-ifs",
+      "frame": "what_if",
+      "title_en": "What If Doom Saved Thor?",
+      "title_es": "¿Y Si Doom Salvara a Thor?",
+      "opening_line": "Thor is about to die. Then Doctor Doom arrives.",
+      "hero_threat_stakes": "Thor must survive the Beyonders' army long enough to matter, or the last worthy Thor dies in an empty corner of the multiverse.",
+      "set_pieces": [
+        {
+          "picture": "Doctor Doom pulls Thor out of a charging army of Beyonders",
+          "invented": true
+        },
+        {
+          "picture": "Thor's lightning pours into Doom's weapon as the Beyonders turn",
+          "invented": true
+        }
+      ],
+      "twist": {
+        "invented": true,
+        "flip": "Doom did not save Thor out of mercy: he needed a worthy god's lightning to fire his weapon."
+      },
+      "closer": {
+        "type": "doom_last_word",
+        "line": "Doom does not rescue gods. Doom collects them."
+      },
+      "facts_used": [
+        "tro-na32-b05",
+        "tro-na32-b06",
+        "tro-na33-b04",
+        "tro-film-thor-death"
+      ],
+      "doomsday_spoiler": true,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Multiverse What Ifs Shorts posted Dec 22-26, median",
+          "views_24h": 1198,
+          "views_72h": 1608,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "what_if_premise": "What if Doom reached the Beyonders one issue early, in time to pull Thor out of his last charge?",
+      "canon_vs_twist": "Canon (New Avengers (2013) #32): Odinson and Hyperion charge an army of Beyonders and are killed. Twist: Doom arrives before the charge and drags a worthy Thor out alive.",
+      "canon_beat_id": "tro-na32-b06",
+      "divergence_type": "survival",
+      "doom_ending": {
+        "kind": "win",
+        "how": "Doom fires his weapon with a worthy Thor's lightning, the Beyonders fall, and Thor owes Doom his life."
+      },
+      "source_clt_episode": "clt-tro-part-2",
+      "market_check": {
+        "checked_on": "2026-12-26",
+        "line": "In Avengers: Doomsday Doom kills Thor, and fans now expect him to; Doom saving Thor flips the film, and no comic shows it.",
+        "sources": [
+          "https://www.looper.com/2348737/avengers-doomsday-ending-explained-doctor-doom-battleworld-tony-stark/",
+          "https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/"
+        ]
+      },
+      "notes": "Doomsday spoiler: the hook leans on the film's Thor death, so the thumbnail carries the badge. Pairs with Comics Lane Truth Part 2."
+    },
+    {
+      "idea_id": "tro-mwi-03",
+      "channel": "multiverse-what-ifs",
+      "frame": "what_if",
+      "title_en": "What If Doom Spared Molecule Man?",
+      "title_es": "¿Y Si Doom Perdonara a Molecule Man?",
+      "opening_line": "Doctor Doom spares the Molecule Man, and Black Panther's sky stays empty.",
+      "hero_threat_stakes": "Doctor Doom must stop the Beyonders' bombs without killing a single Molecule Man, or every universe dies on the Beyonders' schedule.",
+      "set_pieces": [
+        {
+          "picture": "Doctor Doom lowers his hand over a kneeling, terrified Molecule Man",
+          "invented": true
+        },
+        {
+          "picture": "Every Molecule Man glows at once as Doom aims them at the Beyonders",
+          "invented": true
+        }
+      ],
+      "twist": {
+        "invented": true,
+        "flip": "With no early deaths there are no incursions, so the Illuminati never meet and no Earth is destroyed."
+      },
+      "closer": {
+        "type": "doom_last_word",
+        "line": "They hid a bomb in every universe. Doom simply chose the target."
+      },
+      "facts_used": [
+        "tro-na01-b01",
+        "tro-na33-b01",
+        "tro-na33-b02",
+        "tro-na33-b03",
+        "tro-rule-molecule-man-bombs",
+        "tro-rule-early-deaths"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Multiverse What Ifs Shorts posted Dec 22-26, median",
+          "views_24h": 1198,
+          "views_72h": 1608,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "what_if_premise": "What if Doom refused to kill a single Molecule Man early, so the multiverse never started shrinking?",
+      "canon_vs_twist": "Canon (New Avengers (2013) #33): Doom hunts the Molecule Men across realities and kills them early. Twist: Doom spares every one and aims them at the Beyonders instead.",
+      "canon_beat_id": "tro-na33-b02",
+      "divergence_type": "choice",
+      "doom_ending": {
+        "kind": "win",
+        "how": "Doom turns every living Molecule Man on the Beyonders before their timer runs out, and the multiverse never loses a world."
+      },
+      "source_clt_episode": "clt-tro-part-3",
+      "market_check": {
+        "checked_on": "2026-12-26",
+        "line": "Avengers: Doomsday has no Molecule Men, and in the comics Doom kills them early and sets off the incursions; a Doom who spares them and still wins replays neither.",
+        "sources": [
+          "https://www.slashfilm.com/2350922/avengers-doomsday-biggest-changes-marvel-comics-explained/",
+          "https://bleedingcool.com/comics/doctor-doom-and-molecule-man-on-how-not-to-lose-as-time-runs-out"
+        ]
+      },
+      "notes": "The Doctor Doom saga plan pitched this as Doom refusing the first kill, but only Marvel Database says who made that kill (the Molecule Man himself), so the twist here is sparing all of them. Pairs with Comics Lane Truth Part 3."
+    },
+    {
+      "idea_id": "tro-nuvo-01",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Why Doom Really Broke the Multiverse",
+      "opening_line": "Doctor Doom killed Loki to break the multiverse. Why?",
+      "hero_threat_stakes": "Doctor Doom must stop the Beyonders' Molecule Man bombs before they go off together, or every universe dies at once.",
+      "set_pieces": [
+        "tro-na31-b03",
+        "tro-na32-b06",
+        "tro-na33-b04"
+      ],
+      "twist": {
+        "beat": "tro-na33-b03",
+        "flip": "The comic Doom was trying to save the multiverse, and his rescue is what broke it."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "In the comics Doom was not ending the multiverse; he was defusing it, and that broke it."
+      },
+      "facts_used": [
+        "tro-film-loki-world-heart",
+        "tro-na31-b03",
+        "tro-na32-b06",
+        "tro-na33-b01",
+        "tro-na33-b02",
+        "tro-na33-b03",
+        "tro-na33-b04",
+        "tro-rule-molecule-man-bombs",
+        "tro-rule-early-deaths"
+      ],
+      "doomsday_spoiler": true,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        },
+        "eval_id": "EVAL-003"
+      },
+      "notes": "Nuvo Cuts is on hold; this card waits for it. Answer first (he was defusing it), then three escalating steps: the Rabum Alal reveal, Thor's last charge, Doom's strike. Say the Loki killing only as a film fact, and put the Doomsday spoiler line in the description."
+    },
+    {
+      "idea_id": "tro-clash-01",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "Doctor Doom vs the Anti-Monitor",
+      "opening_line": "Doctor Doom or the Anti-Monitor: who wins?",
+      "hero_threat_stakes": "Doctor Doom must stop a universe-eater before it erases the last worlds, or nothing is left for anyone to rule.",
+      "versus": {
+        "fighters": [
+          "Doctor Doom",
+          "Anti-Monitor"
+        ],
+        "condition": "n/a",
+        "winner": "Doctor Doom",
+        "basis": "cited_feats"
+      },
+      "set_pieces": [
+        "tro-na30-b03",
+        "tro-na33-b04"
+      ],
+      "twist": {
+        "beat": "tro-na33-b04",
+        "flip": "Doom aims at gods who had already killed the Living Tribunal, a bigger target than any the Anti-Monitor faced."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "Doctor Doom wins. An old Superman's punch ended the Anti-Monitor; Doom brought down the gods who killed the Living Tribunal."
+      },
+      "facts_used": [
+        "tro-na30-b03",
+        "tro-na33-b04",
+        "tro-na33-b05",
+        "coie-rule-antimatter-wave",
+        "coie-08-b05",
+        "coie-12-b06",
+        "sw2015-04-b01"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 1000,
+          "72h": 2000,
+          "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        }
+      },
+      "notes": "Counterpoint to say out loud: Doom's strike runs on the Molecule Men, not his own power. New Avengers #33 leaves the result open; Secret Wars (2015) #4 confirms he, Strange and the Molecule Man brought the Beyonders down. The Anti-Monitor's feats come from the Crisis on Infinite Earths record. Never use Doom's Multiverse closer here."
+    }
+  ],
+  "audience_demand": [
+    {
+      "title": "Marvel's Incursions Were Even More Brutal in the Comics",
+      "channel": "Comic Stories",
+      "url": "https://www.youtube.com/watch?v=6jGeuqHia5c",
+      "views": 1372429,
+      "published": "2024-11-06",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Jonathan Hickman's Avenger's/Secret Wars: Full Story | Comics Explained",
+      "channel": "Comics Explained",
+      "url": "https://www.youtube.com/watch?v=fQ9Dv6xuCmY",
+      "views": 3030811,
+      "published": "2020-10-23",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "The Collapse Of The Multiverse: Avengers & New Avengers Remastered Full Story | Comics Explained",
+      "channel": "Comics Explained",
+      "url": "https://www.youtube.com/watch?v=r3Vn53sVxIw",
+      "views": 926180,
+      "published": "2020-10-03",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Time Runs Out: The Story Behind Avengers Doomsday",
+      "channel": "Keepin It Comic Full Story",
+      "url": "https://www.youtube.com/watch?v=tTrKS8mZnCk",
+      "views": 40795,
+      "published": "2026-08-04",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Secret Wars 2015 Prelude / Time Runs Out Abridged | Comicstorian",
+      "channel": "Comicstorian",
+      "url": "https://www.youtube.com/watch?v=9TpB0UoIsIg",
+      "views": 685615,
+      "published": "2015-05-05",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Time Runs Out - Road To Secret Wars (2015) - The Complete Story",
+      "channel": "ComicIsland",
+      "url": "https://www.youtube.com/watch?v=qa6XswHmNk8",
+      "views": 581607,
+      "published": "2015-05-07",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "AVENGERS TIME RUNS OUT BREAKDOWN: Doctor Strange Secret Wars Timeline",
+      "channel": "New Rockstars",
+      "url": "https://www.youtube.com/watch?v=Vgo6N69BXpg",
+      "views": 164527,
+      "published": "2023-08-26",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Secret Wars 2015: Time Runs Out - 001 - Multiversal Avengers",
+      "channel": "Comics Explained",
+      "url": "https://www.youtube.com/watch?v=H_Uiz24JpTM",
+      "views": 251521,
+      "published": "2015-04-29",
+      "read_on": "2026-12-26"
+    }
+  ],
+  "continuity_links": [
+    {
+      "storyline": "New Avengers (2013) #1-23 and Avengers (2012) #1-34",
+      "relation": "leads_into",
+      "note": "The Illuminati's secret war on incursions, the Builders and Infinity; Namor forms the Cabal in New Avengers #23, and Steve turns the Avengers on the Illuminati in Avengers #34."
+    },
+    {
+      "storyline": "Infinity (2013)",
+      "relation": "leads_into",
+      "note": "Thanos, Proxima Midnight and Corvus Glaive become Illuminati prisoners, later freed into the Cabal."
+    },
+    {
+      "storyline": "Avengers World #17-21 (Before Time Runs Out)",
+      "relation": "tie_in",
+      "note": "Listed by Marvel Database; the Cabal's rise and Namor turning on it."
+    },
+    {
+      "storyline": "Miles Morales: Ultimate Spider-Man #12",
+      "relation": "tie_in",
+      "note": "Listed by Marvel Database on the Ultimate side."
+    },
+    {
+      "storyline": "Secret Wars #0 (Free Comic Book Day 2015 giveaway)",
+      "relation": "follows",
+      "note": "The Future Foundation finishes the life raft four days before the end."
+    },
+    {
+      "storyline": "secret-wars-2015",
+      "relation": "follows",
+      "note": "Secret Wars (2015) #1-9: the final incursion, the two rafts, Battleworld and Doom as God Emperor."
+    },
+    {
+      "storyline": "secret-wars-1984",
+      "relation": "related",
+      "note": "Time Runs Out retcons the Molecule Man's origin into the Beyonders' plan and makes the 1984 Beyonder a child of their race."
+    },
+    {
+      "storyline": "Incursions one-shots (2026-2027)",
+      "relation": "related",
+      "note": "New stories set in the multiverse's last days, including the Cabal against the original Avengers."
+    }
+  ],
+  "open_questions": [
+    "Universe counts differ by source and issue: a couple hundred thousand when the Auger fires (Avengers #36); for Reed's report in New Avengers #29, CBR says fewer than 25 and Marvel Database a few dozen; under two dozen after Doom's strike in New Avengers #33 (TV Tropes says all but twelve). Use the number printed on the page.",
+    "Who boards Reed's raft in Secret Wars #1 needs a page check. Marvel Database names Spider-Man (Peter Parker), Cyclops and Thor (Jane Foster) among Manifold's teleports; Star-Lord and Captain Marvel also survive, but no source says how they got aboard.",
+    "Whose helicarrier falls on Steve and Tony at the end of Avengers #44, and whether they survive it, is open in the sources read.",
+    "What Doom keeps in the purple-smoke crack in his sanctum, and what his weapon is, are not spelled out in New Avengers #33 per the sources read; Secret Wars #5 later reveals the Molecule Man bomb.",
+    "Who made the first Molecule Man kill: only Marvel Database says the 616 Molecule Man killed his counterpart himself.",
+    "How many Molecule Men Doom's side killed: one film explainer says thousands; no issue summary gives a number.",
+    "The cover month of the Free Comic Book Day 2015 Secret Wars giveaway: GCD says June 2015; Marvel Database and Comic Vine say July 2015.",
+    "Which Black Panther (2016) issue brings Shuri back: Marvel Database cites #8, the #9 solicitation teases it, Marvel.com says #10.",
+    "Whether Franklin Richards died in the eight-month gap (CBR's New Avengers #29 review) or lived to help build the raft (Marvel Database's summary of the Free Comic Book Day issue).",
+    "Terrax is in Marvel Database's Secret Wars #2 cast list and later on Battleworld, so he most likely rode the Cabal's raft, but TV Tropes' survivor list leaves him out.",
+    "Marvel.com issue pages show a Digital Issue banner, but availability in the Marvel Comics app was not checked; every issue is unknown until someone looks.",
+    "New Avengers #32 details found only on wikis (Marvel Database, TV Tropes): Nightmask dying on the last jump, Starbrand exploding and taking a Beyonder with him, a Beyonder tearing off Odinson's artificial arm, and Abyss and the Ex Nihili dying to turn a Beyonder into a tree. Check the pages before scripting any of them.",
+    "Marvel Database alone says the Mapmakers began as a problem-solving virus the Beyonders released, and that Strange beat most of a squad of Black Swans with power from the Resolute Throne. Leads only.",
+    "Marvel Database alone gives the Maker's tally of destroyed Earths (67), the Cabal's (15), Sue caging every fighter but Reed in New Avengers #28, and Doom and the Molecule Man building a Builder satellite in #29. Leads only."
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/cuztomizer/content-studio/schemas/storyline.schema.json",
+  "title": "Storyline bank record",
+  "description": "One comic storyline as script material: the canon in our own words with issue, source and verification on every fact, the lane inputs Comics Lane Truth and the What-If channels need, and one scenario card per video idea. One file per storyline at storylines/<id>.json. Validator: python3 scripts/storylines.py validate. Field guide: docs/STORYLINE_BANK.md.",
+  "type": "object",
+  "required": ["schema_version", "id", "prefix", "title", "publisher", "continuity", "logline", "researched_on", "issues", "story_beats", "cast", "canon_cautions", "ruled_out", "ideas"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0", "description": "Version of this schema the record follows." },
+    "id": { "$ref": "#/$defs/slug", "description": "Stable storyline slug. The file name is <id>.json. Never reuse an id for a different story." },
+    "prefix": { "type": "string", "pattern": "^[a-z][a-z0-9]{1,11}$", "description": "Short, bank-wide unique prefix for every id inside the record (beats, rules, film links, ideas). Example: sw2015." },
+    "title": { "type": "string", "minLength": 1, "description": "Display name with the volume year, for example Secret Wars (2015)." },
+    "publisher": { "type": "string", "enum": ["Marvel", "DC"], "description": "Comic publisher." },
+    "continuity": { "type": "string", "minLength": 1, "description": "Which universe or Earth the story happens in, in one line." },
+    "logline": { "type": "string", "minLength": 1, "maxLength": 240, "description": "The whole story in one sentence of at most 30 words, in our own words." },
+    "researched_on": { "$ref": "#/$defs/date", "description": "Date the cited sources were read. Every source URL in the record was read on this date unless the item has its own read_on." },
+    "updated_on": { "$ref": "#/$defs/date", "description": "Optional. Date of the last edit to the record after the first research pass." },
+    "page_basis": { "type": "string", "enum": ["app_screen", "printed_page"], "description": "How panel page numbers are counted: the Marvel Comics app screen or the printed page. Required once any panel has a page." },
+    "issues": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/issue" }, "description": "Every issue the record cites, in reading order." },
+    "story_beats": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/story_beat" }, "description": "The story in reading order, one fact-checked event per beat. Not the same thing as a video's beats.json." },
+    "cast": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/cast_member" }, "description": "Every character, team, place, object or event the beats name, with one id each." },
+    "world_rules": { "type": "array", "items": { "$ref": "#/$defs/world_rule" }, "description": "Optional. The rules of reality the stakes depend on (how incursions work, who powers Battleworld)." },
+    "canon_cautions": { "$ref": "#/$defs/canon_cautions", "description": "Myths, retcons, film mixups and permanence traps, each with what the issues actually show. An empty list still names the date it was checked." },
+    "doom_in_canon": { "$ref": "#/$defs/doom_in_canon", "description": "Required on Marvel records. Whether Doctor Doom is in the canon story, and whether he wins or loses there, so a What-If knows what it has to flip." },
+    "ruled_out": { "$ref": "#/$defs/ruled_out", "description": "Pitches a writer must not make from this storyline, with the reason and evidence. An empty list still names the date it was checked." },
+    "screen_links": { "type": "array", "items": { "$ref": "#/$defs/screen_link" }, "description": "Optional. Film or TV facts tied to this story, labelled as screen facts, dated and sourced, paired with the comic beats they echo." },
+    "clt_parts": { "type": "array", "items": { "$ref": "#/$defs/clt_part" }, "description": "Optional. Comics Lane Truth parts, one per issue, in reading order, with the story checklist inputs the Style Guide asks for." },
+    "ideas": { "type": "array", "items": { "$ref": "#/$defs/idea" }, "description": "Scenario cards, one per video idea, each aimed at one channel." },
+    "audience_demand": { "type": "array", "items": { "$ref": "#/$defs/demand_item" }, "description": "Optional. Public videos about this story, with public views and the date read, so pickers can see demand. Goes stale fast; check the read date." },
+    "continuity_links": { "type": "array", "items": { "$ref": "#/$defs/continuity_link" }, "description": "Optional. What leads into this story and what follows it." },
+    "open_questions": { "type": "array", "items": { "type": "string", "minLength": 1 }, "description": "Optional. Things still to check, usually in the Marvel Comics app." }
+  },
+  "$defs": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "description": "Lowercase words joined by hyphens." },
+    "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "format": "date", "description": "Calendar date, YYYY-MM-DD." },
+    "url": { "type": "string", "pattern": "^https?://\\S+$", "description": "Public web address." },
+    "sources": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/url" }, "description": "Source URLs for this fact. Studio docs (the bible, dossiers, plans, this repo or its Pages site) never count as sources." },
+    "verification": { "type": "string", "enum": ["panel_checked", "verified", "single-source", "unverified"], "description": "panel_checked: seen in the Marvel Comics app with page and panel recorded. verified: sources on two different sites agree, at least one of them not a wiki (Wikipedia, Fandom, ComicVine and TV Tropes count as one wiki family); for an issue's credits and dates, the publisher's page or GCD alone is enough. single-source: one site. unverified: kept only as a lead. Scripts state only panel_checked or verified facts." },
+    "issue_key": { "type": "string", "pattern": "^[a-z0-9]{1,8}$", "description": "Short key of an issue in this record, used in beat ids, for example 04 or na33." },
+    "beat_id": { "type": "string", "pattern": "^[a-z][a-z0-9]{1,11}-[a-z0-9]{1,8}-b[0-9]{2}$", "description": "Story beat id: <prefix>-<issue key>-b<NN>, for example sw2015-04-b03." },
+    "rule_id": { "type": "string", "pattern": "^[a-z][a-z0-9]{1,11}-rule-[a-z0-9]+(?:-[a-z0-9]+)*$", "description": "World rule id: <prefix>-rule-<slug>." },
+    "film_id": { "type": "string", "pattern": "^[a-z][a-z0-9]{1,11}-film-[a-z0-9]+(?:-[a-z0-9]+)*$", "description": "Screen link id: <prefix>-film-<slug>." },
+    "fact_id": { "type": "string", "pattern": "^[a-z][a-z0-9]{1,11}-(?:[a-z0-9]{1,8}-b[0-9]{2}|rule-[a-z0-9]+(?:-[a-z0-9]+)*|film-[a-z0-9]+(?:-[a-z0-9]+)*)$", "description": "A story beat, world rule or screen link id, from this record or another record in the bank." },
+    "cast_id": { "$ref": "#/$defs/slug", "description": "Id of an entry in this record's cast." },
+    "one_line": { "type": "string", "minLength": 1, "maxLength": 300, "description": "One line in our own words." },
+    "issue": {
+      "type": "object",
+      "required": ["key", "series", "volume_year", "number", "on_sale", "role", "reading_order", "verification", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "key": { "$ref": "#/$defs/issue_key", "description": "Short key used in beat ids. Two digits for the main series (04), a series tag plus number for others (na33)." },
+        "series": { "type": "string", "minLength": 1, "description": "Series name as printed, without the year." },
+        "volume_year": { "type": "integer", "minimum": 1930, "maximum": 2100, "description": "Year the series volume started, for example 2015." },
+        "number": { "type": "string", "minLength": 1, "description": "Issue number as a string, so 0, 1/2 and Annual 1 fit." },
+        "issue_title": { "type": "string", "description": "Optional. Story title printed in the issue." },
+        "on_sale": { "$ref": "#/$defs/date", "description": "On-sale date." },
+        "cover_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}$", "description": "Optional. Cover month, YYYY-MM." },
+        "writers": { "type": "array", "items": { "type": "string", "minLength": 1 }, "description": "Optional. Writer credits." },
+        "artists": { "type": "array", "items": { "type": "string", "minLength": 1 }, "description": "Optional. Artist credits." },
+        "role": { "type": "string", "enum": ["core", "prelude", "tie-in", "epilogue"], "description": "Place in the story: core, prelude, tie-in or epilogue." },
+        "reading_order": { "type": "integer", "minimum": 1, "description": "Position in reading order, unique in the record. Comics Lane Truth never skips ahead of it." },
+        "in_marvel_app": {
+          "type": "object",
+          "required": ["status"],
+          "additionalProperties": false,
+          "description": "Optional. Whether the issue can be read in the Marvel Comics app, the only picture source for Comics Lane Truth. Missing means unknown.",
+          "properties": {
+            "status": { "type": "string", "enum": ["yes", "no", "unknown"], "description": "yes, no or unknown. A part is scheduled only when this is yes." },
+            "checked_on": { "$ref": "#/$defs/date", "description": "Date someone checked in the app. Required with yes or no." }
+          }
+        },
+        "verification": { "$ref": "#/$defs/verification", "description": "How well the credits and dates are checked." },
+        "sources": { "$ref": "#/$defs/sources", "description": "Where the credits and dates come from." },
+        "note": { "type": "string", "description": "Optional. Anything odd about the issue (a wrong credit on a site, a variant)." }
+      }
+    },
+    "panel": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "A comic panel that shows the beat. Keys match the visual object in schemas/beats.schema.json so values copy straight into a video's beats.json.",
+      "properties": {
+        "page": { "type": ["integer", "string"], "description": "Page number on the record's page_basis. Filled in the signed-in app pass." },
+        "panel": { "type": ["integer", "string"], "description": "Panel number on the page. Needed with page unless region is set." },
+        "region": { "type": "string", "minLength": 1, "description": "Panel region (top half, splash) when panels are not numbered." },
+        "kind": { "type": "string", "enum": ["comic_panel", "text_only", "blank", "memorial", "memorial_page", "void"], "description": "beats.schema visual kind. Flag text-only, blank, memorial and void pages here so they are narrated on purpose." },
+        "scene_cue": { "type": "string", "minLength": 1, "description": "What to look for on the page, filled during research before page numbers exist." },
+        "visual_subject": { "type": "string", "minLength": 1, "description": "What the inspected panel actually shows, filled in the app pass." },
+        "gore": { "type": "boolean", "description": "True when the panel is too gory for a family-friendly Short; pick another panel." }
+      }
+    },
+    "story_beat": {
+      "type": "object",
+      "required": ["id", "issue", "text", "kinds", "cast", "verification", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/beat_id", "description": "Stable id: <prefix>-<issue key>-b<NN>. Never renumber a published beat." },
+        "issue": { "$ref": "#/$defs/issue_key", "description": "Key of the issue the beat happens in. A beat that spans issues cites the issue where it lands." },
+        "text": { "type": "string", "minLength": 1, "maxLength": 600, "description": "What happens, in one to three sentences of our own words. No dialogue, no captions." },
+        "kinds": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "enum": ["setup", "turn", "reveal", "fight", "set_piece", "feat", "death", "return", "climax", "aftermath"] }, "description": "What the beat does: setup, turn, reveal, fight, set_piece (a big animatable moment, needs picture), feat (a power shown, doer listed first in cast), death, return, climax, aftermath." },
+        "picture": { "type": "string", "minLength": 1, "maxLength": 120, "description": "Required on set_piece beats. One line of at most 15 words: who is in frame and where." },
+        "cast": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/cast_id" }, "description": "Cast ids in the beat. For a feat, the doer comes first." },
+        "verification": { "$ref": "#/$defs/verification", "description": "How well this beat is checked." },
+        "sources": { "$ref": "#/$defs/sources", "description": "Where the beat comes from." },
+        "sets_up": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/beat_id" }, "description": "Optional. Later beats that pay this one off. Closers and chapter pumps use these links." },
+        "pays_off": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/beat_id" }, "description": "Optional. Earlier beats this one pays off. Fill either side; the build fills the other." },
+        "panels": { "type": "array", "items": { "$ref": "#/$defs/panel" }, "description": "Optional. Panels that show the beat. A panel_checked beat needs at least one with page and panel or region." },
+        "safe_framing": { "$ref": "#/$defs/one_line", "description": "Optional. How to show a death or injury without gore." },
+        "counterpoint": { "$ref": "#/$defs/one_line", "description": "Optional, for feat and fight beats. The strongest objection the canon supports (Doom held stolen power). Versus Shorts use it." }
+      }
+    },
+    "film_tie": {
+      "type": "object",
+      "required": ["film", "appears", "source", "read_on"],
+      "additionalProperties": false,
+      "description": "Whether a current film or series shows this cast entry, from a published plot summary or review.",
+      "properties": {
+        "film": { "type": "string", "minLength": 1, "description": "Film or series with year, for example Avengers: Doomsday (2026)." },
+        "appears": { "type": "boolean", "description": "True when the film shows or names the entry." },
+        "source": { "$ref": "#/$defs/url", "description": "Published review or plot summary." },
+        "read_on": { "$ref": "#/$defs/date", "description": "Date the source was read." }
+      }
+    },
+    "cast_member": {
+      "type": "object",
+      "required": ["id", "kind", "on_air_name"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/slug", "description": "Stable id the beats use, for example doom or battleworld." },
+        "kind": { "type": "string", "enum": ["character", "team", "place", "object", "event"], "description": "character, team, place, object or event. A 'What is X?' subject is a place, object or event entry." },
+        "on_air_name": { "type": "string", "minLength": 1, "description": "The name the narrator says." },
+        "version": { "type": "string", "description": "Optional. Which version, for example Earth-1610 Reed Richards (the Maker)." },
+        "aliases": { "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1 }, "description": "Optional. Other names, so search finds the entry (Victor von Doom, God Emperor Doom)." },
+        "household_name": { "type": ["string", "null"], "description": "The name a film-only viewer knows (Doctor Doom, Superman), or null. Multiverse What Ifs openings are checked against the hook list in channels/multiverse-what-ifs/channel.json, not against this field." },
+        "household_bridge": {
+          "type": "object",
+          "required": ["say", "link"],
+          "additionalProperties": false,
+          "description": "Optional, for obscure entries. A household name a hook can say, and the accurate phrase that links them.",
+          "properties": {
+            "say": { "type": "string", "minLength": 1, "description": "Household name to say, for example Hulk." },
+            "link": { "type": "string", "minLength": 1, "description": "Accurate linking phrase, for example a future Hulk turned tyrant." }
+          }
+        },
+        "wants": { "$ref": "#/$defs/one_line", "description": "Optional. What they want in this story, in one line." },
+        "look": { "$ref": "#/$defs/one_line", "description": "Optional. Version look in two or three details, and whether masked." },
+        "pronunciation": { "type": "string", "minLength": 1, "description": "Optional. How to say a hard name, checked by ear (IG-druh-sil)." },
+        "film_tie": { "$ref": "#/$defs/film_tie", "description": "Optional. Whether a current film shows this entry, with a dated source." },
+        "note": { "type": "string", "description": "Optional. Anything a writer should know in one line." }
+      }
+    },
+    "world_rule": {
+      "type": "object",
+      "required": ["id", "rule", "issue", "verification", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/rule_id", "description": "Stable id: <prefix>-rule-<slug>." },
+        "rule": { "type": "string", "minLength": 1, "maxLength": 400, "description": "The rule in our own words." },
+        "issue": { "$ref": "#/$defs/issue_key", "description": "Key of the issue that shows or states the rule." },
+        "verification": { "$ref": "#/$defs/verification", "description": "How well the rule is checked." },
+        "sources": { "$ref": "#/$defs/sources", "description": "Where the rule comes from." }
+      }
+    },
+    "canon_cautions": {
+      "type": "object",
+      "required": ["checked_on", "items"],
+      "additionalProperties": false,
+      "properties": {
+        "checked_on": { "$ref": "#/$defs/date", "description": "Date the cautions were last checked." },
+        "items": { "type": "array", "items": { "$ref": "#/$defs/caution" }, "description": "The cautions. May be empty." }
+      }
+    },
+    "caution": {
+      "type": "object",
+      "required": ["risk", "what_the_issues_show", "verification", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "risk": { "type": "string", "minLength": 1, "description": "What a writer might get wrong: a fan myth, a recap error, a film mixup, a death that is undone later." },
+        "what_the_issues_show": { "type": "string", "minLength": 1, "description": "What the issues actually show, in our own words." },
+        "issues": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/issue_key" }, "description": "Optional. Issue keys the caution applies to, so a writer on that part finds it." },
+        "do_not_say": { "type": "string", "minLength": 1, "description": "Optional. The line a script must not say." },
+        "verification": { "$ref": "#/$defs/verification", "description": "How well the correction is checked." },
+        "sources": { "$ref": "#/$defs/sources", "description": "Where the correction comes from." }
+      }
+    },
+    "doom_in_canon": {
+      "type": "object",
+      "required": ["outcome", "summary"],
+      "additionalProperties": false,
+      "properties": {
+        "outcome": { "type": "string", "enum": ["wins", "loses", "mixed", "absent"], "description": "How the canon story ends for Doom: wins, loses, mixed, or absent when he is not in it." },
+        "summary": { "$ref": "#/$defs/one_line", "description": "His role and result in one line, or where he could enter if absent." },
+        "beats": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/beat_id" }, "description": "Beats that show his outcome. Required unless outcome is absent." }
+      }
+    },
+    "ruled_out": {
+      "type": "object",
+      "required": ["checked_on", "items"],
+      "additionalProperties": false,
+      "properties": {
+        "checked_on": { "$ref": "#/$defs/date", "description": "Date the list was checked against docs/data.json, the ledger and the channel rules." },
+        "items": { "type": "array", "items": { "$ref": "#/$defs/ruled_out_item" }, "description": "The ruled-out pitches. May be empty." }
+      }
+    },
+    "ruled_out_item": {
+      "type": "object",
+      "required": ["pitch", "reasons", "evidence"],
+      "additionalProperties": false,
+      "properties": {
+        "pitch": { "type": "string", "minLength": 1, "description": "The pitch, as a title or one line." },
+        "reasons": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "enum": ["canon_fight", "already_made", "standing_rule", "film_replay", "marvel_what_if"] }, "description": "canon_fight: the fight already happened in the comics. already_made: a studio channel already published it. standing_rule: a locked rule forbids it (Thanos with the Stones wins). film_replay: the film already did it. marvel_what_if: Marvel's own What If? comics or series did it." },
+        "evidence": { "type": "string", "minLength": 1, "description": "The proof: the issue, the rule, the film fact or the video." },
+        "video_id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{11}$", "description": "Public YouTube id. Required when reasons include already_made." }
+      }
+    },
+    "screen_link": {
+      "type": "object",
+      "required": ["id", "film", "fact", "spoiler", "verification", "sources", "read_on"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/film_id", "description": "Stable id: <prefix>-film-<slug>." },
+        "film": { "type": "string", "minLength": 1, "description": "Film or series with year." },
+        "fact": { "type": "string", "minLength": 1, "maxLength": 400, "description": "What the film shows or names, labelled as a film fact and named only, never described shot by shot." },
+        "beats": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/beat_id" }, "description": "Optional. Comic beats the film fact echoes or changes." },
+        "spoiler": { "type": "boolean", "description": "True when saying the fact spoils the film. Ideas that use it carry the spoiler flag." },
+        "verification": { "$ref": "#/$defs/verification", "description": "How well the film fact is checked." },
+        "sources": { "$ref": "#/$defs/sources", "description": "Published reviews or plot summaries." },
+        "read_on": { "$ref": "#/$defs/date", "description": "Date the sources were read. Film facts go stale fast." }
+      }
+    },
+    "clt_checklist": {
+      "type": "object",
+      "required": ["title_character", "peak_event"],
+      "additionalProperties": false,
+      "description": "Inputs for the Comics Lane Truth story checklist. Points 1 and 2 are required by the Style Guide.",
+      "properties": {
+        "title_character": { "$ref": "#/$defs/cast_id", "description": "Point 1: the one named character the title is about." },
+        "peak_event": { "$ref": "#/$defs/beat_id", "description": "Point 2: the peak event beat in this part's issue." },
+        "stakes_aloud": { "$ref": "#/$defs/one_line", "description": "Point 3: the world, timeline or life at risk, as the narration says it." },
+        "rule_break": { "$ref": "#/$defs/rule_id", "description": "Point 4: the world rule this part breaks or turns on." },
+        "idea_panel": { "$ref": "#/$defs/beat_id", "description": "Point 5: the beat whose panel shows that idea with the title character in it." },
+        "late_turn": { "$ref": "#/$defs/beat_id", "description": "Point 6: the reversal, sacrifice or bigger threat held past 70% of the runtime." }
+      }
+    },
+    "chapter": {
+      "type": "object",
+      "required": ["beats", "why_it_matters"],
+      "additionalProperties": false,
+      "properties": {
+        "beats": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/beat_id" }, "description": "Beats the chapter covers. The last beat's sets_up link is the pump into the next chapter." },
+        "why_it_matters": { "$ref": "#/$defs/one_line", "description": "Why the chapter matters, in one line." }
+      }
+    },
+    "clt_part": {
+      "type": "object",
+      "required": ["part", "issue", "checklist", "cold_open", "short_beats"],
+      "additionalProperties": false,
+      "properties": {
+        "part": { "type": "integer", "minimum": 1, "description": "Part number in the Comics Lane Truth series." },
+        "issue": { "$ref": "#/$defs/issue_key", "description": "Key of the issue this part walks through." },
+        "ledger_id": { "type": ["string", "null"], "pattern": "^clt-[a-z0-9]+(?:-[a-z0-9]+)*$", "description": "Optional. Comics Lane Truth id in docs/marvel_paired_pipeline.json. The ledger owns status, title and YouTube ids." },
+        "checklist": { "$ref": "#/$defs/clt_checklist", "description": "Story checklist inputs." },
+        "cold_open": {
+          "type": "object",
+          "required": ["beat", "why_strangest"],
+          "additionalProperties": false,
+          "description": "Frame 1: the issue's strangest moment with the title character in it.",
+          "properties": {
+            "beat": { "$ref": "#/$defs/beat_id", "description": "The cold-open beat, from this part's issue. Its panels give the frame." },
+            "why_strangest": { "$ref": "#/$defs/one_line", "description": "Why it is the strangest moment, in one line." }
+          }
+        },
+        "short_beats": { "type": "array", "minItems": 3, "maxItems": 8, "uniqueItems": true, "items": { "$ref": "#/$defs/beat_id" }, "description": "Must-keep beats for the Short, in order. Earlier issues only as carry-ins; never a later issue." },
+        "cliffhanger": {
+          "type": "object",
+          "required": ["beat", "tease"],
+          "additionalProperties": false,
+          "description": "What pumps the next part: a beat from this issue's end or the next issue, and a tease line. The closer itself is written at script time from what is live then.",
+          "properties": {
+            "beat": { "$ref": "#/$defs/beat_id", "description": "Beat the tease points at." },
+            "tease": { "$ref": "#/$defs/one_line", "description": "The tease, in our own words." }
+          }
+        },
+        "final": { "type": "boolean", "description": "True on the last part, which has no cliffhanger." },
+        "long_form_chapters": { "type": "array", "items": { "$ref": "#/$defs/chapter" }, "description": "Optional. Chapters of the full-issue walkthrough paired with this part's Short." }
+      }
+    },
+    "set_piece_invented": {
+      "type": "object",
+      "required": ["picture", "invented"],
+      "additionalProperties": false,
+      "description": "A set piece that does not happen in canon. Allowed only on what_if and film_gap_story ideas.",
+      "properties": {
+        "picture": { "type": "string", "minLength": 1, "maxLength": 120, "description": "One line of at most 15 words: who is in frame and where." },
+        "invented": { "type": "boolean", "const": true, "description": "Always true: marks the set piece as our invention." }
+      }
+    },
+    "window_views": {
+      "type": "object",
+      "required": ["72h"],
+      "additionalProperties": false,
+      "description": "Public YouTube views after publishing. 72h is required (the decision read); 24h and 7d are optional.",
+      "properties": {
+        "24h": { "type": "integer", "minimum": 0, "description": "Optional. Public views 24 hours after publishing (an early signal, not a trigger)." },
+        "72h": { "type": "integer", "minimum": 0, "description": "Public views 72 hours after publishing. The decision read." },
+        "7d": { "type": "integer", "minimum": 0, "description": "Optional. Public views 7 days after publishing." }
+      }
+    },
+    "result_views": {
+      "type": "object",
+      "required": ["24h", "72h", "7d"],
+      "additionalProperties": false,
+      "description": "Public views read at each window, or null until the window has passed.",
+      "properties": {
+        "24h": { "type": ["integer", "null"], "minimum": 0, "description": "Public views at 24 hours, or null." },
+        "72h": { "type": ["integer", "null"], "minimum": 0, "description": "Public views at 72 hours, or null." },
+        "7d": { "type": ["integer", "null"], "minimum": 0, "description": "Public views at 7 days, or null." }
+      }
+    },
+    "success": {
+      "type": "object",
+      "required": ["format", "baseline", "pass_views"],
+      "additionalProperties": false,
+      "description": "How the idea's video will be judged, set before publishing, in public views only. No YouTube Studio numbers.",
+      "properties": {
+        "format": { "type": "string", "enum": ["Short", "Long-form"], "description": "Short or Long-form." },
+        "baseline": {
+          "type": "object",
+          "required": ["label", "views_72h", "source"],
+          "additionalProperties": false,
+          "description": "What the video is compared with: the channel's recent median at the same age.",
+          "properties": {
+            "label": { "type": "string", "minLength": 1, "description": "Which videos the baseline is, for example Multiverse What Ifs Shorts posted Dec 22-26, median." },
+            "views_24h": { "type": ["integer", "null"], "minimum": 0, "description": "Optional. Baseline public views at 24 hours, or null." },
+            "views_72h": { "type": ["integer", "null"], "minimum": 0, "description": "Baseline public views at 72 hours, or null when there is no read yet." },
+            "source": { "type": "string", "minLength": 1, "description": "Where the baseline and pass lines come from (a repo path or URL), normally the channel's line in the measures-of-success doc." }
+          }
+        },
+        "pass_views": { "$ref": "#/$defs/window_views", "description": "Pass lines in public views, copied from the channel's line in the measures-of-success doc, not invented per card. The 72h read decides." },
+        "strong_views": { "$ref": "#/$defs/window_views", "description": "Optional. Strong lines in public views." },
+        "eval_id": { "type": "string", "pattern": "^EVAL-[0-9]{3}$", "description": "Optional. Format experiment in docs/evals.json this idea belongs to." },
+        "result": {
+          "type": "object",
+          "required": ["video_id", "outcome"],
+          "additionalProperties": false,
+          "description": "Optional until made. The public video and its reads.",
+          "properties": {
+            "video_id": { "type": ["string", "null"], "pattern": "^[A-Za-z0-9_-]{11}$", "description": "Public YouTube id, or null." },
+            "views": { "$ref": "#/$defs/result_views", "description": "Optional. Public views read at each window." },
+            "outcome": { "type": ["string", "null"], "enum": ["pass", "miss", "too_early", null], "description": "pass, miss or too_early against pass_views at 72h; null before publishing." }
+          }
+        }
+      }
+    },
+    "idea": {
+      "type": "object",
+      "required": ["idea_id", "channel", "frame", "title_en", "opening_line", "hero_threat_stakes", "set_pieces", "twist", "closer", "facts_used", "doomsday_spoiler", "success"],
+      "additionalProperties": false,
+      "properties": {
+        "idea_id": { "$ref": "#/$defs/slug", "description": "Stable bank-wide id starting with the record prefix, for example sw2015-mwi-05." },
+        "channel": { "type": "string", "enum": ["comics-lane-truth", "multiverse-what-ifs", "multiverso-que-pasaria-si", "crossover-clash", "nuvo-cuts"], "description": "Channel slug the card is for. Multiverse What Ifs cards mirror to Multiverso through title_es." },
+        "frame": { "type": "string", "enum": ["canon_part", "what_if", "film_question", "film_gap_story", "versus", "feats_list"], "description": "What the script may invent. canon_part: a Comics Lane Truth part, no invention. what_if: a genuine divergence. film_question: answers a question about a film moment from the comics. film_gap_story: our version of an offscreen moment, labelled as ours. versus: a matchup. feats_list: ranked cited feats." },
+        "title_en": { "type": "string", "minLength": 1, "maxLength": 40, "description": "English title, at most 40 characters, no hashtags. Comics Lane Truth: one named character, a present-tense verb and the event (the Style Guide). What-If and other cards: may state the premise, never the twist or Doom's ending." },
+        "title_es": { "type": "string", "minLength": 1, "maxLength": 40, "description": "Spanish title, at most 40 characters. Required on Multiverse What Ifs and Multiverso cards." },
+        "opening_line": { "type": "string", "minLength": 1, "maxLength": 120, "description": "The spoken first line, at most 12 words. Multiverse What Ifs: says a household name from the channel hook list, ideally in the first 5 words. Crossover Clash: names both fighters. film_question: is the question. canon_part: a statement, never a question." },
+        "hero_threat_stakes": { "$ref": "#/$defs/one_line", "description": "One line: <hero> must <goal> before <threat> <acts>, or <loss>." },
+        "set_pieces": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "anyOf": [{ "$ref": "#/$defs/beat_id" }, { "$ref": "#/$defs/set_piece_invented" }] }, "description": "One to three big moments: set_piece beat ids from this record, or invented set pieces on what_if and film_gap_story ideas. Nuvo Cuts cards need two or three (the 2D recipe's escalating steps)." },
+        "twist": {
+          "type": "object",
+          "required": ["flip"],
+          "additionalProperties": false,
+          "description": "The one late turn.",
+          "properties": {
+            "beat": { "$ref": "#/$defs/beat_id", "description": "Canon beat the turn comes from. Required unless invented." },
+            "invented": { "type": "boolean", "description": "True when the turn is ours (what_if and film_gap_story only)." },
+            "flip": { "$ref": "#/$defs/one_line", "description": "What the turn flips, in one line." }
+          }
+        },
+        "closer": {
+          "type": "object",
+          "required": ["type", "line"],
+          "additionalProperties": false,
+          "description": "The story-specific last line. Never a Subscribe CTA.",
+          "properties": {
+            "type": { "type": "string", "enum": ["lands_final_beat", "pumps_episode", "doom_last_word", "names_winner", "answers_question", "asks_viewer"], "description": "Comics Lane Truth: lands_final_beat, pumps_episode, or answers_question on a film_question card. Multiverse What Ifs and Multiverso: doom_last_word only. Crossover Clash: names_winner. Nuvo Cuts: answers_question, asks_viewer, names_winner or lands_final_beat." },
+            "line": { "$ref": "#/$defs/one_line", "description": "The closing line in our own words." }
+          }
+        },
+        "facts_used": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/fact_id" }, "description": "Every beat, rule or film link the script states as fact, from any record in the bank. Each must be verified or panel_checked. Set-piece beats, the twist beat and the canon beat are checked the same way without being listed here." },
+        "doomsday_spoiler": { "type": "boolean", "description": "True when the idea spoils Avengers: Doomsday; the thumbnail then carries the DOOMSDAY / SPOILER ALERT badge." },
+        "success": { "$ref": "#/$defs/success", "description": "How the video will be judged, in public views, set before publishing." },
+        "clt_part": { "type": "integer", "minimum": 1, "description": "canon_part only. The clt_parts entry this card packages." },
+        "what_if_premise": { "$ref": "#/$defs/one_line", "description": "what_if only. One line, copied to the ledger's what_if_premise." },
+        "canon_vs_twist": { "type": "string", "pattern": "^Canon \\(.+\\): .+ Twist: .+$", "description": "what_if only. One line, 'Canon (<series> (<year>) #<n>): ... Twist: ...', copied to the ledger's divergence_point. The #<n> is the canon beat's issue." },
+        "canon_beat_id": { "$ref": "#/$defs/beat_id", "description": "what_if only. The verified canon beat the twist departs from." },
+        "divergence_type": { "type": "string", "enum": ["choice", "outcome", "survival", "knowledge", "arrival"], "description": "what_if only. choice, outcome, survival, knowledge, or arrival (new characters dropped in; goes to review as a possible thin retelling)." },
+        "doom_ending": {
+          "type": "object",
+          "required": ["kind", "how"],
+          "additionalProperties": false,
+          "description": "Multiverse What Ifs and Multiverso only, required there. Doom gets the win or the last word.",
+          "properties": {
+            "kind": { "type": "string", "enum": ["win", "last_word"], "description": "win or last_word." },
+            "how": { "$ref": "#/$defs/one_line", "description": "How Doom wins or what his last word lands on. Vary it across a run." }
+          }
+        },
+        "source_clt_episode": { "type": "string", "pattern": "^clt-[a-z0-9]+(?:-[a-z0-9]+)*$", "description": "what_if only. Ledger id of the Comics Lane Truth Short the What-If spins off; the canon beat must come from that part's issue. Required on Multiverse What Ifs and Multiverso, which publish only after their paired Short. A planned id for a series with no ledger yet is a warning, and the card stays unpublishable until it exists." },
+        "market_check": {
+          "type": "object",
+          "required": ["checked_on", "line", "sources"],
+          "additionalProperties": false,
+          "description": "what_if only. Dated check that the twist is new against the film and what fans expect.",
+          "properties": {
+            "checked_on": { "$ref": "#/$defs/date", "description": "Date of the check. Redo it before scripting." },
+            "line": { "$ref": "#/$defs/one_line", "description": "What the film did, what fans expect, and why the twist replays neither." },
+            "sources": { "$ref": "#/$defs/sources", "description": "Reviews or news read for the check." }
+          }
+        },
+        "versus": {
+          "type": "object",
+          "required": ["fighters", "condition", "winner", "basis"],
+          "additionalProperties": false,
+          "description": "versus only. The locked matchup.",
+          "properties": {
+            "fighters": { "type": "array", "minItems": 2, "maxItems": 2, "uniqueItems": true, "items": { "type": "string", "minLength": 1 }, "description": "The two fighters as the narrator names them. Crossover Clash pairs Marvel with DC." },
+            "condition": { "type": "string", "enum": ["stones", "no_stones", "n/a"], "description": "Thanos rule condition: stones, no_stones, or n/a when Thanos is not in it. One condition per Short." },
+            "winner": { "type": "string", "minLength": 1, "description": "The one winner, one of the fighters. No split verdict." },
+            "basis": { "type": "string", "enum": ["thanos_rule", "cited_feats"], "description": "thanos_rule (Thanos with the Stones wins) or cited_feats (facts_used carries the deciding feats)." }
+          }
+        },
+        "notes": { "type": "string", "description": "Optional. Anything else the writer needs." }
+      }
+    },
+    "demand_item": {
+      "type": "object",
+      "required": ["title", "url", "views", "published", "read_on"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "description": "Public video title." },
+        "url": { "$ref": "#/$defs/url", "description": "Public video URL." },
+        "channel": { "type": "string", "description": "Optional. Channel name." },
+        "views": { "type": "integer", "minimum": 0, "description": "Public views when read." },
+        "published": { "$ref": "#/$defs/date", "description": "Publish date." },
+        "read_on": { "$ref": "#/$defs/date", "description": "Date the views were read." }
+      }
+    },
+    "continuity_link": {
+      "type": "object",
+      "required": ["storyline", "relation"],
+      "additionalProperties": false,
+      "properties": {
+        "storyline": { "type": "string", "minLength": 1, "description": "A bank record id, or the story's name when it has no record." },
+        "relation": { "type": "string", "enum": ["leads_into", "follows", "tie_in", "related"], "description": "leads_into (comes before this story), follows (comes after), tie_in, or related." },
+        "note": { "type": "string", "description": "Optional. One line on how they connect." }
+      }
+    }
+  }
+}

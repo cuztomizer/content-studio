@@ -1,0 +1,2929 @@
+{
+  "schema_version": "1.0.0",
+  "id": "books-of-doom",
+  "prefix": "bod",
+  "title": "Books of Doom (2005)",
+  "publisher": "Marvel",
+  "continuity": "Earth-616, the main Marvel universe, from Doom's childhood to his coronation",
+  "logline": "A Romani boy who loses both parents to Latveria's rulers and a demon grows into a scarred genius-sorcerer, forges an iron mask, and seizes his country's throne.",
+  "researched_on": "2026-12-26",
+  "updated_on": "2026-12-26",
+  "issues": [
+    {
+      "key": "ffa2",
+      "series": "Fantastic Four Annual",
+      "volume_year": 1963,
+      "number": "2",
+      "issue_title": "The Fantastic Origin of Doctor Doom!",
+      "on_sale": "1964-07-02",
+      "writers": [
+        "Stan Lee"
+      ],
+      "artists": [
+        "Jack Kirby (pencils)",
+        "Chic Stone (inks)",
+        "Stan Goldberg (colors, uncredited; per GCD)",
+        "Sam Rosen (letters)"
+      ],
+      "role": "prelude",
+      "reading_order": 1,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.comics.org/issue/18070/",
+        "https://www.marvel.com/comics/issue/8698/fantastic_four_annual_1963_2",
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2",
+        "https://www.cgccomics.com/gallery/details.aspx?comic=2351",
+        "https://comicsarcheology.com/index.php/2020/08/02/fantastic-four-annual-2-doom-origin/",
+        "https://en.wikipedia.org/wiki/Doctor_Doom"
+      ],
+      "note": "Optional reading: the original 1964 telling of the same origin, which Books of Doom retells, not a story set before it. Scripts need it only for what Books of Doom drops, such as Reed's warning and the mask going on before it cooled. The origin is the annual's second story; the cover story is The Final Victory of Doctor Doom! No cover month is printed (GCD brackets October; Marvel.com and Marvel Database say September)."
+    },
+    {
+      "key": "01",
+      "series": "Books of Doom",
+      "volume_year": 2005,
+      "number": "1",
+      "issue_title": "Book One",
+      "on_sale": "2005-11-16",
+      "cover_date": "2006-01",
+      "writers": [
+        "Ed Brubaker"
+      ],
+      "artists": [
+        "Pablo Raimondi (pencils)",
+        "Mark Farmer (inks)",
+        "Brian Reber (colors)",
+        "Rus Wooton (letters)",
+        "Paolo Rivera (painted cover)"
+      ],
+      "role": "core",
+      "reading_order": 2,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/3006/books_of_doom_2005_1",
+        "https://www.grahamcrackers.com/products/books_of_doom_1.htm",
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_1",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.comics.org/issue/273267/",
+        "http://web.archive.org/web/20051102024802/http://www.comiclist.com:80/upcoming.html",
+        "http://web.archive.org/web/20051125021812/http://comiclist.com:80/old.html",
+        "https://www.comics.org/series/16506/"
+      ],
+      "note": "GCD prints the title as The Books of Doom--Book One. GCD has no on-sale date; Marvel.com gives Nov 16, 2005, and archived ComicList lists show a one-week slip from Nov 9 (Marvel Database still has the earlier date). Marvel.com files the series as 2005, GCD and Marvel Database as 2006 by cover year."
+    },
+    {
+      "key": "02",
+      "series": "Books of Doom",
+      "volume_year": 2005,
+      "number": "2",
+      "issue_title": "Book Two",
+      "on_sale": "2005-12-14",
+      "cover_date": "2006-02",
+      "writers": [
+        "Ed Brubaker"
+      ],
+      "artists": [
+        "Pablo Raimondi (pencils)",
+        "Mark Farmer (inks)",
+        "Brian Reber (colors)",
+        "Rus Wooton (letters)",
+        "Paolo Rivera (painted cover)"
+      ],
+      "role": "core",
+      "reading_order": 3,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/3125/books_of_doom_2005_2",
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_2",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.comics.org/issue/273268/",
+        "http://web.archive.org/web/20051214234457/http://www.comiclist.com:80/new.html"
+      ],
+      "note": "GCD prints the title as The Books of Doom--Book Two. Marvel.com, Marvel Database and ComicList's new-release list agree on the date."
+    },
+    {
+      "key": "03",
+      "series": "Books of Doom",
+      "volume_year": 2005,
+      "number": "3",
+      "issue_title": "Book Three",
+      "on_sale": "2006-01-25",
+      "cover_date": "2006-03",
+      "writers": [
+        "Ed Brubaker"
+      ],
+      "artists": [
+        "Pablo Raimondi (pencils)",
+        "Mark Farmer (inks)",
+        "Brian Reber (colors)",
+        "Rus Wooton (letters)",
+        "Paolo Rivera (painted cover)"
+      ],
+      "role": "core",
+      "reading_order": 4,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/3350/books_of_doom_2005_3",
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_3",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.comics.org/issue/273269/",
+        "http://web.archive.org/web/20060127015300/http://www.comiclist.com:80/new.html"
+      ],
+      "note": "GCD prints the title as The Books of Doom -- Book Three. Marvel.com, Marvel Database and ComicList's new-release list agree on the date."
+    },
+    {
+      "key": "04",
+      "series": "Books of Doom",
+      "volume_year": 2005,
+      "number": "4",
+      "issue_title": "Book Four",
+      "on_sale": "2006-03-01",
+      "cover_date": "2006-04",
+      "writers": [
+        "Ed Brubaker"
+      ],
+      "artists": [
+        "Pablo Raimondi (pencils)",
+        "Mark Farmer (inks)",
+        "Andrew Hennessy (inks)",
+        "Brian Reber (colors)",
+        "Rus Wooton (letters)",
+        "Paolo Rivera (painted cover)"
+      ],
+      "role": "core",
+      "reading_order": 5,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/3466/books_of_doom_2005_4",
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_4",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.comics.org/issue/273270/"
+      ],
+      "note": "GCD prints the title as The Books of Doom -- Book Four. Two inkers per GCD and Marvel.com; Marvel Database lists only Farmer."
+    },
+    {
+      "key": "05",
+      "series": "Books of Doom",
+      "volume_year": 2005,
+      "number": "5",
+      "issue_title": "Book Five",
+      "on_sale": "2006-03-29",
+      "cover_date": "2006-05",
+      "writers": [
+        "Ed Brubaker"
+      ],
+      "artists": [
+        "Pablo Raimondi (pencils)",
+        "Andrew Hennessy (inks)",
+        "Robin Riggs (inks)",
+        "Brian Reber (colors)",
+        "Rus Wooton (letters)",
+        "Paolo Rivera (painted cover)"
+      ],
+      "role": "core",
+      "reading_order": 6,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/3883/books_of_doom_2005_5",
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_5",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.comics.org/issue/273271/"
+      ],
+      "note": "GCD prints the title as The Books of Doom -- Book Five. Two inkers per GCD and Marvel.com; Marvel Database lists only Hennessy. A real two-month gap follows before #6."
+    },
+    {
+      "key": "06",
+      "series": "Books of Doom",
+      "volume_year": 2005,
+      "number": "6",
+      "issue_title": "Book Six",
+      "on_sale": "2006-05-31",
+      "cover_date": "2006-06",
+      "writers": [
+        "Ed Brubaker"
+      ],
+      "artists": [
+        "Pablo Raimondi (pencils)",
+        "Andrew Hennessy (inks)",
+        "Brian Reber (colors)",
+        "Rus Wooton (letters)",
+        "Paolo Rivera (painted cover)"
+      ],
+      "role": "core",
+      "reading_order": 7,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/4033/books_of_doom_2005_6",
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_6",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.comics.org/issue/273272/"
+      ],
+      "note": "GCD prints the title as The Books of Doom -- Book Six."
+    }
+  ],
+  "story_beats": [
+    {
+      "id": "bod-01-b01",
+      "issue": "01",
+      "text": "In the present, Doctor Doom tells his life story to an interviewer the reader never sees, claiming he can remember all the way back to the womb. The book keeps cutting to filmed interviews with people from his past, and they do not always agree with him.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "doom",
+        "reporter"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_1",
+        "https://comicsarcheology.com/index.php/2021/04/24/books-of-doom-1/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "sets_up": [
+        "bod-06-b05"
+      ]
+    },
+    {
+      "id": "bod-01-b02",
+      "issue": "01",
+      "text": "The Baron's soldiers keep hounding Victor's Romani clan. His father Werner treats the sick with medicine, while his mother Cynthia, over Werner's objections, reaches for power through a demon and dark spells.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "royal-army",
+        "zefiro",
+        "werner",
+        "cynthia",
+        "demon",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_1",
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://en.wikipedia.org/wiki/Doctor_Doom",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ]
+    },
+    {
+      "id": "bod-01-b03",
+      "issue": "01",
+      "text": "Cynthia takes the demon's power to hit back at the Baron's soldiers and kills many of them, but every child in the nearby village dies too. Villagers chase her into the woods, a soldier of the Baron cuts her down, and Werner reaches her only to say goodbye. A witness later tells the reader her dying wish, that Werner keep their son away from magic. Victor, about four, knows this part only second-hand.",
+      "kinds": [
+        "death",
+        "feat",
+        "reveal",
+        "set_piece"
+      ],
+      "picture": "Cynthia hurls demon fire at the Baron's soldiers above a village",
+      "cast": [
+        "cynthia",
+        "royal-army",
+        "werner",
+        "demon",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_1",
+        "https://comicsarcheology.com/index.php/2021/04/24/books-of-doom-1/",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://en.wikipedia.org/wiki/Doctor_Doom",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://www.youtube.com/watch?v=3g3uC58lpRE",
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/06/02/books-of-doom-6/"
+      ],
+      "sets_up": [
+        "bod-01-b06",
+        "bod-05-b01",
+        "bod-06-b03",
+        "bod-06-b04"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Cynthia casting the demon's power at the soldiers; check the panel for gore before use"
+        }
+      ],
+      "safe_framing": "Show the spell's glow and the empty village afterwards; never the children."
+    },
+    {
+      "id": "bod-01-b04",
+      "issue": "01",
+      "text": "At the burial the scared clan blames Werner, and Boris, who will one day serve Doom, proposes that father and son go their own way. Victor, just past four, warns that if they are sent off he will grow up as dangerous as his mother and come back for them. The clan gives in, and the two stay.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "zefiro",
+        "werner",
+        "boris"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_1",
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/04/24/books-of-doom-1/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://marvel.fandom.com/wiki/Boris_Karela_(Earth-616)",
+        "https://www.youtube.com/watch?v=_DFjfDXxFpI"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The small boy facing the clan elders at his mother's grave"
+        }
+      ]
+    },
+    {
+      "id": "bod-01-b05",
+      "issue": "01",
+      "text": "Years later the Baron summons Werner to treat his wife's cancer. She dies anyway, the Baron blames Werner, and as autumn ends father and son run into the Latverian Alps with soldiers behind them. Werner wraps Victor in his own coat and holds him through a freezing night, and Victor wakes in his father's frozen grip. Werner is still alive when Boris and the clan find them, dies soon after with a few whispered words, and the Baron's men take his body.",
+      "kinds": [
+        "death",
+        "set_piece"
+      ],
+      "picture": "Werner wraps young Victor in his coat on a frozen mountainside at night",
+      "cast": [
+        "werner",
+        "doom",
+        "vladimir",
+        "boris",
+        "royal-army"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_1",
+        "https://comicsarcheology.com/index.php/2021/04/24/books-of-doom-1/",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://marvel.fandom.com/wiki/Boris_Karela_(Earth-616)",
+        "https://www.youtube.com/watch?v=_DFjfDXxFpI"
+      ],
+      "sets_up": [
+        "bod-04-b03",
+        "bod-06-b02"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Werner holding Victor in the snow; Victor waking in his father's arms"
+        }
+      ]
+    },
+    {
+      "id": "bod-01-b06",
+      "issue": "01",
+      "text": "Back with the clan at about eleven, Victor opens his mother's chest of spell books and sets out to free her soul from the demon. When magic keeps failing him, he turns to science and masters it.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "valeria",
+        "boris",
+        "cynthia",
+        "demon"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_1",
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2",
+        "https://comicsarcheology.com/index.php/2021/04/24/books-of-doom-1/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "sets_up": [
+        "bod-02-b02"
+      ],
+      "pays_off": [
+        "bod-01-b03"
+      ]
+    },
+    {
+      "id": "bod-01-b07",
+      "issue": "01",
+      "text": "By sixteen Victor leads the clan's hit-and-run raids on the Baron's troops, using weapons he invented. One night a soldier catches him alone with no weapon, and Victor strangles him: his first kill. His hands are still shaking the next morning, when an American general arrives.",
+      "kinds": [
+        "turn",
+        "feat",
+        "death"
+      ],
+      "cast": [
+        "doom",
+        "royal-army",
+        "zefiro"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_1",
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/04/24/books-of-doom-1/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "sets_up": [
+        "bod-02-b03"
+      ],
+      "safe_framing": "Cut away on the grab; show the shaking hands the next morning instead.",
+      "counterpoint": "It is a desperate fight with bare hands after he was caught unarmed, not a show of power."
+    },
+    {
+      "id": "bod-01-b08",
+      "issue": "01",
+      "text": "The American, General Masterson, offers money and an education in the United States in return for weapons work. Victor accepts, mostly to get away; the US military, not a school, is paying for his studies.",
+      "kinds": [
+        "turn",
+        "reveal"
+      ],
+      "cast": [
+        "doom",
+        "masterson"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_1",
+        "https://comicsarcheology.com/index.php/2021/04/24/books-of-doom-1/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.marvel.com/comics/issue/3125/books_of_doom_2005_2",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "sets_up": [
+        "bod-02-b01"
+      ]
+    },
+    {
+      "id": "bod-02-b01",
+      "issue": "02",
+      "text": "At State University the army gives Victor a private room with a hidden lab. He argues with a physics professor about other dimensions, Reed Richards backs him and suggests they share a dorm, and Victor coldly says no. Ben Grimm turns up at a later party as the campus football star.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "doom",
+        "reed",
+        "ben",
+        "state-university"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/04/30/books-of-doom-2/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.marvel.com/comics/issue/3125/books_of_doom_2005_2",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ]
+    },
+    {
+      "id": "bod-02-b02",
+      "issue": "02",
+      "text": "For the army he builds combat robots, an early time platform and a stealth bomb, and keeps his best ideas to himself. In secret he builds a machine meant to reach his mother's soul.",
+      "kinds": [
+        "setup",
+        "feat"
+      ],
+      "cast": [
+        "doom",
+        "kurtz",
+        "masterson",
+        "hell-machine"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/04/30/books-of-doom-2/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "counterpoint": "He builds all of it with the army's money and in the army's lab."
+    },
+    {
+      "id": "bod-02-b03",
+      "issue": "02",
+      "text": "After a party near the end of his junior year, Victor nearly strangles a student, Sandy Bidwell, moments after she kisses him, and stops only when he remembers the soldier he killed. His lab assistant Kurtz later says she tried to press charges, but the school and the army hushed it up and she was pushed out.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "sandy",
+        "kurtz"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/04/30/books-of-doom-2/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_2"
+      ],
+      "pays_off": [
+        "bod-01-b07"
+      ],
+      "safe_framing": "Keep the attack off screen; narrate it from Kurtz's account."
+    },
+    {
+      "id": "bod-02-b04",
+      "issue": "02",
+      "text": "Reed wanders into Victor's room, reads his notes and says some of the equations make no sense to him. He never warns of a mistake. Victor orders him out.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "reed"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://comicsarcheology.com/index.php/2021/04/30/books-of-doom-2/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "sets_up": [
+        "bod-04-b03"
+      ]
+    },
+    {
+      "id": "bod-02-b05",
+      "issue": "02",
+      "text": "Victor runs the machine and, for a while, it works: he crosses into Hell and finds his mother, who begs him to run and forget her. Then the demon touches him and the device explodes. Kurtz, who threw the switch and lost an eye, later says the blast did not come at once.",
+      "kinds": [
+        "reveal",
+        "feat",
+        "turn",
+        "set_piece"
+      ],
+      "picture": "Victor steps through his machine's gate into Hell as his mother reaches out",
+      "cast": [
+        "doom",
+        "cynthia",
+        "demon",
+        "kurtz",
+        "hell-machine",
+        "hell"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/04/30/books-of-doom-2/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "sets_up": [
+        "bod-04-b03",
+        "bod-04-b04"
+      ],
+      "pays_off": [
+        "bod-01-b06"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Victor inside the gate facing his mother, then the blast in the lab"
+        }
+      ],
+      "counterpoint": "The machine worked; the demon ended the trip with a single touch."
+    },
+    {
+      "id": "bod-02-b06",
+      "issue": "02",
+      "text": "Face bandaged, he is expelled by the dean (Herbert Eagle in Marvel Database). General Masterson still wants him, but a week later, before the army can lock him up, Victor makes every weapon he built for them destroy itself and disappears.",
+      "kinds": [
+        "aftermath",
+        "feat"
+      ],
+      "cast": [
+        "doom",
+        "eagle",
+        "masterson"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/04/30/books-of-doom-2/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ]
+    },
+    {
+      "id": "bod-03-b01",
+      "issue": "03",
+      "text": "Still bandaged, Victor drifts across Europe and settles in a basement in Prague, where his mother in Hell haunts him every night. He keeps chasing off Otto, a drunk who sleeps on his steps.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "doom",
+        "otto",
+        "prague",
+        "cynthia"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_3",
+        "https://comicsarcheology.com/index.php/2021/05/06/books-of-doom-3/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://www.youtube.com/watch?v=3g3uC58lpRE"
+      ]
+    },
+    {
+      "id": "bod-03-b02",
+      "issue": "03",
+      "text": "KGB agents from Department X try to recruit him, then turn to threats. He does not fight them; he scares them off with one of his devices and warns that their next meeting will leave someone dead.",
+      "kinds": [
+        "fight",
+        "feat"
+      ],
+      "cast": [
+        "doom",
+        "kgb"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/05/06/books-of-doom-3/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "counterpoint": "He frightens them off with a device; he never beats them hand to hand."
+    },
+    {
+      "id": "bod-03-b03",
+      "issue": "03",
+      "text": "Months later Valeria finds him in Prague. The clan spent what money it had to send her after Cristos, their fortune-teller, claimed a vision of where Victor was. With her there the nightmares stop and they fall in love again, but she wants him to come home. The vision was a set-up: the Baron and the Soviets used Cristos to send her, which he admits once the trap is sprung.",
+      "kinds": [
+        "turn",
+        "reveal"
+      ],
+      "cast": [
+        "valeria",
+        "doom",
+        "cristos",
+        "zefiro",
+        "vladimir",
+        "kgb"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://comicsarcheology.com/index.php/2021/05/06/books-of-doom-3/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://www.youtube.com/watch?v=_DFjfDXxFpI"
+      ]
+    },
+    {
+      "id": "bod-03-b04",
+      "issue": "03",
+      "text": "The KGB grab Valeria to force Victor into their service. A flower the drunk gave her becomes a shield around her and his magic cuts the agents down, but he is shot. Dying, Otto reveals he is a monk from a hidden Tibetan temple whose prophecy tells of a broken man with a hidden face who will master their secrets, and he tells Victor to find them.",
+      "kinds": [
+        "fight",
+        "feat",
+        "death",
+        "reveal",
+        "set_piece"
+      ],
+      "picture": "A glowing flower shield wraps Valeria as KGB agents fall around her",
+      "cast": [
+        "otto",
+        "valeria",
+        "kgb",
+        "doom",
+        "monks"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/05/06/books-of-doom-3/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_3",
+        "https://www.youtube.com/watch?v=3g3uC58lpRE"
+      ],
+      "sets_up": [
+        "bod-04-b02"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The flower opening into a shield around Valeria"
+        }
+      ],
+      "safe_framing": "Show the shield's light and the fallen agents at a distance; Otto dies quietly.",
+      "counterpoint": "Victor does not beat these agents; Otto's magic does."
+    },
+    {
+      "id": "bod-03-b05",
+      "issue": "03",
+      "text": "Victor will not go home with Valeria and leaves for Tibet alone.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "valeria"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://comicsarcheology.com/index.php/2021/05/06/books-of-doom-3/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "sets_up": [
+        "bod-05-b03"
+      ]
+    },
+    {
+      "id": "bod-04-b01",
+      "issue": "04",
+      "text": "Guided by a parchment some 600 years old, he climbs for months with gadgets of his own design, starving and hearing the demon in the wind. A yeti attacks; he kills it and wears its pelt (Marvel Database adds that he ate its meat).",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Bandaged Victor fights a yeti in a Himalayan blizzard",
+      "cast": [
+        "doom",
+        "yeti",
+        "demon"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/05/15/books-of-doom-4/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://www.youtube.com/watch?v=_DFjfDXxFpI"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Victor and the yeti in the snow, then Victor climbing on in its pelt"
+        }
+      ],
+      "counterpoint": "The climb nearly kills him; he collapses at the temple gate soon after."
+    },
+    {
+      "id": "bod-04-b02",
+      "issue": "04",
+      "text": "Near death, he collapses at the temple gate and the monks nurse him; he wakes a week later, healed. The monks already blend sorcery with machines, and within five years he has outgrown every one of them and they bow to him as their master.",
+      "kinds": [
+        "turn",
+        "feat"
+      ],
+      "cast": [
+        "doom",
+        "monks",
+        "larin",
+        "monastery"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/05/15/books-of-doom-4/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "pays_off": [
+        "bod-03-b04"
+      ],
+      "counterpoint": "He arrived half dead and needed the monks to save him."
+    },
+    {
+      "id": "bod-04-b03",
+      "issue": "04",
+      "text": "On viewing screens he builds at the temple he learns that the Baron, the man behind his parents' deaths, now sits on Latveria's throne. Then a TV report praises Dr. Reed Richards for his space-travel work. Victor decides Reed was an army plant who sabotaged his machine, and from then on the monks must call him Doctor Doom; the series never shows him earning a doctorate.",
+      "kinds": [
+        "reveal",
+        "turn",
+        "set_piece"
+      ],
+      "picture": "Victor glares at a temple screen showing Reed Richards praised on TV",
+      "cast": [
+        "doom",
+        "reed",
+        "vladimir",
+        "monks"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://comicsarcheology.com/index.php/2021/05/15/books-of-doom-4/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2",
+        "https://comicsarcheology.com/index.php/2021/05/29/books-of-doom-5/",
+        "https://shallowreaders.wordpress.com/2015/02/21/review-books-of-doom-by-ed-brubaker/"
+      ],
+      "pays_off": [
+        "bod-01-b05",
+        "bod-02-b04",
+        "bod-02-b05"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The temple viewing screen with Reed on it, and Victor watching"
+        }
+      ]
+    },
+    {
+      "id": "bod-04-b04",
+      "issue": "04",
+      "text": "He designs armor lined with adaptive technology and sealed by an enchantment against the demon, to keep the nightmares out and the world away, and the monks forge it. When the mask is ready they bring it to him and he puts it on. Nothing in the issue says the mask was still hot.",
+      "kinds": [
+        "climax",
+        "set_piece"
+      ],
+      "picture": "Monks bring the finished iron mask to Victor in their temple",
+      "cast": [
+        "doom",
+        "monks",
+        "doom-mask",
+        "demon"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/05/15/books-of-doom-4/",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://shallowreaders.wordpress.com/2015/02/21/review-books-of-doom-by-ed-brubaker/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "pays_off": [
+        "bod-02-b05"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The monks carrying in the mask, and Victor putting it on"
+        }
+      ]
+    },
+    {
+      "id": "bod-04-b05",
+      "issue": "04",
+      "text": "Doom flies home to Latveria on a flying machine he built, taking one monk, Larin, with him.",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "doom",
+        "larin",
+        "latveria"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ]
+    },
+    {
+      "id": "bod-05-b01",
+      "issue": "05",
+      "text": "Back home, Doom kills the guards of a prison work gang and frees the prisoners so they will spread the word that he has returned. With Larin he builds a robot army in an abandoned castle above the empty village where his mother's spell killed the children.",
+      "kinds": [
+        "fight",
+        "feat"
+      ],
+      "cast": [
+        "doom",
+        "royal-army",
+        "larin"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/05/29/books-of-doom-5/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "pays_off": [
+        "bod-01-b03"
+      ],
+      "safe_framing": "Show the freed prisoners running, not the guards falling."
+    },
+    {
+      "id": "bod-05-b02",
+      "issue": "05",
+      "text": "He has Boris gather the clan elders and orders them to send riders across the country with hologram projectors that show his work. Gustav points out that the king has Russian backing. Torvalt, who played at Victor's parents' wedding, says Doom only wants the crown for himself; Doom kills him on the spot and makes the clan bury him. The rest obey.",
+      "kinds": [
+        "death",
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "boris",
+        "torvalt",
+        "gustav",
+        "zefiro"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/05/29/books-of-doom-5/",
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_5",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "safe_framing": "Cut on the strike and hold on the burial."
+    },
+    {
+      "id": "bod-05-b03",
+      "issue": "05",
+      "text": "Valeria comes to see what he has become and is horrified; she tells him the armor is just a stronger wall between him and the world. Larin sees her out, and days later Doom has her uncle smuggle her abroad, away from the coming war.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "valeria",
+        "doom",
+        "larin"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/05/29/books-of-doom-5/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "pays_off": [
+        "bod-03-b05"
+      ]
+    },
+    {
+      "id": "bod-05-b04",
+      "issue": "05",
+      "text": "The revolt spreads as Doom's robots, rebels and deserting soldiers drive the king's men out of town after town, and Doom paces the war so Latverians see one of their own rising. A messenger brings the king a hologram of Doom offering surrender or death, and the king refuses. Doom's robots then cut the king's Soviet supply line.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Doom's robots and Latverian rebels drive royal soldiers out of a town",
+      "cast": [
+        "doom",
+        "rebels",
+        "royal-army",
+        "vladimir"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/05/29/books-of-doom-5/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://comicsarcheology.com/index.php/2021/06/02/books-of-doom-6/"
+      ],
+      "sets_up": [
+        "bod-06-b01"
+      ],
+      "counterpoint": "The army is robots plus rebels and deserters, and Larin helped build the robots."
+    },
+    {
+      "id": "bod-06-b01",
+      "issue": "06",
+      "text": "Doom's forces win a hard battle in the Tammenek Valley, and captured royal soldiers ask to join him and carry word back to the king's army. As his army gathers outside the capital, the king gets his sons Rudolfo and Zorba out of the city. At dawn the king orders the attack, but his own troops will not move and step aside to let Doom through, so the last battle never happens.",
+      "kinds": [
+        "climax",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "At dawn, royal soldiers lower their weapons and part to let Doom through",
+      "cast": [
+        "doom",
+        "royal-army",
+        "vladimir",
+        "rudolfo",
+        "zorba"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/06/02/books-of-doom-6/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.cbr.com/books-of-doom-6-review/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_6"
+      ],
+      "pays_off": [
+        "bod-05-b04"
+      ],
+      "counterpoint": "The capital falls without a fight, but only after a real battle in the Tammenek Valley."
+    },
+    {
+      "id": "bod-06-b02",
+      "issue": "06",
+      "text": "Doom walks through the capital, then uses a short-range flying device to burst into the cathedral, where the king is trying to escape through a tunnel under the church. Doom strangles him and takes the king's cape for himself.",
+      "kinds": [
+        "death",
+        "set_piece"
+      ],
+      "picture": "Doom bursts into a cathedral as the fleeing king reaches a hidden tunnel",
+      "cast": [
+        "doom",
+        "vladimir"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/06/02/books-of-doom-6/",
+        "https://www.cbr.com/books-of-doom-6-review/",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://marvel.fandom.com/wiki/Vladimir_Fortunov_(Earth-616)"
+      ],
+      "pays_off": [
+        "bod-01-b05"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Doom crashing into the cathedral; the king at the tunnel mouth"
+        }
+      ],
+      "safe_framing": "Cut on the grab; end on Doom fastening the king's cape."
+    },
+    {
+      "id": "bod-06-b03",
+      "issue": "06",
+      "text": "Within a week his robots tear down the king's castle, and the town where his mother fell becomes the new capital. Doom is crowned king of Latveria.",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "doom",
+        "doomstadt",
+        "latveria"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://comicsarcheology.com/index.php/2021/06/02/books-of-doom-6/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ],
+      "pays_off": [
+        "bod-01-b03"
+      ]
+    },
+    {
+      "id": "bod-06-b04",
+      "issue": "06",
+      "text": "Doom calls up the demon, who is never named in the series, and takes a deal: one night each year to fight for his mother's soul. Every loss will turn his people further against him, and even a win only sends her soul somewhere he can never follow. The narration ties the yearly ritual to the season's storms; Midsummer's Eve is never mentioned.",
+      "kinds": [
+        "turn",
+        "set_piece"
+      ],
+      "picture": "Newly crowned Doom stands face to face with the summoned demon",
+      "cast": [
+        "doom",
+        "demon",
+        "cynthia"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/06/02/books-of-doom-6/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://www.youtube.com/watch?v=_DFjfDXxFpI"
+      ],
+      "pays_off": [
+        "bod-01-b03",
+        "bod-02-b05"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Doom and the demon striking the bargain"
+        }
+      ]
+    },
+    {
+      "id": "bod-06-b05",
+      "issue": "06",
+      "text": "Back in the present, the interviewer, a reporter, asks to see the face under the mask. Behind it is machinery: she has been talking to a Doombot that holds Doom's memories and once ruled in his place. Boris, who arranged the interview and her access to the witnesses, all of them Doom's prisoners, then locks her in the dungeon.",
+      "kinds": [
+        "reveal",
+        "set_piece"
+      ],
+      "picture": "The reporter stares as the raised mask shows machinery, not a face",
+      "cast": [
+        "doombot",
+        "reporter",
+        "boris"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://comicsarcheology.com/index.php/2021/06/02/books-of-doom-6/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://thecriticaleye.me/2014/03/22/books-of-doom/",
+        "https://www.cbr.com/books-of-doom-6-review/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://www.youtube.com/watch?v=_DFjfDXxFpI"
+      ],
+      "pays_off": [
+        "bod-01-b01"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The mask coming up on machinery, and the reporter's reaction"
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "id": "doom",
+      "kind": "character",
+      "on_air_name": "Doctor Doom",
+      "version": "Earth-616 Victor von Doom, from early childhood to his coronation",
+      "aliases": [
+        "Victor von Doom",
+        "Victor"
+      ],
+      "household_name": "Doctor Doom",
+      "wants": "To pull his mother's soul out of Hell, and to take Latveria from the men who wrecked his family.",
+      "look": "Unmasked, then bandaged after #2 and wrapped in a yeti pelt in #4; monk-forged armor and mask from #4; the dead king's cape from #6.",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      },
+      "note": "Robert Downey Jr. plays Doom in Avengers: Doomsday (2026). The Doom telling this story turns out to be a Doombot (#6)."
+    },
+    {
+      "id": "doombot",
+      "kind": "character",
+      "on_air_name": "the Doombot",
+      "version": "Earth-616 Doombot that holds Doom's memories; the narrator of the present-day frame",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Doctor Doom",
+        "link": "a robot double of Doctor Doom that holds his memories"
+      },
+      "note": "Revealed in #6. Boris says it once ruled Latveria while the real Doom was away."
+    },
+    {
+      "id": "cynthia",
+      "kind": "character",
+      "on_air_name": "Cynthia von Doom",
+      "version": "Earth-616, Victor's mother, a Romani sorceress",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Doctor Doom",
+        "link": "Doctor Doom's mother"
+      },
+      "wants": "Power enough to strike back at the Baron's soldiers.",
+      "note": "Her soul in Hell drives the whole series. Other comics later free it (Triumph and Torment, 1989), but she stays dead."
+    },
+    {
+      "id": "werner",
+      "kind": "character",
+      "on_air_name": "Werner von Doom",
+      "version": "Earth-616, Victor's father, the clan's healer",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Doctor Doom",
+        "link": "Doctor Doom's father"
+      }
+    },
+    {
+      "id": "valeria",
+      "kind": "character",
+      "on_air_name": "Valeria",
+      "version": "Earth-616 Valeria (von Frazen in Marvel Database), Victor's childhood love",
+      "aliases": [
+        "Valeria von Frazen"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Doctor Doom",
+        "link": "Doctor Doom's first love"
+      },
+      "note": "Not the Valeria of Avengers: Doomsday, a film version who is Doom's late wife. Doom later kills this Valeria in Unthinkable (2003). Her tie to Boris differs by source; see the canon cautions."
+    },
+    {
+      "id": "boris",
+      "kind": "character",
+      "on_air_name": "Boris",
+      "version": "Earth-616 Boris (Karela in Marvel Database), a clan elder and later Doom's loyal servant",
+      "aliases": [
+        "Boris Karela"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Doctor Doom",
+        "link": "Doctor Doom's loyal servant"
+      },
+      "note": "Proposes the split with Werner in #1, gathers the elders for Doom in #5, arranges the interview and jails the reporter in #6."
+    },
+    {
+      "id": "reed",
+      "kind": "character",
+      "on_air_name": "Reed Richards",
+      "version": "Earth-616 Reed Richards, a college student, later Mister Fantastic",
+      "aliases": [
+        "Mister Fantastic"
+      ],
+      "household_name": "Reed Richards",
+      "note": "Pedro Pascal plays Reed in the MCU. Not on the Multiverse What Ifs hook list as of Dec 26, 2026."
+    },
+    {
+      "id": "ben",
+      "kind": "character",
+      "on_air_name": "Ben Grimm",
+      "version": "Earth-616 Ben Grimm, the campus football star, later the Thing",
+      "aliases": [
+        "the Thing"
+      ],
+      "household_name": "the Thing",
+      "note": "Small role in #2."
+    },
+    {
+      "id": "demon",
+      "kind": "character",
+      "on_air_name": "the demon",
+      "version": "Earth-616 Mephisto, never named in Books of Doom",
+      "aliases": [
+        "Mephisto"
+      ],
+      "household_name": null,
+      "note": "Triumph and Torment (1989) and other comics identify him as Mephisto. In this series he has no name, so a Comics Lane Truth script says the demon."
+    },
+    {
+      "id": "vladimir",
+      "kind": "character",
+      "on_air_name": "King Vladimir",
+      "version": "Earth-616 Vladimir Fortunov, the Baron and later King of Latveria",
+      "aliases": [
+        "the Baron",
+        "Vladimir Fortunov"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Doctor Doom",
+        "link": "the king Doctor Doom overthrew"
+      },
+      "note": "Called only the Baron in #1 and king by #4. The surname Fortunov comes from Marvel Database and later comics."
+    },
+    {
+      "id": "larin",
+      "kind": "character",
+      "on_air_name": "Larin",
+      "version": "Earth-616 monk of the Himalayan order",
+      "note": "Follows Doom home and helps build the robot army."
+    },
+    {
+      "id": "otto",
+      "kind": "character",
+      "on_air_name": "Otto",
+      "version": "Earth-616 monk posing as a drunk in Prague",
+      "note": "Named in the dialogue of #3 and in Marvel's Recap."
+    },
+    {
+      "id": "kurtz",
+      "kind": "character",
+      "on_air_name": "Daniel Kurtz",
+      "version": "Victor's college lab assistant and a present-day witness",
+      "note": "Threw the switch on the Hell machine and lost an eye in the blast."
+    },
+    {
+      "id": "masterson",
+      "kind": "character",
+      "on_air_name": "General Masterson",
+      "version": "US Army officer who recruits Victor"
+    },
+    {
+      "id": "cristos",
+      "kind": "character",
+      "on_air_name": "Cristos",
+      "version": "Cristos Malachi, the Zefiro fortune-teller",
+      "aliases": [
+        "Cristos Malachi"
+      ],
+      "note": "His false vision sends Valeria to Prague. He admits the Baron and the Soviets leaned on him; Marvel Database says the KGB paid him."
+    },
+    {
+      "id": "reporter",
+      "kind": "character",
+      "on_air_name": "the reporter",
+      "version": "Unnamed journalist who conducts the interview",
+      "aliases": [
+        "the interviewer"
+      ]
+    },
+    {
+      "id": "rudolfo",
+      "kind": "character",
+      "on_air_name": "Rudolfo",
+      "version": "Earth-616 son of King Vladimir",
+      "note": "Sent to safety in #6; later a rival for Doom's throne."
+    },
+    {
+      "id": "zorba",
+      "kind": "character",
+      "on_air_name": "Zorba",
+      "version": "Earth-616 son of King Vladimir",
+      "note": "Sent to safety in #6; later a rival for Doom's throne."
+    },
+    {
+      "id": "torvalt",
+      "kind": "character",
+      "on_air_name": "Torvalt",
+      "version": "Earth-616 Zefiro elder",
+      "note": "Played at Victor's parents' wedding. Marvel Database spells it Torvalt; a reading of the issue sounds like Thorvald, so check the lettering."
+    },
+    {
+      "id": "gustav",
+      "kind": "character",
+      "on_air_name": "Gustav",
+      "version": "Zefiro clan elder"
+    },
+    {
+      "id": "sandy",
+      "kind": "character",
+      "on_air_name": "Sandy Bidwell",
+      "version": "A student at State University"
+    },
+    {
+      "id": "eagle",
+      "kind": "character",
+      "on_air_name": "the dean",
+      "version": "The college dean, named Herbert Eagle in Marvel Database",
+      "aliases": [
+        "Herbert Eagle"
+      ]
+    },
+    {
+      "id": "yeti",
+      "kind": "character",
+      "on_air_name": "the yeti",
+      "version": "A yeti on the Himalayan climb"
+    },
+    {
+      "id": "monks",
+      "kind": "team",
+      "on_air_name": "the monks",
+      "version": "The hidden Himalayan order that blends sorcery with machines",
+      "aliases": [
+        "Monks of Doom"
+      ],
+      "note": "Marvel Database calls them the Monks of Doom; they forge Doom's armor."
+    },
+    {
+      "id": "zefiro",
+      "kind": "team",
+      "on_air_name": "the clan",
+      "version": "Victor's travelling Romani clan",
+      "aliases": [
+        "Zefiro clan",
+        "Zefiro"
+      ],
+      "note": "The name Zefiro comes from Marvel Database."
+    },
+    {
+      "id": "royal-army",
+      "kind": "team",
+      "on_air_name": "the king's army",
+      "version": "Latveria's soldiers under the Baron, later King Vladimir",
+      "aliases": [
+        "the Baron's soldiers",
+        "the king's guards"
+      ],
+      "note": "They hound the clan, then desert to Doom in #5 and #6."
+    },
+    {
+      "id": "rebels",
+      "kind": "team",
+      "on_air_name": "the rebels",
+      "version": "Latverians who rise with Doom in #5"
+    },
+    {
+      "id": "kgb",
+      "kind": "team",
+      "on_air_name": "the KGB",
+      "version": "Soviet secret police of Department X",
+      "note": "Try to recruit Victor in #3, use the fortune-teller to lure Valeria and take her hostage."
+    },
+    {
+      "id": "latveria",
+      "kind": "place",
+      "on_air_name": "Latveria",
+      "version": "Small European kingdom Doom comes from and ends up ruling",
+      "note": "#1 calls the mountains above the clan's camp the Latverian Alps; the 1964 annual says the Bavarian Alps; the 2024 Marvel Encyclopedia puts Latveria in the Balkans, per Wikipedia."
+    },
+    {
+      "id": "prague",
+      "kind": "place",
+      "on_air_name": "Prague",
+      "version": "Where Victor hides out in #3",
+      "note": "Marvel Database's character page says France; the issue's landmarks, Comics Archeology and Marvel's Recap say Prague."
+    },
+    {
+      "id": "monastery",
+      "kind": "place",
+      "on_air_name": "the hidden temple",
+      "version": "The Himalayan temple of the monks"
+    },
+    {
+      "id": "hell",
+      "kind": "place",
+      "on_air_name": "Hell",
+      "version": "The demon's realm, where Cynthia's soul is held"
+    },
+    {
+      "id": "doomstadt",
+      "kind": "place",
+      "on_air_name": "the new capital",
+      "version": "The town where Cynthia fell, made Latveria's capital in #6",
+      "aliases": [
+        "Doomstadt"
+      ],
+      "note": "Only the name Doomstadt comes from Marvel Database; the move of the capital is in the issue."
+    },
+    {
+      "id": "state-university",
+      "kind": "place",
+      "on_air_name": "State University",
+      "version": "The American college Victor attends as cover for army weapons work",
+      "aliases": [
+        "Empire State University"
+      ],
+      "note": "Marvel Database's #2 page calls it Empire State University."
+    },
+    {
+      "id": "hell-machine",
+      "kind": "object",
+      "on_air_name": "the Hell machine",
+      "version": "Victor's college device for reaching his mother's soul"
+    },
+    {
+      "id": "doom-mask",
+      "kind": "object",
+      "on_air_name": "the mask",
+      "version": "Doom's iron mask and armor, forged by the monks in #4",
+      "aliases": [
+        "the iron mask",
+        "Doom's armor"
+      ]
+    }
+  ],
+  "world_rules": [
+    {
+      "id": "bod-rule-demon-price",
+      "issue": "01",
+      "rule": "Power taken from the demon carries a cost the taker does not choose: Cynthia's spell kills the soldiers she aimed at and every child in the village as well.",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_1",
+        "https://comicsarcheology.com/index.php/2021/04/24/books-of-doom-1/",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://en.wikipedia.org/wiki/Doctor_Doom",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://www.youtube.com/watch?v=3g3uC58lpRE"
+      ]
+    },
+    {
+      "id": "bod-rule-hell-machine",
+      "issue": "02",
+      "rule": "Science can reach the dead here: Victor's machine carries him into Hell to his mother's soul, and it holds until the demon touches him.",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/04/30/books-of-doom-2/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ]
+    },
+    {
+      "id": "bod-rule-prophecy",
+      "issue": "03",
+      "rule": "A hidden Tibetan order foretold a broken man with a hidden face who would master its secrets, and sent a monk disguised as a drunk to find Victor.",
+      "verification": "verified",
+      "sources": [
+        "https://comicsarcheology.com/index.php/2021/05/06/books-of-doom-3/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA"
+      ]
+    },
+    {
+      "id": "bod-rule-mask-ward",
+      "issue": "04",
+      "rule": "Doom's armor pairs adaptive technology with an enchantment against the demon; the mask exists to keep the demon's nightmares out, not only to hide a scar.",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/05/15/books-of-doom-4/",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://shallowreaders.wordpress.com/2015/02/21/review-books-of-doom-by-ed-brubaker/"
+      ]
+    },
+    {
+      "id": "bod-rule-yearly-contest",
+      "issue": "06",
+      "rule": "Doom may fight the demon for his mother's soul one night a year. Each loss turns his people further against him, and a win sends her soul where he can never follow, so the deal is built for him to lose.",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+        "https://comicsarcheology.com/index.php/2021/06/02/books-of-doom-6/",
+        "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+        "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/",
+        "https://www.youtube.com/watch?v=R5brjBgjrLA",
+        "https://www.youtube.com/watch?v=_DFjfDXxFpI"
+      ]
+    }
+  ],
+  "canon_cautions": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "risk": "Saying Reed warned Victor about a math error and the machine blew up because of it. The studio's Doom study pitches a What-If on that premise.",
+        "what_the_issues_show": "That is the 1964 telling: in Fantastic Four Annual #2 Reed points out a mistake. In Books of Doom #2 Reed only says some equations make no sense to him, and the machine works long enough for Victor to reach his mother before the demon's touch sets off the blast, which leaves Reed blameless.",
+        "issues": [
+          "ffa2",
+          "02"
+        ],
+        "do_not_say": "Victor ignored Reed's warning and the machine blew up.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2",
+          "https://comicsarcheology.com/index.php/2020/08/02/fantastic-four-annual-2-doom-origin/",
+          "https://comicsarcheology.com/index.php/2021/04/30/books-of-doom-2/",
+          "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+          "https://www.youtube.com/watch?v=R5brjBgjrLA"
+        ]
+      },
+      {
+        "risk": "Saying Doom ruined his face by putting the mask on red-hot.",
+        "what_the_issues_show": "The 1964 annual mentions the mask had not cooled, and John Byrne's Fantastic Four #278 made the hot mask the main damage. Books of Doom #4 drops it: the monks bring the mask when it is ready and nothing is said about heat. Marvel Database's character page cites #4 for the hot mask too; treat that as the outlier until a panel check. Brubaker said in 2005 he would never show the face, though #6 shows the Doombot's machine face.",
+        "issues": [
+          "ffa2",
+          "04"
+        ],
+        "do_not_say": "He put the mask on while it was still red-hot.",
+        "verification": "verified",
+        "sources": [
+          "https://comicsarcheology.com/index.php/2021/05/15/books-of-doom-4/",
+          "https://comicsarcheology.com/index.php/2020/08/02/fantastic-four-annual-2-doom-origin/",
+          "https://en.wikipedia.org/wiki/Doctor_Doom",
+          "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2",
+          "https://www.youtube.com/watch?v=R5brjBgjrLA"
+        ]
+      },
+      {
+        "risk": "Saying the king simply murdered Doom's innocent mother.",
+        "what_the_issues_show": "In #1 Cynthia makes the demon deal herself, and her spell kills soldiers and every child in the village. Villagers chase her and a soldier of the Baron kills her, so the regime strikes the blow, but only after her own spell; he is still the Baron then, not king. The 1964 annual only has Victor blaming the king for both parents.",
+        "issues": [
+          "01",
+          "ffa2"
+        ],
+        "do_not_say": "The king murdered Doom's innocent mother.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_1",
+          "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2",
+          "https://en.wikipedia.org/wiki/Doctor_Doom",
+          "https://comicsarcheology.com/index.php/2021/04/24/books-of-doom-1/",
+          "https://www.youtube.com/watch?v=R5brjBgjrLA"
+        ]
+      },
+      {
+        "risk": "Saying a university dean spotted Victor's genius and gave him a scholarship.",
+        "what_the_issues_show": "That is the 1964 version. In Books of Doom #1-2 a US Army general recruits him, and the government pays for school in return for weapons work.",
+        "issues": [
+          "ffa2",
+          "01",
+          "02"
+        ],
+        "do_not_say": "A dean gave Victor a scholarship.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2",
+          "https://comicsarcheology.com/index.php/2021/04/24/books-of-doom-1/",
+          "https://www.marvel.com/comics/issue/3125/books_of_doom_2005_2",
+          "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186"
+        ]
+      },
+      {
+        "risk": "Treating Books of Doom as Doom's own true account of his life.",
+        "what_the_issues_show": "The narrator turns out to be a Doombot, the witnesses are prisoners in Doom's dungeon, Boris set up the whole interview, and the witnesses sometimes contradict the narrator. The series is a deliberately unreliable, self-serving version.",
+        "issues": [
+          "01",
+          "06"
+        ],
+        "do_not_say": "This is Doom's true story, in his own words.",
+        "verification": "verified",
+        "sources": [
+          "https://comicsarcheology.com/index.php/2021/06/02/books-of-doom-6/",
+          "https://comicsarcheology.com/index.php/2021/04/24/books-of-doom-1/",
+          "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+          "https://www.youtube.com/watch?v=R5brjBgjrLA"
+        ]
+      },
+      {
+        "risk": "Naming Mephisto as the demon in Books of Doom. The studio's Doom saga plan has Mephisto catch Victor in #2 and strike the deal in #6.",
+        "what_the_issues_show": "The demon is never named in the series: the #2 and #6 demon scenes never call him Mephisto. Marvel Database notes it is Triumph and Torment (1989) that confirms the demon holding Cynthia is Mephisto.",
+        "issues": [
+          "02",
+          "06"
+        ],
+        "do_not_say": "In Books of Doom, Mephisto drags Victor's mother to Hell.",
+        "verification": "verified",
+        "sources": [
+          "https://comicsarcheology.com/index.php/2021/06/02/books-of-doom-6/",
+          "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2",
+          "https://www.youtube.com/watch?v=R5brjBgjrLA"
+        ]
+      },
+      {
+        "risk": "Saying Doom earned his doctorate.",
+        "what_the_issues_show": "He is expelled after the accident and later takes the title out of spite toward Reed.",
+        "issues": [
+          "02",
+          "04"
+        ],
+        "do_not_say": "Doom earned his doctorate.",
+        "verification": "verified",
+        "sources": [
+          "https://comicsarcheology.com/index.php/2021/05/15/books-of-doom-4/",
+          "https://shallowreaders.wordpress.com/2015/02/21/review-books-of-doom-by-ed-brubaker/",
+          "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186"
+        ]
+      },
+      {
+        "risk": "Saying Doom's first scheme was conning nobles with trick inventions.",
+        "what_the_issues_show": "That is from the 1964 annual, which also has a robot double face a firing squad. Books of Doom leaves the con out, though #1 still shows teenage Victor using freezing weapons on soldiers.",
+        "issues": [
+          "ffa2",
+          "01"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://comicsarcheology.com/index.php/2020/08/02/fantastic-four-annual-2-doom-origin/",
+          "https://comicsarcheology.com/index.php/2021/04/24/books-of-doom-1/",
+          "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2",
+          "https://www.youtube.com/watch?v=_DFjfDXxFpI"
+        ]
+      },
+      {
+        "risk": "Placing Latveria with one confident line.",
+        "what_the_issues_show": "Books of Doom #1 has the clan camped below the Latverian Alps, the mountains Werner and Victor flee into, and Marvel Database's Doom and Boris pages agree. The 1964 annual says the Bavarian Alps. The Balkans placement comes from the 2024 Marvel Encyclopedia, per Wikipedia; the Balkans tag on Marvel Database's #1 page is a wiki tag, not story text.",
+        "issues": [
+          "01",
+          "ffa2"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://www.youtube.com/watch?v=R5brjBgjrLA",
+          "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+          "https://marvel.fandom.com/wiki/Boris_Karela_(Earth-616)",
+          "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2",
+          "https://comicsarcheology.com/index.php/2020/08/02/fantastic-four-annual-2-doom-origin/",
+          "https://en.wikipedia.org/wiki/Doctor_Doom"
+        ]
+      },
+      {
+        "risk": "Saying Victor was three when his mother died, that villagers killed her, that the clan threw father and son out, or that he hid in France.",
+        "what_the_issues_show": "The issues settle all four. He calls himself three when he remembers his mother's cold hands, and just past four at her burial. Villagers chase her and a soldier kills her. The clan lets father and son stay. His exile city in #3 is Prague; the France on Marvel Database's character page is the outlier.",
+        "issues": [
+          "01",
+          "03"
+        ],
+        "do_not_say": "The clan cast Victor and his father out.",
+        "verification": "verified",
+        "sources": [
+          "https://www.youtube.com/watch?v=R5brjBgjrLA",
+          "https://marvel.fandom.com/wiki/Boris_Karela_(Earth-616)",
+          "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_3",
+          "https://comicsarcheology.com/index.php/2021/05/06/books-of-doom-3/",
+          "https://www.youtube.com/watch?v=_DFjfDXxFpI",
+          "https://brettmilam.com/2026/11/08/book-review-doctor-doom-books-of-doom/"
+        ]
+      },
+      {
+        "risk": "Saying the demon contest falls on Midsummer's Eve as set up in Books of Doom #6. The studio's Doom saga plan and one of its What-If pitches say so.",
+        "what_the_issues_show": "#6 gives one night a year and ties the ritual to the season's storms, and the demon has no name. The Midsummer's Eve date comes from Astonishing Tales #8 (1971). Marvel's Recap also says only that the contest is yearly.",
+        "issues": [
+          "06"
+        ],
+        "do_not_say": "Every Midsummer's Eve, as Books of Doom #6 shows, Doom fights Mephisto.",
+        "verification": "verified",
+        "sources": [
+          "https://www.youtube.com/watch?v=R5brjBgjrLA",
+          "https://www.youtube.com/watch?v=_DFjfDXxFpI",
+          "https://comicsarcheology.com/index.php/2021/06/02/books-of-doom-6/",
+          "https://earthsmightiestblog.com/astonishing-tales-8-1971-1st-dr-doom-fights-mephisto-for-mothers-soul/",
+          "https://www.youtube.com/watch?v=3g3uC58lpRE"
+        ]
+      },
+      {
+        "risk": "Quoting the summary line 'Either way, Mephisto wins' as words from the comic. The studio's Doom saga plan quotes it.",
+        "what_the_issues_show": "It is the Chronology Project's summary sentence. In #6 the demon says something different and is never named, so the line must not go on screen as a quote.",
+        "issues": [
+          "06"
+        ],
+        "do_not_say": "Either way, Mephisto wins.",
+        "verification": "verified",
+        "sources": [
+          "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+          "https://www.youtube.com/watch?v=R5brjBgjrLA"
+        ]
+      },
+      {
+        "risk": "Saying Werner froze to death in the snow with Victor in his arms.",
+        "what_the_issues_show": "In #1 Victor wakes in his father's frozen grip, but Werner is still alive when Boris and the clan find them and dies soon after. Marvel's Recap tells the simpler version.",
+        "issues": [
+          "01"
+        ],
+        "do_not_say": "Werner froze to death holding Victor.",
+        "verification": "verified",
+        "sources": [
+          "https://www.youtube.com/watch?v=R5brjBgjrLA",
+          "https://marvel.fandom.com/wiki/Boris_Karela_(Earth-616)",
+          "https://www.youtube.com/watch?v=_DFjfDXxFpI",
+          "https://www.youtube.com/watch?v=3g3uC58lpRE"
+        ]
+      },
+      {
+        "risk": "Saying Doom fought off the KGB agents who grabbed Valeria.",
+        "what_the_issues_show": "He scared off the first KGB approach with a device, but in the hostage attack in #3 it is Otto's magic that shields Valeria and kills the agents. Marvel's Recap credits Doom.",
+        "issues": [
+          "03"
+        ],
+        "do_not_say": "Doom fought off the KGB to save Valeria.",
+        "verification": "verified",
+        "sources": [
+          "https://www.youtube.com/watch?v=R5brjBgjrLA",
+          "https://comicsarcheology.com/index.php/2021/05/06/books-of-doom-3/",
+          "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+          "https://www.youtube.com/watch?v=3g3uC58lpRE"
+        ]
+      },
+      {
+        "risk": "Saying Doom blamed Reed for sabotage right after the accident.",
+        "what_the_issues_show": "That is the 1964 telling. In Books of Doom he throws Reed out over the notes but decides Reed sabotaged him only years later, in Tibet, when he sees Reed praised on TV (#4).",
+        "issues": [
+          "02",
+          "04"
+        ],
+        "do_not_say": "As the smoke cleared, Doom swore Reed had sabotaged him.",
+        "verification": "verified",
+        "sources": [
+          "https://www.youtube.com/watch?v=R5brjBgjrLA",
+          "https://comicsarcheology.com/index.php/2021/05/15/books-of-doom-4/",
+          "https://www.chronologyproject.com/phpbb2/viewtopic.php?t=9186",
+          "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2"
+        ]
+      },
+      {
+        "risk": "Putting the Aged Genghis in Books of Doom's road to the monks.",
+        "what_the_issues_show": "That scene is from Triumph and Torment (1989), which Marvel Database cites for it. In Books of Doom #4 he finds the temple with an old parchment, kills a yeti and collapses at the gate.",
+        "issues": [
+          "04"
+        ],
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+          "https://www.youtube.com/watch?v=R5brjBgjrLA",
+          "https://comicsarcheology.com/index.php/2021/05/15/books-of-doom-4/"
+        ]
+      },
+      {
+        "risk": "Calling Valeria Boris's daughter as Books of Doom canon.",
+        "what_the_issues_show": "Marvel's Recap says daughter, Marvel Database lists her as Boris's granddaughter on both pages, and in #5 an uncle of hers takes her out of the country. Leave the relationship unstated.",
+        "issues": [
+          "01",
+          "05"
+        ],
+        "do_not_say": "Valeria, Boris's daughter.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Valeria_von_Frazen_(Earth-616)",
+          "https://marvel.fandom.com/wiki/Boris_Karela_(Earth-616)",
+          "https://www.youtube.com/watch?v=3g3uC58lpRE",
+          "https://www.youtube.com/watch?v=R5brjBgjrLA"
+        ]
+      },
+      {
+        "risk": "Calling the king Fortunov as if Books of Doom names him that, as the studio's Doom study finale does.",
+        "what_the_issues_show": "In #1 he is only the Baron, and by #4 he is King Vladimir. The surname Fortunov comes from Marvel Database and later comics.",
+        "issues": [
+          "01",
+          "04",
+          "06"
+        ],
+        "do_not_say": "Doom strangles King Fortunov.",
+        "verification": "verified",
+        "sources": [
+          "https://www.youtube.com/watch?v=R5brjBgjrLA",
+          "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+          "https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_1"
+        ]
+      },
+      {
+        "risk": "Saying Fantastic Four #5 (1962) shows Doom as the masked king of Latveria. The studio's Doom saga plan lists it that way for Ep 1.",
+        "what_the_issues_show": "In Fantastic Four #5 he works from a castle in the Adirondacks and is not yet shown as a king; Latveria first appears in the 1964 annual.",
+        "issues": [
+          "ffa2"
+        ],
+        "verification": "single-source",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_1_5",
+          "https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2"
+        ]
+      }
+    ]
+  },
+  "doom_in_canon": {
+    "outcome": "mixed",
+    "summary": "He topples the king and takes the crown, but the demon's yearly deal is built so he can never win his mother back.",
+    "beats": [
+      "bod-06-b02",
+      "bod-06-b03",
+      "bod-06-b04"
+    ]
+  },
+  "ruled_out": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "pitch": "What If Doom Listened to Reed?",
+        "reasons": [
+          "marvel_what_if"
+        ],
+        "evidence": "Marvel's What If? (1977) #22, cover-dated August 1980, already turns on Victor heeding Reed's warning about his math (Marvel.com summary; Comics Archeology's recap, read 2026-12-26). Books of Doom #2 also has no warning to heed (canon cautions). The studio's Doom study lists this pitch as WI-1A."
+      },
+      {
+        "pitch": "What If Doom Became a Hero?",
+        "reasons": [
+          "marvel_what_if"
+        ],
+        "evidence": "What If? (1977) #22 is titled What If Doctor Doom Had Become a Hero? (Marvel.com, read 2026-12-26)."
+      },
+      {
+        "pitch": "What If Doom Chose Valeria?",
+        "reasons": [
+          "film_replay",
+          "marvel_what_if"
+        ],
+        "evidence": "Avengers: Doomsday already gives Doom a late wife named Valeria (screen link bod-film-doomsday-valeria), and per Comics Archeology's recap What If? #22 has Doom marry Valeria. The studio's Doom study lists this pitch as WI-1B."
+      },
+      {
+        "pitch": "What If Doom Won on Midsummer's Eve?",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "Doom freeing his mother's soul already happens in Triumph and Torment (1989), and Books of Doom #6 never names Midsummer's Eve; that date and Doom's yearly loss come from Astonishing Tales #8 (canon cautions). The studio's Doom study lists this pitch as WI-1C."
+      },
+      {
+        "pitch": "Doom beats King Vladimir and takes Latveria",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "Books of Doom #6 already shows the king's army stepping aside and Doom strangling the king and taking the crown (bod-06-b01, bod-06-b02), so a What-If where Doom wins that war is a recap."
+      },
+      {
+        "pitch": "A Comics Lane Truth part told in Doom's own voice, the way the series frames it",
+        "reasons": [
+          "standing_rule"
+        ],
+        "evidence": "Comics Lane Truth uses one third-person narrator with no quoted dialogue, and Doom never speaks on that channel (channels/comic-panel-recaps/channel.json voices and STYLE_GUIDE.md)."
+      }
+    ]
+  },
+  "screen_links": [
+    {
+      "id": "bod-film-doomsday-opened",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Avengers: Doomsday, with Robert Downey Jr. as Doctor Doom, opened in US cinemas on December 18, 2026.",
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://en.wikipedia.org/wiki/Doctor_Doom_in_other_media",
+        "https://au.variety.com/2026/film/news/avengers-doomsday-global-box-office-opening-second-biggest-43880/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "bod-film-doomsday-masked",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: the film's Doom is a masked scientist and sorcerer from Latveria, and an old college friend of Reed Richards.",
+      "beats": [
+        "bod-02-b01",
+        "bod-04-b04"
+      ],
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.slashfilm.com/2350802/doctor-doom-backstory-avengers-doomsday-explained/",
+        "https://www.looper.com/2350673/doctor-doom-wife-avengers-doomsday-actress-sandra-huller/",
+        "https://screenrant.com/essential-doctor-doom-comics-read-before-doomsday/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "bod-film-doomsday-valeria",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: the film's Doom lost his wife, named Valeria, and their son in an accident with his own experiment, and he blames Steve Rogers for it. Slashfilm likens this to the comics' college blast, which Doom blames on Reed.",
+      "beats": [
+        "bod-02-b05",
+        "bod-03-b03",
+        "bod-04-b03"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.slashfilm.com/2350802/doctor-doom-backstory-avengers-doomsday-explained/",
+        "https://www.looper.com/2350673/doctor-doom-wife-avengers-doomsday-actress-sandra-huller/",
+        "https://screenrant.com/essential-doctor-doom-comics-read-before-doomsday/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "bod-film-doomsday-earth828",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: this Doom lives on Earth-828 and is driven by his wife and son, not his mother. The Wikipedia plot summary mentions no Romani childhood, no mother in Hell and no Tibetan monks.",
+      "beats": [
+        "bod-01-b03",
+        "bod-04-b02"
+      ],
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.slashfilm.com/2350802/doctor-doom-backstory-avengers-doomsday-explained/",
+        "https://www.looper.com/2350673/doctor-doom-wife-avengers-doomsday-actress-sandra-huller/",
+        "https://screenrant.com/essential-doctor-doom-comics-read-before-doomsday/"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "bod-film-ff2005",
+      "film": "Fantastic Four (2005)",
+      "fact": "Film fact: Julian McMahon's Doom is a billionaire company head who gains powers on the same space mission that makes the Fantastic Four, and the film ends with a frozen Doom shipped home to Latveria.",
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doctor_Doom_in_other_media",
+        "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)",
+        "https://www.imdb.com/title/tt0120667/crazycredits"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "bod-film-ff2015",
+      "film": "Fantastic Four (2015)",
+      "fact": "Film fact: Toby Kebbell's Doom is a loner coder at the Baxter Foundation who is mutated on Planet Zero; the film keeps only his name and his place in Reed's science circle.",
+      "spoiler": false,
+      "verification": "single-source",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doctor_Doom_in_other_media"
+      ],
+      "read_on": "2026-12-26"
+    }
+  ],
+  "clt_parts": [
+    {
+      "part": 1,
+      "issue": "01",
+      "ledger_id": "clt-bod2005-part-1",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "bod-01-b05",
+        "stakes_aloud": "A small boy's last parent, and his mother's soul held by a demon.",
+        "rule_break": "bod-rule-demon-price",
+        "idea_panel": "bod-01-b06",
+        "late_turn": "bod-01-b07"
+      },
+      "cold_open": {
+        "beat": "bod-01-b04",
+        "why_strangest": "A four-year-old threatens his whole clan at his mother's grave, and the adults back down."
+      },
+      "short_beats": [
+        "bod-01-b03",
+        "bod-01-b04",
+        "bod-01-b05",
+        "bod-01-b06",
+        "bod-01-b07",
+        "bod-01-b08"
+      ],
+      "cliffhanger": {
+        "beat": "bod-02-b02",
+        "tease": "In America the army pays Victor to build weapons. He builds himself a door to Hell."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "bod-01-b01",
+            "bod-01-b02",
+            "bod-01-b03"
+          ],
+          "why_it_matters": "A mother's deal with a demon empties a village and leaves her son a soul to win back."
+        },
+        {
+          "beats": [
+            "bod-01-b04",
+            "bod-01-b05"
+          ],
+          "why_it_matters": "A child's threat keeps the family in the clan, then the Baron takes his father."
+        },
+        {
+          "beats": [
+            "bod-01-b06",
+            "bod-01-b07",
+            "bod-01-b08"
+          ],
+          "why_it_matters": "Magic fails him, science does not, and his first kill is followed by a ticket to America."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "issue": "02",
+      "ledger_id": "clt-bod2005-part-2",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "bod-02-b05",
+        "stakes_aloud": "His mother's soul in Hell, and his own face, riding on one switch.",
+        "rule_break": "bod-rule-hell-machine",
+        "idea_panel": "bod-02-b05",
+        "late_turn": "bod-02-b06"
+      },
+      "cold_open": {
+        "beat": "bod-02-b05",
+        "why_strangest": "A college student walks into Hell through a machine he built in secret."
+      },
+      "short_beats": [
+        "bod-02-b01",
+        "bod-02-b02",
+        "bod-02-b04",
+        "bod-02-b05",
+        "bod-02-b06"
+      ],
+      "cliffhanger": {
+        "beat": "bod-03-b04",
+        "tease": "Hiding in Prague, Victor keeps chasing off a drunk on his steps. The drunk is not what he seems."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "bod-02-b01",
+            "bod-02-b02"
+          ],
+          "why_it_matters": "The army buys Victor's genius, and Reed Richards offers a friendship he refuses."
+        },
+        {
+          "beats": [
+            "bod-02-b03",
+            "bod-02-b04"
+          ],
+          "why_it_matters": "An attack is hushed up, and Reed reads the notes but warns of nothing."
+        },
+        {
+          "beats": [
+            "bod-02-b05",
+            "bod-02-b06"
+          ],
+          "why_it_matters": "The machine reaches his mother, the demon reaches him, and he loses his face and his school."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "issue": "03",
+      "ledger_id": "clt-bod2005-part-3",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "bod-03-b04",
+        "stakes_aloud": "Valeria's life, held by the KGB as the price of Victor's genius.",
+        "rule_break": "bod-rule-prophecy",
+        "idea_panel": "bod-03-b04",
+        "late_turn": "bod-03-b05"
+      },
+      "cold_open": {
+        "beat": "bod-03-b04",
+        "why_strangest": "A drunk's flower turns into a shield and armed agents fall around it."
+      },
+      "short_beats": [
+        "bod-03-b01",
+        "bod-03-b02",
+        "bod-03-b03",
+        "bod-03-b04",
+        "bod-03-b05"
+      ],
+      "cliffhanger": {
+        "beat": "bod-04-b01",
+        "tease": "He climbs into the Himalayas alone, half starved, with the demon whispering in the wind."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "bod-03-b01",
+            "bod-03-b02"
+          ],
+          "why_it_matters": "A scarred exile in Prague turns down the KGB and makes an enemy."
+        },
+        {
+          "beats": [
+            "bod-03-b03",
+            "bod-03-b04"
+          ],
+          "why_it_matters": "Valeria brings peace and a trap with her, and a stranger dies saving her."
+        },
+        {
+          "beats": [
+            "bod-03-b05"
+          ],
+          "why_it_matters": "Victor chooses the monks' secrets over the woman he loves."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "issue": "04",
+      "ledger_id": "clt-bod2005-part-4",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "bod-04-b04",
+        "stakes_aloud": "His life on the mountain, then his mind against the demon's nightmares.",
+        "rule_break": "bod-rule-mask-ward",
+        "idea_panel": "bod-04-b04",
+        "late_turn": "bod-04-b03"
+      },
+      "cold_open": {
+        "beat": "bod-04-b01",
+        "why_strangest": "A bandaged genius kills a yeti and climbs on wearing its pelt."
+      },
+      "short_beats": [
+        "bod-04-b01",
+        "bod-04-b02",
+        "bod-04-b03",
+        "bod-04-b04",
+        "bod-04-b05"
+      ],
+      "cliffhanger": {
+        "beat": "bod-05-b01",
+        "tease": "Doctor Doom flies home to a country ruled by the man behind his parents' deaths."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "bod-04-b01",
+            "bod-04-b02"
+          ],
+          "why_it_matters": "The mountain nearly kills him, and five years later the monks kneel to him."
+        },
+        {
+          "beats": [
+            "bod-04-b03"
+          ],
+          "why_it_matters": "A TV report turns an old classmate into the enemy of his life, and Victor into Doctor Doom."
+        },
+        {
+          "beats": [
+            "bod-04-b04",
+            "bod-04-b05"
+          ],
+          "why_it_matters": "The mask goes on to keep a demon out, and Doom heads home."
+        }
+      ]
+    },
+    {
+      "part": 5,
+      "issue": "05",
+      "ledger_id": "clt-bod2005-part-5",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "bod-05-b04",
+        "stakes_aloud": "Latveria's throne, and every rebel who stands with Doom against the king.",
+        "late_turn": "bod-05-b04"
+      },
+      "cold_open": {
+        "beat": "bod-05-b01",
+        "why_strangest": "Doom builds a robot army in a castle above the village his mother's spell emptied."
+      },
+      "short_beats": [
+        "bod-05-b01",
+        "bod-05-b02",
+        "bod-05-b03",
+        "bod-05-b04"
+      ],
+      "cliffhanger": {
+        "beat": "bod-06-b01",
+        "tease": "One army stands between Doom and the capital, and it has orders to attack at dawn."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "bod-05-b01",
+            "bod-05-b02"
+          ],
+          "why_it_matters": "Doom builds an army of machines and kills the one elder who doubts him."
+        },
+        {
+          "beats": [
+            "bod-05-b03"
+          ],
+          "why_it_matters": "Valeria sees the man in the armor and leaves for good."
+        },
+        {
+          "beats": [
+            "bod-05-b04"
+          ],
+          "why_it_matters": "Town by town, the country turns to Doom."
+        }
+      ]
+    },
+    {
+      "part": 6,
+      "issue": "06",
+      "ledger_id": "clt-bod2005-part-6",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "bod-06-b02",
+        "stakes_aloud": "Latveria's crown, and his mother's soul still in the demon's hands.",
+        "rule_break": "bod-rule-yearly-contest",
+        "idea_panel": "bod-06-b04",
+        "late_turn": "bod-06-b05"
+      },
+      "cold_open": {
+        "beat": "bod-06-b01",
+        "why_strangest": "An army ordered to attack steps aside to let one man walk through."
+      },
+      "short_beats": [
+        "bod-06-b01",
+        "bod-06-b02",
+        "bod-06-b03",
+        "bod-06-b04",
+        "bod-06-b05"
+      ],
+      "final": true,
+      "long_form_chapters": [
+        {
+          "beats": [
+            "bod-06-b01",
+            "bod-06-b02"
+          ],
+          "why_it_matters": "The king's own army abandons him, and Doom takes his life and his cape."
+        },
+        {
+          "beats": [
+            "bod-06-b03",
+            "bod-06-b04"
+          ],
+          "why_it_matters": "Doom is crowned, then signs a deal with the demon that he can never win."
+        },
+        {
+          "beats": [
+            "bod-06-b05"
+          ],
+          "why_it_matters": "The Doom who told the whole story was a machine."
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "idea_id": "bod-clt-01",
+      "channel": "comics-lane-truth",
+      "frame": "canon_part",
+      "clt_part": 1,
+      "title_en": "Young Doom Loses Both His Parents",
+      "opening_line": "At four years old, Victor von Doom threatened his entire clan.",
+      "hero_threat_stakes": "Young Victor must survive the Baron's soldiers before they finish his family, or lose his father the way he lost his mother.",
+      "set_pieces": [
+        "bod-01-b03",
+        "bod-01-b05"
+      ],
+      "twist": {
+        "beat": "bod-01-b07",
+        "flip": "The boy who swore to save his mother's soul kills a man with his bare hands as a teenager, and the next morning America comes to buy his genius."
+      },
+      "closer": {
+        "type": "lands_final_beat",
+        "line": "Victor left Latveria with his mother in Hell, his father's body in the Baron's hands, and his first kill behind him."
+      },
+      "facts_used": [
+        "bod-01-b03",
+        "bod-01-b04",
+        "bod-01-b05",
+        "bod-01-b07",
+        "bod-01-b08"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Comics Lane Truth Shorts posted Dec 22-26, median",
+          "views_24h": 1579,
+          "views_72h": 2242,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 3000,
+          "72h": 5000,
+          "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
+        }
+      },
+      "notes": "After the cold open, keep reading order. Say the demon, never Mephisto. Read the cautions on Cynthia's death and Werner's last night before writing. Planned part: the ledger covers Secret Wars (2015) only."
+    },
+    {
+      "idea_id": "bod-clt-04",
+      "channel": "comics-lane-truth",
+      "frame": "canon_part",
+      "clt_part": 4,
+      "title_en": "Victor von Doom Puts On the Mask",
+      "opening_line": "Bandaged Victor von Doom killed a yeti and wore its pelt.",
+      "hero_threat_stakes": "Victor must reach the hidden temple before the mountain and the demon's whispers kill him, or his mother stays in Hell for good.",
+      "set_pieces": [
+        "bod-04-b01",
+        "bod-04-b04"
+      ],
+      "twist": {
+        "beat": "bod-04-b03",
+        "flip": "His lifelong grudge starts here, years late: a TV report praising Reed Richards makes Victor decide Reed wrecked his machine, and he names himself Doctor Doom."
+      },
+      "closer": {
+        "type": "lands_final_beat",
+        "line": "He climbed the mountain as Victor. He flew home behind an iron mask, as Doctor Doom."
+      },
+      "facts_used": [
+        "bod-04-b01",
+        "bod-04-b02",
+        "bod-04-b03",
+        "bod-04-b04",
+        "bod-04-b05",
+        "bod-rule-mask-ward"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Comics Lane Truth Shorts posted Dec 22-26, median",
+          "views_24h": 1579,
+          "views_72h": 2242,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 3000,
+          "72h": 5000,
+          "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
+        }
+      },
+      "notes": "Never say the mask was hot; #4 has no such line. Doom never speaks on this channel."
+    },
+    {
+      "idea_id": "bod-mwi-01",
+      "channel": "multiverse-what-ifs",
+      "frame": "what_if",
+      "title_en": "What If Doom Never Left Latveria?",
+      "title_es": "¿Y Si Doom Nunca Dejara Latveria?",
+      "opening_line": "Doctor Doom turned down America at sixteen. Then what?",
+      "hero_threat_stakes": "Teenage Victor must topple the Baron with homemade weapons before the Baron's soldiers wipe out the clan, or he dies in the mountains like his father.",
+      "what_if_premise": "What if Victor turned down General Masterson and stayed home to fight the Baron?",
+      "canon_vs_twist": "Canon (Books of Doom (2005) #1): Victor takes General Masterson's offer of money and a US education for weapons work. Twist: he refuses, stays to fight, and takes Latveria a decade early without ever meeting Reed Richards.",
+      "canon_beat_id": "bod-01-b08",
+      "divergence_type": "choice",
+      "source_clt_episode": "clt-bod2005-part-1",
+      "set_pieces": [
+        "bod-01-b05",
+        {
+          "picture": "Sixteen-year-old Victor leads clan raiders against the Baron's castle at night",
+          "invented": true
+        },
+        {
+          "picture": "Unmasked teenage Victor takes Latveria's throne as the Baron is led away",
+          "invented": true
+        }
+      ],
+      "twist": {
+        "invented": true,
+        "flip": "No college means no Reed: the Fantastic Four's greatest enemy grows up never having met Reed Richards."
+      },
+      "doom_ending": {
+        "kind": "win",
+        "how": "Doom takes Latveria as a teenager with homemade weapons, a decade early and without a scar."
+      },
+      "closer": {
+        "type": "doom_last_word",
+        "line": "Richards? Never heard of him. He has certainly heard of Doom."
+      },
+      "facts_used": [
+        "bod-01-b05",
+        "bod-01-b07",
+        "bod-01-b08"
+      ],
+      "doomsday_spoiler": false,
+      "market_check": {
+        "checked_on": "2026-12-26",
+        "line": "The film makes Doom an old college friend of Reed, and every comic origin sends Victor to an American college; neither shows a Doom who stays home and never meets Reed.",
+        "sources": [
+          "https://www.slashfilm.com/2350802/doctor-doom-backstory-avengers-doomsday-explained/",
+          "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+          "https://screenrant.com/essential-doctor-doom-comics-read-before-doomsday/"
+        ]
+      },
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Multiverse What Ifs Shorts posted Dec 22-26, median",
+          "views_24h": 1198,
+          "views_72h": 1608,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Publishes only after the Comics Lane Truth Part 1 Short. Reed Richards is not on the hook list, so Doom is the only hook name in the opening."
+    },
+    {
+      "idea_id": "bod-mwi-02",
+      "channel": "multiverse-what-ifs",
+      "frame": "what_if",
+      "title_en": "What If Doom Roomed With Reed?",
+      "title_es": "¿Y Si Doom Compartiera Cuarto con Reed?",
+      "opening_line": "Doctor Doom's college roommate could have been Reed Richards.",
+      "hero_threat_stakes": "Victor and his new roommate must pull Victor back out of Hell before the demon reaches him, or one of them pays with his face.",
+      "what_if_premise": "What if Victor accepted Reed Richards's offer to share a dorm at State University?",
+      "canon_vs_twist": "Canon (Books of Doom (2005) #2): Victor coldly turns down Reed's offer to share a dorm, and later the demon's touch blows up his Hell machine. Twist: Victor says yes, Reed is at the console that night, and the blast scars Reed instead.",
+      "canon_beat_id": "bod-02-b01",
+      "divergence_type": "choice",
+      "source_clt_episode": "clt-bod2005-part-2",
+      "set_pieces": [
+        "bod-02-b05",
+        {
+          "picture": "Reed Richards hauls Victor out of the Hell gate as the console explodes",
+          "invented": true
+        },
+        {
+          "picture": "Unscarred Victor takes the applause while bandaged Reed watches from the back",
+          "invented": true
+        }
+      ],
+      "twist": {
+        "invented": true,
+        "flip": "Reed drags Victor back as the demon reaches for him, so the blast that made Doctor Doom scars Reed Richards instead."
+      },
+      "doom_ending": {
+        "kind": "last_word",
+        "how": "Victor walks away unscarred and furious that he owes his face to Reed."
+      },
+      "closer": {
+        "type": "doom_last_word",
+        "line": "Richards saved my face. Doom will never forgive him."
+      },
+      "facts_used": [
+        "bod-02-b01",
+        "bod-02-b04",
+        "bod-02-b05"
+      ],
+      "doomsday_spoiler": false,
+      "market_check": {
+        "checked_on": "2026-12-26",
+        "line": "Marvel's What If? #22 (1980) has Doom heed Reed's warning and the film makes them old friends; neither puts Reed in the blast or keeps Doom's grudge alive after Reed saves him.",
+        "sources": [
+          "https://comicsarcheology.com/?p=25692",
+          "https://www.slashfilm.com/2350802/doctor-doom-backstory-avengers-doomsday-explained/",
+          "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+        ]
+      },
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Multiverse What Ifs Shorts posted Dec 22-26, median",
+          "views_24h": 1198,
+          "views_72h": 1608,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Publishes only after the Comics Lane Truth Part 2 Short. Keep Doom's grudge oblivious, never winking: he resents the rescue. The divergence is the dorm offer, not Reed's math: Doom heeding Reed's warning is What If? #22 (ruled out), so the title, opening and script never turn on Reed's correction."
+    },
+    {
+      "idea_id": "bod-mwi-06",
+      "channel": "multiverse-what-ifs",
+      "frame": "what_if",
+      "title_en": "What If Doom Refused the Demon's Deal?",
+      "title_es": "¿Y Si Doom Rechazara al Demonio?",
+      "opening_line": "Doctor Doom just took a throne, and a demon came to bargain.",
+      "hero_threat_stakes": "King Doom must protect his new country before the demon's yearly contest turns Latveria against him, or he loses his people and his mother both.",
+      "what_if_premise": "What if Doom turned down the demon's yearly contest for his mother's soul?",
+      "canon_vs_twist": "Canon (Books of Doom (2005) #6): Doom accepts one night a year to fight for his mother's soul, on terms where every loss turns his people against him. Twist: Doom refuses and seals all of Latveria with the monks' ward, so Hell can never take another Latverian soul.",
+      "canon_beat_id": "bod-06-b04",
+      "divergence_type": "choice",
+      "source_clt_episode": "clt-bod2005-part-6",
+      "set_pieces": [
+        "bod-06-b04",
+        {
+          "picture": "A glowing ward spreads from Doom's castle over every Latverian town",
+          "invented": true
+        },
+        {
+          "picture": "The demon claws at the edge of Latveria's ward and cannot cross",
+          "invented": true
+        }
+      ],
+      "twist": {
+        "invented": true,
+        "flip": "The deal was built to turn Latveria against Doom; by refusing it and shielding the whole country, he makes Hell the loser and his people his for good."
+      },
+      "doom_ending": {
+        "kind": "win",
+        "how": "Doom wards the whole country with the monks' enchantment, so Hell keeps his mother but can claim no other Latverian."
+      },
+      "closer": {
+        "type": "doom_last_word",
+        "line": "Hell may keep one Latverian. It will never have another."
+      },
+      "facts_used": [
+        "bod-06-b04",
+        "bod-rule-yearly-contest",
+        "bod-rule-mask-ward"
+      ],
+      "doomsday_spoiler": false,
+      "market_check": {
+        "checked_on": "2026-12-26",
+        "line": "Fans know the yearly contest from Astonishing Tales #8, where Doom loses, and from Triumph and Torment, where he frees his mother; the film has no mother in Hell. A Doom who refuses and wards his country replays none of them.",
+        "sources": [
+          "https://earthsmightiestblog.com/astonishing-tales-8-1971-1st-dr-doom-fights-mephisto-for-mothers-soul/",
+          "https://comicsarcheology.com/index.php/2021/06/02/books-of-doom-6/",
+          "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+        ]
+      },
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Multiverse What Ifs Shorts posted Dec 22-26, median",
+          "views_24h": 1198,
+          "views_72h": 1608,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Publishes only after the Comics Lane Truth Part 6 Short. Say the demon on screen; Mephisto is a later comic's name for him."
+    },
+    {
+      "idea_id": "bod-nuvo-01",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Why Doctor Doom Hides Behind a Mask",
+      "opening_line": "Why does Doctor Doom hide behind an iron mask?",
+      "hero_threat_stakes": "Victor must shut out the demon's nightmares before they break him, or his mother's torment haunts every night of his life.",
+      "set_pieces": [
+        "bod-02-b05",
+        "bod-04-b01",
+        "bod-04-b04"
+      ],
+      "twist": {
+        "beat": "bod-06-b05",
+        "flip": "The one time someone asked to see the face behind the mask, there was only machinery: she had been talking to a Doombot all along."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "The mask was never just about a scar. It was built to keep a demon out."
+      },
+      "facts_used": [
+        "bod-film-doomsday-masked",
+        "bod-02-b05",
+        "bod-03-b01",
+        "bod-04-b04",
+        "bod-rule-mask-ward",
+        "bod-06-b05"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        },
+        "eval_id": "EVAL-003"
+      },
+      "notes": "Evergreen arm of the Nuvo Cuts eval design (a household-villain why question). Three escalating steps: the blast, the climb, the forge. Never say the mask was hot. Our own chibi designs; no film clips, no comic pages."
+    },
+    {
+      "idea_id": "bod-nuvo-02",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Why Doom Blames Steve Rogers",
+      "opening_line": "Why does Doctor Doom blame Steve Rogers for his family?",
+      "hero_threat_stakes": "Victor must explain the blast that took his face before the guilt swallows him, or admit a demon beat his greatest machine.",
+      "set_pieces": [
+        "bod-02-b05",
+        "bod-04-b03"
+      ],
+      "twist": {
+        "beat": "bod-04-b03",
+        "flip": "Doom did not blame Reed when the machine blew up; he decided years later, watching Reed praised on TV from a temple in Tibet."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "Because that is how Doom began: a demon wrecked his machine, and he chose Reed to blame."
+      },
+      "facts_used": [
+        "bod-film-doomsday-valeria",
+        "bod-02-b04",
+        "bod-02-b05",
+        "bod-04-b03"
+      ],
+      "doomsday_spoiler": true,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        },
+        "eval_id": "EVAL-003"
+      },
+      "notes": "Film-tied arm of the Nuvo Cuts eval design. Name the film fact as a film fact; the link to the comics is our reading, labelled as a theory (Slashfilm draws the same comparison). Doomsday spoilers go on the description's first line. Say Steve Rogers, never Captain America: in the film Sam Wilson carries the Captain America name (Wikipedia cast list, read 2026-12-26) and Doom blames Steve."
+    },
+    {
+      "idea_id": "bod-clash-01",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "Doctor Doom vs Batman: Who Wins?",
+      "opening_line": "Doctor Doom or Batman: who wins?",
+      "hero_threat_stakes": "Batman must find a gap in Doom's armor before Doom's robots and sorcery close in, or the world's greatest detective loses to a king.",
+      "versus": {
+        "fighters": [
+          "Doctor Doom",
+          "Batman"
+        ],
+        "condition": "n/a",
+        "winner": "Doctor Doom",
+        "basis": "cited_feats"
+      },
+      "set_pieces": [
+        "bod-04-b04",
+        "bod-05-b04"
+      ],
+      "twist": {
+        "beat": "bod-04-b02",
+        "flip": "Both lost their parents young, but only Doom added sorcery to his science, mastering a whole order of sorcerer-monks in five years."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "Doctor Doom wins: Batman can out-plan a genius, but not a genius with sorcery and an army."
+      },
+      "facts_used": [
+        "bod-01-b05",
+        "bod-04-b02",
+        "bod-04-b04",
+        "bod-05-b04",
+        "bod-06-b01"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 1000,
+          "72h": 2000,
+          "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        }
+      },
+      "notes": "Books of Doom Doom only, before any Secret Wars power. Batman's side needs his own cited feats from a DC record before scripting; until then the verdict rests on Doom's cited feats. Use the counterpoints: the monks forged the armor and Larin helped build the robots."
+    }
+  ],
+  "audience_demand": [
+    {
+      "title": "Dr Doom Origin comic",
+      "url": "https://www.youtube.com/watch?v=_DFjfDXxFpI",
+      "channel": "Comics Explained",
+      "views": 920218,
+      "published": "2024-09-10",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "BOOKS OF DOOM: MOVIE Motion Comic",
+      "url": "https://www.youtube.com/watch?v=R5brjBgjrLA",
+      "channel": "RCBG",
+      "views": 485813,
+      "published": "2019-10-04",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Before Avengers: Doomsday, know Doctor Doom's TRUE Origin!",
+      "url": "https://www.youtube.com/watch?v=5z4Xuj9aVeE",
+      "channel": "ComicPop",
+      "views": 50192,
+      "published": "2026-12-16",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "The Origins of Doctor Doom | Marvel Recap - Part 1",
+      "url": "https://www.youtube.com/watch?v=3g3uC58lpRE",
+      "channel": "Marvel Entertainment",
+      "views": 1416459,
+      "published": "2026-02-24",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "The Origin of Doctor Doom Explained",
+      "url": "https://www.youtube.com/watch?v=lCqMYyf5E3k",
+      "channel": "Comic Vault",
+      "views": 364250,
+      "published": "2026-08-19",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "The Origin of Doctor Doom",
+      "url": "https://www.youtube.com/watch?v=_clpt4y7jWc",
+      "channel": "MerryMarvelite",
+      "views": 816452,
+      "published": "2020-08-15",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Why Doctor Doom's Mephisto Connection Matters in Avengers Doomsday",
+      "url": "https://www.youtube.com/watch?v=sOdlOpiJLAs",
+      "channel": "New Rockstars",
+      "views": 174132,
+      "published": "2026-06-09",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "The Doctor Doom Origin Doomsday Left Out | Books of Doom Explained",
+      "url": "https://www.youtube.com/watch?v=3ywMfstp2oY",
+      "channel": "Panel Pantheon",
+      "views": 2352,
+      "published": "2026-12-24",
+      "read_on": "2026-12-26"
+    }
+  ],
+  "continuity_links": [
+    {
+      "storyline": "Fantastic Four Annual (1963) #2, The Fantastic Origin of Doctor Doom! (1964)",
+      "relation": "related",
+      "note": "The classic Lee and Kirby origin, which Books of Doom retells with changes (see canon cautions). Listed first in issues as optional reading."
+    },
+    {
+      "storyline": "Fantastic Four (1961) #5",
+      "relation": "follows",
+      "note": "Doom's first appearance; Books of Doom stops just before his war with the Fantastic Four. In #5 he works from a castle in the Adirondacks and is not yet shown as a king."
+    },
+    {
+      "storyline": "Fantastic Four (1961) #278",
+      "relation": "related",
+      "note": "John Byrne's earlier retelling, where the accident leaves one scar and the red-hot mask does the real damage."
+    },
+    {
+      "storyline": "Marvel Super-Heroes (1967) #20",
+      "relation": "related",
+      "note": "The earlier story that put Valeria into Doom's past; Books of Doom folds her in."
+    },
+    {
+      "storyline": "Astonishing Tales (1970) #2 and #8",
+      "relation": "follows",
+      "note": "#2 flashes back to the coronation; #8 shows a yearly battle for his mother's soul and is where the Midsummer's Eve date comes from."
+    },
+    {
+      "storyline": "Triumph and Torment (1989 graphic novel, Doctor Doom and Doctor Strange)",
+      "relation": "follows",
+      "note": "Doom finally frees his mother's soul from Mephisto."
+    },
+    {
+      "storyline": "Fantastic Four (1998), Unthinkable (2003)",
+      "relation": "follows",
+      "note": "Doom sacrifices Valeria for magical power. Printed before Books of Doom but later in Doom's life."
+    },
+    {
+      "storyline": "secret-wars-2015",
+      "relation": "follows",
+      "note": "The boy from Books of Doom becomes God Emperor of Battleworld; the current Comics Lane Truth series."
+    },
+    {
+      "storyline": "one-world-under-doom",
+      "relation": "follows",
+      "note": "Doom rules the whole planet. Per Marvel Database only, he later dies and takes Hell from Mephisto (Captain America vol. 14 #11-16)."
+    }
+  ],
+  "open_questions": [
+    "Panel pass in the Marvel Comics app before anything is scripted word for word, above all the #4 mask scene and the #6 bargain. The story corrections rest on a fan-made motion-comic reading of the issues, which follows the comic text closely but is unofficial.",
+    "Valeria's tie to Boris: daughter (Marvel's Recap) or granddaughter (Marvel Database)? Books of Doom only shows an uncle taking her away. Check the #1 and #5 pages.",
+    "Spellings heard in a reading but not yet seen on the page: Torvalt (heard as Thorvald), Tammenek Valley, Cristos. Check the lettering in the app.",
+    "Does Avengers: Doomsday hint at Doom's mother or Mephisto? New Rockstars posted a June 2026 video on a possible Mephisto link; the Wikipedia plot summary on 2026-12-26 mentions neither.",
+    "The film's son is named Malachi on Wikipedia only, and the fortune-teller here is Cristos Malachi in Marvel Database. Coincidence or a nod? No source says.",
+    "Fantastic Four (2005): where the metal mask comes from on screen is not confirmed by an official source.",
+    "Shorts gap: the 2026-12-26 YouTube searches found strong long videos on this origin but only tiny Shorts on Books of Doom itself (a PopVerse Short at 22 views). Is the Short format open here, or are channels just not covering it?",
+    "Views per day for the Panel Pantheon video rest on two days and will move a lot.",
+    "Partly answered 2026-12-26: the public description of the Multiverse What Ifs Short Doctor Doom: The Rise Begins (hAXPR-GgDHE, Dec 19) calls it chapter 1 of a Doom comic series running from his Latverian boyhood toward Secret Wars, so it is a canon origin chapter, not a What-If, and no card here repeats it. Still to check: which beats its 30 seconds show, before the Comics Lane Truth Part 1 script reuses the same moments.",
+    "Reed Richards and Mephisto are not on the Multiverse What Ifs hook list, so every What-If card here names Doom as its only hook-list name. Ask Grok and Gabriel whether Reed Richards belongs on the list.",
+    "The Comics Lane Truth ledger covers Secret Wars (2015) only, so the clt-bod2005 part ids are planned ids until a Books of Doom series is scheduled."
+  ]
+}

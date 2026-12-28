@@ -1,0 +1,3578 @@
+{
+  "schema_version": "1.0.0",
+  "id": "one-world-under-doom",
+  "prefix": "owud",
+  "title": "One World Under Doom (2025)",
+  "publisher": "Marvel",
+  "continuity": "Earth-616, the main Marvel Universe, six months after Blood Hunt (2024)",
+  "logline": "Using Doctor Strange's borrowed title, Doctor Doom gets crowned by every nation and beats every hero, until his victory blast kills his goddaughter and he trades his life for hers.",
+  "researched_on": "2026-12-26",
+  "issues": [
+    {
+      "key": "bh5",
+      "series": "Blood Hunt",
+      "volume_year": 2024,
+      "number": "5",
+      "on_sale": "2024-07-31",
+      "cover_date": "2024-09",
+      "writers": [
+        "Jed MacKay"
+      ],
+      "artists": [
+        "Pepe Larraz (pencils and inks)",
+        "Marte Gracia (colors)",
+        "Fer Sifuentes-Sujo (colors)"
+      ],
+      "role": "prelude",
+      "reading_order": 1,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Blood_Hunt_Vol_1_5",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/blood-hunt-(2024)/5",
+        "https://en.wikipedia.org/wiki/Blood_Hunt_(Marvel_Comics)",
+        "https://www.comics.org/issue/2649226/",
+        "https://www.marvel.com/comics/issue/113015/blood_hunt_2024_5"
+      ],
+      "note": "Doom takes the Sorcerer Supreme title here; the deal is struck across #4 and #5."
+    },
+    {
+      "key": "ff28",
+      "series": "Fantastic Four",
+      "volume_year": 2022,
+      "number": "28",
+      "issue_title": "Die by the Sword",
+      "on_sale": "2025-01-22",
+      "cover_date": "2025-03",
+      "writers": [
+        "Ryan North"
+      ],
+      "artists": [
+        "Steven Cummings (pencils)",
+        "Wayne Faucher (inks)",
+        "Jesus Aburtov (colors)"
+      ],
+      "role": "prelude",
+      "reading_order": 2,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_7_28",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/fantastic-four-(2022)/28",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://www.comics.org/issue/2705485/",
+        "https://www.marvel.com/comics/issue/119394/fantastic_four_2022_28"
+      ],
+      "note": "Marvel billed this issue as the prologue to One World Under Doom."
+    },
+    {
+      "key": "01",
+      "series": "One World Under Doom",
+      "volume_year": 2025,
+      "number": "1",
+      "issue_title": "Chapter One: The Exercise of Power",
+      "on_sale": "2025-02-12",
+      "cover_date": "2025-04",
+      "writers": [
+        "Ryan North"
+      ],
+      "artists": [
+        "R.B. Silva (pencils and inks)",
+        "David Curiel (colors)"
+      ],
+      "role": "core",
+      "reading_order": 3,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/113858/one_world_under_doom_2025_1",
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_1",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/one-world-under-doom-(2025)/1",
+        "https://icv2.com/articles/previews/view/58260/preview-one-world-under-doom-1-of-9",
+        "https://www.comics.org/issue/2710478/"
+      ],
+      "note": "Marvel.com's issue page lists it as available in the Marvel Comics app (read 2026-12-26); not yet confirmed inside the app."
+    },
+    {
+      "key": "02",
+      "series": "One World Under Doom",
+      "volume_year": 2025,
+      "number": "2",
+      "issue_title": "Chapter Two: The Free World",
+      "on_sale": "2025-03-19",
+      "cover_date": "2025-05",
+      "writers": [
+        "Ryan North"
+      ],
+      "artists": [
+        "R.B. Silva (pencils and inks)",
+        "David Curiel (colors)"
+      ],
+      "role": "core",
+      "reading_order": 4,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/113859/one_world_under_doom_2025_2",
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_2",
+        "https://www.comics.org/issue/2718416/"
+      ],
+      "note": "Marvel.com's issue page lists it as available in the Marvel Comics app (read 2026-12-26); not yet confirmed inside the app."
+    },
+    {
+      "key": "03",
+      "series": "One World Under Doom",
+      "volume_year": 2025,
+      "number": "3",
+      "issue_title": "Chapter Three: The Devil We Know",
+      "on_sale": "2025-04-23",
+      "cover_date": "2025-06",
+      "writers": [
+        "Ryan North"
+      ],
+      "artists": [
+        "R.B. Silva (pencils and inks)",
+        "David Curiel (colors)"
+      ],
+      "role": "core",
+      "reading_order": 5,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/113860/one_world_under_doom_2025_3",
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_3",
+        "https://www.marvel.com/articles/comics/one-world-under-doom-3-preview-heroes-and-villains-unite-against-emperor-doom",
+        "https://www.comics.org/issue/2728857/"
+      ],
+      "note": "Marvel.com's issue page lists it as available in the Marvel Comics app (read 2026-12-26); not yet confirmed inside the app."
+    },
+    {
+      "key": "04",
+      "series": "One World Under Doom",
+      "volume_year": 2025,
+      "number": "4",
+      "issue_title": "Chapter Four: Dormammu vs. Doom",
+      "on_sale": "2025-05-14",
+      "cover_date": "2025-07",
+      "writers": [
+        "Ryan North"
+      ],
+      "artists": [
+        "R.B. Silva (pencils and inks)",
+        "David Curiel (colors)"
+      ],
+      "role": "core",
+      "reading_order": 6,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/113861/one_world_under_doom_2025_4",
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_4",
+        "https://www.comics.org/issue/2734694/"
+      ],
+      "note": "Marvel.com's issue page lists it as available in the Marvel Comics app (read 2026-12-26); not yet confirmed inside the app."
+    },
+    {
+      "key": "05",
+      "series": "One World Under Doom",
+      "volume_year": 2025,
+      "number": "5",
+      "issue_title": "Chapter Five: One World Under Doom",
+      "on_sale": "2025-06-11",
+      "cover_date": "2025-08",
+      "writers": [
+        "Ryan North"
+      ],
+      "artists": [
+        "R.B. Silva (pencils and inks)",
+        "David Curiel (colors)"
+      ],
+      "role": "core",
+      "reading_order": 7,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/119482/one_world_under_doom_2025_5",
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_5",
+        "https://marvel.com/articles/comics/one-world-under-doom-5-covers-heroes-fight-alongside-emperor-doom",
+        "https://www.comics.org/issue/2746222/"
+      ],
+      "note": "Marvel.com's issue page lists it as available in the Marvel Comics app (read 2026-12-26); not yet confirmed inside the app."
+    },
+    {
+      "key": "06",
+      "series": "One World Under Doom",
+      "volume_year": 2025,
+      "number": "6",
+      "issue_title": "Chapter Six: The Conscience of the King",
+      "on_sale": "2025-08-06",
+      "cover_date": "2025-10",
+      "writers": [
+        "Ryan North"
+      ],
+      "artists": [
+        "R.B. Silva (pencils and inks)",
+        "David Curiel (colors)"
+      ],
+      "role": "core",
+      "reading_order": 8,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/127112/one_world_under_doom_2025_6",
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_6",
+        "https://graphicpolicy.com/2025/08/06/one-world-under-doom-6-reveals-the-terror-under-dooms-rule/",
+        "https://www.comics.org/issue/2761084/"
+      ],
+      "note": "Marvel.com's issue page lists it as available in the Marvel Comics app (read 2026-12-26); not yet confirmed inside the app."
+    },
+    {
+      "key": "07",
+      "series": "One World Under Doom",
+      "volume_year": 2025,
+      "number": "7",
+      "issue_title": "Chapter Seven: Doom Versus Everyone",
+      "on_sale": "2025-09-10",
+      "cover_date": "2025-11",
+      "writers": [
+        "Ryan North"
+      ],
+      "artists": [
+        "R.B. Silva (pencils and inks)",
+        "David Curiel (colors)"
+      ],
+      "role": "core",
+      "reading_order": 9,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/127113/one_world_under_doom_2025_7",
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_7",
+        "https://www.comics.org/issue/2769476/"
+      ],
+      "note": "Marvel.com's issue page lists it as available in the Marvel Comics app (read 2026-12-26); not yet confirmed inside the app."
+    },
+    {
+      "key": "08",
+      "series": "One World Under Doom",
+      "volume_year": 2025,
+      "number": "8",
+      "issue_title": "Chapter Eight: To Will the Good",
+      "on_sale": "2025-10-15",
+      "cover_date": "2025-12",
+      "writers": [
+        "Ryan North"
+      ],
+      "artists": [
+        "R.B. Silva (pencils and inks)",
+        "David Curiel (colors)"
+      ],
+      "role": "core",
+      "reading_order": 10,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/127114/one_world_under_doom_2025_8",
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_8",
+        "https://comicbookclublive.com/2025/10/15/doctor-doom-kills-valeria-richards-one-world-under-doom-8-marvel",
+        "https://www.comics.org/issue/2775963/"
+      ],
+      "note": "Marvel.com's issue page lists it as available in the Marvel Comics app (read 2026-12-26); not yet confirmed inside the app."
+    },
+    {
+      "key": "09",
+      "series": "One World Under Doom",
+      "volume_year": 2025,
+      "number": "9",
+      "issue_title": "Chapter Nine: The White Sail of Her Soul",
+      "on_sale": "2025-11-19",
+      "cover_date": "2026-01",
+      "writers": [
+        "Ryan North",
+        "Steve Orlando (one-page Scarlet Witch coda)"
+      ],
+      "artists": [
+        "R.B. Silva (pencils and inks)",
+        "David Curiel (colors)",
+        "Bernard Chang (pencils and inks, one-page coda)",
+        "Ruth Redmond (colors, one-page coda)"
+      ],
+      "role": "core",
+      "reading_order": 11,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/127115/one_world_under_doom_2025_9",
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+        "https://comicbookroundup.com/comic-books/reviews/marvel-comics/one-world-under-doom-(2025)/9",
+        "https://comicbookmovie.com/comics/marvel-comics/one-world-under-doom-9-ending-explained-marvels-latest-event-ends-with-a-shocking-resurrection-and-death-a224987",
+        "https://www.comics.org/issue/2785601/"
+      ],
+      "note": "Ends with a one-page Scarlet Witch coda (GCD). Marvel.com credits Steve Orlando, Bernard Chang and Ruth Redmond on the issue; tying them to the coda is an inference. Marvel.com's issue page lists it as available in the Marvel Comics app (read 2026-12-26); not yet confirmed inside the app."
+    },
+    {
+      "key": "wod1",
+      "series": "The Will of Doom",
+      "volume_year": 2025,
+      "number": "1",
+      "on_sale": "2025-12-24",
+      "cover_date": "2026-02",
+      "writers": [
+        "Chip Zdarsky"
+      ],
+      "artists": [
+        "Cafu (pencils and inks)",
+        "David Curiel (colors)"
+      ],
+      "role": "epilogue",
+      "reading_order": 12,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/articles/comics/will-of-doom-1-preview-doctor-doom-goes-missing-one-world-under-doom-aftermath",
+        "https://marvel.fandom.com/wiki/Will_of_Doom_Vol_1_1",
+        "https://www.marvel.com/comics/issue/126711/the_will_of_doom_2025_1",
+        "https://www.comics.org/series/229914/",
+        "https://www.marvel.com/articles/comics/december-24-2025-new-marvel-comics-collections-releases-full-list"
+      ]
+    },
+    {
+      "key": "ss1",
+      "series": "Sorcerer Supreme",
+      "volume_year": 2025,
+      "number": "1",
+      "on_sale": "2025-12-31",
+      "cover_date": "2026-02",
+      "writers": [
+        "Steve Orlando"
+      ],
+      "artists": [
+        "Bernard Chang (pencils and inks)",
+        "Ruth Redmond (colors)"
+      ],
+      "role": "epilogue",
+      "reading_order": 13,
+      "in_marvel_app": {
+        "status": "unknown"
+      },
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/124669/sorcerer_supreme_2025_1",
+        "https://marvel.fandom.com/wiki/Sorcerer_Supreme_Vol_1_1",
+        "https://www.marvel.com/articles/comics/sorcerer-supreme-1-preview-wanda-maximoff-new-role-steve-orlando-interview",
+        "https://www.comics.org/issue/2801285/",
+        "https://www.marvel.com/articles/comics/december-31-2025-new-marvel-comics-collections-releases-full-list"
+      ],
+      "note": "Launches an ongoing series rather than closing the event."
+    }
+  ],
+  "story_beats": [
+    {
+      "id": "owud-bh5-b01",
+      "issue": "bh5",
+      "text": "With the sun blotted out and vampires overrunning Earth, Doom offers Doctor Strange a bargain: make him Sorcerer Supreme and he will bring daylight back, then return the title once the danger has passed.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "doom",
+        "strange"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Blood_Hunt_Vol_1_5",
+        "https://en.wikipedia.org/wiki/Blood_Hunt_(Marvel_Comics)",
+        "https://comicbook.com/comics/news/avengers-vs-blade-vampire-army-marvel-blood-hunt-finale",
+        "https://en.wikipedia.org/wiki/Doctor_Doom",
+        "https://www.gamesradar.com/comics/marvel-comics/blood-hunt-5-spoilers-doctor-doom-sorcerer-supreme",
+        "https://comicbook.com/comics/news/marvel-doctor-doom-sorcerer-surpreme-blood-hunt-ending-explained/",
+        "https://comicbookmovie.com/comics/marvel-comics/blood-hunt-4-reveals-the-truth-about-blade-and-resurrects-a-fan-favorite-superhero---spoilers-a211703"
+      ],
+      "sets_up": [
+        "owud-09-b03"
+      ]
+    },
+    {
+      "id": "owud-bh5-b02",
+      "issue": "bh5",
+      "text": "Doom's spell burns away the Darkforce. Then he keeps the title, claiming the work of saving Earth has barely begun, and broadcasts to the whole planet as its new Sorcerer Supreme.",
+      "kinds": [
+        "turn",
+        "set_piece"
+      ],
+      "picture": "Doom raises green magic as daylight breaks over a darkened city",
+      "cast": [
+        "doom",
+        "strange"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Blood_Hunt_Vol_1_5",
+        "https://en.wikipedia.org/wiki/Blood_Hunt_(Marvel_Comics)",
+        "https://comicbook.com/comics/news/avengers-vs-blade-vampire-army-marvel-blood-hunt-finale",
+        "https://en.wikipedia.org/wiki/Doctor_Doom",
+        "https://www.gamesradar.com/comics/marvel-comics/blood-hunt-5-spoilers-doctor-doom-sorcerer-supreme",
+        "https://comicbook.com/comics/news/marvel-doctor-doom-sorcerer-surpreme-blood-hunt-ending-explained/",
+        "https://comicbookmovie.com/comics/marvel-comics/blood-hunt-4-reveals-the-truth-about-blade-and-resurrects-a-fan-favorite-superhero---spoilers-a211703"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Doom mid-ritual as the dark sky cracks open to daylight"
+        }
+      ]
+    },
+    {
+      "id": "owud-ff28-b01",
+      "issue": "ff28",
+      "text": "Months after Doom disappeared with the title, Reed still cannot learn enough magic to track him, so Sue suggests going to the Black Knight, a physicist who also works spells.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "reed",
+        "sue",
+        "black-knight",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Fantastic_Four_Vol_7_28",
+        "https://www.marvel.com/comics/issue/119394/fantastic_four_2022_28",
+        "https://graphicpolicy.com/2025/01/20/preview-fantastic-four-28-2/"
+      ]
+    },
+    {
+      "id": "owud-01-b01",
+      "issue": "01",
+      "text": "Doom cuts into every screen and speaker on Earth at once to announce that every national leader has sworn loyalty to him. The planet is now one country, United Latveria, and he is its emperor.",
+      "kinds": [
+        "setup",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Doom's masked face fills every giant screen above a crowded city square",
+      "cast": [
+        "doom",
+        "world-leaders",
+        "united-latveria"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_1",
+        "https://www.gamesradar.com/comics/marvel-comics/one-world-under-doom-1-spoilers-explained",
+        "https://comicbook.com/comics/news/marvel-doctor-doom-kills-baron-zemo-thunderbolts-one-world-under-doom/",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://nerdinitiative.com/?p=32411",
+        "https://comicsxf.com/?p=51724",
+        "https://www.marvel.com/comics/issue/113858/one_world_under_doom_2025_1"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The worldwide broadcast: Doom's face on screens across many cities"
+        }
+      ]
+    },
+    {
+      "id": "owud-01-b02",
+      "issue": "01",
+      "text": "His first laws forbid war between nations and promise every person free healthcare and free schooling of the best kind. Doombots put down the first groups that resist.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "doom",
+        "doombots"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_1",
+        "https://www.gamesradar.com/comics/marvel-comics/one-world-under-doom-1-spoilers-explained",
+        "https://comicbook.com/comics/news/marvel-doctor-doom-kills-baron-zemo-thunderbolts-one-world-under-doom/",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://nerdinitiative.com/?p=32411",
+        "https://comicsxf.com/?p=51724"
+      ]
+    },
+    {
+      "id": "owud-01-b03",
+      "issue": "01",
+      "text": "Baron Zemo vows Hydra will never bow, then turns up on air praising Doom. Steve Rogers asks this Zemo when Hydra was founded, he gets it wrong, and the heroes unmask a Doombot whose memory shows Doom killed the real Zemo.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "zemo",
+        "steve",
+        "doombots",
+        "doom",
+        "hydra"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_1",
+        "https://comicbook.com/comics/news/marvel-doctor-doom-kills-baron-zemo-thunderbolts-one-world-under-doom/",
+        "https://www.gamesradar.com/comics/marvel-comics/one-world-under-doom-1-spoilers-explained",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://comicsxf.com/?p=51724"
+      ]
+    },
+    {
+      "id": "owud-01-b04",
+      "issue": "01",
+      "text": "Iron Man tells the world, and furious Hydra troops turn on ordinary people. Doom rides in on a Tyrannosaurus-rex version of himself and wipes the attackers out.",
+      "kinds": [
+        "fight",
+        "set_piece"
+      ],
+      "picture": "Doom rides a towering Tyrannosaurus-rex Doom through scattering Hydra troops",
+      "cast": [
+        "doom",
+        "dino-doom",
+        "tony",
+        "hydra"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_1",
+        "https://comicbook.com/comics/news/marvel-doctor-doom-kills-baron-zemo-thunderbolts-one-world-under-doom/",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://comicsxf.com/?p=51724",
+        "https://www.youtube.com/watch?v=lf7GPEPn9yg"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Doom astride the dinosaur Doom in the middle of the Hydra riot"
+        }
+      ]
+    },
+    {
+      "id": "owud-01-b05",
+      "issue": "01",
+      "text": "Doom then tells the whole world that he killed Zemo and the Red Skull and blames the heroes for spoiling his plan to make Hydra useful. The people he just rescued take his side, and the public starts treating him as its savior.",
+      "kinds": [
+        "turn",
+        "reveal"
+      ],
+      "cast": [
+        "doom",
+        "zemo",
+        "red-skull",
+        "hydra"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_1",
+        "https://comicbook.com/comics/news/marvel-doctor-doom-kills-baron-zemo-thunderbolts-one-world-under-doom/",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://comicsxf.com/?p=51724",
+        "https://www.youtube.com/watch?v=lf7GPEPn9yg",
+        "https://www.marvel.com/comics/issue/110390",
+        "https://marvel.fandom.com/wiki/Thunderbolts_Vol_6_4"
+      ]
+    },
+    {
+      "id": "owud-02-b01",
+      "issue": "02",
+      "text": "Valeria Richards slips off to meet her godfather alone and asks what he really wants. Doom's answer is glory: proof that only he can build the peaceful world everyone else said could never exist.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "valeria",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_2",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://en.wikipedia.org/wiki/Doctor_Doom",
+        "https://comicbook.com/comics/news/doctor-doom-valeria-richards-goddaughter-meeting-one-world-under-doom/",
+        "https://comic-watch.com/comic-book-reviews/one-world-under-doom-2-sympathy-for-the-devil"
+      ],
+      "sets_up": [
+        "owud-08-b01"
+      ]
+    },
+    {
+      "id": "owud-02-b02",
+      "issue": "02",
+      "text": "The Fantastic Four storm Doom's speech at the United Nations, but ordinary people have volunteered to guard him, carrying weapons that will blow up and kill their bearers if anyone disarms them. The team backs off.",
+      "kinds": [
+        "turn",
+        "fight"
+      ],
+      "cast": [
+        "fantastic-four",
+        "doom",
+        "un"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_2",
+        "https://comicbook.com/comics/news/doctor-doom-cures-the-thing-fantastic-four-reed-richards",
+        "https://www.marvel.com/articles/comics/one-world-under-doom-3-preview-heroes-and-villains-unite-against-emperor-doom",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://comicbook.com/comics/news/doctor-doom-fantastic-four-thing-ben-grimm-powerless",
+        "https://comic-watch.com/comic-book-reviews/one-world-under-doom-2-sympathy-for-the-devil"
+      ]
+    },
+    {
+      "id": "owud-02-b03",
+      "issue": "02",
+      "text": "Live on television, Doom casts a single spell that turns the Thing back into human Ben Grimm, the cure Reed spent years failing to find.",
+      "kinds": [
+        "feat",
+        "turn",
+        "set_piece"
+      ],
+      "picture": "The rocky Thing shrinks into human Ben Grimm in green light before cameras",
+      "cast": [
+        "doom",
+        "ben",
+        "reed"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_2",
+        "https://comicbook.com/comics/news/doctor-doom-cures-the-thing-fantastic-four-reed-richards",
+        "https://www.marvel.com/articles/comics/one-world-under-doom-3-preview-heroes-and-villains-unite-against-emperor-doom",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://comicbook.com/comics/news/doctor-doom-fantastic-four-thing-ben-grimm-powerless",
+        "https://comic-watch.com/comic-book-reviews/one-world-under-doom-2-sympathy-for-the-devil",
+        "https://comicbook.com/comics/news/fantastic-four-big-bang-marvel-comics-herbie"
+      ],
+      "counterpoint": "It does not last: the Fantastic Four make him the Thing again in Fantastic Four (2022) #33, before #8.",
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Ben mid-change from stone to skin, with news cameras in view"
+        }
+      ],
+      "sets_up": [
+        "owud-08-b03"
+      ]
+    },
+    {
+      "id": "owud-03-b01",
+      "issue": "03",
+      "text": "Captain Marvel's Avengers join forces with villains, among them Doctor Octopus, M.O.D.O.K., Baron Mordo, Madelyne Pryor, Arcade and Mysterio, to keep Doom tied up at Latveria's border.",
+      "kinds": [
+        "fight",
+        "set_piece"
+      ],
+      "picture": "Captain Marvel and Doctor Octopus charge side by side at Latveria's border",
+      "cast": [
+        "carol",
+        "avengers",
+        "masters-of-evil",
+        "doc-ock",
+        "modok",
+        "mordo",
+        "pryor",
+        "arcade",
+        "mysterio",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/articles/comics/one-world-under-doom-3-preview-heroes-and-villains-unite-against-emperor-doom",
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_3",
+        "https://comicbook.com/comics/news/the-avengers-teamed-up-with-doom-is-it-a-set-up-the-raft-dornammu",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://www.slashfilm.com/1836302/marvel-villains-become-avengers-one-world-under-doom-preview",
+        "https://www.marvel.com/articles/comics/one-world-under-doom-3-super-villains-join-the-battle"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Heroes and villains attacking together at the Latverian frontier"
+        }
+      ]
+    },
+    {
+      "id": "owud-03-b02",
+      "issue": "03",
+      "text": "While the fight holds Doom's attention, the Scarlet Witch, Baron Mordo and Madelyne Pryor search the leaders' minds and find no mind control. Doom had used magic to be in every capital at once, striking a private deal with each leader for whatever they wanted most.",
+      "kinds": [
+        "reveal",
+        "feat"
+      ],
+      "cast": [
+        "doom",
+        "wanda",
+        "mordo",
+        "pryor",
+        "world-leaders"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/articles/comics/one-world-under-doom-3-preview-heroes-and-villains-unite-against-emperor-doom",
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_3",
+        "https://comicbook.com/comics/news/the-avengers-teamed-up-with-doom-is-it-a-set-up-the-raft-dornammu",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://www.slashfilm.com/1836302/marvel-villains-become-avengers-one-world-under-doom-preview",
+        "https://www.marvel.com/articles/comics/one-world-under-doom-3-super-villains-join-the-battle",
+        "https://comic-watch.com/comic-book-reviews/one-world-under-doom-3-its-getting-predictable",
+        "https://theronreadscomics.substack.com/p/one-world-under-doom-3-review"
+      ]
+    },
+    {
+      "id": "owud-03-b03",
+      "issue": "03",
+      "text": "A mass escape from the Raft breaks up the fight, heroes and villains end up catching runaways together, and the news coverage blames the Avengers for attacking Doom.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "avengers",
+        "masters-of-evil",
+        "raft",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_3",
+        "https://comicbook.com/comics/news/the-avengers-teamed-up-with-doom-is-it-a-set-up-the-raft-dornammu",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://secretarc.com/doctor-doom-vs-dormammu-one-world-under-doom/"
+      ]
+    },
+    {
+      "id": "owud-03-b04",
+      "issue": "03",
+      "text": "From his own realm, Dormammu notices that Doom, busy ruling, has let Earth's magical defences fade.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "dormammu",
+        "doom",
+        "dark-dimension"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_3",
+        "https://comicbook.com/comics/news/the-avengers-teamed-up-with-doom-is-it-a-set-up-the-raft-dornammu",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://secretarc.com/doctor-doom-vs-dormammu-one-world-under-doom/"
+      ],
+      "sets_up": [
+        "owud-04-b01"
+      ]
+    },
+    {
+      "id": "owud-04-b01",
+      "issue": "04",
+      "text": "Dormammu invades and hurls Earth's heroes into a pocket dimension that is falling apart, leaving Doom to face him alone.",
+      "kinds": [
+        "turn",
+        "fight"
+      ],
+      "cast": [
+        "dormammu",
+        "doom",
+        "avengers"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_4",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://www.marvel.com/comics/issue/113861/one_world_under_doom_2025_4",
+        "https://graphicpolicy.com/2025/05/14/doom-stands-alone-to-protect-the-world-against-dormammu-in-one-world-under-doom-4",
+        "https://secretarc.com/doctor-doom-vs-dormammu-one-world-under-doom/",
+        "https://bamsmackpow.com/doctor-doom-first-major-challenge-gets-over-himself-to-win-marvel-comics",
+        "https://nerdinitiative.com/2025/05/14/one-world-under-doom-4-strike-when-the-irons-hot/"
+      ]
+    },
+    {
+      "id": "owud-04-b02",
+      "issue": "04",
+      "text": "Doom turns the Eye of Agamotto into a copier of other heroes' powers, blasting the demon army with Human Torch fire and Cyclops beams and driving Wolverine-style claws into Dormammu.",
+      "kinds": [
+        "fight",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Doom fires flame and red beams from the glowing Eye at a demon horde",
+      "cast": [
+        "doom",
+        "dormammu",
+        "eye"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_4",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://www.marvel.com/comics/issue/113861/one_world_under_doom_2025_4",
+        "https://graphicpolicy.com/2025/05/14/doom-stands-alone-to-protect-the-world-against-dormammu-in-one-world-under-doom-4",
+        "https://secretarc.com/doctor-doom-vs-dormammu-one-world-under-doom/",
+        "https://bamsmackpow.com/doctor-doom-first-major-challenge-gets-over-himself-to-win-marvel-comics",
+        "https://nerdinitiative.com/2025/05/14/one-world-under-doom-4-strike-when-the-irons-hot/"
+      ],
+      "counterpoint": "The powers are borrowed through the Eye, and he loses it moments later.",
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Doom using copied hero powers against Dormammu's demons"
+        }
+      ]
+    },
+    {
+      "id": "owud-04-b03",
+      "issue": "04",
+      "text": "At one point Doom stops time for everyone but himself for a single minute to work out how to survive.",
+      "kinds": [
+        "feat"
+      ],
+      "cast": [
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_4",
+        "https://secretarc.com/doctor-doom-vs-dormammu-one-world-under-doom/",
+        "https://bamsmackpow.com/doctor-doom-first-major-challenge-gets-over-himself-to-win-marvel-comics"
+      ]
+    },
+    {
+      "id": "owud-04-b04",
+      "issue": "04",
+      "text": "A demon steals the Eye, and Dormammu tears Doom's armor off and breaks his arm and his leg.",
+      "kinds": [
+        "fight",
+        "turn"
+      ],
+      "cast": [
+        "dormammu",
+        "doom",
+        "eye"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_4",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://graphicpolicy.com/2025/05/14/doom-stands-alone-to-protect-the-world-against-dormammu-in-one-world-under-doom-4",
+        "https://comicbook.com/comics/news/wont-believe-how-doctor-doom-defeated-dormammu-one-world-under-doom/",
+        "https://secretarc.com/doctor-doom-vs-dormammu-one-world-under-doom/"
+      ],
+      "safe_framing": "Show the armor flying apart and Doom on one knee; never the broken limbs."
+    },
+    {
+      "id": "owud-04-b05",
+      "issue": "04",
+      "text": "But the third spell Doom cast before the fight began had already sent Doombots into the pocket dimension, and the heroes they freed come pouring through a portal behind him.",
+      "kinds": [
+        "turn",
+        "reveal",
+        "set_piece"
+      ],
+      "picture": "Freed heroes burst through a glowing portal behind a battered, armorless Doom",
+      "cast": [
+        "doom",
+        "doombots",
+        "avengers",
+        "dormammu"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_4",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://graphicpolicy.com/2025/05/14/doom-stands-alone-to-protect-the-world-against-dormammu-in-one-world-under-doom-4",
+        "https://comicbook.com/comics/news/wont-believe-how-doctor-doom-defeated-dormammu-one-world-under-doom/",
+        "https://secretarc.com/doctor-doom-vs-dormammu-one-world-under-doom/"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The portal opening behind Doom with the rescued heroes coming through"
+        }
+      ]
+    },
+    {
+      "id": "owud-05-b01",
+      "issue": "05",
+      "text": "Fighting at Doom's side, the Scarlet Witch cuts Dormammu off from the power of the Dark Dimension.",
+      "kinds": [
+        "fight",
+        "feat"
+      ],
+      "cast": [
+        "wanda",
+        "doom",
+        "dormammu",
+        "dark-dimension"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_5",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://comic-watch.com/comic-book-reviews/one-world-under-doom-5-arguing-the-point",
+        "https://graphicpolicy.com/2025/06/11/one-world-under-doom-5-questions-if-doom-might-actually-be-good-for-the-world",
+        "https://secretarc.com/doctor-doom-vs-dormammu-one-world-under-doom/",
+        "https://comicbook.com/comics/news/doom-used-the-craziest-magic-will-it-really-work"
+      ]
+    },
+    {
+      "id": "owud-05-b02",
+      "issue": "05",
+      "text": "Doom takes back the Eye of Agamotto and casts Dormammu out with Forever-magic bound to his own reign, so the seal lasts only while Doom rules Earth.",
+      "kinds": [
+        "climax",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Doom lifts the Eye as Dormammu is pulled back into a burning rift",
+      "cast": [
+        "doom",
+        "dormammu",
+        "eye",
+        "wanda",
+        "avengers",
+        "x-men"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_5",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://comic-watch.com/comic-book-reviews/one-world-under-doom-5-arguing-the-point",
+        "https://graphicpolicy.com/2025/06/11/one-world-under-doom-5-questions-if-doom-might-actually-be-good-for-the-world",
+        "https://secretarc.com/doctor-doom-vs-dormammu-one-world-under-doom/",
+        "https://comicbook.com/comics/news/doom-used-the-craziest-magic-will-it-really-work"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The banishment spell sealing Dormammu away"
+        }
+      ]
+    },
+    {
+      "id": "owud-05-b03",
+      "issue": "05",
+      "text": "Clearing rubble at the United Nations, the heroes argue. Thor says Doom might be the best ruler Earth could get and compares him to Odin; Tony Stark insists the whole thing is manipulation.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "thor",
+        "tony",
+        "un",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_5",
+        "https://comic-watch.com/comic-book-reviews/one-world-under-doom-5-arguing-the-point",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://bamsmackpow.com/marvel-avengers-uncover-doctor-doom-true-villainy-one-world-under-recap",
+        "https://nerdinitiative.com/?p=38165"
+      ]
+    },
+    {
+      "id": "owud-05-b04",
+      "issue": "05",
+      "text": "Maria Hill arrives with word that Doom is hiding something enormous inside Latveria.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "hill",
+        "latveria",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_5",
+        "https://comic-watch.com/comic-book-reviews/one-world-under-doom-5-arguing-the-point",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://bamsmackpow.com/marvel-avengers-uncover-doctor-doom-true-villainy-one-world-under-recap",
+        "https://nerdinitiative.com/?p=38165"
+      ],
+      "sets_up": [
+        "owud-06-b03"
+      ]
+    },
+    {
+      "id": "owud-06-b01",
+      "issue": "06",
+      "text": "Reed challenges Doom to a debate on live television, and Doom stakes his throne on the outcome.",
+      "kinds": [
+        "setup"
+      ],
+      "cast": [
+        "reed",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_6",
+        "https://graphicpolicy.com/2025/08/06/one-world-under-doom-6-reveals-the-terror-under-dooms-rule/",
+        "https://comic-watch.com/comic-book-reviews/one-world-under-doom-6-a-damn-smart-debate",
+        "https://nerdinitiative.com/?p=40769",
+        "https://www.familyfriendlygaming.com/Reviews/2025/One-World-Under-Doom-6.html",
+        "https://ravenreset.blogspot.com/2025/10/comic-review-one-world-under-doom-6.html"
+      ]
+    },
+    {
+      "id": "owud-06-b02",
+      "issue": "06",
+      "text": "Reed accuses Doom of knowing a disaster was coming and letting it happen. Doom calls it the kind of hard call leaders make, then lists heroes who kept world-changing gifts to themselves, from Stark's technology to Pym Particles.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "reed",
+        "doom",
+        "tony"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_6",
+        "https://graphicpolicy.com/2025/08/06/one-world-under-doom-6-reveals-the-terror-under-dooms-rule/",
+        "https://comic-watch.com/comic-book-reviews/one-world-under-doom-6-a-damn-smart-debate",
+        "https://nerdinitiative.com/?p=40769",
+        "https://www.familyfriendlygaming.com/Reviews/2025/One-World-Under-Doom-6.html",
+        "https://ravenreset.blogspot.com/2025/10/comic-review-one-world-under-doom-6.html"
+      ]
+    },
+    {
+      "id": "owud-06-b03",
+      "issue": "06",
+      "text": "Hill's team slips through a weak spot in the dome. Inside, the Scarlet Witch, the Invisible Woman and Black Widow find at least a million Latverians sealed in containers while machines drain their life force to power Doom's magic.",
+      "kinds": [
+        "reveal"
+      ],
+      "cast": [
+        "hill",
+        "wanda",
+        "sue",
+        "natasha",
+        "latveria",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_6",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://bamsmackpow.com/marvel-avengers-uncover-doctor-doom-true-villainy-one-world-under-recap",
+        "https://comicbook.com/comics/news/mister-fantastic-has-finally-mastered-the-one-thing-he-never-understood/",
+        "https://nerdinitiative.com/?p=40769",
+        "https://www.familyfriendlygaming.com/Reviews/2025/One-World-Under-Doom-6.html",
+        "https://www.youtube.com/watch?v=lf7GPEPn9yg"
+      ],
+      "safe_framing": "Show the rows of containers from far off; no close faces, and never a child in frame."
+    },
+    {
+      "id": "owud-06-b04",
+      "issue": "06",
+      "text": "Reed airs the footage. Doom says the Latverians volunteered; Reed points out there are children among them. Doom grabs Reed's head and says he would pay that price again, until Reed asks why he hid it if it was right. Doom has no answer and cuts the broadcast.",
+      "kinds": [
+        "climax",
+        "turn"
+      ],
+      "cast": [
+        "reed",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_6",
+        "https://bamsmackpow.com/marvel-avengers-uncover-doctor-doom-true-villainy-one-world-under-recap",
+        "https://www.familyfriendlygaming.com/Reviews/2025/One-World-Under-Doom-6.html",
+        "https://www.youtube.com/watch?v=lf7GPEPn9yg"
+      ],
+      "pays_off": [
+        "owud-06-b03"
+      ]
+    },
+    {
+      "id": "owud-07-b01",
+      "issue": "07",
+      "text": "The public splits: some still back Doom, many protest, and he meets uprisings with a hard crackdown.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "latveria"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_7",
+        "https://bamsmackpow.com/marvel-comics-reed-richards-shocks-world-one-world-under-doom-recap",
+        "https://www.superherohype.com/?p=626293",
+        "https://comic-watch.com/comic-book-reviews/one-world-under-doom-7-changing-hearts-and-minds"
+      ]
+    },
+    {
+      "id": "owud-07-b02",
+      "issue": "07",
+      "text": "All three hero teams, Avengers, X-Men and Fantastic Four, hit him together in Latveria.",
+      "kinds": [
+        "fight",
+        "set_piece"
+      ],
+      "picture": "Avengers, X-Men and Fantastic Four charge a lone Doom across Latveria",
+      "cast": [
+        "avengers",
+        "fantastic-four",
+        "x-men",
+        "doom",
+        "latveria"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_7",
+        "https://bamsmackpow.com/marvel-comics-reed-richards-shocks-world-one-world-under-doom-recap",
+        "https://www.superherohype.com/?p=626293",
+        "https://comic-watch.com/comic-book-reviews/one-world-under-doom-7-changing-hearts-and-minds"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The combined teams launching their attack on Doom"
+        }
+      ]
+    },
+    {
+      "id": "owud-07-b03",
+      "issue": "07",
+      "text": "Reed, with no psychic or mystic gift, has built a science of magic out of studying Doom's own spells, and uses it to drag Doom onto the Astral Plane.",
+      "kinds": [
+        "feat",
+        "fight",
+        "set_piece"
+      ],
+      "picture": "Reed and Doom face off as glowing spirits on the Astral Plane",
+      "cast": [
+        "reed",
+        "doom",
+        "astral-plane"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_7",
+        "https://www.superherohype.com/?p=626293",
+        "https://bamsmackpow.com/marvel-comics-reed-richards-shocks-world-one-world-under-doom-recap",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Reed and Doom in astral form, squared off"
+        }
+      ]
+    },
+    {
+      "id": "owud-07-b04",
+      "issue": "07",
+      "text": "That is exactly why Reed loses: magic built from Doom's work is magic Doom can counter. He wrecks Reed, and back in Latveria hits the beaten Reed with green fire while promising he will survive it.",
+      "kinds": [
+        "fight",
+        "climax"
+      ],
+      "cast": [
+        "doom",
+        "reed",
+        "latveria"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_7",
+        "https://www.superherohype.com/?p=626293",
+        "https://bamsmackpow.com/marvel-comics-reed-richards-shocks-world-one-world-under-doom-recap",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom"
+      ],
+      "safe_framing": "Cut on the green flash; show Reed down but whole.",
+      "counterpoint": "Doom wins because Reed copied his methods, not because Reed is weaker in general."
+    },
+    {
+      "id": "owud-08-b01",
+      "issue": "08",
+      "text": "Valeria builds a device that lets her reach Doom's mind in the middle of the battle. She begs him to stop and reminds him he once wanted glory, not control. He refuses, sends her back and shuts her out.",
+      "kinds": [
+        "setup",
+        "turn"
+      ],
+      "cast": [
+        "valeria",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_8",
+        "https://bamsmackpow.com/doctor-doom-biggest-win-ever-comes-cost-not-willing-pay",
+        "https://comicbookclublive.com/2025/10/15/doctor-doom-kills-valeria-richards-one-world-under-doom-8-marvel"
+      ],
+      "pays_off": [
+        "owud-02-b01"
+      ]
+    },
+    {
+      "id": "owud-08-b02",
+      "issue": "08",
+      "text": "Doom uses chaos magic to switch off the mutants' powers for a time, an echo of what Wanda did in House of M.",
+      "kinds": [
+        "feat",
+        "fight"
+      ],
+      "cast": [
+        "doom",
+        "x-men"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_8",
+        "https://www.superherohype.com/?p=633975",
+        "https://www.comicsonline.com/2025/06/comic-book-review-fantastic-four-33-legacy-726-fantastic-zero/",
+        "https://comicbook.com/comics/news/fantastic-four-big-bang-marvel-comics-herbie",
+        "https://www.youtube.com/watch?v=lf7GPEPn9yg",
+        "https://bamsmackpow.com/doctor-doom-biggest-win-ever-comes-cost-not-willing-pay",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom"
+      ]
+    },
+    {
+      "id": "owud-08-b03",
+      "issue": "08",
+      "text": "Sue holds the heroes' pooled energy while Reed and Brain Drain feed it into Beta Ray Bill's broken hammer, Stormbreaker. Ben, the Thing again since Fantastic Four (2022) #33, swings it and knocks Doom into his ruined castle, and Doom stays on his feet.",
+      "kinds": [
+        "fight",
+        "set_piece"
+      ],
+      "picture": "The Thing swings a glowing Stormbreaker into Doom above a ruined castle",
+      "cast": [
+        "ben",
+        "doom",
+        "sue",
+        "reed",
+        "brain-drain",
+        "beta-ray-bill",
+        "stormbreaker"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_8",
+        "https://www.superherohype.com/?p=633975",
+        "https://www.comicsonline.com/2025/06/comic-book-review-fantastic-four-33-legacy-726-fantastic-zero/",
+        "https://comicbook.com/comics/news/fantastic-four-big-bang-marvel-comics-herbie",
+        "https://www.youtube.com/watch?v=lf7GPEPn9yg"
+      ],
+      "counterpoint": "Doom is knocked back but stays standing, so the hit is not a knockout.",
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The Thing connecting with Stormbreaker as Doom flies back"
+        }
+      ],
+      "pays_off": [
+        "owud-02-b03"
+      ]
+    },
+    {
+      "id": "owud-08-b04",
+      "issue": "08",
+      "text": "Doom makes the battle a fixed point in time that no magic or time travel can change.",
+      "kinds": [
+        "feat",
+        "turn"
+      ],
+      "cast": [
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_8",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://bamsmackpow.com/doctor-doom-biggest-win-ever-comes-cost-not-willing-pay",
+        "https://comicbook.com/comics/feature/marvel-just-proved-doctor-dooms-biggest-weakness-after-63-years/",
+        "https://www.marvel.com/comics/issue/127115/one_world_under_doom_2025_9",
+        "https://comicbookclublive.com/2025/10/15/doctor-doom-kills-valeria-richards-one-world-under-doom-8-marvel"
+      ],
+      "sets_up": [
+        "owud-09-b02"
+      ]
+    },
+    {
+      "id": "owud-08-b05",
+      "issue": "08",
+      "text": "He blows his own armor apart into magic shards aimed to maim every hero without killing any. Avengers, X-Men and Fantastic Four all go down together, Captain Marvel and Beta Ray Bill left near death, and Doom claims total victory on camera.",
+      "kinds": [
+        "climax",
+        "feat",
+        "set_piece"
+      ],
+      "picture": "Doom's armor bursts into green shards that rain down on fallen heroes",
+      "cast": [
+        "doom",
+        "avengers",
+        "x-men",
+        "fantastic-four",
+        "carol",
+        "beta-ray-bill"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_8",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://bamsmackpow.com/doctor-doom-biggest-win-ever-comes-cost-not-willing-pay",
+        "https://comicbook.com/comics/feature/marvel-just-proved-doctor-dooms-biggest-weakness-after-63-years/",
+        "https://www.marvel.com/comics/issue/127115/one_world_under_doom_2025_9",
+        "https://comicbookclublive.com/2025/10/15/doctor-doom-kills-valeria-richards-one-world-under-doom-8-marvel"
+      ],
+      "counterpoint": "This is the Sorcerer Supreme's power, fuelled by at least a million drained Latverians (#6).",
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The shard storm spreading out from Doom over the battlefield"
+        }
+      ]
+    },
+    {
+      "id": "owud-08-b06",
+      "issue": "08",
+      "text": "Then Doom sees Valeria. She had come onto the battlefield without his knowing, his shards struck her too, and she dies reaching for him.",
+      "kinds": [
+        "death",
+        "turn"
+      ],
+      "cast": [
+        "valeria",
+        "doom"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_8",
+        "https://comicbookclublive.com/2025/10/15/doctor-doom-kills-valeria-richards-one-world-under-doom-8-marvel",
+        "https://bamsmackpow.com/doctor-doom-biggest-win-ever-comes-cost-not-willing-pay",
+        "https://comicbook.com/comics/feature/marvel-just-proved-doctor-dooms-biggest-weakness-after-63-years/",
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+        "https://en.wikipedia.org/wiki/Valeria_Richards"
+      ],
+      "safe_framing": "The issue's last panel shows her death graphically in silhouette. Stay on Doom's face and the falling shards; imply it, never show it.",
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The final panel of the issue: Valeria's death, drawn in silhouette",
+          "gore": true
+        }
+      ],
+      "sets_up": [
+        "owud-09-b02"
+      ]
+    },
+    {
+      "id": "owud-09-b01",
+      "issue": "09",
+      "text": "Shattered, Doom storms the Vishanti to demand Valeria back and gets nothing.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "vishanti",
+        "valeria"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+        "https://www.superherohype.com/comics/639780-marvel-avengers-villain-dies-surprising-sacrifice",
+        "https://bamsmackpow.com/doctor-doom-makes-things-worse-one-world-under-doom-concludes",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://comicbookmovie.com/comics/marvel-comics/one-world-under-doom-9-ending-explained-marvels-latest-event-ends-with-a-shocking-resurrection-and-death-a224987"
+      ]
+    },
+    {
+      "id": "owud-09-b02",
+      "issue": "09",
+      "text": "He crosses the cosmos to the Living Tribunal and opens his soul to it. Seeing that he truly loves her, the Tribunal brings Valeria back, even though Doom had fixed the moment in time.",
+      "kinds": [
+        "climax",
+        "return",
+        "set_piece"
+      ],
+      "picture": "A small Doom stands before the towering, three-faced Living Tribunal in space",
+      "cast": [
+        "doom",
+        "tribunal",
+        "valeria"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+        "https://www.superherohype.com/comics/639780-marvel-avengers-villain-dies-surprising-sacrifice",
+        "https://bamsmackpow.com/doctor-doom-makes-things-worse-one-world-under-doom-concludes",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://comicbookmovie.com/comics/marvel-comics/one-world-under-doom-9-ending-explained-marvels-latest-event-ends-with-a-shocking-resurrection-and-death-a224987",
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_8",
+        "https://en.wikipedia.org/wiki/Valeria_Richards",
+        "https://comicbookclublive.com/2025/10/15/doctor-doom-kills-valeria-richards-one-world-under-doom-8-marvel"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "Doom alone before the Living Tribunal"
+        }
+      ],
+      "pays_off": [
+        "owud-08-b04",
+        "owud-08-b06"
+      ]
+    },
+    {
+      "id": "owud-09-b03",
+      "issue": "09",
+      "text": "The price includes Doom's own life and his title of Sorcerer Supreme, and he refuses to tell Valeria what her return cost him.",
+      "kinds": [
+        "reveal",
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "valeria",
+        "tribunal"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+        "https://www.superherohype.com/comics/639780-marvel-avengers-villain-dies-surprising-sacrifice",
+        "https://bamsmackpow.com/doctor-doom-makes-things-worse-one-world-under-doom-concludes",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://comicbookmovie.com/comics/marvel-comics/one-world-under-doom-9-ending-explained-marvels-latest-event-ends-with-a-shocking-resurrection-and-death-a224987",
+        "https://en.wikipedia.org/wiki/Valeria_Richards",
+        "https://www.youtube.com/watch?v=lf7GPEPn9yg"
+      ],
+      "pays_off": [
+        "owud-bh5-b01"
+      ],
+      "sets_up": [
+        "owud-09-b07"
+      ]
+    },
+    {
+      "id": "owud-09-b04",
+      "issue": "09",
+      "text": "With Doom gone, his world government comes apart and the old national governments take power back. His supporters and his opponents turn on each other, and the world ends up less stable than it was before him.",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "world-leaders",
+        "united-latveria"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+        "https://www.superherohype.com/comics/639780-marvel-avengers-villain-dies-surprising-sacrifice",
+        "https://graphicpolicy.com/2025/11/19/one-world-under-doom-9-delivers-a-finale-that-leaves-a-lot-of-questions",
+        "https://aiptcomics.com/2025/11/19/one-world-under-doom-9-review/"
+      ]
+    },
+    {
+      "id": "owud-09-b05",
+      "issue": "09",
+      "text": "Marvel Database only, not confirmed elsewhere: leaders excuse their surrender by claiming Doom controlled their minds, people who became citizens under him lose that citizenship and are left stateless, and a cure for vampirism he released is the one part of his rule that lasts. Check in the Marvel Comics app before use.",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "world-leaders"
+      ],
+      "verification": "unverified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+        "https://graphicpolicy.com/2025/11/19/one-world-under-doom-9-delivers-a-finale-that-leaves-a-lot-of-questions"
+      ]
+    },
+    {
+      "id": "owud-09-b06",
+      "issue": "09",
+      "text": "Dying, Doom goes to Reed, who will not save him and tells him he made tyranny look reasonable to decent people. Doom asks whether Valeria is all right and leaves the world in Reed's care.",
+      "kinds": [
+        "turn"
+      ],
+      "cast": [
+        "doom",
+        "reed",
+        "valeria"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+        "https://bamsmackpow.com/doctor-doom-makes-things-worse-one-world-under-doom-concludes",
+        "https://graphicpolicy.com/2025/11/19/one-world-under-doom-9-delivers-a-finale-that-leaves-a-lot-of-questions",
+        "https://comicbookmovie.com/comics/marvel-comics/one-world-under-doom-9-ending-explained-marvels-latest-event-ends-with-a-shocking-resurrection-and-death-a224987",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://www.youtube.com/watch?v=lf7GPEPn9yg"
+      ]
+    },
+    {
+      "id": "owud-09-b07",
+      "issue": "09",
+      "text": "Doom crumbles into green ash, leaving only his mask. Tucked inside it is a will that names Reed its executor, its terms cut off mid-line.",
+      "kinds": [
+        "death",
+        "set_piece",
+        "aftermath"
+      ],
+      "picture": "Doom's empty mask lies in a drift of green ash on a lab floor",
+      "cast": [
+        "doom",
+        "reed",
+        "mask"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+        "https://bamsmackpow.com/doctor-doom-makes-things-worse-one-world-under-doom-concludes",
+        "https://graphicpolicy.com/2025/11/19/one-world-under-doom-9-delivers-a-finale-that-leaves-a-lot-of-questions",
+        "https://comicbookmovie.com/comics/marvel-comics/one-world-under-doom-9-ending-explained-marvels-latest-event-ends-with-a-shocking-resurrection-and-death-a224987",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://www.youtube.com/watch?v=lf7GPEPn9yg",
+        "https://www.marvel.com/articles/comics/captain-america-12-new-arc-doctor-doom-enlists-steve-rogers-armageddon-tie-in",
+        "https://www.marvel.com/comics/issue/130146/captain_america_2025_12",
+        "https://en.wikipedia.org/wiki/Doctor_Doom",
+        "https://www.marvel.com/articles/comics/captain-america-12-preview-steve-rogers-doctor-doom-lead-rebellion-against-mephisto",
+        "https://bamsmackpow.com/captain-america-dr-doom-combine-unlikely-team-up-mission-hell"
+      ],
+      "panels": [
+        {
+          "kind": "comic_panel",
+          "scene_cue": "The mask left behind in the ash, and the will inside it"
+        }
+      ],
+      "pays_off": [
+        "owud-09-b03"
+      ]
+    },
+    {
+      "id": "owud-09-b08",
+      "issue": "09",
+      "text": "In a one-page coda, the Scarlet Witch picks up the Cloak of Levitation and the Eye and steps through to her home in Lotkill, set up as the next Sorcerer Supreme.",
+      "kinds": [
+        "aftermath"
+      ],
+      "cast": [
+        "wanda",
+        "cloak",
+        "eye",
+        "lotkill"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+        "https://bleedingcool.com/comics/new-sorcerer-supreme-revealed-one-world-under-doom-9-spoilers/",
+        "https://www.marvel.com/comics/issue/124669/sorcerer_supreme_2025_1",
+        "https://www.comics.org/issue/2785601/"
+      ]
+    },
+    {
+      "id": "owud-wod1-b01",
+      "issue": "wod1",
+      "text": "Doom's will turns out to leave Latveria and everything he owned to Valeria, while crowds who miss him protest outside the Baxter Building.",
+      "kinds": [
+        "aftermath",
+        "reveal"
+      ],
+      "cast": [
+        "valeria",
+        "fantastic-four",
+        "latveria"
+      ],
+      "verification": "single-source",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Will_of_Doom_Vol_1_1",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom"
+      ]
+    },
+    {
+      "id": "owud-ss1-b01",
+      "issue": "ss1",
+      "text": "Wanda claims the title of Sorcerer Supreme, but the Vishanti refuse to recognise her claim.",
+      "kinds": [
+        "aftermath",
+        "turn"
+      ],
+      "cast": [
+        "wanda",
+        "vishanti"
+      ],
+      "verification": "verified",
+      "sources": [
+        "https://www.marvel.com/comics/issue/124669/sorcerer_supreme_2025_1",
+        "https://www.marvel.com/articles/comics/sorcerer-supreme-1-preview-wanda-maximoff-new-role-steve-orlando-interview",
+        "https://www.marvel.com/articles/comics/scarlet-witch-sorcerer-supreme-of-the-marvel-universe-new-series",
+        "https://bamsmackpow.com/doctor-doom-makes-things-worse-one-world-under-doom-concludes"
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "id": "doom",
+      "kind": "character",
+      "on_air_name": "Doctor Doom",
+      "version": "Earth-616 Victor von Doom: Sorcerer Supreme since Blood Hunt, then self-made emperor of Earth",
+      "aliases": [
+        "Victor von Doom",
+        "Emperor Doom",
+        "Sorcerer Supreme Doom",
+        "Dr. Doom"
+      ],
+      "household_name": "Doctor Doom",
+      "wants": "Glory: to prove that he alone can give the world the peace everyone called impossible.",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      },
+      "note": "Robert Downey Jr. plays him in Avengers: Doomsday (in cinemas since 2026-12-18). The film is not an adaptation of this comic (see canon cautions)."
+    },
+    {
+      "id": "strange",
+      "kind": "character",
+      "on_air_name": "Doctor Strange",
+      "version": "Stephen Strange, the Sorcerer Supreme who hands Doom the title",
+      "aliases": [
+        "Stephen Strange"
+      ],
+      "household_name": "Doctor Strange",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "reed",
+      "kind": "character",
+      "on_air_name": "Mister Fantastic",
+      "version": "Reed Richards; calls himself Scientist Supreme in #7",
+      "aliases": [
+        "Reed Richards",
+        "Scientist Supreme"
+      ],
+      "household_name": "Mister Fantastic",
+      "wants": "To show the world what Doom's peace really costs.",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "sue",
+      "kind": "character",
+      "on_air_name": "the Invisible Woman",
+      "version": "Sue Storm",
+      "aliases": [
+        "Sue Storm",
+        "Susan Richards",
+        "Invisible Woman"
+      ],
+      "household_name": "Invisible Woman",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "ben",
+      "kind": "character",
+      "on_air_name": "the Thing",
+      "version": "Ben Grimm: made human by Doom in #2, rocky again by #8 after Fantastic Four (2022) #33",
+      "aliases": [
+        "Ben Grimm",
+        "The Thing"
+      ],
+      "household_name": "The Thing",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "valeria",
+      "kind": "character",
+      "on_air_name": "Valeria Richards",
+      "version": "Reed and Sue's daughter, and Doom's goddaughter",
+      "aliases": [
+        "Valeria"
+      ],
+      "household_name": null,
+      "household_bridge": {
+        "say": "Mister Fantastic",
+        "link": "Mister Fantastic's daughter and Doctor Doom's goddaughter"
+      },
+      "wants": "To talk her godfather down before the war costs him everything.",
+      "note": "Not the film's Valeria, who is Doom's wife (see canon cautions). The person Doom still listens to."
+    },
+    {
+      "id": "wanda",
+      "kind": "character",
+      "on_air_name": "the Scarlet Witch",
+      "version": "Wanda Maximoff; set up as the next Sorcerer Supreme in #9's coda",
+      "aliases": [
+        "Wanda Maximoff",
+        "Scarlet Witch"
+      ],
+      "household_name": "Scarlet Witch",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "carol",
+      "kind": "character",
+      "on_air_name": "Captain Marvel",
+      "version": "Carol Danvers, leader of the Avengers",
+      "aliases": [
+        "Carol Danvers"
+      ],
+      "household_name": "Captain Marvel"
+    },
+    {
+      "id": "tony",
+      "kind": "character",
+      "on_air_name": "Iron Man",
+      "version": "Tony Stark",
+      "aliases": [
+        "Tony Stark"
+      ],
+      "household_name": "Iron Man",
+      "note": "Leads the case against Doom in the #5 argument."
+    },
+    {
+      "id": "thor",
+      "kind": "character",
+      "on_air_name": "Thor",
+      "version": "Thor Odinson",
+      "household_name": "Thor",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      },
+      "note": "Argues for Doom's rule in #5."
+    },
+    {
+      "id": "steve",
+      "kind": "character",
+      "on_air_name": "Captain America",
+      "version": "Steve Rogers",
+      "aliases": [
+        "Steve Rogers"
+      ],
+      "household_name": "Captain America",
+      "film_tie": {
+        "film": "Avengers: Doomsday (2026)",
+        "appears": true,
+        "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "read_on": "2026-12-26"
+      }
+    },
+    {
+      "id": "natasha",
+      "kind": "character",
+      "on_air_name": "Black Widow",
+      "version": "Natasha Romanoff",
+      "aliases": [
+        "Natasha Romanoff"
+      ],
+      "household_name": "Black Widow"
+    },
+    {
+      "id": "hill",
+      "kind": "character",
+      "on_air_name": "Maria Hill",
+      "version": "Maria Hill of S.H.I.E.L.D.",
+      "household_name": "Maria Hill",
+      "note": "Her intelligence breaks Doom's image in #6."
+    },
+    {
+      "id": "dormammu",
+      "kind": "character",
+      "on_air_name": "Dormammu",
+      "version": "Ruler of the Dark Dimension",
+      "household_name": "Dormammu",
+      "household_bridge": {
+        "say": "Doctor Strange",
+        "link": "Doctor Strange's demon enemy from the Dark Dimension"
+      },
+      "note": "The villain of the film Doctor Strange (2016)."
+    },
+    {
+      "id": "zemo",
+      "kind": "character",
+      "on_air_name": "Baron Zemo",
+      "version": "Helmut Zemo, head of Hydra; dead before #1",
+      "aliases": [
+        "Helmut Zemo"
+      ],
+      "household_name": "Baron Zemo"
+    },
+    {
+      "id": "red-skull",
+      "kind": "character",
+      "on_air_name": "the Red Skull",
+      "version": "Johann Shmidt; died months earlier in Thunderbolts (2023) #4",
+      "household_name": "Red Skull"
+    },
+    {
+      "id": "tribunal",
+      "kind": "character",
+      "on_air_name": "the Living Tribunal",
+      "version": "Judge of the whole multiverse",
+      "household_name": null
+    },
+    {
+      "id": "vishanti",
+      "kind": "team",
+      "on_air_name": "the Vishanti",
+      "version": "Three mystic gods who back Earth's sorcerers",
+      "household_name": null
+    },
+    {
+      "id": "dino-doom",
+      "kind": "character",
+      "on_air_name": "Dinosaur Doom",
+      "version": "A Tyrannosaurus-rex Doctor Doom from a dinosaur-ruled reality (Earth-66755 per the Marvel Database)",
+      "household_name": null,
+      "note": "Doom's mount from #1 on."
+    },
+    {
+      "id": "brain-drain",
+      "kind": "character",
+      "on_air_name": "Brain Drain",
+      "version": "Werner Schmidt",
+      "household_name": null
+    },
+    {
+      "id": "beta-ray-bill",
+      "kind": "character",
+      "on_air_name": "Beta Ray Bill",
+      "household_name": null,
+      "household_bridge": {
+        "say": "Thor",
+        "link": "an alien warrior with Thor-level power and his own hammer, Stormbreaker"
+      }
+    },
+    {
+      "id": "black-knight",
+      "kind": "character",
+      "on_air_name": "the Black Knight",
+      "version": "Dane Whitman, a physicist who also uses magic",
+      "aliases": [
+        "Dane Whitman"
+      ],
+      "household_name": null
+    },
+    {
+      "id": "doc-ock",
+      "kind": "character",
+      "on_air_name": "Doctor Octopus",
+      "household_name": "Doctor Octopus"
+    },
+    {
+      "id": "modok",
+      "kind": "character",
+      "on_air_name": "M.O.D.O.K.",
+      "household_name": "M.O.D.O.K.",
+      "note": "Seen in Ant-Man and the Wasp: Quantumania (2023)."
+    },
+    {
+      "id": "mordo",
+      "kind": "character",
+      "on_air_name": "Baron Mordo",
+      "household_name": "Baron Mordo"
+    },
+    {
+      "id": "pryor",
+      "kind": "character",
+      "on_air_name": "Madelyne Pryor",
+      "aliases": [
+        "Goblin Queen"
+      ],
+      "household_name": null
+    },
+    {
+      "id": "mysterio",
+      "kind": "character",
+      "on_air_name": "Mysterio",
+      "household_name": "Mysterio"
+    },
+    {
+      "id": "arcade",
+      "kind": "character",
+      "on_air_name": "Arcade",
+      "household_name": null
+    },
+    {
+      "id": "avengers",
+      "kind": "team",
+      "on_air_name": "the Avengers",
+      "household_name": "Avengers"
+    },
+    {
+      "id": "fantastic-four",
+      "kind": "team",
+      "on_air_name": "the Fantastic Four",
+      "household_name": "Fantastic Four"
+    },
+    {
+      "id": "x-men",
+      "kind": "team",
+      "on_air_name": "the X-Men",
+      "household_name": "X-Men"
+    },
+    {
+      "id": "masters-of-evil",
+      "kind": "team",
+      "on_air_name": "the Masters of Evil",
+      "household_name": null,
+      "note": "The villain team that sides with the Avengers in #3."
+    },
+    {
+      "id": "hydra",
+      "kind": "team",
+      "on_air_name": "Hydra",
+      "household_name": "Hydra"
+    },
+    {
+      "id": "doombots",
+      "kind": "team",
+      "on_air_name": "Doombots",
+      "household_name": null,
+      "note": "Doom's robot doubles and troops; one poses as Zemo, others free the heroes in #4."
+    },
+    {
+      "id": "world-leaders",
+      "kind": "team",
+      "on_air_name": "the world's leaders",
+      "household_name": null
+    },
+    {
+      "id": "latveria",
+      "kind": "place",
+      "on_air_name": "Latveria",
+      "version": "Doom's home country, sealed under a magic dome that hides what he does there",
+      "household_name": null
+    },
+    {
+      "id": "united-latveria",
+      "kind": "place",
+      "on_air_name": "United Latveria",
+      "version": "Doom's name for the whole Earth once every nation joins his rule",
+      "household_name": null
+    },
+    {
+      "id": "un",
+      "kind": "place",
+      "on_air_name": "the United Nations",
+      "household_name": null,
+      "note": "Where Doom gives his addresses; damaged when Dormammu attacks."
+    },
+    {
+      "id": "raft",
+      "kind": "place",
+      "on_air_name": "the Raft",
+      "version": "Super-villain prison",
+      "household_name": null
+    },
+    {
+      "id": "dark-dimension",
+      "kind": "place",
+      "on_air_name": "the Dark Dimension",
+      "household_name": null
+    },
+    {
+      "id": "astral-plane",
+      "kind": "place",
+      "on_air_name": "the Astral Plane",
+      "household_name": null
+    },
+    {
+      "id": "lotkill",
+      "kind": "place",
+      "on_air_name": "Lotkill",
+      "version": "The Scarlet Witch's home town in New York",
+      "household_name": null
+    },
+    {
+      "id": "eye",
+      "kind": "object",
+      "on_air_name": "the Eye of Agamotto",
+      "household_name": null
+    },
+    {
+      "id": "stormbreaker",
+      "kind": "object",
+      "on_air_name": "Stormbreaker",
+      "version": "Beta Ray Bill's hammer in the comics (in the films the name belongs to Thor's axe)",
+      "household_name": null
+    },
+    {
+      "id": "cloak",
+      "kind": "object",
+      "on_air_name": "the Cloak of Levitation",
+      "household_name": null
+    },
+    {
+      "id": "mask",
+      "kind": "object",
+      "on_air_name": "Doom's mask",
+      "household_name": null,
+      "note": "All that is left of him in #9, with his will tucked inside."
+    }
+  ],
+  "world_rules": [
+    {
+      "id": "owud-rule-title-on-loan",
+      "rule": "Doom's magic rests on a title he was lent: Strange made him Sorcerer Supreme on the promise that he would give it back once the sun returned, and he never did.",
+      "issue": "bh5",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/Blood_Hunt_Vol_1_5",
+        "https://en.wikipedia.org/wiki/Blood_Hunt_(Marvel_Comics)",
+        "https://comicbook.com/comics/news/avengers-vs-blade-vampire-army-marvel-blood-hunt-finale",
+        "https://en.wikipedia.org/wiki/Doctor_Doom",
+        "https://www.gamesradar.com/comics/marvel-comics/blood-hunt-5-spoilers-doctor-doom-sorcerer-supreme",
+        "https://comicbook.com/comics/news/marvel-doctor-doom-sorcerer-surpreme-blood-hunt-ending-explained/",
+        "https://comicbookmovie.com/comics/marvel-comics/blood-hunt-4-reveals-the-truth-about-blade-and-resurrects-a-fan-favorite-superhero---spoilers-a211703"
+      ]
+    },
+    {
+      "id": "owud-rule-no-mind-control",
+      "rule": "No leader is under a spell. Doom used magic only to meet every leader at once; each one chose to back him in a private bargain.",
+      "issue": "03",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_3",
+        "https://comicbook.com/comics/news/the-avengers-teamed-up-with-doom-is-it-a-set-up-the-raft-dornammu",
+        "https://comic-watch.com/comic-book-reviews/one-world-under-doom-3-its-getting-predictable",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://theronreadscomics.substack.com/p/one-world-under-doom-3-review"
+      ]
+    },
+    {
+      "id": "owud-rule-seal-tied-to-reign",
+      "rule": "The spell that keeps Dormammu out of Earth is tied to Doom's reign. It holds only as long as he rules the planet.",
+      "issue": "05",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_5",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://comic-watch.com/comic-book-reviews/one-world-under-doom-5-arguing-the-point",
+        "https://graphicpolicy.com/2025/06/11/one-world-under-doom-5-questions-if-doom-might-actually-be-good-for-the-world",
+        "https://secretarc.com/doctor-doom-vs-dormammu-one-world-under-doom/",
+        "https://comicbook.com/comics/news/doom-used-the-craziest-magic-will-it-really-work"
+      ]
+    },
+    {
+      "id": "owud-rule-power-from-latverians",
+      "rule": "Doom's magic runs on the life force drained from at least a million Latverians sealed under the dome, children among them.",
+      "issue": "06",
+      "verification": "verified",
+      "sources": [
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_6",
+        "https://bamsmackpow.com/marvel-avengers-uncover-doctor-doom-true-villainy-one-world-under-recap",
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://www.familyfriendlygaming.com/Reviews/2025/One-World-Under-Doom-6.html",
+        "https://www.youtube.com/watch?v=lf7GPEPn9yg",
+        "https://comicbook.com/comics/news/mister-fantastic-has-finally-mastered-the-one-thing-he-never-understood/",
+        "https://nerdinitiative.com/?p=40769"
+      ]
+    },
+    {
+      "id": "owud-rule-fixed-point",
+      "rule": "Once Doom declares the battle a fixed point in time, no spell and no time travel can undo what happens in it; only the Living Tribunal brings Valeria back.",
+      "issue": "08",
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+        "https://www.marvel.com/comics/issue/127115/one_world_under_doom_2025_9",
+        "https://comicbook.com/comics/feature/marvel-just-proved-doctor-dooms-biggest-weakness-after-63-years/",
+        "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+        "https://www.superherohype.com/comics/639780-marvel-avengers-villain-dies-surprising-sacrifice",
+        "https://comicbookmovie.com/comics/marvel-comics/one-world-under-doom-9-ending-explained-marvels-latest-event-ends-with-a-shocking-resurrection-and-death-a224987"
+      ]
+    }
+  ],
+  "canon_cautions": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "risk": "Saying Doom mind-controlled the world's leaders.",
+        "what_the_issues_show": "In #3 the Scarlet Witch's team searches the leaders' minds and finds no control; Doom's magic only let him hold every negotiation at the same moment. In #9 the leaders use mind control as an excuse, a detail only the Marvel Database reports.",
+        "issues": [
+          "03",
+          "09"
+        ],
+        "do_not_say": "Doom brainwashed the world's leaders.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_3",
+          "https://comicbook.com/comics/news/the-avengers-teamed-up-with-doom-is-it-a-set-up-the-raft-dornammu",
+          "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+          "https://theronreadscomics.substack.com/p/one-world-under-doom-3-review"
+        ]
+      },
+      {
+        "risk": "Saying Doom stole the Sorcerer Supreme title by force.",
+        "what_the_issues_show": "In Blood Hunt #4-5 Strange hands him the title as the price of bringing back the sun, on the condition that he returns it after the crisis. His wrong is keeping it. GamesRadar reports Strange accusing him of setting up the vampire crisis to get it.",
+        "issues": [
+          "bh5"
+        ],
+        "do_not_say": "Doom ripped the title away from Strange.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Blood_Hunt_Vol_1_5",
+          "https://en.wikipedia.org/wiki/Blood_Hunt_(Marvel_Comics)",
+          "https://www.gamesradar.com/comics/marvel-comics/blood-hunt-5-spoilers-doctor-doom-sorcerer-supreme",
+          "https://comicbook.com/comics/news/marvel-doctor-doom-sorcerer-surpreme-blood-hunt-ending-explained/"
+        ]
+      },
+      {
+        "risk": "Calling Avengers: Doomsday an adaptation of this comic.",
+        "what_the_issues_show": "No source says so. The Russos and the AV Club point to Hickman's Secret Wars; the film's Doom is a sorcerer ruling Latveria on Earth-828 who ends as God Emperor of a patched-together Battleworld. Marvel does promote the two together, and both show Doom as a sorcerer-king.",
+        "do_not_say": "Avengers: Doomsday is the One World Under Doom story.",
+        "verification": "verified",
+        "sources": [
+          "https://www.marvel.com/articles/movies/avengers-doomsday-joe-anthony-russo-interview",
+          "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+          "https://avclub.com/avengers-doomsday-spoiler-space-doctor-doom-is-right-and-secret-wars-is-marvel-only-hope",
+          "https://www.thewrap.com/creative-content/movies/avengers-doomsday-russo-brothers-answer-questions/",
+          "https://www.youtube.com/watch?v=lf7GPEPn9yg"
+        ]
+      },
+      {
+        "risk": "Saying the heroes finally beat Doom.",
+        "what_the_issues_show": "They lose every fight, the all-out battle in #8 included. His rule ends because his own blast kills Valeria and he gives his life to reverse it.",
+        "issues": [
+          "08",
+          "09"
+        ],
+        "do_not_say": "The heroes finally brought Doom down.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_8",
+          "https://comic-watch.com/comic-book-reviews/one-world-under-doom-9-ideas-and-sentiments"
+        ]
+      },
+      {
+        "risk": "Saying Doom killed Valeria on purpose.",
+        "what_the_issues_show": "She came onto the battlefield without his knowing and was hit by shards aimed at the heroes. He is horrified.",
+        "issues": [
+          "08"
+        ],
+        "do_not_say": "Doom murdered Valeria.",
+        "verification": "verified",
+        "sources": [
+          "https://comicbookclublive.com/2025/10/15/doctor-doom-kills-valeria-richards-one-world-under-doom-8-marvel",
+          "https://comicbook.com/comics/feature/marvel-just-proved-doctor-dooms-biggest-weakness-after-63-years/"
+        ]
+      },
+      {
+        "risk": "Saying Valeria was only hurt in #8.",
+        "what_the_issues_show": "She dies on the page. The issue's last panel shows her death graphically in silhouette, after she has already lost a leg. Too graphic for a family-friendly Short: imply it, never show it.",
+        "issues": [
+          "08"
+        ],
+        "do_not_say": "Valeria was only wounded.",
+        "verification": "verified",
+        "sources": [
+          "https://comicbookclublive.com/2025/10/15/doctor-doom-kills-valeria-richards-one-world-under-doom-8-marvel",
+          "https://bamsmackpow.com/doctor-doom-biggest-win-ever-comes-cost-not-willing-pay",
+          "https://comicbook.com/comics/feature/marvel-just-proved-doctor-dooms-biggest-weakness-after-63-years/"
+        ]
+      },
+      {
+        "risk": "Stating the full price Doom paid the Living Tribunal.",
+        "what_the_issues_show": "Doom will not tell Valeria the full price. His death and the loss of the Sorcerer Supreme title are on the page and safe to script. Marvel's recap video adds his soul (Superherohype agrees) and his planet (the recap alone); ComicBookMovie's version is looser.",
+        "issues": [
+          "09"
+        ],
+        "do_not_say": "Doom traded away his planet for her.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+          "https://bamsmackpow.com/doctor-doom-makes-things-worse-one-world-under-doom-concludes",
+          "https://www.superherohype.com/comics/639780-marvel-avengers-villain-dies-surprising-sacrifice",
+          "https://comicbookmovie.com/comics/marvel-comics/one-world-under-doom-9-ending-explained-marvels-latest-event-ends-with-a-shocking-resurrection-and-death-a224987",
+          "https://www.youtube.com/watch?v=lf7GPEPn9yg"
+        ]
+      },
+      {
+        "risk": "Saying Doom left everything to Reed.",
+        "what_the_issues_show": "In #9 the will names Reed only as executor, with its terms cut off. The Will of Doom #1 shows Latveria and Doom's holdings going to Valeria.",
+        "issues": [
+          "09",
+          "wod1"
+        ],
+        "do_not_say": "Doom left his kingdom to Reed.",
+        "verification": "single-source",
+        "sources": [
+          "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+          "https://marvel.fandom.com/wiki/Will_of_Doom_Vol_1_1",
+          "https://en.wikipedia.org/wiki/One_World_Under_Doom"
+        ]
+      },
+      {
+        "risk": "Saying Doom is dead for good.",
+        "what_the_issues_show": "He turns to ash in #9, but he is back on the page in Hell, beside Steve Rogers, in Captain America (2025) #12 (June 2026).",
+        "issues": [
+          "09"
+        ],
+        "do_not_say": "Doom is gone forever.",
+        "verification": "verified",
+        "sources": [
+          "https://www.marvel.com/articles/comics/captain-america-12-new-arc-doctor-doom-enlists-steve-rogers-armageddon-tie-in",
+          "https://en.wikipedia.org/wiki/Doctor_Doom"
+        ]
+      },
+      {
+        "risk": "Saying the series was always planned at nine issues.",
+        "what_the_issues_show": "Marvel first announced the event at San Diego Comic-Con on July 26, 2024. The core book was then announced at New York Comic Con in October 2024 as The Rise of Emperor Doom, planned at five issues, and launched in February 2025 as One World Under Doom, nine issues long.",
+        "do_not_say": "Marvel always planned nine issues.",
+        "verification": "verified",
+        "sources": [
+          "https://www.gamesradar.com/comics/marvel-comics/rise-of-emperor-doom-announcement/",
+          "https://marvel.fandom.com/wiki/One_World_Under_Doom",
+          "https://icv2.com/articles/previews/view/58260/preview-one-world-under-doom-1-of-9",
+          "https://www.marvel.com/articles/comics/one-world-under-doom-sdcc-2024"
+        ]
+      },
+      {
+        "risk": "Repeating Doom's #6 claim that Churchill knew about Pearl Harbor as history.",
+        "what_the_issues_show": "It is Doom's debating point, Reed pushes back on the page, and Comic Watch notes most historians reject it. Never state it as fact.",
+        "issues": [
+          "06"
+        ],
+        "do_not_say": "Churchill knew Pearl Harbor was coming.",
+        "verification": "verified",
+        "sources": [
+          "https://comic-watch.com/comic-book-reviews/one-world-under-doom-6-a-damn-smart-debate",
+          "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_6"
+        ]
+      },
+      {
+        "risk": "Saying the Scarlet Witch was simply handed the Sorcerer Supreme title.",
+        "what_the_issues_show": "She takes the Eye and the Cloak and claims the title herself. The Vishanti refuse to recognise her and back Agatha Harkness as their own Sorcerer Supreme, and the two clash. Which issue shows Agatha's anointing is not confirmed.",
+        "issues": [
+          "09",
+          "ss1"
+        ],
+        "do_not_say": "Wanda was given the title.",
+        "verification": "verified",
+        "sources": [
+          "https://www.marvel.com/comics/issue/124669/sorcerer_supreme_2025_1",
+          "https://www.marvel.com/articles/comics/sorcerer-supreme-1-preview-wanda-maximoff-new-role-steve-orlando-interview",
+          "https://www.marvel.com/articles/comics/scarlet-witch-sorcerer-supreme-of-the-marvel-universe-new-series",
+          "https://bamsmackpow.com/doctor-doom-makes-things-worse-one-world-under-doom-concludes"
+        ]
+      },
+      {
+        "risk": "Saying Doom declared himself Emperor of the World at the end of Blood Hunt (Grok's saga plan and Marvel's recap video both say this).",
+        "what_the_issues_show": "Blood Hunt #5 ends with a worldwide broadcast in which Doom takes credit for saving the world and calls himself Earth's new Sorcerer Supreme. The emperor announcement comes six months later, in One World Under Doom #1.",
+        "issues": [
+          "bh5",
+          "01"
+        ],
+        "do_not_say": "Doom crowned himself emperor in Blood Hunt.",
+        "verification": "verified",
+        "sources": [
+          "https://comicbook.com/comics/news/marvel-doctor-doom-sorcerer-surpreme-blood-hunt-ending-explained/",
+          "https://marvel.fandom.com/wiki/Blood_Hunt_Vol_1_5",
+          "https://en.wikipedia.org/wiki/Blood_Hunt_(Marvel_Comics)",
+          "https://www.marvel.com/comics/issue/113858/one_world_under_doom_2025_1"
+        ]
+      },
+      {
+        "risk": "Saying Thor came back from the dead in Blood Hunt.",
+        "what_the_issues_show": "Moon Knight is the hero who is resurrected (Blood Hunt #4). Thor is captured by the Bloodcoven, held in the Impossible City and freed; he never dies.",
+        "issues": [
+          "bh5"
+        ],
+        "do_not_say": "Blood Hunt brought Thor back to life.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/Blood_Hunt",
+          "https://comicbookmovie.com/comics/marvel-comics/blood-hunt-4-reveals-the-truth-about-blade-and-resurrects-a-fan-favorite-superhero---spoilers-a211703"
+        ]
+      },
+      {
+        "risk": "Saying Doom wiped out Hydra, Zemo and the Red Skull in a single day.",
+        "what_the_issues_show": "In #1 Doom puts down one Hydra riot. Zemo had already been killed off-page and swapped for a Doombot, and the Red Skull died months before in Thunderbolts (2023) #4. The one-day framing is narration from Marvel's recap video, not a comic event.",
+        "issues": [
+          "01"
+        ],
+        "do_not_say": "Doom wiped out Hydra in one day.",
+        "verification": "verified",
+        "sources": [
+          "https://comicbook.com/comics/news/marvel-doctor-doom-kills-baron-zemo-thunderbolts-one-world-under-doom/",
+          "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_1",
+          "https://www.marvel.com/comics/issue/110390"
+        ]
+      },
+      {
+        "risk": "Saying the Avengers banished Dormammu.",
+        "what_the_issues_show": "In #4 Doom's pre-cast third spell sends Doombots to free the trapped heroes. In #5 the Scarlet Witch cuts Dormammu off from his power and Doom himself banishes him, with a spell that lasts only while Doom rules Earth.",
+        "issues": [
+          "04",
+          "05"
+        ],
+        "do_not_say": "The Avengers sent Dormammu home.",
+        "verification": "verified",
+        "sources": [
+          "https://secretarc.com/doctor-doom-vs-dormammu-one-world-under-doom/",
+          "https://comicbook.com/comics/news/doom-used-the-craziest-magic-will-it-really-work",
+          "https://en.wikipedia.org/wiki/One_World_Under_Doom"
+        ]
+      },
+      {
+        "risk": "Saying Ben stayed human after Doom cured him in #2.",
+        "what_the_issues_show": "The Fantastic Four make him the Thing again at the Big Bang in Fantastic Four (2022) #33 (on sale 2025-06-25), so in #8 he swings Stormbreaker as the Thing.",
+        "issues": [
+          "02",
+          "08"
+        ],
+        "do_not_say": "Ben was still human in the final battle.",
+        "verification": "verified",
+        "sources": [
+          "https://comicbook.com/comics/news/fantastic-four-big-bang-marvel-comics-herbie",
+          "https://www.comicsonline.com/2025/06/comic-book-review-fantastic-four-33-legacy-726-fantastic-zero/",
+          "https://www.superherohype.com/?p=633975"
+        ]
+      },
+      {
+        "risk": "Mixing up the film's Valeria with this comic's Valeria.",
+        "what_the_issues_show": "Here Valeria Richards is Reed and Sue's daughter and Doom's goddaughter. Avengers: Doomsday gives the name Valeria to Doom's late wife, a different character.",
+        "issues": [
+          "02",
+          "08",
+          "09"
+        ],
+        "do_not_say": "Doom's wife Valeria is Reed's daughter.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_2",
+          "https://comicbook.com/comics/news/doctor-doom-valeria-richards-goddaughter-meeting-one-world-under-doom/",
+          "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+          "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/"
+        ]
+      },
+      {
+        "risk": "Calling Stormbreaker Thor's axe in a canon Short.",
+        "what_the_issues_show": "In #8 Stormbreaker is Beta Ray Bill's hammer, broken and then mended with the heroes' pooled power before Ben swings it. The axe of that name belongs to the films.",
+        "issues": [
+          "08"
+        ],
+        "do_not_say": "Ben swung Thor's axe.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_8",
+          "https://www.superherohype.com/?p=633975",
+          "https://www.comicsonline.com/2025/06/comic-book-review-fantastic-four-33-legacy-726-fantastic-zero/",
+          "https://comicbook.com/comics/news/fantastic-four-big-bang-marvel-comics-herbie",
+          "https://www.youtube.com/watch?v=lf7GPEPn9yg"
+        ]
+      },
+      {
+        "risk": "Giving an exact count of the people in the #6 prison.",
+        "what_the_issues_show": "Accounts differ: Wikipedia says a million, the Marvel Database and Bam Smack Pow say millions. Say at least a million until the page is read in the app.",
+        "issues": [
+          "06"
+        ],
+        "do_not_say": "Doom drained exactly one million people.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_6",
+          "https://en.wikipedia.org/wiki/One_World_Under_Doom",
+          "https://bamsmackpow.com/marvel-avengers-uncover-doctor-doom-true-villainy-one-world-under-recap",
+          "https://comicbook.com/comics/news/mister-fantastic-has-finally-mastered-the-one-thing-he-never-understood/",
+          "https://nerdinitiative.com/?p=40769"
+        ]
+      },
+      {
+        "risk": "Saying Doom's empire collapsed within days.",
+        "what_the_issues_show": "Every source agrees it falls apart, but not how fast: AIPT says very quickly, the Marvel Database says over time. Read the page before giving a time frame.",
+        "issues": [
+          "09"
+        ],
+        "do_not_say": "His empire collapsed within days.",
+        "verification": "verified",
+        "sources": [
+          "https://marvel.fandom.com/wiki/One_World_Under_Doom_Vol_1_9",
+          "https://www.superherohype.com/comics/639780-marvel-avengers-villain-dies-surprising-sacrifice",
+          "https://graphicpolicy.com/2025/11/19/one-world-under-doom-9-delivers-a-finale-that-leaves-a-lot-of-questions",
+          "https://aiptcomics.com/2025/11/19/one-world-under-doom-9-review/"
+        ]
+      }
+    ]
+  },
+  "doom_in_canon": {
+    "outcome": "mixed",
+    "summary": "Doom wins every fight and rules Earth, then his own victory blast kills Valeria and he gives his life and title to bring her back.",
+    "beats": [
+      "owud-08-b05",
+      "owud-08-b06",
+      "owud-09-b03",
+      "owud-09-b07"
+    ]
+  },
+  "ruled_out": {
+    "checked_on": "2026-12-26",
+    "items": [
+      {
+        "pitch": "What If Doom Beat Dormammu?",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "One World Under Doom (2025) #4-5 already shows Doom, with the Scarlet Witch's help, beating Dormammu and banishing him."
+      },
+      {
+        "pitch": "Emperor Doom vs the Avengers, X-Men and Fantastic Four",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "#8 already shows Doom beating all three teams at once."
+      },
+      {
+        "pitch": "What If Doom Ruled the Whole World?",
+        "reasons": [
+          "canon_fight"
+        ],
+        "evidence": "#1 already makes him ruler of every nation, so a What-If of it only recaps the canon."
+      },
+      {
+        "pitch": "Emperor Doom vs the Scarlet Witch for the Sorcerer Supreme title",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs already published a Doctor Doom vs Scarlet Witch Short on Dec 12, 2026 (docs/data.json).",
+        "video_id": "4pQkJhFUY7g"
+      },
+      {
+        "pitch": "Red Hulk vs Emperor Doom for Latveria",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs published Red Hulk vs Doom on Battleworld on Dec 20, 2026 (docs/data.json). Red Hulk taking Latveria after Doom's fall is Avengers: Armageddon (2026) canon, not a twist.",
+        "video_id": "b_y4Vr-v3ek"
+      },
+      {
+        "pitch": "Iron Man vs Emperor Doom",
+        "reasons": [
+          "already_made"
+        ],
+        "evidence": "Multiverse What Ifs published Superior Iron Man vs Doom on Dec 19, 2026 (docs/data.json).",
+        "video_id": "ciHaUrV5S-w"
+      },
+      {
+        "pitch": "What If Emperor Doom Took the Scarlet Witch's Power?",
+        "reasons": [
+          "film_replay"
+        ],
+        "evidence": "Avengers: Doomsday (2026) already has Doom capture Wanda Maximoff and claim her magic for himself (Wikipedia plot summary, read 2026-12-26)."
+      },
+      {
+        "pitch": "A Short built on Valeria's death panel",
+        "reasons": [
+          "standing_rule"
+        ],
+        "evidence": "The last panel of #8 shows her death graphically; the family-friendly rule is to pick another panel and imply the death."
+      }
+    ]
+  },
+  "screen_links": [
+    {
+      "id": "owud-film-sorcerer-ruler",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Robert Downey Jr. plays Doctor Doom as a masked sorcerer who rules Latveria.",
+      "beats": [
+        "owud-bh5-b02",
+        "owud-01-b01"
+      ],
+      "spoiler": false,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://www.marvel.com/articles/movies/avengers-doomsday-joe-anthony-russo-interview"
+      ],
+      "read_on": "2026-12-26"
+    },
+    {
+      "id": "owud-film-wife-valeria",
+      "film": "Avengers: Doomsday (2026)",
+      "fact": "Film fact: Doom's wife, named Valeria, and their son die before the story when one of his experiments explodes, and that loss drives his war on the multiverse.",
+      "beats": [
+        "owud-08-b06",
+        "owud-09-b02"
+      ],
+      "spoiler": true,
+      "verification": "verified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "https://avclub.com/avengers-doomsday-spoiler-space-doctor-doom-is-right-and-secret-wars-is-marvel-only-hope",
+        "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-ending-explained-doctor-dooms-plan-the-final-incursion-and-what-happens-next-a231542",
+        "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/"
+      ],
+      "read_on": "2026-12-26"
+    }
+  ],
+  "clt_parts": [
+    {
+      "part": 1,
+      "issue": "01",
+      "ledger_id": "clt-owud-part-1",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "owud-01-b01",
+        "stakes_aloud": "Every nation on Earth now answers to one man.",
+        "rule_break": "owud-rule-title-on-loan",
+        "idea_panel": "owud-01-b01",
+        "late_turn": "owud-01-b05"
+      },
+      "cold_open": {
+        "beat": "owud-01-b04",
+        "why_strangest": "Doctor Doom rides into battle on a dinosaur version of himself."
+      },
+      "short_beats": [
+        "owud-bh5-b02",
+        "owud-01-b01",
+        "owud-01-b02",
+        "owud-01-b03",
+        "owud-01-b04",
+        "owud-01-b05"
+      ],
+      "cliffhanger": {
+        "beat": "owud-02-b03",
+        "tease": "Next, Doom does the one thing Reed Richards never could."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "owud-bh5-b01",
+            "owud-bh5-b02"
+          ],
+          "why_it_matters": "The title was a loan, and Doom never paid it back."
+        },
+        {
+          "beats": [
+            "owud-01-b01",
+            "owud-01-b02"
+          ],
+          "why_it_matters": "Peace, free healthcare and free schools: the offer the world accepted."
+        },
+        {
+          "beats": [
+            "owud-01-b03",
+            "owud-01-b04",
+            "owud-01-b05"
+          ],
+          "why_it_matters": "The first resistance falls, and the public sides with the man who just admitted killing Hydra's leaders."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "issue": "02",
+      "ledger_id": "clt-owud-part-2",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "owud-02-b03",
+        "stakes_aloud": "Whether anyone can fight a ruler whose own people will die guarding him.",
+        "idea_panel": "owud-02-b01",
+        "late_turn": "owud-02-b03"
+      },
+      "cold_open": {
+        "beat": "owud-02-b03",
+        "why_strangest": "A villain does on live TV what Reed Richards never could: he makes the Thing human."
+      },
+      "short_beats": [
+        "owud-01-b05",
+        "owud-02-b01",
+        "owud-02-b02",
+        "owud-02-b03"
+      ],
+      "cliffhanger": {
+        "beat": "owud-03-b01",
+        "tease": "The Avengers are about to fight beside their worst enemies."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "owud-02-b01"
+          ],
+          "why_it_matters": "Doom tells the one person he trusts what he is really after."
+        },
+        {
+          "beats": [
+            "owud-02-b02",
+            "owud-02-b03"
+          ],
+          "why_it_matters": "The Fantastic Four lose without a punch, and Doom humbles Reed on camera."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "issue": "03",
+      "ledger_id": "clt-owud-part-3",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "owud-03-b02",
+        "stakes_aloud": "If the leaders chose Doom freely, there is no spell to break.",
+        "rule_break": "owud-rule-no-mind-control",
+        "idea_panel": "owud-03-b01",
+        "late_turn": "owud-03-b04"
+      },
+      "cold_open": {
+        "beat": "owud-03-b01",
+        "why_strangest": "The Avengers go to war with M.O.D.O.K. on their side."
+      },
+      "short_beats": [
+        "owud-03-b01",
+        "owud-03-b02",
+        "owud-03-b03",
+        "owud-03-b04"
+      ],
+      "cliffhanger": {
+        "beat": "owud-04-b01",
+        "tease": "Earth's magic shields are down, and a demon lord is watching."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "owud-03-b01",
+            "owud-03-b02"
+          ],
+          "why_it_matters": "The heroes' best theory, mind control, turns out to be wrong."
+        },
+        {
+          "beats": [
+            "owud-03-b03",
+            "owud-03-b04"
+          ],
+          "why_it_matters": "The press turns on the Avengers while the real threat watches."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "issue": "04",
+      "ledger_id": "clt-owud-part-4",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "owud-04-b02",
+        "stakes_aloud": "With the heroes trapped, one man stands between Earth and Dormammu.",
+        "idea_panel": "owud-04-b02",
+        "late_turn": "owud-04-b05"
+      },
+      "cold_open": {
+        "beat": "owud-04-b02",
+        "why_strangest": "Doom fights a demon lord with the Human Torch's fire and Cyclops's beams."
+      },
+      "short_beats": [
+        "owud-03-b04",
+        "owud-04-b01",
+        "owud-04-b02",
+        "owud-04-b03",
+        "owud-04-b04",
+        "owud-04-b05"
+      ],
+      "cliffhanger": {
+        "beat": "owud-05-b02",
+        "tease": "Doom has one more spell, and it chains Earth's safety to his throne."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "owud-04-b01",
+            "owud-04-b02",
+            "owud-04-b03"
+          ],
+          "why_it_matters": "Alone against a demon lord, Doom fights with borrowed powers."
+        },
+        {
+          "beats": [
+            "owud-04-b04",
+            "owud-04-b05"
+          ],
+          "why_it_matters": "Broken and unarmored, he wins with a spell he cast before the fight."
+        }
+      ]
+    },
+    {
+      "part": 5,
+      "issue": "05",
+      "ledger_id": "clt-owud-part-5",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "owud-05-b02",
+        "stakes_aloud": "Earth's safety from Dormammu now depends on Doom staying in power.",
+        "rule_break": "owud-rule-seal-tied-to-reign",
+        "idea_panel": "owud-05-b02",
+        "late_turn": "owud-05-b04"
+      },
+      "cold_open": {
+        "beat": "owud-05-b01",
+        "why_strangest": "The Scarlet Witch fights at Doctor Doom's side."
+      },
+      "short_beats": [
+        "owud-04-b05",
+        "owud-05-b01",
+        "owud-05-b02",
+        "owud-05-b03",
+        "owud-05-b04"
+      ],
+      "cliffhanger": {
+        "beat": "owud-06-b03",
+        "tease": "Inside Latveria's dome, Doom is hiding what powers his magic."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "owud-05-b01",
+            "owud-05-b02"
+          ],
+          "why_it_matters": "Doom saves Earth, and makes himself impossible to remove."
+        },
+        {
+          "beats": [
+            "owud-05-b03",
+            "owud-05-b04"
+          ],
+          "why_it_matters": "Even the heroes cannot agree whether he is a tyrant."
+        }
+      ]
+    },
+    {
+      "part": 6,
+      "issue": "06",
+      "ledger_id": "clt-owud-part-6",
+      "checklist": {
+        "title_character": "reed",
+        "peak_event": "owud-06-b04",
+        "stakes_aloud": "Doom bet his throne on this debate, and the truth about his power is in Reed's hands.",
+        "rule_break": "owud-rule-power-from-latverians",
+        "idea_panel": "owud-06-b01",
+        "late_turn": "owud-06-b04"
+      },
+      "cold_open": {
+        "beat": "owud-06-b04",
+        "why_strangest": "Doom grabs Reed by the head in the middle of a live debate."
+      },
+      "short_beats": [
+        "owud-05-b04",
+        "owud-06-b01",
+        "owud-06-b02",
+        "owud-06-b03",
+        "owud-06-b04"
+      ],
+      "cliffhanger": {
+        "beat": "owud-07-b02",
+        "tease": "Every hero on Earth is about to march on Latveria together."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "owud-06-b01",
+            "owud-06-b02"
+          ],
+          "why_it_matters": "Doom out-argues Reed until the footage arrives."
+        },
+        {
+          "beats": [
+            "owud-06-b03",
+            "owud-06-b04"
+          ],
+          "why_it_matters": "The source of his magic is his own people."
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "issue": "07",
+      "ledger_id": "clt-owud-part-7",
+      "checklist": {
+        "title_character": "reed",
+        "peak_event": "owud-07-b04",
+        "stakes_aloud": "If Reed loses on the Astral Plane, no one left understands Doom's magic.",
+        "idea_panel": "owud-07-b03",
+        "late_turn": "owud-07-b04"
+      },
+      "cold_open": {
+        "beat": "owud-07-b03",
+        "why_strangest": "A scientist with no magic drags the Sorcerer Supreme onto the Astral Plane."
+      },
+      "short_beats": [
+        "owud-07-b01",
+        "owud-07-b02",
+        "owud-07-b03",
+        "owud-07-b04"
+      ],
+      "cliffhanger": {
+        "beat": "owud-08-b01",
+        "tease": "Valeria has found a way into her godfather's mind."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "owud-07-b01",
+            "owud-07-b02"
+          ],
+          "why_it_matters": "The world turns, and every team strikes at once."
+        },
+        {
+          "beats": [
+            "owud-07-b03",
+            "owud-07-b04"
+          ],
+          "why_it_matters": "Reed's best weapon was built from Doom's own work."
+        }
+      ]
+    },
+    {
+      "part": 8,
+      "issue": "08",
+      "ledger_id": "clt-owud-part-8",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "owud-08-b05",
+        "stakes_aloud": "Every hero on Earth is on one battlefield, and Doom means to end it there.",
+        "rule_break": "owud-rule-fixed-point",
+        "idea_panel": "owud-08-b05",
+        "late_turn": "owud-08-b06"
+      },
+      "cold_open": {
+        "beat": "owud-08-b03",
+        "why_strangest": "The Thing hits Doom with Beta Ray Bill's hammer, and Doom stays on his feet."
+      },
+      "short_beats": [
+        "owud-08-b01",
+        "owud-08-b02",
+        "owud-08-b03",
+        "owud-08-b04",
+        "owud-08-b05",
+        "owud-08-b06"
+      ],
+      "cliffhanger": {
+        "beat": "owud-09-b02",
+        "tease": "Doom won the war. Now he has to beg the cosmos for one life."
+      },
+      "long_form_chapters": [
+        {
+          "beats": [
+            "owud-08-b01",
+            "owud-08-b02",
+            "owud-08-b03"
+          ],
+          "why_it_matters": "Valeria asks him to stop; the heroes throw everything they have."
+        },
+        {
+          "beats": [
+            "owud-08-b04",
+            "owud-08-b05",
+            "owud-08-b06"
+          ],
+          "why_it_matters": "Doom locks in his victory, and it costs him the one person he loves."
+        }
+      ]
+    },
+    {
+      "part": 9,
+      "issue": "09",
+      "ledger_id": "clt-owud-part-9",
+      "checklist": {
+        "title_character": "doom",
+        "peak_event": "owud-09-b02",
+        "stakes_aloud": "Valeria's life against Doom's own, with the world he built hanging on the answer.",
+        "rule_break": "owud-rule-fixed-point",
+        "idea_panel": "owud-09-b02",
+        "late_turn": "owud-09-b07"
+      },
+      "cold_open": {
+        "beat": "owud-09-b07",
+        "why_strangest": "The most feared man on Earth crumbles to ash and leaves only his mask."
+      },
+      "short_beats": [
+        "owud-08-b06",
+        "owud-09-b01",
+        "owud-09-b02",
+        "owud-09-b03",
+        "owud-09-b04",
+        "owud-09-b06",
+        "owud-09-b07"
+      ],
+      "final": true,
+      "long_form_chapters": [
+        {
+          "beats": [
+            "owud-09-b01",
+            "owud-09-b02",
+            "owud-09-b03"
+          ],
+          "why_it_matters": "The emperor of Earth begs, and pays with everything."
+        },
+        {
+          "beats": [
+            "owud-09-b04",
+            "owud-09-b06",
+            "owud-09-b07"
+          ],
+          "why_it_matters": "His world falls apart, and he leaves it to his oldest rival."
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    {
+      "idea_id": "owud-clt-01",
+      "channel": "comics-lane-truth",
+      "frame": "canon_part",
+      "clt_part": 1,
+      "title_en": "Doom Makes Himself Emperor of Earth",
+      "opening_line": "Doctor Doom rode into battle on a dinosaur version of himself.",
+      "hero_threat_stakes": "Captain America must prove Doom's peace is a lie before the world backs him for good, or every nation answers to Latveria.",
+      "set_pieces": [
+        "owud-01-b04",
+        "owud-01-b01"
+      ],
+      "twist": {
+        "beat": "owud-01-b05",
+        "flip": "Doom confesses two killings to the whole world, and the people he just saved take his side anyway."
+      },
+      "closer": {
+        "type": "pumps_episode",
+        "line": "Next, Doom does the one thing Reed Richards never could."
+      },
+      "facts_used": [
+        "owud-bh5-b02",
+        "owud-01-b01",
+        "owud-01-b02",
+        "owud-01-b03",
+        "owud-01-b04",
+        "owud-01-b05"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Comics Lane Truth Shorts posted Dec 22-26, median",
+          "views_24h": 1579,
+          "views_72h": 2242,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 3000,
+          "72h": 5000,
+          "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
+        }
+      },
+      "notes": "Queued after the Secret Wars (2015) parts. Keep the Blood Hunt beat as a carry-in line only: the emperor claim belongs to #1, not Blood Hunt (canon cautions)."
+    },
+    {
+      "idea_id": "owud-clt-08",
+      "channel": "comics-lane-truth",
+      "frame": "canon_part",
+      "clt_part": 8,
+      "title_en": "Doom Beats the Avengers and the X-Men",
+      "opening_line": "Ben Grimm swung Beta Ray Bill's hammer straight into Doctor Doom.",
+      "hero_threat_stakes": "The Thing must knock Doom down before his spell locks the battle in place, or every hero on Earth falls together.",
+      "set_pieces": [
+        "owud-08-b03",
+        "owud-08-b05"
+      ],
+      "twist": {
+        "beat": "owud-08-b06",
+        "flip": "Doom's winning blast also hits Valeria, who had come to the field unseen."
+      },
+      "closer": {
+        "type": "pumps_episode",
+        "line": "Doom won the whole war. Next, he has to beg for the one life it cost."
+      },
+      "facts_used": [
+        "owud-08-b01",
+        "owud-08-b02",
+        "owud-08-b03",
+        "owud-08-b04",
+        "owud-08-b05",
+        "owud-08-b06"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Comics Lane Truth Shorts posted Dec 22-26, median",
+          "views_24h": 1579,
+          "views_72h": 2242,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 3000,
+          "72h": 5000,
+          "7d": 7000
+        },
+        "strong_views": {
+          "24h": 6000,
+          "72h": 10000,
+          "7d": 13000
+        }
+      },
+      "notes": "Valeria's death is implied, never shown (beat safe_framing; the last panel is flagged gore). Call Stormbreaker Bill's hammer, not Thor's axe. The title names the teams so it does not echo sw1984-clt-11, Doom Kills Every Hero at Once."
+    },
+    {
+      "idea_id": "owud-mwi-05",
+      "channel": "multiverse-what-ifs",
+      "frame": "what_if",
+      "title_en": "What If Thor Knelt to Emperor Doom?",
+      "title_es": "¿Y Si Thor Se Arrodillara ante Doom?",
+      "opening_line": "Thor thinks Doctor Doom might be Earth's best ruler. Then he kneels.",
+      "hero_threat_stakes": "The heroes must topple Emperor Doom before Thor's thunder joins his army, or no one on Earth can stand against him.",
+      "what_if_premise": "What if Thor acted on his own argument and swore himself to Emperor Doom?",
+      "canon_vs_twist": "Canon (One World Under Doom (2025) #5): Thor argues Doom may be Earth's best ruler and likens him to Odin, but stays with the heroes. Twist: Thor kneels and becomes Emperor Doom's champion.",
+      "canon_beat_id": "owud-05-b03",
+      "divergence_type": "choice",
+      "source_clt_episode": "clt-owud-part-5",
+      "set_pieces": [
+        {
+          "picture": "Thor kneels before Doom's throne as lightning splits the sky",
+          "invented": true
+        },
+        {
+          "picture": "Thor lifts the repaired Stormbreaker while the stunned heroes look on",
+          "invented": true
+        }
+      ],
+      "twist": {
+        "invented": true,
+        "flip": "The heroes rebuild Stormbreaker as their last weapon, and Thor carries it straight to Doom's side."
+      },
+      "doom_ending": {
+        "kind": "win",
+        "how": "Thor carries the heroes' own weapon to Doom's side, and the last battle ends before it starts."
+      },
+      "closer": {
+        "type": "doom_last_word",
+        "line": "The son of Odin kneels to Doom. Learn from him."
+      },
+      "facts_used": [
+        "owud-05-b03",
+        "owud-08-b03"
+      ],
+      "doomsday_spoiler": false,
+      "market_check": {
+        "checked_on": "2026-12-26",
+        "line": "In Avengers: Doomsday Thor fights Doom and dies after a moment's hesitation, so Thor serving Doom by choice replays neither the film nor the comic, where he only argues the point.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+          "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-ending-explained-doctor-dooms-plan-the-final-incursion-and-what-happens-next-a231542"
+        ]
+      },
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Multiverse What Ifs Shorts posted Dec 22-26, median",
+          "views_24h": 1198,
+          "views_72h": 1608,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Different from the channel's Thor and Doom gag Shorts: this one is a serious choice. Not a repeat of Nuvo Cuts' I Kneel to No God (Doom vs Thor, Nov 30, FmJK6LEpt08), where Doom is the one who refuses to kneel. It shares a title pattern with adroots-mwi-02 (What If Thanos Knelt to Doom?), so do not run the two close together. Publish only after the Comics Lane Truth Short for #5."
+    },
+    {
+      "idea_id": "owud-mwi-07",
+      "channel": "multiverse-what-ifs",
+      "frame": "what_if",
+      "title_en": "What If Reed Beat Doom at Magic?",
+      "title_es": "¿Y Si Reed Venciera a Doom con Magia?",
+      "opening_line": "Reed topples Doctor Doom, and Doctor Strange's demon walks back in.",
+      "hero_threat_stakes": "Reed must hold Earth together after toppling Doom before Dormammu walks through the broken seal, or the demon takes the planet.",
+      "what_if_premise": "What if Reed's science of magic won the duel on the Astral Plane and toppled Doom?",
+      "canon_vs_twist": "Canon (One World Under Doom (2025) #7): Doom knows every counter to Reed's magic, built from Doom's own spells, and crushes him on the Astral Plane. Twist: Reed wins and Doom falls, and the seal on Dormammu, tied to Doom's reign, breaks with him.",
+      "canon_beat_id": "owud-07-b04",
+      "divergence_type": "outcome",
+      "source_clt_episode": "clt-owud-part-7",
+      "set_pieces": [
+        "owud-07-b03",
+        {
+          "picture": "Dormammu's fiery head rises over the United Nations as Reed looks up",
+          "invented": true
+        }
+      ],
+      "twist": {
+        "invented": true,
+        "flip": "The only way to close the seal again is to put Doom back on the throne, so the heroes have to free him."
+      },
+      "doom_ending": {
+        "kind": "win",
+        "how": "The heroes free Doom and restore his reign, because only his rule can hold Dormammu out."
+      },
+      "closer": {
+        "type": "doom_last_word",
+        "line": "You beat Doom, Richards. Then you begged him to come back."
+      },
+      "facts_used": [
+        "owud-07-b03",
+        "owud-07-b04",
+        "owud-05-b02",
+        "owud-rule-seal-tied-to-reign",
+        "owud-04-b01"
+      ],
+      "doomsday_spoiler": false,
+      "market_check": {
+        "checked_on": "2026-12-26",
+        "line": "Avengers: Doomsday has no Dormammu and no Sorcerer Supreme title, and ends with Doom ruling Battleworld; fans expect Reed to beat Doom someday, and here Reed's win is the disaster.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+          "https://avclub.com/avengers-doomsday-spoiler-space-doctor-doom-is-right-and-secret-wars-is-marvel-only-hope",
+          "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-ending-explained-doctor-dooms-plan-the-final-incursion-and-what-happens-next-a231542"
+        ]
+      },
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Multiverse What Ifs Shorts posted Dec 22-26, median",
+          "views_24h": 1198,
+          "views_72h": 1608,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "The engine is a canon rule from #5 (the seal holds only while Doom rules). Publish only after the Comics Lane Truth Short for #7."
+    },
+    {
+      "idea_id": "owud-mwi-08",
+      "channel": "multiverse-what-ifs",
+      "frame": "what_if",
+      "title_en": "What If Doom's Goddaughter Stopped Him?",
+      "title_es": "¿Y Si la Ahijada de Doom Lo Detuviera?",
+      "opening_line": "Doctor Doom is beating Captain Marvel's Avengers until his goddaughter says stop.",
+      "hero_threat_stakes": "Valeria must talk Doom out of the war before he finishes it, or his winning blast will catch her too.",
+      "what_if_premise": "What if Doom listened when Valeria reached his mind in the middle of the battle and begged him to stop?",
+      "canon_vs_twist": "Canon (One World Under Doom (2025) #8): Valeria reaches Doom's mind and begs him to stop; he shuts her out, wins, and his blast kills her. Twist: Doom listens and ends the war undefeated, on his own terms.",
+      "canon_beat_id": "owud-08-b01",
+      "divergence_type": "choice",
+      "source_clt_episode": "clt-owud-part-8",
+      "set_pieces": [
+        "owud-08-b03",
+        {
+          "picture": "Doom lowers his raised hand as the heroes brace on a ruined battlefield",
+          "invented": true
+        }
+      ],
+      "twist": {
+        "invented": true,
+        "flip": "Doom learns Valeria was standing on the battlefield, right where his finishing blast would have struck."
+      },
+      "doom_ending": {
+        "kind": "last_word",
+        "how": "Doom walks away unbeaten, and the heroes are left with a victory they never earned."
+      },
+      "closer": {
+        "type": "doom_last_word",
+        "line": "No hero ever beat Doom. One girl asked him to stop."
+      },
+      "facts_used": [
+        "owud-08-b01",
+        "owud-08-b03",
+        "owud-08-b05",
+        "owud-08-b06"
+      ],
+      "doomsday_spoiler": false,
+      "market_check": {
+        "checked_on": "2026-12-26",
+        "line": "In Avengers: Doomsday, Doom's wife Valeria is already dead and grief drives him to the end; in the comic he ignores Valeria and kills her by accident. A Doom who stops, unbeaten, because she asked replays neither.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+          "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-ending-explained-doctor-dooms-plan-the-final-incursion-and-what-happens-next-a231542",
+          "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/"
+        ]
+      },
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Multiverse What Ifs Shorts posted Dec 22-26, median",
+          "views_24h": 1198,
+          "views_72h": 1608,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        }
+      },
+      "notes": "Close to the saga plan's Pitch B (Valeria never dies, Doom keeps the throne); this one hinges on her plea and has Doom give up the war instead. Gabriel or Grok picks one. The title says goddaughter, not Valeria: film viewers know Valeria as Doom's late wife, and books-of-doom rules out What If Doom Chose Valeria? and What If Doom Listened to Reed?. Publish only after the Comics Lane Truth Short for #8."
+    },
+    {
+      "idea_id": "owud-clash-01",
+      "channel": "crossover-clash",
+      "frame": "versus",
+      "title_en": "Emperor Doom vs Superman: Who Wins?",
+      "opening_line": "Emperor Doom rules Earth. Superman wants it back. Who wins?",
+      "hero_threat_stakes": "Superman must break Emperor Doom's hold on Earth before Doom's magic drops him the way it dropped Captain Marvel, or Earth stays Doom's.",
+      "versus": {
+        "fighters": [
+          "Emperor Doom",
+          "Superman"
+        ],
+        "condition": "n/a",
+        "winner": "Emperor Doom",
+        "basis": "cited_feats"
+      },
+      "set_pieces": [
+        "owud-08-b05",
+        "owud-04-b02"
+      ],
+      "twist": {
+        "beat": "owud-04-b05",
+        "flip": "Break Doom's body, as Dormammu did, and you still lose: his winning spell was cast before the fight began."
+      },
+      "closer": {
+        "type": "names_winner",
+        "line": "Emperor Doom wins. His armor shards dropped Captain Marvel, and his backup spell was cast before round one."
+      },
+      "facts_used": [
+        "owud-08-b05",
+        "owud-04-b02",
+        "owud-04-b04",
+        "owud-04-b05",
+        "owud-05-b02",
+        "owud-08-b04"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Crossover Clash Shorts posted Dec 5-21, median",
+          "views_24h": null,
+          "views_72h": 108,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 1000,
+          "72h": 2000,
+          "7d": 3000
+        },
+        "strong_views": {
+          "24h": 5000,
+          "72h": 10000,
+          "7d": 15000
+        }
+      },
+      "notes": "Doom's side is cited from this record. Superman's side is not in the bank yet: before scripting, cite his strongest feat and any weakness to magic from a verified DC record. Counterpoint to say aloud: Doom's power here is the Sorcerer Supreme's, fuelled by drained Latverians."
+    },
+    {
+      "idea_id": "owud-nuvo-01",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "How Doom Got Doctor Strange's Job",
+      "opening_line": "How did Doctor Doom end up with Doctor Strange's job?",
+      "hero_threat_stakes": "Doctor Strange must bring back the sun before the vampires win, or hand his title to Doctor Doom.",
+      "set_pieces": [
+        "owud-bh5-b02",
+        "owud-01-b01",
+        "owud-04-b02"
+      ],
+      "twist": {
+        "beat": "owud-05-b02",
+        "flip": "Doom ties Dormammu's prison to his own reign, so Earth's safety now depends on him staying in charge."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "He got the title on loan to save the sun, then kept it to rule the world."
+      },
+      "facts_used": [
+        "owud-film-sorcerer-ruler",
+        "owud-bh5-b01",
+        "owud-bh5-b02",
+        "owud-01-b01",
+        "owud-04-b02",
+        "owud-05-b02",
+        "owud-rule-title-on-loan"
+      ],
+      "doomsday_spoiler": false,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        },
+        "eval_id": "EVAL-003"
+      },
+      "notes": "Film-tied arm of the 2D test. Strange gave the title on a promise; never say Doom stole it (canon cautions)."
+    },
+    {
+      "idea_id": "owud-nuvo-02",
+      "channel": "nuvo-cuts",
+      "frame": "film_question",
+      "title_en": "Why Doctor Doom Died for Reed's Daughter",
+      "opening_line": "Why did Doctor Doom die for Mister Fantastic's daughter?",
+      "hero_threat_stakes": "Doom must bring Valeria back from a death he himself locked in time, or lose the one person he loves.",
+      "set_pieces": [
+        "owud-08-b05",
+        "owud-09-b02"
+      ],
+      "twist": {
+        "beat": "owud-09-b03",
+        "flip": "He never tells Valeria what bringing her back cost him."
+      },
+      "closer": {
+        "type": "answers_question",
+        "line": "In the film, Doom loses a Valeria. In the comics, he died to bring one back."
+      },
+      "facts_used": [
+        "owud-film-wife-valeria",
+        "owud-02-b01",
+        "owud-08-b01",
+        "owud-08-b06",
+        "owud-09-b07",
+        "owud-rule-fixed-point"
+      ],
+      "doomsday_spoiler": true,
+      "success": {
+        "format": "Short",
+        "baseline": {
+          "label": "Nuvo Cuts first 2D Short (Dec 26), no 72h read yet",
+          "views_72h": null,
+          "source": "docs/MEASURES_OF_SUCCESS.md"
+        },
+        "pass_views": {
+          "24h": 7000,
+          "72h": 10000,
+          "7d": 15000
+        },
+        "strong_views": {
+          "24h": 25000,
+          "72h": 30000,
+          "7d": 50000
+        },
+        "eval_id": "EVAL-003"
+      },
+      "notes": "A loss explained in a new light. The title already gives away his death, so the death is the answer stated early and the late turn is the price he keeps from her. Put the spoiler line first in the description. Imply Valeria's death; never show it. Say goddaughter, and keep the film's Valeria (his wife) clearly separate."
+    }
+  ],
+  "audience_demand": [
+    {
+      "title": "DOOM GANA I Cómic narrado - The Top Comics",
+      "url": "https://www.youtube.com/watch?v=GcmBIhDEtio",
+      "channel": "The Top Comics",
+      "views": 498831,
+      "published": "2026-08-23",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "¿Por qué ganarle a Doom dejó el mundo peor?",
+      "url": "https://www.youtube.com/watch?v=DmI1FXCtVuQ",
+      "channel": "Comics en Español",
+      "views": 925202,
+      "published": "2026-03-17",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Marvel Comics: One World Under Doom Full Story",
+      "url": "https://www.youtube.com/watch?v=Me9M-NFMYxw",
+      "channel": "Comics Explained",
+      "views": 263180,
+      "published": "2026-07-21",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "One World Under Doom | Official Trailer | Marvel Comics",
+      "url": "https://www.youtube.com/watch?v=5vgVtB_IMuI",
+      "channel": "Marvel Entertainment",
+      "views": 508092,
+      "published": "2025-02-12",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "The Death of Dr Doom",
+      "url": "https://www.youtube.com/watch?v=GEzDopwAteM",
+      "channel": "Comics Explained",
+      "views": 275378,
+      "published": "2025-11-19",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Dr Doom Takes Over The World (One World Under Doom)",
+      "url": "https://www.youtube.com/watch?v=Ve9Z_r5fMfo",
+      "channel": "Comics Explained",
+      "views": 393186,
+      "published": "2025-02-17",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Dr Doom stops holding back",
+      "url": "https://www.youtube.com/watch?v=NV0qPaAUQFw",
+      "channel": "Comics Explained",
+      "views": 229804,
+      "published": "2025-10-15",
+      "read_on": "2026-12-26"
+    },
+    {
+      "title": "Dr Doom does the impossible",
+      "url": "https://www.youtube.com/watch?v=4AwsuR6R8Uw",
+      "channel": "Comics Explained",
+      "views": 270817,
+      "published": "2025-03-24",
+      "read_on": "2026-12-26"
+    }
+  ],
+  "continuity_links": [
+    {
+      "storyline": "Blood Hunt (2024)",
+      "relation": "leads_into",
+      "note": "Doom becomes Sorcerer Supreme in #5; this story opens six months later."
+    },
+    {
+      "storyline": "Fantastic Four (2022) #28",
+      "relation": "leads_into",
+      "note": "Marvel billed it as the prologue."
+    },
+    {
+      "storyline": "Thunderbolts (2023) #4",
+      "relation": "leads_into",
+      "note": "Where the Red Skull died (on sale 2024-03-27); Doom claims the kill in #1."
+    },
+    {
+      "storyline": "One World Under Doom tie-ins (2025)",
+      "relation": "tie_in",
+      "note": "Alongside the core series: Avengers (2023) #25-28, Doom Academy, Doom's Division, Red Hulk, Superior Avengers, Thunderbolts: Doomstrike, Iron Man (2024) #6-10, and Fantastic Four (2022) #29-33 (where #33 makes Ben the Thing again before #8) and (2025) #1-3, among others."
+    },
+    {
+      "storyline": "The Will of Doom (2025) #1",
+      "relation": "follows",
+      "note": "Direct aftermath; the will names Valeria as heir."
+    },
+    {
+      "storyline": "Sorcerer Supreme (2025)",
+      "relation": "follows",
+      "note": "Ongoing series with the Scarlet Witch claiming the title."
+    },
+    {
+      "storyline": "Dungeons of Doom (2026)",
+      "relation": "follows",
+      "note": "Rival powers raid Doom's empty castle."
+    },
+    {
+      "storyline": "Captain America (2025) #6-12",
+      "relation": "follows",
+      "note": "Cap in post-Doom Latveria; #12 finds Doom in Hell."
+    },
+    {
+      "storyline": "Avengers: Armageddon (2026)",
+      "relation": "follows",
+      "note": "Red Hulk seizes Latveria after Doom's fall."
+    },
+    {
+      "storyline": "secret-wars-2015",
+      "relation": "related",
+      "note": "Doom again rules everything and is undone by Reed and by his feelings for Reed's family; the comic the film draws on."
+    },
+    {
+      "storyline": "Emperor Doom (Marvel Graphic Novel #27)",
+      "relation": "related",
+      "note": "An earlier story of Doom taking over the world."
+    },
+    {
+      "storyline": "avengers-doomsday-comic-roots",
+      "relation": "related",
+      "note": "The film's comic roots; this story is not its source (canon cautions)."
+    }
+  ],
+  "open_questions": [
+    "The #9 Scarlet Witch coda is one page in the Grand Comics Database, with no credits there. Marvel.com lists Steve Orlando, Bernard Chang and Ruth Redmond on the issue, so crediting them with the coda is an inference.",
+    "Still single-source or unverified, so not for scripts until checked in the Marvel Comics app: owud-09-b05 (the mind-control excuse, statelessness, the vampirism cure), owud-wod1-b01 (the will's heir and the protests; Bleeding Cool and Nerd Initiative also report Valeria inheriting Doom's estate, but only the Marvel Database names Latveria itself and the Baxter Building protests), Doom saying in #9 that he only postponed his plans, the SHIELD files and Castle Doom setting in #7, the Blood Hunt vampire attack as the disaster Reed names in #6, and his planet as part of Doom's price.",
+    "How many Latverians are in the #6 prison? Sources say a million or millions; say at least a million until the page is read.",
+    "How fast does United Latveria fall apart in #9? Sources disagree; read the page before scripting a time frame.",
+    "Grok's saga plan quotes lines from Marvel's recap video with no page source. Check the lettering in the app before any of them goes on screen.",
+    "Which Sorcerer Supreme issue shows the Vishanti backing Agatha Harkness? Not confirmed.",
+    "Has Doom been brought back to life after Captain America (2025) #12 and Avengers: Armageddon (2026)? Not checked past June 2026.",
+    "What condition did the #9 will set before it was cut off, and how does it lead to Valeria inheriting in The Will of Doom #1? Read both in the app.",
+    "No One World Under Doom Short with notable views was found; the closest clip-style upload had about 12,000 views. The two best performers by views per day are in Spanish, which favours Multiverso mirrors of the What-If cards.",
+    "One candidate video (vYXccV70XQk, about 124,000 views in search results) could not be read without signing in, so it is left out of audience_demand.",
+    "Gabriel decides whether a saga arc runs as one Comics Lane Truth Short per issue, as Secret Wars (2015) does, or as one long-form per arc. clt_parts here assume one part per issue, queued after the Secret Wars (2015) parts.",
+    "docs/marvel_paired_pipeline.json covers Secret Wars (2015) only, so the clt-owud-part-N ids are planned ids. The three What-If cards stay unpublishable until those Shorts exist.",
+    "The saga plan's Pitch A (Doom gives the title back) departs from Blood Hunt (2024) #5, which no part here covers; it can pair only if Comics Lane Truth walks Blood Hunt first.",
+    "Pronunciations to check by ear before narration: Dormammu, Vishanti, Agamotto, Latveria, Doomstadt, Lotkill.",
+    "Marvel.com lists #1-9 as available in the Marvel Comics app; confirm inside the app and set in_marvel_app to yes with checked_on."
+  ]
+}
