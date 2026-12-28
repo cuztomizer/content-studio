@@ -15,7 +15,7 @@ Each channel (or studio brand) gets its own folder with the same core files:
 | [multiverse-what-ifs](multiverse-what-ifs/README.md) | Multiverse What Ifs (@MultiverseWhatIfs) | Active |
 | [crossover-clash](crossover-clash/README.md) | Crossover Clash (@CrossoverClashes) | Halted (Dec 23, 2026 — format overhaul pending) |
 | [multiverso-que-pasaria-si](multiverso-que-pasaria-si/README.md) | Multiverso ¿Qué Pasaría Si? (@MultiversoQuePasariaSi) | Active, Spanish dubs on the 4-station line |
-| [nuvo-cuts](nuvo-cuts/README.md) | Nuvo Cuts (@Nuvocuts) | On hold |
+| [nuvo-cuts](nuvo-cuts/README.md) | Nuvo Cuts (@Nuvocuts) | Active: the official 2D fan-animation Shorts channel since Dec 27, 2026 ([playbook](../docs/FAN_ANIMATION_SHORTS.md)). Who runs it, the cadence and an account-isolation exception are pending Gabriel; Gabriel's OK before every post |
 | [comic-panel-recaps](comic-panel-recaps/README.md) | Comics Lane Truth (@comicslanetruth) | Live: real-comic-panel Shorts on the 4-station line |
 | [miami-moms](miami-moms/README.md) | Miami Moms (Sheyla's local parenting brand) | Active brand |
 | [history-after-dark](history-after-dark/README.md) | History After Dark with Scarlett (@scarlettafterdk) | Paused |

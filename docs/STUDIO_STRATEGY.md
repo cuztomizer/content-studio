@@ -1,6 +1,6 @@
 # Studio Strategy Lock (December 22, 2026; Marvel workflow update December 25, 2026)
 
-Gabriel locked the studio-wide cadence, monetization target, comic-panel reuse flywheel, long-form retention structure, Shorts closer, and visual-framing rules on **December 22, 2026**. On **December 25, 2026**, he locked the cross-channel Marvel workflow and the channel-specific animated-clip storytelling mix in section 8. These rules apply to every active YouTube channel and override older closer, cadence, recap-mix, or clip notes in channel docs.
+Gabriel locked the studio-wide cadence, monetization target, comic-panel reuse flywheel, long-form retention structure, Shorts closer, and visual-framing rules on **December 22, 2026**. On **December 25, 2026**, he locked the cross-channel Marvel workflow and the channel-specific animated-clip storytelling mix in section 8. These rules apply to every active YouTube channel and override older closer, cadence, recap-mix, or clip notes in channel docs. On **December 27, 2026**, Gabriel made Nuvo Cuts the official 2D channel; section 9 records those words and points to a fan-animation playbook that is proposed, not locked, until Gabriel approves it.
 
 This file is public-safe. It names channels, handles, and production rules only.
 
@@ -127,6 +127,22 @@ Gabriel locked these Marvel-lane rules on **December 25, 2026**. They sit on top
 - **Short, punchy titles** of **<= 40 characters** on these Marvel channels, with **zero hashtags in titles**.
 - **3 to 5 targeted niche hashtags** at the bottom of every description.
 
+## 9. Fan-animation Shorts: Nuvo Cuts 2D and a 3D channel (December 27, 2026)
+
+**Locked: Gabriel's words, December 27, 2026:**
+- **Nuvo Cuts** (`@Nuvocuts`, `UCftHhEWVfIMmV73M3w5LLbQ`) **is now officially the 2D channel.**
+- **The 3D channel isn't picked yet.**
+- The model is Book Reader's "Why Loki Never Fought Back": "I want to create videos like this, but not identical." "Put what you learn into the content creation strategy: what makes this Short work, and how we make our own videos in that style in 2D and in 3D."
+
+**Proposed December 27, 2026; pending Gabriel's approval. Not a lock.** The playbook [`docs/FAN_ANIMATION_SHORTS.md`](FAN_ANIMATION_SHORTS.md) proposes the format, the 2D and 3D recipes, pass lines, a first-five test per lane, and a list of open decisions with recommendations. Bots treat it as a draft until Gabriel approves it. Its targets come from one reference Short, so they are defaults, not gates.
+
+**Rule changes the playbook asks Gabriel for.** None is in force until Gabriel says yes:
+- **(a) Cadence:** exempt the fan-animation lanes from the section 1 daily long-form and two-Shorts-a-day cadence during the first-five test.
+- **(b) Pace:** allow about 4 picture changes in a Short's last 10 s, below Station 2's 7 to 11, while the Short averages 7 to 9.
+- **(c) Account isolation:** an exception for Nuvo Cuts, which shares Studio Account A with the flagship although [`ACCOUNT_GROUPINGS.md`](ACCOUNT_GROUPINGS.md) says experimental, new or higher-risk channels "must never" do so.
+
+**What "active" means for Nuvo Cuts.** Its `channel.json` reads `active`, which means the channel is producing again. Nuvo Cuts is not in the Active YouTube channels table above. Until Gabriel decides on rule change (a), bots apply the section 1 cadence only to the four channels in that table, and no Nuvo Cuts Short posts without Gabriel's OK. Every other lock in this file applies to Nuvo Cuts as written.
+
 ## Related docs
 
 - Channel index and closer table: [`channels/README.md`](../channels/README.md)
@@ -136,6 +152,7 @@ Gabriel locked these Marvel-lane rules on **December 25, 2026**. They sit on top
 - Doctor Doom saga roadmap: [`docs/DOCTOR_DOOM_SAGA_PLAN.md`](DOCTOR_DOOM_SAGA_PLAN.md)
 - Doctor Doom research bank: [`docs/research/doctor-doom/README.md`](research/doctor-doom/README.md)
 - Mister Sinister saga study: [`docs/MISTER_SINISTER_SAGA_STUDY.md`](MISTER_SINISTER_SAGA_STUDY.md)
+- Fan-animation Shorts playbook (Nuvo Cuts 2D and the 3D channel): [`docs/FAN_ANIMATION_SHORTS.md`](FAN_ANIMATION_SHORTS.md)
 - Preflight validator: [`scripts/preflight_check.py`](../scripts/preflight_check.py)
 - Beat sync validator: [`scripts/validate_beats.py`](../scripts/validate_beats.py)
 - Sync QA sheet: [`scripts/sync_qa_sheet.py`](../scripts/sync_qa_sheet.py)

@@ -59,8 +59,9 @@ class ChannelConfigTests(unittest.TestCase):
             },
             "nuvo-cuts": {
                 "language": "en",
-                "status": "on_hold",
-                "closer_text": None,
+                "status": "active",
+                "closer_type": "story_specific",
+                "fan_animation_lane": True,
             },
         }
         for slug, want in expected.items():
@@ -83,10 +84,22 @@ class ChannelConfigTests(unittest.TestCase):
             self.assertTrue(data["voices"]["require_distinct_character_voices"])
             self.assertTrue(data["voices"]["narrator_cannot_read_character_dialogue"])
             self.assertTrue(data["approval"]["require_owner_prepublish_approval"])
-            if want.get("closer_text", "story") is None:
-                self.assertIsNone(data["closer"])
-                self.assertEqual(data["approval"]["min_hours_between_posts"], 8)
-                self.assertEqual(data["approval"]["max_posts_per_day"], 2)
+            if want.get("fan_animation_lane"):
+                # Fan-animation lane (Dec 27, 2026): story-specific closer and zero CTA like the
+                # four active channels, but not under their daily long-form cadence lock.
+                self.assertEqual(data["closer"]["type"], want["closer_type"])
+                self.assertTrue(data["closer"]["required"])
+                self.assertFalse(data["closer"]["subscribe_cta"])
+                self.assertFalse(data["allow_cta"])
+                self.assertNotIn("cadence", data)
+                self.assertNotIn("long_form", data)
+                self.assertNotIn("target_longform_per_day", data["approval"])
+                self.assertEqual(data["approval"]["max_shorts_per_day"], 2)
+                self.assertEqual(data["approval"]["min_hours_between_shorts"], 8)
+                self.assertEqual(data["lane"]["type"], "fan_animation_2d")
+                self.assertEqual(data["lane"]["playbook"], "docs/FAN_ANIMATION_SHORTS.md")
+                self.assertTrue((REPO_ROOT / data["lane"]["playbook"]).exists())
+                self.assertEqual(data["packaging"]["max_title_chars"], 40)
             else:
                 self.assertEqual(data["closer"]["type"], want["closer_type"])
                 self.assertTrue(data["closer"]["required"])

@@ -2,17 +2,138 @@
   "channel_slug": "nuvo-cuts",
   "channel_name": "Nuvo Cuts",
   "handle": "@Nuvocuts",
+  "channel_id": "UCftHhEWVfIMmV73M3w5LLbQ",
   "language": "en",
-  "status": "on_hold",
-  "closer": null,
-  "allow_cta": true,
+  "status": "active",
+  "lane": {
+    "type": "fan_animation_2d",
+    "official_since": "2026-12-27",
+    "playbook": "docs/FAN_ANIMATION_SHORTS.md",
+    "sister_lane": "fan_animation_3d (channel not picked yet)",
+    "notes": "Gabriel made Nuvo Cuts the official 2D channel on Dec 27, 2026. 'active' means the channel is producing again. It is not in the Active YouTube channels table of docs/STUDIO_STRATEGY.md; whether the Dec 22 daily cadence lock covers this lane is rule change (a) in docs/FAN_ANIMATION_SHORTS.md, pending Gabriel. No Short posts without Gabriel's OK either way.",
+    "account_isolation": "Nuvo Cuts shares Studio Account A with the flagship. docs/ACCOUNT_GROUPINGS.md says experimental, new or higher-risk channels 'must never share a Google account with flagship active channels', so staying there needs Gabriel's exception (playbook section 9)."
+  },
+  "production": {
+    "mode": "self_contained",
+    "channel_bot_owns": [
+      "channel_strategy",
+      "script",
+      "visuals",
+      "audio",
+      "assembly",
+      "final_qc",
+      "metadata",
+      "publishing"
+    ],
+    "stations_used_as_checklists": [
+      "script-and-story",
+      "visuals-and-animation",
+      "audio-and-lipsync",
+      "assembly-and-qa"
+    ],
+    "notes": "No Nuvo Cuts channel bot or persona exists yet: scripts/load_persona.py has no nuvo-cuts slug, and the station personas serve only the three flywheel channels. Whether the lane runs self-contained or on the 4-station line is Gabriel's call. The recommendation is a self-contained lane run by whoever holds the 2D engine, with a new personas/nuvo-cuts.md, using the four station checklists in RUNBOOK.md. The 2D engine itself is not in this repo yet (playbook section 5.1).",
+    "mode_status": "proposed, pending Gabriel (playbook section 9)"
+  },
+  "closer": {
+    "type": "story_specific",
+    "required": true,
+    "subscribe_cta": false,
+    "notes": "Every Short ends with a tight story-specific closer of 3 to 5 words that turns the title around and lands the stakes, followed by the music sting. Spoken by the narrator or the declared character. Never a Subscribe CTA. Never Doctor Doom's Multiverse line."
+  },
+  "allow_cta": false,
   "forbidden_phrases": [
     "face my displeasure",
     "Subscribe... or face my displeasure",
     "enfrenta mi ira",
     "Suscríbete... o enfrenta mi ira.",
-    "Subscribe to Crossover Clash... for the next clash."
+    "Subscribe to Crossover Clash... for the next clash.",
+    "deleted scene",
+    "leaked",
+    "extended cut"
   ],
+  "packaging": {
+    "max_title_chars": 40,
+    "short_punchy_titles": true,
+    "shorts_thumbnail_desktop_safe_margin_pct": 18,
+    "paired_shorts_pump_same_episode": true,
+    "description_hashtags_min": 3,
+    "description_hashtags_max": 5,
+    "forbid_title_hashtags": true,
+    "description_disclosure_line": "Unofficial fan-made animation.",
+    "forbid_title_words": [
+      "deleted scene",
+      "official",
+      "leaked",
+      "extended cut"
+    ],
+    "made_for_kids": false,
+    "category": "Film & Animation",
+    "notes": "Titles are a question with the household name early, 40 characters or fewer, no hashtags, and none of the forbidden title words (checked by hand; preflight does not read titles for them). The description carries a teaser, a spoiler line when relevant, the disclosure line, and 3 to 5 targeted hashtags at the bottom. Covers are picked on purpose. Custom covers and pinned comments need a phone-verified channel; Nuvo Cuts' verification is unconfirmed (wiki/channel-phone-map.md). The spoken narration may not say 'deleted scene', 'leaked' or 'extended cut' (forbidden_phrases, checked by preflight); 'official' is checked by hand, because a substring match would also catch 'officially'."
+  },
+  "fan_animation": {
+    "evidence": "one reference Short (n=1); starting defaults, not locks or gates. Only the studio locks stop the line.",
+    "enforced_by": "manual review; a scripts/style_targets.py report is proposed (it would report, not block)",
+    "target_seconds": [
+      55,
+      60
+    ],
+    "script_words": [
+      140,
+      155
+    ],
+    "script_sentences": [
+      30,
+      32
+    ],
+    "sentence_words": [
+      2,
+      8
+    ],
+    "one_sentence_per_tts_clip": true,
+    "pause_after_sentence_sec": [
+      0.45,
+      0.75
+    ],
+    "pause_default_sec": 0.55,
+    "pause_inside_count_sec": [
+      0.2,
+      0.4
+    ],
+    "villain_line_full_mute_sec": 0.6,
+    "household_names_on_screen_by_sec": 2,
+    "picture_changes_per_10s": [
+      7,
+      9
+    ],
+    "median_shot_sec": [
+      1.1,
+      1.4
+    ],
+    "picture_changes_notes": "7 to 9 on average over the Short, counting hard cuts and same-set jumps to a new pose or angle (not flashes or impact frames). The last 10 s may slow to about 4 only if Gabriel approves rule change (b); otherwise Station 2's 7 to 11 applies there too.",
+    "camera_move_every_shot": true,
+    "min_closeup_or_insert_share": 0.2,
+    "ending_image_options": [
+      "the opening composition in a changed state",
+      "a reversal of the opening",
+      "a pull-back that reveals the cost",
+      "the motif object alone"
+    ],
+    "forbidden_ending": "a drained, greyed or stone hero whose motif object still glows (the reference's ending)",
+    "caption_words_per_chunk": [
+      1,
+      2
+    ],
+    "caption_center_height_pct": [
+      64,
+      68
+    ],
+    "caption_cap_height_pct": [
+      3.0,
+      3.4
+    ],
+    "music_bed_db_under_voice": 7,
+    "difference_card_required": true
+  },
   "voices": {
     "require_distinct_character_voices": true,
     "narrator_cannot_read_character_dialogue": true,
@@ -22,19 +143,19 @@
     },
     "speakers": {
       "Narrator": "en-US-BrianMultilingualNeural",
-      "Kael": "en-US-AndrewNeural",
-      "Night Shift Lead": "en-US-GuyNeural"
+      "Doctor Doom": "en-US-ChristopherNeural"
     },
-    "notes": "Original characters keep distinct voices. The narrator never reads character dialogue. Doctor Doom's Multiverse closer is forbidden on this channel."
-  },
-  "packaging": {
-    "max_title_chars": 40,
-    "short_punchy_titles": true,
-    "shorts_thumbnail_desktop_safe_margin_pct": 18,
-    "paired_shorts_pump_same_episode": true,
-    "description_hashtags_min": 3,
-    "description_hashtags_max": 5,
-    "forbid_title_hashtags": true
+    "character_voice_pool": [
+      "en-US-GuyNeural",
+      "en-US-AndrewNeural",
+      "en-US-DavisNeural",
+      "en-US-RogerNeural",
+      "en-GB-RyanNeural",
+      "en-US-AriaNeural",
+      "en-US-JennyNeural",
+      "en-US-AnaNeural"
+    ],
+    "notes": "Brian narrates every Short. Doctor Doom keeps the studio's locked voice, en-US-ChristopherNeural, which no other character may use (personas/audio-and-lipsync.md). Any other quoted character line gets its own voice from the pool (never Brian) and is staged masked, turned away, wide or off-screen, or it becomes reported speech. The narrator never reads character dialogue (STYLE_GUIDE.md explains why the lane keeps this rule). Doctor Doom's Multiverse closer is forbidden on this channel."
   },
   "video": {
     "resolution": "1080x1920",
@@ -43,7 +164,9 @@
     "caption_margins": {
       "left": 90,
       "right": 90
-    }
+    },
+    "burned_in_captions": true,
+    "caption_renderer": "picture_engine"
   },
   "audio": {
     "target_lufs": -14.0,
@@ -56,7 +179,12 @@
   },
   "approval": {
     "require_owner_prepublish_approval": true,
-    "min_hours_between_posts": 8,
-    "max_posts_per_day": 2
+    "max_shorts_per_day": 2,
+    "min_hours_between_shorts": 8,
+    "recommended_days_between_shorts": [
+      1,
+      2
+    ],
+    "notes": "Every Short goes to Gabriel in chat before publishing; never auto-publish. The ceiling is the studio Shorts cap (2 a day, 8 hours apart). Recommendation pending Gabriel (rule change (a)): one Short every 1 to 2 days during the first-five test, at most one a day, in one fixed slot (5:00 PM ET suggested, and a different slot from the 3D lane), and no long-form for now."
   }
 }
