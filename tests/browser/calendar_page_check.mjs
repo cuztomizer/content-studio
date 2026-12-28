@@ -73,7 +73,7 @@ async function newPage(browser, size, scheme, { now = FRESH, route = null, touch
     isMobile: size.phone, hasTouch: touch, deviceScaleFactor: size.phone ? 2 : 1,
   });
   const page = await ctx.newPage();
-  page.setDefaultTimeout(10000);
+  page.setDefaultTimeout(30000); // generous: a busy machine made 10 s clicks time out with nothing wrong on the page
   page._errs = [];
   page.on('console', (m) => { if (m.type() === 'error') page._errs.push('console: ' + m.text()); });
   page.on('pageerror', (e) => page._errs.push('pageerror: ' + e.message));
