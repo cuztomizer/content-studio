@@ -9,7 +9,7 @@ Status: proposed, for Grok's review and Gabriel's. The rules, data contract and 
 - **Calendar.** One screen for all 20 channels. Past days show every public upload, with its real time and how early
   or late it was for its slot. Today and later show open slots, the paired ledger's next parts and anything held.
   To show scheduled uploads with their titles, the console needs a private, read-only look at YouTube Studio, and that
-  waits for Gabriel's yes. Mock-up: [`docs/mockups/release-calendar.html`](mockups/release-calendar.html).
+  waits for Gabriel's yes. The page itself is built in the calendar PR (#49), from real data only.
 - **Writers' room.** Grok's three writers plus a new Trend & Audience seat debate in two rounds. Round 1 picks what
   to post. Round 2 argues over the script. Grok's 7-Point Scorecard, the 8-out-of-10 line and the 2-pass cap stay.
   It adds no bot, no account and no spending.
@@ -75,8 +75,7 @@ Status: proposed, for Grok's review and Gabriel's. The rules, data contract and 
 
 The repo and its Pages site are public. The public page shows a title only once the video is public, or once the
 title is already in the public ledger. Titles of scheduled uploads come only through the private read, so only the
-console shows them. The mock-up's "Public view" shows the difference. This is the default until Gabriel answers
-question 2.
+console shows them. This is the default until Gabriel answers question 2.
 
 ## 2. Writers' room
 
@@ -225,8 +224,8 @@ at a pinned commit.
 
 ## 5. Build order
 
-1. **This PR:** the design, the details and the mock-up. Merging also puts the mock-up on the Pages site, labelled as
-   sample data.
+1. **This PR:** the design and the details. Its first drafts carried a mock-up with sample data; that was taken out
+   on Dec 28, once the real page was built in #49, so no sample data reaches the Pages site.
 2. **A calendar PR:**
    - `docs/calendar_config.json`, the builder, the schema, fixtures and tests;
    - the page at `docs/calendar.html`, with a link from `index.html`.
