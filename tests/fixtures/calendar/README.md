@@ -55,8 +55,10 @@ with no slot and no flag. A planned channel with no tracked platform has no entr
   still fills the slot it went out in.
 - **Ledger id on an upload:** the ledger's part 1 names `edPartOne02`, so that entry carries `ref` and no separate
   ledger entry exists.
-- **Time unknown:** `edNoTime003` has no publish time. It shows on Feb 2, the day the feed first saw it, with
-  `time_unknown`. That day's two Short slots stay `late` instead of turning `missed`. Its long-form slot is `missed`.
+- **Time unknown:** `edNoTime003` has no publish time. The feed doesn't say when it was first seen, so it shows on
+  Feb 3, the day the feed was read, with `time_unknown`. The channel's last timed Short was on Feb 1, so the empty
+  Short slots from then on (Feb 2's two) stay `late` instead of turning `missed`: the upload may have filled one.
+  Feb 2's long-form slot is `missed`, because a Short can't be the long-form.
 - **Dated ledger parts:** part 2 is `planned` in Feb 4's `short-1`. Part 3 is `held` in `short-2`, with a reason. Each
   takes its slot's one entry.
 - **Next in line:** parts 4 and 5 have no date.

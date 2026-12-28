@@ -17,6 +17,7 @@ import re
 import sys
 import tempfile
 import unittest
+import warnings
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -43,6 +44,8 @@ ENTRY_FIELDS = {"id", "channel", "platform", "format", "status", "day", "at", "a
                 "approval", "reason", "note", "ref", "room_session"}
 NEXT_FIELDS = {"channel", "ref", "title", "ledger_status"}
 FORBIDDEN_WORDING = ("auto-publish", "goes public", "will go public")
+# The one input error CI lives with for a while (see RealRepoTests): a channel the roster doesn't know yet.
+UNKNOWN_SLUG = "no channel or alias in calendar_config resolves the upload slug"
 
 
 # ---------------------------------------------------------------- made-up inputs
@@ -96,16 +99,29 @@ def ids(calendar):
     return [e["id"] for e in calendar["entries"]]
 
 
-def strings(value):
+def strings(value, skip=()):
+    """Every string in a JSON value, keys included. `skip` names fields whose values are left out."""
     if isinstance(value, str):
         yield value
     elif isinstance(value, dict):
         for key, item in value.items():
             yield key
-            yield from strings(item)
+            if key not in skip:
+                yield from strings(item, skip)
     elif isinstance(value, list):
         for item in value:
-            yield from strings(item)
+            yield from strings(item, skip)
+
+
+def only_new_slugs(errors):
+    """True when every input error is an upload slug the roster can't resolve, and there is at least one."""
+    return bool(errors) and all(UNKNOWN_SLUG in error for error in errors)
+
+
+NEW_SLUG_NOTICE = ("docs/data.json has uploads from a channel that docs/calendar_config.json does not list, so the "
+                   "release calendar can't be rebuilt until the channel gets a roster row or an alias there "
+                   "(README.md, 'Rebuild the release calendar'). `release_calendar.py build` and `validate` fail "
+                   "on it by design; this test run only skips the checks that need a build. ")
 
 
 def cli(*args):
@@ -216,6 +232,16 @@ class DayBoundaryTests(unittest.TestCase):
         self.assertEqual(entry["offset_minutes"], -338)
         self.assertEqual(by_id(cal, "slot:alpha:2027-01-12:short-2")["status"], "missed")
 
+    def test_today_and_the_window_follow_the_eastern_day_not_the_utc_day(self):
+        # 9:00 PM Eastern on Jan 12 is already Jan 13 in UTC. Today is still Jan 12.
+        cal = build("2027-01-12T21:00:00-05:00")
+        self.assertEqual(cal["as_of"], "2027-01-13T02:00:00Z")
+        self.assertEqual(cal["window"], {"from": "2027-01-09", "to": "2027-01-13"})
+        self.assertEqual(by_id(cal, "slot:alpha:2027-01-12:short-2")["status"], "late")
+        self.assertEqual(by_id(cal, "slot:alpha:2027-01-12:long")["status"], "open")
+        self.assertEqual(by_id(cal, "slot:alpha:2027-01-13:short-1")["status"], "open")
+        self.assertNotIn("slot:alpha:2027-01-14:short-1", ids(cal))
+
 
 class SlotStatusTests(unittest.TestCase):
     """Late: the slot's time has passed with nothing in it. Missed: the day has ended, plus 6 hours. Open: future."""
@@ -250,7 +276,7 @@ class SlotStatusTests(unittest.TestCase):
         self.assertEqual(entry["source"], "slot_rule")
         self.assertEqual(entry["format"], "short")
         self.assertEqual((entry["at"], entry["slot_at"]), ("2027-01-12T12:00:00Z", "2027-01-12T12:00:00Z"))
-        for field in ("title", "video_id", "url", "fp", "offset_minutes", "approval"):
+        for field in ("title", "title_public", "video_id", "url", "fp", "offset_minutes", "approval"):
             self.assertIsNone(entry[field], field)
 
 
@@ -276,6 +302,22 @@ class LongFormTests(unittest.TestCase):
         self.assertEqual(by_id(cal, "yt:vidLive")["format"], "live")
         self.assertIsNone(by_id(cal, "yt:vidLive")["slot"])
         self.assertIn("slot:alpha:2027-01-12:long", ids(cal))
+
+    def test_a_long_form_with_the_everyday_word_live_fills_the_long_slot(self):
+        cal = build("2027-01-12T23:00:00-05:00", [
+            up("vidLong", "2027-01-12T10:00:00-05:00", fmt="Long-form", duration=600,
+               title="What If Tony Stark Had to Live Without the Suit?"),
+        ])
+        self.assertEqual((by_id(cal, "yt:vidLong")["format"], by_id(cal, "yt:vidLong")["slot"]), ("long", "long"))
+        self.assertNotIn("slot:alpha:2027-01-12:long", ids(cal))
+
+    def test_a_taken_down_long_form_still_fills_the_long_slot(self):
+        cal = rc.build_calendar(data("2027-01-12T23:00:00-05:00", [
+            up("vidLong", "2027-01-12T10:00:00-05:00", fmt="Long-form", duration=600),
+        ]), cfg(taken_down=[{"video_id": "vidLong"}]), {})
+        self.assertEqual((by_id(cal, "yt:vidLong")["status"], by_id(cal, "yt:vidLong")["slot"]),
+                         ("taken_down", "long"))
+        self.assertNotIn("slot:alpha:2027-01-12:long", ids(cal))
 
     def test_the_empty_long_slot_is_all_day(self):
         # The long-form slot has no set time: it is open all day, late once the day ends, and missed 6 hours on.
@@ -333,6 +375,22 @@ class GapTests(unittest.TestCase):
         self.assertIn("gap_under_8h", by_id(cal, "yt:vidNew")["flags"])
         self.assertEqual(by_id(cal, "yt:vidNew")["gap_hours"], 6.5)
 
+    def test_the_gap_line_comes_from_the_period(self):
+        # B is 7 hours after A; C, just after midnight, is 5 h 30 min after B.
+        uploads = [up("vidA", "2027-01-11T12:00:00-05:00"), up("vidB", "2027-01-11T19:00:00-05:00"),
+                   up("vidC", "2027-01-12T00:30:00-05:00")]
+        six = rc.build_calendar(data("2027-01-12T23:00:00-05:00", uploads), cfg([chan(periods=[period(gap=6)])]), {})
+        self.assertEqual(by_id(six, "yt:vidB")["flags"], [])  # 7 hours is fine when the rule says 6
+        # The flag keeps its contract name whatever the rule's hours are; gap_hours carries the real gap.
+        self.assertEqual((by_id(six, "yt:vidC")["flags"], by_id(six, "yt:vidC")["gap_hours"]),
+                         (["gap_under_8h"], 5.5))
+        eight = rc.build_calendar(data("2027-01-12T23:00:00-05:00", uploads), cfg(), {})
+        self.assertEqual((by_id(eight, "yt:vidB")["flags"], by_id(eight, "yt:vidB")["gap_hours"]),
+                         (["gap_under_8h"], 7.0))
+        none = rc.build_calendar(data("2027-01-12T23:00:00-05:00", uploads),
+                                 cfg([chan(periods=[period(gap=None)])]), {})
+        self.assertEqual((by_id(none, "yt:vidB")["flags"], by_id(none, "yt:vidC")["flags"]), ([], []))
+
     def test_long_form_does_not_count_as_the_previous_short(self):
         cal = build("2027-01-12T23:00:00-05:00", [
             up("vidLong", "2027-01-12T06:00:00-05:00", fmt="Long-form", duration=600),
@@ -372,6 +430,52 @@ class CountingTests(unittest.TestCase):
                     self.assertEqual(entry["flags"], [])
                 self.assertIsNone(cal["channels"][0]["slot_rule"])
 
+    def test_a_channel_that_stopped_keeps_the_days_its_dated_period_counted(self):
+        # "Counted until Jan 12, paused since": the period has an end date, so it is history and stays.
+        uploads = [up("vidA", "2027-01-11T07:05:00-05:00"), up("vidB", "2027-01-13T07:05:00-05:00")]
+        for status in ("paused", "halted", "terminated"):
+            with self.subTest(status=status):
+                config = cfg([chan(status=status, periods=[period(frm="2027-01-11", to="2027-01-12")])])
+                cal = rc.build_calendar(data("2027-01-14T12:00:00-05:00", uploads), config, {})
+                self.assertEqual((by_id(cal, "yt:vidA")["slot"], by_id(cal, "yt:vidA")["offset_minutes"]),
+                                 ("short-1", 5))
+                self.assertEqual(by_id(cal, "slot:alpha:2027-01-11:short-2")["status"], "missed")
+                self.assertEqual(by_id(cal, "slot:alpha:2027-01-12:short-1")["status"], "missed")
+                self.assertEqual(by_id(cal, "slot:alpha:2027-01-12:long")["status"], "missed")
+                self.assertIsNone(by_id(cal, "yt:vidB")["slot"])  # after the period: no slots, so no miss
+                self.assertEqual([i for i in ids(cal) if i.startswith("slot:alpha:2027-01-13")], [])
+                self.assertEqual([i for i in ids(cal) if i.startswith("slot:alpha:2027-01-14")], [])
+                rule = cal["channels"][0]["slot_rule"]
+                self.assertEqual((rule["short_slots_local"], rule["counting_from"]), (["07:00", "17:00"], "2027-01-11"))
+
+    def test_a_stopped_channel_with_an_open_ended_period_is_a_warning(self):
+        problems = rc.check_inputs(data("2027-01-13T12:00:00-05:00"), cfg([chan(status="paused")]), {})
+        self.assertEqual(problems.errors, [])
+        self.assertTrue(any("alpha" in w and "paused" in w and "`to`" in w for w in problems.warnings),
+                        problems.warnings)
+        closed = cfg([chan(status="paused", periods=[period(frm="2027-01-11", to="2027-01-12")])])
+        self.assertEqual(rc.check_inputs(data("2027-01-13T12:00:00-05:00"), closed, {}).warnings, [])
+        self.assertEqual(rc.check_inputs(data("2027-01-13T12:00:00-05:00"), cfg(), {}).warnings, [])
+
+    def test_the_channel_row_names_the_nearest_rule_when_none_covers_today(self):
+        def rule(periods, as_of="2027-01-12T12:00:00-05:00"):
+            cal = rc.build_calendar(data(as_of), cfg([chan(periods=periods)]), {})
+            return cal, cal["channels"][0]["slot_rule"]
+
+        cal, starts_tomorrow = rule([period(frm="2027-01-13", slots=("09:00",))])
+        self.assertIn("slot:alpha:2027-01-13:short-1", ids(cal))
+        self.assertEqual((starts_tomorrow["short_slots_local"], starts_tomorrow["counting_from"]),
+                         (["09:00"], "2027-01-13"))
+        cal, ended_yesterday = rule([period(frm="2027-01-09", to="2027-01-11")])
+        self.assertIn("slot:alpha:2027-01-11:short-1", ids(cal))
+        self.assertEqual(ended_yesterday["counting_from"], "2027-01-09")
+        _cal, between = rule([period(frm="2027-01-09", to="2027-01-10", slots=("08:00",)),
+                              period(frm="2027-01-13", slots=("09:00",))])
+        self.assertEqual(between["short_slots_local"], ["09:00"])  # one day ahead beats two days back
+        cal, long_gone = rule([period(frm="2026-12-01", to="2026-12-05")])
+        self.assertIsNone(long_gone)  # nothing of it is inside the window
+        self.assertEqual([i for i in ids(cal) if i.startswith("slot:")], [])
+
     def test_an_active_channel_with_no_period_has_no_slots(self):
         cal = rc.build_calendar(data("2027-01-13T12:00:00-05:00", [up("vidA", "2027-01-12T09:00:00-05:00")]),
                                 cfg([chan(periods=[])]), {})
@@ -410,7 +514,7 @@ class FormatTests(unittest.TestCase):
         self.assertEqual(self.fmt(fmt="Long-form", duration=None), "live")
         self.assertEqual(self.fmt(fmt="Long-form", duration=3600, title="🔴 Rain"), "live")
         self.assertEqual(self.fmt(fmt="Long-form", duration=3600, title="24/7 Rain"), "live")
-        self.assertEqual(self.fmt(fmt="Long-form", duration=3600, title="Cozy Ambience Live: Piano"), "live")
+        self.assertEqual(self.fmt(fmt="Long-form", duration=3600, title="Cozy Ambience LIVE: Piano"), "live")
         self.assertEqual(self.fmt(fmt="Long-form", duration=3600, title="RAIN LIVE"), "live")
 
     def test_long_otherwise(self):
@@ -418,19 +522,54 @@ class FormatTests(unittest.TestCase):
         self.assertEqual(self.fmt(fmt="Long-form", duration=600, title="Nine Lives of Doom"), "long")
         self.assertEqual(self.fmt(fmt="Long-form", duration=600, title="Doom Is Alive"), "long")
         self.assertEqual(self.fmt(fmt="Long-form", duration=600, title="Delivered: 24 / 7"), "long")
+        # The rule says the word LIVE, in capitals. The everyday word is not a live stream.
+        for title in ("What If Tony Stark Had to Live Without the Suit?",
+                      "Spider-Man: The Live-Action Timeline Explained", "Cozy Ambience Live: Piano",
+                      "THE LIVE-ACTION TIMELINE", "A NON-LIVE CUT", "DELIVERED LIVESTOCK"):
+            self.assertEqual(self.fmt(fmt="Long-form", duration=600, title=title), "long", title)
 
     def test_live_restarts_within_24_hours_fold_into_one_row(self):
         cal = build("2027-01-13T12:00:00-05:00", [
             up("live2", "2027-01-12T14:12:00-05:00", fmt="Long-form", duration=None, title="🔴 Rain"),
             up("live1", "2027-01-12T04:45:00-05:00", fmt="Long-form", duration=None, title="🔴 Rain"),
-            up("live3", "2027-01-13T09:00:00-05:00", fmt="Long-form", duration=None, title="🔴 Rain"),
+            up("live3", "2027-01-13T04:44:59-05:00", fmt="Long-form", duration=None, title="🔴 Rain"),
         ])
-        self.assertIn("yt:live1", ids(cal))
-        self.assertNotIn("yt:live2", ids(cal))
-        self.assertNotIn("yt:live3", ids(cal))  # 18 h 48 min after the second start: the chain goes on
+        self.assertEqual([i for i in ids(cal) if i.startswith("yt:")], ["yt:live1"])
         row = by_id(cal, "yt:live1")
         self.assertEqual(row["at"], "2027-01-12T09:45:00Z")
-        self.assertEqual(row["note"], "Restarted 2:12 PM ET and Jan 13, 9:00 AM ET")
+        self.assertEqual(row["note"], "Restarted 2:12 PM ET and Jan 13, 4:44 AM ET")
+
+    def test_the_24_hours_are_measured_from_the_first_start(self):
+        # live3 is 18 h 48 min after live2 but 28 h 15 min after live1: it starts a new row, not a longer chain.
+        cal = build("2027-01-13T12:00:00-05:00", [
+            up("live1", "2027-01-12T04:45:00-05:00", fmt="Long-form", duration=None, title="🔴 Rain"),
+            up("live2", "2027-01-12T14:12:00-05:00", fmt="Long-form", duration=None, title="🔴 Rain"),
+            up("live3", "2027-01-13T09:00:00-05:00", fmt="Long-form", duration=None, title="🔴 Rain"),
+        ])
+        self.assertEqual([i for i in ids(cal) if i.startswith("yt:")], ["yt:live1", "yt:live3"])
+        self.assertEqual(by_id(cal, "yt:live1")["note"], "Restarted 2:12 PM ET")
+        self.assertIsNone(by_id(cal, "yt:live3")["note"])
+
+    def test_a_stream_restarted_every_day_has_a_row_every_day(self):
+        # Seven starts, one a day at 10:00 AM, Jan 8 to Jan 14. The window is Jan 11 to Jan 15.
+        uploads = [up(f"fire{day:02d}", f"2027-01-{day:02d}T10:00:00-05:00", fmt="Long-form", duration=None,
+                      title="🔴 24/7 Fireplace") for day in range(8, 15)]
+        cal = build("2027-01-14T12:00:00-05:00", uploads)
+        self.assertEqual(cal["window"], {"from": "2027-01-11", "to": "2027-01-15"})
+        self.assertEqual([(e["id"], e["day"], e["note"]) for e in cal["entries"] if e["id"].startswith("yt:")],
+                         [(f"yt:fire{day}", f"2027-01-{day}", None) for day in (11, 12, 13, 14)])
+
+    def test_a_restart_never_folds_into_a_start_the_window_does_not_show(self):
+        # The first start is the evening before the window opens. Its restart 11 hours later is inside the
+        # window, so it keeps a row: a public upload never disappears from the calendar.
+        cal = build("2027-01-14T12:00:00-05:00", [
+            up("liveOld", "2027-01-10T22:00:00-05:00", fmt="Long-form", duration=None, title="🔴 Rain"),
+            up("liveNew", "2027-01-11T09:00:00-05:00", fmt="Long-form", duration=None, title="🔴 Rain"),
+            up("liveNext", "2027-01-11T15:00:00-05:00", fmt="Long-form", duration=None, title="🔴 Rain"),
+        ])
+        self.assertEqual([i for i in ids(cal) if i.startswith("yt:")], ["yt:liveNew"])
+        self.assertEqual((by_id(cal, "yt:liveNew")["day"], by_id(cal, "yt:liveNew")["note"]),
+                         ("2027-01-11", "Restarted 3:00 PM ET"))
 
     def test_a_restart_after_24_hours_or_under_another_title_is_its_own_row(self):
         cal = build("2027-01-13T12:00:00-05:00", [
@@ -452,6 +591,9 @@ class FormatTests(unittest.TestCase):
 
 
 class TimeUnknownTests(unittest.TestCase):
+    """The feed records when a video went public and nothing else about when it was seen. So an upload with no time
+    sits on the day the feed was read, and the slots it may have filled are never counted as missed."""
+
     def test_an_upload_with_no_time_shows_on_as_of_day_with_the_flag(self):
         cal = build("2027-01-13T12:00:00-05:00", [up("vidA", None)])
         entry = by_id(cal, "yt:vidA")
@@ -461,28 +603,49 @@ class TimeUnknownTests(unittest.TestCase):
         self.assertEqual(entry["at"], "2027-01-13T17:00:00Z")  # when it was read, since no time is known
         self.assertIsNone(entry["slot"])
         self.assertIsNone(entry["offset_minutes"])
+        self.assertIn("no time", entry["note"].lower())
 
-    def test_it_shows_on_the_day_it_was_first_seen_when_the_feed_says(self):
+    def test_the_builder_reads_no_field_the_feed_does_not_have(self):
+        # The refresh writes no first-seen time, so the rule below may not lean on one.
         cal = build("2027-01-13T12:00:00-05:00", [up("vidA", None, first_seen_et="2027-01-12T09:00:00-05:00")])
-        entry = by_id(cal, "yt:vidA")
-        self.assertEqual((entry["day"], entry["at"]), ("2027-01-12", "2027-01-12T14:00:00Z"))
+        self.assertEqual(by_id(cal, "yt:vidA")["day"], "2027-01-13")
+        self.assertNotIn("first_seen", (REPO_ROOT / "scripts" / "release_calendar.py").read_text(encoding="utf-8"))
 
-    def test_it_never_lets_that_days_slot_count_as_missed(self):
-        without = build("2027-01-13T12:00:00-05:00")
+    def test_it_never_lets_a_slot_count_as_missed_on_any_rebuild(self):
+        # The real feed's shape: no time, and nothing that says when it was first seen. Two rebuilds, two days apart.
+        feed = [up("vidOld", "2027-01-11T07:00:00-05:00"), up("vidA", None)]
+        first = build("2027-01-12T23:00:00-05:00", feed)
+        later = build("2027-01-14T12:00:00-05:00", feed)
+        for cal, slots in ((first, ("2027-01-11:short-2", "2027-01-12:short-1", "2027-01-12:short-2")),
+                           (later, ("2027-01-11:short-2", "2027-01-12:short-1", "2027-01-12:short-2",
+                                    "2027-01-13:short-1", "2027-01-13:short-2", "2027-01-14:short-1"))):
+            for slot in slots:
+                entry = by_id(cal, f"slot:alpha:{slot}")
+                self.assertEqual(entry["status"], "late", slot)
+        for slot in ("2027-01-11:short-2", "2027-01-12:short-1", "2027-01-13:short-2"):
+            self.assertIn("no time", by_id(later, f"slot:alpha:{slot}")["note"])
+        self.assertIsNone(by_id(later, "slot:alpha:2027-01-14:short-1")["note"])  # late anyway: it is today
+        self.assertEqual(by_id(later, "slot:alpha:2027-01-12:long")["status"], "missed")  # a Short can't be the long-form
+        without = build("2027-01-14T12:00:00-05:00", feed[:1])
         self.assertEqual(by_id(without, "slot:alpha:2027-01-12:short-1")["status"], "missed")
-        cal = build("2027-01-13T12:00:00-05:00", [up("vidA", None, first_seen_et="2027-01-12T09:00:00-05:00")])
-        for slot in ("short-1", "short-2"):
-            entry = by_id(cal, f"slot:alpha:2027-01-12:{slot}")
-            self.assertEqual(entry["status"], "late", slot)
-            self.assertIn("no time", entry["note"])
-        self.assertEqual(by_id(cal, "slot:alpha:2027-01-12:long")["status"], "missed")  # a Short can't be the long-form
-        self.assertEqual(by_id(cal, "slot:alpha:2027-01-11:short-1")["status"], "missed")  # only that day
+
+    def test_days_before_the_channels_last_timed_upload_are_counted_as_usual(self):
+        # Whatever went out with no time, the feed's later, timed Short shows where the count is whole again.
+        cal = build("2027-01-14T12:00:00-05:00", [up("vidNew", "2027-01-13T07:00:00-05:00"), up("vidA", None)])
+        self.assertEqual(by_id(cal, "slot:alpha:2027-01-11:short-1")["status"], "missed")
+        self.assertEqual(by_id(cal, "slot:alpha:2027-01-12:short-2")["status"], "missed")
+        self.assertEqual(by_id(cal, "slot:alpha:2027-01-13:short-2")["status"], "late")
+
+    def test_only_slots_of_its_kind_are_kept_from_missed(self):
+        cal = build("2027-01-14T12:00:00-05:00", [up("vidL", None, fmt="Long-form", duration=600)])
+        entry = by_id(cal, "slot:alpha:2027-01-12:long")
+        self.assertEqual(entry["status"], "late")
+        self.assertIn("long-form", entry["note"])
+        self.assertEqual(by_id(cal, "slot:alpha:2027-01-12:short-1")["status"], "missed")
+        self.assertIsNone(by_id(cal, "yt:vidL")["slot"])  # with no time it holds no slot itself
 
     def test_it_does_not_count_as_the_previous_short(self):
-        cal = build("2027-01-13T12:00:00-05:00", [
-            up("vidA", None, first_seen_et="2027-01-13T06:00:00-05:00"),
-            up("vidB", "2027-01-13T07:00:00-05:00"),
-        ])
+        cal = build("2027-01-13T12:00:00-05:00", [up("vidA", None), up("vidB", "2027-01-13T07:00:00-05:00")])
         self.assertEqual(by_id(cal, "yt:vidB")["flags"], [])
 
     def test_validate_reports_it_as_a_warning(self):
@@ -597,6 +760,52 @@ class LedgerTests(unittest.TestCase):
         self.assertEqual(by_id(cal, "yt:vidA")["slot"], "short-1")
         plan = by_id(cal, "plan:saga-part-2")
         self.assertEqual((plan["status"], plan["slot"], plan["all_day"]), ("planned", None, True))
+
+    def test_a_part_whose_video_is_public_is_out_whatever_the_ledger_calls_it(self):
+        cal = self.build("2027-01-12T12:00:00-05:00", [up("vidP3", "2027-01-12T07:00:00-05:00")],
+                         self.row(3, "queued", "vidP3"), self.row(4, "queued", "notInTheFeed"))
+        self.assertEqual(by_id(cal, "yt:vidP3")["ref"], "saga-part-3")
+        self.assertEqual([row["ref"] for row in cal["next_in_line"]], ["saga-part-4"])
+
+    def test_a_part_that_names_a_folded_live_restart_is_out(self):
+        cal = self.build("2027-01-12T23:00:00-05:00", [
+            up("live1", "2027-01-12T04:45:00-05:00", fmt="Long-form", duration=None, title="🔴 Rain"),
+            up("live2", "2027-01-12T14:12:00-05:00", fmt="Long-form", duration=None, title="🔴 Rain"),
+        ], self.row(5, "queued", "live2"))
+        self.assertNotIn("yt:live2", ids(cal))
+        self.assertEqual(cal["next_in_line"], [])
+
+    def test_a_repeated_ledger_id_is_an_error(self):
+        ledger = self.ledger(self.row(2, "queued"), self.row(3, "queued"), self.row(2, "queued"))
+        base = data("2027-01-12T12:00:00-05:00")
+        problems = rc.check_inputs(base, cfg(lanes=self.LANES), ledger)
+        self.assertTrue(any("saga-part-2" in e and "twice" in e for e in problems.errors), problems.errors)
+        # The calendar check catches the same thing in a file: one "next in line" row per ledger part.
+        errors = rc.check_calendar(rc.build_calendar(base, cfg(lanes=self.LANES), ledger), SCHEMA)
+        self.assertTrue(any("saga-part-2" in e and "next_in_line" in e for e in errors), errors)
+        with tempfile.TemporaryDirectory() as tmp:
+            args = write_inputs(tmp, base, cfg(lanes=self.LANES), ledger)
+            self.assertEqual(cli("validate", *args)[0], 1)
+
+    def test_a_dated_part_that_holds_no_slot_turns_late_then_missed_too(self):
+        # No slot named: it is due when its day ends, like the long-form slot. It never stays Planned for ever.
+        rows = [self.row(2, "planned", planned_day="2027-01-12"),
+                self.row(3, "held_missing_what_if", planned_day="2027-01-12")]
+
+        def part(as_of, n=2, uploads=(), ledger_rows=rows):
+            return by_id(self.build(as_of, list(uploads), *ledger_rows), f"plan:saga-part-{n}")
+
+        self.assertEqual(part("2027-01-12T23:59:59-05:00")["status"], "planned")
+        late = part("2027-01-13T00:00:00-05:00")
+        self.assertEqual((late["status"], late["slot"], late["all_day"]), ("late", None, True))
+        self.assertIn("nothing is public", late["note"])
+        self.assertEqual(part("2027-01-13T05:59:59-05:00")["status"], "late")
+        self.assertEqual(part("2027-01-13T06:00:00-05:00")["status"], "missed")
+        self.assertEqual(part("2027-01-13T06:00:00-05:00", 3)["status"], "held")  # a hold is never a miss
+        # The same end for a part whose named slot went to another upload.
+        taken = [self.row(2, "planned", planned_day="2027-01-12", planned_slot="short-1")]
+        entry = part("2027-01-13T06:00:00-05:00", uploads=[up("vidA", "2027-01-12T07:03:00-05:00")], ledger_rows=taken)
+        self.assertEqual((entry["status"], entry["slot"]), ("missed", None))
 
     def test_ledger_lag_is_a_warning(self):
         uploads = [up("vidX", "2027-01-12T07:00:00-05:00", title="The Maker vs Doom (Part 2)"),
@@ -804,6 +1013,26 @@ class ContractTests(unittest.TestCase):
     def test_schema_checker_refuses_keywords_it_does_not_know(self):
         with self.assertRaises(rc.CalendarError):
             rc.schema_errors({}, {"type": "object", "patternProperties": {}})
+        # additionalProperties is checked as true or false only. A schema there would be a rule silently skipped.
+        with self.assertRaises(rc.CalendarError):
+            rc.schema_errors({"extra": 5}, {"type": "object", "additionalProperties": {"type": "string"}})
+        self.assertEqual(rc.schema_errors({"extra": 5}, {"type": "object", "additionalProperties": True}), [])
+        self.assertTrue(rc.schema_errors({"extra": 5}, {"type": "object", "additionalProperties": False}))
+
+    def test_schema_checker_reads_whole_number_floats_as_integers(self):
+        # As a standard validator does: 2.0 is an integer, 2.5 and true are not.
+        self.assertEqual(rc.schema_errors(2.0, {"type": "integer"}), [])
+        self.assertEqual(rc.schema_errors(2, {"type": "integer", "minimum": 2}), [])
+        self.assertTrue(rc.schema_errors(2.5, {"type": "integer"}))
+        self.assertTrue(rc.schema_errors(True, {"type": "integer"}))
+        self.assertTrue(rc.schema_errors(float("inf"), {"type": "integer"}))
+
+    def test_title_public_is_true_only_where_there_is_a_title(self):
+        # A row with no title says nothing about whether a title is public: null, never true.
+        for case, cal in self.built.items():
+            with self.subTest(case=case):
+                for entry in cal["entries"]:
+                    self.assertIs(entry["title_public"], True if entry["title"] is not None else None, entry["id"])
 
     def test_duplicates_fail_the_calendar_check(self):
         cal = copy.deepcopy(self.built["week"])
@@ -858,6 +1087,53 @@ class ValidateTests(unittest.TestCase):
         overlap = cfg([chan(periods=[period(frm="2027-01-01"), period(frm="2027-01-05")])])
         self.assertTrue(rc.check_inputs(data("2027-01-12T12:00:00-05:00"), overlap, {}).errors)
 
+    def test_two_channels_sharing_only_an_alias_is_an_error(self):
+        clash = cfg([chan("alpha", aliases=["shared"]), chan("beta", aliases=["shared"])])
+        errors = rc.check_inputs(data("2027-01-12T12:00:00-05:00"), clash, {}).errors
+        self.assertEqual(len(errors), 1, errors)
+        self.assertIn("shared", errors[0])
+
+    def test_more_than_one_long_form_slot_a_day_is_refused(self):
+        # The builder counts one long-form slot a day, so the settings may not ask for two and get one.
+        config = cfg([chan(periods=[period(long=2)])])
+        errors = rc.check_inputs(data("2027-01-12T12:00:00-05:00"), config, {}, config_schema=CONFIG_SCHEMA).errors
+        self.assertTrue(any("long_per_day" in e for e in errors), errors)
+        for fine in (0, 1):
+            config = cfg([chan(periods=[period(long=fine)])])
+            self.assertEqual(rc.check_inputs(data("2027-01-12T12:00:00-05:00"), config, {},
+                                             config_schema=CONFIG_SCHEMA).errors, [])
+
+    def test_a_title_that_is_not_text_is_an_error_not_a_crash(self):
+        for fmt in ("Short", "Long-form"):
+            with self.subTest(fmt=fmt), tempfile.TemporaryDirectory() as tmp:
+                bad = data("2027-01-12T12:00:00-05:00",
+                           [dict(up("vidA", "2027-01-12T07:00:00-05:00", fmt=fmt, title="(Part 2)"), title=123)])
+                problems = rc.check_inputs(bad, cfg(lanes=[{"ledger_key": "parts", "channel": "alpha"}]),
+                                           {"parts": [{"id": "saga-part-2", "part": 2, "status": "queued"}]})
+                self.assertTrue(any("vidA" in e and "title" in e for e in problems.errors), problems.errors)
+                code, _out, err = cli("build", *write_inputs(tmp, bad, cfg()), "--out", Path(tmp) / "calendar.json")
+                self.assertEqual(code, 1)
+                self.assertIn("vidA", err)
+                self.assertFalse((Path(tmp) / "calendar.json").exists())
+        nameless = data("2027-01-12T12:00:00-05:00", [dict(up("vidA", "2027-01-12T07:00:00-05:00"), title=None)])
+        self.assertEqual(rc.check_inputs(nameless, cfg(), {}).errors, [])  # no title at all is allowed
+
+    def test_long_form_and_gap_drift_from_channel_json_are_warnings(self):
+        files = {"alpha": {"channel_slug": "alpha", "cadence": {
+            "short_slots_et": ["07:00", "17:00"], "min_hours_between_shorts": 6, "long_form_per_day_min": 0}}}
+        problems = rc.check_inputs(data("2027-01-12T12:00:00-05:00"), cfg(), {}, channel_files=files)
+        self.assertEqual(problems.errors, [])
+        self.assertEqual(len(problems.warnings), 2, problems.warnings)
+        self.assertTrue(any("long-form a day 1" in w and "says 0" in w for w in problems.warnings), problems.warnings)
+        self.assertTrue(any("hours between Shorts 8" in w and "says 6" in w for w in problems.warnings),
+                        problems.warnings)
+
+    def test_a_data_json_channel_that_is_not_on_the_roster_is_a_warning(self):
+        base = data("2027-01-12T12:00:00-05:00", channels=[{"slug": "ghost-channel", "status": "Active"}])
+        problems = rc.check_inputs(base, cfg(), {})
+        self.assertEqual(problems.errors, [])  # only an upload from it is an error
+        self.assertTrue(any("ghost-channel" in w and "roster" in w for w in problems.warnings), problems.warnings)
+
     def test_a_slot_period_that_disagrees_with_channel_json_is_a_warning(self):
         def channel_json(slots, status="active"):
             return {"alpha-folder": {"channel_slug": "alpha", "status": status,
@@ -878,9 +1154,9 @@ class ValidateTests(unittest.TestCase):
     def test_a_status_that_disagrees_with_data_json_is_a_warning(self):
         def check(config_status, data_status):
             base = data("2027-01-12T12:00:00-05:00", channels=[{"slug": "alpha", "status": data_status}])
-            problems = rc.check_inputs(base, cfg([chan(status=config_status)]), {})
+            problems = rc.check_inputs(base, cfg([chan(status=config_status, periods=[])]), {})
             self.assertEqual(problems.errors, [])
-            return [w for w in problems.warnings if "status" in w]
+            return problems.warnings
 
         self.assertEqual(check("active", "Active"), [])
         self.assertEqual(check("paused", "On hold"), [])
@@ -937,6 +1213,23 @@ class BuildCommandTests(unittest.TestCase):
                 code, _stdout, err = cli("build", *case_args(case), "--out", out)
                 self.assertEqual(code, 0, err)
                 self.assertEqual(out.read_bytes(), (FIXTURES / case / "expected_calendar.json").read_bytes())
+
+    def test_build_refuses_to_write_the_public_file_from_other_inputs(self):
+        # docs/calendar.json is the public calendar. A fixture or a scratch feed may only be built to --out.
+        public = REPO_ROOT / "docs" / "calendar.json"
+        before = public.read_bytes()
+        folder = FIXTURES / "week"
+        swaps = (case_args("week"), ["--data", folder / "data.json"], ["--config", folder / "calendar_config.json"],
+                 ["--ledger", folder / "ledger.json"])
+        for swap in swaps:
+            with self.subTest(swap=[str(part) for part in swap][:2]):
+                code, out, err = cli("build", *swap)
+                self.assertEqual(code, 1)
+                self.assertIn("--out", err)
+                self.assertNotIn("wrote", out)
+                self.assertEqual(public.read_bytes(), before)
+        self.assertEqual(cli("build", *case_args("week"), "--out", public)[0], 1)  # naming it doesn't help
+        self.assertEqual(public.read_bytes(), before)
 
     def test_same_inputs_same_bytes(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -1068,7 +1361,9 @@ class FixtureFactsTests(unittest.TestCase):
         cal = self.check("edge", self.EDGE)
         self.assertEqual(by_id(cal, "yt:edPartOne02")["ref"], "alpha-saga-part-1")
         self.assertIsNone(by_id(cal, "yt:edGone00001")["url"])
-        self.assertEqual(by_id(cal, "yt:edNoTime003")["day"], "2027-02-02")
+        self.assertEqual(by_id(cal, "yt:edNoTime003")["day"], "2027-02-03")  # the day the feed was read
+        self.assertEqual(by_id(cal, "yt:edNoTime003")["at"], cal["as_of"])
+        self.assertIn("no time", by_id(cal, "slot:alpha:2027-02-02:short-1")["note"])
         self.assertEqual(by_id(cal, "yt:edLive00004")["format"], "live")
         self.assertEqual(by_id(cal, "yt:edLive00004")["note"], "Restarted Feb 2, 9:15 AM ET")
         self.assertTrue(by_id(cal, "plan:alpha-saga-part-3")["reason"])
@@ -1092,14 +1387,37 @@ class FixtureFactsTests(unittest.TestCase):
 
 
 class RealRepoTests(unittest.TestCase):
-    """The settings and the committed calendar, checked against the real files in this repo."""
+    """The settings and a fresh build, checked against the real files in this repo.
+
+    docs/data.json changes four times a day in commits that skip CI. One thing in it may stop a build with nothing
+    wrong in the pull request under test: the first upload from a channel the roster doesn't list yet. The command
+    fails on that, as DETAILS A1 asks. Here the checks that need a build are skipped with a loud notice, so the
+    red build lands on whoever adds the channel and not on every open pull request. Any other error still fails.
+    """
 
     @classmethod
     def setUpClass(cls):
         cls.data = load(REPO_ROOT / "docs" / "data.json")
         cls.config = load(REPO_ROOT / "docs" / "calendar_config.json")
         cls.ledger = load(REPO_ROOT / "docs" / "marvel_paired_pipeline.json")
-        cls.calendar = rc.build_calendar(cls.data, cls.config, cls.ledger)
+        cls.problems = rc.check_inputs(cls.data, cls.config, cls.ledger, config_schema=CONFIG_SCHEMA)
+        cls.built = None if cls.problems.errors else rc.build_calendar(cls.data, cls.config, cls.ledger)
+
+    @property
+    def calendar(self):
+        if only_new_slugs(self.problems.errors):
+            notice = NEW_SLUG_NOTICE + " | ".join(self.problems.errors)
+            warnings.warn(notice)
+            self.skipTest(notice)
+        self.assertEqual(self.problems.errors, [])
+        return self.built
+
+    def test_only_an_unknown_slug_is_lived_with(self):
+        bad = data("2027-01-12T12:00:00-05:00", [up("vidA", "2027-01-12T07:00:00-05:00", "ghost-channel")])
+        errors = rc.check_inputs(bad, cfg(), {}).errors
+        self.assertTrue(only_new_slugs(errors), errors)
+        self.assertFalse(only_new_slugs(errors + ["duplicate upload id vidA in the feed; one entry per video"]))
+        self.assertFalse(only_new_slugs([]))
 
     def test_settings_pass_their_schema(self):
         self.assertEqual(rc.schema_errors(self.config, CONFIG_SCHEMA), [])
@@ -1150,7 +1468,9 @@ class RealRepoTests(unittest.TestCase):
                 self.assertIsNone(entry["slot"])
 
     def test_the_real_calendar_has_no_invented_rows(self):
-        uploads = {u["id"] for u in self.data["analytics"]["uploads"]}
+        # A video the Lead lists as taken down may have left the feed; it was public, so it is not invented.
+        uploads = ({u["id"] for u in self.data["analytics"]["uploads"]}
+                   | {item["video_id"] for item in self.config["taken_down"]})
         ledger_ids = {row["id"] for key in ("comics_lane_truth", "multiverse_what_ifs") for row in self.ledger[key]}
         self.assertEqual(rc.check_calendar(self.calendar, SCHEMA), [])
         for entry in self.calendar["entries"]:
@@ -1171,6 +1491,12 @@ class RealRepoTests(unittest.TestCase):
 
     def test_validate_passes_on_the_real_inputs(self):
         code, out, err = cli("validate")
+        errors = [line[len("error: "):] for line in err.splitlines() if line.startswith("error: ")]
+        if only_new_slugs(errors):
+            self.assertEqual(code, 1)  # the command itself must fail on it
+            notice = NEW_SLUG_NOTICE + " | ".join(errors)
+            warnings.warn(notice)
+            self.skipTest(notice)
         self.assertEqual(code, 0, err)
         self.assertIn("validated", out)
 
@@ -1196,9 +1522,77 @@ class CommittedCalendarTests(unittest.TestCase):
         self.assertLessEqual(size, 400 * 1024)
 
     def test_the_committed_calendar_never_promises_a_release(self):
-        for text in strings(load(REPO_ROOT / "docs" / "calendar.json")):
+        # Only the words the builder writes. A title is the video's own words (a What-If may well be called
+        # "...Goes Public?"), so titles are left out, as in the fixture test.
+        committed = load(REPO_ROOT / "docs" / "calendar.json")
+        self.assertTrue(any("title" in entry for entry in committed["entries"]))
+        for text in strings(committed, skip=("title",)):
             for phrase in FORBIDDEN_WORDING:
                 self.assertNotIn(phrase, text.lower())
+        with_title = {"entries": [{"title": "What If Spider-Man's Identity Goes Public?", "note": None}],
+                      "next_in_line": [{"title": "What If It Goes Public?", "ref": "part-1"}]}
+        self.assertFalse(any("goes public" in text.lower() for text in strings(with_title, skip=("title",))))
+        self.assertTrue(any("goes public" in text.lower() for text in strings({"note": "It goes public at 7"},
+                                                                              skip=("title",))))
+
+    def test_the_committed_calendar_holds_the_real_roster_and_ledger(self):
+        # These hold however old the file is. They fail for a calendar built from a fixture or another repo.
+        committed = load(REPO_ROOT / "docs" / "calendar.json")
+        config = load(REPO_ROOT / "docs" / "calendar_config.json")
+        ledger = load(REPO_ROOT / "docs" / "marvel_paired_pipeline.json")
+        self.assertEqual([c["key"] for c in committed["channels"]], [c["key"] for c in config["channels"]])
+        self.assertEqual(committed["groups"], config["groups"])
+        ledger_ids = {row["id"] for lane in config["ledger_lanes"] for row in ledger[lane["ledger_key"]]}
+        with_periods = {c["key"] for c in config["channels"] if c["slot_periods"]}
+        for row in committed["next_in_line"]:
+            self.assertIn(row["ref"], ledger_ids)
+        for entry in committed["entries"]:
+            if entry["ref"] or entry["source"] == "ledger" or entry["id"].startswith("plan:"):
+                self.assertIn(entry["ref"], ledger_ids, entry["id"])
+            if entry["slot"] or entry["source"] == "slot_rule":
+                self.assertIn(entry["channel"], with_periods, entry["id"])
+            if entry["source"] == "slot_rule":
+                self.assertTrue(entry["id"].startswith("slot:"), entry["id"])
+                self.assertIsNone(entry["title"])
+                self.assertIsNone(entry["video_id"])
+
+    def test_the_committed_calendar_is_a_build_of_the_real_feed(self):
+        # No row by hand. Built from today's feed, the file must be that build to the byte. When the feed has moved
+        # on (refresh commits don't rebuild it), every upload in it must still be one the feed or the taken-down
+        # list holds.
+        path = REPO_ROOT / "docs" / "calendar.json"
+        committed = load(path)
+        feed = load(REPO_ROOT / "docs" / "data.json")
+        config = load(REPO_ROOT / "docs" / "calendar_config.json")
+        ledger = load(REPO_ROOT / "docs" / "marvel_paired_pipeline.json")
+        known = ({u["id"] for u in feed["analytics"]["uploads"]} | {item["video_id"] for item in config["taken_down"]})
+        for entry in committed["entries"]:
+            if entry["source"] == "youtube_public":
+                self.assertIn(entry["video_id"], known, entry["id"])
+                self.assertEqual(entry["id"], "yt:" + entry["video_id"])
+            else:
+                self.assertIsNone(entry["video_id"], entry["id"])
+        problems = rc.check_inputs(feed, config, ledger, config_schema=CONFIG_SCHEMA)
+        if only_new_slugs(problems.errors):
+            notice = NEW_SLUG_NOTICE + " | ".join(problems.errors)
+            warnings.warn(notice)
+            self.skipTest(notice)
+        self.assertEqual(problems.errors, [])
+        fresh = rc.build_calendar(feed, config, ledger)
+        if committed["as_of"] == fresh["as_of"]:
+            self.assertEqual(path.read_text(encoding="utf-8"), rc.serialize(fresh),
+                             "docs/calendar.json is not what the builder writes from docs/data.json. "
+                             "Rebuild it: python3 scripts/release_calendar.py build")
+
+    def test_a_row_added_by_hand_fails_the_committed_file_checks(self):
+        # The check above, on a copy with one row nobody uploaded.
+        committed = load(REPO_ROOT / "docs" / "calendar.json")
+        feed = load(REPO_ROOT / "docs" / "data.json")
+        known = {u["id"] for u in feed["analytics"]["uploads"]}
+        committed["entries"].append(dict(committed["entries"][0], id="yt:INVENTED0001", video_id="INVENTED0001",
+                                         source="youtube_public", title="A row nobody uploaded"))
+        self.assertEqual([e["id"] for e in committed["entries"]
+                          if e["source"] == "youtube_public" and e["video_id"] not in known], ["yt:INVENTED0001"])
 
 
 if __name__ == "__main__":

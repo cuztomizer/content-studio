@@ -9,7 +9,7 @@ Inputs, all files in this public repo:
   docs/data.json                    every public upload, and refreshed_iso, which is the builder's "now" (as_of)
   docs/calendar_config.json         the roster, statuses, dated slot periods, aliases and tunables
   docs/marvel_paired_pipeline.json  the paired ledger: ids, titles, statuses
-  channels/*/channel.json           read by `validate` only, to warn when a slot period drifts from it
+  channels/*/channel.json           read by `validate` and `build`, only to warn when a slot period drifts from it
 
 What it never does:
   - It never reads the clock. as_of is the data's own refresh time, so the same inputs give the same bytes.
@@ -19,7 +19,8 @@ What it never does:
 Out of scope here, on purpose: the private overlay of scheduled uploads from YouTube Studio. That is a reader's job
 (the console or Marketiz, in private). A reader joins its private rows to these entries by `fp`, then by the ledger
 id, then by the slot key, and keeps one entry per slot key and one per video. Nothing in this file writes a
-`scheduled` row, an approval or a `youtube_studio` source.
+`scheduled` row, an approval or a `youtube_studio` source. The join itself is written once, as a pure function over
+made-up rows, in scripts/release_calendar_join.py, so both readers test the same cases.
 
 Choices the rules leave open, pinned by tests/test_release_calendar.py:
   - Time arithmetic is done in UTC. Eastern time is used only to decide which day something belongs to and where a
@@ -28,18 +29,36 @@ Choices the rules leave open, pinned by tests/test_release_calendar.py:
   - A Short slot is Open until its time, Late from then on, and Missed once the day has ended plus the grace
     (6 hours). The long-form slot has no set time: it is Open all day, Late once the day ends, then Missed.
   - A video that was taken down still fills the slot it went out in.
-  - An upload with no time shows on the day the feed first saw it (`first_seen_et`, when the feed records one),
-    otherwise on as_of's day. Slots of its kind on that day stay Late and never turn Missed.
-  - Live restarts under one title fold into the first start while each restart comes within 24 hours of the one
-    before it.
+  - An upload with no time shows on as_of's day: the feed does not record the day it was first seen, so the day
+    it was read is the only day there is. While a channel has one, the empty slots of its kind stay Late and never
+    turn Missed, from the day of the channel's last timed upload of that kind onward (the whole window when it
+    has none). That is wider than "that day's slot", because the day is not known; it never calls a slot Missed
+    that the upload may have filled.
+  - Live restarts under one title fold into the first start when they come less than 24 hours after it. A start
+    24 hours or more after the first is a new row, so a stream restarted every day has a row every day. Nothing
+    folds into a start the window does not show.
+  - Only active channels are counted, with one exception: a slot period that has an end date (`to`) is history
+    and stays counted on its days whatever the channel's status is now. That is how "counted until Jan 13, paused
+    since" is written down.
+  - The slot rule on a channel's row is the one in force on as_of's day. When none covers that day, it is the
+    nearest one counted inside the window.
+  - `gap_under_8h` is the flag's name in the contract whatever the period's `min_gap_hours` is; `gap_hours`
+    carries the real gap.
   - A ledger part is dated only when its row carries `planned_day` (an Eastern date), with an optional
     `planned_slot` (short-1, short-2, long). The ledger has neither today, so every part without a video is
-    "next in line".
+    "next in line". A dated part that holds no slot is due when its day ends: Planned until then, then Late, then
+    Missed, like the long-form slot.
+
+Open, for the owner: the short design says Late "can still go out today", but the long-form slot here turns Late
+only when its day has ended, because it has no set time. Giving it a time to be due by is a product choice.
 
 usage:
   python3 scripts/release_calendar.py validate
   python3 scripts/release_calendar.py build
   python3 scripts/release_calendar.py build --data D --config C --ledger L --out OUT    (fixtures and tests)
+
+`build` writes docs/calendar.json only from the repo's own three input files. With any other --data, --config or
+--ledger it needs an --out somewhere else.
 """
 from __future__ import annotations
 
@@ -70,7 +89,8 @@ SCHEMA_VERSION = "1.0.0"
 UTC = timezone.utc
 ACTIVE = "active"  # the only status whose slots are counted
 RESTART_WINDOW = timedelta(hours=24)
-LIVE_WORD = re.compile(r"\blive\b", re.IGNORECASE)
+# The word LIVE, in capitals and on its own. "Had to Live", "Live-Action" and "LIVE-ACTION" are not live streams.
+LIVE_WORD = re.compile(r"(?<![\w-])LIVE(?![\w-])")
 PART_NUMBER = re.compile(r"\bpart\s*(\d+)\b", re.IGNORECASE)
 PART_IN_ID = re.compile(r"part-(\d+)$")
 SLOT_NAME = re.compile(r"^(?:short-([1-9][0-9]*)|long)$")
@@ -83,7 +103,7 @@ FLAG_ORDER = ("gap_under_8h", "over_cap", "before_counting", "time_unknown")
 # The entry fields the contract lists, in the order they are written. Every entry carries all of them.
 ENTRY_DEFAULTS: dict[str, Any] = {
     "id": None, "channel": None, "platform": "youtube", "format": None, "status": None, "day": None, "at": None,
-    "all_day": False, "slot": None, "slot_at": None, "offset_minutes": None, "title": None, "title_public": True,
+    "all_day": False, "slot": None, "slot_at": None, "offset_minutes": None, "title": None, "title_public": None,
     "video_id": None, "url": None, "fp": None, "source": None, "flags": None, "gap_hours": None, "approval": None,
     "reason": None, "note": None, "ref": None, "room_session": None,
 }
@@ -105,7 +125,8 @@ _TYPES = {
     "object": lambda v: isinstance(v, dict),
     "array": lambda v: isinstance(v, list),
     "string": lambda v: isinstance(v, str),
-    "integer": lambda v: isinstance(v, int) and not isinstance(v, bool),
+    # As a standard validator reads it: 2.0 is an integer too.
+    "integer": lambda v: (isinstance(v, int) and not isinstance(v, bool)) or (isinstance(v, float) and v.is_integer()),
     "number": lambda v: isinstance(v, (int, float)) and not isinstance(v, bool),
     "boolean": lambda v: isinstance(v, bool),
     "null": lambda v: v is None,
@@ -127,6 +148,8 @@ def schema_errors(value: Any, schema: dict, root: dict | None = None, path: str 
     unknown = set(schema) - _KEYWORDS
     if unknown:
         raise CalendarError(f"{path}: schema keyword(s) this checker does not know: {', '.join(sorted(unknown))}")
+    if not isinstance(schema.get("additionalProperties", True), bool):
+        raise CalendarError(f"{path}: this checker reads additionalProperties as true or false only")
     errors: list[str] = []
     if "$ref" in schema:
         ref = schema["$ref"]
@@ -276,18 +299,37 @@ class Roster:
     def resolve(self, slug: Any) -> str | None:
         return self._names.get(slug) if isinstance(slug, str) else None
 
-    def counted(self, key: str) -> bool:
-        return self.by_key[key]["status"] == ACTIVE and bool(self._periods[key])
+    def counted_periods(self, key: str) -> list[Period]:
+        """The slot periods that count. An active channel: all of them. Any other status: only the ones with an end
+        date, which are history. A period with no end on a channel that is not active counts nothing."""
+        periods = self._periods[key]
+        if self.by_key[key]["status"] == ACTIVE:
+            return periods
+        return [period for period in periods if period.end is not None]
+
+    def uncounted_periods(self, key: str) -> list[Period]:
+        return [period for period in self._periods[key] if period not in self.counted_periods(key)]
 
     def period_on(self, key: str, day: date) -> Period | None:
         """The slot rule counted for this channel on this day, or None."""
-        if not self.counted(key):
-            return None
-        return next((period for period in self._periods[key] if period.covers(day)), None)
+        return next((period for period in self.counted_periods(key) if period.covers(day)), None)
 
     def first_day(self, key: str) -> date | None:
         """The day counting starts for the channel, or None when no slots are counted for it."""
-        return min(period.start for period in self._periods[key]) if self.counted(key) else None
+        periods = self.counted_periods(key)
+        return min(period.start for period in periods) if periods else None
+
+    def shown_period(self, key: str, today: date, first: date, last: date) -> Period | None:
+        """The rule for the channel's row: the one in force today, else the nearest one counted in the window."""
+        current = self.period_on(key, today)
+        if current is not None:
+            return current
+        nearby = [period for period in self.counted_periods(key)
+                  if period.start <= last and (period.end is None or period.end >= first)]
+        if not nearby:
+            return None
+        return min(nearby, key=lambda p: ((p.start - today).days if p.start > today else (today - p.end).days,
+                                          p.start))
 
 
 # ---------------------------------------------------------------- uploads
@@ -299,7 +341,6 @@ class Upload:
     title: str | None
     format: str
     at: datetime | None  # when it went public, or None when the feed gave no time
-    seen: datetime  # when the feed first saw it; as_of when the feed doesn't say
     url: str | None
     taken_down: bool = False
     note: str | None = None
@@ -321,8 +362,11 @@ def raw_uploads(data: dict) -> list[dict]:
     return [u for u in uploads if isinstance(u, dict)] if isinstance(uploads, list) else []
 
 
-def gather_uploads(data: dict, config: dict, roster: Roster, as_of: datetime) -> list[Upload]:
-    """Every upload as the calendar sees it: resolved to its channel, timed in UTC, with live restarts folded."""
+def gather_uploads(data: dict, config: dict, roster: Roster, as_of: datetime, first: date) -> list[Upload]:
+    """Every upload as the calendar sees it: resolved to its channel, timed in UTC, with live restarts folded.
+
+    `first` is the window's first day: a live restart never folds into a start from before it.
+    """
     taken = {item["video_id"]: item for item in config.get("taken_down", [])}
     gathered: dict[str, Upload] = {}
     for raw in raw_uploads(data):
@@ -335,10 +379,12 @@ def gather_uploads(data: dict, config: dict, roster: Roster, as_of: datetime) ->
         if channel is None:
             raise CalendarError(f"upload {video_id}: no channel or alias resolves the slug "
                                 f"{raw.get('channel_slug')!r}")
+        title = raw.get("title")
+        if title is not None and not isinstance(title, str):
+            raise CalendarError(f"upload {video_id}: the title is not text")
         gathered[video_id] = Upload(
-            video_id=video_id, channel=channel, title=raw.get("title"), format=upload_format(raw),
-            at=parse_time(raw.get("published_at_et"), roster.zone),
-            seen=parse_time(raw.get("first_seen_et"), roster.zone) or as_of, url=raw.get("url"))
+            video_id=video_id, channel=channel, title=title, format=upload_format(raw),
+            at=parse_time(raw.get("published_at_et"), roster.zone), url=raw.get("url"))
     for video_id, item in taken.items():
         if video_id in gathered:
             gathered[video_id].taken_down = True
@@ -348,28 +394,33 @@ def gather_uploads(data: dict, config: dict, roster: Roster, as_of: datetime) ->
         if channel is None or at is None:
             continue  # it left the feed and the list doesn't say where or when it was; `validate` warns
         gathered[video_id] = Upload(video_id=video_id, channel=channel, title=item.get("title"),
-                                    format=item.get("format") or "short", at=at, seen=at, url=None,
+                                    format=item.get("format") or "short", at=at, url=None,
                                     taken_down=True, note=item.get("note"))
-    ordered = sorted(gathered.values(), key=lambda u: (u.at or u.seen, u.video_id))
-    return fold_live_restarts(ordered)
+    # An upload with no time sorts where it is shown: at the moment the feed was read.
+    ordered = sorted(gathered.values(), key=lambda u: (u.at or as_of, u.video_id))
+    return fold_live_restarts(ordered, roster.zone, first)
 
 
-def fold_live_restarts(uploads: list[Upload]) -> list[Upload]:
-    """Live restarts of the same title fold into the first start, while each comes within 24 h of the last."""
+def fold_live_restarts(uploads: list[Upload], zone: ZoneInfo, first: date) -> list[Upload]:
+    """Live restarts of the same title fold into the first start when they come less than 24 hours after it.
+
+    The 24 hours run from the row's first start, not from the restart before, so a stream restarted every day gets
+    a row every day and no row grows for ever. A start from before the window is never folded into: its restarts
+    inside the window would vanish with it.
+    """
     kept: list[Upload] = []
-    chains: dict[tuple[str, str], tuple[Upload, datetime]] = {}
+    heads: dict[tuple[str, str], Upload] = {}
     for upload in uploads:
         if upload.format != "live" or upload.at is None or upload.taken_down:
             kept.append(upload)
             continue
         key = (upload.channel, (upload.title or "").strip())
-        chain = chains.get(key)
-        if chain is not None and upload.at - chain[1] <= RESTART_WINDOW:
-            chain[0].restarts.append(upload.at)
-            chain[0].restart_ids.append(upload.video_id)
-            chains[key] = (chain[0], upload.at)
+        head = heads.get(key)
+        if head is not None and upload.at - head.at < RESTART_WINDOW and local_day(head.at, zone) >= first:
+            head.restarts.append(upload.at)
+            head.restart_ids.append(upload.video_id)
         else:
-            chains[key] = (upload, upload.at)
+            heads[key] = upload
             kept.append(upload)
     return kept
 
@@ -472,6 +523,9 @@ def make_entry(**fields: Any) -> dict:
         raise CalendarError(f"not a contract field: {', '.join(sorted(unknown))}")
     entry = {**ENTRY_DEFAULTS, **fields}
     entry["flags"] = [flag for flag in FLAG_ORDER if flag in (fields.get("flags") or ())]
+    # Every title this builder writes is public already (a public video's, or the public ledger's). A row with
+    # no title says nothing either way.
+    entry["title_public"] = True if entry["title"] is not None else None
     return entry
 
 
@@ -492,7 +546,7 @@ def build_calendar(data: dict, config: dict, ledger: dict) -> dict:
     days = [first + timedelta(days=offset) for offset in range((last - first).days + 1)]
     grace = timedelta(hours=tunables["missed_grace_hours"])
 
-    uploads = gather_uploads(data, config, roster, as_of)
+    uploads = gather_uploads(data, config, roster, as_of, first)
     public_ids = {video_id for upload in uploads for video_id in (upload.video_id, *upload.restart_ids)}
     rows = ledger_rows(ledger, config, roster)
     refs: dict[str, str] = {}
@@ -518,24 +572,31 @@ def build_calendar(data: dict, config: dict, ledger: dict) -> dict:
         short_times = [(upload.at, upload.video_id) for upload in mine
                        if upload.format == "short" and upload.at is not None]
         counting_from = roster.first_day(key)
+        # Uploads with no time. The day one went out is not known, so no empty slot of its kind is called Missed
+        # from the day of the channel's last timed upload of that kind onward.
+        untimed_kinds = {u.format for u in mine if u.at is None}
+        safe_from = {kind: max((local_day(u.at, zone) for u in mine if u.format == kind and u.at is not None),
+                               default=first) for kind in untimed_kinds}
         for day in days:
             period = roster.period_on(key, day)
-            todays = [u for u in mine if local_day(u.at or u.seen, zone) == day]
+            todays = [u for u in mine if (local_day(u.at, zone) if u.at is not None else today) == day]
             timed_shorts = [u for u in todays if u.format == "short" and u.at is not None]
             slot_times = [slot_time(day, hhmm, zone) for hhmm in period.slots] if period else []
             matched = assign([u.at for u in timed_shorts], slot_times)
             slot_of = {timed_shorts[i].video_id: j for i, j in matched.items()}
             wants_long = bool(period and period.long_per_day >= 1)
             first_long = next((u for u in todays if u.format == "long" and u.at is not None), None)
-            unknown_kinds = {u.format for u in todays if u.at is None}
+            unknown_kinds = {kind for kind in untimed_kinds if day >= safe_from[kind]}
             ends = day_end(day, zone)
             missed_from = ends + grace
 
             for upload in todays:
                 flags: list[str] = []
                 extra: dict[str, Any] = {}
+                note = upload.note or restart_note(upload, zone)
                 if upload.at is None:
                     flags.append("time_unknown")
+                    note = note or "The feed gave no time for it, so it sits on the day the feed was read"
                 elif upload.format == "short" and period:
                     if upload.video_id in slot_of:
                         index = slot_of[upload.video_id]
@@ -558,10 +619,9 @@ def build_calendar(data: dict, config: dict, ledger: dict) -> dict:
                 entries.append(make_entry(
                     id=f"yt:{upload.video_id}", channel=key, format=upload.format,
                     status="taken_down" if upload.taken_down else "published", day=day.isoformat(),
-                    at=z(upload.at or upload.seen), title=upload.title, video_id=upload.video_id,
+                    at=z(upload.at or as_of), title=upload.title, video_id=upload.video_id,
                     url=None if upload.taken_down else upload.url, fp=fingerprint(upload.video_id),
-                    source="youtube_public", flags=flags, ref=refs.get(upload.video_id),
-                    note=upload.note or restart_note(upload, zone), **extra))
+                    source="youtube_public", flags=flags, ref=refs.get(upload.video_id), note=note, **extra))
 
             # Empty slots. A ledger part planned for an empty slot takes that slot's one entry.
             waiting = list(plans.get((key, day), []))
@@ -596,12 +656,17 @@ def build_calendar(data: dict, config: dict, ledger: dict) -> dict:
                 entries.append(make_entry(id=f"plan:{row.ref}", status=status, source="ledger", title=row.title,
                                           ref=row.ref, reason=hold_reason(row.status) if row.held else None,
                                           note=note, **shared))
-            for row in waiting:  # dated, but with no free slot named: it sits on the day, holding no slot
+            for row in waiting:
+                # Dated, but with no free slot named: it sits on the day, holding no slot. It is due when the day
+                # ends, like the long-form slot, so it never stays Planned on a day that is over.
+                status = "held" if row.held else slot_status(as_of, ends, missed_from)
                 entries.append(make_entry(
                     id=f"plan:{row.ref}", channel=key, format="long" if row.planned_slot == "long" else "short",
-                    status="held" if row.held else "planned", day=day.isoformat(),
+                    status="planned" if status == "open" else status, day=day.isoformat(),
                     at=z(ends - timedelta(minutes=1)), all_day=True, title=row.title, source="ledger", ref=row.ref,
-                    reason=hold_reason(row.status) if row.held else None))
+                    reason=hold_reason(row.status) if row.held else None,
+                    note="Planned in the ledger for this day; nothing is public yet"
+                    if status in ("late", "missed") else None))
 
     entries.sort(key=lambda entry: (entry["at"], entry["channel"], entry["id"]))
     ledger_as_of = ledger.get("updated_at_et") if isinstance(ledger, dict) else None
@@ -617,14 +682,14 @@ def build_calendar(data: dict, config: dict, ledger: dict) -> dict:
              "as_of": ledger_as_of if isinstance(ledger_as_of, str) else None},
         ],
         "groups": [{"id": group["id"], "label": group["label"]} for group in config["groups"]],
-        "channels": [channel_row(channel, roster, today) for channel in roster.channels],
+        "channels": [channel_row(channel, roster, today, first, last) for channel in roster.channels],
         "entries": entries,
         "next_in_line": next_in_line,
     }
 
 
-def channel_row(channel: dict, roster: Roster, today: date) -> dict:
-    period = roster.period_on(channel["key"], today)
+def channel_row(channel: dict, roster: Roster, today: date, first: date, last: date) -> dict:
+    period = roster.shown_period(channel["key"], today, first, last)
     rule = None
     if period is not None:
         rule = {"short_slots_local": list(period.slots), "long_per_day": period.long_per_day,
@@ -693,6 +758,13 @@ def check_calendar(calendar: Any, schema: dict) -> list[str]:
                 errors.append(f"calendar: duplicate slot {entry['channel']} {entry['day']} {entry['slot']} "
                               f"(entries {seen_slots[slot_key]} and {entry['id']}); one entry per slot key")
             seen_slots.setdefault(slot_key, entry["id"])
+    seen_parts: set[tuple[str, str]] = set()
+    for row in calendar["next_in_line"]:
+        part = (row["channel"], row["ref"])
+        if part in seen_parts:
+            errors.append(f"calendar: next_in_line lists {row['ref']} twice for {row['channel']}; one row per "
+                          "ledger part")
+        seen_parts.add(part)
     return errors
 
 
@@ -788,8 +860,13 @@ def check_inputs(data: Any, config: Any, ledger: Any, channel_files: dict[str, d
         slug = raw.get("channel_slug")
         if roster.resolve(slug) is None:
             lost.setdefault(str(slug), []).append(video_id)
+        if raw.get("title") is not None and not isinstance(raw.get("title"), str):
+            problems.errors.append(f"upload {video_id} ({slug}) has a title that is not text: "
+                                   f"{_short(raw.get('title'))}")
         if parse_time(raw.get("published_at_et"), roster.zone) is None:
-            problems.warnings.append(f"upload {video_id} ({slug}) has no time; it shows as out, time unknown")
+            problems.warnings.append(f"upload {video_id} ({slug}) has no time; it shows as out, time unknown, on "
+                                     "the day the feed was read, and its channel's empty slots of that kind are "
+                                     "not counted as missed while it has none")
     for slug, videos in sorted(lost.items()):
         problems.errors.append(f"no channel or alias in calendar_config resolves the upload slug {slug!r} "
                                f"({len(videos)} upload(s), for example {videos[0]})")
@@ -816,6 +893,12 @@ def check_inputs(data: Any, config: Any, ledger: Any, channel_files: dict[str, d
         if theirs and theirs != ours and ours not in SAME_STATUS.get(theirs, ()):
             problems.warnings.append(f"{key}: status is {ours} here but data.json says {row.get('status')!r}")
 
+    for channel in roster.channels:
+        if roster.uncounted_periods(channel["key"]):
+            problems.warnings.append(
+                f"{channel['key']}: its status is {channel['status']}, so its slot period with no end date counts "
+                "nothing. Give the period a `to` date (its last counted day) to keep the days before it counted")
+
     for folder, described in sorted((channel_files or {}).items()):
         check_channel_file(problems, roster, today, folder, described)
     if problems.errors:
@@ -828,6 +911,11 @@ def check_inputs(data: Any, config: Any, ledger: Any, channel_files: dict[str, d
     uploads_by_channel: dict[str, list[dict]] = {}
     for raw in raw_uploads(data):
         uploads_by_channel.setdefault(roster.resolve(raw.get("channel_slug")), []).append(raw)
+    listed: set[str] = set()
+    for row in ledger_rows(ledger, config, roster):
+        if row.ref in listed:
+            problems.errors.append(f"the ledger lists the id {row.ref} twice; one row per part")
+        listed.add(row.ref)
     for row in ledger_rows(ledger, config, roster):
         if row.youtube_id or row.part is None:
             continue
@@ -957,12 +1045,18 @@ def command_validate(args: argparse.Namespace) -> int:
 
 
 def command_build(args: argparse.Namespace) -> int:
+    out = Path(args.out)
+    own_inputs = (("--data", args.data, DEFAULT_DATA), ("--config", args.config, DEFAULT_CONFIG),
+                  ("--ledger", args.ledger, DEFAULT_LEDGER))
+    other = [flag for flag, given, own in own_inputs if Path(given).resolve() != own.resolve()]
+    if other and out.resolve() == DEFAULT_OUT.resolve():
+        raise CalendarError(f"{DEFAULT_OUT} is the public calendar and is built only from the repo's own inputs. "
+                            f"With another {', '.join(other)}, give --out a path somewhere else")
     problems, calendar, text, config = prepare(args)
     report(problems)
     if problems.errors:
         print(f"{len(problems.errors)} calendar error(s); nothing was written", file=sys.stderr)
         return 1
-    out = Path(args.out)
     out.write_text(text, encoding="utf-8")
     print(f"wrote {out} ({len(text.encode('utf-8'))} bytes): {summary_line(calendar, config)}")
     return 0
@@ -985,7 +1079,8 @@ def main(argv: list[str] | None = None) -> int:
     validate.add_argument("--calendar", type=Path, default=None,
                           help="also check this calendar file (default: docs/calendar.json, when the default "
                                "--data is used and the file exists)")
-    build.add_argument("--out", type=Path, default=DEFAULT_OUT, help="where to write calendar.json")
+    build.add_argument("--out", type=Path, default=DEFAULT_OUT,
+                       help="where to write calendar.json (needed with any other --data, --config or --ledger)")
     args = parser.parse_args(argv)
     try:
         return command_validate(args) if args.command == "validate" else command_build(args)

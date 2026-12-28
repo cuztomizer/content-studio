@@ -123,7 +123,7 @@
           }
         },
         "slot_rule": {
-          "description": "The slot rule in force on as_of's day, or null when no slots are counted for the channel.",
+          "description": "The slot rule in force on as_of's day. When none covers that day, the nearest one counted inside the window. null when no slots are counted for the channel in the window.",
           "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/slot_rule" }]
         },
         "youtube_channel_id": {
