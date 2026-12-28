@@ -1112,6 +1112,23 @@ def check_audio(channel: dict[str, Any], manifest: dict[str, Any], manifest_path
                 "AUDIO QA CHECK FAILED: music_source must be original, royalty-free, "
                 f"or the YouTube Audio Library, not {music_source!r}."
             )
+    if music_rule == "public_domain_or_cc0_only" and music_source:
+        allowed = {
+            "public_domain",
+            "public domain",
+            "cc0",
+            "pd",
+            "public_domain_or_cc0",
+            "public_domain_or_cc0_only",
+            "wikimedia_commons_pd_cc0",
+            "none",
+            "no_music",
+        }
+        if normalize(music_source) not in allowed:
+            errors.append(
+                "AUDIO QA CHECK FAILED: music_source must be public domain or CC0 only, "
+                f"not {music_source!r}."
+            )
     return errors
 
 
