@@ -20,7 +20,7 @@ He asked that content-studio be their interim home, and that every change come t
 The design is in the PR that carries this note:
 - `docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md` (short);
 - `docs/RELEASE_CALENDAR_AND_WRITERS_ROOM_DETAILS.md` (rules, contract, review log);
-- a mock-up at `docs/mockups/release-calendar.html`.
+- the first drafts also carried a mock-up with sample data; it was taken out on Dec 28, and the real page is in #49.
 
 It keeps your pipeline's gates, seats and locks, and it changes nothing live: no schedule, bot, workflow or channel.
 

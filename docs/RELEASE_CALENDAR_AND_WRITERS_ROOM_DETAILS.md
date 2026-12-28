@@ -185,7 +185,7 @@ account is read.
 - It commits on its own, so it needs Grok's agreement and Gabriel's yes.
 - Until then, `calendar.json` is rebuilt in PRs and the page shows how old it is.
 
-### A5. The clock comparison (Dec 22-26, from `make_sample_calendar.py`)
+### A5. The clock comparison (Dec 22-26, from the mock-up's generator)
 
 | Clock | Short slots | Missed | Filled more than 30 min off |
 |---|---|---|---|
@@ -229,8 +229,9 @@ Long-form: 4 days with none, on either clock.
 - one link from `index.html`.
 
 **The mock-up:**
-- `docs/mockups/release-calendar.html` is built by `python3 docs/mockups/make_sample_calendar.py docs/data.json --html
-  docs/mockups/release-calendar.html` from `release-calendar.template.html`.
+- The first drafts of this PR carried a mock-up page with sample data in `docs/mockups/` (the page, its template and
+  its generator `make_sample_calendar.py`). It was taken out on Dec 28, once the real page was built in #49; it is
+  in this branch's history at commit `9bc20cb`.
 - It was checked in headless Chromium at 320, 390 and 1360 px, light and dark, through the filter, detail, Needs
   attention, Earlier, week and public-view states: no console errors, no sideways scroll, and no touch target under
   44 px on the phone.
