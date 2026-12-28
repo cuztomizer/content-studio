@@ -1175,5 +1175,31 @@ class RealRepoTests(unittest.TestCase):
         self.assertIn("validated", out)
 
 
+class CommittedCalendarTests(unittest.TestCase):
+    """docs/calendar.json as committed. It is rebuilt in PRs, so it may be older than docs/data.json."""
+
+    def test_the_committed_calendar_passes_the_contract(self):
+        committed = load(REPO_ROOT / "docs" / "calendar.json")
+        self.assertEqual(rc.check_calendar(committed, SCHEMA), [])
+        self.assertEqual(committed["schema_version"], "1.0.0")
+        self.assertEqual(committed["time_zone"], "America/New_York")
+        self.assertEqual(set(committed), TOP_FIELDS)
+        for entry in committed["entries"]:
+            self.assertEqual(set(entry), ENTRY_FIELDS)
+            self.assertNotEqual(entry["status"], "scheduled")
+            self.assertIn(entry["source"], ("youtube_public", "slot_rule", "ledger"))
+            self.assertIsNone(entry["approval"])
+        self.assertTrue(re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", committed["as_of"]))
+
+    def test_the_committed_calendar_is_under_the_size_limit(self):
+        size = (REPO_ROOT / "docs" / "calendar.json").stat().st_size
+        self.assertLessEqual(size, 400 * 1024)
+
+    def test_the_committed_calendar_never_promises_a_release(self):
+        for text in strings(load(REPO_ROOT / "docs" / "calendar.json")):
+            for phrase in FORBIDDEN_WORDING:
+                self.assertNotIn(phrase, text.lower())
+
+
 if __name__ == "__main__":
     unittest.main()
