@@ -112,6 +112,7 @@ scripts/
   ci.yml                     pytest, JSON validation, and privacy scan on PRs and main
   refresh-observability.yml  refreshes docs/data.json every 30 minutes, then pushes it to the console
   console-feed.yml           manual console push: latest, backfill of every version, or dry run
+  rebuild-calendar.yml       rebuilds docs/calendar.json after each refresh and commits that one file
 ```
 
 Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity, tone, visual/audio standards, Do's and Don'ts) and `RUNBOOK.md` (step-by-step production through approval and publishing). Production channels also lock machine-readable rules in `channel.json` (closer, voices, video, audio, dub, approval).
@@ -214,7 +215,9 @@ GitHub Actions CI (`.github/workflows/ci.yml`) runs on pull requests targeting `
 
 The [release calendar](docs/calendar.html) is read-only. It draws [`docs/calendar.json`](docs/calendar.json), which [`scripts/release_calendar.py`](scripts/release_calendar.py) builds from four things already in this repo: the public uploads in `docs/data.json`, the roster and slot periods in [`docs/calendar_config.json`](docs/calendar_config.json), the paired ledger, and each `channels/*/channel.json` (read only to warn about drift). It reads no private source, no network and no clock: "now" is the feed's own refresh time, so the same inputs give the same bytes. The design is in [`docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md`](docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md).
 
-Nothing rebuilds the file on its own yet, so after a refresh of `docs/data.json` it is rebuilt in a pull request:
+[`rebuild-calendar.yml`](.github/workflows/rebuild-calendar.yml) rebuilds the file after each refresh of `docs/data.json` that succeeds. It runs `build`, then `validate` and the privacy scan on the new file, and commits `docs/calendar.json` alone, marked `[skip ci]`. It uses no secret and calls no network. When a build stops on an error, the run goes red, the committed file stays as it was, and the page shows "Out of date" 26 hours after the last good build. It can also be run by hand from the Actions tab.
+
+A change to the roster, the slot periods or the ledger is rebuilt in the pull request that makes it:
 
 1. Run `python3 scripts/release_calendar.py build`.
 2. Read the warnings. They never stop a build: a status or slot rule that drifted from `data.json` or `channel.json`, an upload with no time, a ledger part that is already out. Errors do stop it, and nothing is written.
@@ -222,7 +225,7 @@ Nothing rebuilds the file on its own yet, so after a refresh of `docs/data.json`
 
 Things to know before you change an input:
 
-- **A new channel.** Before a new channel's videos are listed in `docs/data.json`, give its slug a row or an alias in `docs/calendar_config.json`. `build` and `validate` fail on an upload slug they can't resolve. The tests skip the checks that need a build, with a loud notice, so the red build lands on the change that adds the channel.
+- **A new channel.** Before a new channel's videos are listed in `docs/data.json`, give its slug a row or an alias in `docs/calendar_config.json`. `build` and `validate` fail on an upload slug they can't resolve, and the rebuild workflow goes red until the row is there. The tests skip the checks that need a build, with a loud notice, so the red build lands on the change that adds the channel.
 - **A channel that stops.** Give its slot period a `to` date, the last day it was counted. A period with no end counts nothing once the channel is not active, and the days it did count would vanish.
 - **Size.** The builder fails past 400 KiB. A slot row is about 530 bytes, so today's layout holds about 15 channels with slot rules. Before more channels get them, the file has to be written more compactly.
 - **Readers.** The contract is [`schemas/calendar.schema.json`](schemas/calendar.schema.json), with made-up inputs and expected files in [`tests/fixtures/calendar/`](tests/fixtures/calendar/README.md). The console and Marketiz lay their own private scheduled rows over the file with the join in [`scripts/release_calendar_join.py`](scripts/release_calendar_join.py); nothing private is read or written here.
