@@ -242,7 +242,7 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 <body>
 <header><div class="bar">
   <div class="logo"><span>Content Studio</span> · Observability</div>
-  <nav><a href="#active-work">Active Work</a><a href="#monetization">Monetization</a><a href="#revenue">RPM &amp; Revenue</a><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#competition">3-vs-1 Eval</a><a href="#evals">Tests &amp; Evals</a><a href="#skills">Skills</a></nav>
+  <nav><a href="#active-work">Active Work</a><a href="#today-uploads">Day's Uploads</a><a href="#monetization">Monetization</a><a href="#revenue">RPM &amp; Revenue</a><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#competition">3-vs-1 Eval</a><a href="#evals">Tests &amp; Evals</a><a href="#skills">Skills</a></nav>
   <div class="spacer"></div>
   <a href="https://github.com/cuztomizer/content-studio" target="_blank" rel="noopener">Repo ↗</a>
   <a href="calendar.html">Release Calendar</a>
@@ -256,6 +256,14 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
     <div class="note" id="activeWorkNote"></div>
     <div class="tablewrap"><table id="activeWorkTable">
       <thead><tr><th>Project</th><th>Channel</th><th>Status</th><th>Details</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+
+  <section id="today-uploads-section" hidden>
+    <h2 id="today-uploads">Uploads on <span id="todayUploadsDay"></span> <small>Eastern time</small></h2>
+    <div class="tablewrap"><table id="todayUploadsTable">
+      <thead><tr><th>Video</th><th>Channel</th><th>Time (ET)</th><th>Type</th><th class="num">Views</th><th>Status</th></tr></thead>
       <tbody></tbody>
     </table></div>
   </section>
@@ -567,8 +575,30 @@ function render(){
     document.getElementById('activeWorkAsOf').textContent='as of '+AW.as_of;
     document.getElementById('activeWorkNote').textContent=AW.note||'';
     document.querySelector('#activeWorkTable tbody').innerHTML=AW.items.map(w=>
-      '<tr><td class="t" style="white-space:normal;min-width:180px"><b>'+esc(w.title)+'</b></td><td style="white-space:normal">'+esc(w.channel)+'</td><td><span class="badge b-onboard">'+esc(w.status)+'</span></td><td style="white-space:normal;min-width:220px">'+esc(w.details)+'</td></tr>'
+      '<tr><td class="t" style="white-space:normal;min-width:180px"><b>'+esc(w.title)+'</b></td><td style="white-space:normal">'+esc(w.channel)+'</td><td><span class="badge b-onboard">'+esc(w.status)+'</span></td><td style="white-space:normal;min-width:220px">'+esc(w.details)+(w.url&&/^https:\/\//.test(w.url)?' <a href="'+esc(w.url)+'" target="_blank" rel="noopener">YouTube ↗</a>':'')+'</td></tr>'
     ).join('');
+  }
+
+  const dayISO=D.refreshed_iso||'';
+  const day=dayISO?new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(dayISO)):'';
+  if(day){
+    const rows=(D.videos||[]).filter(v=>v.published===day).map(v=>({title:v.title,channel:v.channel,time:v.published_time||'',type:v.type,views:v.views,url:v.url,status:'Published'}));
+    const published=new Set((D.videos||[]).map(v=>v.id));
+    for(const w of ((D.active_work||{}).items||[])){
+      const c=w.calendar;
+      if(!c||c.day!==day||c.status!=='scheduled') continue;
+      const id=w.url?w.url.split('/').pop():null;
+      if((id&&published.has(id))||(D.videos||[]).some(v=>v.title===w.title&&v.channel===w.channel)) continue;
+      const time=c.at?new Intl.DateTimeFormat('en-GB',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(c.at)):'';
+      rows.push({title:w.title,channel:w.channel,time,type:c.format==='long'?'Video':'Short',views:null,url:w.url,status:'Scheduled'});
+    }
+    rows.sort((a,b)=>b.time.localeCompare(a.time));
+    document.getElementById('today-uploads-section').hidden=false;
+    document.getElementById('todayUploadsDay').textContent=day;
+    document.querySelector('#todayUploadsTable tbody').innerHTML=rows.length?rows.map(v=>{
+      const title=v.url&&/^https:\/\//.test(v.url)?'<a href="'+esc(v.url)+'" target="_blank" rel="noopener">'+esc(v.title)+'</a>':esc(v.title);
+      return '<tr><td class="t" style="white-space:normal;min-width:180px">'+title+'</td><td>'+esc(v.channel)+'</td><td>'+esc(v.time)+'</td><td>'+esc(v.type||'')+'</td><td class="num">'+fmt(v.views)+'</td><td>'+esc(v.status)+'</td></tr>';
+    }).join(''):'<tr><td colspan="6">No uploads recorded for this day.</td></tr>';
   }
 
   renderMonetization();

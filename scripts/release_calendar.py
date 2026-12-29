@@ -11,15 +11,18 @@ Inputs, all files in this public repo:
   docs/marvel_paired_pipeline.json  the paired ledger: ids, titles, statuses
   channels/*/channel.json           read by `validate` and `build`, only to warn when a slot period drifts from it
 
+The public dashboard's active_work items may also carry a calendar plan; those dated plans appear on the calendar
+until the matching public upload is in the feed.
+
 What it never does:
   - It never reads the clock. as_of is the data's own refresh time, so the same inputs give the same bytes.
   - It never opens a connection and never reads a private source.
-  - It never invents a row. Every entry is a public upload, a slot from the slot rule, or a ledger part.
+  - It never invents a row. Every entry is a public upload, a slot from the slot rule, a ledger part, or a dated active-work plan.
 
 Out of scope here, on purpose: the private overlay of scheduled uploads from YouTube Studio. That is a reader's job
 (the console or Marketiz, in private). A reader joins its private rows to these entries by `fp`, then by the ledger
-id, then by the slot key, and keeps one entry per slot key and one per video. Nothing in this file writes a
-`scheduled` row, an approval or a `youtube_studio` source. The join itself is written once, as a pure function over
+id, then by the slot key, and keeps one entry per slot key and one per video. Only a plan explicitly listed in the public dashboard's active work can write a
+`scheduled` row. Nothing in this file writes an approval or a `youtube_studio` source. The join itself is written once, as a pure function over
 made-up rows, in scripts/release_calendar_join.py, so both readers test the same cases.
 
 Choices the rules leave open, pinned by tests/test_release_calendar.py:
@@ -671,6 +674,52 @@ def build_calendar(data: dict, config: dict, ledger: dict) -> dict:
                     note="Planned in the ledger for this day; nothing is public yet"
                     if status in ("late", "missed") else None))
 
+    # Supplementary work listed on the public observability dashboard.
+    work = data.get("active_work") or {}
+    channel_keys = {channel["key"] for channel in roster.channels}
+    for item in work.get("items", []) if isinstance(work, dict) else []:
+        plan = item.get("calendar") if isinstance(item, dict) else None
+        if not isinstance(plan, dict):
+            continue
+        day = parse_day(plan.get("day"))
+        key = plan.get("channel")
+        if day is None or not first <= day <= last or key not in channel_keys:
+            continue
+        fp = plan.get("fp")
+        if any(upload.channel == key and (
+                (fp and fingerprint(upload.video_id) == fp) or upload.title == item.get("title"))
+               for upload in uploads):
+            continue
+        when = parse_time(plan.get("at"), zone) if plan.get("at") else None
+        kind = plan.get("format") or "short"
+        status = plan.get("status") or "planned"
+        if status == "scheduled" and when is not None and when <= as_of:
+            status = "missed" if as_of >= day_end(day, zone) + grace else "late"
+        elif when is None and as_of >= day_end(day, zone) and status != "held":
+            status = "missed" if as_of >= day_end(day, zone) + grace else "late"
+
+        candidates = [entry for entry in entries
+                      if entry["channel"] == key and entry["day"] == day.isoformat()
+                      and entry["source"] == "slot_rule" and entry["format"] == kind]
+        if when is not None:
+            candidates.sort(key=lambda entry: (
+                abs((parse_time(entry["at"], zone) - when).total_seconds()), entry["id"]))
+        chosen = candidates[0] if candidates else None
+        entry = make_entry(
+            id=f"work:{plan['id']}", channel=key, format=kind, status=status, day=day.isoformat(),
+            at=z(when) if when else z(day_end(day, zone) - timedelta(minutes=1)),
+            all_day=when is None, title=item.get("title"), fp=fp, source="active_work",
+            note=item.get("details"),
+            reason="Awaiting approval" if status == "held" else None,
+        )
+        if chosen is not None:
+            entry["slot"] = chosen["slot"]
+            entry["slot_at"] = chosen["slot_at"]
+            if when is not None and chosen["slot_at"]:
+                entry["offset_minutes"] = round((when - parse_time(chosen["slot_at"], zone)).total_seconds() / 60)
+            entries.remove(chosen)
+        entries.append(entry)
+
     entries.sort(key=lambda entry: (entry["at"], entry["channel"], entry["id"]))
     ledger_as_of = ledger.get("updated_at_et") if isinstance(ledger, dict) else None
     return {
@@ -681,6 +730,8 @@ def build_calendar(data: dict, config: dict, ledger: dict) -> dict:
         "sources": [
             {"id": "youtube_public", "label": "YouTube public feed (docs/data.json)", "as_of": z(as_of)},
             {"id": "slot_rule", "label": "Slot rule (docs/calendar_config.json slot periods)", "as_of": None},
+            *([{"id": "active_work", "label": "Active work (docs/data.json)", "as_of": z(as_of)}]
+              if any(entry["source"] == "active_work" for entry in entries) else []),
             {"id": "ledger", "label": "Paired ledger (docs/marvel_paired_pipeline.json)",
              "as_of": ledger_as_of if isinstance(ledger_as_of, str) else None},
         ],

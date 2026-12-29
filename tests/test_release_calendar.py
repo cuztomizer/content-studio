@@ -1475,13 +1475,20 @@ class RealRepoTests(unittest.TestCase):
                    | {item["video_id"] for item in self.config["taken_down"]})
         ledger_ids = {row["id"] for key in ("comics_lane_truth", "multiverse_what_ifs") for row in self.ledger[key]}
         self.assertEqual(rc.check_calendar(self.calendar, SCHEMA), [])
+        work_ids = {f"work:{item['calendar']['id']}"
+                    for item in (self.data.get("active_work") or {}).get("items", [])
+                    if isinstance(item.get("calendar"), dict)}
         for entry in self.calendar["entries"]:
-            self.assertNotEqual(entry["status"], "scheduled")
+            if entry["source"] != "active_work":
+                self.assertNotEqual(entry["status"], "scheduled")
             self.assertNotIn("sample", entry)
             if entry["source"] == "youtube_public":
                 self.assertIn(entry["video_id"], uploads)
             elif entry["source"] == "ledger":
                 self.assertIn(entry["ref"], ledger_ids)
+            elif entry["source"] == "active_work":
+                self.assertIn(entry["id"], work_ids)
+                self.assertIsNone(entry["video_id"])
             else:
                 self.assertEqual(entry["source"], "slot_rule")
                 self.assertIsNone(entry["title"])
@@ -1514,8 +1521,13 @@ class CommittedCalendarTests(unittest.TestCase):
         self.assertEqual(set(committed), TOP_FIELDS)
         for entry in committed["entries"]:
             self.assertEqual(set(entry), ENTRY_FIELDS)
-            self.assertNotEqual(entry["status"], "scheduled")
-            self.assertIn(entry["source"], ("youtube_public", "slot_rule", "ledger"))
+            if entry["source"] == "active_work":
+                self.assertTrue(entry["id"].startswith("work:"))
+                self.assertIsNone(entry["video_id"])
+                self.assertIsNone(entry["url"])
+            else:
+                self.assertNotEqual(entry["status"], "scheduled")
+            self.assertIn(entry["source"], ("youtube_public", "slot_rule", "ledger", "active_work"))
             self.assertIsNone(entry["approval"])
         self.assertTrue(re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", committed["as_of"]))
 

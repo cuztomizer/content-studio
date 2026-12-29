@@ -72,7 +72,7 @@ Where the two files disagree, the short design wins and this file gets fixed.
 | `title`, `title_public` | The public file sets the title to null when `title_public` is false |
 | `video_id`, `url` | Only once the video is public |
 | `fp` | The first 16 hex characters of sha256(video id), for joining private rows without exposing them |
-| `source` | `youtube_public`, `slot_rule`, `ledger` or `youtube_studio` (private readers only) |
+| `source` | `youtube_public`, `slot_rule`, `ledger`, `active_work` (dated plans listed on the public dashboard) or `youtube_studio` (private readers only) |
 | `flags[]` | `gap_under_8h` (with `gap_hours`), `over_cap`, `before_counting`, `time_unknown` |
 | `approval` | `{state: awaiting\|approved\|held\|not_needed\|unknown, by, at}` or null |
 | `reason`, `note`, `ref` | The hold reason, a free note, and the ledger id |

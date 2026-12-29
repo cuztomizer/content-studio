@@ -99,7 +99,7 @@
    "tracked_videos": 15,
    "sum_video_views": 13349,
    "sum_likes": 258,
-   "note": "Created Dec 19, 2026. No public uploads yet. Style locked 100% to the @theissue_one pure comic-panel format: cold-open climax hook, tight full-bleed 9:16 panel crops with continuous zooms/pans and 2.5D parallax, 2–4 s hard cuts, centered bold single-word pop captions, dramatic VO + sweeping orchestral bed with no SFX, instant hard-cut loop ending with no CTA. Secret Wars Deep Dive slate: Secret Wars (2015) issue-by-issue #1–#9, Battleworld overview + ~41 domains, and 1984 vs 2015 Secret Wars comparisons. Part 1 (Secret Wars 2015 Issue #1) is building now, targeting Tue Dec 22 7:00 AM ET; planned for review before going Public."
+   "note": "Created Dec 19, 2026. Style locked 100% to the @theissue_one pure comic-panel format: cold-open climax hook, tight full-bleed 9:16 panel crops with continuous zooms/pans and 2.5D parallax, 2–4 s hard cuts, centered bold single-word pop captions, dramatic VO + sweeping orchestral bed with no SFX, instant hard-cut loop ending with no CTA. Secret Wars Deep Dive slate: Secret Wars (2015) issue-by-issue #1–#9, Battleworld overview + ~41 domains, and 1984 vs 2015 Secret Wars comparisons. The Secret Wars Short series has published through Part 8 (Dec 29, 2026)."
   },
   {
    "slug": "nuvo-cuts",
@@ -6766,50 +6766,69 @@
   ]
  },
  "active_work": {
-  "as_of": "Dec 29, 2026, 12:50 AM ET",
-  "note": "Production stalled on Dec 27–28 because of the usage cap, which reset on Dec 28 at 11:07 PM ET. Public YouTube data shows four uploads on Dec 27 and none on Dec 28.",
+  "as_of": "Dec 29, 2026, 5:30 PM ET",
+  "note": "On Dec 29, 2026, 9 videos were published across 5 channels, including the Santa Doom v12 Short, \"What If the Avengers Got No Presents?\", on Multiverse What Ifs.",
   "items": [
    {
-    "title": "StillWater New Year's Eve 2027",
-    "channel": "StillWaterAfterDark",
-    "status": "Uploading",
-    "details": "The first upload failed (YouTube: processing abandoned). A compressed re-upload is in progress and is planned to go Public."
-   },
-   {
-    "title": "Why Nobody Remembers Peter Parker",
-    "channel": "Nuvo Cuts",
-    "status": "Building",
-    "details": "2D chibi Short for tonight, Dec 29. Spider-Man: Brand New Day arrives on Netflix on Dec 29."
-   },
-   {
-    "title": "Why Doctor Doom Never Takes Off His Mask",
-    "channel": "Nuvo Cuts",
-    "status": "Building",
-    "details": "2D chibi Short for tomorrow morning, Dec 30."
-   },
-   {
-    "title": "Secret Wars Part 8 Short",
-    "channel": "Comics Lane Truth",
-    "status": "Building",
-    "details": "Comic-panel Short covering Secret Wars issue #8."
+    "title": "What If Doom Blamed the Wrong Person?",
+    "channel": "Multiverse What Ifs",
+    "status": "Scheduled",
+    "details": "Short scheduled for Dec 29, 2026 at 11:30 PM ET.",
+    "url": "https://youtube.com/shorts/eH525JpcIMM",
+    "calendar": {
+     "id": "mwi-doom-blamed-wrong-person",
+     "channel": "multiverse-what-ifs",
+     "day": "2026-12-29",
+     "at": "2026-12-29T23:30:00-05:00",
+     "format": "short",
+     "status": "scheduled",
+     "fp": "f7c08fc4608f9e24"
+    }
    },
    {
     "title": "Doom Library New Year's Eve Ambience (4 hours)",
     "channel": "Multiverse What Ifs",
-    "status": "In progress",
-    "details": "Motion preview in progress. Doom, Thor and Iron Man reading in the library."
+    "status": "Fixing preview",
+    "details": "Planned for Dec 30, 2026. The preview is being fixed because Iron Man appears transparent while flying down to his chair; Thor's entrance is being checked too. Awaiting approval before the full render.",
+    "calendar": {
+     "id": "mwi-doom-library-nye",
+     "channel": "multiverse-what-ifs",
+     "day": "2026-12-30",
+     "format": "long",
+     "status": "planned"
+    }
    },
    {
-    "title": "Santa Doom Parody Short — v6",
-    "channel": "—",
-    "status": "In progress",
-    "details": "Rework in progress. The earlier Santa Doom v3 remains Private."
+    "title": "Doom Blamed Cap for His Own Math",
+    "channel": "Nuvo Cuts",
+    "status": "Awaiting approval",
+    "details": "30-second 2D chibi Short, ready for review. Not published; the earliest proposed slot is the morning of Dec 30, 2026, after approval.",
+    "calendar": {
+     "id": "nuvo-doom-blamed-cap",
+     "channel": "nuvo-cuts",
+     "day": "2026-12-30",
+     "format": "short",
+     "status": "held"
+    }
    },
    {
-    "title": "Next Multiverse What Ifs What If",
+    "title": "T'Challa companion Short",
     "channel": "Multiverse What Ifs",
-    "status": "Brainstorming",
-    "details": "The Writers' Room is brainstorming the next What If."
+    "status": "Planned",
+    "details": "Planned for Dec 30, 2026, to be linked to the long-form video \"What If T'Challa's Gauntlet Beat Doom?\"",
+    "calendar": {
+     "id": "mwi-tchalla-companion",
+     "channel": "multiverse-what-ifs",
+     "day": "2026-12-30",
+     "format": "short",
+     "status": "planned"
+    }
+   },
+   {
+    "title": "YouTube channel verification",
+    "channel": "Nuvo Cuts, Multiverso ¿Qué Pasaría Si?, Comics Lane Truth",
+    "status": "Verification needed",
+    "details": "Channel verification is still needed to enable custom thumbnails and pins."
    }
   ]
  }
