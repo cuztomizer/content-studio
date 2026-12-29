@@ -1,5 +1,7 @@
 # Multiverse What Ifs
 
+> **Before any video build:** follow [START_HERE.md](../../START_HERE.md) and this channel's [RULES.md](RULES.md).
+
 | Field | Value |
 |---|---|
 | Handle | [@MultiverseWhatIfs](https://www.youtube.com/channel/UCRbYHjbJT5u35Bpfda4BSUA) |

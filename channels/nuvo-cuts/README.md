@@ -1,5 +1,7 @@
 # Nuvo Cuts
 
+> **Before any video build:** follow [START_HERE.md](../../START_HERE.md) and this channel's [RULES.md](RULES.md).
+
 | Field | Value |
 |---|---|
 | Handle | [@Nuvocuts](https://www.youtube.com/channel/UCftHhEWVfIMmV73M3w5LLbQ) |

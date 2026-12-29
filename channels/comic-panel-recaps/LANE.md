@@ -2,7 +2,7 @@
 
 Channel: [@comicslanetruth](https://www.youtube.com/@comicslanetruth), ID `UC0sx8Nhw-RDfvFj2TK7yDmg`. Language: English. The repo slug remains `comic-panel-recaps`; use that slug for preflight.
 
-This is the single entry point for every Comics Lane Truth build. A build reads this file only and uses only the pipeline and assets listed here. It overrides older notes in this folder where they differ. Stop and ask Gabriel if a needed item is missing or marked **TODO: confirm with Gabriel**.
+Start every Comics Lane Truth build with [START_HERE.md](../../START_HERE.md) and [RULES.md](RULES.md). This file holds the detailed lane notes. A build uses only this channel's files, pipeline and assets; if this file differs from [RULES.md](RULES.md), **RULES.md wins**. A build reads this file only and uses only the pipeline and assets listed here. It overrides older notes in this folder where they differ. Stop and ask Gabriel if a needed item is missing or marked **TODO: confirm with Gabriel**.
 
 Run repo commands from `/workspace/content-studio`. The build scripts below are episode-specific: copy them into a new episode folder and change their paths. Run heavy FFmpeg jobs as `flock /workspace/clipper/RENDER.lock nice -n 10 ffmpeg -threads 2 ...`.
 

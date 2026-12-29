@@ -2,7 +2,7 @@
 
 Channel: [@StillWaterAfterDark](https://www.youtube.com/@StillWaterAfterDark), ID `UCfhaFhBVjcTti-7Pk5tx9VQ`. Isolated Studio Account B. This file is specific to StillWaterAfterDark. Whether other ambience channels should get their own separate lane files: **TODO: confirm with Gabriel**.
 
-This is the single entry point for every StillWaterAfterDark build. A build reads this file only and uses only the pipeline and assets listed here. It overrides older notes in this folder where they differ. Stop and ask Gabriel if a needed item is missing or marked **TODO: confirm with Gabriel**.
+Start every StillWaterAfterDark build with [START_HERE.md](../../START_HERE.md) and [RULES.md](RULES.md). This file holds the detailed lane notes. A build uses only this channel's files, pipeline and assets; if this file differs from [RULES.md](RULES.md), **RULES.md wins**. A build reads this file only and uses only the pipeline and assets listed here. It overrides older notes in this folder where they differ. Stop and ask Gabriel if a needed item is missing or marked **TODO: confirm with Gabriel**.
 
 Run repo commands from `/workspace/content-studio`. The build scripts below are episode-specific: copy them into a new episode folder and change their paths. Run heavy FFmpeg jobs as `flock /workspace/clipper/RENDER.lock nice -n 10 ffmpeg -threads 2 ...`.
 

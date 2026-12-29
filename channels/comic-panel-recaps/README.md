@@ -1,5 +1,7 @@
 # Comics Lane Truth
 
+> **Before any video build:** follow [START_HERE.md](../../START_HERE.md) and this channel's [RULES.md](RULES.md).
+
 | Field | Value |
 |---|---|
 | Handle | [@comicslanetruth](https://www.youtube.com/@comicslanetruth) |

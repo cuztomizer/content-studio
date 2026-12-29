@@ -1,5 +1,7 @@
 # Miami Moms
 
+> **Before any video build:** follow [START_HERE.md](../../START_HERE.md) and this channel's [RULES.md](RULES.md).
+
 | Field | Value |
 |---|---|
 | Brand | Miami Moms (Sheyla's local Miami parenting brand / LLC) |

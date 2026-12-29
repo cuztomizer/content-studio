@@ -1,5 +1,7 @@
 # StillWaterAfterDark
 
+> **Before any video build:** follow [START_HERE.md](../../START_HERE.md) and this channel's [RULES.md](RULES.md).
+
 | Field | Value |
 |---|---|
 | Handle | [@StillWaterAfterDark](https://www.youtube.com/@StillWaterAfterDark) |

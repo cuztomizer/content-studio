@@ -1,5 +1,7 @@
 # Multiverso ¿Qué Pasaría Si?
 
+> **Before any video build:** follow [START_HERE.md](../../START_HERE.md) and this channel's [RULES.md](RULES.md).
+
 | Field | Value |
 |---|---|
 | Handle | [@MultiversoQuePasariaSi](https://www.youtube.com/channel/UCXJit2g4C45BTTIlIadGiVQ) |
