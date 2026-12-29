@@ -30,6 +30,10 @@ Scanned on 2026-12-22. "Test" means small or new channels are breaking out with 
 
 One pattern runs through every sector: where a channel that was small or new broke out, it was almost always with a long narrated video, not with Shorts. Shorts were open mainly when tied to an event in its first days.
 
+## Detailed studies
+
+- [Nuvo Cuts reference videos, December 28, 2026](../docs/research/nuvo-cuts/reference-videos-2026-12-28.md): Santa Doom Short, Doom throne-room ambience and Battleworld explainer, with an original Nuvo Cuts concept.
+
 ## Adding a reference
 
 1. Append an object to the `references` list in `catalog.json`:
