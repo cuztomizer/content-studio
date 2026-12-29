@@ -9,6 +9,20 @@ Each channel (or studio brand) gets its own folder with the same core files:
 | `RUNBOOK.md` | Step-by-step production from idea/script -> optional punch-up -> visuals & animation -> audio & lip-sync (with audible-audio QA) -> assembly & QA -> pre-publish approval -> publish & spacing |
 | `channel.json` | Machine-readable locked rules: slug, handle, language, status, closer, voices, video, audio, dub rules, approval. Used by [`scripts/preflight_check.py`](../scripts/preflight_check.py) |
 
+## Mandatory startup files
+
+Before any video build, follow [START_HERE.md](../START_HERE.md). Every channel has these files in addition to the ones below:
+
+| File | What it holds |
+|---|---|
+| `RULES.md` | Rules of operation; wins if an older channel file differs |
+| `VIDEO_STRUCTURE.md` | Hook, beat order, pacing, runtime, ending |
+| `CREATION_GUIDE.md` | Step-by-step build with exact scripts |
+| `DO_AND_DONTS.md` | Always-do and never-do rules |
+| `REFERENCE/REFERENCE.md` | Text-only manifest of approved examples and voice scripts |
+
+For a new channel, copy `channels/_TEMPLATE/`. Run `python3 tools/preflight.py <channel>` before building.
+
 ## Current channels
 | Folder | Channel | Status |
 |---|---|---|
@@ -22,6 +36,9 @@ Each channel (or studio brand) gets its own folder with the same core files:
 | [stillwater-after-dark](stillwater-after-dark/README.md) | StillWaterAfterDark (@StillWaterAfterDark) | Active (Launching). Isolated on Studio Account B (Isolated — History & Experimental) |
 | [flipped-classics](flipped-classics/README.md) | Flipped Classics (@FlippedClassics) | Terminated on YouTube |
 | [untold-files](untold-files/README.md) | Untold Files (Instagram & X @getuntoldfiles) | Active brand, no YouTube yet |
+
+| [streamer-clips](streamer-clips/README.md) | Streamer Clips | Planned |
+| [what-if-you](what-if-you/README.md) | What If You | Planned |
 
 Future studios (Comedy, News) get a new folder from the template below. New YouTube channels and profile refreshes follow the [Channel & Profile Setup Pipeline](../pipelines/channel-setup-pipeline.md).
 

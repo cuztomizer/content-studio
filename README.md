@@ -2,6 +2,11 @@
 
 Shared skills, workflows, and production-line tooling for Gabriel Jimenez's content studios (Multiverse, History, Comedy, Hollywood, Music, News) and channel brands.
 
+## Before any video build
+
+**Mandatory:** follow [START_HERE.md](START_HERE.md). Pull the repo, read the target channel's rules, video structure, creation guide, do's and don'ts, and references, run `python3 tools/preflight.py <channel>`, and print the startup confirmation. No script, render or generation step starts before this gate.
+
+
 ## Channel & Profile Setup
 
 Before a channel enters the production line, the **Channel & Profile Setup** bot runs the [7-stage Channel & Profile Setup Pipeline](pipelines/channel-setup-pipeline.md): concept brief, OneDrive and repo provisioning, banner and avatar QA, bio and schedule, owner review, YouTube Studio rollout, and handoff. It reports to Content Creation Lead, alongside the four production stations. Reusable checklist: [New Channel Launch Checklist](pipelines/new-channel-launch-checklist.md). Skill: [`studio-channel-profile-setup`](skills/channel-and-profile-setup/studio-channel-profile-setup).
@@ -39,6 +44,7 @@ On the 4-station line, every video moves through four stations, orchestrated by 
 
 ```
 README.md
+START_HERE.md          mandatory startup gate for every video build
 personas/              versioned per-bot persona files, loaded at execution time
   README.md            runtime injection workflow, catalog, and lane boundaries
 scripts/

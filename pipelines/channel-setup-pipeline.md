@@ -50,6 +50,7 @@ Do not create the YouTube channel, upload art, or edit YouTube Studio in this st
    - `README.md` — metadata card (handle, Channel ID once known, status, schedule, closer)
    - `STYLE_GUIDE.md` — identity, tone, visual/audio standards, Do's and Don'ts
    - `RUNBOOK.md` — production through approval and publishing
+   - Copy `RULES.md`, `VIDEO_STRUCTURE.md`, `CREATION_GUIDE.md`, `DO_AND_DONTS.md` and `REFERENCE/REFERENCE.md` from `channels/_TEMPLATE/`, fill them in, add the channel to [START_HERE.md](../START_HERE.md), and run `python3 tools/preflight.py <channel-slug>`.
 3. Add the channel to the index table in [`channels/README.md`](../channels/README.md).
 4. Add a non-PII row to [`docs/ACCOUNT_GROUPINGS.md`](../docs/ACCOUNT_GROUPINGS.md) under the correct Studio Account label.
 
