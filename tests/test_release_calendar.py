@@ -774,6 +774,8 @@ class LedgerTests(unittest.TestCase):
         ], self.row(5, "queued", "live2"))
         self.assertNotIn("yt:live2", ids(cal))
         self.assertEqual(cal["next_in_line"], [])
+        # The part is not lost: the row the restart folded into carries its ref, so a reader can still join on it.
+        self.assertEqual(by_id(cal, "yt:live1")["ref"], "saga-part-5")
 
     def test_a_repeated_ledger_id_is_an_error(self):
         ledger = self.ledger(self.row(2, "queued"), self.row(3, "queued"), self.row(2, "queued"))

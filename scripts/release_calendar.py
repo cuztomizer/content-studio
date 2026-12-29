@@ -621,7 +621,10 @@ def build_calendar(data: dict, config: dict, ledger: dict) -> dict:
                     status="taken_down" if upload.taken_down else "published", day=day.isoformat(),
                     at=z(upload.at or as_of), title=upload.title, video_id=upload.video_id,
                     url=None if upload.taken_down else upload.url, fp=fingerprint(upload.video_id),
-                    source="youtube_public", flags=flags, ref=refs.get(upload.video_id), note=note, **extra))
+                    source="youtube_public", flags=flags, note=note,
+                    # A ledger part may name a restart that was folded into this row; keep its ref on the row.
+                    ref=next((refs[video_id] for video_id in (upload.video_id, *upload.restart_ids)
+                              if video_id in refs), None), **extra))
 
             # Empty slots. A ledger part planned for an empty slot takes that slot's one entry.
             waiting = list(plans.get((key, day), []))
