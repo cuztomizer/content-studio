@@ -40,6 +40,8 @@ No single reusable script exists for this lane; the scripts above are from past 
 | Hulk | `en-US-RogerNeural` |
 | Thanos | `en-US-AndrewNeural` |
 
+> Narrator settings are locked in `docs/NARRATOR_VOICE_LOCK.md`: rate `+0%`, no pitch change, tight pauses. Any drift is a hard stop before render.
+
 - The channel config requires distinct character voices, and the narrator never reads character dialogue. On Dec 24, 2026, Gabriel objected to Doom speaking in clip-and-comic Shorts and asked for a single clean narrator voice. When to use a single narrator and when to use character voices: **TODO: confirm with Gabriel**. Any replacement voice must match the visible performance, including a character who is shouting.
 - Music only from the YouTube Audio Library. Final mix -14 LUFS, true peak <= -1 dBTP.
 - No post-hoc lip sync. If a generated moving shot has wrong mouth movement, regenerate it.

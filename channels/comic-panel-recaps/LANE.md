@@ -92,3 +92,6 @@ The canonical reusable pipeline: **TODO: confirm with Gabriel**.
 - What-If alternate timelines or skipping ahead in issue order.
 - Post-hoc lip sync and burned-in captions on long-form.
 - Comic page images committed to this repo.
+
+
+> Narrator settings are locked in `docs/NARRATOR_VOICE_LOCK.md`: Brian at rate `+0%`, no pitch change, tight pauses. Any drift is a hard stop before render.
