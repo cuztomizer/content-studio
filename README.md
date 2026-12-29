@@ -50,12 +50,18 @@ scripts/
   check_privacy.py     fail CI on private emails, phone numbers, vault IDs, tokens, or bot UUIDs
   validate_evals.py    validate the Tests & Evals registry (`docs/evals.json`)
   validate_marvel_pipeline.py  validate the Secret Wars paired Short-first ledger
+  release_calendar.py  build and check the read-only release calendar (`docs/calendar.json`)
+  release_calendar_join.py  the join of a private reader's scheduled rows to that calendar (a pure function)
   refresh_references.py  re-read public numbers for the reference library and re-rank it
 tests/
   test_load_persona.py loader and persona-catalog checks
   test_preflight_check.py  preflight unit tests and example valid/invalid manifests
   test_check_privacy.py privacy scanner unit tests
   test_json_files.py   tracked JSON parse checks
+  test_release_calendar.py  release calendar rules, contract, fixtures and the committed `docs/calendar.json`
+  test_release_calendar_join.py  the private-row join and its fixture pairs
+  test_calendar_page.py  house rules of the release calendar page (`docs/calendar.html`)
+  browser/calendar_page_check.mjs  browser check of that page, run by hand (needs Playwright; not in CI)
   test_refresh_references.py  reference-library ranking, validation and catalog checks
   test_audio_qa.py     audible-audio gate on tiny clips built with ffmpeg (skipped without it)
 skills/
@@ -203,6 +209,25 @@ See `excluded` in [`skills/skills.json`](skills/skills.json): skills listed on s
 Every production-lane bot, each channel bot, and the independent PR Reviewer has a dedicated persona in [`personas/`](personas/README.md). At execution time the bot loads `personas/<slug>.md` with [`scripts/load_persona.py`](scripts/load_persona.py) and injects that text before doing any work. Station 1, the Upstream Comic Lore & Story Architect, researches real Marvel comics first, writes Comics Lane Truth's straight-canon full-issue walkthroughs and Shorts scripts, and writes Multiverse What Ifs' genuine-twist What-If scripts. Station 2 captures the real comic-panel footage once for the flywheel. The PR Reviewer never authors feature PRs; it independently checks CI, the privacy gate, and Gabriel's locked studio rules before returning APPROVE or REQUEST CHANGES.
 
 GitHub Actions CI (`.github/workflows/ci.yml`) runs on pull requests targeting `main` and on pushes to `main`. It executes `pytest` across the repo, validates every tracked `.json` file, and runs [`scripts/check_privacy.py`](scripts/check_privacy.py).
+
+## Rebuild the release calendar
+
+The [release calendar](docs/calendar.html) is read-only. It draws [`docs/calendar.json`](docs/calendar.json), which [`scripts/release_calendar.py`](scripts/release_calendar.py) builds from four things already in this repo: the public uploads in `docs/data.json`, the roster and slot periods in [`docs/calendar_config.json`](docs/calendar_config.json), the paired ledger, and each `channels/*/channel.json` (read only to warn about drift). It reads no private source, no network and no clock: "now" is the feed's own refresh time, so the same inputs give the same bytes. The design is in [`docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md`](docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md).
+
+Nothing rebuilds the file on its own yet, so after a refresh of `docs/data.json` it is rebuilt in a pull request:
+
+1. Run `python3 scripts/release_calendar.py build`.
+2. Read the warnings. They never stop a build: a status or slot rule that drifted from `data.json` or `channel.json`, an upload with no time, a ledger part that is already out. Errors do stop it, and nothing is written.
+3. Commit `docs/calendar.json`. `python3 scripts/release_calendar.py validate` checks the inputs and the committed file without writing anything, and the tests fail if the file is not what the builder writes.
+
+Things to know before you change an input:
+
+- **A new channel.** Before a new channel's videos are listed in `docs/data.json`, give its slug a row or an alias in `docs/calendar_config.json`. `build` and `validate` fail on an upload slug they can't resolve. The tests skip the checks that need a build, with a loud notice, so the red build lands on the change that adds the channel.
+- **A channel that stops.** Give its slot period a `to` date, the last day it was counted. A period with no end counts nothing once the channel is not active, and the days it did count would vanish.
+- **Size.** The builder fails past 400 KiB. A slot row is about 530 bytes, so today's layout holds about 15 channels with slot rules. Before more channels get them, the file has to be written more compactly.
+- **Readers.** The contract is [`schemas/calendar.schema.json`](schemas/calendar.schema.json), with made-up inputs and expected files in [`tests/fixtures/calendar/`](tests/fixtures/calendar/README.md). The console and Marketiz lay their own private scheduled rows over the file with the join in [`scripts/release_calendar_join.py`](scripts/release_calendar_join.py); nothing private is read or written here.
+- **Not here yet.** The session index the contract names (`docs/writers_room/index.json`) comes with the writers' room pull request.
+- **The page.** When `docs/calendar.html` changes, run the browser check by hand: `tests/browser/calendar_page_check.mjs` (its first lines say how).
 
 ## How studios use this repo
 1. Load the bot persona from [`personas/`](personas/README.md) (`python3 scripts/load_persona.py --slug <slug>`) and inject it before any work.

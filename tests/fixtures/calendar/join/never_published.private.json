@@ -1,0 +1,74 @@
+{
+ "about": "Never published, and what is still ahead. Row 1's slot day is over: Missed. Row 2's slot passed this morning: Late, on the slot's own clock. Row 3 is held. Row 4 is set for this evening: Scheduled, approval not recorded. Row 5 is a long-form set for tomorrow. Row 6 is for a channel that isn't on the roster and shows nothing.",
+ "calendar": "../week/expected_calendar.json",
+ "read_at": "2027-01-14T18:55:00Z",
+ "ledger_refs": {},
+ "rows": [
+  {
+   "video_id": "jnNever00001",
+   "channel": "alpha",
+   "format": "short",
+   "scheduled_at": "2027-01-11T22:00:00Z",
+   "title": "Set for Monday evening, never out",
+   "approval": {
+    "state": "approved",
+    "by": "owner",
+    "at": "2027-01-11T15:00:00Z"
+   },
+   "hold_reason": null
+  },
+  {
+   "video_id": "jnLate000002",
+   "channel": "alpha",
+   "format": "short",
+   "scheduled_at": "2027-01-14T12:00:00Z",
+   "title": "Set for this morning, not out yet",
+   "approval": null,
+   "hold_reason": null
+  },
+  {
+   "video_id": "jnHeld000003",
+   "channel": "alpha",
+   "format": "short",
+   "scheduled_at": "2027-01-15T12:00:00Z",
+   "title": "Held back on purpose",
+   "approval": {
+    "state": "held",
+    "by": "owner",
+    "at": "2027-01-14T16:00:00Z"
+   },
+   "hold_reason": "Waiting for the trailer"
+  },
+  {
+   "video_id": "jnSoon000004",
+   "channel": "alpha",
+   "format": "short",
+   "scheduled_at": "2027-01-14T22:10:00Z",
+   "title": "Set for this evening",
+   "approval": null,
+   "hold_reason": null
+  },
+  {
+   "video_id": "jnLong000005",
+   "channel": "alpha",
+   "format": "long",
+   "scheduled_at": "2027-01-15T16:00:00Z",
+   "title": "Tomorrow's long-form",
+   "approval": {
+    "state": "approved",
+    "by": "owner",
+    "at": "2027-01-14T16:00:00Z"
+   },
+   "hold_reason": null
+  },
+  {
+   "video_id": "jnOther00006",
+   "channel": "not-on-the-roster",
+   "format": "short",
+   "scheduled_at": "2027-01-15T12:00:00Z",
+   "title": "Another account's video",
+   "approval": null,
+   "hold_reason": null
+  }
+ ]
+}

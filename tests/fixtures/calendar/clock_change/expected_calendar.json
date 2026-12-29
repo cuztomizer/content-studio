@@ -1,0 +1,224 @@
+{
+ "schema_version": "1.0.0",
+ "as_of": "2027-03-15T10:30:00Z",
+ "time_zone": "America/New_York",
+ "window": {
+  "from": "2027-03-13",
+  "to": "2027-03-15"
+ },
+ "sources": [
+  {
+   "id": "youtube_public",
+   "label": "YouTube public feed (docs/data.json)",
+   "as_of": "2027-03-15T10:30:00Z"
+  },
+  {
+   "id": "slot_rule",
+   "label": "Slot rule (docs/calendar_config.json slot periods)",
+   "as_of": null
+  },
+  {
+   "id": "ledger",
+   "label": "Paired ledger (docs/marvel_paired_pipeline.json)",
+   "as_of": "2027-03-14"
+  }
+ ],
+ "groups": [
+  {
+   "id": "stories",
+   "label": "Stories"
+  },
+  {
+   "id": "ambience",
+   "label": "Ambience"
+  }
+ ],
+ "channels": [
+  {
+   "key": "alpha",
+   "code": "ALP",
+   "name": "Alpha Stories",
+   "group": "stories",
+   "status": "active",
+   "status_note": "",
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "public_feed"
+    }
+   ],
+   "slot_rule": {
+    "short_slots_local": [
+     "07:00",
+     "17:00"
+    ],
+    "long_per_day": 0,
+    "min_gap_hours": 8,
+    "counting_from": "2027-03-01",
+    "reason": "Made-up rule: two Shorts a day at 7:00 AM and 5:00 PM."
+   },
+   "youtube_channel_id": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "yt:ccMorning01",
+   "channel": "alpha",
+   "platform": "youtube",
+   "format": "short",
+   "status": "published",
+   "day": "2027-03-13",
+   "at": "2027-03-13T12:00:00Z",
+   "all_day": false,
+   "slot": "short-1",
+   "slot_at": "2027-03-13T12:00:00Z",
+   "offset_minutes": 0,
+   "title": "Saturday morning, standard time",
+   "title_public": true,
+   "video_id": "ccMorning01",
+   "url": "https://www.youtube.com/shorts/ccMorning01",
+   "fp": "bd4605b3ba308d4c",
+   "source": "youtube_public",
+   "flags": [],
+   "gap_hours": null,
+   "approval": null,
+   "reason": null,
+   "note": null,
+   "ref": null,
+   "room_session": null
+  },
+  {
+   "id": "yt:ccNight0002",
+   "channel": "alpha",
+   "platform": "youtube",
+   "format": "short",
+   "status": "published",
+   "day": "2027-03-13",
+   "at": "2027-03-14T03:30:00Z",
+   "all_day": false,
+   "slot": "short-2",
+   "slot_at": "2027-03-13T22:00:00Z",
+   "offset_minutes": 330,
+   "title": "Saturday night, standard time",
+   "title_public": true,
+   "video_id": "ccNight0002",
+   "url": "https://www.youtube.com/shorts/ccNight0002",
+   "fp": "8644094b9f656360",
+   "source": "youtube_public",
+   "flags": [],
+   "gap_hours": null,
+   "approval": null,
+   "reason": null,
+   "note": null,
+   "ref": null,
+   "room_session": null
+  },
+  {
+   "id": "yt:ccMorning03",
+   "channel": "alpha",
+   "platform": "youtube",
+   "format": "short",
+   "status": "published",
+   "day": "2027-03-14",
+   "at": "2027-03-14T11:15:00Z",
+   "all_day": false,
+   "slot": "short-1",
+   "slot_at": "2027-03-14T11:00:00Z",
+   "offset_minutes": 15,
+   "title": "Sunday morning, daylight time",
+   "title_public": true,
+   "video_id": "ccMorning03",
+   "url": "https://www.youtube.com/shorts/ccMorning03",
+   "fp": "e4527ee731772c9f",
+   "source": "youtube_public",
+   "flags": [
+    "gap_under_8h"
+   ],
+   "gap_hours": 7.7,
+   "approval": null,
+   "reason": null,
+   "note": null,
+   "ref": null,
+   "room_session": null
+  },
+  {
+   "id": "slot:alpha:2027-03-14:short-2",
+   "channel": "alpha",
+   "platform": "youtube",
+   "format": "short",
+   "status": "missed",
+   "day": "2027-03-14",
+   "at": "2027-03-14T21:00:00Z",
+   "all_day": false,
+   "slot": "short-2",
+   "slot_at": "2027-03-14T21:00:00Z",
+   "offset_minutes": null,
+   "title": null,
+   "title_public": null,
+   "video_id": null,
+   "url": null,
+   "fp": null,
+   "source": "slot_rule",
+   "flags": [],
+   "gap_hours": null,
+   "approval": null,
+   "reason": null,
+   "note": null,
+   "ref": null,
+   "room_session": null
+  },
+  {
+   "id": "slot:alpha:2027-03-15:short-1",
+   "channel": "alpha",
+   "platform": "youtube",
+   "format": "short",
+   "status": "open",
+   "day": "2027-03-15",
+   "at": "2027-03-15T11:00:00Z",
+   "all_day": false,
+   "slot": "short-1",
+   "slot_at": "2027-03-15T11:00:00Z",
+   "offset_minutes": null,
+   "title": null,
+   "title_public": null,
+   "video_id": null,
+   "url": null,
+   "fp": null,
+   "source": "slot_rule",
+   "flags": [],
+   "gap_hours": null,
+   "approval": null,
+   "reason": null,
+   "note": null,
+   "ref": null,
+   "room_session": null
+  },
+  {
+   "id": "slot:alpha:2027-03-15:short-2",
+   "channel": "alpha",
+   "platform": "youtube",
+   "format": "short",
+   "status": "open",
+   "day": "2027-03-15",
+   "at": "2027-03-15T21:00:00Z",
+   "all_day": false,
+   "slot": "short-2",
+   "slot_at": "2027-03-15T21:00:00Z",
+   "offset_minutes": null,
+   "title": null,
+   "title_public": null,
+   "video_id": null,
+   "url": null,
+   "fp": null,
+   "source": "slot_rule",
+   "flags": [],
+   "gap_hours": null,
+   "approval": null,
+   "reason": null,
+   "note": null,
+   "ref": null,
+   "room_session": null
+  }
+ ],
+ "next_in_line": []
+}

@@ -1,0 +1,45 @@
+{
+ "schema_version": "1.0.0",
+ "updated_at_et": "2027-02-02",
+ "alpha_parts": [
+  {
+   "id": "alpha-saga-part-1",
+   "part": 1,
+   "title": "Alpha Saga (Part 1)",
+   "status": "published",
+   "youtube_id": "edPartOne02"
+  },
+  {
+   "id": "alpha-saga-part-2",
+   "part": 2,
+   "title": "Alpha Saga, part two",
+   "status": "planned",
+   "youtube_id": null,
+   "planned_day": "2027-02-04",
+   "planned_slot": "short-1"
+  },
+  {
+   "id": "alpha-saga-part-3",
+   "part": 3,
+   "title": "Alpha Saga, part three",
+   "status": "held_missing_what_if",
+   "youtube_id": null,
+   "planned_day": "2027-02-04",
+   "planned_slot": "short-2"
+  },
+  {
+   "id": "alpha-saga-part-4",
+   "part": 4,
+   "title": "Alpha Saga, part four",
+   "status": "queued",
+   "youtube_id": null
+  },
+  {
+   "id": "alpha-saga-part-5",
+   "part": 5,
+   "title": "Alpha Saga, part five",
+   "status": "held_missing_what_if",
+   "youtube_id": null
+  }
+ ]
+}

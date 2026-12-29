@@ -1,0 +1,42 @@
+{
+ "refreshed_iso": "2027-03-15T06:30:00-04:00",
+ "channels": [
+  {
+   "slug": "alpha",
+   "name": "Alpha Stories",
+   "id": null,
+   "status": "Active"
+  }
+ ],
+ "analytics": {
+  "uploads": [
+   {
+    "id": "ccMorning01",
+    "channel_slug": "alpha",
+    "title": "Saturday morning, standard time",
+    "format": "Short",
+    "published_at_et": "2027-03-13T07:00:00-05:00",
+    "duration_s": 45,
+    "url": "https://www.youtube.com/shorts/ccMorning01"
+   },
+   {
+    "id": "ccNight0002",
+    "channel_slug": "alpha",
+    "title": "Saturday night, standard time",
+    "format": "Short",
+    "published_at_et": "2027-03-13T22:30:00-05:00",
+    "duration_s": 45,
+    "url": "https://www.youtube.com/shorts/ccNight0002"
+   },
+   {
+    "id": "ccMorning03",
+    "channel_slug": "alpha",
+    "title": "Sunday morning, daylight time",
+    "format": "Short",
+    "published_at_et": "2027-03-14T07:15:00-04:00",
+    "duration_s": 45,
+    "url": "https://www.youtube.com/shorts/ccMorning03"
+   }
+  ]
+ }
+}

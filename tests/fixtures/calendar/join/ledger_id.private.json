@@ -1,0 +1,30 @@
+{
+ "about": "The ledger id. The public ledger's youtube_id names this video as part 4, so the scheduled row carries that id and part 4 leaves 'next in line'. A second row has no free slot of its kind that day and stands with none.",
+ "calendar": "../edge/expected_calendar.json",
+ "read_at": "2027-02-03T16:55:00Z",
+ "ledger_refs": {
+  "jnPart400007": "alpha-saga-part-4"
+ },
+ "rows": [
+  {
+   "video_id": "jnPart400007",
+   "channel": "alpha",
+   "format": "short",
+   "scheduled_at": "2027-02-05T12:00:00Z",
+   "title": "Alpha Saga, part four",
+   "approval": null,
+   "hold_reason": null
+  },
+  {
+   "video_id": "jnDelta00008",
+   "channel": "delta",
+   "format": "long",
+   "scheduled_at": "2027-02-04T15:00:00Z",
+   "title": "Four hours of snow",
+   "approval": {
+    "state": "not_needed"
+   },
+   "hold_reason": null
+  }
+ ]
+}

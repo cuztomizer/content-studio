@@ -1,0 +1,82 @@
+{
+ "schema_version": "1.0.0",
+ "as_of": "2027-02-03T17:00:00Z",
+ "time_zone": "America/New_York",
+ "window": {
+  "from": "2027-02-01",
+  "to": "2027-02-05"
+ },
+ "sources": [
+  {
+   "id": "youtube_public",
+   "label": "YouTube public feed",
+   "as_of": "2027-02-03T17:00:00Z"
+  }
+ ],
+ "groups": [
+  {
+   "id": "stories",
+   "label": "Stories"
+  }
+ ],
+ "channels": [
+  {
+   "key": "alpha",
+   "code": "ALP",
+   "name": "Alpha Stories",
+   "group": "stories",
+   "status": "active",
+   "status_note": "",
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "api"
+    },
+    {
+     "platform": "instagram",
+     "tracked": "api"
+    }
+   ],
+   "slot_rule": {
+    "short_slots_local": [
+     "07:00",
+     "17:00"
+    ],
+    "long_per_day": 1,
+    "min_gap_hours": 8,
+    "counting_from": "2027-01-11",
+    "reason": "Made-up rule."
+   },
+   "youtube_channel_id": "UCaaaaaaaaaaaaaaaaaaaaaa"
+  }
+ ],
+ "entries": [
+  {
+   "id": "yt:rdPublic001",
+   "channel": "alpha",
+   "platform": "youtube",
+   "format": "short",
+   "status": "auto",
+   "day": "2027-02-03",
+   "at": "2027-02-03T12:02:00Z",
+   "all_day": false,
+   "slot": null,
+   "slot_at": null,
+   "offset_minutes": null,
+   "title": null,
+   "title_public": true,
+   "video_id": null,
+   "url": null,
+   "fp": null,
+   "source": "youtube_public",
+   "flags": [],
+   "gap_hours": null,
+   "approval": null,
+   "reason": null,
+   "note": null,
+   "ref": null,
+   "room_session": null
+  }
+ ],
+ "next_in_line": []
+}

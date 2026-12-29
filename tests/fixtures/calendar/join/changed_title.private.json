@@ -1,0 +1,17 @@
+{
+ "about": "A changed title. The private row still carries a working title; the video is public under another one. The fingerprint joins them and the public title stays. The working title is not written anywhere.",
+ "calendar": "../week/expected_calendar.json",
+ "read_at": "2027-01-14T18:55:00Z",
+ "ledger_refs": {},
+ "rows": [
+  {
+   "video_id": "wkEarly0003",
+   "channel": "alpha",
+   "format": "short",
+   "scheduled_at": "2027-01-12T12:00:00Z",
+   "title": "WORKING TITLE do not use",
+   "approval": null,
+   "hold_reason": null
+  }
+ ]
+}

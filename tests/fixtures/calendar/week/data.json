@@ -1,0 +1,111 @@
+{
+ "refreshed_iso": "2027-01-14T14:00:00-05:00",
+ "channels": [
+  {
+   "slug": "alpha-folder",
+   "name": "Alpha Stories",
+   "id": "UCaaaaaaaaaaaaaaaaaaaaaa",
+   "status": "Active"
+  },
+  {
+   "slug": "beta",
+   "name": "Beta Ambience",
+   "id": null,
+   "status": "On hold"
+  }
+ ],
+ "analytics": {
+  "uploads": [
+   {
+    "id": "wkBefore001",
+    "channel_slug": "alpha",
+    "title": "Before the count began",
+    "format": "Short",
+    "published_at_et": "2027-01-10T09:00:00-05:00",
+    "duration_s": 45,
+    "url": "https://www.youtube.com/shorts/wkBefore001"
+   },
+   {
+    "id": "wkOnTime002",
+    "channel_slug": "alpha",
+    "title": "On time",
+    "format": "Short",
+    "published_at_et": "2027-01-11T07:02:10-05:00",
+    "duration_s": 45,
+    "url": "https://www.youtube.com/shorts/wkOnTime002"
+   },
+   {
+    "id": "wkEarly0003",
+    "channel_slug": "alpha-folder",
+    "title": "A little early",
+    "format": "Short",
+    "published_at_et": "2027-01-12T06:40:00-05:00",
+    "duration_s": 45,
+    "url": "https://www.youtube.com/shorts/wkEarly0003"
+   },
+   {
+    "id": "wkLong00004",
+    "channel_slug": "alpha",
+    "title": "The day's long-form",
+    "format": "Long-form",
+    "published_at_et": "2027-01-12T12:00:00-05:00",
+    "duration_s": 600,
+    "url": "https://www.youtube.com/watch?v=wkLong00004"
+   },
+   {
+    "id": "wkLong00005",
+    "channel_slug": "alpha",
+    "title": "A second long-form",
+    "format": "Long-form",
+    "published_at_et": "2027-01-12T15:00:00-05:00",
+    "duration_s": 700,
+    "url": "https://www.youtube.com/watch?v=wkLong00005"
+   },
+   {
+    "id": "wkNight0006",
+    "channel_slug": "alpha",
+    "title": "Very late for 5 PM",
+    "format": "Short",
+    "published_at_et": "2027-01-12T23:10:00-05:00",
+    "duration_s": 45,
+    "url": "https://www.youtube.com/shorts/wkNight0006"
+   },
+   {
+    "id": "wkOneAm0007",
+    "channel_slug": "alpha",
+    "title": "1:22 AM counts toward the new day",
+    "format": "Short",
+    "published_at_et": "2027-01-13T01:22:24-05:00",
+    "duration_s": 45,
+    "url": "https://www.youtube.com/shorts/wkOneAm0007"
+   },
+   {
+    "id": "wkEvening08",
+    "channel_slug": "alpha",
+    "title": "Half an hour early",
+    "format": "Short",
+    "published_at_et": "2027-01-13T16:30:00-05:00",
+    "duration_s": 45,
+    "url": "https://www.youtube.com/shorts/wkEvening08"
+   },
+   {
+    "id": "wkExtra0009",
+    "channel_slug": "alpha",
+    "title": "One too many",
+    "format": "Short",
+    "published_at_et": "2027-01-13T18:00:00-05:00",
+    "duration_s": 45,
+    "url": "https://www.youtube.com/shorts/wkExtra0009"
+   },
+   {
+    "id": "wkPaused010",
+    "channel_slug": "beta",
+    "title": "A Short on a paused channel",
+    "format": "Short",
+    "published_at_et": "2027-01-12T10:00:00-05:00",
+    "duration_s": 45,
+    "url": "https://www.youtube.com/shorts/wkPaused010"
+   }
+  ]
+ }
+}

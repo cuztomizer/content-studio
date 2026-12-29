@@ -1,0 +1,100 @@
+{
+ "schema_version": "1.0.0",
+ "about": "Made-up settings for the 'week' fixture.",
+ "time_zone": "America/New_York",
+ "tunables": {
+  "window_days_back": 4,
+  "window_days_ahead": 1,
+  "missed_grace_hours": 6,
+  "off_slot_minutes": 30,
+  "max_calendar_bytes": 409600
+ },
+ "groups": [
+  {
+   "id": "stories",
+   "label": "Stories"
+  },
+  {
+   "id": "ambience",
+   "label": "Ambience"
+  }
+ ],
+ "ledger_lanes": [],
+ "taken_down": [],
+ "channels": [
+  {
+   "key": "alpha",
+   "code": "ALP",
+   "name": "Alpha Stories",
+   "group": "stories",
+   "status": "active",
+   "status_as_of": "2027-01-01",
+   "status_source": "made up for the fixture",
+   "note": "",
+   "youtube_channel_id": "UCaaaaaaaaaaaaaaaaaaaaaa",
+   "aliases": [
+    "alpha-folder"
+   ],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "public_feed"
+    }
+   ],
+   "slot_periods": [
+    {
+     "from": "2027-01-11",
+     "short_slots_local": [
+      "07:00",
+      "17:00"
+     ],
+     "long_per_day": 1,
+     "min_gap_hours": 8,
+     "reason": "Made-up rule: two Shorts a day at 7:00 AM and 5:00 PM."
+    }
+   ]
+  },
+  {
+   "key": "beta",
+   "code": "BET",
+   "name": "Beta Ambience",
+   "group": "ambience",
+   "status": "paused",
+   "status_as_of": "2027-01-01",
+   "status_source": "made up for the fixture",
+   "note": "Paused",
+   "youtube_channel_id": null,
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "public_feed"
+    },
+    {
+     "platform": "instagram",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "gamma",
+   "code": "GAM",
+   "name": "Gamma Clips",
+   "group": "stories",
+   "status": "planned",
+   "status_as_of": "2027-01-01",
+   "status_source": "made up for the fixture",
+   "note": "Planned",
+   "youtube_channel_id": null,
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "tiktok",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  }
+ ]
+}

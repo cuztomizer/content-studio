@@ -1,0 +1,486 @@
+{
+ "schema_version": "1.0.0",
+ "about": "The release calendar's own settings: what no other file holds. Kept by the Lead, by PR. Groups are themes, never accounts. scripts/release_calendar.py reads this file.",
+ "time_zone": "America/New_York",
+ "tunables": {
+  "window_days_back": 6,
+  "window_days_ahead": 7,
+  "missed_grace_hours": 6,
+  "off_slot_minutes": 30,
+  "max_calendar_bytes": 409600
+ },
+ "groups": [
+  {
+   "id": "marvel",
+   "label": "Marvel"
+  },
+  {
+   "id": "originals",
+   "label": "Originals"
+  },
+  {
+   "id": "ambience",
+   "label": "Ambience and music"
+  },
+  {
+   "id": "history",
+   "label": "History"
+  },
+  {
+   "id": "brands",
+   "label": "Brands"
+  }
+ ],
+ "ledger_lanes": [
+  {
+   "ledger_key": "comics_lane_truth",
+   "channel": "comics-lane-truth"
+  },
+  {
+   "ledger_key": "multiverse_what_ifs",
+   "channel": "multiverse-what-ifs"
+  }
+ ],
+ "taken_down": [],
+ "channels": [
+  {
+   "key": "multiverse-what-ifs",
+   "code": "MWI",
+   "name": "Multiverse What Ifs",
+   "group": "marvel",
+   "status": "active",
+   "status_as_of": "2026-12-27",
+   "status_source": "channels/multiverse-what-ifs/channel.json and channels/README.md",
+   "note": "",
+   "youtube_channel_id": "UCRbYHjbJT5u35Bpfda4BSUA",
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "public_feed"
+    }
+   ],
+   "slot_periods": [
+    {
+     "from": "2026-12-22",
+     "short_slots_local": [
+      "07:00",
+      "17:00"
+     ],
+     "long_per_day": 1,
+     "min_gap_hours": 8,
+     "reason": "Daily cadence in channel.json (two Shorts at 7:00 AM and 5:00 PM Eastern, one long-form a day, 8 hours between Shorts). Counting starts Dec 22, the first day of the week plan."
+    }
+   ]
+  },
+  {
+   "key": "comics-lane-truth",
+   "code": "CLT",
+   "name": "Comics Lane Truth",
+   "group": "marvel",
+   "status": "active",
+   "status_as_of": "2026-12-27",
+   "status_source": "channels/comic-panel-recaps/channel.json and channels/README.md",
+   "note": "",
+   "youtube_channel_id": "UC0sx8Nhw-RDfvFj2TK7yDmg",
+   "aliases": [
+    "comic-panel-recaps"
+   ],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "public_feed"
+    }
+   ],
+   "slot_periods": [
+    {
+     "from": "2026-12-22",
+     "short_slots_local": [
+      "07:00",
+      "17:00"
+     ],
+     "long_per_day": 1,
+     "min_gap_hours": 8,
+     "reason": "Daily cadence in channel.json (two Shorts at 7:00 AM and 5:00 PM Eastern, one long-form a day, 8 hours between Shorts). Counting starts Dec 22, the first day of the week plan."
+    }
+   ]
+  },
+  {
+   "key": "multiverso-que-pasaria-si",
+   "code": "MQPS",
+   "name": "Multiverso ¿Qué Pasaría Si?",
+   "group": "marvel",
+   "status": "active",
+   "status_as_of": "2026-12-27",
+   "status_source": "channels/multiverso-que-pasaria-si/channel.json and channels/README.md",
+   "note": "Spanish version of each What-If, after the English one is out",
+   "youtube_channel_id": "UCXJit2g4C45BTTIlIadGiVQ",
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "public_feed"
+    }
+   ],
+   "slot_periods": [
+    {
+     "from": "2026-12-22",
+     "short_slots_local": [
+      "07:00",
+      "17:00"
+     ],
+     "long_per_day": 1,
+     "min_gap_hours": 8,
+     "reason": "Daily cadence in channel.json (two Shorts at 7:00 AM and 5:00 PM Eastern, one long-form a day, 8 hours between Shorts). Counting starts Dec 22, the first day of the week plan."
+    }
+   ]
+  },
+  {
+   "key": "crossover-clash",
+   "code": "CC",
+   "name": "Crossover Clash",
+   "group": "marvel",
+   "status": "halted",
+   "status_as_of": "2026-12-23",
+   "status_source": "channels/README.md (halted Dec 23, format overhaul pending)",
+   "note": "Halted for a format overhaul",
+   "youtube_channel_id": "UCp8SHsP4AfOUDWulrz1nRyQ",
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "public_feed"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "nuvo-cuts",
+   "code": "NUVO",
+   "name": "Nuvo Cuts",
+   "group": "originals",
+   "status": "active",
+   "status_as_of": "2026-12-26",
+   "status_source": "Content Creation Handbook (PR #40): rebranded Dec 26",
+   "note": "Rebranded Dec 26; no slot rule yet",
+   "youtube_channel_id": "UCftHhEWVfIMmV73M3w5LLbQ",
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "public_feed"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "what-if-you",
+   "code": "WIY",
+   "name": "What If You",
+   "group": "originals",
+   "status": "planned",
+   "status_as_of": "2026-12-27",
+   "status_source": "Roster in the calendar design (docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md, Dec 27)",
+   "note": "Planned: Mon, Wed and Fri at noon",
+   "youtube_channel_id": null,
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "streamer-clips",
+   "code": "SC",
+   "name": "Streamer Clips",
+   "group": "originals",
+   "status": "planned",
+   "status_as_of": "2026-12-27",
+   "status_source": "Roster in the calendar design (docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md, Dec 27)",
+   "note": "Planned",
+   "youtube_channel_id": null,
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "none"
+    },
+    {
+     "platform": "tiktok",
+     "tracked": "none"
+    },
+    {
+     "platform": "instagram",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "untold-files",
+   "code": "UF",
+   "name": "Untold Files",
+   "group": "originals",
+   "status": "active",
+   "status_as_of": "2026-12-27",
+   "status_source": "Roster in the calendar design (docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md, Dec 27)",
+   "note": "No confirmed schedule",
+   "youtube_channel_id": null,
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "instagram",
+     "tracked": "none"
+    },
+    {
+     "platform": "x",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "stillwater-after-dark",
+   "code": "SWAD",
+   "name": "StillWaterAfterDark",
+   "group": "ambience",
+   "status": "launching",
+   "status_as_of": "2026-12-27",
+   "status_source": "channels/README.md (active, launching)",
+   "note": "No slots counted yet: channel.json says 2 Shorts a day, the README says the Shorts only point to the long videos",
+   "youtube_channel_id": "UCfhaFhBVjcTti-7Pk5tx9VQ",
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "public_feed"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "melodic",
+   "code": "MEL",
+   "name": "Melodic Sessions",
+   "group": "ambience",
+   "status": "launching",
+   "status_as_of": "2026-12-27",
+   "status_source": "PR #37",
+   "note": "Launching (PR #37)",
+   "youtube_channel_id": null,
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "serene-serenity-sounds",
+   "code": "SSS",
+   "name": "Serene Serenity Sounds",
+   "group": "ambience",
+   "status": "launching",
+   "status_as_of": "2026-12-27",
+   "status_source": "PR #38",
+   "note": "Launching (PR #38)",
+   "youtube_channel_id": null,
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "timeless-nocturne",
+   "code": "TN",
+   "name": "Timeless Nocturne",
+   "group": "ambience",
+   "status": "paused",
+   "status_as_of": "2026-12-27",
+   "status_source": "Roster in the calendar design (docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md, Dec 27)",
+   "note": "Paused",
+   "youtube_channel_id": null,
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "synapse",
+   "code": "SYN",
+   "name": "Synapse",
+   "group": "ambience",
+   "status": "paused",
+   "status_as_of": "2026-12-27",
+   "status_source": "Roster in the calendar design (docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md, Dec 27)",
+   "note": "Paused",
+   "youtube_channel_id": null,
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "mystic-retreat",
+   "code": "MR",
+   "name": "Mystic Retreat",
+   "group": "ambience",
+   "status": "paused",
+   "status_as_of": "2026-12-27",
+   "status_source": "Roster in the calendar design (docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md, Dec 27)",
+   "note": "Paused",
+   "youtube_channel_id": null,
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "mythic-sanctums",
+   "code": "MS",
+   "name": "Mythic Sanctums",
+   "group": "ambience",
+   "status": "planned",
+   "status_as_of": "2026-12-27",
+   "status_source": "Roster in the calendar design (docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md, Dec 27)",
+   "note": "Not created yet",
+   "youtube_channel_id": null,
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "flipped-classics",
+   "code": "FC",
+   "name": "Flipped Classics",
+   "group": "ambience",
+   "status": "terminated",
+   "status_as_of": "2026-12-27",
+   "status_source": "channels/README.md (terminated on YouTube)",
+   "note": "Terminated",
+   "youtube_channel_id": "UCFwT76Tt8cUklmo49_TJo8Q",
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "public_feed"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "history-after-dark",
+   "code": "HAD",
+   "name": "History After Dark with Scarlett",
+   "group": "history",
+   "status": "paused",
+   "status_as_of": "2026-12-25",
+   "status_source": "channels/README.md (paused; Dec 25 roster)",
+   "note": "Paused",
+   "youtube_channel_id": "UCOeJJOUjCIfP3jWyQg1xHig",
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "public_feed"
+    },
+    {
+     "platform": "instagram",
+     "tracked": "none"
+    },
+    {
+     "platform": "tiktok",
+     "tracked": "none"
+    },
+    {
+     "platform": "x",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "dumbest-day-in-history",
+   "code": "DDH",
+   "name": "Dumbest Day in History",
+   "group": "history",
+   "status": "planned",
+   "status_as_of": "2026-12-27",
+   "status_source": "Roster in the calendar design (docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md, Dec 27)",
+   "note": "Planned",
+   "youtube_channel_id": null,
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "unsolved-history",
+   "code": "UH",
+   "name": "Unsolved History",
+   "group": "history",
+   "status": "planned",
+   "status_as_of": "2026-12-27",
+   "status_source": "Roster in the calendar design (docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md, Dec 27)",
+   "note": "Planned",
+   "youtube_channel_id": null,
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "youtube",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  },
+  {
+   "key": "miami-moms",
+   "code": "MM",
+   "name": "Miami Moms",
+   "group": "brands",
+   "status": "onboarding",
+   "status_as_of": "2026-12-27",
+   "status_source": "Roster in the calendar design (docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md, Dec 27)",
+   "note": "Weekly events roundup planned",
+   "youtube_channel_id": null,
+   "aliases": [],
+   "platforms": [
+    {
+     "platform": "instagram",
+     "tracked": "none"
+    }
+   ],
+   "slot_periods": []
+  }
+ ]
+}

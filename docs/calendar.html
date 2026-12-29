@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<title>Release calendar</title>
+<link rel="icon" href="data:,">
+<style>
+/* One calendar for every channel. Phone: a day-by-day agenda with a filter sheet. Computer: the agenda or a
+   channel-by-day week grid around today. The page only draws calendar.json; every rule lives in the builder
+   (scripts/release_calendar.py). Design: RELEASE_CALENDAR_AND_WRITERS_ROOM_DETAILS.md, section B. */
+:root {
+  --bg: #0b0f17; --panel: #121826; --panel2: #182033; --text: #e6eaf2; --muted: #98a2b5; --line: #243049;
+  --accent: #8f74ff; --accent-ink: #0b0f17; --link: #5fd8ee;
+  --ok: #34c77b; --ok-bg: #12301f; --sched: #5fd8ee; --sched-bg: #0f2a33; --plan: #b9a6ff; --plan-bg: #221b3d;
+  --hold: #f5b54a; --hold-bg: #33260e; --late: #ff9f5a; --late-bg: #3a2210; --miss: #ff7b7b; --miss-bg: #3a1618;
+  --open: #98a2b5; --open-bg: #182033;
+  --font: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --hdr: 0px;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #f5f7fb; --panel: #ffffff; --panel2: #eef2f9; --text: #0f172a; --muted: #566174; --line: #d9e0ec;
+    --accent: #5b3df5; --accent-ink: #ffffff; --link: #0b6e86;
+    --ok: #0f7542; --ok-bg: #e3f5ea; --sched: #0b6e86; --sched-bg: #e0f3f8; --plan: #5b3df5; --plan-bg: #ece8ff;
+    --hold: #8a5000; --hold-bg: #fdf0d9; --late: #a04400; --late-bg: #ffeadb; --miss: #c42828; --miss-bg: #fde6e6;
+    --open: #566174; --open-bg: #eef2f9;
+    color-scheme: light;
+  }
+}
+:root[data-theme="light"] {
+    --bg: #f5f7fb; --panel: #ffffff; --panel2: #eef2f9; --text: #0f172a; --muted: #566174; --line: #d9e0ec;
+    --accent: #5b3df5; --accent-ink: #ffffff; --link: #0b6e86;
+    --ok: #0f7542; --ok-bg: #e3f5ea; --sched: #0b6e86; --sched-bg: #e0f3f8; --plan: #5b3df5; --plan-bg: #ece8ff;
+    --hold: #8a5000; --hold-bg: #fdf0d9; --late: #a04400; --late-bg: #ffeadb; --miss: #c42828; --miss-bg: #fde6e6;
+    --open: #566174; --open-bg: #eef2f9;
+    color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scrollbar-gutter: stable; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--text); font-family: var(--font); font-size: 15px; line-height: 1.45; }
+body.locked { overflow: hidden; }
+a { color: var(--link); }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.num { font-variant-numeric: tabular-nums; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.sprite { position: absolute; width: 0; height: 0; }
+
+/* Header: sticky on a computer, static on a phone so the list gets the screen. */
+header.top { background: var(--bg); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top, 0px); }
+@media (min-width: 721px) { header.top { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 94%, transparent); backdrop-filter: blur(10px); } }
+header.top .wrap { padding-block: 10px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.bar { display: flex; align-items: center; gap: 8px; min-width: 0; flex-wrap: wrap; }
+.bar h1 { margin: 0; font-size: 1.15rem; letter-spacing: -0.01em; white-space: nowrap; }
+.bar .back { font-size: .84rem; white-space: nowrap; margin-left: 6px; display: inline-flex; align-items: center; }
+/* The buttons sit at the right; when the title and the buttons do not fit one line, the buttons drop below. */
+.bar .acts { display: flex; align-items: center; gap: 8px; flex: none; margin-left: auto; }
+.btn { background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; min-height: 40px; min-width: 44px; cursor: pointer; white-space: nowrap; flex: none; }
+.btn:hover { border-color: var(--muted); }
+.btn.on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--panel2)); }
+.btn[aria-disabled="true"] { opacity: .5; cursor: default; }
+.btn .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); margin-left: 6px; vertical-align: middle; }
+a.btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; color: var(--text); }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; flex: none; }
+.seg button { background: transparent; border: 0; padding: 8px 14px; min-height: 40px; cursor: pointer; color: var(--muted); }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; min-height: 36px; min-width: 44px; cursor: pointer; font-size: .85rem; color: var(--muted); white-space: nowrap; }
+.chip[aria-pressed="true"] { color: var(--text); border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--panel)); }
+.chip .n { color: var(--muted); margin-left: 4px; }
+.desk { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.active-filter { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; color: var(--muted); font-size: .82rem; }
+.active-filter button { background: none; border: 0; color: var(--link); cursor: pointer; padding: 6px 4px; min-height: 44px; min-width: 44px; }
+@media (max-width: 720px) { .desk, .only-desk { display: none !important; } }
+@media (max-width: 380px) { .bar h1 { font-size: 1.02rem; } .bar .btn { padding: 8px 10px; } }
+@media (min-width: 721px) { .only-phone { display: none !important; } }
+
+/* How fresh the file is, and what to say when it can't be shown. */
+.fresh { margin: 12px 0 0; color: var(--muted); font-size: .84rem; }
+.fresh.stale { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: start; color: var(--hold); background: var(--hold-bg); border: 1px solid var(--hold); border-radius: 10px; padding: 9px 12px; }
+.fresh.stale svg { width: 16px; height: 16px; margin-top: 2px; }
+.msg { margin-top: 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 16px; display: grid; gap: 10px; justify-items: start; }
+.msg h2 { margin: 0; font-size: 1.02rem; }
+.msg p { margin: 0; color: var(--muted); }
+
+/* Summary: four tiles on a computer, one scrolling line of chips on a phone. */
+.summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+.tile { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; min-width: 0; text-align: left; cursor: pointer; display: grid; gap: 2px; }
+.tile:hover { border-color: var(--muted); }
+.tile .l { color: var(--muted); font-size: .74rem; text-transform: uppercase; letter-spacing: .07em; }
+.tile .v { font-size: 1.3rem; font-weight: 700; }
+.tile .s { color: var(--muted); font-size: .82rem; overflow-wrap: anywhere; }
+@media (max-width: 900px) { .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .summary { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin-top: 10px; }
+  .summary::-webkit-scrollbar { display: none; }
+  .tile { flex: none; padding: 7px 12px; border-radius: 999px; display: flex; gap: 6px; align-items: center; min-height: 44px; white-space: nowrap; }
+  .tile .l { font-size: .72rem; letter-spacing: .04em; }
+  .tile .v { font-size: .95rem; }
+  .tile .s { display: none; }
+}
+
+/* Day strip */
+.strip { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin-top: 12px; padding-bottom: 2px; }
+.strip::-webkit-scrollbar { display: none; }
+.daybtn { flex: none; width: 66px; min-height: 60px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 5px 4px; cursor: pointer; display: grid; justify-items: center; gap: 0; }
+.daybtn .dw { font-size: .7rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.daybtn .dd { font-size: 1.02rem; font-weight: 700; }
+.daybtn .dc { font-size: .68rem; color: var(--muted); }
+.daybtn.now { border-color: var(--accent); border-width: 2px; }
+.daybtn.now .dw { color: var(--text); font-weight: 700; }
+.daybtn.miss .dc { color: var(--miss); }
+
+/* Agenda */
+main { padding-bottom: 24px; }
+.day { margin-top: 16px; }
+.dayhead { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 8px 0 6px; display: flex; align-items: baseline; gap: 10px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+@media (min-width: 721px) { .dayhead { top: var(--hdr); } }
+.dayhead h2 { margin: 0; font-size: 1rem; }
+.dayhead .tag { font-size: .72rem; font-weight: 700; color: var(--accent-ink); background: var(--accent); border-radius: 999px; padding: 1px 8px; }
+.dayhead .cnt { color: var(--muted); font-size: .82rem; }
+.earlier .dayhead { background: var(--panel); }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows > li { border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent); }
+.rowbtn { appearance: none; background: none; border: 0; font: inherit; color: inherit; text-align: left; display: grid; grid-template-columns: 70px minmax(0, 1fr) auto; gap: 1px 10px; align-items: start; width: 100%; padding: 9px 4px 9px 0; min-height: 44px; cursor: pointer; }
+.rowbtn:hover { background: color-mix(in srgb, var(--panel2) 70%, transparent); }
+.rowbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.rowbtn .t { font-family: var(--mono); font-size: .84rem; padding-top: 1px; grid-row: 1; white-space: nowrap; }
+.rowbtn .t.allday { font-family: var(--font); font-size: .76rem; color: var(--muted); }
+.rowbtn .l1 { display: flex; gap: 6px; align-items: center; min-width: 0; overflow: hidden; font-size: .8rem; color: var(--muted); grid-column: 2; grid-row: 1; padding-top: 1px; }
+.rowbtn .pillcell { grid-column: 3; grid-row: 1; justify-self: end; }
+.rowbtn .title { grid-column: 2 / 4; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rowbtn .title.empty { font-weight: 400; color: var(--muted); font-style: italic; }
+.rowbtn .title.hidden { font-weight: 400; color: var(--muted); }
+.rowbtn .ex { grid-column: 2 / 4; color: var(--muted); font-size: .8rem; overflow-wrap: anywhere; }
+.rowbtn .ex.warn { color: var(--hold); }
+@media (min-width: 721px) { .rowbtn .title { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; } }
+.code { font-family: var(--mono); font-size: .72rem; font-weight: 700; letter-spacing: .03em; color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; white-space: nowrap; flex: none; }
+.fmt { font-size: .72rem; border-radius: 6px; padding: 0 6px; background: var(--panel2); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+/* The format has a long word and a short one. The narrowest phones show the short one, so it is never cut. */
+.fmt .fs { display: none; }
+.pill { display: inline-flex; align-items: center; gap: 5px; border-radius: 999px; padding: 2px 9px 2px 6px; font-size: .76rem; font-weight: 600; white-space: nowrap; }
+.pill svg, .mini svg { width: 14px; height: 14px; flex: none; }
+.s-published { color: var(--ok); background: var(--ok-bg); }
+.s-scheduled { color: var(--sched); background: var(--sched-bg); }
+.s-planned { color: var(--plan); background: var(--plan-bg); }
+.s-held { color: var(--hold); background: var(--hold-bg); }
+.s-late { color: var(--late); background: var(--late-bg); }
+.s-missed { color: var(--miss); background: var(--miss-bg); }
+.s-open, .s-taken_down, .s-other { color: var(--open); background: var(--open-bg); }
+.openrow { display: flex; gap: 8px; align-items: center; padding: 8px 0; color: var(--muted); font-size: .84rem; min-height: 44px; flex-wrap: wrap; }
+.openrow svg { width: 14px; height: 14px; color: var(--open); flex: none; }
+.openrow span { min-width: 0; flex: 1 1 160px; }
+.openrow button { background: none; border: 0; color: var(--link); cursor: pointer; padding: 6px 4px; min-height: 44px; min-width: 44px; }
+.earlier { margin-top: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+.earlier > button { width: 100%; text-align: left; background: none; border: 0; padding: 12px 14px; min-height: 48px; cursor: pointer; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.earlier > button .caret { transition: transform .15s; display: inline-block; }
+.earlier > button .sub { color: var(--muted); }
+.earlier[data-open="true"] > button .caret { transform: rotate(90deg); }
+.earlier .inner { padding: 0 14px 6px; }
+.empty-day { color: var(--muted); font-size: .85rem; padding: 10px 0; }
+/* The narrowest phones: a tighter row, so the channel, the format and the status never run into each other,
+   and a time such as 10:40 AM stays on one line. */
+@media (max-width: 380px) {
+  .rowbtn { grid-template-columns: 62px minmax(0, 1fr) auto; gap: 1px 6px; }
+  .rowbtn .t { font-size: .76rem; }
+  .fmt .fl { display: none; }
+  .fmt .fs { display: inline; }
+  .pill { font-size: .72rem; padding: 2px 7px 2px 5px; gap: 4px; }
+  .earlier .inner { padding: 0 8px 6px; }
+}
+.box { margin-top: 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 12px 14px; }
+.box h2 { margin: 0 0 6px; font-size: .95rem; }
+.box h3 { margin: 12px 0 6px; font-size: .84rem; }
+.box p { margin: 0 0 6px; color: var(--muted); font-size: .82rem; }
+.box ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.box li { font-size: .86rem; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.box .m { color: var(--muted); font-size: .8rem; }
+@media (max-width: 720px) { .box li { display: grid; grid-template-columns: 50px minmax(0, 1fr); gap: 0 8px; align-items: baseline; } .box li .code { justify-self: start; } .box li .m { grid-column: 2; } }
+
+/* Week grid (computer) */
+.weeknav { display: flex; gap: 8px; align-items: center; margin-top: 14px; }
+/* position: relative keeps the grid's hidden screen-reader labels inside its own scroll box. Without it they
+   are placed against the page and make the whole page scroll sideways on a narrow computer or a tablet. */
+.gridwrap { position: relative; margin-top: 10px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+table.week { border-collapse: collapse; width: 100%; min-width: 980px; table-layout: fixed; }
+table.week col.chcol { width: 170px; }
+.week th, .week td { border-bottom: 1px solid var(--line); border-right: 1px solid color-mix(in srgb, var(--line) 60%, transparent); vertical-align: top; padding: 7px; }
+.week thead th { background: var(--panel2); font-size: .8rem; text-align: left; font-weight: 600; }
+.week thead th.today { box-shadow: inset 0 -3px 0 var(--accent); }
+.week thead th .cnt { display: block; color: var(--muted); font-weight: 400; font-size: .74rem; }
+.week th.chn { text-align: left; font-size: .84rem; font-weight: 600; }
+.week th.chn .st { display: block; color: var(--muted); font-weight: 400; font-size: .74rem; }
+.week td.today { background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.cellitems { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; }
+.mini { min-width: 0; overflow: hidden; display: flex; gap: 4px; align-items: center; font-size: .74rem; border-radius: 6px; padding: 2px 5px; cursor: pointer; border: 0; text-align: left; width: 100%; min-height: 28px; }
+.mini .mt { font-family: var(--mono); flex: none; }
+.mini .mo { font-family: var(--mono); flex: none; font-weight: 700; }
+.mini .mx { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.quiet td { color: var(--muted); font-size: .84rem; }
+
+.legend { display: flex; gap: 8px 12px; flex-wrap: wrap; margin-top: 18px; color: var(--muted); font-size: .8rem; align-items: center; }
+footer.foot { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; padding-top: 4px; padding-bottom: max(40px, env(safe-area-inset-bottom, 0px)); font-size: .86rem; }
+footer.foot a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+footer.foot .spacer { flex: 1; }
+
+/* Sheets: bottom sheet on a phone, side panel on a computer */
+.scrim { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 40; }
+.sheet { position: fixed; z-index: 41; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 20px 60px rgba(0,0,0,.35); overflow-y: auto; overscroll-behavior: contain; }
+@media (min-width: 721px) { .sheet { top: 16px; right: 16px; bottom: 16px; width: 420px; border-radius: 16px; } }
+@media (max-width: 720px) { .sheet { left: 0; right: 0; bottom: 0; max-height: 86vh; border-radius: 18px 18px 0 0; padding-bottom: env(safe-area-inset-bottom, 0px); } }
+.sheet .grab { width: 40px; height: 4px; border-radius: 2px; background: var(--line); margin: 8px auto 0; }
+@media (min-width: 721px) { .sheet .grab { display: none; } }
+.sheet .in { padding: 12px max(18px, env(safe-area-inset-left, 0px)) 18px max(18px, env(safe-area-inset-right, 0px)); display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.sheet .head { display: flex; gap: 10px; align-items: flex-start; }
+.sheet h2 { margin: 0; font-size: 1.08rem; overflow-wrap: anywhere; flex: 1; min-width: 0; padding-top: 8px; }
+.sheet h3 { margin: 4px 0 0; font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .07em; font-weight: 600; }
+.sheetbody { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.kv { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 6px 12px; font-size: .88rem; margin: 0; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; overflow-wrap: anywhere; }
+.roomcard { border: 1px solid var(--line); border-radius: 12px; padding: 12px; background: var(--panel2); font-size: .86rem; display: grid; gap: 4px; }
+.roomcard .l { color: var(--muted); font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; }
+.radio { display: grid; gap: 6px; }
+.radio button { text-align: left; background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; min-height: 44px; cursor: pointer; }
+.radio button[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--panel2)); }
+.radio button .m { display: block; color: var(--muted); font-size: .8rem; }
+.radio button[aria-pressed="true"] .m, .chip[aria-pressed="true"] .n { color: var(--text); }
+.chlist { display: grid; gap: 0; }
+.chlist button { display: grid; grid-template-columns: 22px 56px minmax(0, 1fr); gap: 8px; align-items: center; text-align: left; background: none; border: 0; border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent); padding: 8px 0; min-height: 44px; cursor: pointer; }
+.chlist .box2 { width: 18px; height: 18px; border: 1.5px solid var(--muted); border-radius: 5px; display: grid; place-items: center; font-size: 12px; }
+.chlist button[aria-pressed="true"] .box2 { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.chlist .code { justify-self: start; }
+.chlist .m { display: block; color: var(--muted); font-size: .78rem; }
+.sheetfoot { display: flex; gap: 8px; justify-content: flex-end; position: sticky; bottom: 0; background: var(--panel); padding: 10px 0 2px; }
+
+/* Touch: every tap target is at least 44 px. Phone widths get the same sizes whatever the pointer says. */
+@media (max-width: 720px), (pointer: coarse) { .btn, .chip, .seg button, .mini, .daybtn, .tile { min-height: 44px; } .bar .back { min-height: 44px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true">
+  <symbol id="i-published" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="currentColor" opacity=".2"/><path d="M4.5 8.2l2.3 2.3 4.7-4.9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-scheduled" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4.6V8l2.4 1.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-planned" viewBox="0 0 16 16"><path d="M8 1.8l6.2 6.2L8 14.2 1.8 8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-held" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.4 5.4v5.2M9.6 5.4v5.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-late" viewBox="0 0 16 16"><path d="M8 1.6l6.6 11.6H1.4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 6v3.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="11.3" r=".95" fill="currentColor"/></symbol>
+  <symbol id="i-missed" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5.7 5.7l4.6 4.6M10.3 5.7l-4.6 4.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-open" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2.6 2.2"/></symbol>
+  <symbol id="i-taken_down" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.8 12.2l8.4-8.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-other" viewBox="0 0 16 16"><rect x="2.4" y="2.4" width="11.2" height="11.2" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</svg>
+
+<div id="page">
+<header class="top" id="top">
+  <div class="wrap">
+    <div class="bar">
+      <h1>Release calendar</h1>
+      <a class="back only-desk" href="index.html">← Observability</a>
+      <div class="acts">
+        <div class="seg only-desk" id="view-seg" role="group" aria-label="View" hidden>
+          <button type="button" id="v-agenda" data-key="v-agenda" aria-pressed="true">Agenda</button>
+          <button type="button" id="v-week" data-key="v-week" aria-pressed="false">Week</button>
+        </div>
+        <button type="button" class="btn" id="today-btn" data-key="today" hidden>Today</button>
+        <button type="button" class="btn" id="filter-btn" data-key="filter" aria-haspopup="dialog" hidden>Filter</button>
+      </div>
+    </div>
+    <div class="desk" id="desk-controls" hidden></div>
+    <div class="active-filter only-phone" id="active-filter" hidden></div>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <noscript><div class="msg"><h2>This page needs JavaScript</h2><p>It draws the calendar from calendar.json in your browser.</p></div></noscript>
+  <div id="msg" aria-live="polite"></div>
+  <div id="content" hidden>
+    <p class="fresh" id="fresh"></p>
+    <section class="summary" id="summary" aria-label="Summary"></section>
+    <div id="agenda"></div>
+    <div id="weekview" hidden></div>
+    <div id="after"></div>
+    <div class="legend" id="legend" aria-label="What the statuses mean"></div>
+  </div>
+</main>
+
+<footer class="wrap foot">
+  <a href="index.html">← Observability</a>
+  <span class="spacer"></span>
+  <button type="button" class="btn" id="theme-btn">Light theme</button>
+</footer>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden><div class="grab" aria-hidden="true"></div><div class="in" id="sheet-in"></div></aside>
+
+<script>
+(function () {
+  "use strict";
+
+  // ---------------------------------------------------------------- small helpers
+  const $ = (id) => document.getElementById(id);
+  // Every piece of text reaches the page through textContent, so nothing in the file is ever read as markup.
+  function txt(s) { const t = document.createTextNode(""); t.textContent = String(s); return t; }
+  function el(tag, attrs, ...kids) {
+    const n = document.createElement(tag);
+    if (attrs) for (const [k, v] of Object.entries(attrs)) {
+      if (v === null || v === undefined || v === false) continue;
+      if (k === "class") n.className = v;
+      else if (k === "text") n.textContent = v;
+      else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+      else n.setAttribute(k, v === true ? "" : v);
+    }
+    for (const k of kids.flat(Infinity)) if (k !== null && k !== undefined && k !== false) n.append(k.nodeType ? k : txt(k));
+    return n;
+  }
+  function icon(id) {
+    const ns = "http://www.w3.org/2000/svg";
+    const s = document.createElementNS(ns, "svg");
+    s.setAttribute("aria-hidden", "true");
+    const u = document.createElementNS(ns, "use");
+    u.setAttribute("href", "#" + id);
+    s.append(u);
+    return s;
+  }
+  const DESK = matchMedia("(min-width: 721px)");
+  const CALM = matchMedia("(prefers-reduced-motion: reduce)");
+  const HOUR = 3600000;
+  const STALE_AFTER_HOURS = 26;
+  const SUPPORTED_MAJOR = 1;
+
+  // ---------------------------------------------------------------- theme (shares the dashboard's saved choice)
+  const themeBtn = $("theme-btn");
+  function currentTheme() {
+    const set = document.documentElement.getAttribute("data-theme");
+    if (set === "light" || set === "dark") return set;
+    return matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  }
+  function paintThemeBtn() { themeBtn.textContent = currentTheme() === "dark" ? "Light theme" : "Dark theme"; }
+  try {
+    const saved = localStorage.getItem("cs-theme");
+    if (saved === "light" || saved === "dark") document.documentElement.setAttribute("data-theme", saved);
+  } catch (err) { /* no storage: follow the device's theme */ }
+  paintThemeBtn();
+  themeBtn.addEventListener("click", () => {
+    const next = currentTheme() === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem("cs-theme", next); } catch (err) { /* the choice lasts for this visit only */ }
+    paintThemeBtn();
+  });
+  matchMedia("(prefers-color-scheme: light)").addEventListener("change", paintThemeBtn);
+
+  // ---------------------------------------------------------------- sheets (filter and detail)
+  const sheet = $("sheet"), scrim = $("scrim"), page = $("page");
+  let lastOpener = null;
+  function openSheet(kids, opener) {
+    lastOpener = opener ? opener.getAttribute("data-key") : null;
+    $("sheet-in").replaceChildren(...kids);
+    sheet.hidden = false; scrim.hidden = false;
+    page.inert = true;
+    document.body.classList.add("locked");
+    sheet.scrollTop = 0;
+    const f = sheet.querySelector("[data-autofocus]") || sheet.querySelector("button");
+    if (f) f.focus();
+  }
+  function closeSheet() {
+    if (sheet.hidden) return;
+    sheet.hidden = true; scrim.hidden = true;
+    page.inert = false;
+    document.body.classList.remove("locked");
+    const back = lastOpener && document.querySelector('[data-key="' + CSS.escape(lastOpener) + '"]');
+    if (back) back.focus();
+  }
+  scrim.addEventListener("click", closeSheet);
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") closeSheet(); });
+  const sheetHead = (title) => el("div", { class: "head" }, el("h2", { id: "sheet-title", text: title }), el("button", { type: "button", class: "btn", "data-autofocus": true, onclick: closeSheet }, "Close"));
+
+  // ---------------------------------------------------------------- loading, and what to say when it fails
+  let app = null; // the drawn calendar, once a good file is in
+  let refocus = false; // true when the control that had focus is about to be replaced by a message
+  const CONTROLS = ["view-seg", "today-btn", "filter-btn", "desk-controls"];
+  const PROBLEMS = {
+    load: "The calendar file (calendar.json) could not be loaded. Check the connection and try again.",
+    json: "The calendar file (calendar.json) is not valid JSON, so nothing is shown.",
+    shape: "The calendar file (calendar.json) is missing parts this page needs, so nothing is shown.",
+    zone: "The calendar file names a time zone this browser does not know, so nothing is shown.",
+    draw: "The calendar file was read, but the page could not draw it. Nothing is shown rather than something wrong.",
+  };
+  function say(kids) {
+    app = null;
+    closeSheet();
+    CONTROLS.forEach((id) => { $(id).hidden = true; });
+    $("active-filter").hidden = true;
+    $("content").hidden = true;
+    $("msg").replaceChildren(el("div", { class: "msg" }, kids));
+  }
+  function fail(kind, detail) {
+    say([el("h2", { text: "The calendar can't be shown right now" }), el("p", { text: detail || PROBLEMS[kind] }),
+      el("button", { type: "button", class: "btn", "data-key": "retry", onclick: load }, "Try again")]);
+    // "Try again" replaces itself, and a failed redraw removes the control that was used. Focus goes to the new
+    // button, never to nowhere.
+    if (refocus) { const again = document.querySelector('[data-key="retry"]'); if (again) again.focus(); }
+  }
+  function check(data) {
+    if (!data || typeof data !== "object" || Array.isArray(data)) return { kind: "shape" };
+    const v = typeof data.schema_version === "string" ? data.schema_version.match(/^(\d+)\.\d+\.\d+/) : null;
+    if (!v) return { kind: "shape" };
+    if (Number(v[1]) !== SUPPORTED_MAJOR) return { kind: "version", detail: "This page reads version " + SUPPORTED_MAJOR + " of the calendar file. The file says version " + data.schema_version.slice(0, 20) + ", so the page has to be updated before it can show it." };
+    for (const k of ["sources", "groups", "channels", "entries", "next_in_line"]) if (!Array.isArray(data[k])) return { kind: "shape" };
+    const day = /^\d{4}-\d{2}-\d{2}$/;
+    const w = data.window;
+    if (!w || typeof w.from !== "string" || typeof w.to !== "string" || !day.test(w.from) || !day.test(w.to) || w.from > w.to) return { kind: "shape" };
+    const span = (Date.parse(w.to + "T12:00:00Z") - Date.parse(w.from + "T12:00:00Z")) / (24 * HOUR);
+    if (!(span >= 0 && span <= 120)) return { kind: "shape" };
+    if (typeof data.as_of !== "string" || Number.isNaN(Date.parse(data.as_of))) return { kind: "shape" };
+    if (typeof data.time_zone !== "string" || !data.time_zone) return { kind: "shape" };
+    try { new Intl.DateTimeFormat("en-US", { timeZone: data.time_zone }); } catch (err) { return { kind: "zone" }; }
+    return null;
+  }
+  async function load(ev) {
+    refocus = !!ev; // called by "Try again", not by the page opening
+    say([el("p", { text: "Loading the calendar…" })]);
+    let text;
+    try {
+      const res = await fetch("calendar.json", { cache: "no-store" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      text = await res.text();
+    } catch (err) { fail("load"); return; }
+    let data;
+    try { data = JSON.parse(text); } catch (err) { fail("json"); return; }
+    const problem = check(data);
+    if (problem) { fail(problem.kind, problem.detail); return; }
+    try { start(data); } catch (err) { fail("draw"); return; }
+    if (refocus && app) $("filter-btn").focus({ preventScroll: true });
+  }
+
+  // ---------------------------------------------------------------- the calendar
+  function start(DATA) {
+    const TZ = DATA.time_zone;
+    const EASTERN = TZ === "America/New_York";
+    const TZ_SHORT = EASTERN ? "ET" : TZ;
+    const TZ_LONG = (EASTERN ? "Eastern time" : TZ + " time") + (DATA.time_zone_source === "default" ? " (assumed)" : "");
+    const AS_OF = new Date(DATA.as_of); // the file's own "now". Late, Missed and the day shown first all come from it.
+    // The device clock is read once, for two labels: how old the file is, and whether the file's day is still
+    // today on this device. It never decides a status.
+    const NOW_MS = Date.now();
+    const AGE_MS = NOW_MS - AS_OF.getTime();
+    const STALE = AGE_MS > STALE_AFTER_HOURS * HOUR;
+
+    const STATUS = {
+      published: { label: "Published", icon: "i-published", why: "Public, with the real time." },
+      scheduled: { label: "Scheduled", icon: "i-scheduled", why: "Uploaded and set for a time. Gabriel approves every video." },
+      planned: { label: "Planned", icon: "i-planned", why: "Picked or in production; not uploaded yet." },
+      held: { label: "Held", icon: "i-held", why: "Stopped on purpose, with a reason." },
+      late: { label: "Late", icon: "i-late", why: "The slot's time has passed and nothing is public yet. It is not counted as missed yet." },
+      missed: { label: "Missed", icon: "i-missed", why: "The day ended, plus a few hours' grace, with nothing in this slot." },
+      open: { label: "Open slot", icon: "i-open", why: "A slot in the channel's rule with nothing planned for it." },
+      taken_down: { label: "Taken down", icon: "i-taken_down", why: "Was public once, now private or removed." },
+    };
+    const ORDER = ["published", "scheduled", "planned", "held", "late", "missed", "open", "taken_down"];
+    const words = (s) => String(s).replace(/_/g, " ");
+    const cap = (s) => { const w = words(s); return w.charAt(0).toUpperCase() + w.slice(1); };
+    // A status or format this page doesn't know is shown as the file's own word, with a plain square.
+    const statusOf = (st) => STATUS[st] || { label: cap(st), icon: "i-other", why: "A status this page doesn't know yet, shown as the file has it." };
+    const statusClass = (st) => "s-" + (STATUS[st] ? st : "other");
+    const FORMAT = { short: "Short", long: "Long-form", live: "Live stream", post: "Post" };
+    const formatOf = (f) => FORMAT[f] || cap(f);
+    const FORMAT_SHORT = { long: "Long", live: "Live" };
+    const formatShort = (f) => FORMAT_SHORT[f] || formatOf(f);
+    const PLATFORM = { youtube: "YouTube", instagram: "Instagram", tiktok: "TikTok", x: "X" };
+    const platformOf = (p) => PLATFORM[p] || cap(p);
+    const LEDGER = { held_missing_what_if: "Held: the What-If is missing", in_production: "In production", queued: "Queued", planned: "Planned" };
+    const ledgerOf = (s) => (s ? LEDGER[s] || cap(s) : "No status");
+    const SHOW = {
+      all: { label: "Everything", m: "All releases, plans and slots" },
+      attention: { label: "Needs attention", m: "Missed, late, held, waiting for your OK, far from the slot, too soon, over the day's slots" },
+      upcoming: { label: "Upcoming", m: "Scheduled, planned, held, late and open slots" },
+      released: { label: "Released", m: "What is public, and when it went out" },
+    };
+
+    const channels = DATA.channels.filter((c) => c && typeof c.key === "string").map((c) => Object.assign({}, c, {
+      code: c.code || c.key, name: c.name || c.key, status: c.status || "unknown",
+      platforms: Array.isArray(c.platforms) ? c.platforms.filter((p) => p && p.platform) : [],
+    }));
+    const CH = new Map(channels.map((c) => [c.key, c]));
+    const groups = DATA.groups.filter((g) => g && typeof g.id === "string");
+    const GROUP = new Map(groups.map((g) => [g.id, g.label || g.id]));
+    const isTracked = (c) => c.platforms.some((p) => p.tracked && p.tracked !== "none");
+
+    const fmtDay = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" });
+    const fmtTime = new Intl.DateTimeFormat("en-US", { timeZone: TZ, hour: "numeric", minute: "2-digit" });
+    const fmtStamp = new Intl.DateTimeFormat("en-US", { timeZone: TZ, weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+    const fmtLong = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "long", month: "short", day: "numeric" });
+    const fmtWd = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "short" });
+    const fmtMd = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "short", day: "numeric" });
+    const keyDate = (k) => new Date(k + "T12:00:00Z");
+    const addDays = (k, n) => new Date(keyDate(k).getTime() + n * 24 * HOUR).toISOString().slice(0, 10);
+    const TODAY = fmtDay.format(AS_OF); // the day the file was checked, in the file's time zone
+    // That day is called Today only while it is still today on this device, in the file's time zone. After
+    // midnight there, or once the file is old, it is the day checked.
+    const SAME_DAY = fmtDay.format(new Date(NOW_MS)) === TODAY;
+    const IS_TODAY = SAME_DAY && !STALE;
+    const NOW_WORD = IS_TODAY ? "Today" : "Day checked";
+    const T = (iso) => fmtTime.format(new Date(iso));
+    const dayLabel = (k) => fmtLong.format(keyDate(k));
+    const stamp = (d) => fmtStamp.format(d) + " " + TZ_SHORT;
+    const dayRe = /^\d{4}-\d{2}-\d{2}$/;
+    // A source's own date: a full time is shown in the calendar's zone, a bare date as a date, anything else as it is.
+    function readAt(s) {
+      if (typeof s !== "string" || !s) return "";
+      if (dayRe.test(s)) return ", updated " + fmtMd.format(keyDate(s));
+      const ms = Date.parse(s);
+      return Number.isNaN(ms) ? ", " + s : ", read " + stamp(new Date(ms));
+    }
+
+    // Only rows the file holds are drawn. A row for a channel that isn't on the roster, with no usable day or
+    // time, or on a day outside the file's window is left out, so no count includes a row that can't be found.
+    // Nothing is ever added. A slot time that isn't a time is dropped, not the row.
+    const okTime = (s) => typeof s === "string" && !Number.isNaN(Date.parse(s));
+    const inWindow = (k) => k >= DATA.window.from && k <= DATA.window.to;
+    const entries = DATA.entries
+      .filter((e) => e && typeof e.id === "string" && CH.has(e.channel) && typeof e.day === "string" && dayRe.test(e.day) && inWindow(e.day) && okTime(e.at))
+      .map((e) => Object.assign({}, e, { _d: new Date(e.at), slot_at: okTime(e.slot_at) ? e.slot_at : null, flags: Array.isArray(e.flags) ? e.flags : [] }));
+    const days = [];
+    for (let k = DATA.window.from; k <= DATA.window.to; k = addDays(k, 1)) days.push(k);
+
+    function clampWeek(k) { const last = addDays(DATA.window.to, -6); return k < DATA.window.from || last < DATA.window.from ? DATA.window.from : k > last ? last : k; }
+    const state = {
+      view: matchMedia("(min-width: 900px) and (pointer: fine)").matches ? "week" : "agenda",
+      show: "all", group: "all", channels: new Set(),
+      weekStart: clampWeek(addDays(TODAY, -2)), earlierOpen: false, openDays: new Set(), stripLeft: null,
+    };
+    const weekOn = () => state.view === "week" && DESK.matches;
+
+    const pill = (st) => el("span", { class: "pill " + statusClass(st) }, icon(statusOf(st).icon), statusOf(st).label);
+    function dur(mins) {
+      const m = Math.abs(mins), h = Math.floor(m / 60), r = m % 60;
+      return h && r ? h + " h " + r + " min" : h ? h + " h" : r + " min";
+    }
+    const hasOffset = (e) => typeof e.offset_minutes === "number" && Number.isFinite(e.offset_minutes);
+    const far = (e) => hasOffset(e) && Math.abs(e.offset_minutes) > 30;
+    // A scheduled row waits for Gabriel's OK until an approval is recorded: approved, or not needed for that row.
+    const needsOk = (e) => e.status === "scheduled" && !(e.approval && ["approved", "not_needed"].includes(e.approval.state));
+    const timeUnknown = (e) => e.flags.includes("time_unknown");
+    function titleOf(e) {
+      if (e.title && e.title_public !== false) return { text: String(e.title), cls: "" };
+      if (e.title_public === false) return { text: "Title not public yet", cls: " hidden" };
+      if (e.status === "missed") return { text: "Nothing went out", cls: " empty" };
+      if (e.status === "late") return { text: "Nothing public yet", cls: " empty" };
+      if (e.status === "open") return { text: "Nothing planned yet", cls: " empty" };
+      return { text: "No title yet", cls: " empty" };
+    }
+    const timeCell = (e) => (e.all_day ? "Any time" : timeUnknown(e) ? "No time" : T(e.at));
+    const byTime = (a, b) => (!!a.all_day === !!b.all_day ? a._d - b._d || (a.id < b.id ? -1 : 1) : a.all_day ? 1 : -1);
+
+    function inScope(e) {
+      const c = CH.get(e.channel);
+      if (!c) return false;
+      if (state.group !== "all" && c.group !== state.group) return false;
+      if (state.channels.size && !state.channels.has(e.channel)) return false;
+      return true;
+    }
+    const scopedChannels = () => channels.filter((c) => inScope({ channel: c.key }));
+    function visible(e) {
+      if (!inScope(e)) return false;
+      switch (state.show) {
+        case "attention": return ["missed", "late", "held"].includes(e.status) || needsOk(e) || far(e) || e.flags.some((f) => f === "gap_under_8h" || f === "over_cap");
+        case "upcoming": return ["scheduled", "planned", "held", "open", "late"].includes(e.status);
+        case "released": return e.status === "published" || e.status === "taken_down";
+        default: return true;
+      }
+    }
+    function dayStats(k) {
+      const list = entries.filter((e) => e.day === k && inScope(e));
+      const slots = list.filter((e) => e.slot);
+      const posted = slots.filter((e) => e.status === "published").length;
+      const filled = slots.filter((e) => e.status === "scheduled" || e.status === "planned").length;
+      const held = slots.filter((e) => e.status === "held").length;
+      const missed = list.filter((e) => e.status === "missed").length;
+      const late = list.filter((e) => e.status === "late").length;
+      const extra = list.filter((e) => e.status === "published" && !e.slot).length;
+      return { list, slots: slots.length, posted, filled, held, missed, late, extra };
+    }
+    function countText(k, s) {
+      if (!s.slots) return s.extra ? s.extra + " posted, no slots counted" : "nothing due";
+      if (k <= TODAY) return s.posted + " of " + s.slots + " posted" + (s.missed ? " · " + s.missed + " missed" : "") + (s.late ? " · " + s.late + " late" : "");
+      return s.filled + " of " + s.slots + " filled" + (s.held ? " · " + s.held + " held" : "");
+    }
+    const shortCount = (k, s) => (!s.slots ? (s.extra ? s.extra + " out" : "–") : k <= TODAY ? s.posted + "/" + s.slots + " posted" : s.filled + "/" + s.slots + " filled");
+
+    // The third line of a row: only when something is off, or the file carries a note.
+    function exception(e) {
+      const slot = e.slot_at ? T(e.slot_at) : null;
+      const c = CH.get(e.channel);
+      const out = [];
+      let warn = false;
+      if (e.status === "published") {
+        if (e.slot === "long") out.push("Counted as the day's long-form");
+        else if (slot && far(e)) { out.push(slot + " slot · " + dur(e.offset_minutes) + (e.offset_minutes > 0 ? " late" : " early")); warn = true; }
+        if (e.flags.includes("before_counting")) out.push("Before slots started counting" + (c.slot_rule && c.slot_rule.counting_from && dayRe.test(c.slot_rule.counting_from) ? " (" + fmtMd.format(keyDate(c.slot_rule.counting_from)) + ")" : ""));
+        if (e.flags.includes("over_cap")) { out.push("More than the day's slots"); warn = true; }
+        if (e.flags.includes("gap_under_8h")) { out.push("Too soon: " + (typeof e.gap_hours === "number" ? e.gap_hours + " h after the last Short" : "close to the last Short")); warn = true; }
+      } else if (e.status === "scheduled") {
+        const a = e.approval || { state: "unknown" };
+        if (a.state === "approved") out.push("Approved" + (a.by ? " by " + a.by : "") + " · set for " + T(e.at));
+        else if (a.state === "held") { out.push("Set for " + T(e.at) + " · held"); warn = true; }
+        else if (a.state === "not_needed") out.push("Set for " + T(e.at) + " · no approval needed");
+        else { out.push("Set for " + T(e.at) + " · waiting for your OK"); warn = true; }
+        if (e.room_session) out.push("picked by the writers' room");
+      } else if (e.status === "held") { out.push("Held: " + (e.reason || "no reason given")); warn = true; }
+      else if (e.status === "planned") out.push(e.room_session ? "Picked by the writers' room" : "Not uploaded yet");
+      else if (e.status === "late") { out.push(e.slot === "long" ? "The day ended with no long-form · not counted as missed yet" : e.all_day ? "The day ended with nothing out · not counted as missed yet" : "The " + (slot || "slot's") + " slot has passed"); warn = true; }
+      else if (e.status === "missed" && e.title) out.push(e.slot === "long" ? "No long-form went out" : e.all_day ? "Nothing went out that day" : "Nothing went out for the " + (slot || "slot's") + " slot");
+      else if (e.status === "taken_down") out.push("Was public, now private or removed");
+      if (timeUnknown(e)) out.push("Out, time unknown");
+      if (e.note) out.push(String(e.note));
+      return out.length ? { text: out.join(" · "), warn } : null;
+    }
+
+    function row(e) {
+      const c = CH.get(e.channel);
+      const tt = titleOf(e);
+      const ex = exception(e);
+      return el("li", null, el("button", { type: "button", class: "rowbtn", "data-key": "row:" + e.id, "aria-haspopup": "dialog", onclick: (ev) => openDetail(e, ev.currentTarget) },
+        el("span", { class: "t num" + (e.all_day || timeUnknown(e) ? " allday" : ""), text: timeCell(e) }),
+        el("span", { class: "l1" }, el("span", { class: "code", text: c.code }), el("span", { class: "sr", text: c.name + "," }), el("span", { class: "fmt" }, el("span", { class: "fl", text: formatOf(e.format) }), el("span", { class: "fs", text: formatShort(e.format) }))),
+        el("span", { class: "pillcell" }, pill(e.status)),
+        el("span", { class: "title" + tt.cls, text: tt.text }),
+        ex ? el("span", { class: "ex" + (ex.warn ? " warn" : ""), text: ex.text }) : null));
+    }
+
+    function dayBlock(k) {
+      const s = dayStats(k);
+      const list = s.list.filter(visible).sort(byTime);
+      const sec = el("section", { class: "day", id: "day-" + k, "aria-labelledby": "h-" + k });
+      sec.append(el("div", { class: "dayhead" }, el("h2", { id: "h-" + k, text: dayLabel(k) }), k === TODAY ? el("span", { class: "tag", text: NOW_WORD }) : null, el("span", { class: "cnt num", text: countText(k, s) })));
+      const ul = el("ul", { class: "rows" });
+      const opens = list.filter((e) => e.status === "open");
+      list.filter((e) => e.status !== "open").forEach((e) => ul.append(row(e)));
+      if (opens.length) {
+        const label = opens.length + (opens.length === 1 ? " open slot" : " open slots");
+        if (state.openDays.has(k)) {
+          opens.forEach((e) => ul.append(row(e)));
+          ul.append(el("li", { class: "openrow" }, icon("i-open"), el("span", { text: label + " shown" }), el("button", { type: "button", "data-key": "show:" + k, "aria-expanded": "true", text: "Hide", onclick: () => { state.openDays.delete(k); render(); } })));
+        } else {
+          ul.append(el("li", { class: "openrow" }, icon("i-open"),
+            el("span", { text: label + ": " + opens.slice(0, 3).map((e) => CH.get(e.channel).code + " " + (e.all_day ? "long-form" : T(e.at))).join(", ") + (opens.length > 3 ? ", …" : "") }),
+            el("button", { type: "button", "data-key": "show:" + k, "aria-expanded": "false", "aria-label": "Show " + label + " for " + dayLabel(k), text: "Show", onclick: () => { state.openDays.add(k); render(); } })));
+        }
+      }
+      if (!list.length) ul.append(el("li", { class: "empty-day", text: state.show === "all" ? "Nothing for these channels on this day." : "Nothing here matches the filter." }));
+      sec.append(ul);
+      return sec;
+    }
+
+    function strip(keys, onPick) {
+      const wrap = el("div", { class: "strip", role: "group", "aria-label": "Jump to a day" });
+      keys.forEach((k) => {
+        const s = dayStats(k);
+        const now = k === TODAY;
+        wrap.append(el("button", { type: "button", class: "daybtn" + (now ? " now" : "") + (s.missed ? " miss" : ""), "data-key": "strip:" + k, "aria-current": now && IS_TODAY ? "date" : null, "aria-label": dayLabel(k) + (now ? ", " + NOW_WORD.toLowerCase() : "") + ", " + countText(k, s), onclick: () => onPick(k) },
+          el("span", { class: "dw", text: now && IS_TODAY ? "Today" : fmtWd.format(keyDate(k)) }),
+          el("span", { class: "dd num", text: String(keyDate(k).getUTCDate()) }),
+          el("span", { class: "dc num", text: shortCount(k, s) })));
+      });
+      return wrap;
+    }
+
+    function renderAgenda() {
+      const root = $("agenda");
+      const stripEl = strip(days, (k) => { if (k < TODAY) state.earlierOpen = true; render(); requestAnimationFrame(() => scrollToDay(k)); });
+      root.replaceChildren(stripEl);
+      const earlier = days.filter((k) => k < TODAY);
+      if (earlier.length) {
+        const st = earlier.map(dayStats);
+        const out = st.reduce((a, s) => a + s.posted + s.extra, 0), missed = st.reduce((a, s) => a + s.missed, 0);
+        const span = earlier.length === 1 ? fmtMd.format(keyDate(earlier[0])) : fmtMd.format(keyDate(earlier[0])) + " to " + fmtMd.format(keyDate(earlier[earlier.length - 1]));
+        const box = el("div", { class: "earlier", "data-open": state.earlierOpen ? "true" : "false" },
+          el("button", { type: "button", "data-key": "earlier", "aria-expanded": state.earlierOpen ? "true" : "false", onclick: () => { state.earlierOpen = !state.earlierOpen; render(); } },
+            el("span", { class: "caret", "aria-hidden": "true", text: "▸" }),
+            el("strong", { text: "Earlier: " + span }),
+            el("span", { class: "num sub", text: out + " posted · " + missed + " missed" })));
+        if (state.earlierOpen) box.append(el("div", { class: "inner" }, earlier.map(dayBlock)));
+        root.append(box);
+      }
+      days.filter((k) => k >= TODAY).forEach((k) => root.append(dayBlock(k)));
+      // The strip starts with the day before the checked day at its left edge, then stays where it is scrolled.
+      const nowBtn = stripEl.querySelector(".daybtn.now");
+      if (state.stripLeft === null) state.stripLeft = nowBtn ? Math.max(0, nowBtn.offsetLeft - stripEl.offsetLeft - 72) : 0;
+      stripEl.scrollLeft = state.stripLeft;
+      stripEl.addEventListener("scroll", () => { state.stripLeft = stripEl.scrollLeft; }, { passive: true });
+    }
+
+    function renderWeek() {
+      const root = $("weekview");
+      const wk = [0, 1, 2, 3, 4, 5, 6].map((i) => addDays(state.weekStart, i));
+      const shift = (n) => { state.weekStart = clampWeek(addDays(state.weekStart, n)); render(); };
+      // At either end the arrow stays focusable (so focus is never dropped) but does nothing, and says so.
+      const atStart = state.weekStart === clampWeek(DATA.window.from), atEnd = state.weekStart === clampWeek(DATA.window.to);
+      root.replaceChildren(el("div", { class: "weeknav" },
+        el("button", { type: "button", class: "btn", "data-key": "wk-prev", "aria-label": "Earlier week", "aria-disabled": atStart ? "true" : null, onclick: () => { if (!atStart) shift(-7); } }, "‹"),
+        el("strong", { class: "num", text: fmtMd.format(keyDate(wk[0])) + " to " + fmtMd.format(keyDate(wk[6])) }),
+        el("button", { type: "button", class: "btn", "data-key": "wk-next", "aria-label": "Later week", "aria-disabled": atEnd ? "true" : null, onclick: () => { if (!atEnd) shift(7); } }, "›")));
+      const chans = scopedChannels();
+      const active = chans.filter((c) => entries.some((e) => e.channel === c.key && wk.includes(e.day) && visible(e)));
+      const quiet = chans.filter((c) => !active.includes(c) && isTracked(c));
+      const table = el("table", { class: "week" }, el("caption", { class: "sr", text: "Releases by channel and day" }), el("colgroup", null, el("col", { class: "chcol" }), wk.map(() => el("col"))));
+      table.append(el("thead", null, el("tr", null, el("th", { scope: "col", text: "Channel" }), wk.map((k) => { const s = dayStats(k); return el("th", { scope: "col", class: k === TODAY ? "today" : null }, (k === TODAY ? NOW_WORD + ", " : "") + fmtWd.format(keyDate(k)) + " " + keyDate(k).getUTCDate(), el("span", { class: "cnt num", text: countText(k, s) })); }))));
+      const tb = el("tbody");
+      active.forEach((c) => {
+        tb.append(el("tr", null, el("th", { scope: "row", class: "chn" }, el("span", { class: "code", text: c.code }), " ", c.name, el("span", { class: "st", text: (GROUP.get(c.group) || words(c.group || "")) + " · " + words(c.status) })),
+          wk.map((k) => el("td", { class: k === TODAY ? "today" : null }, el("div", { class: "cellitems" },
+            entries.filter((e) => e.channel === c.key && e.day === k && visible(e)).sort(byTime).map((e) =>
+              el("button", { type: "button", class: "mini " + statusClass(e.status), "data-key": "mini:" + e.id, "aria-haspopup": "dialog", title: statusOf(e.status).label + ": " + titleOf(e).text, onclick: (ev) => openDetail(e, ev.currentTarget) },
+                icon(statusOf(e.status).icon),
+                el("span", { class: "mt num", text: e.all_day ? "Long" : timeUnknown(e) ? "?" : T(e.at).replace(":00", "").replace(/\s/g, "") }),
+                far(e) ? el("span", { class: "mo num", text: (e.offset_minutes > 0 ? "+" : "−") + Math.round(Math.abs(e.offset_minutes) / 60) + "h" }) : null,
+                el("span", { class: "sr", text: statusOf(e.status).label }),
+                el("span", { class: "mx", text: e.title && e.title_public !== false ? titleOf(e).text : statusOf(e.status).label }))))))));
+      });
+      if (!active.length) tb.append(el("tr", { class: "quiet" }, el("td", { colspan: "8" }, state.show === "all" ? "Nothing for these channels this week." : "Nothing this week matches the filter.")));
+      if (quiet.length) tb.append(el("tr", { class: "quiet" }, el("td", { colspan: "8" }, "Tracked, nothing to show this week: " + quiet.map((c) => c.name + " (" + words(c.status) + ")").join(", ") + ".")));
+      table.append(tb);
+      root.append(el("div", { class: "gridwrap" }, table));
+    }
+
+    const heldInLedger = (n) => typeof n.ledger_status === "string" && n.ledger_status.startsWith("held");
+    const nextInLine = () => DATA.next_in_line.filter((n) => n && CH.has(n.channel) && inScope({ channel: n.channel }));
+    function renderAfter() {
+      const root = $("after");
+      root.replaceChildren();
+      // Ledger parts with no date. Needs attention keeps only the held ones; Released has none by definition.
+      const nil = state.show === "released" ? [] : nextInLine().filter((n) => state.show !== "attention" || heldInLedger(n));
+      if (nil.length) root.append(el("section", { class: "box", id: "next-in-line", "aria-labelledby": "nil-h" },
+        el("h2", { id: "nil-h", text: (state.show === "attention" ? "Held in the ledger, no date yet" : "Next in line, no date yet") }),
+        el("p", { text: "From the paired ledger. A part gets a row on a day once the ledger dates it or its video is public." }),
+        el("ul", null, nil.map((n) => el("li", null, el("span", { class: "code", text: CH.get(n.channel).code }), el("span", { class: "sr", text: CH.get(n.channel).name + "," }), el("span", { text: n.title || n.ref }), el("span", { class: "m", text: ledgerOf(n.ledger_status) + " in the ledger" }))))));
+
+      // Coverage: the channels nothing reads yet, and the platforms nothing reads on channels that are tracked.
+      const scoped = scopedChannels();
+      const notTracked = scoped.filter((c) => !isTracked(c));
+      const partly = scoped.filter((c) => isTracked(c) && c.platforms.some((p) => !p.tracked || p.tracked === "none"));
+      if (!notTracked.length && !partly.length) return;
+      const seen = new Map();
+      scoped.forEach((c) => c.platforms.forEach((p) => { const o = seen.get(p.platform) || { on: 0, of: 0 }; o.of += 1; if (p.tracked && p.tracked !== "none") o.on += 1; seen.set(p.platform, o); }));
+      const read = [...seen].filter(([, o]) => o.on).map(([p, o]) => platformOf(p) + " on " + o.on + " of " + o.of + (o.of === 1 ? " channel" : " channels"));
+      const unread = [...seen].filter(([, o]) => !o.on).map(([p]) => platformOf(p));
+      const note = (c) => { const st = cap(c.status), n = c.status_note || ""; return !n ? st : n.toLowerCase().startsWith(String(c.status).toLowerCase()) ? n : st + " · " + n; };
+      const box = el("section", { class: "box", id: "not-tracked", "aria-labelledby": "nt-h" },
+        el("h2", { id: "nt-h", text: notTracked.length ? notTracked.length + " of " + scoped.length + (scoped.length === 1 ? " channel isn't" : " channels aren't") + " tracked yet" : "Some platforms aren't tracked yet" }),
+        el("p", { text: "Their releases can't show until a feed reads them. " + (read.length ? "Read today: " + read.join(", ") + ". " : "Nothing is read today. ") + (unread.length ? "Not read on any channel: " + unread.join(", ") + "." : "") }));
+      if (notTracked.length) box.append(el("ul", null, notTracked.map((c) => el("li", null, el("span", { class: "code", text: c.code }), el("span", { text: c.name }), el("span", { class: "m", text: note(c) + (c.platforms.length ? " · " + c.platforms.map((p) => platformOf(p.platform)).join(", ") : "") })))));
+      if (partly.length) box.append(el("h3", { text: "Tracked channels with a platform that isn't" }),
+        el("ul", null, partly.map((c) => el("li", null, el("span", { class: "code", text: c.code }), el("span", { text: c.name }), el("span", { class: "m", text: "not tracked: " + c.platforms.filter((p) => !p.tracked || p.tracked === "none").map((p) => platformOf(p.platform)).join(", ") })))));
+      root.append(box);
+    }
+
+    function renderSummary() {
+      const s = dayStats(TODAY);
+      const sc = entries.filter((e) => inScope(e));
+      const next = sc.filter((e) => e._d > AS_OF && ["scheduled", "planned", "held", "open"].includes(e.status) && !e.all_day).sort(byTime);
+      const nextSame = next.filter((e) => +e._d === +(next[0] || {})._d);
+      const last7 = days.filter((k) => k <= TODAY && k > addDays(TODAY, -7));
+      const missed = sc.filter((e) => e.status === "missed" && last7.includes(e.day)).length;
+      const farN = sc.filter((e) => far(e) && last7.includes(e.day)).length;
+      const held = sc.filter((e) => e.status === "held").length;
+      const heldParts = nextInLine().filter(heldInLedger).length;
+      const waiting = sc.filter(needsOk).length;
+      const tile = (key, l, v, sub, act) => el("button", { type: "button", class: "tile", "data-key": key, onclick: act }, el("span", { class: "l", text: l }), el("span", { class: "v num", text: v }), el("span", { class: "s", text: sub }));
+      $("summary").replaceChildren(
+        tile("t-today", NOW_WORD, s.slots ? s.posted + " of " + s.slots + " posted" : (s.extra ? s.extra + " posted" : "nothing due"), (s.extra && s.slots ? s.extra + " more without a slot · " : "") + (s.late ? s.late + " late" : "nothing late"), () => { state.view = "agenda"; render(); requestAnimationFrame(() => scrollToDay(TODAY)); }),
+        tile("t-next", "Next slot", next.length ? T(next[0].at) + " " + fmtWd.format(keyDate(next[0].day)) : "None", next.length ? [...new Set(nextSame.map((e) => CH.get(e.channel).code))].join(", ") + (waiting ? " · " + waiting + " waiting for your OK" : nextSame.every((e) => e.status === "open") ? " · nothing planned yet" : "") : "no slot left in this window", () => { state.show = "upcoming"; render(); }),
+        tile("t-missed", "Missed, 7 days", String(missed), farN + " more went out far from their slot", () => { state.show = "attention"; state.earlierOpen = true; render(); }),
+        tile("t-held", "Held", String(held + heldParts), held + heldParts ? (held ? held + " on the calendar" : "") + (held && heldParts ? " · " : "") + (heldParts ? heldParts + " in the ledger, no date" : "") : "nothing held", () => {
+          state.show = "attention"; render();
+          const box = $("next-in-line");
+          if (!held && box) requestAnimationFrame(() => box.scrollIntoView({ block: "start", behavior: CALM.matches ? "auto" : "smooth" }));
+        }));
+    }
+
+    function filterParts() {
+      const parts = [];
+      if (state.show !== "all") parts.push(SHOW[state.show].label);
+      if (state.group !== "all") parts.push(GROUP.get(state.group) || state.group);
+      if (state.channels.size) parts.push(state.channels.size + (state.channels.size === 1 ? " channel" : " channels"));
+      return parts;
+    }
+    function renderControls() {
+      $("desk-controls").replaceChildren(
+        el("div", { class: "chips", role: "group", "aria-label": "Show" }, Object.entries(SHOW).map(([k, v]) => el("button", { type: "button", class: "chip", "data-key": "show-" + k, "aria-pressed": state.show === k ? "true" : "false", title: v.m, onclick: () => { state.show = k; render(); } }, v.label))),
+        el("div", { class: "chips", role: "group", "aria-label": "Channel group" },
+          el("button", { type: "button", class: "chip", "data-key": "g-all", "aria-pressed": state.group === "all" ? "true" : "false", onclick: () => { state.group = "all"; render(); } }, "All", el("span", { class: "n num", text: String(channels.length) })),
+          groups.map((g) => el("button", { type: "button", class: "chip", "data-key": "g-" + g.id, "aria-pressed": state.group === g.id ? "true" : "false", onclick: () => { state.group = g.id; render(); } }, GROUP.get(g.id), el("span", { class: "n num", text: String(channels.filter((c) => c.group === g.id).length) })))));
+      const parts = filterParts();
+      const af = $("active-filter");
+      af.hidden = !parts.length;
+      af.replaceChildren(el("span", { text: "Showing: " + parts.join(" · ") }), el("button", { type: "button", "data-key": "clear", text: "Clear", onclick: clearFilters }));
+      const fb = $("filter-btn");
+      fb.replaceChildren(txt("Filter"), parts.length ? el("span", { class: "dot", "aria-hidden": "true" }) : "");
+      fb.classList.toggle("on", !!parts.length);
+      fb.setAttribute("aria-label", parts.length ? "Filter, on: " + parts.join(", ") : "Filter");
+    }
+    function clearFilters() {
+      state.show = "all"; state.group = "all"; state.channels.clear();
+      render();
+      if (!document.activeElement || document.activeElement === document.body) $("filter-btn").focus({ preventScroll: true });
+    }
+
+    function openDetail(e, opener) {
+      try { detail(e, opener); } catch (err) { refocus = true; fail("draw"); }
+    }
+    function detail(e, opener) {
+      const c = CH.get(e.channel);
+      const kv = el("dl", { class: "kv" });
+      const add = (k, v) => { if (v) kv.append(el("dt", { text: k }), el("dd", null, v)); };
+      add("Status", el("span", null, pill(e.status), " ", statusOf(e.status).why));
+      add("Channel", c.code + " · " + c.name);
+      add("Format", formatOf(e.format) + (e.platform && e.platform !== "youtube" ? " on " + platformOf(e.platform) : ""));
+      add("Day", dayLabel(e.day));
+      if (e.slot_at) add("Slot", T(e.slot_at) + " " + TZ_SHORT);
+      else if (e.slot === "long") add("Slot", "The day's long-form (any time)");
+      else if (e.flags.includes("before_counting")) add("Slot", "None: this was before slots started counting");
+      else if (e.flags.includes("over_cap")) add("Slot", "None: the day's slots were already filled");
+      else if (e.format === "live") add("Slot", "None: a live stream never fills a slot");
+      else if (!c.slot_rule) add("Slot", "None: no slots are counted for this channel");
+      if (e.status === "published" || e.status === "taken_down") add("Went public", timeUnknown(e) ? "Time not recorded" : stamp(e._d));
+      if (hasOffset(e)) add("Against the slot", e.offset_minutes === 0 ? "On the minute" : dur(e.offset_minutes) + (e.offset_minutes > 0 ? " late" : " early"));
+      if (e.status === "scheduled") add("Set for", stamp(e._d));
+      if (e.approval) {
+        const a = e.approval, when = a.at && !Number.isNaN(Date.parse(a.at)) ? ", " + stamp(new Date(a.at)) : "";
+        add("Approval", a.state === "approved" ? "Approved" + (a.by ? " by " + a.by : "") + when
+          : a.state === "awaiting" ? "Waiting for your OK. Nothing is published without it."
+          : a.state === "held" ? "Held" + (a.by ? " by " + a.by : "") + when
+          : a.state === "not_needed" ? "No approval needed"
+          : e.status === "scheduled" ? "Not recorded, so it is waiting for your OK. Nothing is published without it." : "Not recorded");
+      } else if (e.status === "scheduled") add("Approval", "Waiting for your OK. Nothing is published without it.");
+      if (e.reason) add("Why held", String(e.reason));
+      if (e.note) add("Note", String(e.note));
+      if (e.ref) add("Ledger", String(e.ref));
+      if (e.flags.includes("gap_under_8h")) add("Too soon", (typeof e.gap_hours === "number" ? e.gap_hours + " h after this channel's previous Short" : "Close to this channel's previous Short") + (c.slot_rule && typeof c.slot_rule.min_gap_hours === "number" ? "; the rule is at least " + c.slot_rule.min_gap_hours + " h." : "."));
+      if (e.flags.includes("over_cap")) add("Over the cap", "More Shorts than the channel's slots that day.");
+      const src = DATA.sources.find((s) => s && s.id === e.source);
+      add("Source", (src ? src.label || src.id : words(e.source || "not stated")) + (src ? readAt(src.as_of) : ""));
+      add("Checked", stamp(AS_OF));
+      const kids = [sheetHead(titleOf(e).text), kv];
+      if (e.room_session && e.room_session.id) {
+        const r = e.room_session;
+        kids.push(el("div", { class: "roomcard" }, el("div", { class: "l", text: "Writers' room" }),
+          el("div", null, "Picked in session ", el("span", { class: "code", text: r.id })),
+          typeof r.points === "number" ? el("div", { text: "Critic's card: " + (typeof r.score_10 === "number" ? r.score_10 + " out of 10 (" + r.points + " of 7); the line is 8" : r.points + " of 7 points") }) : null,
+          r.runner_up ? el("div", { text: "Runner-up: " + r.runner_up }) : null));
+      }
+      if (typeof e.url === "string" && /^https:\/\//.test(e.url) && e.status === "published") {
+        let host = "";
+        try { host = new URL(e.url).hostname; } catch (err) { host = ""; }
+        kids.push(el("a", { href: e.url, target: "_blank", rel: "noopener noreferrer", class: "btn" }, /(^|\.)youtube\.com$|(^|\.)youtu\.be$/.test(host) ? "Open on YouTube" : "Open the link"));
+      }
+      openSheet(kids, opener);
+    }
+
+    function openFilter(opener) {
+      const draft = { show: state.show, group: state.group, channels: new Set(state.channels) };
+      const body = el("div", { class: "sheetbody" });
+      function paint(focusKey) {
+        const key = (k) => ({ "data-fkey": k });
+        const btn = (k, attrs, ...kids) => el("button", Object.assign({ type: "button" }, key(k), attrs), ...kids);
+        body.replaceChildren(
+          el("h3", { id: "f-show", text: "Show" }),
+          el("div", { class: "radio", role: "group", "aria-labelledby": "f-show" }, Object.entries(SHOW).map(([k, v]) => btn("show-" + k, { "aria-pressed": draft.show === k ? "true" : "false", onclick: () => { draft.show = k; paint("show-" + k); } }, v.label, el("span", { class: "m", text: v.m })))),
+          el("h3", { id: "f-group", text: "Group" }),
+          el("div", { class: "chips", role: "group", "aria-labelledby": "f-group" },
+            btn("g-all", { class: "chip", "aria-pressed": draft.group === "all" ? "true" : "false", onclick: () => { draft.group = "all"; paint("g-all"); } }, "All"),
+            groups.map((g) => btn("g-" + g.id, { class: "chip", "aria-pressed": draft.group === g.id ? "true" : "false", onclick: () => { draft.group = g.id; paint("g-" + g.id); } }, GROUP.get(g.id)))),
+          el("h3", { id: "f-ch", text: "Channels" + (draft.channels.size ? " (" + draft.channels.size + " picked)" : " (all)") }),
+          el("div", { class: "chlist", role: "group", "aria-labelledby": "f-ch" }, channels.filter((c) => draft.group === "all" || c.group === draft.group).map((c) => btn("c-" + c.key, { "aria-pressed": draft.channels.has(c.key) ? "true" : "false", onclick: () => { if (draft.channels.has(c.key)) draft.channels.delete(c.key); else draft.channels.add(c.key); paint("c-" + c.key); } },
+            el("span", { class: "box2", "aria-hidden": "true", text: draft.channels.has(c.key) ? "✓" : "" }), el("span", { class: "code", text: c.code }),
+            el("span", null, c.name, el("span", { class: "m", text: words(c.status) + (isTracked(c) ? "" : " · not tracked yet") }))))),
+          el("div", { class: "sheetfoot" },
+            btn("clear", { class: "btn", onclick: () => { draft.show = "all"; draft.group = "all"; draft.channels.clear(); paint("clear"); } }, "Clear"),
+            btn("apply", { class: "btn on", onclick: () => { state.show = draft.show; state.group = draft.group; state.channels = new Set([...draft.channels].filter((k) => draft.group === "all" || (CH.get(k) || {}).group === draft.group)); closeSheet(); render(); } }, "Show results")));
+        // Repainting replaces the buttons, so focus goes back to the one that was just used.
+        if (focusKey) { const n = body.querySelector('[data-fkey="' + CSS.escape(focusKey) + '"]'); if (n) n.focus({ preventScroll: true }); }
+      }
+      paint(null);
+      openSheet([sheetHead("Filter"), body], opener);
+    }
+
+    function scrollToDay(k) {
+      const n = $("day-" + k);
+      if (!n) return;
+      const off = DESK.matches ? $("top").offsetHeight : 0;
+      window.scrollTo({ top: n.getBoundingClientRect().top + window.scrollY - off - 6, behavior: CALM.matches ? "auto" : "smooth" });
+    }
+    function goToday() {
+      if (weekOn()) { state.weekStart = clampWeek(addDays(TODAY, -2)); render(); }
+      else scrollToDay(TODAY);
+    }
+    function setView(v) { state.view = v; render(); }
+
+    // A row that can't be drawn may sit in a folded part and only come up on a later tap. Any redraw that fails
+    // ends in the same plain message as a first draw that fails, never in a blank page.
+    function render() {
+      try { draw(); } catch (err) { refocus = true; fail("draw"); }
+    }
+    function draw() {
+      const focusKey = document.activeElement && document.activeElement.getAttribute ? document.activeElement.getAttribute("data-key") : null;
+      $("v-agenda").setAttribute("aria-pressed", state.view === "agenda" ? "true" : "false");
+      $("v-week").setAttribute("aria-pressed", state.view === "week" ? "true" : "false");
+      const week = weekOn();
+      $("agenda").hidden = week;
+      $("weekview").hidden = !week;
+      renderControls();
+      renderSummary();
+      if (week) renderWeek(); else renderAgenda();
+      renderAfter();
+      document.documentElement.style.setProperty("--hdr", $("top").offsetHeight + "px");
+      if (focusKey) { const n = document.querySelector('[data-key="' + CSS.escape(focusKey) + '"]'); if (n) n.focus({ preventScroll: true }); }
+    }
+
+    // How old the file is. Said plainly when it is more than 26 hours old, because every status is as of then.
+    function ageText(ms) {
+      if (!(ms >= 0)) return "";
+      const mins = Math.floor(ms / 60000), hours = Math.floor(ms / HOUR), dys = Math.floor(ms / (24 * HOUR));
+      if (mins < 1) return "just now";
+      if (mins < 90) return mins + (mins === 1 ? " minute ago" : " minutes ago");
+      if (hours < 48) return hours + " hours ago";
+      return dys + " days ago";
+    }
+    const age = ageText(AGE_MS);
+    const fresh = $("fresh");
+    const facts = channels.length + (channels.length === 1 ? " channel" : " channels") + " · times are " + TZ_LONG;
+    if (STALE) {
+      fresh.className = "fresh stale";
+      fresh.replaceChildren(icon("i-late"), el("span", null, el("strong", { text: "Out of date. " }),
+        "Last checked " + stamp(AS_OF) + (age ? ", " + age : "") + ". Everything here is as it stood then: later uploads are missing, and Late, Missed and Open have not moved since. " + facts + "."));
+    } else {
+      fresh.className = "fresh";
+      fresh.replaceChildren(txt("Checked " + stamp(AS_OF) + (age ? " (" + age + ")" : "") + (IS_TODAY ? "" : ". Late, Missed and Open are as they stood then") + " · " + facts));
+    }
+    $("today-btn").textContent = NOW_WORD;
+    $("legend").replaceChildren(...ORDER.filter((k) => k !== "taken_down" || entries.some((e) => e.status === "taken_down")).map((k) => pill(k)), el("span", { text: "Each status is a word and a shape, never colour alone." }));
+
+    app = { render, openFilter, goToday, setView };
+    $("msg").replaceChildren();
+    $("content").hidden = false;
+    CONTROLS.forEach((id) => { $(id).hidden = false; });
+    render();
+  }
+
+  // The header's buttons are in the page from the start; they act on whichever calendar is drawn.
+  $("v-agenda").addEventListener("click", () => { if (app) app.setView("agenda"); });
+  $("v-week").addEventListener("click", () => { if (app) app.setView("week"); });
+  $("filter-btn").addEventListener("click", (ev) => { if (app) app.openFilter(ev.currentTarget); });
+  $("today-btn").addEventListener("click", () => { if (app) app.goToday(); });
+  window.addEventListener("resize", () => document.documentElement.style.setProperty("--hdr", $("top").offsetHeight + "px"));
+  DESK.addEventListener("change", () => { if (app) app.render(); });
+
+  load();
+})();
+</script>
+</body>
+</html>

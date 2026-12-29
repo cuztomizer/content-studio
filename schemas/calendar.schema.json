@@ -1,0 +1,297 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/cuztomizer/content-studio/schemas/calendar.schema.json",
+  "title": "Release calendar (calendar.json), contract 1.x",
+  "description": "The read-only release calendar that scripts/release_calendar.py builds into docs/calendar.json, and that the console and Marketiz read. Semver: a new optional field is a minor version, a renamed or removed field is a major one. Readers ignore fields they don't know and refuse a major version they don't know. Objects accept extra fields, so a reader's own fields (a workspace id, a private overlay) fit. Rules: docs/RELEASE_CALENDAR_AND_WRITERS_ROOM_DETAILS.md, section A.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "as_of",
+    "time_zone",
+    "window",
+    "sources",
+    "groups",
+    "channels",
+    "entries",
+    "next_in_line"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "schema_version": {
+      "description": "Semver. The first number is always the major, with no 0.x exception. This schema covers major 1.",
+      "type": "string",
+      "pattern": "^1\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+    },
+    "as_of": {
+      "description": "The builder's now, in UTC. Screens show 'checked <as_of>' and never use the device clock to decide Late or Missed.",
+      "$ref": "#/$defs/utc_time"
+    },
+    "time_zone": {
+      "description": "Any IANA zone. day and window are dates in this zone. content-studio's own file is America/New_York.",
+      "type": "string",
+      "minLength": 1
+    },
+    "time_zone_source": {
+      "description": "Optional: lets a screen say the zone was assumed.",
+      "type": "string",
+      "enum": ["workspace", "default"]
+    },
+    "window": {
+      "type": "object",
+      "required": ["from", "to"],
+      "additionalProperties": true,
+      "properties": {
+        "from": { "$ref": "#/$defs/local_date" },
+        "to": { "$ref": "#/$defs/local_date" }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/source" }
+    },
+    "groups": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/group" }
+    },
+    "channels": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/channel" }
+    },
+    "entries": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/entry" }
+    },
+    "next_in_line": {
+      "description": "Ledger parts with no date yet.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/next_in_line" }
+    }
+  },
+  "$defs": {
+    "utc_time": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?Z$"
+    },
+    "local_date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "source": {
+      "type": "object",
+      "required": ["id", "label"],
+      "additionalProperties": true,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "label": { "type": "string" },
+        "as_of": {
+          "description": "When this source was read or last updated, as the source states it.",
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "group": {
+      "description": "A theme, never an account.",
+      "type": "object",
+      "required": ["id", "label"],
+      "additionalProperties": true,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "label": { "type": "string" }
+      }
+    },
+    "channel": {
+      "type": "object",
+      "required": ["key", "code", "name", "group", "status", "status_note", "platforms", "slot_rule"],
+      "additionalProperties": true,
+      "properties": {
+        "key": { "type": "string", "minLength": 1 },
+        "code": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "group": { "type": "string" },
+        "status": { "type": "string", "minLength": 1 },
+        "status_note": { "type": "string" },
+        "platforms": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["platform", "tracked"],
+            "additionalProperties": true,
+            "properties": {
+              "platform": { "type": "string", "minLength": 1 },
+              "tracked": { "type": "string", "enum": ["public_feed", "api", "none"] }
+            }
+          }
+        },
+        "slot_rule": {
+          "description": "The slot rule in force on as_of's day. When none covers that day, the nearest one counted inside the window. null when no slots are counted for the channel in the window.",
+          "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/slot_rule" }]
+        },
+        "youtube_channel_id": {
+          "description": "Optional: the public YouTube channel id. A private reader links its own YouTube connection by this id alone.",
+          "type": ["string", "null"],
+          "pattern": "^UC[A-Za-z0-9_-]{22}$"
+        }
+      }
+    },
+    "slot_rule": {
+      "type": "object",
+      "required": ["short_slots_local", "long_per_day", "min_gap_hours"],
+      "additionalProperties": true,
+      "properties": {
+        "short_slots_local": {
+          "description": "Short slots as HH:MM in time_zone. short-1 is the first, short-2 the second.",
+          "type": "array",
+          "items": { "type": "string", "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$" }
+        },
+        "long_per_day": { "type": "integer", "minimum": 0 },
+        "min_gap_hours": { "type": ["number", "null"], "minimum": 0 },
+        "counting_from": {
+          "description": "The first day slots were counted for this channel.",
+          "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/local_date" }]
+        },
+        "reason": { "type": ["string", "null"] }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "required": ["id", "channel", "format", "status", "day", "at", "source"],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "description": "An open string. content-studio writes yt:<video id> once public, slot:<channel>:<date>:<slot>, or plan:<ref>. Marketiz adds mk: ids.",
+          "type": "string",
+          "minLength": 1
+        },
+        "channel": { "type": "string", "minLength": 1 },
+        "platform": {
+          "description": "Optional.",
+          "type": ["string", "null"],
+          "enum": ["youtube", "instagram", "tiktok", "x", null]
+        },
+        "format": {
+          "description": "post is anything that isn't a video.",
+          "type": "string",
+          "enum": ["short", "long", "live", "post"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["published", "scheduled", "planned", "held", "late", "missed", "open", "taken_down"]
+        },
+        "day": {
+          "description": "The date, in time_zone, that the entry belongs to.",
+          "$ref": "#/$defs/local_date"
+        },
+        "at": {
+          "description": "UTC: when it went public, is set for, or the slot time.",
+          "$ref": "#/$defs/utc_time"
+        },
+        "all_day": {
+          "description": "True for the day's long-form slot, which has no set time.",
+          "type": ["boolean", "null"]
+        },
+        "slot": {
+          "description": "short-1, short-2 (and so on), long, or null.",
+          "type": ["string", "null"],
+          "pattern": "^(short-[1-9][0-9]*|long)$"
+        },
+        "slot_at": {
+          "description": "The slot's UTC time.",
+          "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/utc_time" }]
+        },
+        "offset_minutes": {
+          "description": "Minutes from the slot. Positive is late, negative is early.",
+          "type": ["integer", "null"]
+        },
+        "title": {
+          "description": "The public file sets the title to null when title_public is false.",
+          "type": ["string", "null"]
+        },
+        "title_public": { "type": ["boolean", "null"] },
+        "video_id": {
+          "description": "Only once the video is public.",
+          "type": ["string", "null"]
+        },
+        "url": {
+          "description": "Only once the video is public.",
+          "type": ["string", "null"]
+        },
+        "fp": {
+          "description": "The first 16 hex characters of sha256(video id), for joining private rows without exposing them.",
+          "type": ["string", "null"],
+          "pattern": "^[0-9a-f]{16}$"
+        },
+        "source": {
+          "description": "An open string. content-studio writes youtube_public, slot_rule or ledger. Private readers add youtube_studio; Marketiz adds marketiz, by_hand and youtube_api. Readers show a source they don't know as it is.",
+          "type": "string",
+          "minLength": 1
+        },
+        "flags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["gap_under_8h", "over_cap", "before_counting", "time_unknown"]
+          }
+        },
+        "gap_hours": {
+          "description": "With gap_under_8h: hours since the channel's previous Short.",
+          "type": ["number", "null"],
+          "minimum": 0
+        },
+        "approval": {
+          "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/approval" }]
+        },
+        "reason": {
+          "description": "The hold reason.",
+          "type": ["string", "null"]
+        },
+        "note": {
+          "description": "A free note.",
+          "type": ["string", "null"]
+        },
+        "ref": {
+          "description": "The ledger id.",
+          "type": ["string", "null"]
+        },
+        "room_session": {
+          "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/room_session" }]
+        }
+      }
+    },
+    "approval": {
+      "type": "object",
+      "required": ["state"],
+      "additionalProperties": true,
+      "properties": {
+        "state": {
+          "type": "string",
+          "enum": ["awaiting", "approved", "held", "not_needed", "unknown"]
+        },
+        "by": { "type": ["string", "null"] },
+        "at": { "type": ["string", "null"] }
+      }
+    },
+    "room_session": {
+      "description": "The writers' room session that picked the entry. The public file drops runner_up until release.",
+      "type": "object",
+      "required": ["id"],
+      "additionalProperties": true,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "points": { "type": ["integer", "null"], "minimum": 0, "maximum": 7 },
+        "score_10": { "type": ["number", "null"], "minimum": 0, "maximum": 10 },
+        "runner_up": { "type": ["string", "null"] }
+      }
+    },
+    "next_in_line": {
+      "type": "object",
+      "required": ["channel", "ref"],
+      "additionalProperties": true,
+      "properties": {
+        "channel": { "type": "string", "minLength": 1 },
+        "ref": { "type": "string", "minLength": 1 },
+        "title": { "type": ["string", "null"] },
+        "ledger_status": { "type": ["string", "null"] }
+      }
+    }
+  }
+}
