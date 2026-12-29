@@ -20,8 +20,8 @@ concurrency:
 
 jobs:
   rebuild:
-    # A refresh that failed left docs/data.json as it was, so there is nothing new to build from.
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    # No check of how the refresh ended: it pushes docs/data.json before its console step, so a run that
+    # failed may still have new data. When nothing changed, the build gives the same bytes and nothing is committed.
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

@@ -53,9 +53,12 @@ class RebuildCalendarWorkflowTests(unittest.TestCase):
             "  workflow_dispatch:",
         ])
 
-    def test_it_only_builds_after_a_refresh_that_succeeded(self):
-        self.assertIn("    if: github.event_name == 'workflow_dispatch' || "
-                      "github.event.workflow_run.conclusion == 'success'", self.lines)
+    def test_it_rebuilds_after_every_refresh_whatever_its_result(self):
+        # The refresh pushes docs/data.json and only then feeds the console. If that later step fails, the run
+        # counts as failed although the data is new, so a rule that waits for success would skip the rebuild.
+        # A refresh that changed nothing costs nothing: the same inputs give the same bytes and no commit.
+        self.assertFalse([line for line in self.lines if line.strip().startswith("if:")])
+        self.assertNotIn("conclusion", self.text)
 
     def test_its_only_permission_is_writing_repository_contents(self):
         self.assertEqual(top_level_block(self.lines, "permissions"), ["  contents: write"])
