@@ -2,6 +2,10 @@
 
 On Dec 19, 2026, Gabriel locked the interim setup for how the studio runs and learns. It is meant to last for months, until Marketiz is deployed in production.
 
+## Build brief rule
+
+Every build reads only its own `channels/<lane>/LANE.md`, and every build brief points only to that file. **Cross-lane assets are forbidden.** The only exceptions are those written in the lane's own file: clean comic panels that Multiverse What Ifs reuses from Comics Lane Truth captures, and the approved English picture that Multiverso mirrors.
+
 ## Overview
 
 ```
