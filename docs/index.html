@@ -242,7 +242,7 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 <body>
 <header><div class="bar">
   <div class="logo"><span>Content Studio</span> · Observability</div>
-  <nav><a href="#monetization">Monetization</a><a href="#revenue">RPM &amp; Revenue</a><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#competition">3-vs-1 Eval</a><a href="#evals">Tests &amp; Evals</a><a href="#skills">Skills</a></nav>
+  <nav><a href="#active-work">Active Work</a><a href="#monetization">Monetization</a><a href="#revenue">RPM &amp; Revenue</a><a href="#channels">Channels</a><a href="#analytics">Analytics</a><a href="#videos">Videos</a><a href="#pipeline">Production Line</a><a href="#competition">3-vs-1 Eval</a><a href="#evals">Tests &amp; Evals</a><a href="#skills">Skills</a></nav>
   <div class="spacer"></div>
   <a href="https://github.com/cuztomizer/content-studio" target="_blank" rel="noopener">Repo ↗</a>
   <a href="calendar.html">Release Calendar</a>
@@ -250,6 +250,15 @@ footer{max-width:1280px;margin:30px auto;padding:16px 20px;color:var(--muted);fo
 </div></header>
 <main>
   <section class="kpis" id="kpis"></section>
+
+  <section id="active-work-section" hidden>
+    <h2 id="active-work">Active Work &amp; Status <small id="activeWorkAsOf"></small></h2>
+    <div class="note" id="activeWorkNote"></div>
+    <div class="tablewrap"><table id="activeWorkTable">
+      <thead><tr><th>Project</th><th>Channel</th><th>Status</th><th>Details</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
 
   <h2 id="monetization">YouTube Monetization Goals <small>each YouTube channel scored separately</small></h2>
   <div class="note" id="monBasis"></div>
@@ -552,6 +561,16 @@ function render(){
     ['Last Refreshed', '<span style="font-size:1rem">'+esc(D.refreshed)+'</span>', 'live snapshot'],
   ].map(([l,v,s])=>'<div class="kpi"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
 
+  const AW=D.active_work;
+  if(AW && Array.isArray(AW.items)){
+    document.getElementById('active-work-section').hidden=false;
+    document.getElementById('activeWorkAsOf').textContent='as of '+AW.as_of;
+    document.getElementById('activeWorkNote').textContent=AW.note||'';
+    document.querySelector('#activeWorkTable tbody').innerHTML=AW.items.map(w=>
+      '<tr><td class="t" style="white-space:normal;min-width:180px"><b>'+esc(w.title)+'</b></td><td style="white-space:normal">'+esc(w.channel)+'</td><td><span class="badge b-onboard">'+esc(w.status)+'</span></td><td style="white-space:normal;min-width:220px">'+esc(w.details)+'</td></tr>'
+    ).join('');
+  }
+
   renderMonetization();
   renderRevenue();
 
@@ -560,6 +579,7 @@ function render(){
     const mode = c.production_mode==='four_station_production_line' ? ['b-line','4-station line'] : (c.production_mode==='self_contained' ? ['b-solo','Self-contained'] : null);
     return '<div class="card"><div class="card-head"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||c.platform)+'</div>'+(mode?'<span class="badge '+mode[0]+'">'+mode[1]+'</span>':'')+'</div><span class="badge '+b+'">'+esc(c.status)+'</span></div>'
       +'<div class="stats"><div><b>'+fmt(c.subscribers)+'</b><span>Subscribers</span></div><div><b>'+fmt(c.total_views)+'</b><span>Total views</span></div><div><b>'+fmt(c.video_count)+'</b><span>Videos</span></div></div>'
+      +(()=>{const latest=D.videos.filter(v=>v.channel_slug===c.slug).slice().sort((a,b)=>((b.published||'')+' '+(b.published_time||'')).localeCompare((a.published||'')+' '+(a.published_time||'')))[0];return latest?'<div class="meta"><b>Latest upload:</b> <a href="'+esc(latest.url)+'" target="_blank" rel="noopener">'+esc(latest.title)+'</a> · '+fmt(latest.views)+' views'+(latest.published?' · '+esc(latest.published):'')+'</div>':'';})()
       +'<div class="meta"><b>Platform:</b> '+esc(c.platform)+(c.joined?' · <b>Joined:</b> '+esc(c.joined):'')+'</div>'
       +'<div class="meta"><b>Schedule:</b> '+esc(c.schedule)+'</div>'
       +'<div class="meta"><b>Approval:</b> '+esc(c.approval)+'</div>'
@@ -767,7 +787,7 @@ function setupAnalytics(){
   renderAnalytics();
 }
 
-function chanUploads(slug){ return AN().uploads.filter(u=>slug==='all'||u.channel_slug===slug).sort((a,b)=>a.published_at_et.localeCompare(b.published_at_et)); }
+function chanUploads(slug){ return AN().uploads.filter(u=>u.published_at_et&&(slug==='all'||u.channel_slug===slug)).sort((a,b)=>a.published_at_et.localeCompare(b.published_at_et)); }
 
 function renderAnalytics(){
   const A=AN(); if(!A || typeof Chart==='undefined') return;
