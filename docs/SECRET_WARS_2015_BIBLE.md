@@ -191,7 +191,7 @@ One complete story per Comics Lane Truth Short, usually one issue. Cite the issu
 ### #7 — King of the Dead
 
 - The Prophet unmasks as **Maximus** and marches on Castle Doom.
-- Sinister turns on Madelyne Pryor; **Holocaust** kills Sinister by decapitating him, then brings his head to Apocalypse.
+- Sinister turns on Madelyne Pryor; **Holocaust** decapitates Sinister, then brings his still-living head to Apocalypse.
 - Franklin, on Galactus's hand, watches Doomgard arrive. Jane Foster turns much of the Thor Corps against Doom.
 - Maestro joins with his Worldbreakers.
 - The two Reeds use the battle as cover to steal "the most valuable thing left from the Multiverse."
