@@ -13,7 +13,7 @@
     "as_of": "2026-12-30",
     "phone_verified": false,
     "max_upload_minutes_until_verified": 15,
-    "custom_thumbnails": "check in Studio"
+    "custom_thumbnails": "No"
   },
   "fandoms": [
     "Marvel",
@@ -41,7 +41,15 @@
     "subscribe_cta": false
   },
   "allow_cta": false,
-  "forbidden_phrases": [],
+  "forbidden_phrases": [
+    "face my displeasure",
+    "Subscribe... or face my displeasure",
+    "enfrenta mi ira",
+    "Suscríbete... o enfrenta mi ira.",
+    "Subscribe to Crossover Clash... for the next clash.",
+    "like and subscribe",
+    "subscribe now"
+  ],
   "cadence": {
     "shorts_per_day": 2,
     "min_hours_between_shorts": 8,
@@ -60,8 +68,18 @@
     "living_scene": true
   },
   "video": {
-    "resolution": "1920x1080",
-    "fps": 30
+    "format": "short",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "aspect": "9:16",
+    "widescreen_framing": "full_bleed_9x16_subject_centered",
+    "forbid_letterbox": true,
+    "forbid_blurred_bars": true,
+    "captions_optional": true,
+    "caption_margins": {
+      "left": 90,
+      "right": 90
+    }
   },
   "first_planned_upload": {
     "name": "Doom Library New Year's Eve ambience",
@@ -79,7 +97,8 @@
     "description_hashtags_max": 5,
     "thumbnail_style": "photoreal",
     "thumbnail_text_allowed": false,
-    "custom_thumbnail_required_where_supported": true
+    "custom_thumbnail_required_where_supported": true,
+    "shorts_thumbnail_desktop_safe_margin_pct": 18
   },
   "voices": {
     "require_spoken_voices": false,
@@ -91,7 +110,8 @@
     "require_audio_qa_pass": true,
     "soft_fire_sound": true,
     "forbid_loop_seams": true,
-    "forbid_volume_spikes": true
+    "forbid_volume_spikes": true,
+    "music_source": "original_royalty_free_or_youtube_audio_library"
   },
   "dub_rules": {
     "require_pinned_source_video": false
@@ -114,12 +134,17 @@
   },
   "assets": {
     "copyrighted_storage": "OneDrive",
-    "allow_copyrighted_assets_in_public_repo": false
+    "allow_copyrighted_assets_in_public_repo": false,
+    "allow_commercial_film_or_tv_footage": false,
+    "characters": "original_renders_or_animations",
+    "environments": "original_or_royalty_free"
   },
   "safety": {
     "paid_credits_require_quote_and_owner_approval": true,
     "stop_live_streams": false,
-    "delete_or_unlist_live_video_requires_explicit_order": true
+    "delete_or_unlist_live_video_requires_explicit_order": true,
+    "default_runway_spend": 0,
+    "paid_credits_policy": "Zero Runway spend by default. Use Runway or any paid credits only when Gabriel explicitly orders it for a specific job after a price quote; never on a bot's own initiative, including for fixes."
   },
   "approval": {
     "require_owner_hero_scene_approval": true,
@@ -130,5 +155,12 @@
     "max_shorts_per_day": 2,
     "min_hours_between_shorts": 8,
     "target_longform_per_day": 1
+  },
+  "rendering": {
+    "command_prefix": "flock /workspace/clipper/RENDER.lock nice -n 10 ffmpeg -threads 2",
+    "lock_file": "/workspace/clipper/RENDER.lock",
+    "nice": 10,
+    "threads": 2,
+    "applies_to": "all renders"
   }
 }

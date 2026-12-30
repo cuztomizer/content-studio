@@ -319,8 +319,8 @@
    "code": "MS",
    "name": "Mythic Sanctums",
    "group": "ambience",
-   "status": "planned",
-   "status_note": "Not created yet",
+   "status": "launching",
+   "status_note": "Created Dec 29, 2026. Not phone-verified; 15-minute upload cap until verified.",
    "platforms": [
     {
      "platform": "youtube",
@@ -328,7 +328,7 @@
     }
    ],
    "slot_rule": null,
-   "youtube_channel_id": null
+   "youtube_channel_id": "UC4zyA8S7wMrKRcPCIY2ljsA"
   },
   {
    "key": "flipped-classics",
@@ -2750,17 +2750,17 @@
   },
   {
    "id": "work:mwi-doom-library-nye",
-   "channel": "multiverse-what-ifs",
+   "channel": "mythic-sanctums",
    "platform": "youtube",
    "format": "long",
    "status": "planned",
    "day": "2026-12-30",
    "at": "2026-12-31T04:59:00Z",
    "all_day": true,
-   "slot": "long",
+   "slot": null,
    "slot_at": null,
    "offset_minutes": null,
-   "title": "Doom Library New Year's Eve Ambience (4 hours)",
+   "title": "Doom Library New Year's Eve Ambience (3h20m)",
    "title_public": true,
    "video_id": null,
    "url": null,

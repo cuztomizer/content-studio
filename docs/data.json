@@ -7112,13 +7112,13 @@
     }
    },
    {
-    "title": "Doom Library New Year's Eve Ambience (4 hours)",
-    "channel": "Multiverse What Ifs",
+    "title": "Doom Library New Year's Eve Ambience (3h20m)",
+    "channel": "Mythic Sanctums",
     "status": "Fixing preview",
     "details": "Planned for Dec 30, 2026. The preview is being fixed because Iron Man appears transparent while flying down to his chair; Thor's entrance is being checked too. Awaiting approval before the full render.",
     "calendar": {
      "id": "mwi-doom-library-nye",
-     "channel": "multiverse-what-ifs",
+     "channel": "mythic-sanctums",
      "day": "2026-12-30",
      "format": "long",
      "status": "planned"

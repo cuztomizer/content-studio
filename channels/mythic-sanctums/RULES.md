@@ -39,8 +39,26 @@ These are the canonical rules for Mythic Sanctums builders and for the independe
 ## Hero scene and production limits
 
 - **Hero scene first.** Show Gabriel the hero scene and get his approval before animating or rendering the full video.
-- **No paid credits without approval.** Never spend paid credits (Runway, ElevenLabs or any other paid generation) unless Gabriel has approved that specific spend after receiving a price quote. Retries and regenerations need approval too if they go beyond the approved quote.
+- **Zero Runway spend by default.** The default is **zero Runway spend**. Use Runway or any other paid credits only when Gabriel explicitly orders it for a specific job, after receiving a price quote. Never use paid credits on a bot's own initiative, including for fixes, retries or regenerations.
+- **Visual sources.** No commercial film or TV footage. Characters must be original renders or animations. Environments must also be original or royalty-free.
 - **Assets.** Store copyrighted assets, including character artwork, generated scenes featuring copyrighted characters, videos, thumbnails and QA frame captures, in OneDrive. Never commit them to this public repository. Only text documentation belongs here.
+
+## Rendering
+
+All renders, including previews, fixes and full-length videos, must use the shared render lock: `flock /workspace/clipper/RENDER.lock nice -n 10 ffmpeg -threads 2 ...`. Only one heavy render runs at a time.
+
+## Video formats
+
+### Long-form
+
+- 1920x1080, 16:9, 30 fps.
+
+### Shorts
+
+- 1080x1920, 30 fps, 100% full-bleed 9:16, with the subject centered.
+- No letterboxing, pillarboxing or blurred bars. Compose or reframe the scene for vertical viewing so the subject remains centered.
+- All character animation, source, approval and QA rules in this file apply to Shorts.
+- Shorts thumbnails follow the same photoreal, zero-text rule; see the [publish checklist](../../docs/PUBLISH_CHECKLIST.md).
 
 ## Character animation
 
@@ -68,7 +86,7 @@ Sitting and standing are also gradual, continuous actions with stable hair, face
 
 ## Voice settings
 
-- No narrator, host or character dialogue by default. Use ambient sound and soft music.
+- No narrator, host or character dialogue by default. Use ambient sound and soft music. Use only original or royalty-free audio, or YouTube Audio Library tracks, for music and ambient sound.
 - Fire sound is soft and gentle, never harsh, sharp or piercing.
 - If speech is ever added with approval, follow the studio narrator lock (`docs/NARRATOR_VOICE_LOCK.md` on branches that contain it). It does not add narration to this channel.
 
@@ -118,7 +136,7 @@ Never auto-publish.
 - Titles are 40 characters or fewer, with no hashtags. Put 3 to 5 niche hashtags at the bottom of the description.
 - Thumbnails are **photoreal with zero text**: no words, letters, numbers, badges or text overlays.
 - A custom thumbnail is mandatory for every upload wherever the channel allows it. Follow the [mandatory publish checklist](../../docs/PUBLISH_CHECKLIST.md) and run `scripts/preflight_check.py`. The checklist's capability table is the source for thumbnail support; `mythic-sanctums` is registered there, and the preflight script reads that table.
-- Unverified channels may not allow custom thumbnails. Prepare the thumbnail anyway and check YouTube Studio. If Studio accepts an uploaded thumbnail, upload it. If it does not, follow the checklist and record exactly what Studio showed. Once the channel is phone-verified, update the checklist and [phone-verification map](../../wiki/channel-phone-map.md), and upload the prepared thumbnail. Do not start phone verification unless Gabriel asks.
+- Unverified channels may not allow custom thumbnails. As of Dec 30, 2026, the publish checklist records this channel as not phone-verified. Prepare the thumbnail anyway. While the checklist says **No**, use YouTube's available fallback and record the reason as the checklist requires. Once the channel is phone-verified, update the checklist and [phone-verification map](../../wiki/channel-phone-map.md), and upload the prepared thumbnail. Do not start phone verification unless Gabriel asks.
 - **The planned 3 hour 20 minute upload exceeds the 15-minute limit of an unverified channel.** Do not upload it until the channel is phone-verified or Gabriel explicitly decides otherwise. Do not silently shorten it.
 - Before uploading, confirm the destination is Mythic Sanctums (`UC4zyA8S7wMrKRcPCIY2ljsA`) on Gabriel's personal Google account.
 - Never mark a publish done until the thumbnail requirement is satisfied and the publish report passes.

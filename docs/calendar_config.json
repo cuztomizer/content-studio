@@ -361,11 +361,11 @@
    "code": "MS",
    "name": "Mythic Sanctums",
    "group": "ambience",
-   "status": "planned",
-   "status_as_of": "2026-12-27",
-   "status_source": "Roster in the calendar design (docs/RELEASE_CALENDAR_AND_WRITERS_ROOM.md, Dec 27)",
-   "note": "Not created yet",
-   "youtube_channel_id": null,
+   "status": "launching",
+   "status_as_of": "2026-12-30",
+   "status_source": "channels/README.md (active, launching)",
+   "note": "Created Dec 29, 2026. Not phone-verified; 15-minute upload cap until verified.",
+   "youtube_channel_id": "UC4zyA8S7wMrKRcPCIY2ljsA",
    "aliases": [],
    "platforms": [
     {

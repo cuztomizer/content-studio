@@ -25,6 +25,10 @@ Slow and continuous. No jump cuts or fast cutting for character movement. Walkin
 
 First planned upload: Doom Library New Year's Eve ambience, **3 hours 20 minutes**. The channel cannot upload videos longer than 15 minutes until it is phone-verified.
 
+## Shorts
+
+Shorts are 1080x1920, 30 fps, full-bleed 9:16 and subject-centered, with no letterboxing or blurred bars. Keep character movement continuous within the vertical frame.
+
 ## Review preview
 
 The review preview must show every animation used in the full video: fire, fireworks and all character motions.

@@ -13,15 +13,21 @@ Clean and peaceful. Keep this channel separate from the "*After Dark" brand fami
 ## Visual standards
 
 - Long-form: 16:9, 1920x1080, 30 fps, matching the Doom Library previews.
+- No commercial film or TV footage. Characters must be original renders or animations. Environments must also be original or royalty-free.
 - Photoreal environments with instantly recognizable characters and stable costumes.
 - Locked camera. The room, furniture and doors stay fixed.
 - Characters are solid and correctly scaled. Walking is continuous and fluid, with no foot sliding.
 - Follow every animation rule A1–A15 in [RULES.md](RULES.md#character-animation).
 - No corner counters, text pills or tags.
 
+## Shorts
+
+- 1080x1920, 30 fps, 100% full-bleed 9:16, subject-centered.
+- No letterboxing, pillarboxing or blurred bars.
+
 ## Audio standards
 
-- Ambient sound and soft music; no default narration or dialogue.
+- Ambient sound and soft music; no default narration or dialogue. Use only original or royalty-free audio, or YouTube Audio Library tracks, for music and ambient sound.
 - Fire sound is soft, not harsh.
 - Mix to about -14 LUFS integrated, with true peak at or below -1 dBTP. No volume spikes, dropouts or audible seams.
 
@@ -41,7 +47,7 @@ Clean and peaceful. Keep this channel separate from the "*After Dark" brand fami
 
 ## Don'ts
 
-- Don't fade, hide or shrink characters, including feet and legs.
+- Don't fade or shrink characters, or make them disappear, including feet and legs. Furniture or a doorway may correctly cover part of a character, as described in A1 of [RULES.md](RULES.md#character-animation).
 - Don't use jump cuts or reversed clips for character movement.
 - Don't draw fireworks over characters.
 - Don't have visitors grab books immediately.

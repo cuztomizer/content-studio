@@ -12,8 +12,8 @@ None yet. The first planned upload is the **Doom Library New Year's Eve ambience
 
 | Example | Location | Status | What to learn |
 |---|---|---|---|
-| Doom Library New Year's Eve preview v14 | `/workspace/DoomLibrary_NYE_preview_v14.mp4`; 720p copy `/workspace/DoomLibrary_preview_v14_720.mp4` | Failed independent review on Dec 30, 2026 | 1920x1080, 30 fps, about 101 seconds. Shows the planned scene and its animations. Do not treat it as an approved reference. |
-| Doom Library New Year's Eve review v14 | `/workspace/vqr_dlv14/QA_REPORT.md` | Review record | At 76.400 s (frame 2292), Thor turns about 180 degrees in one frame. Several other checks were not cleared because per-frame evidence was missing. Thor's stand at 72.00–74.50 s is a positive example: stable hair and red cape, with a continuous rise. |
+| Doom Library New Year's Eve preview v14 | Private working build, outside this repository: the 1080p v14 preview and its 720p review copy. Store any archived copies in OneDrive. | Failed independent review on Dec 30, 2026 | 1920x1080, 30 fps, about 101 seconds. Shows the planned scene and its animations. Do not treat it as an approved reference. |
+| Doom Library New Year's Eve review v14 | Private independent review report for the v14 preview, kept with the working build outside this repository. | Review record | At 76.400 s (frame 2292), Thor turns about 180 degrees in one frame. Several other checks were not cleared because per-frame evidence was missing. Thor's stand at 72.00–74.50 s is a positive example: stable hair and red cape, with a continuous rise. |
 
 ## Positive and negative checkpoints
 
