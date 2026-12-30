@@ -1,9 +1,13 @@
 {
+ "daily_posting_target": {
+  "shorts": 2,
+  "long_form": 1
+ },
  "refreshed": "Dec 29, 2026 8:24 PM ET",
  "refreshed_iso": "2026-12-29T20:24:25.307693-05:00",
  "source": "Public YouTube channel About pages, public RSS feeds, channel listings, and public watch-page metadata, pulled live.",
  "kpis": {
-  "active_channels": 9,
+  "active_channels": 10,
   "combined_subscribers": 911,
   "combined_views": 420125,
   "live_videos": 112
@@ -274,6 +278,26 @@
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/README.md",
    "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/README.md",
    "note": "Nature soundscapes channel."
+  },
+  {
+   "slug": "mythic-sanctums",
+   "name": "Mythic Sanctums",
+   "handle": "@MythicSanctums",
+   "id": "UC4zyA8S7wMrKRcPCIY2ljsA",
+   "status": "Active",
+   "platform": "YouTube",
+   "schedule": "Daily target: 2 Shorts + 1 long-form",
+   "approval": "Mandatory: approval before anything is posted publicly",
+   "subscribers": null,
+   "total_views": null,
+   "video_count": null,
+   "joined": null,
+   "url": "https://www.youtube.com/channel/UC4zyA8S7wMrKRcPCIY2ljsA",
+   "tracked_videos": 0,
+   "sum_video_views": null,
+   "sum_likes": null,
+   "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/README.md",
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/README.md"
   }
  ],
  "videos": [
@@ -5434,6 +5458,46 @@
     },
     "shorts_uploads": 0,
     "long_form_uploads": 1
+   },
+   {
+    "slug": "mythic-sanctums",
+    "name": "Mythic Sanctums",
+    "handle": "@MythicSanctums",
+    "status": "Active",
+    "url": "https://www.youtube.com/channel/UC4zyA8S7wMrKRcPCIY2ljsA",
+    "joined": null,
+    "channel_age_days": null,
+    "active_window_days": null,
+    "subscribers": null,
+    "subscribers_hidden": true,
+    "subscribers_target": 1000,
+    "subscribers_pct": null,
+    "subscribers_remaining": null,
+    "rolling_90d_shorts_views": 0,
+    "rolling_90d_method": "lifetime_public_shorts_views",
+    "rolling_90d_note": "",
+    "shorts_views_target": 20000000,
+    "shorts_views_pct": 0,
+    "shorts_views_remaining": 20000000,
+    "avg_views_per_day": null,
+    "required_daily_pace": 222222.22,
+    "pace_ratio": null,
+    "pace_status": "no_data",
+    "watch_hours": {
+     "hours": null,
+     "display": "N/A — public API",
+     "long_form_uploads": 0,
+     "basis": "public_api_does_not_expose_watch_hours",
+     "source": "public API",
+     "target_4000": 4000,
+     "target_8000": 8000,
+     "pct_4000": null,
+     "pct_8000": null,
+     "remaining_4000": null,
+     "remaining_8000": null
+    },
+    "shorts_uploads": 0,
+    "long_form_uploads": 0
    }
   ]
  },
@@ -6841,5 +6905,11 @@
     "details": "Channel verification is still needed to enable custom thumbnails and pins."
    }
   ]
+ },
+ "scheduled_uploads": {
+  "source": "studio_calendar",
+  "api_hook": "youtube.readonly",
+  "note": "Scheduled YouTube uploads are filled from the Data API when a channel OAuth token with youtube.readonly is present. Otherwise the Today board uses studio calendar schedule rows.",
+  "items": []
  }
 }

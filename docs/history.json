@@ -1,0 +1,793 @@
+{
+ "updated_at_et": "2026-12-29T20:24:25.307693-05:00",
+ "source": "Daily snapshots of public channel metrics from observability refreshes.",
+ "snapshots": [
+  {
+   "date": "2026-12-18",
+   "refreshed_iso": "2026-12-18T22:53:53.933737-05:00",
+   "combined_subscribers": 76,
+   "combined_views": 15777,
+   "live_videos": 44,
+   "channels": {
+    "multiverse-what-ifs": {
+     "subscribers": 61,
+     "views": 13725,
+     "videos": 19,
+     "shorts_views": 14674,
+     "long_form_views": 7,
+     "watch_hours": null
+    },
+    "crossover-clash": {
+     "subscribers": 3,
+     "views": 208,
+     "videos": 4,
+     "shorts_views": 231,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "multiverso-que-pasaria-si": {
+     "subscribers": 6,
+     "views": 1058,
+     "videos": 2,
+     "shorts_views": 1436,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "nuvo-cuts": {
+     "subscribers": 3,
+     "views": 580,
+     "videos": 11,
+     "shorts_views": 580,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "history-after-dark": {
+     "subscribers": 3,
+     "views": 206,
+     "videos": 8,
+     "shorts_views": 206,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "flipped-classics": {
+     "subscribers": null,
+     "views": null,
+     "videos": null,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "refreshed_iso": "2026-12-19T18:52:25.573736-05:00",
+   "combined_subscribers": 81,
+   "combined_views": 17678,
+   "live_videos": 48,
+   "channels": {
+    "multiverse-what-ifs": {
+     "subscribers": 64,
+     "views": 15158,
+     "videos": 21,
+     "shorts_views": 16238,
+     "long_form_views": 32,
+     "watch_hours": null
+    },
+    "crossover-clash": {
+     "subscribers": 3,
+     "views": 267,
+     "videos": 4,
+     "shorts_views": 292,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "multiverso-que-pasaria-si": {
+     "subscribers": 8,
+     "views": 1461,
+     "videos": 4,
+     "shorts_views": 2327,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "comics-lane-truth": {
+     "subscribers": null,
+     "views": 0,
+     "videos": 0,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "nuvo-cuts": {
+     "subscribers": 3,
+     "views": 581,
+     "videos": 11,
+     "shorts_views": 583,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "history-after-dark": {
+     "subscribers": 3,
+     "views": 211,
+     "videos": 8,
+     "shorts_views": 211,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "flipped-classics": {
+     "subscribers": null,
+     "views": null,
+     "videos": null,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "refreshed_iso": "2026-12-21T23:58:00-05:00",
+   "combined_subscribers": 112,
+   "combined_views": 47326,
+   "live_videos": 53,
+   "channels": {
+    "multiverse-what-ifs": {
+     "subscribers": 90,
+     "views": 40187,
+     "videos": 24,
+     "shorts_views": 48899,
+     "long_form_views": 80,
+     "watch_hours": null
+    },
+    "crossover-clash": {
+     "subscribers": 3,
+     "views": 367,
+     "videos": 5,
+     "shorts_views": 405,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "multiverso-que-pasaria-si": {
+     "subscribers": 13,
+     "views": 5970,
+     "videos": 5,
+     "shorts_views": 6061,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "comics-lane-truth": {
+     "subscribers": null,
+     "views": 0,
+     "videos": 0,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "nuvo-cuts": {
+     "subscribers": 3,
+     "views": 584,
+     "videos": 11,
+     "shorts_views": 584,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "history-after-dark": {
+     "subscribers": 3,
+     "views": 218,
+     "videos": 8,
+     "shorts_views": 218,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "flipped-classics": {
+     "subscribers": null,
+     "views": null,
+     "videos": null,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "refreshed_iso": "2026-12-22T19:39:03.026308-05:00",
+   "combined_subscribers": 123,
+   "combined_views": 57355,
+   "live_videos": 64,
+   "channels": {
+    "multiverse-what-ifs": {
+     "subscribers": 92,
+     "views": 49919,
+     "videos": 28,
+     "shorts_views": 52720,
+     "long_form_views": 116,
+     "watch_hours": null
+    },
+    "crossover-clash": {
+     "subscribers": 4,
+     "views": 416,
+     "videos": 7,
+     "shorts_views": 428,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "multiverso-que-pasaria-si": {
+     "subscribers": 17,
+     "views": 6216,
+     "videos": 8,
+     "shorts_views": 8672,
+     "long_form_views": 2,
+     "watch_hours": null
+    },
+    "comics-lane-truth": {
+     "subscribers": 4,
+     "views": 0,
+     "videos": 2,
+     "shorts_views": 727,
+     "long_form_views": 20,
+     "watch_hours": null
+    },
+    "nuvo-cuts": {
+     "subscribers": 3,
+     "views": 586,
+     "videos": 11,
+     "shorts_views": 587,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "history-after-dark": {
+     "subscribers": 3,
+     "views": 218,
+     "videos": 8,
+     "shorts_views": 218,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "stillwater-after-dark": {
+     "subscribers": null,
+     "views": 0,
+     "videos": 0,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "flipped-classics": {
+     "subscribers": null,
+     "views": null,
+     "videos": null,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "refreshed_iso": "2026-12-23T19:41:37.446078-05:00",
+   "combined_subscribers": 130,
+   "combined_views": 67595,
+   "live_videos": 71,
+   "channels": {
+    "multiverse-what-ifs": {
+     "subscribers": 97,
+     "views": 54275,
+     "videos": 30,
+     "shorts_views": 55694,
+     "long_form_views": 283,
+     "watch_hours": null
+    },
+    "crossover-clash": {
+     "subscribers": 4,
+     "views": 444,
+     "videos": 7,
+     "shorts_views": 450,
+     "long_form_views": 3,
+     "watch_hours": null
+    },
+    "multiverso-que-pasaria-si": {
+     "subscribers": 17,
+     "views": 10239,
+     "videos": 9,
+     "shorts_views": 11877,
+     "long_form_views": 57,
+     "watch_hours": null
+    },
+    "comics-lane-truth": {
+     "subscribers": 6,
+     "views": 1832,
+     "videos": 5,
+     "shorts_views": 3389,
+     "long_form_views": 101,
+     "watch_hours": null
+    },
+    "nuvo-cuts": {
+     "subscribers": 3,
+     "views": 587,
+     "videos": 11,
+     "shorts_views": 587,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "history-after-dark": {
+     "subscribers": 3,
+     "views": 218,
+     "videos": 8,
+     "shorts_views": 218,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "stillwater-after-dark": {
+     "subscribers": null,
+     "views": 0,
+     "videos": 1,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "flipped-classics": {
+     "subscribers": null,
+     "views": null,
+     "videos": null,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "refreshed_iso": "2026-12-24T20:05:58.059981-05:00",
+   "combined_subscribers": 144,
+   "combined_views": 74655,
+   "live_videos": 81,
+   "channels": {
+    "multiverse-what-ifs": {
+     "subscribers": 99,
+     "views": 57341,
+     "videos": 33,
+     "shorts_views": 59371,
+     "long_form_views": 346,
+     "watch_hours": null
+    },
+    "crossover-clash": {
+     "subscribers": 4,
+     "views": 460,
+     "videos": 7,
+     "shorts_views": 460,
+     "long_form_views": 3,
+     "watch_hours": null
+    },
+    "multiverso-que-pasaria-si": {
+     "subscribers": 23,
+     "views": 12132,
+     "videos": 11,
+     "shorts_views": 14008,
+     "long_form_views": 63,
+     "watch_hours": null
+    },
+    "comics-lane-truth": {
+     "subscribers": 11,
+     "views": 3903,
+     "videos": 7,
+     "shorts_views": 5167,
+     "long_form_views": 177,
+     "watch_hours": null
+    },
+    "nuvo-cuts": {
+     "subscribers": 3,
+     "views": 587,
+     "videos": 11,
+     "shorts_views": 588,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "history-after-dark": {
+     "subscribers": 3,
+     "views": 218,
+     "videos": 8,
+     "shorts_views": 218,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "stillwater-after-dark": {
+     "subscribers": 1,
+     "views": 14,
+     "videos": 4,
+     "shorts_views": 14,
+     "long_form_views": 22,
+     "watch_hours": null
+    },
+    "flipped-classics": {
+     "subscribers": null,
+     "views": null,
+     "videos": null,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "refreshed_iso": "2026-12-25T19:56:08.837470-05:00",
+   "combined_subscribers": 156,
+   "combined_views": 82751,
+   "live_videos": 95,
+   "channels": {
+    "multiverse-what-ifs": {
+     "subscribers": 103,
+     "views": 60768,
+     "videos": 35,
+     "shorts_views": 62041,
+     "long_form_views": 439,
+     "watch_hours": null
+    },
+    "crossover-clash": {
+     "subscribers": 4,
+     "views": 469,
+     "videos": 7,
+     "shorts_views": 469,
+     "long_form_views": 3,
+     "watch_hours": null
+    },
+    "multiverso-que-pasaria-si": {
+     "subscribers": 24,
+     "views": 14684,
+     "videos": 13,
+     "shorts_views": 16326,
+     "long_form_views": 85,
+     "watch_hours": null
+    },
+    "comics-lane-truth": {
+     "subscribers": 13,
+     "views": 5839,
+     "videos": 7,
+     "shorts_views": 5746,
+     "long_form_views": 306,
+     "watch_hours": null
+    },
+    "nuvo-cuts": {
+     "subscribers": 3,
+     "views": 588,
+     "videos": 11,
+     "shorts_views": 589,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "history-after-dark": {
+     "subscribers": 3,
+     "views": 218,
+     "videos": 8,
+     "shorts_views": 218,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "stillwater-after-dark": {
+     "subscribers": 6,
+     "views": 185,
+     "videos": 14,
+     "shorts_views": 19,
+     "long_form_views": 355,
+     "watch_hours": null
+    },
+    "flipped-classics": {
+     "subscribers": null,
+     "views": null,
+     "videos": null,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "refreshed_iso": "2026-12-26T21:20:36.145081-05:00",
+   "combined_subscribers": 504,
+   "combined_views": 132312,
+   "live_videos": 107,
+   "channels": {
+    "multiverse-what-ifs": {
+     "subscribers": 441,
+     "views": 107768,
+     "videos": 38,
+     "shorts_views": 178819,
+     "long_form_views": 593,
+     "watch_hours": null
+    },
+    "crossover-clash": {
+     "subscribers": 4,
+     "views": 473,
+     "videos": 7,
+     "shorts_views": 470,
+     "long_form_views": 5,
+     "watch_hours": null
+    },
+    "multiverso-que-pasaria-si": {
+     "subscribers": 29,
+     "views": 16705,
+     "videos": 16,
+     "shorts_views": 27255,
+     "long_form_views": 139,
+     "watch_hours": null
+    },
+    "comics-lane-truth": {
+     "subscribers": 15,
+     "views": 6160,
+     "videos": 11,
+     "shorts_views": 9035,
+     "long_form_views": 425,
+     "watch_hours": null
+    },
+    "nuvo-cuts": {
+     "subscribers": 6,
+     "views": 590,
+     "videos": 12,
+     "shorts_views": 4555,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "history-after-dark": {
+     "subscribers": 3,
+     "views": 218,
+     "videos": 8,
+     "shorts_views": 218,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "stillwater-after-dark": {
+     "subscribers": 6,
+     "views": 398,
+     "videos": 15,
+     "shorts_views": 38,
+     "long_form_views": 374,
+     "watch_hours": null
+    },
+    "flipped-classics": {
+     "subscribers": null,
+     "views": null,
+     "videos": null,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "refreshed_iso": "2026-12-27T19:41:57.030703-05:00",
+   "combined_subscribers": 678,
+   "combined_views": 292753,
+   "live_videos": 110,
+   "channels": {
+    "multiverse-what-ifs": {
+     "subscribers": 602,
+     "views": 240920,
+     "videos": 38,
+     "shorts_views": 287852,
+     "long_form_views": 782,
+     "watch_hours": null
+    },
+    "crossover-clash": {
+     "subscribers": 4,
+     "views": 483,
+     "videos": 7,
+     "shorts_views": 480,
+     "long_form_views": 10,
+     "watch_hours": null
+    },
+    "multiverso-que-pasaria-si": {
+     "subscribers": 41,
+     "views": 36846,
+     "videos": 16,
+     "shorts_views": 42855,
+     "long_form_views": 199,
+     "watch_hours": null
+    },
+    "comics-lane-truth": {
+     "subscribers": 15,
+     "views": 9719,
+     "videos": 13,
+     "shorts_views": 11674,
+     "long_form_views": 469,
+     "watch_hours": null
+    },
+    "nuvo-cuts": {
+     "subscribers": 7,
+     "views": 4151,
+     "videos": 13,
+     "shorts_views": 5885,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "history-after-dark": {
+     "subscribers": 3,
+     "views": 218,
+     "videos": 8,
+     "shorts_views": 218,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "stillwater-after-dark": {
+     "subscribers": 6,
+     "views": 416,
+     "videos": 15,
+     "shorts_views": 38,
+     "long_form_views": 379,
+     "watch_hours": null
+    },
+    "flipped-classics": {
+     "subscribers": null,
+     "views": null,
+     "videos": null,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "refreshed_iso": "2026-12-28T21:11:27.993093-05:00",
+   "combined_subscribers": 812,
+   "combined_views": 368882,
+   "live_videos": 111,
+   "channels": {
+    "multiverse-what-ifs": {
+     "subscribers": 734,
+     "views": 303502,
+     "videos": 38,
+     "shorts_views": 334245,
+     "long_form_views": 862,
+     "watch_hours": null
+    },
+    "crossover-clash": {
+     "subscribers": 4,
+     "views": 490,
+     "videos": 7,
+     "shorts_views": 482,
+     "long_form_views": 10,
+     "watch_hours": null
+    },
+    "multiverso-que-pasaria-si": {
+     "subscribers": 42,
+     "views": 45381,
+     "videos": 16,
+     "shorts_views": 46694,
+     "long_form_views": 239,
+     "watch_hours": null
+    },
+    "comics-lane-truth": {
+     "subscribers": 15,
+     "views": 12423,
+     "videos": 13,
+     "shorts_views": 12090,
+     "long_form_views": 535,
+     "watch_hours": null
+    },
+    "nuvo-cuts": {
+     "subscribers": 8,
+     "views": 6450,
+     "videos": 14,
+     "shorts_views": 7090,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "history-after-dark": {
+     "subscribers": 3,
+     "views": 218,
+     "videos": 8,
+     "shorts_views": 218,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "stillwater-after-dark": {
+     "subscribers": 6,
+     "views": 418,
+     "videos": 15,
+     "shorts_views": 38,
+     "long_form_views": 383,
+     "watch_hours": null
+    },
+    "flipped-classics": {
+     "subscribers": null,
+     "views": null,
+     "videos": null,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "refreshed_iso": "2026-12-29T20:24:25.307693-05:00",
+   "combined_subscribers": 911,
+   "combined_views": 420125,
+   "live_videos": 112,
+   "channels": {
+    "multiverse-what-ifs": {
+     "subscribers": 821,
+     "views": 351002,
+     "videos": 40,
+     "shorts_views": 373548,
+     "long_form_views": 894,
+     "watch_hours": 24.3
+    },
+    "crossover-clash": {
+     "subscribers": 4,
+     "views": 497,
+     "videos": 7,
+     "shorts_views": 482,
+     "long_form_views": 18,
+     "watch_hours": 0.1
+    },
+    "multiverso-que-pasaria-si": {
+     "subscribers": 49,
+     "views": 47489,
+     "videos": 18,
+     "shorts_views": 50373,
+     "long_form_views": 276,
+     "watch_hours": 3.3
+    },
+    "comics-lane-truth": {
+     "subscribers": 18,
+     "views": 12737,
+     "videos": 15,
+     "shorts_views": 13525,
+     "long_form_views": 593,
+     "watch_hours": 6.0
+    },
+    "nuvo-cuts": {
+     "subscribers": 10,
+     "views": 7701,
+     "videos": 5,
+     "shorts_views": 8807,
+     "long_form_views": 0,
+     "watch_hours": 0.0
+    },
+    "history-after-dark": {
+     "subscribers": 3,
+     "views": 218,
+     "videos": 8,
+     "shorts_views": 218,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "stillwater-after-dark": {
+     "subscribers": 6,
+     "views": 428,
+     "videos": 16,
+     "shorts_views": 38,
+     "long_form_views": 392,
+     "watch_hours": null
+    },
+    "flipped-classics": {
+     "subscribers": null,
+     "views": null,
+     "videos": null,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "melodic": {
+     "subscribers": null,
+     "views": 29,
+     "videos": 2,
+     "shorts_views": 0,
+     "long_form_views": 33,
+     "watch_hours": null
+    },
+    "serene-serenity-sounds": {
+     "subscribers": null,
+     "views": 24,
+     "videos": 1,
+     "shorts_views": 0,
+     "long_form_views": 23,
+     "watch_hours": null
+    }
+   }
+  }
+ ]
+}

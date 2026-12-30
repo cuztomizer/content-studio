@@ -553,14 +553,15 @@ class WatchHoursAnalyticsTests(unittest.TestCase):
 
 class DashboardWatchHoursMarkupTests(unittest.TestCase):
     def test_dashboard_renders_analytics_source_and_both_watch_hour_paths(self):
-        html = (REPO_ROOT / "docs" / "index.html").read_text(encoding="utf-8")
-        self.assertIn("YouTube Analytics API · rolling 365-day long-form", html)
-        self.assertIn("N/A — public API", html)
-        self.assertIn("Current 4,000h path", html)
-        self.assertIn("Feb 1, 2027 · 8,000h path", html)
-        self.assertIn("wh.pct_4000", html)
-        self.assertIn("wh.pct_8000", html)
-        self.assertIn("wh-source", html)
+        html = (REPO_ROOT / "docs" / "monetization.html").read_text(encoding="utf-8")
+        script = (REPO_ROOT / "docs" / "dashboard.js").read_text(encoding="utf-8")
+        self.assertIn("YouTube Analytics API · rolling 365-day long-form", script)
+        self.assertIn("N/A — public API", script)
+        self.assertIn("WATCH_CURRENT=4000", script)
+        self.assertIn("WATCH_FEB=8000", script)
+        self.assertIn("yppMode", script)
+        self.assertIn("wh-source", script)
+        self.assertIn("yppToggle", html)
 
 
 class YoutubeAnalyticsOauthHelperTests(unittest.TestCase):

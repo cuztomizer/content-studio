@@ -28,6 +28,11 @@ from zoneinfo import ZoneInfo
 ET_TZ = ZoneInfo("America/New_York")
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "docs" / "data.json"
+HISTORY_PATH = ROOT / "docs" / "history.json"
+HISTORY_MAX_DAYS = 400
+HISTORY_SOURCE = (
+    "Daily snapshots of public channel metrics from observability refreshes."
+)
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -56,8 +61,11 @@ SOURCE_TEXT = (
     "and public watch-page metadata, pulled live."
 )
 
+DAILY_POSTING_TARGET = {"shorts": 2, "long_form": 1}
 SUBSCRIBERS_TARGET = 1_000
+SHORTS_VIEWS_TARGET_CURRENT = 10_000_000
 SHORTS_VIEWS_TARGET = 20_000_000
+SHORTS_VIEWS_TARGET_FEB_2027 = SHORTS_VIEWS_TARGET
 ROLLING_WINDOW_DAYS = 90
 WATCH_HOURS_TARGET_CURRENT = 4_000
 WATCH_HOURS_TARGET_FEB_2027 = 8_000
@@ -71,6 +79,12 @@ WATCH_HOURS_ANALYTICS_BASIS = "youtube_analytics_365d_long_form"
 WATCH_HOURS_ANALYTICS_PER_VIDEO_BASIS = "youtube_analytics_365d_long_form_per_video"
 YT_OAUTH_TOKEN_URL = "https://oauth2.googleapis.com/token"
 YT_ANALYTICS_REPORTS_URL = "https://youtubeanalytics.googleapis.com/v2/reports"
+YT_DATA_API_URL = "https://www.googleapis.com/youtube/v3"
+SCHEDULED_UPLOADS_NOTE = (
+    "Scheduled YouTube uploads are filled from the Data API when a channel "
+    "OAuth token with youtube.readonly is present. Otherwise the Today board "
+    "uses studio calendar schedule rows."
+)
 YT_ANALYTICS_CONTENT_TYPE_FILTERS = (
     "creatorContentType==videoOnDemand",
     "creatorContentType==VIDEO_ON_DEMAND",
@@ -883,6 +897,11 @@ def merge_video_record(
     if scraped.get("type") == "Short" or "/shorts/" in str(scraped.get("url") or video.get("url") or ""):
         if video_type != "Video" or scraped.get("type") == "Short":
             video_type = scraped.get("type") or video.get("type") or "Short"
+    duration_for_type = scraped.get("duration")
+    if duration_for_type is None and existing:
+        duration_for_type = existing.get("duration")
+    if isinstance(duration_for_type, (int, float)) and duration_for_type > 180:
+        video_type = "Video"
     video["type"] = video_type
     if video_type == "Short":
         video["url"] = f"https://www.youtube.com/shorts/{video_id}"
@@ -1296,6 +1315,141 @@ def exchange_refresh_token(client_id: str, oauth_secret: str, refresh_token: str
     return bearer
 
 
+def parse_iso8601_duration(value: str | None) -> int | None:
+    if not value or not isinstance(value, str):
+        return None
+    match = re.fullmatch(
+        r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?",
+        value.strip(),
+    )
+    if not match:
+        return None
+    hours, minutes, seconds = (int(part) if part else 0 for part in match.groups())
+    return hours * 3600 + minutes * 60 + seconds
+
+
+def youtube_data_get(bearer: str, path: str, params: dict[str, str]) -> tuple[int | None, Any]:
+    url = f"{YT_DATA_API_URL}/{path}?{urllib.parse.urlencode(params)}"
+    status, raw = analytics_http(url, headers={"Authorization": f"Bearer {bearer}"})
+    return status, parse_json_bytes(raw)
+
+
+def scheduled_item_from_video(video: dict[str, Any], slug: str) -> dict[str, Any] | None:
+    status = video.get("status") or {}
+    snippet = video.get("snippet") or {}
+    publish_at = status.get("publishAt")
+    privacy = status.get("privacyStatus")
+    if not publish_at or privacy == "public":
+        return None
+    try:
+        when = datetime.fromisoformat(str(publish_at).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    local = to_et(when)
+    duration = parse_iso8601_duration((video.get("contentDetails") or {}).get("duration"))
+    video_id = video.get("id")
+    is_short = duration is not None and duration <= 180
+    return {
+        "id": video_id,
+        "channel_slug": slug,
+        "title": snippet.get("title"),
+        "format": "short" if is_short else "long",
+        "day": local.date().isoformat(),
+        "at": local.replace(microsecond=0).isoformat(),
+        "published_time": local.strftime("%H:%M"),
+        "duration": duration,
+        "url": (
+            f"https://www.youtube.com/shorts/{video_id}"
+            if is_short
+            else f"https://www.youtube.com/watch?v={video_id}"
+        ),
+        "status": "scheduled",
+        "source": "youtube_data_api",
+    }
+
+
+def fetch_channel_scheduled_uploads(slug: str) -> list[dict[str, Any]]:
+    config = load_analytics_credentials()
+    if not config:
+        return []
+    client_id, oauth_secret, tokens = config
+    refresh_token = tokens.get(slug)
+    if not refresh_token:
+        return []
+    bearer = exchange_refresh_token(client_id, oauth_secret, refresh_token, slug)
+    if not bearer:
+        return []
+    status, payload = youtube_data_get(
+        bearer,
+        "channels",
+        {"part": "contentDetails", "mine": "true"},
+    )
+    if status != 200 or not isinstance(payload, dict):
+        log(f"Scheduled uploads unavailable for {slug}: channels.list HTTP {status}")
+        return []
+    items = payload.get("items") or []
+    if not items:
+        return []
+    uploads = (
+        ((items[0].get("contentDetails") or {}).get("relatedPlaylists") or {}).get("uploads")
+    )
+    if not uploads:
+        return []
+    video_ids: list[str] = []
+    page = ""
+    for _ in range(4):
+        params = {"part": "contentDetails", "playlistId": uploads, "maxResults": "25"}
+        if page:
+            params["pageToken"] = page
+        status, page_payload = youtube_data_get(bearer, "playlistItems", params)
+        if status != 200 or not isinstance(page_payload, dict):
+            log(f"Scheduled uploads unavailable for {slug}: playlistItems HTTP {status}")
+            return []
+        for row in page_payload.get("items") or []:
+            video_id = ((row.get("contentDetails") or {}).get("videoId"))
+            if video_id:
+                video_ids.append(video_id)
+        page = page_payload.get("nextPageToken") or ""
+        if not page:
+            break
+    scheduled: list[dict[str, Any]] = []
+    for index in range(0, len(video_ids), 50):
+        batch = video_ids[index:index + 50]
+        status, video_payload = youtube_data_get(
+            bearer,
+            "videos",
+            {"part": "status,snippet,contentDetails", "id": ",".join(batch)},
+        )
+        if status != 200 or not isinstance(video_payload, dict):
+            log(f"Scheduled uploads unavailable for {slug}: videos.list HTTP {status}")
+            return scheduled
+        for video in video_payload.get("items") or []:
+            item = scheduled_item_from_video(video, slug)
+            if item:
+                scheduled.append(item)
+    return scheduled
+
+
+def collect_scheduled_uploads(channels: list[dict[str, Any]]) -> dict[str, Any]:
+    items: list[dict[str, Any]] = []
+    api_channels = 0
+    for channel in channels:
+        slug = channel.get("slug")
+        if not slug or not channel.get("id"):
+            continue
+        found = fetch_channel_scheduled_uploads(slug)
+        if found:
+            api_channels += 1
+            items.extend(found)
+    source = "youtube_data_api" if api_channels else "studio_calendar"
+    return {
+        "source": source,
+        "api_hook": "youtube.readonly",
+        "note": SCHEDULED_UPLOADS_NOTE,
+        "items": items,
+    }
+
+
 def analytics_report_url(params: dict[str, str]) -> str:
     return f"{YT_ANALYTICS_REPORTS_URL}?{urllib.parse.urlencode(params)}"
 
@@ -1616,6 +1770,8 @@ def compute_monetization(
         ),
         "subscribers_target": SUBSCRIBERS_TARGET,
         "shorts_views_target": SHORTS_VIEWS_TARGET,
+        "shorts_views_target_current": SHORTS_VIEWS_TARGET_CURRENT,
+        "shorts_views_target_feb_2027": SHORTS_VIEWS_TARGET_FEB_2027,
         "window_days": ROLLING_WINDOW_DAYS,
         "required_daily_pace": round(REQUIRED_DAILY_PACE + 1e-12, 2),
         "watch_hours_target_current": WATCH_HOURS_TARGET_CURRENT,
@@ -2188,6 +2344,138 @@ def write_data(data: dict[str, Any]) -> None:
     tmp_path.replace(DATA_PATH)
 
 
+def history_day(data: dict[str, Any]) -> str | None:
+    raw = data.get("refreshed_iso")
+    if not raw:
+        return None
+    try:
+        parsed = datetime.fromisoformat(str(raw))
+    except ValueError:
+        return None
+    return to_et(parsed).date().isoformat()
+
+
+def channel_format_views(data: dict[str, Any], slug: str) -> tuple[int, int]:
+    shorts = 0
+    long_form = 0
+    for video in data.get("videos") or []:
+        if video.get("channel_slug") != slug:
+            continue
+        views = video.get("views")
+        if not isinstance(views, (int, float)):
+            continue
+        if is_long_form_video(video):
+            long_form += int(views)
+        else:
+            shorts += int(views)
+    return shorts, long_form
+
+
+def channel_watch_hours(data: dict[str, Any], slug: str) -> float | int | None:
+    monetization = data.get("monetization") or {}
+    for row in monetization.get("channels") or []:
+        if row.get("slug") != slug:
+            continue
+        hours = (row.get("watch_hours") or {}).get("hours")
+        if isinstance(hours, (int, float)):
+            return hours
+        return None
+    return None
+
+
+def build_history_snapshot(data: dict[str, Any]) -> dict[str, Any] | None:
+    day = history_day(data)
+    if not day:
+        return None
+    channels: dict[str, Any] = {}
+    for channel in data.get("channels") or []:
+        slug = channel.get("slug")
+        if not slug or not channel.get("id"):
+            continue
+        shorts_views, long_form_views = channel_format_views(data, slug)
+        channels[slug] = {
+            "subscribers": channel.get("subscribers")
+            if isinstance(channel.get("subscribers"), int)
+            else None,
+            "views": channel.get("total_views")
+            if isinstance(channel.get("total_views"), int)
+            else None,
+            "videos": channel.get("video_count")
+            if isinstance(channel.get("video_count"), int)
+            else None,
+            "shorts_views": shorts_views,
+            "long_form_views": long_form_views,
+            "watch_hours": channel_watch_hours(data, slug),
+        }
+    kpis = data.get("kpis") or {}
+    return {
+        "date": day,
+        "refreshed_iso": data.get("refreshed_iso"),
+        "combined_subscribers": kpis.get("combined_subscribers"),
+        "combined_views": kpis.get("combined_views"),
+        "live_videos": kpis.get("live_videos"),
+        "channels": channels,
+    }
+
+
+def empty_history() -> dict[str, Any]:
+    return {
+        "updated_at_et": None,
+        "source": HISTORY_SOURCE,
+        "snapshots": [],
+    }
+
+
+def load_history(path: Path = HISTORY_PATH) -> dict[str, Any]:
+    if not path.exists():
+        return empty_history()
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return empty_history()
+    if not isinstance(payload, dict):
+        return empty_history()
+    snapshots = payload.get("snapshots")
+    if not isinstance(snapshots, list):
+        payload["snapshots"] = []
+    payload.setdefault("source", HISTORY_SOURCE)
+    return payload
+
+
+def upsert_history_snapshot(
+    history: dict[str, Any],
+    snapshot: dict[str, Any],
+) -> dict[str, Any]:
+    snapshots = [
+        row
+        for row in history.get("snapshots") or []
+        if isinstance(row, dict) and row.get("date") != snapshot.get("date")
+    ]
+    snapshots.append(snapshot)
+    snapshots.sort(key=lambda row: str(row.get("date") or ""))
+    history["snapshots"] = snapshots[-HISTORY_MAX_DAYS:]
+    history["updated_at_et"] = snapshot.get("refreshed_iso")
+    history["source"] = HISTORY_SOURCE
+    return history
+
+
+def write_history(history: dict[str, Any], path: Path = HISTORY_PATH) -> None:
+    tmp_path = path.with_suffix(".json.tmp")
+    with tmp_path.open("w", encoding="utf-8") as handle:
+        json.dump(history, handle, indent=1, ensure_ascii=False)
+        handle.write("\n")
+    tmp_path.replace(path)
+
+
+def append_history_snapshot(data: dict[str, Any], path: Path = HISTORY_PATH) -> dict[str, Any] | None:
+    snapshot = build_history_snapshot(data)
+    if snapshot is None:
+        return None
+    history = upsert_history_snapshot(load_history(path), snapshot)
+    write_history(history, path)
+    return history
+
+
 def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
     reset_analytics_state()
     pulled_at = now_et()
@@ -2397,6 +2685,8 @@ def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
         pulled_at,
     )
 
+    data["daily_posting_target"] = dict(DAILY_POSTING_TARGET)
+    data["scheduled_uploads"] = collect_scheduled_uploads(data.get("channels") or [])
     data["refreshed"] = format_refreshed(pulled_at)
     data["refreshed_iso"] = pulled_at.isoformat()
     data["source"] = SOURCE_TEXT
@@ -2530,6 +2820,8 @@ def main() -> int:
         log("No public YouTube fetches succeeded; leaving docs/data.json unchanged")
         return 1
     write_data(updated)
+    history = append_history_snapshot(updated)
+    snapshot_count = len((history or {}).get("snapshots") or [])
     log(
         f"Wrote {DATA_PATH} "
         f"(channels refreshed: {channels_ok}, videos refreshed: {videos_ok}, "
@@ -2537,6 +2829,8 @@ def main() -> int:
         f"views: {updated['kpis']['combined_views']}, "
         f"videos: {updated['kpis']['live_videos']})"
     )
+    if history is not None:
+        log(f"Wrote {HISTORY_PATH} ({snapshot_count} daily snapshots)")
     return 0
 
 

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Channel · Content Studio Dashboard</title>
+<link rel="stylesheet" href="dashboard.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</head>
+<body data-page="channel">
+<header><div class="bar">
+  <a class="logo" href="index.html"><span>Content Studio Dashboard</span></a>
+  <button type="button" class="nav-toggle" id="navBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+  <nav id="siteNav"><a href="index.html" class="">Today</a><a href="monetization.html" class="">Monetization</a><a href="channels.html" class="">Channels</a><a href="charts.html" class="">Charts</a><a href="videos.html" class="">Videos</a><a href="calendar.html" class="">Calendar</a><a href="revenue.html" class="">Revenue</a><a href="studio.html" class="">Studio</a></nav>
+  <div class="spacer"></div>
+  
+  <div class="ypp-toggle" id="yppToggle" role="group" aria-label="YPP threshold">
+    <button type="button" data-ypp="current" class="on">Current · 10M / 4,000h</button>
+    <button type="button" data-ypp="feb2027">Feb 2027 · 20M / 8,000h</button>
+  </div>
+  <button id="themeBtn" aria-label="Toggle theme">Light</button>
+</div></header>
+<main>
+
+  <p class="crumb" id="crumb"><a href="index.html">Today</a> / <a href="channels.html">Channels</a></p>
+  <label class="channel-switch">Channel <select id="channelSwitch"></select></label>
+  <div id="channelPage"></div>
+  <h2 id="analytics">Charts <small id="anPulled"></small></h2>
+  <div class="note" id="anBasis" hidden></div>
+  <div class="kpis an-kpis" id="anKpis"></div>
+  <div class="empty" id="anEmpty" hidden></div>
+  <div id="anCharts">
+    <div class="charts charts2">
+      <div class="chart tall"><h4>Views over time</h4><div class="cv"><canvas id="anHistViews"></canvas></div></div>
+      <div class="chart tall"><h4>Subscribers over time</h4><div class="cv"><canvas id="anHistSubs"></canvas></div></div>
+    </div>
+    <div class="charts charts2">
+      <div class="chart tall"><h4>Upload views</h4><div class="cv"><canvas id="anTrend"></canvas></div></div>
+      <div class="chart tall"><h4>Cumulative views</h4><div class="cv"><canvas id="anCum"></canvas></div></div>
+    </div>
+    <div class="charts charts3">
+      <div class="chart"><h4>Like rate</h4><div class="cv"><canvas id="anLike"></canvas></div></div>
+      <div class="chart"><h4 id="anAvgTitle">Avg views</h4><div class="cv"><canvas id="anAvg"></canvas></div></div>
+      <div class="chart"><h4>Top vs bottom</h4><div class="cv"><canvas id="anTopBottom"></canvas></div></div>
+    </div>
+    <div class="charts charts3">
+      <div class="chart"><h4>Shorts vs long-form</h4><div class="cv split"><canvas id="anSplit"></canvas><div class="splitstats" id="anSplitStats"></div></div></div>
+      <div class="chart"><h4>Cadence</h4><div class="cv"><canvas id="anCadence"></canvas></div></div>
+      <div class="chart insight" id="anInsight"><h4>Highlights</h4><div id="anInsightBody"></div></div>
+    </div>
+  </div>
+
+
+  <details class="about" id="aboutData">
+    <summary>About the data</summary>
+    <p>Public YouTube pages and daily history snapshots. Current YPP is 1,000 subscribers plus 10M Shorts views in 90 days or 4,000 watch hours. From Feb 1, 2027 the Shorts and hours bars use 20M and 8,000. Daily posting target is 2 Shorts + 1 long-form. Scheduled uploads use YouTube Data API when a channel token with youtube.readonly is present; otherwise studio calendar rows.</p>
+  </details>
+
+</main>
+<footer id="foot"></footer>
+<script src="dashboard.js"></script>
+</body>
+</html>
