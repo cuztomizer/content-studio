@@ -13,7 +13,7 @@ Issue-cited reference for the Comics Lane Truth long-form series on **Battleworl
 
 | Order | File | Episode | Status |
 |---|---|---|---|
-| — | [`00-doom-builds-battleworld.md`](00-doom-builds-battleworld.md) | How Doom Built Battleworld (*Time Runs Out*, SW #1–#9, the map) | Done (panel pass pending) |
+| — | [`00-doom-builds-battleworld.md`](00-doom-builds-battleworld.md) | How Doom Built Battleworld: Episode 2, 18–22 min, stops at SW #6 per the series bible. The file documents *Time Runs Out*, SW #1–#9 and the map | Done (panel pass pending) |
 | 1 | [`01-wastelands-old-man-logan.md`](01-wastelands-old-man-logan.md) | The Wastelands: *Old Man Logan* #1–5 | Done (panel pass pending) |
 | 2 | [`02-greenland-planet-hulk.md`](02-greenland-planet-hulk.md) | Greenland: *Planet Hulk* #1–5 | Done (panel pass pending) |
 | 3 | [`04-dystopia-future-imperfect.md`](04-dystopia-future-imperfect.md) | Dystopia: *Future Imperfect* #1–5 (added as a priority alongside Greenland) | Done (panel pass pending) |
