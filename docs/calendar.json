@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0.0",
- "as_of": "2026-12-29T22:27:21Z",
+ "as_of": "2026-12-30T02:34:45Z",
  "time_zone": "America/New_York",
  "window": {
   "from": "2026-12-23",
@@ -10,7 +10,7 @@
   {
    "id": "youtube_public",
    "label": "YouTube public feed (docs/data.json)",
-   "as_of": "2026-12-29T22:27:21Z"
+   "as_of": "2026-12-30T02:34:45Z"
   },
   {
    "id": "slot_rule",
@@ -20,7 +20,7 @@
   {
    "id": "active_work",
    "label": "Active work (docs/data.json)",
-   "as_of": "2026-12-29T22:27:21Z"
+   "as_of": "2026-12-30T02:34:45Z"
   },
   {
    "id": "ledger",
@@ -2443,9 +2443,9 @@
    "day": "2026-12-29",
    "at": "2026-12-29T20:25:57Z",
    "all_day": false,
-   "slot": "short-2",
-   "slot_at": "2026-12-29T22:00:00Z",
-   "offset_minutes": -94,
+   "slot": "short-1",
+   "slot_at": "2026-12-29T12:00:00Z",
+   "offset_minutes": 506,
    "title": "What If the Avengers Got No Presents?",
    "title_public": true,
    "video_id": "YYOail1h0cE",
@@ -2565,28 +2565,30 @@
    "room_session": null
   },
   {
-   "id": "work:mwi-doom-blamed-wrong-person",
+   "id": "yt:eH525JpcIMM",
    "channel": "multiverse-what-ifs",
    "platform": "youtube",
    "format": "short",
-   "status": "scheduled",
+   "status": "published",
    "day": "2026-12-29",
-   "at": "2026-12-30T04:30:00Z",
+   "at": "2026-12-30T01:53:41Z",
    "all_day": false,
-   "slot": "short-1",
-   "slot_at": "2026-12-29T12:00:00Z",
-   "offset_minutes": 990,
+   "slot": "short-2",
+   "slot_at": "2026-12-29T22:00:00Z",
+   "offset_minutes": 234,
    "title": "What If Doom Blamed the Wrong Person?",
    "title_public": true,
-   "video_id": null,
-   "url": null,
+   "video_id": "eH525JpcIMM",
+   "url": "https://www.youtube.com/shorts/eH525JpcIMM",
    "fp": "f7c08fc4608f9e24",
-   "source": "active_work",
-   "flags": [],
-   "gap_hours": null,
+   "source": "youtube_public",
+   "flags": [
+    "gap_under_8h"
+   ],
+   "gap_hours": 5.4,
    "approval": null,
    "reason": null,
-   "note": "Short scheduled for Dec 29, 2026 at 11:30 PM ET.",
+   "note": null,
    "ref": null,
    "room_session": null
   },

@@ -90,6 +90,8 @@ class DashboardHistoryMarkupTests(unittest.TestCase):
         self.assertIn("todayBoard", html)
         self.assertIn("Content Studio Dashboard", html)
         self.assertIn("mythic-sanctums", (REPO_ROOT / "docs" / "data.json").read_text(encoding="utf-8"))
+        self.assertIn("channelIsActive", script)
+        self.assertIn("Inactive channels", script)
 
 
 if __name__ == "__main__":
