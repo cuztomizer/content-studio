@@ -22,7 +22,7 @@ Issue-cited reference for the **Monarchy of M** (House of M) domain episode.
 | Prince Pietro (Quicksilver) | Plots with Namor, then crowns himself king. | HOM #1–#4 [MDB Monarchy of M] |
 | Princess Lorna (Polaris) | Saves her father and the rebels from drowning; protects him. | HOM #2–#4 [MDB Monarchy of M] |
 | Princess Wanda (Scarlet Witch) | Protects her children Wiccan and Speed; sees through Pietro's lies. | HOM #1–#3 [MDB Monarchy of M] |
-| Wiccan and Speed | Wanda's sons, fighting for human rights. Speed restores Magnus's powers. | HOM #1–#4 [MDB Monarchy of M] |
+| Wiccan and Speed | Wanda's sons, fighting for human rights. Wiccan restores Magnus's powers. | HOM #1–#4 [MDB Monarchy of M] |
 | Namor | Ruler of Atlantis; Pietro's ally. Killed by Magnus. | HOM #1–#4 [MDB Monarchy of M] |
 | Hawkeye, Misty Knight, Black Cat (Felicia Hardy) | Human Resistance Movement. | HOM #1–#3 [HOM #1](https://marvel.fandom.com/wiki/House_of_M_Vol_2_1) |
 | Death Locket | Helps the rebels escape and supplies the power-neutralizing bullet. | HOM #1–#3 [MDB Monarchy of M] |

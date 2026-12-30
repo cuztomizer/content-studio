@@ -24,6 +24,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import subprocess
@@ -187,6 +188,13 @@ ALLOWLISTED_PUBLIC_VALUES = {
     "3e42dbd4f895fe93ff5cf40d860c4a85",
 }
 
+# Deliberately published contact addresses, allowed only in the named file.
+# Store hashes here so the checker does not duplicate the mailbox address.
+ALLOWLISTED_FILE_EMAIL_SHA256 = {
+    # Contact section of the privacy policy published for the Google OAuth app.
+    "docs/privacy.html": {"a145775b3b2a444f043152450b482102483cf739bbd50bbed4b844d82d7d2d3c"},
+}
+
 SYNTHETIC_UUID_MARKERS = (
     "0123456789ab",
     "00000000-0000-",
@@ -332,6 +340,10 @@ def scan_text(path: str, text: str) -> list[Finding]:
             email = match.group(0)
             domain = match.group(1)
             if is_allowed_email_domain(domain):
+                continue
+            normalized_path = Path(path).as_posix()
+            allowed_contacts = ALLOWLISTED_FILE_EMAIL_SHA256.get(normalized_path, set())
+            if hashlib.sha256(email.lower().encode("utf-8")).hexdigest() in allowed_contacts:
                 continue
             if is_private_email_domain(domain) or studio_owned:
                 findings.append(

@@ -134,7 +134,9 @@ Page numbers **to be confirmed** in the Marvel Comics App pass.
 
 **Story-specific closer:** Apocalypse built his domain on survival of the fittest, and the virus proved him unfit. In the end the Phoenix cured his world by taking away the mutant gene, until Doom decided to put Apocalypse back.
 
-**Next-episode pointer:** Dystopia, ruled by Maestro ([04](04-dystopia-future-imperfect.md)).
+**Previous-episode pointer:** Dystopia, ruled by Maestro ([04](04-dystopia-future-imperfect.md)), Episode 5 of the series.
+
+**Next-episode pointer:** the Deadlands ([05](05-deadlands-marvel-zombies.md)), Episode 7 of the series.
 
 ## Sources
 

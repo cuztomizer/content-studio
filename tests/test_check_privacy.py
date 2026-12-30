@@ -94,6 +94,17 @@ def init_temp_repo(root: Path) -> None:
 
 
 class CheckPrivacyTests(unittest.TestCase):
+    def test_privacy_page_contact_is_allowed_only_on_that_page(self):
+        page = (REPO_ROOT / "docs" / "privacy.html").read_text(encoding="utf-8")
+        contact = next(line for line in page.splitlines() if "<h2>Contact</h2>" in line)
+        self.assertEqual(check_privacy.scan_text("docs/privacy.html", contact), [])
+        elsewhere = check_privacy.scan_text("docs/other.md", contact)
+        self.assertEqual([f.kind for f in elsewhere], ["private_email"])
+        other = check_privacy.scan_text("docs/privacy.html", contact + " " + private_mailbox())
+        self.assertEqual([f.kind for f in other], ["private_email"])
+        secret = check_privacy.scan_text("docs/privacy.html", contact + " " + sample_github_token())
+        self.assertTrue(secret)
+
     def test_example_com_fixture_is_allowed(self):
         findings = check_privacy.scan_text("tests/fixture.md", "Contact user@example.com for fixtures.\n")
         self.assertEqual(findings, [])

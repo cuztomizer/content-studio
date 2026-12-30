@@ -70,7 +70,7 @@ Page numbers **to be confirmed** in the Marvel Comics App pass.
 
 ## 7. Canon notes and open questions
 
-1. **Who kills Sinister.** The studio bible says Apocalypse strikes Sinister down; the Marvel Database synopsis says Holocaust decapitates him. Flagged in [00](00-doom-builds-battleworld.md). Check in the page pass.
+1. **Who kills Sinister.** Holocaust decapitates Sinister and brings his still-living head to Apocalypse (SW #7). The corrected studio bible and the Marvel Database synopsis agree; see [00](00-doom-builds-battleworld.md).
 2. **Series placement.** *Star-Lord & Kitty Pryde* belongs to the Kingdom of Manhattan, not Bar Sinister.
 3. **Episode viability.** With no miniseries, Bar Sinister works best as a chapter inside the main-series episodes or an anthology episode, not a full domain episode.
 

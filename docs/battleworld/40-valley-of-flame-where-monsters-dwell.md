@@ -77,7 +77,7 @@ Page numbers **to be confirmed** in the Marvel Comics App pass.
 
 ## 7. Canon notes and open questions
 
-1. **Spelling.** The Marvel Database issue pages use both "Kaufmann" and "Kauffman." "Kaufmann" is used on the character's Marvel Database page. 
+1. **Spelling.** The Marvel Database issue pages use both "Kaufmann" and "Kauffman." "Kaufmann" is used on the character's Marvel Database page.
 2. **Tone.** The series is crude, violent adult humor by Garth Ennis. If used, check the panels before choosing them.
 3. **Devil Dinosaur.** This Devil Dinosaur is in the Valley of Flame. Do not assume he is the same Devil Dinosaur who travels with The Captain in Greenland ([02](02-greenland-planet-hulk.md)).
 4. *Secret Wars Too* also visits the Valley of Flame, according to Marvel Database. It is a later publication and is outside this 2015 series reference.
