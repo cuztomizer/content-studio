@@ -7,6 +7,7 @@ Every upload on every channel must complete this checklist: Shorts, long-form, a
 - The video's build folder must contain a readable custom thumbnail file.
   - **Long-form:** 1280x720 or larger, horizontal 16:9.
   - **Shorts:** 1080x1920.
+  - **File size:** JPEG or PNG, no larger than **50 MB**, the cap documented in [`thumbnail-design`](../skills/visuals-and-animation/thumbnail-design/SKILL.md).
 - Open the image and confirm that it meets **that channel's own** thumbnail style in `channels/<channel>/` (`STYLE_GUIDE.md`, `RUNBOOK.md`, and `RULES.md` where present). For Shorts, keep title text, badges, and key faces at least 18% from the top and bottom edges. The automated check cannot judge visual style.
 - Prefer `thumbnail.jpg` or `thumbnail.png` at the top of the build folder. Other top-level JPEG/PNG images whose filenames contain `thumb` are also detected. Keep the approved thumbnail with the build; do not commit copyrighted thumbnails to this public repository.
 - Prepare a thumbnail even when the destination channel currently cannot upload custom ones.
@@ -31,8 +32,8 @@ As recorded on December 30, 2026. Check the destination channel separately for e
 | Comics Lane Truth | `comic-panel-recaps` | No | No | Verification is on hold. |
 | Multiverso ¿Qué Pasaría Si? | `multiverso-que-pasaria-si` | No | No | — |
 | Nuvo Cuts | `nuvo-cuts` | No | No | Do not change this channel's verification status. |
-| Crossover Clash | `crossover-clash` | check in Studio | check in Studio | — |
-| StillWaterAfterDark | `stillwater-after-dark` | check in Studio | check in Studio | — |
+| Crossover Clash | `crossover-clash` | No | No | Not phone-verified per the phone-verification map. |
+| StillWaterAfterDark | `stillwater-after-dark` | Yes | check in Studio | Verified per the phone-verification map; custom thumbnails enabled. |
 | Melodic Sessions | `melodic` | check in Studio | check in Studio | — |
 | Serene Serenity Sounds | `serene-serenity-sounds` | check in Studio | check in Studio | — |
 | Timeless Nocturne | `timeless-nocturne` | check in Studio | check in Studio | — |
@@ -60,7 +61,7 @@ As recorded on December 30, 2026. Check the destination channel separately for e
 ## 3. Write the upload brief
 
 - Every browser upload brief, including retries and cross-posts, must include the full thumbnail path and an explicit instruction to upload that file to YouTube Studio.
-- Never write "no thumbnail", "no custom thumbnail", or an equivalent skip instruction unless the capability table above says that channel cannot take a custom thumbnail for that format.
+- Never write "no thumbnail", "no custom thumbnail", "the thumbnail is optional", or an equivalent skip instruction unless the capability table above says that channel cannot take a custom thumbnail for that format.
 - If the capability is **check in Studio**, still include the path and tell the uploader to check and upload it.
 - The publish preflight prints the thumbnail lines to copy into the brief. Example:
 
@@ -100,6 +101,8 @@ Record the result in `<build-dir>/publish_report.json` and include the thumbnail
   "thumbnail_checked_at": "2026-12-30T16:00:00-05:00"
 }
 ```
+
+`video_url` must be an HTTP or HTTPS URL, and `thumbnail_checked_at` must be an ISO 8601 date and time.
 
 For a channel and format marked **No**, set `thumbnail_status` to `"unsupported"`, set `studio_details_verified` to `false`, and explain the exception in `thumbnail_evidence`.
 

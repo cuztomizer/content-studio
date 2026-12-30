@@ -226,5 +226,119 @@ class PublishThumbnailTests(unittest.TestCase):
         self.assertFalse(status.exists())
 
 
+    def test_relative_build_dirs_find_thumbnails(self):
+        import contextlib
+        import io
+        import os
+        from unittest import mock
+
+        import shippable_gate
+
+        previous = os.getcwd()
+        self.addCleanup(os.chdir, previous)
+        os.chdir(self.build)
+        build = Path("whatif_spider")
+        build.mkdir()
+        write_png(build / "thumbnail.png")
+
+        for folder in ("whatif_spider", "./whatif_spider"):
+            with self.subTest(folder=folder):
+                run = subprocess.run(
+                    [sys.executable, str(SCRIPTS / "preflight_check.py"),
+                     "--channel", "multiverse-what-ifs", "--publish-dir", folder,
+                     "--format", "short"],
+                    cwd=os.getcwd(), capture_output=True, text=True,
+                )
+                self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
+                self.assertIn(str((build / "thumbnail.png").resolve()), run.stdout)
+
+                with mock.patch.object(shippable_gate.beat_sync, "validate_build", return_value=[]):
+                    out = io.StringIO()
+                    with contextlib.redirect_stdout(out):
+                        code = shippable_gate.main([
+                            "--build-dir", folder, "--format", "short", "--write-status"
+                        ])
+                self.assertEqual(code, 0, out.getvalue())
+                self.assertIn("SHIPPABLE PASS", out.getvalue())
+
+                gate = subprocess.run(
+                    [sys.executable, str(SCRIPTS / "shippable_gate.py"),
+                     "--build-dir", folder, "--format", "short"],
+                    cwd=os.getcwd(), capture_output=True, text=True,
+                )
+                self.assertNotIn("THUMBNAIL CHECK FAILED", gate.stdout + gate.stderr)
+
+        write_png(self.build / "outside.png")
+        (build / "thumbnail.png").unlink()
+        (build / "thumbnail.png").symlink_to(self.build / "outside.png")
+        with self.assertRaises(pt.ThumbnailError):
+            pt.check_thumbnail(Path("whatif_spider"), "short")
+
+    def test_thumbnail_file_size_limit(self):
+        path = self.build / "thumbnail.png"
+        write_png(path)
+        self.assertEqual(pt.MAX_THUMBNAIL_BYTES, 50 * 1024 * 1024)
+        with path.open("r+b") as stream:
+            stream.truncate(pt.MAX_THUMBNAIL_BYTES)
+        self.assertEqual(pt.check_thumbnail(self.build, "short")["path"], str(path.resolve()))
+        with path.open("r+b") as stream:
+            stream.truncate(pt.MAX_THUMBNAIL_BYTES + 1)
+        for args in ((), ("--thumbnail", "thumbnail.png")):
+            with self.subTest(args=args):
+                run = self.cli(*args)
+                self.assertEqual(run.returncode, 1, run.stdout + run.stderr)
+                self.assertIn("50 MB", run.stdout)
+
+    def test_upload_brief_rejects_optional_thumbnail(self):
+        write_png(self.build / "thumbnail.png")
+        phrases = (
+            "The thumbnail is optional.",
+            "Optional thumbnail.",
+            "Thumbnail: optional.",
+            "Thumbnail (optional).",
+            "Uploading the thumbnail is not required.",
+            "Optionally upload the thumbnail.",
+            "Upload the thumbnail if you want.",
+            "The thumbnail can be skipped.",
+        )
+        for phrase in phrases:
+            for include_instruction in (False, True):
+                with self.subTest(phrase=phrase, include_instruction=include_instruction):
+                    text = "Thumbnail: thumbnail.png" + chr(10) + phrase
+                    if include_instruction:
+                        text += chr(10) + "Upload thumbnail: Upload the file above."
+                    run = self.cli("--upload-brief", str(self.brief(text)))
+                    self.assertEqual(run.returncode, 1, run.stdout + run.stderr)
+        good = "Upload the thumbnail: thumbnail.png" + chr(10) + "The thumbnail is not optional."
+        run = self.cli("--upload-brief", str(self.brief(good)))
+        self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
+
+    def test_publish_report_validates_url_and_timestamp(self):
+        write_png(self.build / "thumbnail.png")
+        for changes in (
+            {"video_url": "not a url"},
+            {"video_url": "youtube.com/shorts/example"},
+            {"video_url": "ftp://youtube.com/shorts/example"},
+            {"video_url": "https://"},
+            {"video_url": "https://[invalid"},
+            {"thumbnail_checked_at": "yesterday"},
+            {"thumbnail_checked_at": "2026-12-30"},
+            {"thumbnail_checked_at": "2026-02-30T16:00:00-05:00"},
+            {"thumbnail_checked_at": "2026-12-30T25:00:00Z"},
+        ):
+            with self.subTest(changes=changes):
+                run = self.cli("--publish-report", str(self.report(**changes)))
+                self.assertEqual(run.returncode, 1, run.stdout + run.stderr)
+        for timestamp in ("2026-12-30T16:00:00-05:00", "2026-12-30T21:00:00Z"):
+            run = self.cli("--publish-report", str(self.report(thumbnail_checked_at=timestamp)))
+            self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
+
+    def test_documented_verification_for_stillwater_and_crossover(self):
+        self.assertEqual(pt.capability("stillwater-after-dark", "long-form"), "Yes")
+        self.assertEqual(pt.capability("stillwater-after-dark", "short"), "check in Studio")
+        self.assertEqual(pt.capability("crossover-clash", "long-form"), "No")
+        self.assertEqual(pt.capability("crossover-clash", "short"), "No")
+
+
 if __name__ == "__main__":
     unittest.main()

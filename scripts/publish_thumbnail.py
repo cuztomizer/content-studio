@@ -9,8 +9,10 @@ import json
 import re
 import struct
 import zlib
+from datetime import datetime
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 CHECKLIST = REPO_ROOT / "docs" / "PUBLISH_CHECKLIST.md"
@@ -21,6 +23,8 @@ ALIASES = {
     "mwi": "multiverse-what-ifs",
     "multiverso": "multiverso-que-pasaria-si",
 }
+# thumbnail-design documents a 50 MB cap since early 2026 (previously 2 MB).
+MAX_THUMBNAIL_BYTES = 50 * 1024 * 1024
 FORMATS = ("short", "long-form")
 EXTENSIONS = {".jpg", ".jpeg", ".png"}
 
@@ -204,7 +208,7 @@ def check_thumbnail(
     else:
         try:
             candidates = sorted(
-                p for p in build_dir.iterdir()
+                p.absolute() for p in build_dir.iterdir()
                 if not p.name.startswith(".")
                 and "thumb" in p.stem.lower()
                 and p.suffix.lower() in EXTENSIONS
@@ -227,6 +231,15 @@ def check_thumbnail(
                 raise ThumbnailError(f"Thumbnail is not a file: {candidate}")
             if path.suffix.lower() not in EXTENSIONS:
                 raise ThumbnailError(f"Thumbnail must be a JPEG or PNG file: {candidate}")
+            try:
+                file_size = path.stat().st_size
+            except OSError as exc:
+                raise ThumbnailError(f"Cannot read thumbnail {path}: {exc}") from exc
+            if file_size > MAX_THUMBNAIL_BYTES:
+                raise ThumbnailError(
+                    f"{path.name} is {file_size / (1024 * 1024):.1f} MB; "
+                    "the thumbnail size limit is 50 MB."
+                )
             size = image_size(path)
             if not dimensions_ok(size, fmt):
                 raise ThumbnailError(
@@ -252,6 +265,25 @@ SKIP_RE = re.compile(
     r"|\bthumbnails?\s*[:=]\s*(?:none|no|skip|n/a)\b"
     r"|\b(?:do\s+not|don't|don’t|never)\s+(?:upload|add|attach|set)\s+"
     r"(?:a\s+|the\s+)?(?:custom\s+)?thumbnails?\b",
+    re.IGNORECASE,
+)
+
+
+OPTIONAL_THUMBNAIL_RE = re.compile(
+    r"\boptional\s+(?:custom\s+)?thumbnails?\b"
+    r"|\bthumbnails?\b[^\n.!?;]{0,100}?"
+    r"\b(?:is|are|was|were|remains?|becomes?|as)\s+(?:entirely\s+|completely\s+|strictly\s+)?"
+    r"(?:optional|unnecessary|not\s+(?:required|needed|necessary|mandatory))\b"
+    r"|\bthumbnails?\b[^\n.!?;]{0,60}?"
+    r"\b(?:isn't|isn’t|aren't|aren’t|need\s+not)\s+(?:be\s+)?"
+    r"(?:required|needed|necessary|mandatory|uploaded|added)\b"
+    r"|\bthumbnails?\b\s*(?:\([^\n)]{0,30}\boptional\b[^\n)]*\)"
+    r"|[:=-]\s*(?:optional|unnecessary|not\s+required))"
+    r"|\b(?:optional(?:ly)?|if\s+(?:you\s+)?(?:want(?:ed)?|needed|possible|desired))\s*[:,-]?\s*"
+    r"(?:upload|add|attach|set)\b[^\n]{0,100}\bthumbnails?\b"
+    r"|\b(?:upload|add|attach|set)\b[^\n.!?;]{0,100}\bthumbnails?\b[^\n.!?;]{0,60}?"
+    r"\b(?:if\s+(?:you\s+)?(?:want|like|needed|desired|possible)|optionally)\b"
+    r"|\bthumbnails?\b[^\n.!?;]{0,60}?\bcan\s+be\s+(?:skipped|omitted)\b",
     re.IGNORECASE,
 )
 
@@ -303,7 +335,7 @@ def validate_brief(path: Path, result: dict[str, Any], build_dir: Path) -> None:
         return
     if not contains_path(text, result["path"], build_dir):
         raise ThumbnailError(f"Upload brief must include the thumbnail path: {result['path']}")
-    if SKIP_RE.search(text):
+    if SKIP_RE.search(text) or OPTIONAL_THUMBNAIL_RE.search(text):
         raise ThumbnailError(
             "Upload brief tells the uploader to skip the thumbnail, but the capability table "
             "does not mark this channel and format as unsupported."
@@ -316,6 +348,36 @@ def validate_brief(path: Path, result: dict[str, Any], build_dir: Path) -> None:
     )
     if not upload:
         raise ThumbnailError("Upload brief must explicitly instruct the uploader to upload the thumbnail.")
+
+
+def valid_video_url(value: str) -> bool:
+    if any(ch.isspace() for ch in value) or "<" in value or ">" in value:
+        return False
+    try:
+        parsed = urlsplit(value)
+        parsed.port  # Reject invalid ports.
+    except ValueError:
+        return False
+    return (
+        parsed.scheme.lower() in {"http", "https"}
+        and bool(parsed.hostname)
+        and parsed.username is None
+        and parsed.password is None
+    )
+
+
+def valid_iso_timestamp(value: str) -> bool:
+    pattern = (
+        r"\d{4}-\d{2}-\d{2}[Tt ]\d{2}:\d{2}"
+        r"(?::\d{2}(?:[.,]\d{1,6})?)?(?:Z|[+-]\d{2}:\d{2})?"
+    )
+    if not re.fullmatch(pattern, value):
+        return False
+    try:
+        datetime.fromisoformat(value.upper().replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    return True
 
 
 def validate_report(path: Path, result: dict[str, Any], build_dir: Path, channel: str) -> None:
@@ -343,6 +405,12 @@ def validate_report(path: Path, result: dict[str, Any], build_dir: Path, channel
     for key in ("video_url", "thumbnail_evidence", "thumbnail_checked_at"):
         if not isinstance(report.get(key), str) or not report[key].strip():
             errors.append(f"{key} is missing")
+    url = report.get("video_url")
+    if isinstance(url, str) and url.strip() and not valid_video_url(url):
+        errors.append("video_url must be a valid http or https URL")
+    checked_at = report.get("thumbnail_checked_at")
+    if isinstance(checked_at, str) and checked_at.strip() and not valid_iso_timestamp(checked_at):
+        errors.append("thumbnail_checked_at must be an ISO 8601 date and time")
     if result["capability"] == "No":
         if report.get("thumbnail_status") != "unsupported":
             errors.append("thumbnail_status must be 'unsupported'")
