@@ -3,14 +3,14 @@
   "shorts": 2,
   "long_form": 1
  },
- "refreshed": "Dec 29, 2026 8:24 PM ET",
- "refreshed_iso": "2026-12-29T20:24:25.307693-05:00",
+ "refreshed": "Dec 29, 2026 9:34 PM ET",
+ "refreshed_iso": "2026-12-29T21:34:45.865740-05:00",
  "source": "Public YouTube channel About pages, public RSS feeds, channel listings, and public watch-page metadata, pulled live.",
  "kpis": {
-  "active_channels": 10,
-  "combined_subscribers": 911,
-  "combined_views": 420125,
-  "live_videos": 112
+  "active_channels": 6,
+  "combined_subscribers": 919,
+  "combined_views": 423054,
+  "live_videos": 113
  },
  "approval_queue": [],
  "channels": [
@@ -20,19 +20,21 @@
    "handle": "@MultiverseWhatIfs",
    "id": "UCRbYHjbJT5u35Bpfda4BSUA",
    "status": "Active",
+   "active": true,
+   "status_note": "Daily posting channel",
    "production_mode": "four_station_production_line",
    "platform": "YouTube Shorts",
    "schedule": "Twice daily 7:00 AM & 5:00 PM ET; max 2 Shorts/day; ≥8 h gap. Week of Tue Dec 22 – Sun Dec 27: 2 Shorts/day on Avengers: Doomsday & Secret Wars What-Ifs",
    "approval": "Mandatory: every Short goes to Gabriel for approval before publishing Public",
-   "subscribers": 821,
-   "subscribers_text": "821 subscribers",
+   "subscribers": 827,
+   "subscribers_text": "827 subscribers",
    "total_views": 351002,
-   "video_count": 40,
+   "video_count": 41,
    "joined": "Dec 5, 2026",
    "url": "https://www.youtube.com/channel/UCRbYHjbJT5u35Bpfda4BSUA",
-   "tracked_videos": 40,
-   "sum_video_views": 374442,
-   "sum_likes": 1614,
+   "tracked_videos": 41,
+   "sum_video_views": 376043,
+   "sum_likes": 1624,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverse-what-ifs/STYLE_GUIDE.md",
    "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverse-what-ifs/RUNBOOK.md",
    "note": "Leaning further into hybrid MCU movie clips + real comic panels, blended with storyline. OneDrive MCU Clip Vault seeded: 13 official HD trailers/clips across 10 character folders (Content Studio/MCU Clip Vault). Adapting proven viral story concepts (e.g. Ghost Rider / Doctor Doom) into original Shorts and 8–9 min long-form videos. Avengers: Doomsday spoiler Shorts carry a DOOMSDAY SPOILER ALERT thumbnail badge."
@@ -43,6 +45,8 @@
    "handle": "@CrossoverClashes",
    "id": "UCp8SHsP4AfOUDWulrz1nRyQ",
    "status": "Active",
+   "active": false,
+   "status_note": "Halted for a format overhaul",
    "production_mode": "self_contained",
    "platform": "YouTube Shorts",
    "schedule": "Twice daily, 7 AM & 5 PM ET; ≥8 h gap; pre-publish approval in chat",
@@ -54,7 +58,7 @@
    "joined": "Dec 12, 2026",
    "url": "https://www.youtube.com/channel/UCp8SHsP4AfOUDWulrz1nRyQ",
    "tracked_videos": 7,
-   "sum_video_views": 500,
+   "sum_video_views": 502,
    "sum_likes": 25,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/crossover-clash/STYLE_GUIDE.md",
    "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/crossover-clash/RUNBOOK.md"
@@ -65,18 +69,20 @@
    "handle": "@MultiversoQuePasariaSi",
    "id": "UCXJit2g4C45BTTIlIadGiVQ",
    "status": "Active",
+   "active": true,
+   "status_note": "Daily posting channel",
    "production_mode": "four_station_production_line",
    "platform": "YouTube Shorts (Spanish dubs)",
    "schedule": "Twice daily 7:00 AM & 5:00 PM ET; ≥8 h gap; pre-publish approval in chat. Week of Tue Dec 22 – Sun Dec 27: strict Spanish mirrors of every Multiverse What Ifs Short",
    "approval": "Mandatory: sent to Gabriel for approval before publishing",
-   "subscribers": 49,
-   "subscribers_text": "49 subscribers",
-   "total_views": 47489,
+   "subscribers": 51,
+   "subscribers_text": "51 subscribers",
+   "total_views": 50418,
    "video_count": 18,
    "joined": "Dec 14, 2026",
    "url": "https://www.youtube.com/channel/UCXJit2g4C45BTTIlIadGiVQ",
    "tracked_videos": 18,
-   "sum_video_views": 50649,
+   "sum_video_views": 50765,
    "sum_likes": 570,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverso-que-pasaria-si/STYLE_GUIDE.md",
    "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/multiverso-que-pasaria-si/RUNBOOK.md",
@@ -88,6 +94,8 @@
    "handle": "@comicslanetruth",
    "id": "UC0sx8Nhw-RDfvFj2TK7yDmg",
    "status": "Active",
+   "active": true,
+   "status_note": "Daily posting channel",
    "production_mode": "four_station_production_line",
    "platform": "YouTube Shorts (real comic panels)",
    "schedule": "Twice daily 7:00 AM & 5:00 PM ET; ≥8 h gap; pre-publish approval in chat. Week of Tue Dec 22 – Sun Dec 27: Secret Wars Deep Dive slate",
@@ -101,8 +109,8 @@
    "joined": "Dec 19, 2026",
    "url": "https://www.youtube.com/channel/UC0sx8Nhw-RDfvFj2TK7yDmg",
    "tracked_videos": 15,
-   "sum_video_views": 14118,
-   "sum_likes": 270,
+   "sum_video_views": 14184,
+   "sum_likes": 275,
    "note": "Created Dec 19, 2026. Style locked 100% to the @theissue_one pure comic-panel format: cold-open climax hook, tight full-bleed 9:16 panel crops with continuous zooms/pans and 2.5D parallax, 2–4 s hard cuts, centered bold single-word pop captions, dramatic VO + sweeping orchestral bed with no SFX, instant hard-cut loop ending with no CTA. Secret Wars Deep Dive slate: Secret Wars (2015) issue-by-issue #1–#9, Battleworld overview + ~41 domains, and 1984 vs 2015 Secret Wars comparisons. The Secret Wars Short series has published through Part 8 (Dec 29, 2026)."
   },
   {
@@ -111,6 +119,8 @@
    "handle": "@Nuvocuts",
    "id": "UCftHhEWVfIMmV73M3w5LLbQ",
    "status": "Active",
+   "active": true,
+   "status_note": "Working channel",
    "platform": "YouTube",
    "schedule": "No fixed schedule yet (cadence pending Gabriel)",
    "approval": "Mandatory: Gabriel's OK before every post",
@@ -121,8 +131,8 @@
    "joined": "Nov 19, 2026",
    "url": "https://www.youtube.com/channel/UCftHhEWVfIMmV73M3w5LLbQ",
    "tracked_videos": 5,
-   "sum_video_views": 8807,
-   "sum_likes": 134,
+   "sum_video_views": 8958,
+   "sum_likes": 138,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/nuvo-cuts/STYLE_GUIDE.md",
    "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/nuvo-cuts/RUNBOOK.md",
    "note": "Dedicated flat 2D vector chibi superhero Shorts channel: educational explainers with comedy. Unofficial fan fiction; not affiliated with Marvel. X: @Nuvocuts."
@@ -133,6 +143,8 @@
    "handle": null,
    "id": null,
    "status": "Onboarding",
+   "active": false,
+   "status_note": "No YouTube channel",
    "platform": "Instagram, blog, short-form",
    "schedule": "Weekly Weekend Events roundup (planned day)",
    "approval": "Mandatory: approval before anything is posted publicly",
@@ -154,6 +166,8 @@
    "handle": "@scarlettafterdk",
    "id": "UCOeJJOUjCIfP3jWyQg1xHig",
    "status": "Active",
+   "active": false,
+   "status_note": "Paused",
    "platform": "YouTube Shorts, Instagram, TikTok, X",
    "schedule": "One Short per day planned; evening ET slot proposed, not confirmed",
    "approval": "Mandatory: every Short goes to Gabriel for approval before publishing",
@@ -176,6 +190,8 @@
    "handle": "@StillWaterAfterDark",
    "id": "UCfhaFhBVjcTti-7Pk5tx9VQ",
    "status": "Active",
+   "active": true,
+   "status_note": "Launching",
    "production_mode": "self_contained",
    "platform": "YouTube long-form, Live, and Shorts",
    "schedule": "3–8 hour dark-screen long-form; 24/7 Live after activation; 15-second cozy Shorts funneling to the full ambience",
@@ -199,6 +215,8 @@
    "handle": "@FlippedClassics",
    "id": "UCFwT76Tt8cUklmo49_TJo8Q",
    "status": "Terminated",
+   "active": false,
+   "status_note": "Terminated on YouTube",
    "platform": "YouTube (Music Studio)",
    "schedule": "None (channel terminated)",
    "approval": "Mandatory when active",
@@ -220,6 +238,8 @@
    "handle": "@getuntoldfiles",
    "id": null,
    "status": "Active",
+   "active": false,
+   "status_note": "No YouTube channel yet",
    "platform": "Instagram & X (Hollywood Studio)",
    "schedule": "No confirmed schedule",
    "approval": "Mandatory: approval before anything is posted publicly",
@@ -241,6 +261,8 @@
    "handle": "@melodic-session",
    "id": "UC33k1iLxb9SgtxaCc4vufpg",
    "status": "Active",
+   "active": false,
+   "status_note": "Not in the current posting set",
    "platform": "YouTube long-form (instrumental music)",
    "schedule": "No schedule set yet",
    "approval": "Mandatory: every video goes to Gabriel for approval before publishing",
@@ -263,6 +285,8 @@
    "handle": "@serene-serenity-sounds",
    "id": "UCTpvhG_0KG55cy7-erDbXxA",
    "status": "Active",
+   "active": false,
+   "status_note": "Not in the current posting set",
    "platform": "YouTube long-form (nature soundscapes)",
    "schedule": "No schedule set yet",
    "approval": "Mandatory: every video goes to Gabriel for approval before publishing",
@@ -285,22 +309,108 @@
    "handle": "@MythicSanctums",
    "id": "UC4zyA8S7wMrKRcPCIY2ljsA",
    "status": "Active",
+   "active": true,
+   "status_note": "New on Dec 29, 2026; no analytics token yet",
    "platform": "YouTube",
    "schedule": "Daily target: 2 Shorts + 1 long-form",
    "approval": "Mandatory: approval before anything is posted publicly",
    "subscribers": null,
+   "total_views": 0,
+   "video_count": 0,
+   "joined": "Dec 29, 2026",
+   "url": "https://www.youtube.com/channel/UC4zyA8S7wMrKRcPCIY2ljsA",
+   "tracked_videos": 0,
+   "sum_video_views": 0,
+   "sum_likes": 0,
+   "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/README.md",
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/README.md",
+   "subscribers_text": "Subscriber count not shown publicly"
+  },
+  {
+   "slug": "timeless-nocturne",
+   "name": "Timeless Nocturne",
+   "handle": null,
+   "id": null,
+   "status": "On hold",
+   "active": false,
+   "status_note": "Paused",
+   "platform": "YouTube",
+   "schedule": "Paused",
+   "approval": "Mandatory when active",
+   "subscribers": null,
    "total_views": null,
    "video_count": null,
    "joined": null,
-   "url": "https://www.youtube.com/channel/UC4zyA8S7wMrKRcPCIY2ljsA",
+   "url": null,
    "tracked_videos": 0,
    "sum_video_views": null,
    "sum_likes": null,
    "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/README.md",
-   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/README.md"
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/README.md",
+   "note": "Paused ambience channel. No public YouTube id is stored in the dashboard feed yet."
+  },
+  {
+   "slug": "synapse",
+   "name": "Synapse",
+   "handle": null,
+   "id": null,
+   "status": "On hold",
+   "active": false,
+   "status_note": "Paused",
+   "platform": "YouTube",
+   "schedule": "Paused",
+   "approval": "Mandatory when active",
+   "subscribers": null,
+   "total_views": null,
+   "video_count": null,
+   "joined": null,
+   "url": null,
+   "tracked_videos": 0,
+   "sum_video_views": null,
+   "sum_likes": null,
+   "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/README.md",
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/README.md",
+   "note": "Paused ambience channel. No public YouTube id is stored in the dashboard feed yet."
+  },
+  {
+   "slug": "mystic-retreat",
+   "name": "Mystic Retreat",
+   "handle": null,
+   "id": null,
+   "status": "On hold",
+   "active": false,
+   "status_note": "Paused",
+   "platform": "YouTube",
+   "schedule": "Paused",
+   "approval": "Mandatory when active",
+   "subscribers": null,
+   "total_views": null,
+   "video_count": null,
+   "joined": null,
+   "url": null,
+   "tracked_videos": 0,
+   "sum_video_views": null,
+   "sum_likes": null,
+   "style_guide": "https://github.com/cuztomizer/content-studio/blob/main/channels/README.md",
+   "runbook": "https://github.com/cuztomizer/content-studio/blob/main/channels/README.md",
+   "note": "Paused ambience channel. No public YouTube id is stored in the dashboard feed yet."
   }
  ],
  "videos": [
+  {
+   "id": "eH525JpcIMM",
+   "title": "What If Doom Blamed the Wrong Person?",
+   "channel": "Multiverse What Ifs",
+   "channel_slug": "multiverse-what-ifs",
+   "type": "Short",
+   "published": "2026-12-29",
+   "published_time": "20:53",
+   "views": 301,
+   "likes": 8,
+   "comments": 0,
+   "duration": null,
+   "url": "https://www.youtube.com/shorts/eH525JpcIMM"
+  },
   {
    "id": "KCQ9eIUp5SA",
    "title": "Why Doctor Doom Never Takes Off His Mask",
@@ -309,8 +419,8 @@
    "type": "Short",
    "published": "2026-12-29",
    "published_time": "17:00",
-   "views": 789,
-   "likes": 18,
+   "views": 935,
+   "likes": 22,
    "comments": 1,
    "duration": null,
    "url": "https://www.youtube.com/shorts/KCQ9eIUp5SA"
@@ -351,7 +461,7 @@
    "type": "Short",
    "published": "2026-12-29",
    "published_time": "15:25",
-   "views": 1234,
+   "views": 1109,
    "likes": 20,
    "comments": 0,
    "duration": null,
@@ -365,8 +475,8 @@
    "type": "Short",
    "published": "2026-12-29",
    "published_time": "15:15",
-   "views": 1285,
-   "likes": 31,
+   "views": 1335,
+   "likes": 35,
    "comments": 1,
    "duration": null,
    "url": "https://www.youtube.com/shorts/oikw8ECq0kA"
@@ -393,7 +503,7 @@
    "type": "Short",
    "published": "2026-12-29",
    "published_time": "11:16",
-   "views": 1699,
+   "views": 1723,
    "likes": 23,
    "comments": 2,
    "duration": null,
@@ -407,7 +517,7 @@
    "type": "Short",
    "published": "2026-12-29",
    "published_time": "01:40",
-   "views": 1270,
+   "views": 1271,
    "likes": 11,
    "comments": 0,
    "duration": null,
@@ -435,7 +545,7 @@
    "type": "Short",
    "published": "2026-12-27",
    "published_time": "21:00",
-   "views": 1335,
+   "views": 1338,
    "likes": 15,
    "comments": 0,
    "duration": null,
@@ -477,7 +587,7 @@
    "type": "Short",
    "published": "2026-12-27",
    "published_time": "12:10",
-   "views": 1256,
+   "views": 1259,
    "likes": 25,
    "comments": 0,
    "duration": null,
@@ -491,7 +601,7 @@
    "type": "Short",
    "published": "2026-12-26",
    "published_time": "20:15",
-   "views": 1999,
+   "views": 2018,
    "likes": 39,
    "comments": 1,
    "duration": null,
@@ -505,8 +615,8 @@
    "type": "Short",
    "published": "2026-12-26",
    "published_time": "20:15",
-   "views": 1357,
-   "likes": 16,
+   "views": 1360,
+   "likes": 17,
    "comments": 0,
    "duration": null,
    "url": "https://www.youtube.com/shorts/MtcTB7ElRPE"
@@ -533,7 +643,7 @@
    "type": "Short",
    "published": "2026-12-26",
    "published_time": "11:57",
-   "views": 4193,
+   "views": 4194,
    "likes": 70,
    "comments": 2,
    "duration": null,
@@ -575,7 +685,7 @@
    "type": "Video",
    "published": "2026-12-26",
    "published_time": "11:02",
-   "views": 131,
+   "views": 130,
    "likes": 0,
    "comments": 0,
    "duration": 564,
@@ -589,7 +699,7 @@
    "type": "Video",
    "published": "2026-12-26",
    "published_time": "10:40",
-   "views": 169,
+   "views": 168,
    "likes": 3,
    "comments": 0,
    "duration": 518,
@@ -617,7 +727,7 @@
    "type": "Short",
    "published": "2026-12-26",
    "published_time": "08:25",
-   "views": 29554,
+   "views": 29618,
    "likes": 1,
    "comments": 23,
    "duration": null,
@@ -645,7 +755,7 @@
    "type": "Short",
    "published": "2026-12-26",
    "published_time": "01:22",
-   "views": 305979,
+   "views": 307316,
    "likes": 4,
    "comments": 42,
    "duration": null,
@@ -785,7 +895,7 @@
    "type": "Video",
    "published": "2026-12-25",
    "published_time": "12:12",
-   "views": 26,
+   "views": 27,
    "likes": 0,
    "comments": 0,
    "duration": 529,
@@ -813,7 +923,7 @@
    "type": "Short",
    "published": "2026-12-25",
    "published_time": "07:00",
-   "views": 1804,
+   "views": 1805,
    "likes": 31,
    "comments": 0,
    "duration": null,
@@ -827,7 +937,7 @@
    "type": "Short",
    "published": "2026-12-25",
    "published_time": "07:00",
-   "views": 1747,
+   "views": 1759,
    "likes": 43,
    "comments": 2,
    "duration": null,
@@ -925,7 +1035,7 @@
    "type": "Short",
    "published": "2026-12-24",
    "published_time": "17:50",
-   "views": 1678,
+   "views": 1690,
    "likes": 36,
    "comments": 1,
    "duration": null,
@@ -995,7 +1105,7 @@
    "type": "Short",
    "published": "2026-12-24",
    "published_time": "10:46",
-   "views": 1167,
+   "views": 1170,
    "likes": 23,
    "comments": 1,
    "duration": null,
@@ -1037,7 +1147,7 @@
    "type": "Short",
    "published": "2026-12-23",
    "published_time": "17:30",
-   "views": 135,
+   "views": 140,
    "likes": 5,
    "comments": 0,
    "duration": null,
@@ -1051,7 +1161,7 @@
    "type": "Short",
    "published": "2026-12-23",
    "published_time": "17:29",
-   "views": 1351,
+   "views": 1356,
    "likes": 27,
    "comments": 1,
    "duration": null,
@@ -1079,7 +1189,7 @@
    "type": "Short",
    "published": "2026-12-23",
    "published_time": "10:10",
-   "views": 1094,
+   "views": 1097,
    "likes": 35,
    "comments": 0,
    "duration": null,
@@ -1107,7 +1217,7 @@
    "type": "Short",
    "published": "2026-12-23",
    "published_time": "09:46",
-   "views": 1457,
+   "views": 1464,
    "likes": 18,
    "comments": 0,
    "duration": null,
@@ -1121,7 +1231,7 @@
    "type": "Short",
    "published": "2026-12-23",
    "published_time": "09:45",
-   "views": 1902,
+   "views": 1905,
    "likes": 43,
    "comments": 0,
    "duration": null,
@@ -1135,7 +1245,7 @@
    "type": "Short",
    "published": "2026-12-22",
    "published_time": "17:30",
-   "views": 2173,
+   "views": 2179,
    "likes": 18,
    "comments": 0,
    "duration": null,
@@ -1163,7 +1273,7 @@
    "type": "Video",
    "published": "2026-12-22",
    "published_time": "16:46",
-   "views": 18,
+   "views": 20,
    "likes": 3,
    "comments": 0,
    "duration": 564,
@@ -1205,7 +1315,7 @@
    "type": "Short",
    "published": "2026-12-22",
    "published_time": "15:49",
-   "views": 2281,
+   "views": 2284,
    "likes": 39,
    "comments": 0,
    "duration": null,
@@ -1275,7 +1385,7 @@
    "type": "Short",
    "published": "2026-12-22",
    "published_time": "09:20",
-   "views": 1409,
+   "views": 1410,
    "likes": 25,
    "comments": 0,
    "duration": null,
@@ -1289,8 +1399,8 @@
    "type": "Short",
    "published": "2026-12-21",
    "published_time": "07:00",
-   "views": 2737,
-   "likes": 42,
+   "views": 2743,
+   "likes": 43,
    "comments": 0,
    "duration": 59,
    "url": "https://www.youtube.com/shorts/5bUdCvK4R2w"
@@ -1303,8 +1413,8 @@
    "type": "Short",
    "published": "2026-12-20",
    "published_time": "17:00",
-   "views": 4643,
-   "likes": 138,
+   "views": 4647,
+   "likes": 139,
    "comments": 3,
    "duration": 61,
    "url": "https://www.youtube.com/shorts/gal9mz0FYYo"
@@ -1345,7 +1455,7 @@
    "type": "Short",
    "published": "2026-12-20",
    "published_time": "07:00",
-   "views": 19896,
+   "views": 19898,
    "likes": 327,
    "comments": 0,
    "duration": 66,
@@ -1359,7 +1469,7 @@
    "type": "Short",
    "published": "2026-12-19",
    "published_time": "16:55",
-   "views": 11087,
+   "views": 11095,
    "likes": 174,
    "comments": 4,
    "duration": 70,
@@ -1387,7 +1497,7 @@
    "type": "Short",
    "published": "2026-12-19",
    "published_time": "08:11",
-   "views": 470,
+   "views": 473,
    "likes": 12,
    "comments": 1,
    "duration": 30,
@@ -1415,7 +1525,7 @@
    "type": "Short",
    "published": "2026-12-18",
    "published_time": "14:35",
-   "views": 1113,
+   "views": 1114,
    "likes": 45,
    "comments": 2,
    "duration": 48,
@@ -1471,7 +1581,7 @@
    "type": "Short",
    "published": "2026-12-17",
    "published_time": "19:35",
-   "views": 1070,
+   "views": 1071,
    "likes": 46,
    "comments": 1,
    "duration": 34,
@@ -1485,7 +1595,7 @@
    "type": "Short",
    "published": "2026-12-17",
    "published_time": "10:16",
-   "views": 1027,
+   "views": 1028,
    "likes": 40,
    "comments": 1,
    "duration": 31,
@@ -1513,7 +1623,7 @@
    "type": "Short",
    "published": "2026-12-16",
    "published_time": "13:43",
-   "views": 74,
+   "views": 75,
    "likes": 7,
    "comments": 1,
    "duration": 43,
@@ -1541,7 +1651,7 @@
    "type": "Short",
    "published": "2026-12-16",
    "published_time": "13:01",
-   "views": 1284,
+   "views": 1285,
    "likes": 70,
    "comments": 3,
    "duration": 35,
@@ -1569,7 +1679,7 @@
    "type": "Short",
    "published": "2026-12-15",
    "published_time": "08:37",
-   "views": 216,
+   "views": 217,
    "likes": 6,
    "comments": 3,
    "duration": 37,
@@ -1583,7 +1693,7 @@
    "type": "Short",
    "published": "2026-12-14",
    "published_time": "19:47",
-   "views": 580,
+   "views": 582,
    "likes": 34,
    "comments": 1,
    "duration": 42,
@@ -1611,7 +1721,7 @@
    "type": "Short",
    "published": "2026-12-13",
    "published_time": "11:00",
-   "views": 75,
+   "views": 76,
    "likes": 6,
    "comments": 1,
    "duration": 38,
@@ -1639,7 +1749,7 @@
    "type": "Short",
    "published": "2026-12-12",
    "published_time": "15:49",
-   "views": 584,
+   "views": 585,
    "likes": 28,
    "comments": 2,
    "duration": 96,
@@ -1653,7 +1763,7 @@
    "type": "Short",
    "published": "2026-12-11",
    "published_time": "09:10",
-   "views": 1537,
+   "views": 1538,
    "likes": 55,
    "comments": 1,
    "duration": 37,
@@ -1667,7 +1777,7 @@
    "type": "Short",
    "published": "2026-12-10",
    "published_time": "12:06",
-   "views": 412,
+   "views": 413,
    "likes": 15,
    "comments": 1,
    "duration": 55,
@@ -1681,7 +1791,7 @@
    "type": "Short",
    "published": "2026-12-09",
    "published_time": "14:36",
-   "views": 1264,
+   "views": 1267,
    "likes": 64,
    "comments": 4,
    "duration": 39,
@@ -1695,7 +1805,7 @@
    "type": "Short",
    "published": "2026-12-08",
    "published_time": "19:18",
-   "views": 1113,
+   "views": 1115,
    "likes": 53,
    "comments": 3,
    "duration": 35,
@@ -1709,7 +1819,7 @@
    "type": "Short",
    "published": "2026-12-07",
    "published_time": "23:12",
-   "views": 1169,
+   "views": 1170,
    "likes": 68,
    "comments": 0,
    "duration": 39,
@@ -1737,7 +1847,7 @@
    "type": "Short",
    "published": "2026-12-06",
    "published_time": "09:16",
-   "views": 928,
+   "views": 931,
    "likes": 10,
    "comments": 1,
    "duration": 28,
@@ -1765,7 +1875,7 @@
    "type": "Short",
    "published": "2026-12-05",
    "published_time": "22:34",
-   "views": 1231,
+   "views": 1234,
    "likes": 42,
    "comments": 1,
    "duration": 29,
@@ -2467,7 +2577,7 @@
   "lip_sync": "No post-hoc lip sync — mouth movement is animated natively at video-generation time in Station 2, never retrofitted in post-processing."
  },
  "analytics": {
-  "pulled_at_et": "2026-12-29T20:24:25-05:00",
+  "pulled_at_et": "2026-12-29T21:34:45-05:00",
   "source": "Public YouTube video metadata (lifetime views, likes, comments per upload) and public channel About pages.",
   "basis_note": "Views are each upload's lifetime views as of the pull time, plotted by the date the upload was published (ET). They are not daily views or impressions. Newer uploads have had less time to collect views.",
   "moving_average_window": 3,
@@ -2564,7 +2674,7 @@
     "title": "What If Doctor Doom Got the Infinity GAUNTLET? Who wins? 💎",
     "format": "Short",
     "published_at_et": "2026-12-05T22:34:50-05:00",
-    "views": 1231,
+    "views": 1234,
     "likes": 42,
     "comments": 1,
     "duration_s": 29,
@@ -2588,7 +2698,7 @@
     "title": "What If ZOMBIE Scarlet Witch Fought GOD EMPEROR Doom? 🧟 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-06T09:16:27-05:00",
-    "views": 928,
+    "views": 931,
     "likes": 10,
     "comments": 1,
     "duration_s": 28,
@@ -2612,7 +2722,7 @@
     "title": "Doctor Doom Got a Coffee Shop Job and Was Promoted on Day One ☕ #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-07T23:12:43-05:00",
-    "views": 1169,
+    "views": 1170,
     "likes": 68,
     "comments": 0,
     "duration_s": 39,
@@ -2624,7 +2734,7 @@
     "title": "Thor Got Evicted by His Roommate, Doctor Doom 🏠 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-08T19:18:33-05:00",
-    "views": 1113,
+    "views": 1115,
     "likes": 53,
     "comments": 3,
     "duration_s": 35,
@@ -2636,7 +2746,7 @@
     "title": "Doctor Doom Became a Mall Santa and Took Over the North Pole 🎅 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-09T14:36:33-05:00",
-    "views": 1264,
+    "views": 1267,
     "likes": 64,
     "comments": 4,
     "duration_s": 39,
@@ -2648,7 +2758,7 @@
     "title": "Doctor Doom Joined a Dating App and Bought It When She Unmatched Him 💚 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-10T12:06:59-05:00",
-    "views": 412,
+    "views": 413,
     "likes": 15,
     "comments": 1,
     "duration_s": 55,
@@ -2660,7 +2770,7 @@
     "title": "Thor Moved Back In With Doctor Doom... as His Generator ⚡ #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-11T09:10:34-05:00",
-    "views": 1537,
+    "views": 1538,
     "likes": 55,
     "comments": 1,
     "duration_s": 37,
@@ -2672,7 +2782,7 @@
     "title": "Doctor Doom vs the Scarlet Witch. Who Wins? #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-12T15:49:23-05:00",
-    "views": 584,
+    "views": 585,
     "likes": 28,
     "comments": 2,
     "duration_s": 96,
@@ -2696,7 +2806,7 @@
     "title": "Doctor Doom vs the Self-Checkout... Hulk Just Wanted a Banana 🍌 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-13T11:00:13-05:00",
-    "views": 75,
+    "views": 76,
     "likes": 6,
     "comments": 1,
     "duration_s": 38,
@@ -2720,7 +2830,7 @@
     "title": "Doctor Doom Became Thanos's HR Rep #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-14T19:47:02-05:00",
-    "views": 580,
+    "views": 582,
     "likes": 34,
     "comments": 1,
     "duration_s": 42,
@@ -2732,7 +2842,7 @@
     "title": "Thor Brought Doom a Goat 🐐 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-15T08:37:05-05:00",
-    "views": 216,
+    "views": 217,
     "likes": 6,
     "comments": 3,
     "duration_s": 37,
@@ -2756,7 +2866,7 @@
     "title": "Thor Got Stuck in Doom's Ceiling 🔨",
     "format": "Short",
     "published_at_et": "2026-12-16T13:01:37-05:00",
-    "views": 1284,
+    "views": 1285,
     "likes": 70,
     "comments": 3,
     "duration_s": 35,
@@ -2780,7 +2890,7 @@
     "title": "Doom vs the Elf on the Shelf 🎄 #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-16T13:43:39-05:00",
-    "views": 74,
+    "views": 75,
     "likes": 7,
     "comments": 1,
     "duration_s": 43,
@@ -2804,7 +2914,7 @@
     "title": "Doom vs the Elf: Round Two 🎄",
     "format": "Short",
     "published_at_et": "2026-12-17T10:16:04-05:00",
-    "views": 1027,
+    "views": 1028,
     "likes": 40,
     "comments": 1,
     "duration_s": 31,
@@ -2816,7 +2926,7 @@
     "title": "Doom Watches Avengers: Doomsday 🍿",
     "format": "Short",
     "published_at_et": "2026-12-17T19:35:15-05:00",
-    "views": 1070,
+    "views": 1071,
     "likes": 46,
     "comments": 1,
     "duration_s": 34,
@@ -2864,7 +2974,7 @@
     "title": "God Emperor Doom vs Thanos & More 👑",
     "format": "Short",
     "published_at_et": "2026-12-18T14:35:23-05:00",
-    "views": 1113,
+    "views": 1114,
     "likes": 45,
     "comments": 2,
     "duration_s": 48,
@@ -2888,7 +2998,7 @@
     "title": "Doctor Doom: The Rise Begins",
     "format": "Short",
     "published_at_et": "2026-12-19T08:11:40-05:00",
-    "views": 470,
+    "views": 473,
     "likes": 12,
     "comments": 1,
     "duration_s": 30,
@@ -2912,7 +3022,7 @@
     "title": "Superior Iron Man vs Doom?! #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-19T16:55:38-05:00",
-    "views": 11087,
+    "views": 11095,
     "likes": 174,
     "comments": 4,
     "duration_s": 70,
@@ -2924,7 +3034,7 @@
     "title": "Red Hulk vs Doom on Battleworld?! #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-20T07:00:16-05:00",
-    "views": 19896,
+    "views": 19898,
     "likes": 327,
     "comments": 0,
     "duration_s": 66,
@@ -2960,8 +3070,8 @@
     "title": "Rune King Thor vs Doom?! #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-20T17:00:20-05:00",
-    "views": 4643,
-    "likes": 138,
+    "views": 4647,
+    "likes": 139,
     "comments": 3,
     "duration_s": 61,
     "url": "https://www.youtube.com/shorts/gal9mz0FYYo"
@@ -2972,8 +3082,8 @@
     "title": "Doom vs the Beyonder: Secret Wars",
     "format": "Short",
     "published_at_et": "2026-12-21T07:00:09-05:00",
-    "views": 2737,
-    "likes": 42,
+    "views": 2743,
+    "likes": 43,
     "comments": 0,
     "duration_s": 59,
     "url": "https://www.youtube.com/shorts/5bUdCvK4R2w"
@@ -2984,7 +3094,7 @@
     "title": "Maestro vs God Emperor Doom! #Shorts",
     "format": "Short",
     "published_at_et": "2026-12-22T09:20:00-05:00",
-    "views": 1409,
+    "views": 1410,
     "likes": 25,
     "comments": 0,
     "duration_s": null,
@@ -3044,7 +3154,7 @@
     "title": "What Really Started Secret Wars?",
     "format": "Short",
     "published_at_et": "2026-12-22T15:49:16-05:00",
-    "views": 2281,
+    "views": 2284,
     "likes": 39,
     "comments": 0,
     "duration_s": null,
@@ -3080,7 +3190,7 @@
     "title": "Avengers vs Justice League: Who Wins?",
     "format": "Long-form",
     "published_at_et": "2026-12-22T16:46:43-05:00",
-    "views": 18,
+    "views": 20,
     "likes": 3,
     "comments": 0,
     "duration_s": 564,
@@ -3092,7 +3202,7 @@
     "title": "The Maker vs Doctor Doom (Part 1)",
     "format": "Short",
     "published_at_et": "2026-12-22T17:30:26-05:00",
-    "views": 2173,
+    "views": 2179,
     "likes": 18,
     "comments": 0,
     "duration_s": null,
@@ -3116,7 +3226,7 @@
     "title": "Welcome to Battleworld (Part 2)",
     "format": "Short",
     "published_at_et": "2026-12-23T09:45:29-05:00",
-    "views": 1902,
+    "views": 1905,
     "likes": 43,
     "comments": 0,
     "duration_s": null,
@@ -3128,7 +3238,7 @@
     "title": "¿El Maker vs Doctor Doom?",
     "format": "Short",
     "published_at_et": "2026-12-23T09:46:04-05:00",
-    "views": 1457,
+    "views": 1464,
     "likes": 18,
     "comments": 0,
     "duration_s": null,
@@ -3152,7 +3262,7 @@
     "title": "Doctor Doom Hosts an Open House?!",
     "format": "Short",
     "published_at_et": "2026-12-23T10:10:51-05:00",
-    "views": 1094,
+    "views": 1097,
     "likes": 35,
     "comments": 0,
     "duration_s": null,
@@ -3176,7 +3286,7 @@
     "title": "What If Thanos Killed Doom? (Part 2)",
     "format": "Short",
     "published_at_et": "2026-12-23T17:29:51-05:00",
-    "views": 1351,
+    "views": 1356,
     "likes": 27,
     "comments": 1,
     "duration_s": null,
@@ -3188,7 +3298,7 @@
     "title": "Did Sinister Really Win?",
     "format": "Short",
     "published_at_et": "2026-12-23T17:30:41-05:00",
-    "views": 135,
+    "views": 140,
     "likes": 5,
     "comments": 0,
     "duration_s": null,
@@ -3224,7 +3334,7 @@
     "title": "Will Iron Man Meet Thanos's Fate?",
     "format": "Short",
     "published_at_et": "2026-12-24T10:46:52-05:00",
-    "views": 1167,
+    "views": 1170,
     "likes": 23,
     "comments": 1,
     "duration_s": null,
@@ -3284,7 +3394,7 @@
     "title": "Red Hulk Absorbs Beyonder Power?!",
     "format": "Short",
     "published_at_et": "2026-12-24T17:50:02-05:00",
-    "views": 1678,
+    "views": 1690,
     "likes": 36,
     "comments": 1,
     "duration_s": null,
@@ -3368,7 +3478,7 @@
     "title": "¿Red Hulk vs World Breaker Hulk?!",
     "format": "Short",
     "published_at_et": "2026-12-25T07:00:19-05:00",
-    "views": 1804,
+    "views": 1805,
     "likes": 31,
     "comments": 0,
     "duration_s": null,
@@ -3380,7 +3490,7 @@
     "title": "Red Hulk vs World Breaker Hulk?!",
     "format": "Short",
     "published_at_et": "2026-12-25T07:00:26-05:00",
-    "views": 1747,
+    "views": 1759,
     "likes": 43,
     "comments": 2,
     "duration_s": null,
@@ -3404,7 +3514,7 @@
     "title": "Historia de Origen de Sinister (Parte 1)",
     "format": "Long-form",
     "published_at_et": "2026-12-25T12:12:47-05:00",
-    "views": 26,
+    "views": 27,
     "likes": 0,
     "comments": 0,
     "duration_s": 529,
@@ -3524,7 +3634,7 @@
     "title": "What If Chipmunks Entered Battleworld?!",
     "format": "Short",
     "published_at_et": "2026-12-26T01:22:24-05:00",
-    "views": 305979,
+    "views": 307316,
     "likes": 4,
     "comments": 42,
     "duration_s": null,
@@ -3548,7 +3658,7 @@
     "title": "¿Ardillas en Battleworld?! 💀",
     "format": "Short",
     "published_at_et": "2026-12-26T08:25:18-05:00",
-    "views": 29554,
+    "views": 29618,
     "likes": 1,
     "comments": 23,
     "duration_s": null,
@@ -3572,7 +3682,7 @@
     "title": "SECRET WARS PART 4: Doom vs Phoenix",
     "format": "Long-form",
     "published_at_et": "2026-12-26T10:40:36-05:00",
-    "views": 169,
+    "views": 168,
     "likes": 3,
     "comments": 0,
     "duration_s": 518,
@@ -3584,7 +3694,7 @@
     "title": "What If Phoenix Cyclops Killed Doom?",
     "format": "Long-form",
     "published_at_et": "2026-12-26T11:02:51-05:00",
-    "views": 131,
+    "views": 130,
     "likes": 0,
     "comments": 0,
     "duration_s": 564,
@@ -3620,7 +3730,7 @@
     "title": "Why Villains Fear a Quiet Spider-Man",
     "format": "Short",
     "published_at_et": "2026-12-26T11:57:48-05:00",
-    "views": 4193,
+    "views": 4194,
     "likes": 70,
     "comments": 2,
     "duration_s": null,
@@ -3644,7 +3754,7 @@
     "title": "¿Iron Man Sufrirá Como Thanos?",
     "format": "Short",
     "published_at_et": "2026-12-26T20:15:06-05:00",
-    "views": 1999,
+    "views": 2018,
     "likes": 39,
     "comments": 1,
     "duration_s": null,
@@ -3656,8 +3766,8 @@
     "title": "SECRET WARS PART 6: The Shield Shatters",
     "format": "Short",
     "published_at_et": "2026-12-26T20:15:28-05:00",
-    "views": 1357,
-    "likes": 16,
+    "views": 1360,
+    "likes": 17,
     "comments": 0,
     "duration_s": null,
     "url": "https://www.youtube.com/shorts/MtcTB7ElRPE"
@@ -3668,7 +3778,7 @@
     "title": "SECRET WARS PART 7: Battle of Doomstadt",
     "format": "Short",
     "published_at_et": "2026-12-27T12:10:23-05:00",
-    "views": 1256,
+    "views": 1259,
     "likes": 25,
     "comments": 0,
     "duration_s": null,
@@ -3704,7 +3814,7 @@
     "title": "Why Doom Missed One Iron Man!",
     "format": "Short",
     "published_at_et": "2026-12-27T21:00:29-05:00",
-    "views": 1335,
+    "views": 1338,
     "likes": 15,
     "comments": 0,
     "duration_s": null,
@@ -3728,7 +3838,7 @@
     "title": "Why Nobody Remembers Peter Parker",
     "format": "Short",
     "published_at_et": "2026-12-29T01:40:26-05:00",
-    "views": 1270,
+    "views": 1271,
     "likes": 11,
     "comments": 0,
     "duration_s": null,
@@ -3740,7 +3850,7 @@
     "title": "¿Este Hulk puede matar a Doom?",
     "format": "Short",
     "published_at_et": "2026-12-29T11:16:20-05:00",
-    "views": 1699,
+    "views": 1723,
     "likes": 23,
     "comments": 2,
     "duration_s": null,
@@ -3764,8 +3874,8 @@
     "title": "SECRET WARS PART 8: Doom vs. Thanos",
     "format": "Short",
     "published_at_et": "2026-12-29T15:15:16-05:00",
-    "views": 1285,
-    "likes": 31,
+    "views": 1335,
+    "likes": 35,
     "comments": 1,
     "duration_s": null,
     "url": "https://www.youtube.com/shorts/oikw8ECq0kA"
@@ -3776,7 +3886,7 @@
     "title": "What If the Avengers Got No Presents?",
     "format": "Short",
     "published_at_et": "2026-12-29T15:25:57-05:00",
-    "views": 1234,
+    "views": 1109,
     "likes": 20,
     "comments": 0,
     "duration_s": null,
@@ -3812,11 +3922,23 @@
     "title": "Why Doctor Doom Never Takes Off His Mask",
     "format": "Short",
     "published_at_et": "2026-12-29T17:00:36-05:00",
-    "views": 789,
-    "likes": 18,
+    "views": 935,
+    "likes": 22,
     "comments": 1,
     "duration_s": null,
     "url": "https://www.youtube.com/shorts/KCQ9eIUp5SA"
+   },
+   {
+    "id": "eH525JpcIMM",
+    "channel_slug": "multiverse-what-ifs",
+    "title": "What If Doom Blamed the Wrong Person?",
+    "format": "Short",
+    "published_at_et": "2026-12-29T20:53:41-05:00",
+    "views": 301,
+    "likes": 8,
+    "comments": 0,
+    "duration_s": null,
+    "url": "https://www.youtube.com/shorts/eH525JpcIMM"
    }
   ],
   "channels": {
@@ -3824,33 +3946,33 @@
     "has_data": true,
     "platform": "YouTube",
     "summary": {
-     "uploads": 40,
-     "shorts": 33,
+     "uploads": 41,
+     "shorts": 34,
      "long_form": 7,
-     "sum_views": 374442,
-     "avg_views_per_upload": 9361.1,
-     "median_views": 1113,
-     "sum_likes_known": 1614,
+     "sum_views": 376043,
+     "avg_views_per_upload": 9171.8,
+     "median_views": 1109,
+     "sum_likes_known": 1624,
      "likes_unknown_uploads": 0,
      "like_rate_pct": 0.43,
-     "like_rate_basis_uploads": 40,
+     "like_rate_basis_uploads": 41,
      "sum_comments_known": 87,
      "comments_unknown_uploads": 0,
-     "engagement_rate_pct": 0.45,
+     "engagement_rate_pct": 0.46,
      "avg_duration_s": 549.1,
-     "shorts_views": 373548,
-     "long_form_views": 894,
+     "shorts_views": 375150,
+     "long_form_views": 893,
      "first_upload_et": "2026-12-05T22:34:50-05:00",
-     "latest_upload_et": "2026-12-29T16:53:27-05:00",
-     "active_span_days": 23.8,
-     "uploads_per_week": 11.76,
-     "median_gap_hours": 12.8,
-     "days_since_latest_upload": 0.1,
+     "latest_upload_et": "2026-12-29T20:53:41-05:00",
+     "active_span_days": 23.9,
+     "uploads_per_week": 12.01,
+     "median_gap_hours": 11.8,
+     "days_since_latest_upload": 0.0,
      "top_performers": [
       {
        "id": "0UG6-YddTqE",
        "title": "What If Chipmunks Entered Battleworld?!",
-       "views": 305979,
+       "views": 307316,
        "likes": 4,
        "published_at_et": "2026-12-26T01:22:24-05:00",
        "channel_slug": "multiverse-what-ifs"
@@ -3858,7 +3980,7 @@
       {
        "id": "b_y4Vr-v3ek",
        "title": "Red Hulk vs Doom on Battleworld?! #Shorts",
-       "views": 19896,
+       "views": 19898,
        "likes": 327,
        "published_at_et": "2026-12-20T07:00:16-05:00",
        "channel_slug": "multiverse-what-ifs"
@@ -3866,7 +3988,7 @@
       {
        "id": "ciHaUrV5S-w",
        "title": "Superior Iron Man vs Doom?! #Shorts",
-       "views": 11087,
+       "views": 11095,
        "likes": 174,
        "published_at_et": "2026-12-19T16:55:38-05:00",
        "channel_slug": "multiverse-what-ifs"
@@ -3874,16 +3996,16 @@
       {
        "id": "gal9mz0FYYo",
        "title": "Rune King Thor vs Doom?! #Shorts",
-       "views": 4643,
-       "likes": 138,
+       "views": 4647,
+       "likes": 139,
        "published_at_et": "2026-12-20T17:00:20-05:00",
        "channel_slug": "multiverse-what-ifs"
       },
       {
        "id": "5bUdCvK4R2w",
        "title": "Doom vs the Beyonder: Secret Wars",
-       "views": 2737,
-       "likes": 42,
+       "views": 2743,
+       "likes": 43,
        "published_at_et": "2026-12-21T07:00:09-05:00",
        "channel_slug": "multiverse-what-ifs"
       }
@@ -3908,7 +4030,7 @@
       {
        "id": "0_Pkayt9W1o",
        "title": "Doom vs the Elf on the Shelf 🎄 #Shorts",
-       "views": 74,
+       "views": 75,
        "likes": 7,
        "published_at_et": "2026-12-16T13:43:39-05:00",
        "channel_slug": "multiverse-what-ifs"
@@ -3916,7 +4038,7 @@
       {
        "id": "hhQ29iErBw8",
        "title": "Doctor Doom vs the Self-Checkout... Hulk Just Wanted a Banana 🍌 #Shorts",
-       "views": 75,
+       "views": 76,
        "likes": 6,
        "published_at_et": "2026-12-13T11:00:13-05:00",
        "channel_slug": "multiverse-what-ifs"
@@ -3932,13 +4054,13 @@
      ],
      "earlier_half": {
       "uploads": 20,
-      "avg_views": 810.7
+      "avg_views": 812.0
      },
      "recent_half": {
       "uploads": 20,
-      "avg_views": 17911.5
+      "avg_views": 17435.4
      },
-     "recent_vs_earlier_pct": 2109.4
+     "recent_vs_earlier_pct": 2047.2
     }
    },
    "crossover-clash": {
@@ -3948,19 +4070,19 @@
      "uploads": 7,
      "shorts": 6,
      "long_form": 1,
-     "sum_views": 500,
-     "avg_views_per_upload": 71.4,
+     "sum_views": 502,
+     "avg_views_per_upload": 71.7,
      "median_views": 50,
      "sum_likes_known": 25,
      "likes_unknown_uploads": 0,
-     "like_rate_pct": 5.0,
+     "like_rate_pct": 4.98,
      "like_rate_basis_uploads": 7,
      "sum_comments_known": 5,
      "comments_unknown_uploads": 0,
-     "engagement_rate_pct": 6.0,
+     "engagement_rate_pct": 5.98,
      "avg_duration_s": 125.2,
      "shorts_views": 482,
-     "long_form_views": 18,
+     "long_form_views": 20,
      "first_upload_et": "2026-12-13T11:11:24-05:00",
      "latest_upload_et": "2026-12-22T16:46:43-05:00",
      "active_span_days": 9.2,
@@ -4011,19 +4133,19 @@
      ],
      "bottom_performers": [
       {
-       "id": "boRrz0CGaPA",
-       "title": "Avengers vs Justice League: Who Wins?",
-       "views": 18,
-       "likes": 3,
-       "published_at_et": "2026-12-22T16:46:43-05:00",
-       "channel_slug": "crossover-clash"
-      },
-      {
        "id": "TB1JfvY0zw8",
        "title": "Superman Tested His Disguise on Thor 🤓 #Shorts",
        "views": 19,
        "likes": 0,
        "published_at_et": "2026-12-13T11:11:24-05:00",
+       "channel_slug": "crossover-clash"
+      },
+      {
+       "id": "boRrz0CGaPA",
+       "title": "Avengers vs Justice League: Who Wins?",
+       "views": 20,
+       "likes": 3,
+       "published_at_et": "2026-12-22T16:46:43-05:00",
        "channel_slug": "crossover-clash"
       },
       {
@@ -4057,9 +4179,9 @@
      },
      "recent_half": {
       "uploads": 3,
-      "avg_views": 58.3
+      "avg_views": 59.0
      },
-     "recent_vs_earlier_pct": -23.3
+     "recent_vs_earlier_pct": -22.4
     }
    },
    "multiverso-que-pasaria-si": {
@@ -4069,19 +4191,19 @@
      "uploads": 18,
      "shorts": 14,
      "long_form": 4,
-     "sum_views": 50649,
-     "avg_views_per_upload": 2813.8,
-     "median_views": 1471,
+     "sum_views": 50765,
+     "avg_views_per_upload": 2820.3,
+     "median_views": 1474.5,
      "sum_likes_known": 570,
      "likes_unknown_uploads": 0,
-     "like_rate_pct": 1.13,
+     "like_rate_pct": 1.12,
      "like_rate_basis_uploads": 18,
      "sum_comments_known": 35,
      "comments_unknown_uploads": 0,
      "engagement_rate_pct": 1.19,
      "avg_duration_s": 281.9,
-     "shorts_views": 50373,
-     "long_form_views": 276,
+     "shorts_views": 50488,
+     "long_form_views": 277,
      "first_upload_et": "2026-12-16T21:26:52-05:00",
      "latest_upload_et": "2026-12-29T16:01:18-05:00",
      "active_span_days": 12.8,
@@ -4092,7 +4214,7 @@
       {
        "id": "qjlGOXEFZ1U",
        "title": "¿Ardillas en Battleworld?! 💀",
-       "views": 29554,
+       "views": 29618,
        "likes": 1,
        "published_at_et": "2026-12-26T08:25:18-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
@@ -4116,7 +4238,7 @@
       {
        "id": "doG1ZSyC_dU",
        "title": "¿Iron Man Sufrirá Como Thanos?",
-       "views": 1999,
+       "views": 2018,
        "likes": 39,
        "published_at_et": "2026-12-26T20:15:06-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
@@ -4142,7 +4264,7 @@
       {
        "id": "7mclWE-9ZN0",
        "title": "Historia de Origen de Sinister (Parte 1)",
-       "views": 26,
+       "views": 27,
        "likes": 0,
        "published_at_et": "2026-12-25T12:12:47-05:00",
        "channel_slug": "multiverso-que-pasaria-si"
@@ -4174,13 +4296,13 @@
      ],
      "earlier_half": {
       "uploads": 9,
-      "avg_views": 1409.8
+      "avg_views": 1410.6
      },
      "recent_half": {
       "uploads": 9,
-      "avg_views": 4217.9
+      "avg_views": 4230.0
      },
-     "recent_vs_earlier_pct": 199.2
+     "recent_vs_earlier_pct": 199.9
     }
    },
    "nuvo-cuts": {
@@ -4190,30 +4312,30 @@
      "uploads": 5,
      "shorts": 5,
      "long_form": 0,
-     "sum_views": 8807,
-     "avg_views_per_upload": 1761.4,
-     "median_views": 1270,
-     "sum_likes_known": 134,
+     "sum_views": 8958,
+     "avg_views_per_upload": 1791.6,
+     "median_views": 1271,
+     "sum_likes_known": 138,
      "likes_unknown_uploads": 0,
-     "like_rate_pct": 1.52,
+     "like_rate_pct": 1.54,
      "like_rate_basis_uploads": 5,
      "sum_comments_known": 3,
      "comments_unknown_uploads": 0,
-     "engagement_rate_pct": 1.56,
+     "engagement_rate_pct": 1.57,
      "avg_duration_s": null,
-     "shorts_views": 8807,
+     "shorts_views": 8958,
      "long_form_views": 0,
      "first_upload_et": "2026-12-26T11:57:48-05:00",
      "latest_upload_et": "2026-12-29T17:00:36-05:00",
      "active_span_days": 3.2,
      "uploads_per_week": 10.94,
      "median_gap_hours": 20.3,
-     "days_since_latest_upload": 0.1,
+     "days_since_latest_upload": 0.2,
      "top_performers": [
       {
        "id": "LDEqDmSlBOw",
        "title": "Why Villains Fear a Quiet Spider-Man",
-       "views": 4193,
+       "views": 4194,
        "likes": 70,
        "published_at_et": "2026-12-26T11:57:48-05:00",
        "channel_slug": "nuvo-cuts"
@@ -4221,7 +4343,7 @@
       {
        "id": "7q9qWmarHBY",
        "title": "Why Doom Missed One Iron Man!",
-       "views": 1335,
+       "views": 1338,
        "likes": 15,
        "published_at_et": "2026-12-27T21:00:29-05:00",
        "channel_slug": "nuvo-cuts"
@@ -4229,7 +4351,7 @@
       {
        "id": "Jd4ZsY0pmxM",
        "title": "Why Nobody Remembers Peter Parker",
-       "views": 1270,
+       "views": 1271,
        "likes": 11,
        "published_at_et": "2026-12-29T01:40:26-05:00",
        "channel_slug": "nuvo-cuts"
@@ -4245,8 +4367,8 @@
       {
        "id": "KCQ9eIUp5SA",
        "title": "Why Doctor Doom Never Takes Off His Mask",
-       "views": 789,
-       "likes": 18,
+       "views": 935,
+       "likes": 22,
        "published_at_et": "2026-12-29T17:00:36-05:00",
        "channel_slug": "nuvo-cuts"
       }
@@ -4255,8 +4377,8 @@
       {
        "id": "KCQ9eIUp5SA",
        "title": "Why Doctor Doom Never Takes Off His Mask",
-       "views": 789,
-       "likes": 18,
+       "views": 935,
+       "likes": 22,
        "published_at_et": "2026-12-29T17:00:36-05:00",
        "channel_slug": "nuvo-cuts"
       },
@@ -4271,7 +4393,7 @@
       {
        "id": "Jd4ZsY0pmxM",
        "title": "Why Nobody Remembers Peter Parker",
-       "views": 1270,
+       "views": 1271,
        "likes": 11,
        "published_at_et": "2026-12-29T01:40:26-05:00",
        "channel_slug": "nuvo-cuts"
@@ -4279,7 +4401,7 @@
       {
        "id": "7q9qWmarHBY",
        "title": "Why Doom Missed One Iron Man!",
-       "views": 1335,
+       "views": 1338,
        "likes": 15,
        "published_at_et": "2026-12-27T21:00:29-05:00",
        "channel_slug": "nuvo-cuts"
@@ -4287,7 +4409,7 @@
       {
        "id": "LDEqDmSlBOw",
        "title": "Why Villains Fear a Quiet Spider-Man",
-       "views": 4193,
+       "views": 4194,
        "likes": 70,
        "published_at_et": "2026-12-26T11:57:48-05:00",
        "channel_slug": "nuvo-cuts"
@@ -4295,13 +4417,13 @@
      ],
      "earlier_half": {
       "uploads": 2,
-      "avg_views": 2706.5
+      "avg_views": 2707.0
      },
      "recent_half": {
       "uploads": 2,
-      "avg_views": 1029.5
+      "avg_views": 1103.0
      },
-     "recent_vs_earlier_pct": -62.0
+     "recent_vs_earlier_pct": -59.3
     }
    },
    "miami-moms": {
@@ -4568,30 +4690,30 @@
      "uploads": 15,
      "shorts": 9,
      "long_form": 6,
-     "sum_views": 14118,
-     "avg_views_per_upload": 941.2,
-     "median_views": 1256,
-     "sum_likes_known": 270,
+     "sum_views": 14184,
+     "avg_views_per_upload": 945.6,
+     "median_views": 1259,
+     "sum_likes_known": 275,
      "likes_unknown_uploads": 0,
-     "like_rate_pct": 1.91,
+     "like_rate_pct": 1.94,
      "like_rate_basis_uploads": 15,
      "sum_comments_known": 3,
      "comments_unknown_uploads": 0,
-     "engagement_rate_pct": 1.93,
+     "engagement_rate_pct": 1.96,
      "avg_duration_s": 562.8,
-     "shorts_views": 13525,
-     "long_form_views": 593,
+     "shorts_views": 13592,
+     "long_form_views": 592,
      "first_upload_et": "2026-12-22T15:23:08-05:00",
      "latest_upload_et": "2026-12-29T15:15:16-05:00",
      "active_span_days": 7.0,
      "uploads_per_week": 15.0,
      "median_gap_hours": 8.6,
-     "days_since_latest_upload": 0.2,
+     "days_since_latest_upload": 0.3,
      "top_performers": [
       {
        "id": "zFbQQkJUWTM",
        "title": "What Really Started Secret Wars?",
-       "views": 2281,
+       "views": 2284,
        "likes": 39,
        "published_at_et": "2026-12-22T15:49:16-05:00",
        "channel_slug": "comics-lane-truth"
@@ -4599,7 +4721,7 @@
       {
        "id": "pTj6FBYPHDQ",
        "title": "Welcome to Battleworld (Part 2)",
-       "views": 1902,
+       "views": 1905,
        "likes": 43,
        "published_at_et": "2026-12-23T09:45:29-05:00",
        "channel_slug": "comics-lane-truth"
@@ -4657,7 +4779,7 @@
       {
        "id": "TuOx6i7xtXc",
        "title": "Did Sinister Really Win?",
-       "views": 135,
+       "views": 140,
        "likes": 5,
        "published_at_et": "2026-12-23T17:30:41-05:00",
        "channel_slug": "comics-lane-truth"
@@ -4665,7 +4787,7 @@
       {
        "id": "PgH_xUzxzsc",
        "title": "SECRET WARS PART 4: Doom vs Phoenix",
-       "views": 169,
+       "views": 168,
        "likes": 3,
        "published_at_et": "2026-12-26T10:40:36-05:00",
        "channel_slug": "comics-lane-truth"
@@ -4673,13 +4795,13 @@
      ],
      "earlier_half": {
       "uploads": 7,
-      "avg_views": 908.0
+      "avg_views": 909.6
      },
      "recent_half": {
       "uploads": 7,
-      "avg_views": 851.9
+      "avg_views": 859.7
      },
-     "recent_vs_earlier_pct": -6.2
+     "recent_vs_earlier_pct": -5.5
     }
    },
    "melodic": {
@@ -4707,7 +4829,7 @@
      "active_span_days": 0.1,
      "uploads_per_week": 140.0,
      "median_gap_hours": 3.4,
-     "days_since_latest_upload": 4.7,
+     "days_since_latest_upload": 4.8,
      "top_performers": [
       {
        "id": "TOPxBDfY3Nw",
@@ -4793,37 +4915,57 @@
       }
      ]
     }
+   },
+   "mythic-sanctums": {
+    "has_data": false,
+    "platform": "YouTube",
+    "summary": null
+   },
+   "timeless-nocturne": {
+    "has_data": false,
+    "platform": "YouTube",
+    "summary": null
+   },
+   "synapse": {
+    "has_data": false,
+    "platform": "YouTube",
+    "summary": null
+   },
+   "mystic-retreat": {
+    "has_data": false,
+    "platform": "YouTube",
+    "summary": null
    }
   },
   "all": {
    "summary": {
-    "uploads": 112,
-    "shorts": 76,
+    "uploads": 113,
+    "shorts": 77,
     "long_form": 36,
-    "sum_views": 449220,
-    "avg_views_per_upload": 4010.9,
-    "median_views": 359.5,
-    "sum_likes_known": 2640,
+    "sum_views": 451156,
+    "avg_views_per_upload": 3992.5,
+    "median_views": 307,
+    "sum_likes_known": 2659,
     "likes_unknown_uploads": 0,
     "like_rate_pct": 0.59,
-    "like_rate_basis_uploads": 112,
+    "like_rate_basis_uploads": 113,
     "sum_comments_known": 141,
     "comments_unknown_uploads": 0,
     "engagement_rate_pct": 0.62,
     "avg_duration_s": 1681.1,
-    "shorts_views": 446991,
-    "long_form_views": 2229,
+    "shorts_views": 448926,
+    "long_form_views": 2230,
     "first_upload_et": "2026-11-28T17:51:07-05:00",
-    "latest_upload_et": "2026-12-29T17:00:36-05:00",
-    "active_span_days": 31.0,
-    "uploads_per_week": 25.29,
-    "median_gap_hours": 1.8,
-    "days_since_latest_upload": 0.1,
+    "latest_upload_et": "2026-12-29T20:53:41-05:00",
+    "active_span_days": 31.1,
+    "uploads_per_week": 25.43,
+    "median_gap_hours": 1.9,
+    "days_since_latest_upload": 0.0,
     "top_performers": [
      {
       "id": "0UG6-YddTqE",
       "title": "What If Chipmunks Entered Battleworld?!",
-      "views": 305979,
+      "views": 307316,
       "likes": 4,
       "published_at_et": "2026-12-26T01:22:24-05:00",
       "channel_slug": "multiverse-what-ifs"
@@ -4831,7 +4973,7 @@
      {
       "id": "qjlGOXEFZ1U",
       "title": "¿Ardillas en Battleworld?! 💀",
-      "views": 29554,
+      "views": 29618,
       "likes": 1,
       "published_at_et": "2026-12-26T08:25:18-05:00",
       "channel_slug": "multiverso-que-pasaria-si"
@@ -4839,7 +4981,7 @@
      {
       "id": "b_y4Vr-v3ek",
       "title": "Red Hulk vs Doom on Battleworld?! #Shorts",
-      "views": 19896,
+      "views": 19898,
       "likes": 327,
       "published_at_et": "2026-12-20T07:00:16-05:00",
       "channel_slug": "multiverse-what-ifs"
@@ -4847,7 +4989,7 @@
      {
       "id": "ciHaUrV5S-w",
       "title": "Superior Iron Man vs Doom?! #Shorts",
-      "views": 11087,
+      "views": 11095,
       "likes": 174,
       "published_at_et": "2026-12-19T16:55:38-05:00",
       "channel_slug": "multiverse-what-ifs"
@@ -4855,8 +4997,8 @@
      {
       "id": "gal9mz0FYYo",
       "title": "Rune King Thor vs Doom?! #Shorts",
-      "views": 4643,
-      "likes": 138,
+      "views": 4647,
+      "likes": 139,
       "published_at_et": "2026-12-20T17:00:20-05:00",
       "channel_slug": "multiverse-what-ifs"
      }
@@ -4905,18 +5047,18 @@
     ],
     "earlier_half": {
      "uploads": 56,
-     "avg_views": 1365.5
+     "avg_views": 1366.7
     },
     "recent_half": {
      "uploads": 56,
-     "avg_views": 6656.3
+     "avg_views": 6670.0
     },
-    "recent_vs_earlier_pct": 387.5
+    "recent_vs_earlier_pct": 388.0
    }
   }
  },
  "production_competition": {
-  "as_of_et": "2026-12-29T20:24:25-05:00",
+  "as_of_et": "2026-12-29T21:34:45-05:00",
   "description": "Head-to-head 3-vs-1 production eval: shared 4-station production line (Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, Comics Lane Truth) vs the self-contained Crossover Clash channel bot. Judged on output quality, redo rate, and YouTube views.",
   "four_station_production_line": {
    "channels": [
@@ -4926,14 +5068,14 @@
    ],
    "per_channel": {
     "multiverse-what-ifs": {
-     "subscribers": 821,
+     "subscribers": 827,
      "channel_views": 351002,
-     "public_uploads": 40,
-     "sum_likes": 1614
+     "public_uploads": 41,
+     "sum_likes": 1624
     },
     "multiverso-que-pasaria-si": {
-     "subscribers": 49,
-     "channel_views": 47489,
+     "subscribers": 51,
+     "channel_views": 50418,
      "public_uploads": 18,
      "sum_likes": 570
     },
@@ -4941,16 +5083,16 @@
      "subscribers": 18,
      "channel_views": 12737,
      "public_uploads": 15,
-     "sum_likes": 270
+     "sum_likes": 275
     }
    },
-   "subscribers": 888,
-   "channel_views": 411228,
-   "sum_video_views": 439209,
-   "public_uploads": 73,
-   "uploads_last_7_days": 35,
-   "uploads_today": 6,
-   "sum_likes": 2454,
+   "subscribers": 896,
+   "channel_views": 414157,
+   "sum_video_views": 440992,
+   "public_uploads": 74,
+   "uploads_last_7_days": 36,
+   "uploads_today": 7,
+   "sum_likes": 2469,
    "first_pass_qa_pass_rate": null,
    "redo_count": null
   },
@@ -4968,7 +5110,7 @@
    },
    "subscribers": 4,
    "channel_views": 497,
-   "sum_video_views": 500,
+   "sum_video_views": 502,
    "public_uploads": 7,
    "uploads_last_7_days": 0,
    "uploads_today": 0,
@@ -4983,7 +5125,7 @@
   "shorts_views_target": 20000000,
   "window_days": 90,
   "long_form_watch_hours_target": 4000,
-  "current_public_shorts_views_all_channels": 446991,
+  "current_public_shorts_views_all_channels": 448926,
   "note": "Current figure is the sum of lifetime public views on tracked Shorts across all studio YouTube channels, not a rolling 90-day Shorts-feed count."
  },
  "weekly_schedule": {
@@ -5017,11 +5159,13 @@
   "status": "Proposed plan pending Gabriel's lock-in."
  },
  "monetization": {
-  "as_of_et": "2026-12-29T20:24:25-05:00",
+  "as_of_et": "2026-12-29T21:34:45-05:00",
   "threshold_date": "2027-02-01",
   "threshold_note": "Starting Feb 1, 2027, new YouTube Partner Program applicants need 1,000 subscribers plus either 20 million qualified Shorts views in 90 days or 8,000 qualified watch hours in 365 days. Until then the public entry path remains 1,000 subscribers plus 10 million Shorts views or 4,000 watch hours.",
   "subscribers_target": 1000,
   "shorts_views_target": 20000000,
+  "shorts_views_target_current": 10000000,
+  "shorts_views_target_feb_2027": 20000000,
   "window_days": 90,
   "required_daily_pace": 222222.22,
   "watch_hours_target_current": 4000,
@@ -5030,24 +5174,24 @@
    "target_date": "2027-02-01",
    "target_label": "Feb 1, 2027",
    "days": 33,
-   "hours": 3,
-   "seconds_remaining": 2864134
+   "hours": 2,
+   "seconds_remaining": 2859914
   },
   "closest_to_subscribers": {
    "slug": "multiverse-what-ifs",
    "name": "Multiverse What Ifs",
    "handle": "@MultiverseWhatIfs",
-   "subscribers": 821,
-   "pct": 82.1
+   "subscribers": 827,
+   "pct": 82.7
   },
   "closest_to_shorts_views": {
    "slug": "multiverse-what-ifs",
    "name": "Multiverse What Ifs",
    "handle": "@MultiverseWhatIfs",
-   "rolling_90d_shorts_views": 373548,
-   "pct": 1.8677
+   "rolling_90d_shorts_views": 375150,
+   "pct": 1.8758
   },
-  "basis_note": "Each YouTube channel is scored on its own. Rolling 90-day Shorts views are estimated from public lifetime views and channel age. Long-form watch hours use rolling 365-day YouTube Analytics when a channel is authorized; otherwise public pages cannot expose watch hours.",
+  "basis_note": "Each YouTube channel is scored on its own. Rolling 90-day Shorts views are estimated from public lifetime views and channel age. Watch hours are not exposed on public YouTube pages.",
   "channels": [
    {
     "slug": "multiverse-what-ifs",
@@ -5058,37 +5202,35 @@
     "joined": "Dec 5, 2026",
     "channel_age_days": 24,
     "active_window_days": 24,
-    "subscribers": 821,
+    "subscribers": 827,
     "subscribers_hidden": false,
     "subscribers_target": 1000,
-    "subscribers_pct": 82.1,
-    "subscribers_remaining": 179,
-    "rolling_90d_shorts_views": 373548,
+    "subscribers_pct": 82.7,
+    "subscribers_remaining": 173,
+    "rolling_90d_shorts_views": 375150,
     "rolling_90d_method": "lifetime_public_shorts_views",
     "rolling_90d_note": "Channel is 90 days old or younger, so public lifetime Shorts views equal the rolling 90-day window.",
     "shorts_views_target": 20000000,
-    "shorts_views_pct": 1.8677,
-    "shorts_views_remaining": 19626452,
-    "avg_views_per_day": 15564.5,
+    "shorts_views_pct": 1.8758,
+    "shorts_views_remaining": 19624850,
+    "avg_views_per_day": 15631.3,
     "required_daily_pace": 222222.22,
-    "pace_ratio": 0.07,
+    "pace_ratio": 0.0703,
     "pace_status": "behind",
     "watch_hours": {
-     "hours": 24.3,
-     "display": "24.3h",
+     "hours": null,
+     "display": "N/A — public API",
      "long_form_uploads": 7,
-     "basis": "youtube_analytics_365d_long_form",
-     "source": "YouTube Analytics API",
+     "basis": "public_api_does_not_expose_watch_hours",
+     "source": "public API",
      "target_4000": 4000,
      "target_8000": 8000,
-     "pct_4000": 0.6075,
-     "pct_8000": 0.3038,
-     "remaining_4000": 3975.7,
-     "remaining_8000": 7975.7,
-     "start_date": "2025-12-29",
-     "end_date": "2026-12-29"
+     "pct_4000": null,
+     "pct_8000": null,
+     "remaining_4000": null,
+     "remaining_8000": null
     },
-    "shorts_uploads": 33,
+    "shorts_uploads": 34,
     "long_form_uploads": 7
    },
    {
@@ -5116,19 +5258,17 @@
     "pace_ratio": 0.0001,
     "pace_status": "behind",
     "watch_hours": {
-     "hours": 0.1,
-     "display": "0.1h",
+     "hours": null,
+     "display": "N/A — public API",
      "long_form_uploads": 1,
-     "basis": "youtube_analytics_365d_long_form",
-     "source": "YouTube Analytics API",
+     "basis": "public_api_does_not_expose_watch_hours",
+     "source": "public API",
      "target_4000": 4000,
      "target_8000": 8000,
-     "pct_4000": 0.0025,
-     "pct_8000": 0.0013,
-     "remaining_4000": 3999.9,
-     "remaining_8000": 7999.9,
-     "start_date": "2025-12-29",
-     "end_date": "2026-12-29"
+     "pct_4000": null,
+     "pct_8000": null,
+     "remaining_4000": null,
+     "remaining_8000": null
     },
     "shorts_uploads": 6,
     "long_form_uploads": 1
@@ -5142,35 +5282,33 @@
     "joined": "Dec 14, 2026",
     "channel_age_days": 15,
     "active_window_days": 15,
-    "subscribers": 49,
+    "subscribers": 51,
     "subscribers_hidden": false,
     "subscribers_target": 1000,
-    "subscribers_pct": 4.9,
-    "subscribers_remaining": 951,
-    "rolling_90d_shorts_views": 50373,
+    "subscribers_pct": 5.1,
+    "subscribers_remaining": 949,
+    "rolling_90d_shorts_views": 50488,
     "rolling_90d_method": "lifetime_public_shorts_views",
     "rolling_90d_note": "Channel is 90 days old or younger, so public lifetime Shorts views equal the rolling 90-day window.",
     "shorts_views_target": 20000000,
-    "shorts_views_pct": 0.2519,
-    "shorts_views_remaining": 19949627,
-    "avg_views_per_day": 3358.2,
+    "shorts_views_pct": 0.2524,
+    "shorts_views_remaining": 19949512,
+    "avg_views_per_day": 3365.9,
     "required_daily_pace": 222222.22,
     "pace_ratio": 0.0151,
     "pace_status": "behind",
     "watch_hours": {
-     "hours": 3.3,
-     "display": "3.3h",
+     "hours": null,
+     "display": "N/A — public API",
      "long_form_uploads": 4,
-     "basis": "youtube_analytics_365d_long_form",
-     "source": "YouTube Analytics API",
+     "basis": "public_api_does_not_expose_watch_hours",
+     "source": "public API",
      "target_4000": 4000,
      "target_8000": 8000,
-     "pct_4000": 0.0825,
-     "pct_8000": 0.0413,
-     "remaining_4000": 3996.7,
-     "remaining_8000": 7996.7,
-     "start_date": "2025-12-29",
-     "end_date": "2026-12-29"
+     "pct_4000": null,
+     "pct_8000": null,
+     "remaining_4000": null,
+     "remaining_8000": null
     },
     "shorts_uploads": 14,
     "long_form_uploads": 4
@@ -5189,30 +5327,28 @@
     "subscribers_target": 1000,
     "subscribers_pct": 1.8,
     "subscribers_remaining": 982,
-    "rolling_90d_shorts_views": 13525,
+    "rolling_90d_shorts_views": 13592,
     "rolling_90d_method": "lifetime_public_shorts_views",
     "rolling_90d_note": "Channel is 90 days old or younger, so public lifetime Shorts views equal the rolling 90-day window.",
     "shorts_views_target": 20000000,
-    "shorts_views_pct": 0.0676,
-    "shorts_views_remaining": 19986475,
-    "avg_views_per_day": 1352.5,
+    "shorts_views_pct": 0.068,
+    "shorts_views_remaining": 19986408,
+    "avg_views_per_day": 1359.2,
     "required_daily_pace": 222222.22,
     "pace_ratio": 0.0061,
     "pace_status": "behind",
     "watch_hours": {
-     "hours": 6.0,
-     "display": "6.0h",
+     "hours": null,
+     "display": "N/A — public API",
      "long_form_uploads": 6,
-     "basis": "youtube_analytics_365d_long_form",
-     "source": "YouTube Analytics API",
+     "basis": "public_api_does_not_expose_watch_hours",
+     "source": "public API",
      "target_4000": 4000,
      "target_8000": 8000,
-     "pct_4000": 0.15,
-     "pct_8000": 0.075,
-     "remaining_4000": 3994,
-     "remaining_8000": 7994,
-     "start_date": "2025-12-29",
-     "end_date": "2026-12-29"
+     "pct_4000": null,
+     "pct_8000": null,
+     "remaining_4000": null,
+     "remaining_8000": null
     },
     "shorts_uploads": 9,
     "long_form_uploads": 6
@@ -5231,30 +5367,28 @@
     "subscribers_target": 1000,
     "subscribers_pct": 1.0,
     "subscribers_remaining": 990,
-    "rolling_90d_shorts_views": 8807,
+    "rolling_90d_shorts_views": 8958,
     "rolling_90d_method": "lifetime_public_shorts_views",
     "rolling_90d_note": "Channel is 90 days old or younger, so public lifetime Shorts views equal the rolling 90-day window.",
     "shorts_views_target": 20000000,
-    "shorts_views_pct": 0.044,
-    "shorts_views_remaining": 19991193,
-    "avg_views_per_day": 220.2,
+    "shorts_views_pct": 0.0448,
+    "shorts_views_remaining": 19991042,
+    "avg_views_per_day": 224.0,
     "required_daily_pace": 222222.22,
     "pace_ratio": 0.001,
     "pace_status": "behind",
     "watch_hours": {
-     "hours": 0.0,
+     "hours": 0,
      "display": "0h",
      "long_form_uploads": 0,
-     "basis": "youtube_analytics_365d_long_form",
-     "source": "YouTube Analytics API",
+     "basis": "no_public_long_form_uploads",
+     "source": "public API",
      "target_4000": 4000,
      "target_8000": 8000,
      "pct_4000": 0.0,
      "pct_8000": 0.0,
      "remaining_4000": 4000,
-     "remaining_8000": 8000,
-     "start_date": "2025-12-29",
-     "end_date": "2026-12-29"
+     "remaining_8000": 8000
     },
     "shorts_uploads": 5,
     "long_form_uploads": 0
@@ -5465,9 +5599,9 @@
     "handle": "@MythicSanctums",
     "status": "Active",
     "url": "https://www.youtube.com/channel/UC4zyA8S7wMrKRcPCIY2ljsA",
-    "joined": null,
-    "channel_age_days": null,
-    "active_window_days": null,
+    "joined": "Dec 29, 2026",
+    "channel_age_days": 1,
+    "active_window_days": 1,
     "subscribers": null,
     "subscribers_hidden": true,
     "subscribers_target": 1000,
@@ -5475,26 +5609,26 @@
     "subscribers_remaining": null,
     "rolling_90d_shorts_views": 0,
     "rolling_90d_method": "lifetime_public_shorts_views",
-    "rolling_90d_note": "",
+    "rolling_90d_note": "Channel is 90 days old or younger, so public lifetime Shorts views equal the rolling 90-day window.",
     "shorts_views_target": 20000000,
-    "shorts_views_pct": 0,
+    "shorts_views_pct": 0.0,
     "shorts_views_remaining": 20000000,
-    "avg_views_per_day": null,
+    "avg_views_per_day": 0.0,
     "required_daily_pace": 222222.22,
-    "pace_ratio": null,
-    "pace_status": "no_data",
+    "pace_ratio": 0.0,
+    "pace_status": "behind",
     "watch_hours": {
-     "hours": null,
-     "display": "N/A — public API",
+     "hours": 0,
+     "display": "0h",
      "long_form_uploads": 0,
-     "basis": "public_api_does_not_expose_watch_hours",
+     "basis": "no_public_long_form_uploads",
      "source": "public API",
      "target_4000": 4000,
      "target_8000": 8000,
-     "pct_4000": null,
-     "pct_8000": null,
-     "remaining_4000": null,
-     "remaining_8000": null
+     "pct_4000": 0.0,
+     "pct_8000": 0.0,
+     "remaining_4000": 4000,
+     "remaining_8000": 8000
     },
     "shorts_uploads": 0,
     "long_form_uploads": 0
@@ -5502,7 +5636,7 @@
   ]
  },
  "revenue": {
-  "as_of_et": "2026-12-29T20:24:25-05:00",
+  "as_of_et": "2026-12-29T21:34:45-05:00",
   "currency": "USD",
   "market": "US",
   "velocity_window_days": 28,
@@ -5526,45 +5660,45 @@
    }
   ],
   "summary": {
-   "youtube_channels": 10,
-   "pre_monetization_channels": 10,
+   "youtube_channels": 11,
+   "pre_monetization_channels": 11,
    "monetized_channels": 0,
    "actual_studio_revenue_usd": null,
    "actual_studio_display": "null / Pre-monetization",
    "projected_revenue_usd": {
-    "low": 33.4616,
-    "high": 100.2026,
+    "low": 33.598,
+    "high": 100.5945,
     "label": "Lifetime cumulative (benchmark)"
    },
    "projected_daily_revenue_usd": {
     "label": "Per day (projected)",
-    "low": 1.936,
-    "high": 5.9169,
+    "low": 1.9455,
+    "high": 5.9443,
     "shorts": {
-     "low": 1.7041,
-     "high": 4.8694
+     "low": 1.7137,
+     "high": 4.8963
     },
     "long_form": {
-     "low": 0.2319,
-     "high": 1.0475
+     "low": 0.2318,
+     "high": 1.048
     },
-    "daily_views_shorts": 24346.9,
-    "daily_views_long_form": 222.0,
+    "daily_views_shorts": 24481.4,
+    "daily_views_long_form": 222.1,
     "window_days": null,
     "preferred_window_days": 28,
     "note": "Sum of each channel's per-day projected benchmark rate. Each channel uses its own active window: the trailing 28-day window, or days since first upload when the catalog is younger than that window (minimum 1 day). Public pages do not expose views gained in the last 28 days on older uploads."
    },
    "projected_monthly_revenue_usd": {
     "label": "30-day run-rate (projected)",
-    "low": 58.08,
-    "high": 177.507,
+    "low": 58.365,
+    "high": 178.329,
     "shorts": {
-     "low": 51.123,
-     "high": 146.082
+     "low": 51.411,
+     "high": 146.889
     },
     "long_form": {
-     "low": 6.957,
-     "high": 31.425
+     "low": 6.954,
+     "high": 31.44
     },
     "days": 30,
     "note": "30 × the per-day projected benchmark rate. This is a run-rate, not earned revenue."
@@ -5580,16 +5714,16 @@
     "sector": "comics",
     "sector_name": "Comics",
     "monetization_status": "Pre-monetization",
-    "shorts_views": 373548,
-    "long_form_views": 894,
-    "long_form_8plus_views": 894,
+    "shorts_views": 375150,
+    "long_form_views": 893,
+    "long_form_8plus_views": 893,
     "long_form_under_8_views": 0,
-    "payable_long_form_views": 894,
-    "shorts_uploads": 33,
+    "payable_long_form_views": 893,
+    "shorts_uploads": 34,
     "long_form_uploads": 7,
     "long_form_8plus_uploads": 7,
-    "daily_views_shorts": 15564.5,
-    "daily_views_long_form": 37.3,
+    "daily_views_shorts": 15631.3,
+    "daily_views_long_form": 37.2,
     "velocity_window_days": 24,
     "velocity_method": "lifetime_public_views_over_days_since_first_upload",
     "velocity_note": "Days since first upload is 24, within the 28-day trailing window, so daily views = public lifetime views / 24 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window.",
@@ -5621,48 +5755,48 @@
     "projected_revenue_usd": {
      "label": "Lifetime cumulative (benchmark)",
      "shorts": {
-      "low": 26.1484,
-      "high": 74.7096
+      "low": 26.2605,
+      "high": 75.03
      },
      "long_form": {
-      "low": 0.7867,
-      "high": 4.4879
+      "low": 0.7858,
+      "high": 4.4829
      },
      "total": {
-      "low": 26.9351,
-      "high": 79.1975
+      "low": 27.0463,
+      "high": 79.5129
      },
      "note": "Public lifetime views times the sector benchmark RPM range. This is the lifetime cumulative benchmark total, not a daily rate and not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
     },
     "projected_daily_revenue_usd": {
      "label": "Per day (projected)",
-     "low": 1.1223,
-     "high": 3.3001,
+     "low": 1.1269,
+     "high": 3.313,
      "shorts": {
-      "low": 1.0895,
-      "high": 3.1129
+      "low": 1.0942,
+      "high": 3.1263
      },
      "long_form": {
-      "low": 0.0328,
-      "high": 0.1872
+      "low": 0.0327,
+      "high": 0.1867
      },
-     "daily_views_shorts": 15564.5,
-     "daily_views_long_form": 37.3,
+     "daily_views_shorts": 15631.3,
+     "daily_views_long_form": 37.2,
      "window_days": 24,
      "method": "lifetime_public_views_over_days_since_first_upload",
      "note": "Daily Shorts views times the sector Shorts RPM range, plus daily payable long-form views times the sector long-form RPM range. Days since first upload is 24, within the 28-day trailing window, so daily views = public lifetime views / 24 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window. This is not earned revenue. Pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
     },
     "projected_monthly_revenue_usd": {
      "label": "30-day run-rate (projected)",
-     "low": 33.669,
-     "high": 99.003,
+     "low": 33.807,
+     "high": 99.39,
      "shorts": {
-      "low": 32.685,
-      "high": 93.387
+      "low": 32.826,
+      "high": 93.789
      },
      "long_form": {
-      "low": 0.984,
-      "high": 5.616
+      "low": 0.981,
+      "high": 5.601
      },
      "days": 30,
      "note": "30 × the per-day projected benchmark rate. This is a run-rate, not earned revenue."
@@ -5689,15 +5823,15 @@
     "sector_name": "Comics",
     "monetization_status": "Pre-monetization",
     "shorts_views": 482,
-    "long_form_views": 18,
-    "long_form_8plus_views": 18,
+    "long_form_views": 20,
+    "long_form_8plus_views": 20,
     "long_form_under_8_views": 0,
-    "payable_long_form_views": 18,
+    "payable_long_form_views": 20,
     "shorts_uploads": 6,
     "long_form_uploads": 1,
     "long_form_8plus_uploads": 1,
     "daily_views_shorts": 30.1,
-    "daily_views_long_form": 1.1,
+    "daily_views_long_form": 1.3,
     "velocity_window_days": 16,
     "velocity_method": "lifetime_public_views_over_days_since_first_upload",
     "velocity_note": "Days since first upload is 16, within the 28-day trailing window, so daily views = public lifetime views / 16 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window.",
@@ -5733,44 +5867,44 @@
       "high": 0.0964
      },
      "long_form": {
-      "low": 0.0158,
-      "high": 0.0904
+      "low": 0.0176,
+      "high": 0.1004
      },
      "total": {
-      "low": 0.0495,
-      "high": 0.1868
+      "low": 0.0513,
+      "high": 0.1968
      },
      "note": "Public lifetime views times the sector benchmark RPM range. This is the lifetime cumulative benchmark total, not a daily rate and not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
     },
     "projected_daily_revenue_usd": {
      "label": "Per day (projected)",
-     "low": 0.0031,
-     "high": 0.0115,
+     "low": 0.0032,
+     "high": 0.0125,
      "shorts": {
       "low": 0.0021,
       "high": 0.006
      },
      "long_form": {
-      "low": 0.001,
-      "high": 0.0055
+      "low": 0.0011,
+      "high": 0.0065
      },
      "daily_views_shorts": 30.1,
-     "daily_views_long_form": 1.1,
+     "daily_views_long_form": 1.3,
      "window_days": 16,
      "method": "lifetime_public_views_over_days_since_first_upload",
      "note": "Daily Shorts views times the sector Shorts RPM range, plus daily payable long-form views times the sector long-form RPM range. Days since first upload is 16, within the 28-day trailing window, so daily views = public lifetime views / 16 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window. This is not earned revenue. Pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
     },
     "projected_monthly_revenue_usd": {
      "label": "30-day run-rate (projected)",
-     "low": 0.093,
-     "high": 0.345,
+     "low": 0.096,
+     "high": 0.375,
      "shorts": {
       "low": 0.063,
       "high": 0.18
      },
      "long_form": {
-      "low": 0.03,
-      "high": 0.165
+      "low": 0.033,
+      "high": 0.195
      },
      "days": 30,
      "note": "30 × the per-day projected benchmark rate. This is a run-rate, not earned revenue."
@@ -5796,16 +5930,16 @@
     "sector": "comics",
     "sector_name": "Comics",
     "monetization_status": "Pre-monetization",
-    "shorts_views": 50373,
-    "long_form_views": 276,
-    "long_form_8plus_views": 276,
+    "shorts_views": 50488,
+    "long_form_views": 277,
+    "long_form_8plus_views": 277,
     "long_form_under_8_views": 0,
-    "payable_long_form_views": 276,
+    "payable_long_form_views": 277,
     "shorts_uploads": 14,
     "long_form_uploads": 4,
     "long_form_8plus_uploads": 4,
-    "daily_views_shorts": 3874.8,
-    "daily_views_long_form": 21.2,
+    "daily_views_shorts": 3883.7,
+    "daily_views_long_form": 21.3,
     "velocity_window_days": 13,
     "velocity_method": "lifetime_public_views_over_days_since_first_upload",
     "velocity_note": "Days since first upload is 13, within the 28-day trailing window, so daily views = public lifetime views / 13 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window.",
@@ -5837,48 +5971,48 @@
     "projected_revenue_usd": {
      "label": "Lifetime cumulative (benchmark)",
      "shorts": {
-      "low": 3.5261,
-      "high": 10.0746
+      "low": 3.5342,
+      "high": 10.0976
      },
      "long_form": {
-      "low": 0.2429,
-      "high": 1.3855
+      "low": 0.2438,
+      "high": 1.3905
      },
      "total": {
-      "low": 3.769,
-      "high": 11.4601
+      "low": 3.778,
+      "high": 11.4881
      },
      "note": "Public lifetime views times the sector benchmark RPM range. This is the lifetime cumulative benchmark total, not a daily rate and not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
     },
     "projected_daily_revenue_usd": {
      "label": "Per day (projected)",
-     "low": 0.2899,
-     "high": 0.8814,
+     "low": 0.2906,
+     "high": 0.8836,
      "shorts": {
-      "low": 0.2712,
-      "high": 0.775
+      "low": 0.2719,
+      "high": 0.7767
      },
      "long_form": {
       "low": 0.0187,
-      "high": 0.1064
+      "high": 0.1069
      },
-     "daily_views_shorts": 3874.8,
-     "daily_views_long_form": 21.2,
+     "daily_views_shorts": 3883.7,
+     "daily_views_long_form": 21.3,
      "window_days": 13,
      "method": "lifetime_public_views_over_days_since_first_upload",
      "note": "Daily Shorts views times the sector Shorts RPM range, plus daily payable long-form views times the sector long-form RPM range. Days since first upload is 13, within the 28-day trailing window, so daily views = public lifetime views / 13 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window. This is not earned revenue. Pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
     },
     "projected_monthly_revenue_usd": {
      "label": "30-day run-rate (projected)",
-     "low": 8.697,
-     "high": 26.442,
+     "low": 8.718,
+     "high": 26.508,
      "shorts": {
-      "low": 8.136,
-      "high": 23.25
+      "low": 8.157,
+      "high": 23.301
      },
      "long_form": {
       "low": 0.561,
-      "high": 3.192
+      "high": 3.207
      },
      "days": 30,
      "note": "30 × the per-day projected benchmark rate. This is a run-rate, not earned revenue."
@@ -5904,16 +6038,16 @@
     "sector": "comics",
     "sector_name": "Comics",
     "monetization_status": "Pre-monetization",
-    "shorts_views": 13525,
-    "long_form_views": 593,
-    "long_form_8plus_views": 593,
+    "shorts_views": 13592,
+    "long_form_views": 592,
+    "long_form_8plus_views": 592,
     "long_form_under_8_views": 0,
-    "payable_long_form_views": 593,
+    "payable_long_form_views": 592,
     "shorts_uploads": 9,
     "long_form_uploads": 6,
     "long_form_8plus_uploads": 6,
-    "daily_views_shorts": 1932.1,
-    "daily_views_long_form": 84.7,
+    "daily_views_shorts": 1941.7,
+    "daily_views_long_form": 84.6,
     "velocity_window_days": 7,
     "velocity_method": "lifetime_public_views_over_days_since_first_upload",
     "velocity_note": "Days since first upload is 7, within the 28-day trailing window, so daily views = public lifetime views / 7 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window.",
@@ -5945,48 +6079,48 @@
     "projected_revenue_usd": {
      "label": "Lifetime cumulative (benchmark)",
      "shorts": {
-      "low": 0.9468,
-      "high": 2.705
+      "low": 0.9514,
+      "high": 2.7184
      },
      "long_form": {
-      "low": 0.5218,
-      "high": 2.9769
+      "low": 0.521,
+      "high": 2.9718
      },
      "total": {
-      "low": 1.4686,
-      "high": 5.6819
+      "low": 1.4724,
+      "high": 5.6902
      },
      "note": "Public lifetime views times the sector benchmark RPM range. This is the lifetime cumulative benchmark total, not a daily rate and not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
     },
     "projected_daily_revenue_usd": {
      "label": "Per day (projected)",
-     "low": 0.2097,
-     "high": 0.8116,
+     "low": 0.2103,
+     "high": 0.813,
      "shorts": {
-      "low": 0.1352,
-      "high": 0.3864
+      "low": 0.1359,
+      "high": 0.3883
      },
      "long_form": {
-      "low": 0.0745,
-      "high": 0.4252
+      "low": 0.0744,
+      "high": 0.4247
      },
-     "daily_views_shorts": 1932.1,
-     "daily_views_long_form": 84.7,
+     "daily_views_shorts": 1941.7,
+     "daily_views_long_form": 84.6,
      "window_days": 7,
      "method": "lifetime_public_views_over_days_since_first_upload",
      "note": "Daily Shorts views times the sector Shorts RPM range, plus daily payable long-form views times the sector long-form RPM range. Days since first upload is 7, within the 28-day trailing window, so daily views = public lifetime views / 7 days since first upload (minimum 1 day). This avoids inflating a brand-new channel by spreading its views over a longer unused window. This is not earned revenue. Pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
     },
     "projected_monthly_revenue_usd": {
      "label": "30-day run-rate (projected)",
-     "low": 6.291,
-     "high": 24.348,
+     "low": 6.309,
+     "high": 24.39,
      "shorts": {
-      "low": 4.056,
-      "high": 11.592
+      "low": 4.077,
+      "high": 11.649
      },
      "long_form": {
-      "low": 2.235,
-      "high": 12.756
+      "low": 2.232,
+      "high": 12.741
      },
      "days": 30,
      "note": "30 × the per-day projected benchmark rate. This is a run-rate, not earned revenue."
@@ -6012,7 +6146,7 @@
     "sector": "celebrity-clips",
     "sector_name": "Celebrity/Streamer Clips",
     "monetization_status": "Pre-monetization",
-    "shorts_views": 8807,
+    "shorts_views": 8958,
     "long_form_views": 0,
     "long_form_8plus_views": 0,
     "long_form_under_8_views": 0,
@@ -6020,7 +6154,7 @@
     "shorts_uploads": 5,
     "long_form_uploads": 0,
     "long_form_8plus_uploads": 0,
-    "daily_views_shorts": 2935.7,
+    "daily_views_shorts": 2986.0,
     "daily_views_long_form": 0.0,
     "velocity_window_days": 3,
     "velocity_method": "lifetime_public_views_over_days_since_first_upload",
@@ -6053,32 +6187,32 @@
     "projected_revenue_usd": {
      "label": "Lifetime cumulative (benchmark)",
      "shorts": {
-      "low": 0.6165,
-      "high": 1.7614
+      "low": 0.6271,
+      "high": 1.7916
      },
      "long_form": {
       "low": 0.0,
       "high": 0.0
      },
      "total": {
-      "low": 0.6165,
-      "high": 1.7614
+      "low": 0.6271,
+      "high": 1.7916
      },
      "note": "Public lifetime views times the sector benchmark RPM range. This is the lifetime cumulative benchmark total, not a daily rate and not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
     },
     "projected_daily_revenue_usd": {
      "label": "Per day (projected)",
-     "low": 0.2055,
-     "high": 0.5871,
+     "low": 0.209,
+     "high": 0.5972,
      "shorts": {
-      "low": 0.2055,
-      "high": 0.5871
+      "low": 0.209,
+      "high": 0.5972
      },
      "long_form": {
       "low": 0.0,
       "high": 0.0
      },
-     "daily_views_shorts": 2935.7,
+     "daily_views_shorts": 2986.0,
      "daily_views_long_form": 0.0,
      "window_days": 3,
      "method": "lifetime_public_views_over_days_since_first_upload",
@@ -6086,11 +6220,11 @@
     },
     "projected_monthly_revenue_usd": {
      "label": "30-day run-rate (projected)",
-     "low": 6.165,
-     "high": 17.613,
+     "low": 6.27,
+     "high": 17.916,
      "shorts": {
-      "low": 6.165,
-      "high": 17.613
+      "low": 6.27,
+      "high": 17.916
      },
      "long_form": {
       "low": 0.0,
@@ -6128,7 +6262,7 @@
     "shorts_uploads": 8,
     "long_form_uploads": 0,
     "long_form_8plus_uploads": 0,
-    "daily_views_shorts": 3.4,
+    "daily_views_shorts": 2.3,
     "daily_views_long_form": 0.0,
     "velocity_window_days": 28,
     "velocity_method": "uploads_published_in_trailing_28_days",
@@ -6177,16 +6311,16 @@
     "projected_daily_revenue_usd": {
      "label": "Per day (projected)",
      "low": 0.0002,
-     "high": 0.0007,
+     "high": 0.0005,
      "shorts": {
       "low": 0.0002,
-      "high": 0.0007
+      "high": 0.0005
      },
      "long_form": {
       "low": 0.0,
       "high": 0.0
      },
-     "daily_views_shorts": 3.4,
+     "daily_views_shorts": 2.3,
      "daily_views_long_form": 0.0,
      "window_days": 28,
      "method": "uploads_published_in_trailing_28_days",
@@ -6195,10 +6329,10 @@
     "projected_monthly_revenue_usd": {
      "label": "30-day run-rate (projected)",
      "low": 0.006,
-     "high": 0.021,
+     "high": 0.015,
      "shorts": {
       "low": 0.006,
-      "high": 0.021
+      "high": 0.015
      },
      "long_form": {
       "low": 0.0,
@@ -6650,6 +6784,114 @@
      "note": "YouTube Studio revenue, RPM and CPM are not public and are not collected by this dashboard. Values stay null until a channel is in the YouTube Partner Program and Studio numbers are entered from a private source. Nothing here is estimated into the Actual column."
     },
     "audience_note": "US benchmark ranges for a typical audience in this sector."
+   },
+   {
+    "slug": "mythic-sanctums",
+    "name": "Mythic Sanctums",
+    "handle": "@MythicSanctums",
+    "status": "Active",
+    "url": "https://www.youtube.com/channel/UC4zyA8S7wMrKRcPCIY2ljsA",
+    "sector": "other",
+    "sector_name": "Other",
+    "monetization_status": "Pre-monetization",
+    "shorts_views": 0,
+    "long_form_views": 0,
+    "long_form_8plus_views": 0,
+    "long_form_under_8_views": 0,
+    "payable_long_form_views": 0,
+    "shorts_uploads": 0,
+    "long_form_uploads": 0,
+    "long_form_8plus_uploads": 0,
+    "daily_views_shorts": 0.0,
+    "daily_views_long_form": 0.0,
+    "velocity_window_days": 1,
+    "velocity_method": "no_public_uploads",
+    "velocity_note": "No public uploads are tracked, so daily Shorts and long-form views are 0. The window is days since first upload when that date is known, otherwise 1 day, capped at the 28-day trailing window.",
+    "benchmark": {
+     "label": "Industry benchmark / projected",
+     "market": "US",
+     "shorts_rpm_usd": {
+      "low": 0.07,
+      "high": 0.2
+     },
+     "shorts_cpm_usd": {
+      "low": 0.16,
+      "high": 0.44
+     },
+     "shorts_cpm_basis": "Implied from the Shorts RPM range and YouTube's 45% Shorts creator share. Shorts ads run in a pooled feed, so this is not a per-video Studio CPM.",
+     "long_form_rpm_usd": {
+      "low": 1.35,
+      "high": 4.16
+     },
+     "long_form_cpm_usd": {
+      "low": 6.5,
+      "high": 8.0
+     },
+     "long_form_studio_cpm_usd": 4.05,
+     "long_form_length_note": "Long-form ranges assume 8+ minute videos, where mid-roll ads can run.",
+     "air_niche": "Music",
+     "source": "AIR Media-Tech 2026 Studio RPM/CPM sample and Shorts RPM study; industry benchmarks, not this channel's Studio data."
+    },
+    "projected_revenue_usd": {
+     "label": "Lifetime cumulative (benchmark)",
+     "shorts": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "total": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "note": "Public lifetime views times the sector benchmark RPM range. This is the lifetime cumulative benchmark total, not a daily rate and not earned revenue. Public view counts also overstate paid engaged views, and pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_daily_revenue_usd": {
+     "label": "Per day (projected)",
+     "low": 0.0,
+     "high": 0.0,
+     "shorts": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "daily_views_shorts": 0.0,
+     "daily_views_long_form": 0.0,
+     "window_days": 1,
+     "method": "no_public_uploads",
+     "note": "Daily Shorts views times the sector Shorts RPM range, plus daily payable long-form views times the sector long-form RPM range. No public uploads are tracked, so daily Shorts and long-form views are 0. The window is days since first upload when that date is known, otherwise 1 day, capped at the 28-day trailing window. This is not earned revenue. Pre-monetization channels earn $0 from YouTube ads until YPP is unlocked."
+    },
+    "projected_monthly_revenue_usd": {
+     "label": "30-day run-rate (projected)",
+     "low": 0.0,
+     "high": 0.0,
+     "shorts": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "long_form": {
+      "low": 0.0,
+      "high": 0.0
+     },
+     "days": 30,
+     "note": "30 × the per-day projected benchmark rate. This is a run-rate, not earned revenue."
+    },
+    "actual_youtube_studio": {
+     "label": "Actual YouTube Studio",
+     "revenue_usd": null,
+     "shorts_rpm_usd": null,
+     "shorts_cpm_usd": null,
+     "long_form_rpm_usd": null,
+     "long_form_cpm_usd": null,
+     "display": "null / Pre-monetization",
+     "note": "YouTube Studio revenue, RPM and CPM are not public and are not collected by this dashboard. Values stay null until a channel is in the YouTube Partner Program and Studio numbers are entered from a private source. Nothing here is estimated into the Actual column."
+    },
+    "audience_note": "US benchmark ranges for a typical audience in this sector."
    }
   ],
   "sectors": [
@@ -6840,14 +7082,14 @@
   ]
  },
  "active_work": {
-  "as_of": "Dec 29, 2026, 5:30 PM ET",
-  "note": "On Dec 29, 2026, 9 videos were published across 5 channels, including the Santa Doom v12 Short, \"What If the Avengers Got No Presents?\", on Multiverse What Ifs.",
+  "as_of": "Dec 29, 2026, 9:34 PM ET",
+  "note": "On Dec 29, 2026, Multiverse What Ifs published 2 Shorts and 1 long-form, including \"What If Doom Blamed the Wrong Person?\" at 8:53 PM ET.",
   "items": [
    {
     "title": "What If Doom Blamed the Wrong Person?",
     "channel": "Multiverse What Ifs",
-    "status": "Scheduled",
-    "details": "Short scheduled for Dec 29, 2026 at 11:30 PM ET.",
+    "status": "Published",
+    "details": "Short went Public on Dec 29, 2026 at 8:53 PM ET. Live YouTube state wins over the earlier 11:30 PM ET schedule.",
     "url": "https://youtube.com/shorts/eH525JpcIMM",
     "calendar": {
      "id": "mwi-doom-blamed-wrong-person",
@@ -6855,7 +7097,7 @@
      "day": "2026-12-29",
      "at": "2026-12-29T23:30:00-05:00",
      "format": "short",
-     "status": "scheduled",
+     "status": "published",
      "fp": "f7c08fc4608f9e24"
     }
    },

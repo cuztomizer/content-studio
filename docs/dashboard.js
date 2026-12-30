@@ -108,7 +108,6 @@ function renderMonetization(){
   }
 
   grid.innerHTML=M.channels.map(ch=>{
-    const badge = (ch.status==='Active'||ch.status==='Live')?'b-active':((ch.status==='On hold'||ch.status==='Terminated')?'b-hold':'b-onboard');
     const subsHidden = ch.subscribers===null||ch.subscribers===undefined;
     const subsNow = subsHidden ? '—' : fmt(ch.subscribers);
     const subsPct = subsHidden ? null : goalPct(ch.subscribers, SUBS_TARGET);
@@ -130,7 +129,8 @@ function renderMonetization(){
       : (whNa ? 'N/A — public API' : 'Public YouTube pages');
     const whPct = whNa ? null : goalPct(wh.hours, T.hours);
     const whRemain = whNa ? null : goalRemain(wh.hours, T.hours);
-    return '<div class="card mon-card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><div><h3>'+esc(ch.name)+'</h3><div class="handle">'+esc(ch.handle||'')+'</div></div><span class="badge '+badge+'">'+esc(ch.status||'')+'</span></div>'
+    const live=D.channels.find(c=>c.slug===ch.slug)||ch;
+    return '<div class="card mon-card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><div><h3>'+esc(ch.name)+'</h3><div class="handle">'+esc(ch.handle||'')+'</div></div>'+postingBadge(live)+'</div>'
       +'<div class="mon-goal"><div class="goal-head">'+ringSvg(subsPct)+'<div class="grow"><h4>Subscribers</h4>'
       +'<div class="mon-row"><span>'+subsNow+' / '+fmt(SUBS_TARGET)+'</span><b>'+monPct(subsPct,1)+'</b></div>'
       +monBar(subsPct, subsHidden)
@@ -202,14 +202,14 @@ function renderRevenue(){
   ].map(([l,v,s,featured])=>'<div class="kpi'+(featured?' featured':'')+'"><div class="l">'+l+'</div><div class="v">'+v+'</div><div class="s">'+s+'</div></div>').join('');
 
   grid.innerHTML=R.channels.map(ch=>{
-    const badge=(ch.status==='Active'||ch.status==='Live')?'b-active':((ch.status==='On hold'||ch.status==='Terminated')?'b-hold':'b-onboard');
+    const live=D.channels.find(c=>c.slug===ch.slug)||ch;
     const b=ch.benchmark||{};
     const proj=ch.projected_revenue_usd||{};
     const daily=ch.projected_daily_revenue_usd||{};
     const monthly=ch.projected_monthly_revenue_usd||{};
     const actual=ch.actual_youtube_studio||{};
     const actualVal=v => (v===null||v===undefined)?'null':money(v);
-    return '<div class="card rev-card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><div><h3>'+esc(ch.name)+'</h3><div class="handle">'+esc(ch.handle||'')+' · '+esc(ch.sector_name||'')+'</div></div><div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end"><span class="badge b-pre">'+esc(ch.monetization_status||'Pre-monetization')+'</span><span class="badge '+badge+'">'+esc(ch.status||'')+'</span></div></div>'
+    return '<div class="card rev-card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start"><div><h3>'+esc(ch.name)+'</h3><div class="handle">'+esc(ch.handle||'')+' · '+esc(ch.sector_name||'')+'</div></div><div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end"><span class="badge b-pre">'+esc(ch.monetization_status||'Pre-monetization')+'</span>'+postingBadge(live)+'</div></div>'
       +'<div class="meta" style="margin-top:8px"><b>Public views:</b> '+fmt(ch.shorts_views)+' Shorts · '+fmt(ch.long_form_views)+' long-form'+(ch.long_form_8plus_views?' · '+fmt(ch.long_form_8plus_views)+' on 8+ min videos':'')+'</div>'
       +'<div class="rev-rates">'
       +'<div><span>Per day (projected)</span><b>'+rangeUsdRate(daily)+'</b></div>'
@@ -266,7 +266,35 @@ function dailyTarget(){
   return {shorts:Number(t.shorts)||2, long_form:Number(t.long_form)||1};
 }
 function channelIsActive(c){
-  return c && c.id && (c.status==='Active'||c.status==='Live');
+  return !!(c && c.active===true);
+}
+function postingBadge(c){
+  const on=channelIsActive(c);
+  return '<span class="badge '+(on?'b-active':'b-inactive')+'">'+(on?'Active':'Inactive')+'</span>';
+}
+function activeChannels(){
+  return (D.channels||[]).filter(channelIsActive);
+}
+function activeSlugSet(){
+  return new Set(activeChannels().map(c=>c.slug));
+}
+function videoIdFrom(item){
+  if(!item) return null;
+  if(item.id) return String(item.id);
+  if(item.video_id) return String(item.video_id);
+  const url=String(item.url||'');
+  const m=url.match(/(?:shorts\/|watch\?v=|youtu\.be\/)([A-Za-z0-9_-]{6,})/);
+  return m?m[1]:null;
+}
+function publicVideoIds(){
+  return new Set((D.videos||[]).map(v=>v.id).filter(Boolean));
+}
+function liveUploadWins(item, slug, day){
+  const id=videoIdFrom(item);
+  if(id && publicVideoIds().has(id)) return true;
+  const title=String(item.title||'').trim().toLowerCase();
+  if(!title) return false;
+  return (D.videos||[]).some(v=>v.channel_slug===slug && v.published===day && String(v.title||'').trim().toLowerCase()===title);
 }
 function missingToday(shorts, longForm, target){
   const sLeft=Math.max(0, target.shorts-shorts);
@@ -278,10 +306,10 @@ function missingToday(shorts, longForm, target){
   return parts.join(' · ');
 }
 function scheduledToday(slug, day){
-  const published=new Set((D.videos||[]).map(v=>v.id));
   const rows=[];
   const seen=new Set();
   const push=(item)=>{
+    if(liveUploadWins(item, slug, day)) return;
     const key=(item.url||'')+'|'+(item.title||'')+'|'+(item.time||'');
     if(seen.has(key)) return;
     seen.add(key);
@@ -291,28 +319,24 @@ function scheduledToday(slug, day){
     const c=w.calendar;
     if(!c||c.day!==day||c.channel!==slug) continue;
     if(!['scheduled','planned','held'].includes(c.status)) continue;
-    const id=w.url?w.url.split('/').pop():null;
-    if(id && published.has(id)) continue;
     const time=c.at?new Intl.DateTimeFormat('en-GB',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(c.at)):'';
-    push({title:w.title, url:w.url, time, kind:c.format==='long'?'Long-form':'Short', status:c.status});
+    push({id:videoIdFrom(w), title:w.title, url:w.url, time, kind:c.format==='long'?'Long-form':'Short', status:c.status});
   }
   for(const e of ((CAL&&CAL.entries)||[])){
     if(e.day!==day||e.channel!==slug) continue;
     if(!['scheduled','planned','held'].includes(e.status)) continue;
-    if(e.video_id && published.has(e.video_id)) continue;
     const time=e.at?new Intl.DateTimeFormat('en-GB',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(e.at)):'';
-    push({title:e.title||e.title_public||'Scheduled upload', url:e.url, time, kind:e.format==='long'?'Long-form':'Short', status:e.status});
+    push({id:videoIdFrom(e), title:e.title||e.title_public||'Scheduled upload', url:e.url, time, kind:e.format==='long'?'Long-form':'Short', status:e.status});
   }
   return rows.sort((a,b)=>String(a.time).localeCompare(String(b.time)));
 }
 function scheduledItems(slug, day){
-  const published=new Set((D.videos||[]).map(v=>v.id));
   const rows=[];
   const seen=new Set();
   const add=(item)=>{
+    if(liveUploadWins(item, slug, day)) return;
     const key=(item.title||'')+'|'+(item.kind||'');
     if(seen.has(key)) return;
-    if(item.id && published.has(item.id)) return;
     seen.add(key);
     rows.push(item);
   };
@@ -357,23 +381,39 @@ function renderToday(){
   if(dayEl) dayEl.textContent=day+' ET';
   const videos=(D.videos||[]).filter(v=>v.published===day);
   const active=D.channels.filter(channelIsActive);
-  const inactive=D.channels.filter(c=>c.id && !channelIsActive(c));
+  const inactive=D.channels.filter(c=>!channelIsActive(c));
+  let done=0, shortsHave=0, longHave=0;
   const row=(c, track)=>{
     const ups=videos.filter(v=>v.channel_slug===c.slug);
     const shorts=ups.filter(v=>!isLongFormVideo(v));
     const longs=ups.filter(v=>isLongFormVideo(v));
     const later=track?scheduledItems(c.slug, day):[];
-    const st=track?todayStatus(shorts.length, longs.length, later, target):{label:c.status||'Inactive', klass:'inactive'};
+    const st=track?todayStatus(shorts.length, longs.length, later, target):{label:'Inactive', klass:'inactive'};
+    if(track){
+      shortsHave+=Math.min(shorts.length, target.shorts);
+      longHave+=Math.min(longs.length, target.long_form);
+      if(st.klass==='done') done+=1;
+    }
     const href='channel.html?slug='+encodeURIComponent(c.slug);
-    return '<tr class="today-'+st.klass+'"><td><a href="'+href+'"><b>'+esc(c.name)+'</b></a><div class="handle">'+esc(c.handle||'')+'</div></td>'
-      +'<td><b>'+shorts.length+' of '+target.shorts+'</b>'+cellLinks(shorts, later, 'Short')+'</td>'
-      +'<td><b>'+longs.length+' of '+target.long_form+'</b>'+cellLinks(longs, later, 'Long-form')+'</td>'
+    const note=c.status_note?'<div class="handle">'+esc(c.status_note)+'</div>':'';
+    return '<tr class="today-'+st.klass+'"><td><a href="'+href+'"><b>'+esc(c.name)+'</b></a> '+postingBadge(c)+'<div class="handle">'+esc(c.handle||'')+'</div>'+note+'</td>'
+      +'<td><b>'+shorts.length+(track?' of '+target.shorts:'')+'</b>'+cellLinks(shorts, later, 'Short')+'</td>'
+      +'<td><b>'+longs.length+(track?' of '+target.long_form:'')+'</b>'+cellLinks(longs, later, 'Long-form')+'</td>'
       +'<td class="st-'+st.klass+'"><b>'+esc(st.label)+'</b></td></tr>';
   };
-  board.innerHTML='<div class="tablewrap"><table class="today-table"><thead><tr><th>Channel</th><th>Shorts</th><th>Long-form</th><th>Status</th></tr></thead><tbody>'
-    +active.map(c=>row(c,true)).join('')
-    +(inactive.length?'<tr class="today-inactive"><td colspan="4">Paused or inactive</td></tr>'+inactive.map(c=>row(c,false)).join(''):'')
-    +'</tbody></table></div>';
+  const activeRows=active.map(c=>row(c,true)).join('');
+  const shortsNeed=active.length*target.shorts;
+  const longNeed=active.length*target.long_form;
+  const pct=active.length?Math.round(100*done/active.length):0;
+  board.innerHTML='<div class="today-sum"><div><b>'+done+' of '+active.length+'</b><span>active channels done · '+pct+'%</span></div>'
+    +'<div><b>'+shortsHave+' of '+shortsNeed+'</b><span>Shorts on active channels</span></div>'
+    +'<div><b>'+longHave+' of '+longNeed+'</b><span>Long-form on active channels</span></div></div>'
+    +'<div class="tablewrap"><table class="today-table"><thead><tr><th>Channel</th><th>Shorts</th><th>Long-form</th><th>Status</th></tr></thead><tbody>'
+    +activeRows
+    +'</tbody></table></div>'
+    +(inactive.length?'<details class="inactive-channels"><summary>Inactive channels ('+inactive.length+')</summary><div class="tablewrap"><table class="today-table"><thead><tr><th>Channel</th><th>Shorts</th><th>Long-form</th><th>Status</th></tr></thead><tbody>'
+      +inactive.map(c=>row(c,false)).join('')
+      +'</tbody></table></div></details>':'');
 }
 function applyChannelHash(){
   const m=String(location.hash||'').match(/^#channel\/([a-z0-9-]+)/);
@@ -392,7 +432,7 @@ function render(){
   const k=D.kpis, q=D.approval_queue||[];
   const kpis=document.getElementById('kpis');
   if(kpis) kpis.innerHTML = [
-    ['Active Channels', k.active_channels, 'of '+D.channels.length+' tracked'],
+    ['Active Channels', activeChannels().length, 'of '+D.channels.length+' tracked'],
     ['Combined Subscribers', fmt(k.combined_subscribers), 'YouTube channels'],
     ['Combined Views', fmt(k.combined_views), 'channel totals (About pages)'],
     ['Live Videos Tracked', k.live_videos, 'public uploads'],
@@ -416,9 +456,9 @@ function render(){
 
   const cards=document.getElementById('channelCards');
   if(cards) cards.innerHTML = D.channels.map(c=>{
-    const b = (c.status==='Active'||c.status==='Live')?'b-active':((c.status==='On hold'||c.status==='Terminated')?'b-hold':'b-onboard');
     const mode = c.production_mode==='four_station_production_line' ? ['b-line','4-station line'] : (c.production_mode==='self_contained' ? ['b-solo','Self-contained'] : null);
-    return '<div class="card"><div class="card-head"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||c.platform)+'</div>'+(mode?'<span class="badge '+mode[0]+'">'+mode[1]+'</span>':'')+'</div><span class="badge '+b+'">'+esc(c.status)+'</span></div>'
+    return '<div class="card'+(channelIsActive(c)?'':' card-inactive')+'"><div class="card-head"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||c.platform)+'</div>'+(mode?'<span class="badge '+mode[0]+'">'+mode[1]+'</span>':'')+'</div>'+postingBadge(c)+'</div>'
+      +(c.status_note?'<div class="meta">'+esc(c.status_note)+'</div>':'')
       +'<div class="stats"><div><b>'+fmt(c.subscribers)+'</b><span>Subscribers</span></div><div><b>'+fmt(c.total_views)+'</b><span>Total views</span></div><div><b>'+fmt(c.video_count)+'</b><span>Videos</span></div></div>'
       +(()=>{const latest=D.videos.filter(v=>v.channel_slug===c.slug).slice().sort((a,b)=>((b.published||'')+' '+(b.published_time||'')).localeCompare((a.published||'')+' '+(a.published_time||'')))[0];return latest?'<div class="meta"><b>Latest upload:</b> <a href="'+esc(latest.url)+'" target="_blank" rel="noopener">'+esc(latest.title)+'</a> · '+fmt(latest.views)+' views'+(latest.published?' · '+esc(latest.published):'')+'</div>':'';})()
       +'<div class="meta">'+esc(c.platform)+(c.joined?' · '+esc(c.joined):'')+'</div>'
@@ -475,7 +515,8 @@ function renderChannelPage(){
   if(crumb) crumb.innerHTML='<a href="index.html">Today</a> / <a href="channels.html">Channels</a> / '+esc(c.name);
   anSel=c.slug;
   const mon=(D.monetization&&D.monetization.channels||[]).find(x=>x.slug===c.slug);
-  root.innerHTML='<div class="card"><div class="card-head"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||'')+'</div></div><span class="badge '+(channelIsActive(c)?'b-active':'b-hold')+'">'+esc(c.status)+'</span></div>'
+  root.innerHTML='<div class="card'+(channelIsActive(c)?'':' card-inactive')+'"><div class="card-head"><div><h3>'+esc(c.name)+'</h3><div class="handle">'+esc(c.handle||'')+'</div></div>'+postingBadge(c)+'</div>'
+    +(c.status_note?'<div class="meta">'+esc(c.status_note)+'</div>':'')
     +'<div class="stats"><div><b>'+fmt(c.subscribers)+'</b><span>Subscribers</span></div><div><b>'+fmt(c.total_views)+'</b><span>Views</span></div><div><b>'+fmt(c.video_count)+'</b><span>Videos</span></div></div>'
     +(c.url?'<div class="links"><a href="'+esc(c.url)+'" target="_blank" rel="noopener">YouTube ↗</a><a href="charts.html?slug='+encodeURIComponent(c.slug)+'">Charts</a><a href="monetization.html">Monetization</a></div>':'')
     +'</div>'
@@ -626,7 +667,7 @@ function drawCharts(){
   if(!D || typeof Chart==='undefined') return;
   charts.forEach(c=>c.destroy()); charts=[];
   const cs=getComputedStyle(document.documentElement), text=cs.getPropertyValue('--muted').trim(), line=cs.getPropertyValue('--line').trim();
-  const chans=D.channels.filter(c=>c.id);
+  const chans=D.channels.filter(c=>c.id && channelIsActive(c));
   const mk=(id,key)=>{const el=document.getElementById(id); if(!el) return; charts.push(new Chart(el,{type:'bar',data:{labels:chans.map(c=>c.name),datasets:[{data:chans.map(c=>c[key]),backgroundColor:chans.map((_,i)=>COLORS[i%COLORS.length]),borderRadius:6}]},options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:text},grid:{color:line}},y:{ticks:{color:text},grid:{display:false}}}}}));};
   mk('cSubs','subscribers'); mk('cViews','total_views'); mk('cVids','video_count');
   drawStudioTrends(text, line);
@@ -653,19 +694,23 @@ function drawStudioTrends(text, line){
   const splitEl=document.getElementById('tSplit');
   if(splitEl){
     let shorts=0, longForm=0, shortViews=0, longViews=0;
-    (D.videos||[]).forEach(v=>{ if(isLongFormVideo(v)){ longForm++; longViews+=v.views||0;} else { shorts++; shortViews+=v.views||0;} });
+    const activeSlugs=activeSlugSet();
+    (D.videos||[]).forEach(v=>{ if(!activeSlugs.has(v.channel_slug)) return; if(isLongFormVideo(v)){ longForm++; longViews+=v.views||0;} else { shorts++; shortViews+=v.views||0;} });
     charts.push(new Chart(splitEl,{type:'doughnut',data:{labels:['Shorts','Long-form'],datasets:[{data:[shorts,longForm],backgroundColor:['#7c5cff','#22d3ee'],borderWidth:0}]},options:{responsive:true,maintainAspectRatio:false,cutout:'62%',plugins:{legend:{position:'bottom',labels:{color:text}}}}}));
     const stats=document.getElementById('tSplitStats');
     if(stats) stats.innerHTML='<div><b>'+fmt(shorts)+'</b><span>Shorts · '+fmt(shortViews)+' views</span></div><div><b>'+fmt(longForm)+'</b><span>Long-form · '+fmt(longViews)+' views</span></div>';
   }
   const cad=document.getElementById('tCadence');
   if(cad){
-    const days=[...new Set((D.videos||[]).map(v=>v.published).filter(Boolean))].sort().slice(-21);
-    charts.push(new Chart(cad,{type:'bar',data:{labels:days.map(d=>d.slice(5)),datasets:[{label:'Uploads', data:days.map(d=>(D.videos||[]).filter(v=>v.published===d).length), backgroundColor:'#7c5cff', borderRadius:4}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:text},grid:{display:false}},y:{beginAtZero:true,ticks:{color:text,precision:0},grid:{color:line}}}}}));
+    const activeSlugs=activeSlugSet();
+    const activeVideos=(D.videos||[]).filter(v=>activeSlugs.has(v.channel_slug));
+    const days=[...new Set(activeVideos.map(v=>v.published).filter(Boolean))].sort().slice(-21);
+    charts.push(new Chart(cad,{type:'bar',data:{labels:days.map(d=>d.slice(5)),datasets:[{label:'Uploads', data:days.map(d=>activeVideos.filter(v=>v.published===d).length), backgroundColor:'#7c5cff', borderRadius:4}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:text},grid:{display:false}},y:{beginAtZero:true,ticks:{color:text,precision:0},grid:{color:line}}}}}));
   }
   const top=document.getElementById('tTop');
   if(top){
-    const rows=[...(D.videos||[])].sort((a,b)=>(b.views||0)-(a.views||0)).slice(0,8);
+    const activeSlugs=activeSlugSet();
+    const rows=[...(D.videos||[])].filter(v=>activeSlugs.has(v.channel_slug)).sort((a,b)=>(b.views||0)-(a.views||0)).slice(0,8);
     charts.push(new Chart(top,{type:'bar',data:{labels:rows.map(v=>shortTitle(v.title,22)),datasets:[{data:rows.map(v=>v.views||0), backgroundColor:'#22d3ee', borderRadius:4}]},options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:text},grid:{color:line}},y:{ticks:{color:text,font:{size:10}},grid:{display:false}}}}}));
   }
 }
@@ -695,7 +740,7 @@ function setupAnalytics(){
   if(slug) anSel=slug;
   const tabs=document.getElementById('anTabs');
   if(tabs){
-    const items=[['all','All Channels']].concat(D.channels.map(c=>[c.slug,c.name]));
+    const items=[['all','Active channels']].concat(D.channels.map(c=>[c.slug,c.name+(channelIsActive(c)?'':' · Inactive')]));
     tabs.innerHTML=items.map(([k,n])=>'<span class="chip'+(k===anSel?' on':'')+'" role="tab" tabindex="0" aria-selected="'+(k===anSel)+'" data-ch="'+esc(k)+'">'+esc(n)+'</span>').join('');
     const pick=el=>{anSel=el.dataset.ch; tabs.querySelectorAll('.chip').forEach(x=>{const on=x===el;x.classList.toggle('on',on);x.setAttribute('aria-selected',on);}); renderAnalytics();};
     tabs.querySelectorAll('.chip').forEach(ch=>{ch.onclick=()=>pick(ch); ch.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(ch);}};});
@@ -705,13 +750,40 @@ function setupAnalytics(){
   renderAnalytics();
 }
 
-function chanUploads(slug){ return AN().uploads.filter(u=>u.published_at_et&&(slug==='all'||u.channel_slug===slug)).sort((a,b)=>a.published_at_et.localeCompare(b.published_at_et)); }
+function chanUploads(slug){
+  const active=activeSlugSet();
+  return AN().uploads.filter(u=>u.published_at_et&&(slug==='all'?active.has(u.channel_slug):u.channel_slug===slug)).sort((a,b)=>a.published_at_et.localeCompare(b.published_at_et));
+}
+function summaryFromUploads(ups, fallback){
+  const base=fallback||{};
+  if(!ups.length) return base;
+  const shorts=ups.filter(u=>u.format!=='Long-form');
+  const longs=ups.filter(u=>u.format==='Long-form');
+  const sumViews=ups.reduce((a,u)=>a+(u.views||0),0);
+  const knownLikes=ups.filter(u=>u.likes!==null&&u.likes!==undefined);
+  const sumLikes=knownLikes.reduce((a,u)=>a+(u.likes||0),0);
+  const likeViews=knownLikes.reduce((a,u)=>a+(u.views||0),0);
+  const latest=ups[ups.length-1];
+  return Object.assign({}, base, {
+    uploads: ups.length,
+    shorts: shorts.length,
+    long_form: longs.length,
+    shorts_views: shorts.reduce((a,u)=>a+(u.views||0),0),
+    long_form_views: longs.reduce((a,u)=>a+(u.views||0),0),
+    sum_views: sumViews,
+    avg_views_per_upload: Math.round(sumViews/ups.length),
+    median_views: ups.map(u=>u.views||0).sort((a,b)=>a-b)[Math.floor(ups.length/2)],
+    sum_likes_known: sumLikes,
+    like_rate_pct: likeViews? (100*sumLikes/likeViews) : base.like_rate_pct,
+    latest_upload_et: latest.published_at_et,
+  });
+}
 
 function renderAnalytics(){
   const A=AN(); if(!A || typeof Chart==='undefined' || !document.getElementById('anCharts')) return;
   anCharts.forEach(c=>c.destroy()); anCharts=[];
-  const info = anSel==='all' ? {has_data:true, summary:A.all.summary} : (A.channels[anSel]||{has_data:false});
   const ups = chanUploads(anSel);
+  const info = anSel==='all' ? {has_data:ups.length>0, summary:summaryFromUploads(ups, A.all.summary)} : (A.channels[anSel]||{has_data:false});
   const empty=document.getElementById('anEmpty'), chartsBox=document.getElementById('anCharts');
   const basis=document.getElementById('anBasis');
   if(basis) basis.innerHTML='';
@@ -724,7 +796,7 @@ function renderAnalytics(){
   if(empty) empty.hidden=true; chartsBox.hidden=false;
   drawChannelHistory(anSel);
   const s=info.summary, T=themeCols();
-  const scope = anSel==='all'?('all '+D.channels.filter(c=>c.id).length+' YouTube channels'):chName(anSel);
+  const scope = anSel==='all'?('all '+activeChannels().filter(c=>c.id).length+' active YouTube channels'):chName(anSel);
   const rv=s.recent_vs_earlier_pct;
   document.getElementById('anKpis').innerHTML=[
     ['Uploads', fmt(s.uploads), s.shorts+' Shorts · '+s.long_form+' long-form'],
@@ -745,7 +817,7 @@ function renderAnalytics(){
 
   // 1) Views trend
   const trendDs=[];
-  const slugs = anSel==='all' ? D.channels.filter(c=>A.channels[c.slug]&&A.channels[c.slug].has_data).map(c=>c.slug) : [anSel];
+  const slugs = anSel==='all' ? D.channels.filter(c=>channelIsActive(c)&&A.channels[c.slug]&&A.channels[c.slug].has_data).map(c=>c.slug) : [anSel];
   slugs.forEach(slug=>{
     const cu=chanUploads(slug), col=chColor(slug), w=A.moving_average_window||3;
     trendDs.push({label:chName(slug)+' · upload views',data:cu.map(u=>({x:ts(u.published_at_et),y:u.views,u})),borderColor:col,backgroundColor:col,showLine:anSel!=='all',borderWidth:1.5,pointRadius:anSel==='all'?4:5,pointStyle:cu.map(u=>u.format==='Long-form'?'rectRot':'circle'),tension:.25,order:2});

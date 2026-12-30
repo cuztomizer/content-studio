@@ -1,5 +1,5 @@
 {
- "updated_at_et": "2026-12-29T20:24:25.307693-05:00",
+ "updated_at_et": "2026-12-29T21:34:45.865740-05:00",
  "source": "Daily snapshots of public channel metrics from observability refreshes.",
  "snapshots": [
   {
@@ -702,50 +702,50 @@
   },
   {
    "date": "2026-12-29",
-   "refreshed_iso": "2026-12-29T20:24:25.307693-05:00",
-   "combined_subscribers": 911,
-   "combined_views": 420125,
-   "live_videos": 112,
+   "refreshed_iso": "2026-12-29T21:34:45.865740-05:00",
+   "combined_subscribers": 919,
+   "combined_views": 423054,
+   "live_videos": 113,
    "channels": {
     "multiverse-what-ifs": {
-     "subscribers": 821,
+     "subscribers": 827,
      "views": 351002,
-     "videos": 40,
-     "shorts_views": 373548,
-     "long_form_views": 894,
-     "watch_hours": 24.3
+     "videos": 41,
+     "shorts_views": 375150,
+     "long_form_views": 893,
+     "watch_hours": null
     },
     "crossover-clash": {
      "subscribers": 4,
      "views": 497,
      "videos": 7,
      "shorts_views": 482,
-     "long_form_views": 18,
-     "watch_hours": 0.1
+     "long_form_views": 20,
+     "watch_hours": null
     },
     "multiverso-que-pasaria-si": {
-     "subscribers": 49,
-     "views": 47489,
+     "subscribers": 51,
+     "views": 50418,
      "videos": 18,
-     "shorts_views": 50373,
-     "long_form_views": 276,
-     "watch_hours": 3.3
+     "shorts_views": 50488,
+     "long_form_views": 277,
+     "watch_hours": null
     },
     "comics-lane-truth": {
      "subscribers": 18,
      "views": 12737,
      "videos": 15,
-     "shorts_views": 13525,
-     "long_form_views": 593,
-     "watch_hours": 6.0
+     "shorts_views": 13592,
+     "long_form_views": 592,
+     "watch_hours": null
     },
     "nuvo-cuts": {
      "subscribers": 10,
      "views": 7701,
      "videos": 5,
-     "shorts_views": 8807,
+     "shorts_views": 8958,
      "long_form_views": 0,
-     "watch_hours": 0.0
+     "watch_hours": 0
     },
     "history-after-dark": {
      "subscribers": 3,
@@ -786,6 +786,14 @@
      "shorts_views": 0,
      "long_form_views": 23,
      "watch_hours": null
+    },
+    "mythic-sanctums": {
+     "subscribers": null,
+     "views": 0,
+     "videos": 0,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": 0
     }
    }
   }

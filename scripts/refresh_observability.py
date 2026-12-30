@@ -2649,8 +2649,8 @@ def refresh(data: dict[str, Any]) -> tuple[dict[str, Any], int, int]:
     data["kpis"] = {
         "active_channels": sum(
             1
-            for channel in youtube_channels
-            if channel.get("status") == "Active"
+            for channel in data.get("channels") or []
+            if channel.get("active") is True
         ),
         "combined_subscribers": sum(
             int(channel["subscribers"])
@@ -2744,7 +2744,7 @@ def validate(original: dict[str, Any], updated: dict[str, Any]) -> None:
     if original_slugs != updated_slugs:
         raise RuntimeError("channel order or grouping changed")
     for before, after in zip(original["channels"], updated["channels"]):
-        for key in ("slug", "name", "handle", "id", "status", "production_mode", "platform", "schedule", "approval", "style_guide", "runbook"):
+        for key in ("slug", "name", "handle", "id", "status", "active", "status_note", "production_mode", "platform", "schedule", "approval", "style_guide", "runbook"):
             if before.get(key) != after.get(key):
                 raise RuntimeError(f"channel metadata changed for {before.get('slug')}: {key}")
         if isinstance(after.get("video_count"), int) and isinstance(after.get("tracked_videos"), int):
