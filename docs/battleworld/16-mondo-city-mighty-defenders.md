@@ -73,7 +73,7 @@ Page numbers **to be confirmed** in the Marvel Comics App pass.
 
 **Cold open (0:00–0:10):** The wall between Mondo City and Yinsen City breaks, and Mondo City invades (CBMD #1). Hook: Doom punishes a peaceful city by letting its neighbor invade.
 
-**Quest #1:** Can Yinsen City survive, and can its invaders be changed? 
+**Quest #1:** Can Yinsen City survive, and can its invaders be changed?
 
 | Ch | Chapter | Micro-payoff | Plain-English stakes | End cliffhanger |
 |---|---|---|---|---|

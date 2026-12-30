@@ -4,13 +4,13 @@ Issue-cited reference for the **X-Topia** domain episode.
 
 - **Wave:** 2 (December 29, 2026)
 - **Status:** Study ready (panel pass pending). Issue-level citations only.
-- **Domain:** **X-Topia Province**, unnumbered on the map list, with capital X-City. Genosha, part of its territory, was quarantined because of a plague. ([MDB X-Topia](https://marvel.fandom.com/wiki/X-Topia))
+- **Domain:** **X-Topia Province**, unnumbered on the map list, with capital X-City. Genosha, part of its territory, was quarantined because of a plague. ([MDB X-Topia](https://marvel.fandom.com/wiki/X-Topia_Province))
 
 ---
 
 ## 1. Ruler / Baron
 
-- **Baroness Rachel Grey, the Phoenix.** ([MDB X-Topia](https://marvel.fandom.com/wiki/X-Topia))
+- **Baroness Rachel Grey, the Phoenix.** ([MDB X-Topia](https://marvel.fandom.com/wiki/X-Topia_Province))
 
 ## 2. Key characters
 
@@ -82,4 +82,4 @@ Marc Guggenheim (writer), Carmine Di Giandomenico (art). A *Secret Wars* **Warzo
 
 ## Sources
 
-- Marvel Database: [X-Topia](https://marvel.fandom.com/wiki/X-Topia), [XTA #1](https://marvel.fandom.com/wiki/X-Tinction_Agenda_Vol_1_1), [Battleworld (Latverion)](https://marvel.fandom.com/wiki/Battleworld_(Latverion)).
+- Marvel Database: [X-Topia](https://marvel.fandom.com/wiki/X-Topia_Province), [XTA #1](https://marvel.fandom.com/wiki/X-Tinction_Agenda_Vol_1_1), [Battleworld (Latverion)](https://marvel.fandom.com/wiki/Battleworld_(Latverion)).

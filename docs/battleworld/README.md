@@ -28,39 +28,39 @@ All wave 2 files are **Study ready (panel pass pending)**. "Short" means the dom
 
 | # | File | Domain | Main series | Status |
 |---|---|---|---|---|
-| 05 | [`05-deadlands-marvel-zombies.md`](05-deadlands-marvel-zombies.md) | 38 Deadlands | *Marvel Zombies* #1–4 | Done |
-| 06 | [`06-perfection-ultron.md`](06-perfection-ultron.md) | 39 Perfection | *Age of Ultron vs. Marvel Zombies* #1–4 | Done |
-| 07 | [`07-warzone-civil-war.md`](07-warzone-civil-war.md) | 22 Warzone | *Civil War* #1–5 | Done |
-| 08 | [`08-monarchy-of-m-house-of-m.md`](08-monarchy-of-m-house-of-m.md) | 29 Monarchy of M | *House of M* #1–4 | Done |
-| 09 | [`09-spider-island.md`](09-spider-island.md) | 7 Spider-Island | *Spider-Island* #1–5 | Done |
-| 10 | [`10-killville-modok-assassin.md`](10-killville-modok-assassin.md) | 34 Killville | *M.O.D.O.K.: Assassin* #1–5 | Done |
-| 11 | [`11-arcadia-a-force.md`](11-arcadia-a-force.md) | 35 Arcadia | *A-Force* #1–5 | Done |
-| 12 | [`12-westchester-x-men-92.md`](12-westchester-x-men-92.md) | 33 Westchester | *X-Men '92* #1–4 | Done |
-| 13 | [`13-doomstadt-killiseum-ghost-racers.md`](13-doomstadt-killiseum-ghost-racers.md) | 19 Doomstadt (19A Killiseum) | *Ghost Racers* #1–4; SW #1–#9 summary | Done |
-| 14 | [`14-limbo-inferno.md`](14-limbo-inferno.md) | 37 Limbo | *Inferno* #1–5 | Done |
-| 15 | [`15-kingdom-of-manhattan.md`](15-kingdom-of-manhattan.md) | 20 Kingdom of Manhattan | *Ultimate End* #1–5; *Inhumans: Attilan Rising* #1–5; *Star-Lord & Kitty Pryde* #1–3 | Done |
-| 16 | [`16-mondo-city-mighty-defenders.md`](16-mondo-city-mighty-defenders.md) | 21C Mondo City | *Captain Britain and the Mighty Defenders* #1–2 | Done |
-| 17 | [`17-bar-sinister.md`](17-bar-sinister.md) | 36 Bar Sinister | SW #2, #5–#7; SWJ #2 | Done (short) |
-| 18 | [`18-shield-siege.md`](18-shield-siege.md) | 41 The Shield | *Siege* #1–4 | Done |
-| 19 | [`19-technopolis-armor-wars.md`](19-technopolis-armor-wars.md) | 5 Technopolis | *Armor Wars* #1–5, #½ | Done |
-| 20 | [`20-regency-renew-your-vows.md`](20-regency-renew-your-vows.md) | 8 Regency | *Amazing Spider-Man: Renew Your Vows* #1–5 | Done |
-| 21 | [`21-doomgard-thors.md`](21-doomgard-thors.md) | 14 Doomgard | *Thors* #1–4 | Done |
-| 22 | [`22-utopolis-squadron-sinister.md`](22-utopolis-squadron-sinister.md) | 12 Utopolis | *Squadron Sinister* #1–4 | Done |
-| 23 | [`23-arachnia-spider-verse.md`](23-arachnia-spider-verse.md) | 16 Arachnia | *Spider-Verse* #1–5 | Done |
-| 24 | [`24-weirdworld.md`](24-weirdworld.md) | 10 Weirdworld | *Weirdworld* #1–5 | Done |
-| 25 | [`25-kun-lun-master-of-kung-fu.md`](25-kun-lun-master-of-kung-fu.md) | 11 K'un-Lun | *Master of Kung Fu* #1–4 | Done |
-| 26 | [`26-hydra-empire-hail-hydra.md`](26-hydra-empire-hail-hydra.md) | 26 Hydra Empire | *Hail HYDRA* #1–4 | Done |
-| 27 | [`27-2099-secret-wars-2099.md`](27-2099-secret-wars-2099.md) | 27 2099 | *Secret Wars 2099* #1–5 | Done |
-| 28 | [`28-sentinel-territories-years-of-future-past.md`](28-sentinel-territories-years-of-future-past.md) | 30 Sentinel Territories | *Years of Future Past* #1–5 | Done |
-| 29 | [`29-mutopia-e-is-for-extinction.md`](29-mutopia-e-is-for-extinction.md) | 32 Mutopia | *E Is for Extinction* #1–4 | Done |
-| 30 | [`30-new-xandar-infinity-gauntlet.md`](30-new-xandar-infinity-gauntlet.md) | 40 New Xandar | *Infinity Gauntlet* #1–5 | Done |
-| 31 | [`31-egyptia.md`](31-egyptia.md) | 4 Egyptia | SWJ #1; SW: Battleworld #4; SW #5–#6 | Done (short) |
-| 32 | [`32-valley-of-doom-1872.md`](32-valley-of-doom-1872.md) | 6 Valley of Doom | *1872* #1–4 | Done |
-| 33 | [`33-king-james-england-witch-hunter-angela.md`](33-king-james-england-witch-hunter-angela.md) | 9 King James' England | *1602: Witch Hunter Angela* #1–4 | Done |
-| 34 | [`34-hala-field-carol-corps.md`](34-hala-field-carol-corps.md) | 28 Hala Field | *Captain Marvel and the Carol Corps* #1–4 | Done |
-| 35 | [`35-knowhere-guardians-of-knowhere.md`](35-knowhere-guardians-of-knowhere.md) | Knowhere (moon) | *Guardians of Knowhere* #1–4 | Done |
-| 36 | [`36-x-topia-x-tinction-agenda.md`](36-x-topia-x-tinction-agenda.md) | X-Topia Province | *X-Tinction Agenda* #1–4 | Done |
-| 37 | [`37-city-forest-hills-korvac-saga.md`](37-city-forest-hills-korvac-saga.md) | 21A Forest Hills / 21B Holy Wood | *Korvac Saga* #1–4 | Done |
+| 05 | [`05-deadlands-marvel-zombies.md`](05-deadlands-marvel-zombies.md) | 38 Deadlands | *Marvel Zombies* #1–4 | Done (panel pass pending) |
+| 06 | [`06-perfection-ultron.md`](06-perfection-ultron.md) | 39 Perfection | *Age of Ultron vs. Marvel Zombies* #1–4 | Done (panel pass pending) |
+| 07 | [`07-warzone-civil-war.md`](07-warzone-civil-war.md) | 22 Warzone | *Civil War* #1–5 | Done (panel pass pending) |
+| 08 | [`08-monarchy-of-m-house-of-m.md`](08-monarchy-of-m-house-of-m.md) | 29 Monarchy of M | *House of M* #1–4 | Done (panel pass pending) |
+| 09 | [`09-spider-island.md`](09-spider-island.md) | 7 Spider-Island | *Spider-Island* #1–5 | Done (panel pass pending) |
+| 10 | [`10-killville-modok-assassin.md`](10-killville-modok-assassin.md) | 34 Killville | *M.O.D.O.K.: Assassin* #1–5 | Done (panel pass pending) |
+| 11 | [`11-arcadia-a-force.md`](11-arcadia-a-force.md) | 35 Arcadia | *A-Force* #1–5 | Done (panel pass pending) |
+| 12 | [`12-westchester-x-men-92.md`](12-westchester-x-men-92.md) | 33 Westchester | *X-Men '92* #1–4 | Done (panel pass pending) |
+| 13 | [`13-doomstadt-killiseum-ghost-racers.md`](13-doomstadt-killiseum-ghost-racers.md) | 19 Doomstadt (19A Killiseum) | *Ghost Racers* #1–4; SW #1–#9 summary | Done (panel pass pending) |
+| 14 | [`14-limbo-inferno.md`](14-limbo-inferno.md) | 37 Limbo | *Inferno* #1–5 | Done (panel pass pending) |
+| 15 | [`15-kingdom-of-manhattan.md`](15-kingdom-of-manhattan.md) | 20 Kingdom of Manhattan | *Ultimate End* #1–5; *Inhumans: Attilan Rising* #1–5; *Star-Lord & Kitty Pryde* #1–3 | Done (panel pass pending) |
+| 16 | [`16-mondo-city-mighty-defenders.md`](16-mondo-city-mighty-defenders.md) | 21C Mondo City | *Captain Britain and the Mighty Defenders* #1–2 | Done (panel pass pending) |
+| 17 | [`17-bar-sinister.md`](17-bar-sinister.md) | 36 Bar Sinister | SW #2, #5–#7; SWJ #2 | Done, short (panel pass pending) |
+| 18 | [`18-shield-siege.md`](18-shield-siege.md) | 41 The Shield | *Siege* #1–4 | Done (panel pass pending) |
+| 19 | [`19-technopolis-armor-wars.md`](19-technopolis-armor-wars.md) | 5 Technopolis | *Armor Wars* #1–5, #½ | Done (panel pass pending) |
+| 20 | [`20-regency-renew-your-vows.md`](20-regency-renew-your-vows.md) | 8 Regency | *Amazing Spider-Man: Renew Your Vows* #1–5 | Done (panel pass pending) |
+| 21 | [`21-doomgard-thors.md`](21-doomgard-thors.md) | 14 Doomgard | *Thors* #1–4 | Done (panel pass pending) |
+| 22 | [`22-utopolis-squadron-sinister.md`](22-utopolis-squadron-sinister.md) | 12 Utopolis | *Squadron Sinister* #1–4 | Done (panel pass pending) |
+| 23 | [`23-arachnia-spider-verse.md`](23-arachnia-spider-verse.md) | 16 Arachnia | *Spider-Verse* #1–5 | Done (panel pass pending) |
+| 24 | [`24-weirdworld.md`](24-weirdworld.md) | 10 Weirdworld | *Weirdworld* #1–5 | Done (panel pass pending) |
+| 25 | [`25-kun-lun-master-of-kung-fu.md`](25-kun-lun-master-of-kung-fu.md) | 11 K'un-Lun | *Master of Kung Fu* #1–4 | Done (panel pass pending) |
+| 26 | [`26-hydra-empire-hail-hydra.md`](26-hydra-empire-hail-hydra.md) | 26 Hydra Empire | *Hail HYDRA* #1–4 | Done (panel pass pending) |
+| 27 | [`27-2099-secret-wars-2099.md`](27-2099-secret-wars-2099.md) | 27 2099 | *Secret Wars 2099* #1–5 | Done (panel pass pending) |
+| 28 | [`28-sentinel-territories-years-of-future-past.md`](28-sentinel-territories-years-of-future-past.md) | 30 Sentinel Territories | *Years of Future Past* #1–5 | Done (panel pass pending) |
+| 29 | [`29-mutopia-e-is-for-extinction.md`](29-mutopia-e-is-for-extinction.md) | 32 Mutopia | *E Is for Extinction* #1–4 | Done (panel pass pending) |
+| 30 | [`30-new-xandar-infinity-gauntlet.md`](30-new-xandar-infinity-gauntlet.md) | 40 New Xandar | *Infinity Gauntlet* #1–5 | Done (panel pass pending) |
+| 31 | [`31-egyptia.md`](31-egyptia.md) | 4 Egyptia | SWJ #1; SW: Battleworld #4; SW #5–#6 | Done, short (panel pass pending) |
+| 32 | [`32-valley-of-doom-1872.md`](32-valley-of-doom-1872.md) | 6 Valley of Doom | *1872* #1–4 | Done (panel pass pending) |
+| 33 | [`33-king-james-england-witch-hunter-angela.md`](33-king-james-england-witch-hunter-angela.md) | 9 King James' England | *1602: Witch Hunter Angela* #1–4 | Done (panel pass pending) |
+| 34 | [`34-hala-field-carol-corps.md`](34-hala-field-carol-corps.md) | 28 Hala Field | *Captain Marvel and the Carol Corps* #1–4 | Done (panel pass pending) |
+| 35 | [`35-knowhere-guardians-of-knowhere.md`](35-knowhere-guardians-of-knowhere.md) | Knowhere (moon) | *Guardians of Knowhere* #1–4 | Done (panel pass pending) |
+| 36 | [`36-x-topia-x-tinction-agenda.md`](36-x-topia-x-tinction-agenda.md) | X-Topia Province | *X-Tinction Agenda* #1–4 | Done (panel pass pending) |
+| 37 | [`37-city-forest-hills-korvac-saga.md`](37-city-forest-hills-korvac-saga.md) | 21A Forest Hills / 21B Holy Wood | *Korvac Saga* #1–4 | Done (panel pass pending) |
 
 ### Wave 2 corrections to the wave 1 index
 
@@ -139,9 +139,9 @@ Domain numbers follow the Marvel Database map list. "Queued" means planned for a
 | 26 | Hydra Empire | Hydra | *Hail HYDRA* #1–4 | Rick Remender / Roland Boschi | Steve Rogers raised by Hydra. | **Done** — [26](26-hydra-empire-hail-hydra.md) |
 | 27 | 2099 | Miguel Stone | *Secret Wars 2099* #1–5 | Peter David / Will Sliney | Future domain. | **Done** — [27](27-2099-secret-wars-2099.md) |
 | 30 | Sentinel Territories | President Kelly | *Years of Future Past* #1–5 | Marguerite Bennett / Mike Norton | Sentinel-ruled future. | **Done** — [28](28-sentinel-territories-years-of-future-past.md) |
-| 32 | Mutopia | — | *E Is for Extinction* #1–4 | Chris Burnham / Ramon Villalobos | Morrison-era X-Men. | **Done** — [29](29-mutopia-e-is-for-extinction.md) |
+| 32 | Mutopia | — | *E Is for Extinction* #1–4 | Chris Burnham & Dennis Culver / Ramon Villalobos | Morrison-era X-Men. | **Done** — [29](29-mutopia-e-is-for-extinction.md) |
 | — | X-Topia Province (unnumbered) | Phoenix (Rachel Grey) | *X-Tinction Agenda* #1–4 | Marc Guggenheim / Di Giandomenico | Mutant domain. | **Done** — [36](36-x-topia-x-tinction-agenda.md) |
-| 40 | New Xandar | formerly Adam Warlock | — | — | Annihilation Wave beyond the Shield. | **Done** — [30](30-new-xandar-infinity-gauntlet.md) |
+| 40 | New Xandar | formerly Adam Warlock | *Infinity Gauntlet* #1–5 | Gerry Duggan & Dustin Weaver | Annihilation Wave beyond the Shield. | **Done** — [30](30-new-xandar-infinity-gauntlet.md) |
 | — | Knowhere (moon) | — | *Guardians of Knowhere* #1–4 | Bendis / Deodato | Battleworld's moon. | **Done** — [35](35-knowhere-guardians-of-knowhere.md) |
 | — | Anthologies | various | *Secret Wars Journal* #1–5; *Secret Wars: Battleworld* #1–4; *Secret Wars: Secret Love* #1 | various | Short stories across domains. | Queued |
 | 28 | Hala Field | Baroness Cochran | *Captain Marvel and the Carol Corps* #1–4 | DeConnick & Thompson / López | The Banshee Squadron flies beyond Battleworld's sky. | **Done** — [34](34-hala-field-carol-corps.md) |
