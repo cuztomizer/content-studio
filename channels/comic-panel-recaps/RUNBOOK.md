@@ -1,5 +1,7 @@
 # Comics Lane Truth Runbook (draft)
 
+**Before publishing (mandatory):** follow the [publish checklist](../../docs/PUBLISH_CHECKLIST.md). Every build needs a custom thumbnail in this channel's style; run `python3 scripts/preflight_check.py --channel comic-panel-recaps --publish-dir <build-dir> --format <short|long-form>`. Upload the thumbnail wherever this channel supports custom thumbnails, and verify it on the Studio Details page before marking the publish done.
+
 **Status: channel live** at [@comicslanetruth](https://www.youtube.com/@comicslanetruth) (`UC0sx8Nhw-RDfvFj2TK7yDmg`). Comics Lane Truth now runs on the shared **4-station production line** with Multiverse What Ifs and Multiverso ¿Qué Pasaría Si?. Script & Story writes the straight-canon full-issue walkthroughs and Shorts scripts. Visuals & Animation captures the real comic-panel footage once for the flywheel. The Comics Lane Truth bot owns channel strategy, final QC, metadata, and publishing. Profile refresh follows the [Channel & Profile Setup Pipeline](../../pipelines/channel-setup-pipeline.md).
 
 ## 0. Before the first upload

@@ -1,5 +1,7 @@
 # History After Dark with Scarlett Runbook
 
+**Before publishing (mandatory):** follow the [publish checklist](../../docs/PUBLISH_CHECKLIST.md). Every build needs a custom thumbnail in this channel's style; run `python3 scripts/preflight_check.py --channel history-after-dark --publish-dir <build-dir> --format <short|long-form>`. Upload the thumbnail wherever this channel supports custom thumbnails, and verify it on the Studio Details page before marking the publish done.
+
 Runs through the 4-station production line, adapted for History After Dark. A full episode takes roughly 60-90 minutes of build time, mostly clip generation and re-takes.
 
 ## 1. Idea & script (Station 1: Script & Story)

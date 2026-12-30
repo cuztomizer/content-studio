@@ -1,5 +1,7 @@
 # Miami Moms Runbook
 
+**Before publishing (mandatory):** follow the [publish checklist](../../docs/PUBLISH_CHECKLIST.md). Every build needs a custom thumbnail in this channel's style; run `python3 scripts/preflight_check.py --channel miami-moms --publish-dir <build-dir> --format <short|long-form>`. Upload the thumbnail wherever this channel supports custom thumbnails, and verify it on the Studio Details page before marking the publish done.
+
 ## 1. Research & script (Station 1)
 - Run the weekly family events roundup: find Miami-area family events for the target dates, verify each on its official source, and record date, time, location, price, age notes and source link.
 - Write the roundup, carousel copy, blog post and short-form script/captions.

@@ -1,5 +1,7 @@
 # Nuvo Cuts Runbook
 
+**Before publishing (mandatory):** follow the [publish checklist](../../docs/PUBLISH_CHECKLIST.md). Every build needs a custom thumbnail in this channel's style; run `python3 scripts/preflight_check.py --channel nuvo-cuts --publish-dir <build-dir> --format <short|long-form>`. Upload the thumbnail wherever this channel supports custom thumbnails, and verify it on the Studio Details page before marking the publish done.
+
 Status: **on hold**. Use this when Gabriel restarts the channel.
 
 ## 1. Idea & script (Station 1)

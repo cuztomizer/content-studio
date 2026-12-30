@@ -67,3 +67,5 @@ Whenever a channel is phone-verified:
 4. If a slot count is uncertain (for example whether `Nuvo Cuts` used `Phone A` slot 2), leave the open question in **Notes** until it is confirmed.
 
 Wiki home: [`wiki/index.md`](index.md).
+
+For current thumbnail upload requirements and per-format capabilities, see the [mandatory publish checklist](../docs/PUBLISH_CHECKLIST.md). Update its capability table whenever a channel's verification changes.

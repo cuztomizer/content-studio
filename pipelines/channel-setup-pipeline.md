@@ -113,6 +113,7 @@ Draft, do not publish:
    - Twice daily Shorts: **7:00 AM ET** and **5:00 PM ET**
    - At least **8 hours** between any two Shorts on the same channel
    - At least **1 long-form video per day**, ramping to **1–2/day**, on every active YouTube channel
+   - Add the new channel to the capability table in [the publish checklist](../docs/PUBLISH_CHECKLIST.md), recording whether it is phone-verified and whether its Shorts can take an uploaded thumbnail. Use **check in Studio** for anything unconfirmed.
    - **Pre-publish review gate in chat:** every finished video, thumbnail and title goes to the owner before it is published. Never auto-publish.
 
 Write the copy into the channel `README.md` card and keep the draft in the OneDrive channel folder.

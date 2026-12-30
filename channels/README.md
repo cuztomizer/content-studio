@@ -143,3 +143,8 @@ Spoken Subscribe CTAs are **dropped** on every active YouTube channel. Every Sho
 7. Publish & spacing rules
 8. After publishing (comment, logging, learnings)
 ```
+
+## Publishing
+
+- **Publishing on every channel:** complete the [mandatory publish checklist](../docs/PUBLISH_CHECKLIST.md). Custom thumbnails are a required upload step on every channel that supports them.
+- **New YouTube channels:** add a row to that checklist's capability table.

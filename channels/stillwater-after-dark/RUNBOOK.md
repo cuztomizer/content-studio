@@ -1,5 +1,7 @@
 # StillWaterAfterDark Runbook
 
+**Before publishing (mandatory):** follow the [publish checklist](../../docs/PUBLISH_CHECKLIST.md). Every build needs a custom thumbnail in this channel's style; run `python3 scripts/preflight_check.py --channel stillwater-after-dark --publish-dir <build-dir> --format <short|long-form>`. Upload the thumbnail wherever this channel supports custom thumbnails, and verify it on the Studio Details page before marking the publish done.
+
 **Status: Active (Launching)** at [@StillWaterAfterDark](https://www.youtube.com/@StillWaterAfterDark) (`UCfhaFhBVjcTti-7Pk5tx9VQ`). Isolated on **Studio Account B (Isolated — History & Experimental)**, completely separate from flagship Marvel Studio Account A. Self-contained ambient production path. Not on the Marvel 4-station line. Profile refresh follows the [Channel & Profile Setup Pipeline](../../pipelines/channel-setup-pipeline.md).
 
 ## 0. Before the first upload

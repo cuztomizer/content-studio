@@ -35,6 +35,10 @@ On the 4-station line, every video moves through four stations, orchestrated by 
 
 **Marvel workflow lock (Gabriel, Dec 25, 2026):** Comics Lane Truth (`@comicslanetruth`, `UC0sx8Nhw-RDfvFj2TK7yDmg`) covers real Marvel comic canon first, strictly issue-by-issue (Secret Wars #1, then #2, #3, #4, #5…). Never jump ahead before earlier parts are produced and published. Multiverse What Ifs (`@MultiverseWhatIfs`, `UCRbYHjbJT5u35Bpfda4BSUA`) and Multiverso ¿Qué Pasaría Si? (`@MultiversoQuePasariaSi`, `UCXJit2g4C45BTTIlIadGiVQ`) spin genuine alternate-timeline What-If twists off those canon stories. They never publish straight canon comic recaps or fights that already happened in Marvel comics. The paired Short-first pipeline is: Comics Lane Truth publishes the canon Short first, then Multiverse What Ifs publishes a genuine What-If Short spun off that exact Short. Multiverse What Ifs mixes short, transformative Marvel movie clips and classic Marvel cartoon/animated clips (*Avengers: Earth's Mightiest Heroes*, *X-Men*, *Fantastic Four*, *Spider-Man*, and similar) with comic panels and custom visuals. Comics Lane Truth stays 100% real Marvel Comics / WEBTOON panels: no movie clips, no cartoon clips, no AI-generated comic art. Ledger: [`docs/marvel_paired_pipeline.json`](docs/marvel_paired_pipeline.json). Zero Subscribe CTA, titles <= 40 characters with no hashtags, and 3–5 description hashtags stay locked on these three channels.
 
+## Before publishing
+
+**Mandatory for every channel:** complete the [publish checklist](docs/PUBLISH_CHECKLIST.md), whichever method is used to upload. Every build must contain a custom thumbnail in that channel's style. Run `python3 scripts/preflight_check.py --channel <slug> --publish-dir <build-dir> --format short` (or `--format long-form`) before uploading. Include the thumbnail upload in every upload brief, and do not mark a publish done until the YouTube Studio Details page shows the custom thumbnail wherever the channel supports one.
+
 ## Repository layout
 
 ```
@@ -46,7 +50,7 @@ scripts/
   preflight_check.py   validates an episode manifest against a channel's channel.json
   validate_beats.py    fail a video build without valid 1-to-1 beats.json sync
   sync_qa_sheet.py     generate sync_qa_sheet.png with the spoken sentence under each frame
-  shippable_gate.py    refuse shippable status unless all three beat-sync gates pass
+  shippable_gate.py    refuse shippable status unless beat-sync gates pass and a valid thumbnail exists
   check_privacy.py     fail CI on private emails, phone numbers, vault IDs, tokens, or bot UUIDs
   validate_evals.py    validate the Tests & Evals registry (`docs/evals.json`)
   validate_marvel_pipeline.py  validate the Secret Wars paired Short-first ledger
@@ -117,6 +121,7 @@ scripts/
 Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity, tone, visual/audio standards, Do's and Don'ts) and `RUNBOOK.md` (step-by-step production through approval and publishing). Production channels also lock machine-readable rules in `channel.json` (closer, voices, video, audio, dub, approval).
 
 ## Studio docs
+- [Mandatory Publish Checklist](docs/PUBLISH_CHECKLIST.md): custom thumbnail requirements, per-channel capabilities, upload briefs, and post-upload verification for every channel.
 - [Studio wiki](wiki/index.md): Markdown LLM wiki entry point for studio bots. Label-only YouTube phone-verification map: [wiki/channel-phone-map.md](wiki/channel-phone-map.md).
 - [Channel & Account Groupings](docs/ACCOUNT_GROUPINGS.md): which channels share a Google account (non-PII labels only), the terminated-account case study, and the Account Isolation Rule.
 - [Studio Strategy Lock (Dec 22, 2026; Marvel workflow Dec 25, 2026)](docs/STUDIO_STRATEGY.md): daily long-form cadence, per-channel 1,000 subscribers plus the 4,000/8,000 watch-hour and Shorts-view bars, comic-panel reuse flywheel, issue-by-issue Comics Lane Truth canon, What-If-only Multiverse channels, movie-clip and cartoon-clip mix on Multiverse What Ifs, chapter retention, story-specific Shorts closers, dropped Subscribe CTAs, short titles, desktop-safe thumbnails, paired-episode pumps, and 3–5 description hashtags.

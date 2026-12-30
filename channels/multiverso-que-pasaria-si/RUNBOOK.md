@@ -1,5 +1,7 @@
 # Multiverso ¿Qué Pasaría Si? Runbook
 
+**Before publishing (mandatory):** follow the [publish checklist](../../docs/PUBLISH_CHECKLIST.md). Every build needs a custom thumbnail in this channel's style; run `python3 scripts/preflight_check.py --channel multiverso-que-pasaria-si --publish-dir <build-dir> --format <short|long-form>`. Upload the thumbnail wherever this channel supports custom thumbnails, and verify it on the Studio Details page before marking the publish done.
+
 ## 1. Source & script (Station 1: Script & Story)
 - Pick a Multiverse What Ifs Short or daily long-form What-If video that Gabriel approved/published. Confirm the English master has an unmistakable What-If divergence, not a straight canon recap.
 - Translate and adapt the dialogue into natural Spanish; adapt title, description and comment into Spanish. Keep the title hashtag-free and end the Spanish description with 3 to 5 targeted niche hashtags.

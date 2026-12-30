@@ -1,5 +1,7 @@
 # Flipped Classics Runbook
 
+**Before publishing (mandatory):** follow the [publish checklist](../../docs/PUBLISH_CHECKLIST.md). Every build needs a custom thumbnail in this channel's style; run `python3 scripts/preflight_check.py --channel flipped-classics --publish-dir <build-dir> --format <short|long-form>`. Upload the thumbnail wherever this channel supports custom thumbnails, and verify it on the Studio Details page before marking the publish done.
+
 The channel is currently terminated on YouTube, so nothing is produced or published for it unless Gabriel decides how to proceed.
 
 1. Idea & script (Station 1): pick the classic song and target genre; draft title and thumbnail concept; check rights.
