@@ -2,10 +2,6 @@
 
 Shared skills, workflows, and production-line tooling for Gabriel Jimenez's content studios (Multiverse, History, Comedy, Hollywood, Music, News) and channel brands.
 
-## Before publishing
-
-**Mandatory for every channel:** complete the [publish checklist](docs/PUBLISH_CHECKLIST.md), whichever method is used to upload. Every build must contain a custom thumbnail in that channel's style. Run `python3 scripts/preflight_check.py --channel <slug> --publish-dir <build-dir> --format short` (or `--format long-form`) before uploading. Include the thumbnail upload in every upload brief, and do not mark a publish done until the YouTube Studio Details page shows the custom thumbnail wherever the channel supports one.
-
 ## Channel & Profile Setup
 
 Before a channel enters the production line, the **Channel & Profile Setup** bot runs the [7-stage Channel & Profile Setup Pipeline](pipelines/channel-setup-pipeline.md): concept brief, OneDrive and repo provisioning, banner and avatar QA, bio and schedule, owner review, YouTube Studio rollout, and handoff. It reports to Content Creation Lead, alongside the four production stations. Reusable checklist: [New Channel Launch Checklist](pipelines/new-channel-launch-checklist.md). Skill: [`studio-channel-profile-setup`](skills/channel-and-profile-setup/studio-channel-profile-setup).
@@ -38,6 +34,10 @@ On the 4-station line, every video moves through four stations, orchestrated by 
 **Description hashtags lock (Gabriel, Dec 22, 2026):** Every video, Shorts and long-form, on every studio YouTube channel includes **3 to 5 targeted, niche-relevant hashtags at the bottom of the video description**. Never stuff hashtags into the video title. YouTube surfaces the first 3 description hashtags as clickable topic/discovery tags right above or below the title, which helps classify new channels and capture niche search/browse traffic without cluttering titles. Keep the count strictly between 3 and 5: never fewer than 3, never spammy.
 
 **Marvel workflow lock (Gabriel, Dec 25, 2026):** Comics Lane Truth (`@comicslanetruth`, `UC0sx8Nhw-RDfvFj2TK7yDmg`) covers real Marvel comic canon first, strictly issue-by-issue (Secret Wars #1, then #2, #3, #4, #5…). Never jump ahead before earlier parts are produced and published. Multiverse What Ifs (`@MultiverseWhatIfs`, `UCRbYHjbJT5u35Bpfda4BSUA`) and Multiverso ¿Qué Pasaría Si? (`@MultiversoQuePasariaSi`, `UCXJit2g4C45BTTIlIadGiVQ`) spin genuine alternate-timeline What-If twists off those canon stories. They never publish straight canon comic recaps or fights that already happened in Marvel comics. The paired Short-first pipeline is: Comics Lane Truth publishes the canon Short first, then Multiverse What Ifs publishes a genuine What-If Short spun off that exact Short. Multiverse What Ifs mixes short, transformative Marvel movie clips and classic Marvel cartoon/animated clips (*Avengers: Earth's Mightiest Heroes*, *X-Men*, *Fantastic Four*, *Spider-Man*, and similar) with comic panels and custom visuals. Comics Lane Truth stays 100% real Marvel Comics / WEBTOON panels: no movie clips, no cartoon clips, no AI-generated comic art. Ledger: [`docs/marvel_paired_pipeline.json`](docs/marvel_paired_pipeline.json). Zero Subscribe CTA, titles <= 40 characters with no hashtags, and 3–5 description hashtags stay locked on these three channels.
+
+## Before publishing
+
+**Mandatory for every channel:** complete the [publish checklist](docs/PUBLISH_CHECKLIST.md), whichever method is used to upload. Every build must contain a custom thumbnail in that channel's style. Run `python3 scripts/preflight_check.py --channel <slug> --publish-dir <build-dir> --format short` (or `--format long-form`) before uploading. Include the thumbnail upload in every upload brief, and do not mark a publish done until the YouTube Studio Details page shows the custom thumbnail wherever the channel supports one.
 
 ## Repository layout
 
