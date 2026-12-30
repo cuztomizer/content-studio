@@ -3,10 +3,11 @@
 Issue-cited reference for the Comics Lane Truth long-form series on **Battleworld**: first *Doom*, then *How Doom Built Battleworld*, then one episode per domain. The same cuts post on Multiverse What Ifs, with a Spanish version on Multiverso. Script & Story owns the final scripts. This folder holds research only.
 
 - **Wave 1:** December 29, 2026 (PR #56)
-- **Wave 2:** December 29, 2026 (separate PR, branched from `battleworld-bible-wave-1`)
+- **Wave 2:** December 29, 2026 (PR #57, branched from `battleworld-bible-wave-1`)
+- **Wave 3:** December 29, 2026 (final research wave, branched from `battleworld-bible-wave-2`)
 - **Lane rules:** strict 2015 comic canon, 100% real panels, Brian narration, no hypotheticals, no CTA, no Doom closer. See [`personas/comics-lane-truth.md`](../../personas/comics-lane-truth.md) and [`docs/SECRET_WARS_2015_BIBLE.md`](../SECRET_WARS_2015_BIBLE.md).
 - **Images:** no comic panels are stored in this repo. Panel captures belong in OneDrive.
-- **Page numbers:** none of the wave 1 or wave 2 sources gave page numbers. Every file is `panel pass pending` until a Marvel Comics App pass adds page and panel references.
+- **Page numbers:** none of the wave 1, 2 or 3 sources gave page numbers. Every file is `panel pass pending` until a Marvel Comics App pass adds page and panel references.
 
 ## Wave 1 files
 
@@ -59,6 +60,16 @@ All wave 2 files are **Study ready (panel pass pending)**. "Short" means the dom
 | 35 | [`35-knowhere-guardians-of-knowhere.md`](35-knowhere-guardians-of-knowhere.md) | Knowhere (moon) | *Guardians of Knowhere* #1–4 | Done |
 | 36 | [`36-x-topia-x-tinction-agenda.md`](36-x-topia-x-tinction-agenda.md) | X-Topia Province | *X-Tinction Agenda* #1–4 | Done |
 | 37 | [`37-city-forest-hills-korvac-saga.md`](37-city-forest-hills-korvac-saga.md) | 21A Forest Hills / 21B Holy Wood | *Korvac Saga* #1–4 | Done |
+
+## Wave 3 files
+
+| # | File | Domain | Main series | Status |
+|---|---|---|---|---|
+| 38 | [`38-monster-metropolis-mrs-deadpool.md`](38-monster-metropolis-mrs-deadpool.md) | 20D Monster Metropolis | *Mrs. Deadpool and the Howling Commandos* #1–4 | Done |
+| 39 | [`39-doomstadt-runaways.md`](39-doomstadt-runaways.md) | 19 Doomstadt, with travel across Battleworld | *Runaways* (2015) #1–4 | Done |
+| 40 | [`40-valley-of-flame-where-monsters-dwell.md`](40-valley-of-flame-where-monsters-dwell.md) | 25 Valley of Flame / 24 Far East | *Where Monsters Dwell* (2015) #1–5 | Done |
+
+Marville, Higher Avalon, the anthologies and the lighter tie-ins are covered in the sections below the domain index.
 
 ### Wave 2 corrections to the wave 1 index
 
@@ -133,25 +144,150 @@ Domain numbers follow the Marvel Database map list. "Queued" means planned for a
 | 12 | Utopolis | formerly King Hyperion | *Squadron Sinister* #1–4 | Marc Guggenheim / Carlos Pacheco | Hyperion's domain. | **Done** — [22](22-utopolis-squadron-sinister.md) |
 | 14 | Doomgard | Thor Corps | *Thors* #1–4 | Jason Aaron / Chris Sprouse | Home of the Thor Corps. | **Done** — [21](21-doomgard-thors.md) |
 | 16 | Arachnia | formerly Mayor Norman Osborn | *Spider-Verse* #1–5 | Mike Costa / Araújo | Spider-heroes' domain. | **Done** — [23](23-arachnia-spider-verse.md) |
-| 17 | Marville | — | *Giant-Size Little Marvel: AvX* #1–4 | Skottie Young | Child-sized heroes. | Queued (light: child-sized heroes competing) |
+| 17 | Marville | — | *Giant-Size Little Marvel: AvX* #1–4 | Skottie Young | Child-sized heroes. | **Done (README note)** — [Marville](#marville-domain-17) |
 | 26 | Hydra Empire | Hydra | *Hail HYDRA* #1–4 | Rick Remender / Roland Boschi | Steve Rogers raised by Hydra. | **Done** — [26](26-hydra-empire-hail-hydra.md) |
 | 27 | 2099 | Miguel Stone | *Secret Wars 2099* #1–5 | Peter David / Will Sliney | Future domain. | **Done** — [27](27-2099-secret-wars-2099.md) |
 | 30 | Sentinel Territories | President Kelly | *Years of Future Past* #1–5 | Marguerite Bennett / Mike Norton | Sentinel-ruled future. | **Done** — [28](28-sentinel-territories-years-of-future-past.md) |
 | 32 | Mutopia | — | *E Is for Extinction* #1–4 | Chris Burnham / Ramon Villalobos | Morrison-era X-Men. | **Done** — [29](29-mutopia-e-is-for-extinction.md) |
 | — | X-Topia Province (unnumbered) | Phoenix (Rachel Grey) | *X-Tinction Agenda* #1–4 | Marc Guggenheim / Di Giandomenico | Mutant domain. | **Done** — [36](36-x-topia-x-tinction-agenda.md) |
-| 40 | New Xandar | formerly Adam Warlock | — | — | Annihilation Wave beyond the Shield. | **Done** — [30](30-new-xandar-infinity-gauntlet.md) |
+| 40 | New Xandar | formerly Adam Warlock | *Infinity Gauntlet* #1–5 | Duggan & Weaver | Annihilation Wave beyond the Shield. | **Done** — [30](30-new-xandar-infinity-gauntlet.md) |
 | — | Knowhere (moon) | — | *Guardians of Knowhere* #1–4 | Bendis / Deodato | Battleworld's moon. | **Done** — [35](35-knowhere-guardians-of-knowhere.md) |
-| — | Anthologies | various | *Secret Wars Journal* #1–5; *Secret Wars: Battleworld* #1–4; *Secret Wars: Secret Love* #1 | various | Short stories across domains. | Queued |
+| — | Anthologies | various | *Secret Wars Journal* #1–5; *Secret Wars: Battleworld* #1–4; *Secret Wars: Secret Love* #1 | various | Short stories across domains. | **Done (README index)** — [Anthologies](#anthologies) |
 | 28 | Hala Field | Baroness Cochran | *Captain Marvel and the Carol Corps* #1–4 | DeConnick & Thompson / López | The Banshee Squadron flies beyond Battleworld's sky. | **Done** — [34](34-hala-field-carol-corps.md) |
 | 21A/21B | Forest Hills / Holy Wood (The City) | formerly Korvac / formerly Wonder Man | *Korvac Saga* #1–4 | Abnett / Schmidt | The Madness; both domains destroyed by the Thors. | **Done** — [37](37-city-forest-hills-korvac-saga.md) |
-| 15 | Higher Avalon | Brian Braddock (formerly Jamie Braddock) | SW #2 | Hickman / Ribić | Thin: the Braddock trial. | Queued (thin; covered in [00](00-doom-builds-battleworld.md)) |
+| 15 | Higher Avalon | Brian Braddock (formerly Jamie Braddock) | SW #2 | Hickman / Ribić | Thin: the Braddock trial. | **Done (README note)** — [Higher Avalon](#higher-avalon-domain-15) |
 
-Other tie-ins whose domain placement still needs checking: *Deadpool's Secret Secret Wars*, *Mrs. Deadpool and the Howling Commandos*, *Where Monsters Dwell*, *Red Skull* (partly covered in [05](05-deadlands-marvel-zombies.md)), *Runaways*, *Howard the Human*. *Korvac Saga* is covered in [37](37-city-forest-hills-korvac-saga.md); *Star-Lord & Kitty Pryde* in [15](15-kingdom-of-manhattan.md).
+| 20D | Monster Metropolis | formerly Dracula | *Mrs. Deadpool and the Howling Commandos* #1–4 | Gerry Duggan / Salvador Espin | Shiklah seeks revenge on Dracula beneath Manhattan. | **Done** — [38](38-monster-metropolis-mrs-deadpool.md) |
+| 19 (companion) | Doomstadt: Runaways | God Emperor Doom; headmaster Valeria | *Runaways* (2015) #1–4 | N.D. Stevenson / Sanford Greene | Students flee Doom's Institute after discovering the truth about its final exam. | **Done** — [39](39-doomstadt-runaways.md) |
+| 23 | New Quack City | — | *Howard the Human* #1 | Skottie Young / Jim Mahfood | The only human in a city of talking animals. | **Done (README note)** — [placement checks](#placement-checks-for-other-tie-ins) |
+| 24 / 25 | Far East / Valley of Flame | — | *Where Monsters Dwell* (2015) #1–5 | Garth Ennis / Russell Braun | The Phantom Eagle is stranded in a prehistoric jungle. | **Done** — [40](40-valley-of-flame-where-monsters-dwell.md) |
 
-## Still queued (wave 3)
+*Red Skull* is covered in [05](05-deadlands-marvel-zombies.md) and [40](40-valley-of-flame-where-monsters-dwell.md); *Korvac Saga* in [37](37-city-forest-hills-korvac-saga.md); *Star-Lord & Kitty Pryde* in [15](15-kingdom-of-manhattan.md). The other tie-ins are covered in [placement checks](#placement-checks-for-other-tie-ins).
 
-1. Marville (*Giant-Size Little Marvel: AvX* #1–4), a light comedy domain.
-2. Higher Avalon, thin; its main story is the Braddock trial in SW #2.
-3. The anthologies as a whole: *Secret Wars Journal* #1–5, *Secret Wars: Battleworld* #1–4, *Secret Wars: Secret Love* #1. Individual stories are cited in the domain files where they apply.
-4. Placement checks for *Deadpool's Secret Secret Wars*, *Mrs. Deadpool and the Howling Commandos*, *Where Monsters Dwell*, *Runaways* and *Howard the Human*.
-5. The Marvel Comics App page pass for all files, and resolving the open questions listed in each file.
+## Short domain entries
+
+### Marville (domain 17)
+
+- **No Baron listed.** Marville is a light comedy domain of child versions of the Avengers and X-Men, who live around Avengers St. and X-Men Way. ([MDB Marville](https://marvel.fandom.com/wiki/Marville); [MDB Battleworld](https://marvel.fandom.com/wiki/Battleworld_(Latverion)))
+- **Series:** *Giant-Size Little Marvel: AvX* #1–#4, written and drawn by Skottie Young. On sale Jun 3, Jul 1, Aug 5 and Sep 9, 2015; cover dates Aug–Nov 2015. ([#1](https://marvel.fandom.com/wiki/Giant-Size_Little_Marvel:_AVX_Vol_1_1), [#2](https://marvel.fandom.com/wiki/Giant-Size_Little_Marvel:_AVX_Vol_1_2), [#3](https://marvel.fandom.com/wiki/Giant-Size_Little_Marvel:_AVX_Vol_1_3), [#4](https://marvel.fandom.com/wiki/Giant-Size_Little_Marvel:_AVX_Vol_1_4))
+- **Story:** The two teams compete to decide which is best, first with food trucks (#1), then in dodgeball (#2), and every contest ends in a fight. Both try to recruit the new arrivals, twins Zachary and Zoe, but the Guardians of the Galaxy also compete for them (#3). The Inhumans join the rivalry, and while everyone fights, the Brotherhood of Evil Mutants recruits the twins (#4). ([MDB Marville](https://marvel.fandom.com/wiki/Marville))
+- **Doom:** A statue of God Emperor Doom appears in #1; Doom has cameos in #2–#4, according to the Marvel Database appearance lists linked above.
+- **Canon flag:** *Secret Wars* #4 claims the only Reed Richards on Battleworld are the 616 and 1610 survivors. Marvel Database notes that Marville's Mister Fantastic in #4 contradicts this, as does the Thors' Mister Fantastic in *Siege* #4. ([MDB Battleworld](https://marvel.fandom.com/wiki/Battleworld_(Latverion)))
+- **Use:** Optional short aside, not a full episode.
+
+### Higher Avalon (domain 15)
+
+- **Ruler:** Baron Brian Braddock, formerly his brother James (Jamie) Braddock. Marvel Database also gives the alias New Avalon and lists Meggan and Elizabeth Braddock as residents. It says little is known about the domain. ([MDB Higher Avalon](https://marvel.fandom.com/wiki/Higher_Avalon))
+- **SW #2 opening:** A young Thor from Higher Avalon is inducted into the Thor Corps and tells the story of how God Emperor Doom created the world. ([MDB SW #2](https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_2))
+- **The trial (SW #2):** The House of Braddock accuses Mister Sinister of secretly allying with King Hyperion of Utopolis against Higher Avalon. Sinister, found guilty, chooses trial by combat. He defeats Brian in the arena, and Doom stops him from killing Brian. Doom says Higher Avalon is rumored to be the best route to the Silent Chambers, where rebels work to depose him, and that captured rebels named "Braddock." When Doom orders Brian mutilated, James claims the rebels meant him. Doom orders the whole House executed, but at Susan von Doom's urging he instead banishes James beyond the Shield and makes Brian Baron. ([MDB SW #2](https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_2))
+- **Aftermath:** James is thrown into the Deadlands, dies there and becomes a zombie. ([MDB Higher Avalon](https://marvel.fandom.com/wiki/Higher_Avalon); [05](05-deadlands-marvel-zombies.md)) The Thor of Higher Avalon also appears in SW #3–#5 and #7 and *Thors* #4, per those issues' appearance lists.
+- **Canon flag:** Marvel Database uses both "James" and "Jamie" (and once "Jaime") for the same former Baron. Its domain page presents Jamie as the traitor; the SW #2 synopsis shows James declaring himself the one the captured rebels meant, to save Brian. Whether James was actually guilty is not resolved in the sources consulted.
+- **Use:** A scene within the main-series episodes, not a full episode.
+
+## Anthologies
+
+*Secret Wars Journal* (SWJ) #1–#5 and *Secret Wars: Battleworld* (SW:B) #1–#4 contain 19 short stories. Each issue link goes to the Marvel Database page whose synopsis and location list are the source. Creators are writer / artist.
+
+### Secret Wars Journal
+
+| Issue | Story | Creators | Main domain | Summary |
+|---|---|---|---|---|
+| [SWJ #1](https://marvel.fandom.com/wiki/Secret_Wars_Journal_Vol_1_1) | The Arrowhead | Prudence Shen / Ramon Bachs | King James' England | Lady Katherine, with Billy and Teddy, steals an orb from God Doom's Cathedral. It is a trap; she lets the others escape and is arrested to be sent to the Shield. Continues in *Siege* #1. |
+| [SWJ #1](https://marvel.fandom.com/wiki/Secret_Wars_Journal_Vol_1_1) | We Worship What We Don't Understand | Matthew Rosenberg / Luca Pizzari | Egyptia ([31](31-egyptia.md)) | Mutants plot against Khonshu. Nightcrawler is killed, and Wolverine, Colossus and Shadowcat become Man-Wolves. |
+| [SWJ #2](https://marvel.fandom.com/wiki/Secret_Wars_Journal_Vol_1_2) | The Hunt | Kevin Maurer / Cory Smith | Killville ([10](10-killville-modok-assassin.md)) | Misty Knight and Paladin fight through a casino to cash in Kraven's Coin. Continues in *M.O.D.O.K.: Assassin* #1. |
+| [SWJ #2](https://marvel.fandom.com/wiki/Secret_Wars_Journal_Vol_1_2) | Hell's Kitchen | Simon Spurrier / Jonathan Marks | Bar Sinister ([17](17-bar-sinister.md)) | Sinister reveals he knew of Fare-Devil's poisoning plot and repeatedly cloned Collektra, for his own amusement. |
+| [SWJ #3](https://marvel.fandom.com/wiki/Secret_Wars_Journal_Vol_1_3) | Who Killed Tony Stark? | Frank Tieri / Richard Isanove | Old Town (unnumbered) | Jim Logan investigates Tony Stark's murder and finds infiltrators from the Domain of Apocalypse. The last infiltrator escapes with a jade statue. |
+| [SWJ #3](https://marvel.fandom.com/wiki/Secret_Wars_Journal_Vol_1_3) | The Smashing Cure | Scott Aukerman / R.B. Silva | Greenland ([02](02-greenland-planet-hulk.md)) | Therapist Leonard Samson makes progress with an angry teenage Peter Parker. |
+| [SWJ #4](https://marvel.fandom.com/wiki/Secret_Wars_Journal_Vol_1_4) | Primary Function | Mike Benson / Laura Braga | The Shield ([18](18-shield-siege.md)) | Hel-Rangers Punisher and Iron Fist stop the Ultrons used by the Mole Man of Technopolis. |
+| [SWJ #4](https://marvel.fandom.com/wiki/Secret_Wars_Journal_Vol_1_4) | Another Last Stand | Sina Grace / Ken Lashley | Sentinel Territories ([28](28-sentinel-territories-years-of-future-past.md)) | No synopsis on Marvel Database. Psylocke, Kyle Jinadu and Northstar appear at a mutant internment camp, against Sentinels and the United Doomstates Army. |
+| [SWJ #5](https://marvel.fandom.com/wiki/Secret_Wars_Journal_Vol_1_5) | Risk of Infection | Jen and Sylvia Soska / Alec Morgan | Wastelands ([01](01-wastelands-old-man-logan.md)) | Night Nurse kills a demon from Limbo and is shot dead by a frightened girl. |
+| [SWJ #5](https://marvel.fandom.com/wiki/Secret_Wars_Journal_Vol_1_5) | Mill-E: The Model Citizen! | Aaron Alexovich / Diogo Saito | Westchester ([12](12-westchester-x-men-92.md)), then Deadlands ([05](05-deadlands-marvel-zombies.md)) | Doom's propaganda robot fails repeatedly and is sent over the Shield as punishment. |
+
+### Secret Wars: Battleworld
+
+| Issue | Story | Creators | Main domain | Summary |
+|---|---|---|---|---|
+| [SW:B #1](https://marvel.fandom.com/wiki/Secret_Wars:_Battleworld_Vol_1_1) | Soldier Supreme | Joshua Williamson / Mike Henderson | 2099 ([27](27-2099-secret-wars-2099.md)) | Bounty hunters from Limbo track the Punisher, who is possessed by another Doctor Strange. The Punisher blows himself up, and Strange possesses Logan. |
+| [SW:B #1](https://marvel.fandom.com/wiki/Secret_Wars:_Battleworld_Vol_1_1) | M.O.D.O.K. Madness | Ed Brisson / Scott Hepburn | Warzone, the Iron ([07](07-warzone-civil-war.md)) | M.O.D.O.K. gathers alternate versions of himself to overthrow Doom. They fall to fighting, and he surrenders to the Thors. |
+| [SW:B #2](https://marvel.fandom.com/wiki/Secret_Wars:_Battleworld_Vol_1_2) | A Monster So Fowl | David Walker / J.J. Kirby | New Quack City | Blade and Howard the Duck fight Drákula and his vampires; Blade the Duck kills Drákula. |
+| [SW:B #2](https://marvel.fandom.com/wiki/Secret_Wars:_Battleworld_Vol_1_2) | Ross Against The Machine | Donny Cates / Marco Turini | Killiseum ([13](13-doomstadt-killiseum-ghost-racers.md)) | Taskmaster kills the cyborg Ross, who is not Red Hulk. Ross dies telling the crowd there are bigger monsters to fight. |
+| [SW:B #3](https://marvel.fandom.com/wiki/Secret_Wars:_Battleworld_Vol_1_3) | A Thousand Cuts | Ivan Brandon / Aaron Conley | Mojo dot Mojo (unnumbered, underground) | Mojo broadcasts Wolverines fighting each other; a Monk Wolverine refuses to fight. |
+| [SW:B #3](https://marvel.fandom.com/wiki/Secret_Wars:_Battleworld_Vol_1_3) | Fistful of 'changas | Ryan Ferrier / Logan Faerber | Valley of Flame ([40](40-valley-of-flame-where-monsters-dwell.md)) | Deadpool and Lockjaw befriend Devil Dinosaur and Moon Boy. |
+| [SW:B #3](https://marvel.fandom.com/wiki/Secret_Wars:_Battleworld_Vol_1_3) | World War Ant | Ryan Ferrier / Paul Pope | Not specified | Scott Lang accidentally steps on the shrunken Hank Pym and Eric O'Grady. |
+| [SW:B #4](https://marvel.fandom.com/wiki/Secret_Wars:_Battleworld_Vol_1_4) | Silver Surfer vs. Galactus | James Stokoe / James Stokoe | Egyptia ([31](31-egyptia.md)) | The Surfer destroys Galactus after Galactus devours his city. |
+| [SW:B #4](https://marvel.fandom.com/wiki/Secret_Wars:_Battleworld_Vol_1_4) | Silver Surfer vs. Maestro | Peter David / Daniel Valadez | Dystopia ([04](04-dystopia-future-imperfect.md)) | No synopsis on Marvel Database. The Silver Surfer faces Maestro and the Gravity Police. |
+
+**Release dates:** SWJ #1–#5 on sale May 27, Jun 10, Jul 1, Aug 19 and Sep 16, 2015. SW:B #1–#4 on sale May 20, Jun 3, Jul 15 and Aug 12, 2015.
+
+**Anthology canon flags:**
+- SWJ #4's "Another Last Stand" is set in the Sentinel Territories, according to its appearance list. This resolves the open placement question in [28](28-sentinel-territories-years-of-future-past.md).
+- SW:B #2's synopsis ends with Howard the Duck alive and going to eat with Blade. The Marvel Database New Quack City page says Howard is killed by a vampire-slayer duck. Check the pages before showing either ending.
+- Two stories have no Marvel Database synopsis: SWJ #4 "Another Last Stand" and SW:B #4 "Silver Surfer vs. Maestro."
+- *Secret Wars: Secret Love* #1 (on sale Aug 19, 2015; cover Oct 2015) has five stories, none with a Marvel Database synopsis: "Guilty Pleasure" (Michel Fiffe; Limbo), "Fan of a Fan" (Felipe Smith; Killiseum), "Misty and Danny Forever" (Jeremy Whitley and Gurihiru; Walled City of New York), "Squirrel Girl Wins a Date with Thor" (Marguerite Bennett and Kris Anka; unknown domain) and "Happy Ant-iversary" (Katie Cook; Bug World). ([MDB](https://marvel.fandom.com/wiki/Secret_Wars:_Secret_Love_Vol_1_1))
+
+## Placement checks for other tie-ins
+
+| Book | Placement | Result |
+|---|---|---|
+| *Deadpool's Secret Secret Wars* #1–4 (Cullen Bunn / Matteo Lolli; on sale May 20–Aug 26, 2015) | **Not set on Doom's Battleworld.** Earth-616 Deadpool tells a comic account of the original 1984 *Secret Wars*, on the Beyonder's Battleworld. | No file. Exclude from Battleworld domain episodes. Marvel's own solicits for #1 and #4 say it is not a 2015 *Secret Wars* tie-in. ([#1](https://marvel.fandom.com/wiki/Deadpool%27s_Secret_Secret_Wars_Vol_1_1), [#4](https://marvel.fandom.com/wiki/Deadpool%27s_Secret_Secret_Wars_Vol_1_4)) |
+| *Mrs. Deadpool and the Howling Commandos* #1–4 | Monster Metropolis (20D), beneath the Kingdom of Manhattan; #3 goes to Weirdworld. | Full file: [38](38-monster-metropolis-mrs-deadpool.md) |
+| *Where Monsters Dwell* (2015) #1–5 | Valley of Flame (25); begins and ends in the Far East (24). | Full file: [40](40-valley-of-flame-where-monsters-dwell.md) |
+| *Runaways* (2015) #1–4 | Victor von Doom Institute for Gifted Youths, Doomstadt (19); #3 travels through the Valley of Doom, Weirdworld and the Warzone. | Full file: [39](39-doomstadt-runaways.md) |
+| *Howard the Human* #1 (Skottie Young / Jim Mahfood; on sale Aug 19, 2015; cover Oct 2015) | New Quack City (23), a domain populated almost entirely by anthropomorphic animals. No Baron listed. | Note below. |
+
+**Howard the Human.** Howard is the only known human in New Quack City and works as a private investigator. The Cat Lady hires him to find a spy and gives him twelve hours to find the person who killed that informant. With help from Mouse Murdock, Howard learns the informant, Peter Possum, was faking under orders from Wilson Fisk. K-9 police arrest the Cat Lady and Adrian Toomes, and Howard arranges for Possum to testify against her. ([MDB Howard the Human #1](https://marvel.fandom.com/wiki/Howard_the_Human_Vol_1_1); [MDB New Quack City](https://marvel.fandom.com/wiki/New_Quack_City)) Doom is not in the issue's appearance list. This Howard is different from the Howard the Duck in SW:B #2. Use only as a brief aside.
+
+**Red Hulk:** No Red Hulk appearance on Battleworld was found in the wave 3 sources either.
+
+## Panel pass checklist
+
+None of the 77 panel moments listed in files 00–04 has a page number yet (00: 21, 01: 14, 02: 15, 03: 13, 04: 14). Numbers are the moment numbers in each file. For each one, record the issue page and panel in that file and store the captured panel in OneDrive, not in this repo.
+
+### 00 — [How Doom Built Battleworld](00-doom-builds-battleworld.md) (21)
+
+- [ ] **NA #33 / SW #1** — 1. Doom, Strange and the Molecule Man face the Beyonders.
+- [ ] **SW #1** — 2. Reed's raft loses the section carrying Sue, Ben and the children.; 3. Doom's mask in the white void.
+- [ ] **SW #2** — 4. The Thor Corps induction: a young Thor lifts Mjolnir.; 5. Doom on his throne on Yggdrasil, with Galactus outside.; 6. Baron James walks into the Deadlands.; 7. The Cabal step out of the unearthed raft. The Moloid says "Battleworld."
+- [ ] **SW #3** — 8. Strange opens the hidden 616 raft. Reed and T'Challa greet him.; 9. The man in the sun: Johnny Storm.
+- [ ] **SW #4** — 10. Phoenix Cyclops faces Doom and falls.; 11. Doom kills Sheriff Strange.
+- [ ] **SW #5** — 12. Doom descends to the Molecule Man under the statue.
+- [ ] **SW #6** — 13. Miles hands Owen the hamburger.; 14. The Shield rises as a giant Ben Grimm.
+- [ ] **SW #7** — 15. Maestro's helicarrier drops the Worldbreakers.; 16. Black Panther calls the Deadlands zombies.
+- [ ] **SW #8** — 17. Ben faces Franklin and Galactus, and gives up.; 18. Yggdrasil becomes Groot and tears the castle apart.; 19. Doom rips out Thanos's skeleton. (Keep it bloodless in the edit.)
+- [ ] **SW #9** — 20. Molecule Man gives Reed the power.; 21. Doom unmasked, his face healed.
+
+### 01 — [Wastelands: *Old Man Logan*](01-wastelands-old-man-logan.md) (14)
+
+- [ ] **#1** — 1. Old Logan cuts through the Flying Devils at the poker table in New Vegas.; 2. Logan holds up the fallen Ultron head.; 3. The dying Emma Frost in Hammer Falls.; 4. Logan climbs toward the giant domain wall.
+- [ ] **#2** — 5. The Thor's lightning hits Logan at the border.; 6. The Age of Apocalypse X-Men take Logan in.
+- [ ] **#3** — 7. Apocalypse confronts the Thor.; 8. Logan leaps on the Thor from the wall.; 9. Baron Stark's Technopolis and Stark Tower.
+- [ ] **#4** — 10. Logan among the Deadlands zombies.; 11. She-Hulk throws Logan out of the Deadlands.
+- [ ] **#5** — 12. Logan screams in the streets of Manhattan.; 13. Logan meets Jimmy Hudson; the splash of Logan weeping.; 14. Logan leads the Manhattan heroes against Doom.
+
+### 02 — [Greenland: *Planet Hulk*](02-greenland-planet-hulk.md) (15)
+
+- [ ] **#1** — 1. The Captain in the Killiseum arena, with Devil Dinosaur.; 2. The Captain before Doom and Sheriff Strange.; 3. Doc Green saves The Captain and Devil at Greenland's edge.
+- [ ] **#2** — 4. Doc Green torturing the injured creature, and The Captain ending it.; 5. Young Steve and Bucky and the Falcon poster (flashback).; 6. Devil Dinosaur fighting a Bull Hulk.; 7. The Sea Hulk dragging The Captain under.
+- [ ] **#3** — 8. The wall of skulls in the Barrens.; 9. The Tribal Hulks capture the travellers in the cave.
+- [ ] **#4** — 10. The Red King holding Bucky's bionic arm.
+- [ ] **#5** — 11. The Captain kills the Red King.; 12. Doc Green turns back into Steve Rogers.; 13. The Captain kills Doc Green.; 14. The Red King's head thrown before the Tribal Hulks.; 15. The Captain and Devil walk off into Greenland.
+
+### 03 — [Age of Apocalypse](03-age-of-apocalypse.md) (13)
+
+- [ ] **#1** — 1. Holocaust and the Infinites invade the Savage Land sanctuary.; 2. Holocaust's armor is removed and he detonates.; 3. Cypher overhears the talk of the virus.; 4. Magneto's X-Men attack the Elite Mutant Force.
+- [ ] **#2** — 5. Magneto and the captured Cyclops in the Westchester hideout.
+- [ ] **#3** — 6. Apocalypse releases the Legacy Virus.
+- [ ] **#4** — 7. Iceman freezes the village and Apocalypse.; 8. Apocalypse's body breaks down from the virus.; 9. X-Men and Horsemen kill Apocalypse together.; 10. Emma euthanizes Magneto.
+- [ ] **#5** — 11. Emma's brain transplant for Jean Grey.; 12. Weapon X falls against Nemesis.; 13. Phoenix Jean Grey destroys Nemesis and cures the domain.
+
+### 04 — [Dystopia: *Future Imperfect*](04-dystopia-future-imperfect.md) (14)
+
+- [ ] **#1** — 1. Maestro on his throne, or addressing Dystopia.; 2. "Odin" reveals himself as Maestro in the rebel hideout.; 3. The Thing (Ross) charges Maestro.
+- [ ] **#2** — 4. Ross's shuttle crash and transformation (flashback).; 5. Maestro beats the Thing into the ground.; 6. Layla Miller reveals herself to Ruby.; 7. Maestro offers the captive Thing a deal.
+- [ ] **#3** — 8. The rebels find the Thing working with Maestro.
+- [ ] **#4** — 9. Maestro defeats Ulik and the Rock Trolls.; 10. The Ancient One is revealed as Rick Jones.
+- [ ] **#5** — 11. Maestro before the Destroyer.; 12. Maestro "kills" Doom and declares himself God Emperor (illusion).; 13. Maestro stands boasting in front of the armor, lost in the illusion.; 14. Rick stays behind with Maestro.
+
+## Remaining work
+
+All research items queued for wave 3 are covered. Still remaining: the Marvel Comics App page pass for every file, and resolving the open questions listed in each file.
