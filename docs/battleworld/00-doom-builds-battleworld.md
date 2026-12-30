@@ -256,11 +256,11 @@ Described in words only. No images are stored in this repo. Page numbers are **t
 
 ## 7. Episode-ready chapter outline (Comics Lane Truth long-form)
 
-Rules: cold open on a climax, Brian narration, 100% real panels, every chapter lands its beat and leads into the next, story-specific closer, no CTA, no Doom closer, no hypotheticals. Runtime target **18–22 minutes** for Episode 2, which stops at the end of *Secret Wars* #6 (release gate: after *Secret Wars* #6), per the [series bible](../../series/doom-battleworld/series_bible.md). That supersedes this file's earlier 8–10 minute outline running through #9. Use the series bible's seven chapters for scripting; the chapters below remain only as a map to the source material through #6, and chapter 11 is later reference material, outside Episode 2. Episode 2 also opens on the Battleworld map, not on the cold open described below.
+Rules: cold open on a climax, Brian narration, 100% real panels, every chapter lands its beat and leads into the next, story-specific closer, no CTA, no Doom closer, no hypotheticals. Runtime target **18–22 minutes** for Episode 2, which stops at the end of *Secret Wars* #6 (release gate: after *Secret Wars* #6), per the [series bible](../../series/doom-battleworld/series_bible.md). That supersedes this file's earlier 8–10 minute outline running through #9. Use the series bible's seven chapters for scripting; the chapters below remain only as a map to the source material through #6, and chapter 11 is later reference material, outside Episode 2.
 
 **Working titles (≤ 40 characters):** `How Doom Built Battleworld` (26); `God Emperor Doom's Patchwork World` (34); `The Day Doom Became God` (23).
 
-**Cold open (0:00–0:10):** Doom's mask fills the white void as two Earths die (SW #1). Hook: every universe is gone, and one man is about to build a new world out of the pieces.
+**Cold open (0:00–0:10):** The Battleworld map framed on Doomstadt, cutting to the Molecule Man bomb detonating against the Beyonders (SW #5), as in the [series bible](../../series/doom-battleworld/series_bible.md). Hook: the Multiverse is dead, and one man walked out of the white light holding the power of dead gods.
 
 **Quest #1:** How did Doom get the power to do it? Rewind to the Beyonders.
 

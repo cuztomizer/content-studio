@@ -76,7 +76,7 @@ Marguerite Bennett (writer), Mike Norton (art). ([WP tie-in table](https://en.wi
 ## 7. Canon notes and open questions
 
 1. **Ending.** The ending is open: the X-Men do not know who is coming. ([MDB Sentinel Territories])
-2. **Journal tie-in.** *Secret Wars Journal* #4, "Another Last Stand," features Psylocke in a Days of Future Past setting. Setting to confirm. ([MDB SWJ #4](https://marvel.fandom.com/wiki/Secret_Wars_Journal_Vol_1_4))
+2. **Journal tie-in.** *Secret Wars Journal* #4, "Another Last Stand," features Psylocke in a Days of Future Past setting. The issue's appearance list places it in the Sentinel Territories (resolved in wave 3). ([MDB SWJ #4](https://marvel.fandom.com/wiki/Secret_Wars_Journal_Vol_1_4))
 
 ## 8. Episode-ready chapter outline (Comics Lane Truth long-form)
 

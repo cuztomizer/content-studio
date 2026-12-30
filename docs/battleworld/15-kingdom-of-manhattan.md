@@ -96,7 +96,7 @@ Page numbers **to be confirmed** in the Marvel Comics App pass.
 1. **Star-Lord & Kitty Pryde setting.** The wave 1 README listed this series under Bar Sinister. The Marvel Database appearance lists place it in the Kingdom of Manhattan (the Quiet Room, Midtown, the Doomenheim Museum). This file treats it as a Manhattan story. ([SLKP #1](https://marvel.fandom.com/wiki/Star-Lord_and_Kitty_Pryde_Vol_1_1))
 2. **Ultimate End #5 release.** #5 went on sale Dec 16, 2015, after the main event ended.
 3. **Doom's reset.** After Doom's reset in IAR #5, Black Bolt is king and Medusa leads the rebellion. Whether anyone remembers the earlier events is not stated.
-4. **Monster Metropolis.** Destroyed by the Thors, per the map list. No tie-in series is listed for it. ([MDB Battleworld](https://marvel.fandom.com/wiki/Battleworld_(Latverion)))
+4. **Monster Metropolis.** Destroyed by the Thors, per the map list. Wave 3 found that *Mrs. Deadpool and the Howling Commandos* is set there; see [38](38-monster-metropolis-mrs-deadpool.md). ([MDB Battleworld](https://marvel.fandom.com/wiki/Battleworld_(Latverion)))
 
 ## 8. Episode-ready chapter outline (Comics Lane Truth long-form)
 

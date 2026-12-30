@@ -122,7 +122,7 @@ Page numbers **to be confirmed** in the Marvel Comics App pass.
 
 ## 8. Canon notes and open questions
 
-1. **Doc Green's identity** is the twist of #5. Do not reveal it in the cold open unless the cold open is built on the #5 reveal and the episode then rewinds.
+1. **Doc Green's identity** is the twist of #5. Do not reveal it in the cold open or anywhere earlier in the episode; hold it for the finale (chapter 8, past 70% of the runtime), per the [series bible](../../series/doom-battleworld/series_bible.md).
 2. **Bucky's death.** Sources differ slightly on timing: "a month ago" (Marvel Database Greenland page, citing #4) versus "months before" (Marvel Database Red King page). Use the #4 wording, "a month ago," and confirm on the page.
 3. **Red King and Devil Dinosaur.** The Marvel Database Red King page says the Red King "rode Devil Dinosaur as his mount." *Planet Hulk* pairs Devil with The Captain. This may refer to the Red King's earlier history. Do not narrate it without checking.
 4. **Movie overlap, not canon.** A December 2026 *Avengers: Doomsday* post-credits scene shows red figures riding dinosaurs. Press coverage calls them Red Hulks ([India Times, Dec 17, 2026](https://www.indiatimes.com/trending/why-is-red-hulk-riding-dinosaurs-in-avengers-doomsday-secret-wars-battleworld-connection-and-steve-rogers-comic-storyline-explained/articleshow/136806680.html)). The Marvel Database Red King page says the scene adapts the **Red King**, "riding Devil Dinosaur and leading an army" ([MDB Red King](https://marvel.fandom.com/wiki/Red_King_(Earth-71612))). Either way it is movie material. Keep it off Comics Lane Truth.
