@@ -2,6 +2,10 @@
 
 Shared skills, workflows, and production-line tooling for Gabriel Jimenez's content studios (Multiverse, History, Comedy, Hollywood, Music, News) and channel brands.
 
+## Before publishing
+
+**Mandatory for every channel:** complete the [publish checklist](docs/PUBLISH_CHECKLIST.md), whichever method is used to upload. Every build must contain a custom thumbnail in that channel's style. Run `python3 scripts/preflight_check.py --channel <slug> --publish-dir <build-dir> --format short` (or `--format long-form`) before uploading. Include the thumbnail upload in every upload brief, and do not mark a publish done until the YouTube Studio Details page shows the custom thumbnail wherever the channel supports one.
+
 ## Channel & Profile Setup
 
 Before a channel enters the production line, the **Channel & Profile Setup** bot runs the [7-stage Channel & Profile Setup Pipeline](pipelines/channel-setup-pipeline.md): concept brief, OneDrive and repo provisioning, banner and avatar QA, bio and schedule, owner review, YouTube Studio rollout, and handoff. It reports to Content Creation Lead, alongside the four production stations. Reusable checklist: [New Channel Launch Checklist](pipelines/new-channel-launch-checklist.md). Skill: [`studio-channel-profile-setup`](skills/channel-and-profile-setup/studio-channel-profile-setup).
@@ -46,7 +50,7 @@ scripts/
   preflight_check.py   validates an episode manifest against a channel's channel.json
   validate_beats.py    fail a video build without valid 1-to-1 beats.json sync
   sync_qa_sheet.py     generate sync_qa_sheet.png with the spoken sentence under each frame
-  shippable_gate.py    refuse shippable status unless all three beat-sync gates pass
+  shippable_gate.py    refuse shippable status unless beat-sync gates pass and a valid thumbnail exists
   check_privacy.py     fail CI on private emails, phone numbers, vault IDs, tokens, or bot UUIDs
   validate_evals.py    validate the Tests & Evals registry (`docs/evals.json`)
   validate_marvel_pipeline.py  validate the Secret Wars paired Short-first ledger
@@ -117,6 +121,7 @@ scripts/
 Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity, tone, visual/audio standards, Do's and Don'ts) and `RUNBOOK.md` (step-by-step production through approval and publishing). Production channels also lock machine-readable rules in `channel.json` (closer, voices, video, audio, dub, approval).
 
 ## Studio docs
+- [Mandatory Publish Checklist](docs/PUBLISH_CHECKLIST.md): custom thumbnail requirements, per-channel capabilities, upload briefs, and post-upload verification for every channel.
 - [Studio wiki](wiki/index.md): Markdown LLM wiki entry point for studio bots. Label-only YouTube phone-verification map: [wiki/channel-phone-map.md](wiki/channel-phone-map.md).
 - [Channel & Account Groupings](docs/ACCOUNT_GROUPINGS.md): which channels share a Google account (non-PII labels only), the terminated-account case study, and the Account Isolation Rule.
 - [Studio Strategy Lock (Dec 22, 2026; Marvel workflow Dec 25, 2026)](docs/STUDIO_STRATEGY.md): daily long-form cadence, per-channel 1,000 subscribers plus the 4,000/8,000 watch-hour and Shorts-view bars, comic-panel reuse flywheel, issue-by-issue Comics Lane Truth canon, What-If-only Multiverse channels, movie-clip and cartoon-clip mix on Multiverse What Ifs, chapter retention, story-specific Shorts closers, dropped Subscribe CTAs, short titles, desktop-safe thumbnails, paired-episode pumps, and 3–5 description hashtags.

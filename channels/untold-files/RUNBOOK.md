@@ -1,5 +1,7 @@
 # Untold Files Runbook
 
+**Before publishing (mandatory):** follow the [publish checklist](../../docs/PUBLISH_CHECKLIST.md). Every build needs a custom thumbnail in this channel's style; run `python3 scripts/preflight_check.py --channel untold-files --publish-dir <build-dir> --format <short|long-form>`. Upload the thumbnail wherever this channel supports custom thumbnails, and verify it on the Studio Details page before marking the publish done.
+
 1. Idea & script (Station 1): pick a sourced Hollywood money or behind-the-scenes story; open on a number or myth-bust, famous name first in the title, hard payoff, closing question.
 2. Optional punch-up (Comedy Studio).
 3. Fact check: confirm every figure against its sources.

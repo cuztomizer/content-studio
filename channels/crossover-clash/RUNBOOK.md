@@ -1,5 +1,7 @@
 # Crossover Clash Runbook
 
+**Before publishing (mandatory):** follow the [publish checklist](../../docs/PUBLISH_CHECKLIST.md). Every build needs a custom thumbnail in this channel's style; run `python3 scripts/preflight_check.py --channel crossover-clash --publish-dir <build-dir> --format <short|long-form>`. Upload the thumbnail wherever this channel supports custom thumbnails, and verify it on the Studio Details page before marking the publish done.
+
 Crossover Clash stays **self-contained**. The Crossover Clash channel bot owns script, visuals, audio, assembly, QC, metadata, and publishing. It is not on the shared 4-station production line used by Multiverse What Ifs, Multiverso ¿Qué Pasaría Si?, and Comics Lane Truth. The quality gates below still apply.
 
 ## 1. Idea & script (channel bot)

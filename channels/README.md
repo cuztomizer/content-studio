@@ -1,5 +1,7 @@
 # Channels
 
+**Publishing on every channel:** complete the [mandatory publish checklist](../docs/PUBLISH_CHECKLIST.md). Custom thumbnails are a required upload step on every channel that supports them.
+
 Each channel (or studio brand) gets its own folder with the same core files:
 
 | File | What it holds |
@@ -22,6 +24,8 @@ Each channel (or studio brand) gets its own folder with the same core files:
 | [stillwater-after-dark](stillwater-after-dark/README.md) | StillWaterAfterDark (@StillWaterAfterDark) | Active (Launching). Isolated on Studio Account B (Isolated — History & Experimental) |
 | [flipped-classics](flipped-classics/README.md) | Flipped Classics (@FlippedClassics) | Terminated on YouTube |
 | [untold-files](untold-files/README.md) | Untold Files (Instagram & X @getuntoldfiles) | Active brand, no YouTube yet |
+
+New YouTube channels also need a row in the capability table of the [publish checklist](../docs/PUBLISH_CHECKLIST.md).
 
 Future studios (Comedy, News) get a new folder from the template below. New YouTube channels and profile refreshes follow the [Channel & Profile Setup Pipeline](../pipelines/channel-setup-pipeline.md).
 

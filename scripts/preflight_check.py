@@ -6,6 +6,7 @@ channel rules. Python 3 standard library only.
 
 Usage:
   python3 scripts/preflight_check.py --channel <slug> --manifest <episode_manifest.json>
+  python3 scripts/preflight_check.py --channel <slug> --publish-dir <build-dir> --format short
 """
 from __future__ import annotations
 
@@ -15,6 +16,9 @@ import re
 import sys
 from pathlib import Path
 from typing import Any
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import publish_thumbnail  # noqa: E402
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -1728,35 +1732,112 @@ def run_checks(
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Validate an episode manifest against a channel's locked channel.json rules."
+        description="Validate an episode manifest or a finished build folder before publishing."
     )
     parser.add_argument("--channel", required=True, help="Channel slug, e.g. multiverse-what-ifs")
-    parser.add_argument("--manifest", required=True, help="Path to episode_manifest.json")
+    parser.add_argument("--manifest", help="Path to episode_manifest.json")
     parser.add_argument(
         "--channels-dir",
         default=str(REPO_ROOT / "channels"),
         help="Directory that contains channel folders (default: <repo>/channels)",
     )
-    return parser.parse_args(argv)
+    parser.add_argument("--publish-dir", help="Finished video build folder; requires a valid custom thumbnail")
+    parser.add_argument(
+        "--format",
+        choices=publish_thumbnail.FORMATS,
+        help="Video format for --publish-dir (optional when --manifest identifies the format)",
+    )
+    parser.add_argument("--thumbnail", help="Approved thumbnail inside --publish-dir; overrides automatic discovery")
+    parser.add_argument("--upload-brief", help="Also validate thumbnail instructions in this upload brief")
+    parser.add_argument("--publish-report", help="Also validate the post-upload publish_report.json")
+    args = parser.parse_args(argv)
+    if not args.manifest and not args.publish_dir:
+        parser.error("give --manifest, --publish-dir, or both")
+    if not args.publish_dir and any(
+        value is not None
+        for value in (args.format, args.thumbnail, args.upload_brief, args.publish_report)
+    ):
+        parser.error("--format, --thumbnail, --upload-brief and --publish-report require --publish-dir")
+    return args
+
+
+def manifest_format(manifest: dict[str, Any]) -> str | None:
+    if is_long_form(manifest):
+        return "long-form"
+    video = manifest.get("video") if isinstance(manifest.get("video"), dict) else {}
+    resolution = str(video.get("resolution") or manifest.get("resolution") or "").replace(" ", "")
+    resolution = resolution.replace("×", "x")
+    match = re.fullmatch(r"(\d+)x(\d+)", resolution)
+    fmt = normalize(manifest.get("format") or manifest.get("episode_type") or "")
+    if match:
+        width, height = int(match.group(1)), int(match.group(2))
+        if height > width:
+            return "short"
+        if width > height:
+            return "long-form"
+    if fmt in {"short", "shorts", "youtube_short", "youtube-short"}:
+        return "short"
+    return None
 
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
-    manifest_path = Path(args.manifest)
     channels_dir = Path(args.channels_dir)
     try:
-        manifest = load_json(manifest_path)
-        if not isinstance(manifest, dict):
-            raise PreflightError("Episode manifest must be a JSON object.")
-        errors = run_checks(
-            args.channel,
-            manifest,
-            channels_dir=channels_dir,
-            manifest_path=manifest_path,
-        )
+        errors: list[str] = []
+        manifest: dict[str, Any] | None = None
+        if args.manifest:
+            manifest_path = Path(args.manifest)
+            manifest = load_json(manifest_path)
+            if not isinstance(manifest, dict):
+                raise PreflightError("Episode manifest must be a JSON object.")
+            errors = run_checks(
+                args.channel,
+                manifest,
+                channels_dir=channels_dir,
+                manifest_path=manifest_path,
+            )
     except PreflightError as exc:
         print(f"PREFLIGHT FAIL: {exc}", file=sys.stderr)
         return 2
+
+    result = None
+    if args.publish_dir:
+        try:
+            fmt = args.format
+            thumbnail = args.thumbnail
+            if manifest is not None:
+                inferred = manifest_format(manifest)
+                if fmt and inferred and fmt != inferred:
+                    raise publish_thumbnail.ThumbnailError(
+                        f"--format {fmt} does not match the manifest format {inferred}."
+                    )
+                fmt = fmt or inferred
+                if thumbnail is None:
+                    declared = publish_thumbnail.manifest_thumbnail(manifest)
+                    if declared is not None:
+                        build = Path(args.publish_dir).resolve()
+                        candidate = Path(declared)
+                        in_build = candidate if candidate.is_absolute() else build / candidate
+                        beside_manifest = Path(args.manifest).resolve().parent / candidate
+                        if not in_build.exists() and not candidate.is_absolute() and beside_manifest.exists():
+                            thumbnail = str(beside_manifest)
+                        else:
+                            thumbnail = declared
+            if not fmt:
+                raise publish_thumbnail.ThumbnailError(
+                    "Cannot determine video format; pass --format short or --format long-form."
+                )
+            result = publish_thumbnail.check_publish(
+                canonical_channel_slug(args.channel),
+                Path(args.publish_dir),
+                fmt,
+                thumbnail=thumbnail,
+                brief=Path(args.upload_brief) if args.upload_brief else None,
+                report=Path(args.publish_report) if args.publish_report else None,
+            )
+        except publish_thumbnail.ThumbnailError as exc:
+            errors.append(f"THUMBNAIL CHECK FAILED: {exc}")
 
     if errors:
         print(f"PREFLIGHT FAIL: {args.channel} ({len(errors)} issue(s))")
@@ -1765,6 +1846,12 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     print(f"PREFLIGHT PASS: {args.channel}")
+    if result is not None:
+        print(f"Thumbnail dimensions: {result['width']}x{result['height']}")
+        print("Copy into the upload brief:")
+        for line in publish_thumbnail.brief_lines(result):
+            print(line)
+        print("Visually confirm that the thumbnail matches this channel's own thumbnail style.")
     return 0
 
 

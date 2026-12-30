@@ -291,6 +291,12 @@ class SyncQaSheetAndShippableGateTests(unittest.TestCase):
     def test_shippable_gate_passes_when_all_three_gates_pass(self):
         with tempfile.TemporaryDirectory() as tmp:
             build = self._build_dir(tmp, "valid_clip_beats.json")
+            subprocess.run(
+                ["ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "lavfi",
+                 "-i", "color=c=red:s=1080x1920", "-frames:v", "1",
+                 str(build / "thumbnail.png")],
+                check=True,
+            )
             sheet = run_cli(SHEET, "--build-dir", str(build))
             self.assertEqual(sheet.returncode, 0, sheet.stdout + sheet.stderr)
             result = run_cli(

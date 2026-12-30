@@ -1,5 +1,7 @@
 # Multiverse What Ifs Runbook
 
+**Before publishing (mandatory):** follow the [publish checklist](../../docs/PUBLISH_CHECKLIST.md). Every build needs a custom thumbnail in this channel's style; run `python3 scripts/preflight_check.py --channel multiverse-what-ifs --publish-dir <build-dir> --format <short|long-form>`. Upload the thumbnail wherever this channel supports custom thumbnails, and verify it on the Studio Details page before marking the publish done.
+
 Orchestrated by Multiverse Studio through the 4-station line. No History Studio check is needed.
 
 ## 1. Idea & script (Station 1: Script & Story)

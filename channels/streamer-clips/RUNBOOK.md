@@ -1,5 +1,7 @@
 # Streamer Clips Runbook (draft)
 
+**Before publishing (mandatory):** follow the [publish checklist](../../docs/PUBLISH_CHECKLIST.md). Every build needs a custom thumbnail in this channel's style; run `python3 scripts/preflight_check.py --channel streamer-clips --publish-dir <build-dir> --format <short|long-form>`. Upload the thumbnail wherever this channel supports custom thumbnails, and verify it on the Studio Details page before marking the publish done.
+
 **Planned:** nothing posts until the README's Owner-only setup is done. First cut 3 sample clips for Gabriel (steps 2-6, manual crop), timing each step. Times are ET. `work/` means `../studio-work/streamer-clips/`, outside this repo; run every command from the repo root with that path written out. Footage, transcripts and pay figures never enter the repo. Commands tested 2026-12-20 (ffmpeg 8.1.2, yt-dlp 2026.12.12).
 
 ## Time budget: 20 minutes a clip

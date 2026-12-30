@@ -1,5 +1,7 @@
 # What If You Runbook (draft)
 
+**Before publishing (mandatory):** follow the [publish checklist](../../docs/PUBLISH_CHECKLIST.md). Every build needs a custom thumbnail in this channel's style; run `python3 scripts/preflight_check.py --channel what-if-you --publish-dir <build-dir> --format <short|long-form>`. Upload the thumbnail wherever this channel supports custom thumbnails, and verify it on the Studio Details page before marking the publish done.
+
 **Planned.** Publish nothing until the README's Owner-only setup is done. Times are ET. `work/<n>/` means `../studio-work/what-if-you/<n>/` (n = backlog number), outside this repo; scripts, audio, fact sheets and Studio numbers stay there. Run commands from the repo root.
 
 ## Budget per 15-minute video
