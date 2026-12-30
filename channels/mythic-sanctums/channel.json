@@ -65,6 +65,7 @@
     "aspect": "16:9",
     "burned_in_captions": false,
     "require_srt": false,
+    "chapter_micro_payoffs": false,
     "living_scene": true
   },
   "video": {
@@ -143,8 +144,9 @@
     "paid_credits_require_quote_and_owner_approval": true,
     "stop_live_streams": false,
     "delete_or_unlist_live_video_requires_explicit_order": true,
-    "default_runway_spend": 0,
-    "paid_credits_policy": "Zero Runway spend by default. Use Runway or any paid credits only when Gabriel explicitly orders it for a specific job after a price quote; never on a bot's own initiative, including for fixes."
+    "paid_credits_policy": "Other paid services may be used only when Gabriel explicitly orders it for a specific job after a price quote; never on a bot's own initiative, including for fixes.",
+    "runway_new_spend_allowed": false,
+    "runway_policy": "Zero new Runway spend, with no exceptions, including for fixes."
   },
   "approval": {
     "require_owner_hero_scene_approval": true,

@@ -39,7 +39,7 @@ These are the canonical rules for Mythic Sanctums builders and for the independe
 ## Hero scene and production limits
 
 - **Hero scene first.** Show Gabriel the hero scene and get his approval before animating or rendering the full video.
-- **Zero Runway spend by default.** The default is **zero Runway spend**. Use Runway or any other paid credits only when Gabriel explicitly orders it for a specific job, after receiving a price quote. Never use paid credits on a bot's own initiative, including for fixes, retries or regenerations.
+- **Zero new Runway spend.** This has no exceptions, including for fixes, retries or regenerations. Other paid services may be used only when Gabriel explicitly orders it for a specific job, after receiving a price quote. Never use paid services on a bot's own initiative, including for fixes, retries or regenerations.
 - **Visual sources.** No commercial film or TV footage. Characters must be original renders or animations. Environments must also be original or royalty-free.
 - **Assets.** Store copyrighted assets, including character artwork, generated scenes featuring copyrighted characters, videos, thumbnails and QA frame captures, in OneDrive. Never commit them to this public repository. Only text documentation belongs here.
 

@@ -8,7 +8,7 @@ Load the current repository and read [RULES.md](RULES.md), [REFERENCE/REFERENCE.
 
 ## 2. Hero scene
 
-Plan the character world, the main character's activity, the visitors and the environmental animations. Create the hero scene and get Gabriel's approval before animating. The default is **zero Runway spend**. Use Runway or any other paid credits only when Gabriel explicitly orders it for a specific job, after receiving a price quote. Never use paid credits on a bot's own initiative, including for fixes, retries or regenerations.
+Plan the character world, the main character's activity, the visitors and the environmental animations. Create the hero scene and get Gabriel's approval before animating. **Zero new Runway spend**, with no exceptions. Other paid services may be used only when Gabriel explicitly orders it for a specific job, after receiving a price quote. Never use paid services on a bot's own initiative, including for fixes, retries or regenerations.
 
 ## 3. Optional revision
 

@@ -22,7 +22,8 @@ Canonical rules: [RULES.md](RULES.md).
 - Draw fireworks over characters or move the furniture or room.
 - Use harsh fire sound.
 - Put "No Ads" in titles or put text on thumbnails.
-- Spend Runway or any other paid credits unless Gabriel explicitly orders it for a specific job after a price quote. The default is zero Runway spend, including for fixes.
+- Spend any new Runway credits, with no exceptions, including for fixes.
+- Use other paid services unless Gabriel explicitly orders it for a specific job after a price quote.
 - Stop live ambience streams, or delete or unlist live videos without Gabriel's explicit order.
 - Use commercial film or TV footage, or audio other than original, royalty-free or YouTube Audio Library audio.
 - Commit copyrighted assets to this public repository.
