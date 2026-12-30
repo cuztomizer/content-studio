@@ -2,7 +2,7 @@
 
 Label-only map of YouTube phone verification for studio channels. This file tracks **neutral Vault labels and slot counts only**.
 
-Last updated: Dec 23, 2026.
+Last updated: Dec 30, 2026.
 
 This file is public-safe. It names channels, handles, and neutral phone labels. It contains **no raw phone numbers, personal or family phone labels, emails, vault IDs, tokens, or internal bot IDs**.
 
@@ -52,6 +52,7 @@ As of Dec 23, 2026.
 | [Crossover Clash](../channels/crossover-clash/README.md) | `@CrossoverClashes` | **Not verified** | Halted (Dec 23, 2026 — format overhaul pending) |
 | [Nuvo Cuts](../channels/nuvo-cuts/README.md) | `@Nuvocuts` | On hold | Verification phone unconfirmed |
 | [History After Dark with Scarlett](../channels/history-after-dark/README.md) | `@scarlettafterdk` | Paused | Verification phone unconfirmed |
+| [Mythic Sanctums](../channels/mythic-sanctums/README.md) | `@MythicSanctums` | **Not verified** (as of Dec 30, 2026) | 15-minute upload cap; may not allow custom thumbnails. Needed for the planned 3h20m Doom Library ambience |
 
 ## Update checklist
 

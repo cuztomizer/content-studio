@@ -2,7 +2,7 @@
 
 Non-PII map of which channels share a Google account. Accounts are named by safe labels only. This file intentionally contains **no email addresses, vault IDs, tokens or internal bot IDs**.
 
-Last updated: Dec 23, 2026.
+Last updated: Dec 30, 2026.
 
 ## Studio Account A: Primary Multiverse & Hollywood Brand Hub
 
@@ -26,6 +26,12 @@ Last updated: Dec 23, 2026.
 |---|---|---|---|
 | [History After Dark with Scarlett](../channels/history-after-dark/README.md) | @scarlettafterdk | Paused (conserving credits) | Kept on its own account, separate from the flagship hub |
 | [StillWaterAfterDark](../channels/stillwater-after-dark/README.md) | [@StillWaterAfterDark](https://www.youtube.com/@StillWaterAfterDark) | Active (Launching) | Tranquil music, deep sleep, and luxury ambient sceneries. Channel ID `UCfhaFhBVjcTti-7Pk5tx9VQ`. Completely separate from flagship Marvel Studio Account A |
+
+## Gabriel's Personal Google Account
+
+| Channel | Handle | Status | Notes |
+|---|---|---|---|
+| [Mythic Sanctums](../channels/mythic-sanctums/README.md) | [@MythicSanctums](https://www.youtube.com/@MythicSanctums) | Active (Launching) | Clean original all-fandom character ambience. Channel ID `UC4zyA8S7wMrKRcPCIY2ljsA`. Created Dec 29, 2026. Not on Studio Account A. The \*After Dark brand family stays exclusively on Studio Account B |
 
 ## Terminated Legacy Account: Blast-Radius Case Study
 

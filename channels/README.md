@@ -7,6 +7,8 @@ Each channel (or studio brand) gets its own folder with the same core files:
 | `README.md` | Quick metadata card: handle, channel ID, status, schedule, closer, links to the Style Guide and Runbook |
 | `STYLE_GUIDE.md` | Channel feel and identity, tone boundaries, visual and audio standards, explicit Do's and Don'ts |
 | `RUNBOOK.md` | Step-by-step production from idea/script -> optional punch-up -> visuals & animation -> audio & lip-sync (with audible-audio QA) -> assembly & QA -> pre-publish approval -> publish & spacing |
+| `RULES.md` | Channel-specific rules of operation and QA requirements (where present) |
+| `REFERENCE/REFERENCE.md` | Text-only manifest of reference material (where present) |
 | `channel.json` | Machine-readable locked rules: slug, handle, language, status, closer, voices, video, audio, dub rules, approval. Used by [`scripts/preflight_check.py`](../scripts/preflight_check.py) |
 
 ## Current channels
@@ -19,6 +21,7 @@ Each channel (or studio brand) gets its own folder with the same core files:
 | [comic-panel-recaps](comic-panel-recaps/README.md) | Comics Lane Truth (@comicslanetruth) | Live: real-comic-panel Shorts on the 4-station line |
 | [miami-moms](miami-moms/README.md) | Miami Moms (Sheyla's local parenting brand) | Active brand |
 | [history-after-dark](history-after-dark/README.md) | History After Dark with Scarlett (@scarlettafterdk) | Paused |
+| [mythic-sanctums](mythic-sanctums/README.md) | Mythic Sanctums (@MythicSanctums) | Active (Launching). All-fandom character ambience on Gabriel's personal Google account. [Rules](mythic-sanctums/RULES.md) · [References](mythic-sanctums/REFERENCE/REFERENCE.md) |
 | [stillwater-after-dark](stillwater-after-dark/README.md) | StillWaterAfterDark (@StillWaterAfterDark) | Active (Launching). Isolated on Studio Account B (Isolated — History & Experimental) |
 | [flipped-classics](flipped-classics/README.md) | Flipped Classics (@FlippedClassics) | Terminated on YouTube |
 | [untold-files](untold-files/README.md) | Untold Files (Instagram & X @getuntoldfiles) | Active brand, no YouTube yet |

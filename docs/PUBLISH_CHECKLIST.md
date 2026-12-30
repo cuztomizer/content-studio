@@ -39,7 +39,7 @@ As recorded on December 30, 2026. Check the destination channel separately for e
 | Timeless Nocturne | `timeless-nocturne` | check in Studio | check in Studio | — |
 | Synapse | `synapse` | check in Studio | check in Studio | — |
 | Mystic Retreat | `mystic-retreat` | check in Studio | check in Studio | — |
-| Mythic Sanctums | `mythic-sanctums` | check in Studio | check in Studio | — |
+| Mythic Sanctums | `mythic-sanctums` | No | No | Not phone-verified as of Dec 30, 2026. 15-minute upload cap until verified. |
 | Bobble Battles | `bobble-battles` | check in Studio | check in Studio | — |
 | History After Dark with Scarlett | `history-after-dark` | check in Studio | check in Studio | — |
 | Streamer Clips | `streamer-clips` | check in Studio | check in Studio | — |

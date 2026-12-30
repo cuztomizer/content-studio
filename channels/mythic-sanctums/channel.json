@@ -1,0 +1,168 @@
+{
+  "channel_slug": "mythic-sanctums",
+  "channel_name": "Mythic Sanctums",
+  "handle": "@MythicSanctums",
+  "channel_id": "UC4zyA8S7wMrKRcPCIY2ljsA",
+  "language": "en",
+  "status": "active",
+  "account_group": "Gabriel's personal Google account",
+  "brand_separation": {
+    "notes": "The *After Dark brand family stays on Studio Account B. Mythic Sanctums is a clean original ambience channel on Gabriel's personal Google account, not Studio Account A."
+  },
+  "verification": {
+    "as_of": "2026-12-30",
+    "phone_verified": false,
+    "max_upload_minutes_until_verified": 15,
+    "custom_thumbnails": "No"
+  },
+  "fandoms": [
+    "Marvel",
+    "DC",
+    "The Lord of the Rings",
+    "Star Wars",
+    "seasonal character worlds"
+  ],
+  "production": {
+    "mode": "self_contained",
+    "channel_bot_owns": [
+      "channel_strategy",
+      "visuals",
+      "audio",
+      "assembly",
+      "final_qc",
+      "metadata",
+      "publishing"
+    ],
+    "notes": "All-fandom character ambience. Hero scene approved by Gabriel first."
+  },
+  "closer": {
+    "type": "none",
+    "required": false,
+    "subscribe_cta": false
+  },
+  "allow_cta": false,
+  "forbidden_phrases": [
+    "face my displeasure",
+    "Subscribe... or face my displeasure",
+    "enfrenta mi ira",
+    "Suscríbete... o enfrenta mi ira.",
+    "Subscribe to Crossover Clash... for the next clash.",
+    "like and subscribe",
+    "subscribe now"
+  ],
+  "cadence": {
+    "shorts_per_day": 2,
+    "min_hours_between_shorts": 8,
+    "long_form_per_day_min": 1
+  },
+  "long_form": {
+    "resolution": "1920x1080",
+    "allowed_resolutions": [
+      "1920x1080",
+      "3840x2160"
+    ],
+    "fps": 30,
+    "aspect": "16:9",
+    "burned_in_captions": false,
+    "require_srt": false,
+    "chapter_micro_payoffs": false,
+    "living_scene": true
+  },
+  "video": {
+    "format": "short",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "aspect": "9:16",
+    "widescreen_framing": "full_bleed_9x16_subject_centered",
+    "forbid_letterbox": true,
+    "forbid_blurred_bars": true,
+    "captions_optional": true,
+    "caption_margins": {
+      "left": 90,
+      "right": 90
+    }
+  },
+  "first_planned_upload": {
+    "name": "Doom Library New Year's Eve ambience",
+    "duration_minutes": 200,
+    "description": "Doom reading in his library, with Thor and Iron Man visiting."
+  },
+  "packaging": {
+    "max_title_chars": 40,
+    "forbid_title_hashtags": true,
+    "forbidden_title_phrases": [
+      "No Ads",
+      "No Mid-Roll Ads"
+    ],
+    "description_hashtags_min": 3,
+    "description_hashtags_max": 5,
+    "thumbnail_style": "photoreal",
+    "thumbnail_text_allowed": false,
+    "custom_thumbnail_required_where_supported": true,
+    "shorts_thumbnail_desktop_safe_margin_pct": 18
+  },
+  "voices": {
+    "require_spoken_voices": false,
+    "notes": "Ambient sound and soft music."
+  },
+  "audio": {
+    "target_lufs": -14,
+    "max_true_peak_dbtp": -1,
+    "require_audio_qa_pass": true,
+    "soft_fire_sound": true,
+    "forbid_loop_seams": true,
+    "forbid_volume_spikes": true,
+    "music_source": "original_royalty_free_or_youtube_audio_library"
+  },
+  "dub_rules": {
+    "require_pinned_source_video": false
+  },
+  "animation": {
+    "characters_opaque": true,
+    "allow_unnatural_scaling": false,
+    "allow_foot_sliding": false,
+    "continuous_walks_only": true,
+    "allow_jump_cuts": false,
+    "allow_reversed_clips": false,
+    "min_turn_seconds_approx": 1,
+    "furniture_and_room_locked": true,
+    "doors_present_every_frame": true,
+    "capes_attached": true,
+    "fireworks_over_characters": false,
+    "page_turn_interval_seconds_approx": 25,
+    "unhurried_browsing": true,
+    "returned_books_persist": true
+  },
+  "assets": {
+    "copyrighted_storage": "OneDrive",
+    "allow_copyrighted_assets_in_public_repo": false,
+    "allow_commercial_film_or_tv_footage": false,
+    "characters": "original_renders_or_animations",
+    "environments": "original_or_royalty_free"
+  },
+  "safety": {
+    "paid_credits_require_quote_and_owner_approval": true,
+    "stop_live_streams": false,
+    "delete_or_unlist_live_video_requires_explicit_order": true,
+    "paid_credits_policy": "Other paid services may be used only when Gabriel explicitly orders it for a specific job after a price quote; never on a bot's own initiative, including for fixes.",
+    "runway_new_spend_allowed": false,
+    "runway_policy": "Zero new Runway spend, with no exceptions, including for fixes."
+  },
+  "approval": {
+    "require_owner_hero_scene_approval": true,
+    "require_per_frame_scripted_qa": true,
+    "require_independent_video_qa": true,
+    "require_owner_prepublish_approval": true,
+    "ambience_owner_review": "preview showing every animation",
+    "max_shorts_per_day": 2,
+    "min_hours_between_shorts": 8,
+    "target_longform_per_day": 1
+  },
+  "rendering": {
+    "command_prefix": "flock /workspace/clipper/RENDER.lock nice -n 10 ffmpeg -threads 2",
+    "lock_file": "/workspace/clipper/RENDER.lock",
+    "nice": 10,
+    "threads": 2,
+    "applies_to": "all renders"
+  }
+}
