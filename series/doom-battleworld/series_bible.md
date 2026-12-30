@@ -3,7 +3,7 @@
 **Studio:** Gabriel Jimenez Content Studios — Station 1 (Script & Story)  
 **Date:** December 29, 2026  
 **Format:** Comics Lane Truth (`@comicslanetruth`) flagship strict-canon long-form series  
-**Distribution:** Comics Lane Truth (`@comicslanetruth`) is the **confirmed home** for the English master cut. Two additional releases are **pending Gabriel's direct confirmation**: an English cross-post on **Multiverse What Ifs** (`@MultiverseWhatIfs`), which would require an exception to MWI's canon-recap ban, and a Latin American Spanish dub on **Multiverso ¿Qué Pasaría Si?** (`@MultiversoQuePasariaSi`). Both were proposed in Gabriel's brief as relayed by Content Creation Lead (ask-jy3eer, Dec 29, 2026). On each channel where the series is released, all episodes live in one ordered playlist.
+**Distribution:** **Confirmed by Gabriel on Dec 29, 2026** ("in all 3 channels" / "just duplicate in MWI and spanish one"): the same English Comics-Lane-style cut posts on Comics Lane Truth (`@comicslanetruth`) and **Multiverse What Ifs** (`@MultiverseWhatIfs`), and a Latin American Spanish dub posts on **Multiverso ¿Qué Pasaría Si?** (`@MultiversoQuePasariaSi`). This is a series-specific exception to the MWI and Multiverso canon-recap ban; it applies to this series only. On each channel where the series is released, all episodes live in one ordered playlist.
 
 ---
 
