@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Studio · Content Studio Dashboard</title>
+<link rel="stylesheet" href="dashboard.css">
+
+</head>
+<body data-page="studio">
+<header><div class="bar">
+  <a class="logo" href="index.html"><span>Content Studio Dashboard</span></a>
+  <button type="button" class="nav-toggle" id="navBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+  <nav id="siteNav"><a href="index.html" class="">Today</a><a href="monetization.html" class="">Monetization</a><a href="channels.html" class="">Channels</a><a href="charts.html" class="">Charts</a><a href="videos.html" class="">Videos</a><a href="calendar.html" class="">Calendar</a><a href="revenue.html" class="">Revenue</a><a href="studio.html" class="on">Studio</a></nav>
+  <div class="spacer"></div>
+  
+  <button id="themeBtn" aria-label="Toggle theme">Light</button>
+</div></header>
+<main>
+
+  <section id="active-work-section" hidden>
+    <h2 id="active-work">Active Work <small id="activeWorkAsOf"></small></h2>
+    <div class="note" id="activeWorkNote" hidden></div>
+    <div class="tablewrap"><table id="activeWorkTable">
+      <thead><tr><th>Project</th><th>Channel</th><th>Status</th><th>Details</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+  <h2 id="pipeline">Production line</h2>
+  <div class="pipe" id="pipe"></div>
+  <div class="routines" id="routines"></div>
+  <h2 id="competition">Production Eval <small>3-vs-1</small></h2>
+  <div class="note" id="compNote" hidden></div>
+  <div class="comp-grid" id="compGrid"></div>
+  <h2 id="evals">Tests &amp; Evals</h2>
+  <div class="note" id="evalNote" hidden></div>
+  <div class="eval-sum" id="evalSummary"></div>
+  <div class="chips" id="evalChips" style="margin-bottom:10px"></div>
+  <div class="eval-grid" id="evalGrid"></div>
+  <h2 id="skills">Skills <small id="skillCount"></small></h2>
+  <div class="chips" id="skillChips" style="margin-bottom:10px"></div>
+  <div class="tablewrap"><table id="stable">
+    <thead><tr><th>Skill</th><th>Source repo</th><th>Station</th><th>Installs</th><th>Security audits (skills.sh)</th><th>Link</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+
+
+  <details class="about" id="aboutData">
+    <summary>About the data</summary>
+    <p>Public YouTube pages and daily history snapshots. Current YPP is 1,000 subscribers plus 10M Shorts views in 90 days or 4,000 watch hours. From Feb 1, 2027 the Shorts and hours bars use 20M and 8,000. Daily posting target is 2 Shorts + 1 long-form. Scheduled uploads use YouTube Data API when a channel token with youtube.readonly is present; otherwise studio calendar rows.</p>
+  </details>
+
+</main>
+<footer id="foot"></footer>
+<script src="dashboard.js"></script>
+</body>
+</html>

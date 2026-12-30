@@ -150,27 +150,32 @@ class EvalRegistryTests(unittest.TestCase):
 
 class EvalDashboardTests(unittest.TestCase):
     def test_dashboard_has_tests_and_evals_section(self):
-        html = DASHBOARD_PATH.read_text(encoding="utf-8")
+        html = (REPO_ROOT / "docs" / "studio.html").read_text(encoding="utf-8")
+        script = (REPO_ROOT / "docs" / "dashboard.js").read_text(encoding="utf-8")
         self.assertIn('id="evals"', html)
         self.assertIn("Tests &amp; Evals", html)
-        self.assertIn('href="#evals"', html)
-        self.assertIn("evals.json", html)
-        self.assertIn("renderEvals()", html)
-        self.assertIn("24h", html)
-        self.assertIn("72h", html)
-        self.assertIn("7d", html)
-        self.assertIn("adopt", html)
-        self.assertIn("iterate", html)
-        self.assertIn("drop", html)
-        self.assertIn("Stayed-to-watch %", html)
-        self.assertIn("Avg % viewed", html)
+        self.assertIn('href="studio.html"', html)
+        self.assertIn("evals.json", script)
+        self.assertIn("renderEvals()", script)
+        self.assertIn("24h", script)
+        self.assertIn("72h", script)
+        self.assertIn("7d", script)
+        self.assertIn("adopt", script)
+        self.assertIn("iterate", script)
+        self.assertIn("drop", script)
+        self.assertIn("Stayed-to-watch %", script)
+        self.assertIn("Avg % viewed", script)
 
     def test_dashboard_keeps_static_json_pattern(self):
         html = DASHBOARD_PATH.read_text(encoding="utf-8")
-        self.assertIn("fetch('data.json'", html)
-        self.assertIn("fetch('evals.json'", html)
+        script = (REPO_ROOT / "docs" / "dashboard.js").read_text(encoding="utf-8")
+        self.assertIn("dashboard.js", html)
+        self.assertIn("fetch('data.json'", script)
+        self.assertIn("fetch('evals.json'", script)
         self.assertNotIn("openai", html.lower())
         self.assertNotIn("api_key", html.lower())
+        self.assertNotIn("openai", script.lower())
+        self.assertNotIn("api_key", script.lower())
 
 
 class EvalPrivacyTests(unittest.TestCase):

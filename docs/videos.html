@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Videos · Content Studio Dashboard</title>
+<link rel="stylesheet" href="dashboard.css">
+
+</head>
+<body data-page="videos">
+<header><div class="bar">
+  <a class="logo" href="index.html"><span>Content Studio Dashboard</span></a>
+  <button type="button" class="nav-toggle" id="navBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+  <nav id="siteNav"><a href="index.html" class="">Today</a><a href="monetization.html" class="">Monetization</a><a href="channels.html" class="">Channels</a><a href="charts.html" class="">Charts</a><a href="videos.html" class="on">Videos</a><a href="calendar.html" class="">Calendar</a><a href="revenue.html" class="">Revenue</a><a href="studio.html" class="">Studio</a></nav>
+  <div class="spacer"></div>
+  
+  <button id="themeBtn" aria-label="Toggle theme">Light</button>
+</div></header>
+<main>
+
+  <h2 id="videos">Videos <small id="videoCount"></small></h2>
+  <div class="toolbar">
+    <input id="q" type="search" placeholder="Search titles…" style="min-width:220px">
+    <select id="chFilter"><option value="">All channels</option></select>
+    <select id="sortSel">
+      <option value="published:desc">Newest first</option>
+      <option value="views:desc">Most views</option>
+      <option value="likes:desc">Most likes</option>
+      <option value="comments:desc">Most comments</option>
+    </select>
+  </div>
+  <div class="tablewrap"><table id="vtable">
+    <thead><tr>
+      <th data-k="title">Title</th><th data-k="channel">Channel</th><th data-k="published">Published (ET)</th>
+      <th data-k="views" class="num">Views</th><th data-k="likes" class="num">Likes</th><th data-k="comments" class="num">Comments</th><th>Link</th>
+    </tr></thead><tbody></tbody>
+  </table></div>
+
+
+  <details class="about" id="aboutData">
+    <summary>About the data</summary>
+    <p>Public YouTube pages and daily history snapshots. Current YPP is 1,000 subscribers plus 10M Shorts views in 90 days or 4,000 watch hours. From Feb 1, 2027 the Shorts and hours bars use 20M and 8,000. Daily posting target is 2 Shorts + 1 long-form. Scheduled uploads use YouTube Data API when a channel token with youtube.readonly is present; otherwise studio calendar rows.</p>
+  </details>
+
+</main>
+<footer id="foot"></footer>
+<script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Revenue · Content Studio Dashboard</title>
+<link rel="stylesheet" href="dashboard.css">
+
+</head>
+<body data-page="revenue">
+<header><div class="bar">
+  <a class="logo" href="index.html"><span>Content Studio Dashboard</span></a>
+  <button type="button" class="nav-toggle" id="navBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+  <nav id="siteNav"><a href="index.html" class="">Today</a><a href="monetization.html" class="">Monetization</a><a href="channels.html" class="">Channels</a><a href="charts.html" class="">Charts</a><a href="videos.html" class="">Videos</a><a href="calendar.html" class="">Calendar</a><a href="revenue.html" class="on">Revenue</a><a href="studio.html" class="">Studio</a></nav>
+  <div class="spacer"></div>
+  
+  <button id="themeBtn" aria-label="Toggle theme">Light</button>
+</div></header>
+<main>
+
+  <h2 id="revenue">RPM, CPM &amp; Revenue Tracking <small>projected vs Studio</small></h2>
+  <div class="note" id="revBasis" hidden></div>
+  <div class="rev-sum" id="revSummary"></div>
+  <h2 id="revChannelsHead" style="margin-top:18px;font-size:1.02rem">Per-Channel RPM, CPM &amp; Revenue Tracker</h2>
+  <div class="rev-grid" id="revChannels"></div>
+  <h2 id="revSectorsHead" style="margin-top:22px;font-size:1.02rem">Sector RPM &amp; CPM Benchmarks</h2>
+  <div class="note" id="revSectorNote" hidden></div>
+  <div class="tablewrap"><table id="sectorTable">
+    <thead><tr>
+      <th>Sector</th><th>Studio channels</th>
+      <th class="num">Shorts RPM</th><th class="num">Shorts CPM</th>
+      <th class="num">Long-form RPM (8+ min)</th><th class="num">Long-form CPM</th>
+      <th>Notes</th>
+    </tr></thead><tbody></tbody>
+  </table></div>
+
+
+  <details class="about" id="aboutData">
+    <summary>About the data</summary>
+    <p>Public YouTube pages and daily history snapshots. Current YPP is 1,000 subscribers plus 10M Shorts views in 90 days or 4,000 watch hours. From Feb 1, 2027 the Shorts and hours bars use 20M and 8,000. Daily posting target is 2 Shorts + 1 long-form. Scheduled uploads use YouTube Data API when a channel token with youtube.readonly is present; otherwise studio calendar rows.</p>
+  </details>
+
+</main>
+<footer id="foot"></footer>
+<script src="dashboard.js"></script>
+</body>
+</html>

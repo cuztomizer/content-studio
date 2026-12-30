@@ -73,10 +73,13 @@ class ProductionAssignmentTests(unittest.TestCase):
         for slug, mode in DASHBOARD_MODES.items():
             self.assertEqual(modes[slug], mode, slug)
 
-        html = (REPO_ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+        html = (REPO_ROOT / "docs" / "studio.html").read_text(encoding="utf-8")
+        script = (REPO_ROOT / "docs" / "dashboard.js").read_text(encoding="utf-8")
+        channels = (REPO_ROOT / "docs" / "channels.html").read_text(encoding="utf-8")
         self.assertIn("3-vs-1", html)
-        self.assertIn("4-station line", html)
-        self.assertIn("Self-contained", html)
+        self.assertIn("4-station line", script)
+        self.assertIn("Self-contained", script)
+        self.assertIn("channelCards", channels)
         self.assertIn("comics-lane-truth", json.dumps(competition["four_station_production_line"]))
 
     def test_personas_and_strategy_keep_comics_lane_rules_on_the_line(self):

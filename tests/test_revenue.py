@@ -510,22 +510,24 @@ class DailyProjectedRevenueTests(unittest.TestCase):
 
 class DashboardRevenueMarkupTests(unittest.TestCase):
     def test_dashboard_has_revenue_panel_and_separates_benchmarks_from_actuals(self):
-        html = (REPO_ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+        html = (REPO_ROOT / "docs" / "revenue.html").read_text(encoding="utf-8")
+        script = (REPO_ROOT / "docs" / "dashboard.js").read_text(encoding="utf-8")
+        index = (REPO_ROOT / "docs" / "index.html").read_text(encoding="utf-8")
         self.assertIn('id="revenue"', html)
         self.assertIn("Per-Channel RPM, CPM &amp; Revenue Tracker", html)
         self.assertIn("Sector RPM &amp; CPM Benchmarks", html)
-        self.assertIn("Benchmark / projected", html)
-        self.assertIn("Actual YouTube Studio", html)
-        self.assertIn("null / Pre-monetization", html)
-        self.assertIn("Projected Revenue / Day", html)
-        self.assertIn("30-Day Run-Rate", html)
-        self.assertIn("Lifetime Projected (Cumulative)", html)
-        self.assertIn("Per day (projected)", html)
-        self.assertIn("Lifetime cumulative (benchmark)", html)
-        self.assertIn("projected_daily_revenue_usd", html)
-        self.assertIn("projected_monthly_revenue_usd", html)
-        self.assertIn("renderRevenue()", html)
-        self.assertIn('href="#revenue"', html)
+        self.assertIn("Benchmark / projected", script)
+        self.assertIn("Actual YouTube Studio", script)
+        self.assertIn("null / Pre-monetization", script)
+        self.assertIn("Projected Revenue / Day", script)
+        self.assertIn("30-Day Run-Rate", script)
+        self.assertIn("Lifetime Projected (Cumulative)", script)
+        self.assertIn("Per day (projected)", script)
+        self.assertIn("Lifetime cumulative (benchmark)", script)
+        self.assertIn("projected_daily_revenue_usd", script)
+        self.assertIn("projected_monthly_revenue_usd", script)
+        self.assertIn("renderRevenue()", script)
+        self.assertIn('href="revenue.html"', index)
 
 
 if __name__ == "__main__":
