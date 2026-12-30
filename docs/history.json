@@ -1,5 +1,5 @@
 {
- "updated_at_et": "2026-12-29T22:39:23.111106-05:00",
+ "updated_at_et": "2026-12-30T06:35:38.513688-05:00",
  "source": "Daily snapshots of public channel metrics from observability refreshes.",
  "snapshots": [
   {
@@ -785,6 +785,103 @@
      "videos": 1,
      "shorts_views": 0,
      "long_form_views": 23,
+     "watch_hours": null
+    },
+    "mythic-sanctums": {
+     "subscribers": null,
+     "views": 0,
+     "videos": 0,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": 0
+    }
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "refreshed_iso": "2026-12-30T06:35:38.513688-05:00",
+   "combined_subscribers": 937,
+   "combined_views": 443929,
+   "live_videos": 113,
+   "channels": {
+    "multiverse-what-ifs": {
+     "subscribers": 842,
+     "views": 371457,
+     "videos": 41,
+     "shorts_views": 387098,
+     "long_form_views": 934,
+     "watch_hours": 24.3
+    },
+    "crossover-clash": {
+     "subscribers": 4,
+     "views": 500,
+     "videos": 7,
+     "shorts_views": 482,
+     "long_form_views": 31,
+     "watch_hours": 0.1
+    },
+    "multiverso-que-pasaria-si": {
+     "subscribers": 53,
+     "views": 50418,
+     "videos": 18,
+     "shorts_views": 51573,
+     "long_form_views": 315,
+     "watch_hours": 3.3
+    },
+    "comics-lane-truth": {
+     "subscribers": 18,
+     "views": 12829,
+     "videos": 15,
+     "shorts_views": 13913,
+     "long_form_views": 641,
+     "watch_hours": 6.0
+    },
+    "nuvo-cuts": {
+     "subscribers": 11,
+     "views": 8020,
+     "videos": 5,
+     "shorts_views": 10342,
+     "long_form_views": 0,
+     "watch_hours": 0.0
+    },
+    "history-after-dark": {
+     "subscribers": 3,
+     "views": 218,
+     "videos": 8,
+     "shorts_views": 218,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "stillwater-after-dark": {
+     "subscribers": 6,
+     "views": 430,
+     "videos": 16,
+     "shorts_views": 38,
+     "long_form_views": 393,
+     "watch_hours": null
+    },
+    "flipped-classics": {
+     "subscribers": null,
+     "views": null,
+     "videos": null,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "melodic": {
+     "subscribers": null,
+     "views": 33,
+     "videos": 2,
+     "shorts_views": 0,
+     "long_form_views": 35,
+     "watch_hours": null
+    },
+    "serene-serenity-sounds": {
+     "subscribers": null,
+     "views": 24,
+     "videos": 1,
+     "shorts_views": 0,
+     "long_form_views": 27,
      "watch_hours": null
     },
     "mythic-sanctums": {
