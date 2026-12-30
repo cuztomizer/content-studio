@@ -1,5 +1,5 @@
 {
- "updated_at_et": "2026-12-29T21:34:45.865740-05:00",
+ "updated_at_et": "2026-12-29T22:39:23.111106-05:00",
  "source": "Daily snapshots of public channel metrics from observability refreshes.",
  "snapshots": [
   {
@@ -702,50 +702,50 @@
   },
   {
    "date": "2026-12-29",
-   "refreshed_iso": "2026-12-29T21:34:45.865740-05:00",
-   "combined_subscribers": 919,
-   "combined_views": 423054,
+   "refreshed_iso": "2026-12-29T22:39:23.111106-05:00",
+   "combined_subscribers": 916,
+   "combined_views": 443831,
    "live_videos": 113,
    "channels": {
     "multiverse-what-ifs": {
-     "subscribers": 827,
-     "views": 351002,
+     "subscribers": 824,
+     "views": 371457,
      "videos": 41,
-     "shorts_views": 375150,
-     "long_form_views": 893,
-     "watch_hours": null
+     "shorts_views": 377063,
+     "long_form_views": 915,
+     "watch_hours": 24.3
     },
     "crossover-clash": {
      "subscribers": 4,
-     "views": 497,
+     "views": 500,
      "videos": 7,
      "shorts_views": 482,
-     "long_form_views": 20,
-     "watch_hours": null
+     "long_form_views": 22,
+     "watch_hours": 0.1
     },
     "multiverso-que-pasaria-si": {
-     "subscribers": 51,
+     "subscribers": 52,
      "views": 50418,
      "videos": 18,
-     "shorts_views": 50488,
-     "long_form_views": 277,
-     "watch_hours": null
+     "shorts_views": 50614,
+     "long_form_views": 290,
+     "watch_hours": 3.3
     },
     "comics-lane-truth": {
      "subscribers": 18,
      "views": 12737,
      "videos": 15,
-     "shorts_views": 13592,
-     "long_form_views": 592,
-     "watch_hours": null
+     "shorts_views": 13650,
+     "long_form_views": 606,
+     "watch_hours": 6.0
     },
     "nuvo-cuts": {
-     "subscribers": 10,
-     "views": 7701,
+     "subscribers": 9,
+     "views": 8020,
      "videos": 5,
-     "shorts_views": 8958,
+     "shorts_views": 9192,
      "long_form_views": 0,
-     "watch_hours": 0
+     "watch_hours": 0.0
     },
     "history-after-dark": {
      "subscribers": 3,
@@ -760,7 +760,7 @@
      "views": 428,
      "videos": 16,
      "shorts_views": 38,
-     "long_form_views": 392,
+     "long_form_views": 393,
      "watch_hours": null
     },
     "flipped-classics": {
