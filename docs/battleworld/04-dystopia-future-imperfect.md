@@ -130,7 +130,9 @@ Page numbers **to be confirmed** in the Marvel Comics App pass.
 
 **Story-specific closer:** Maestro wanted Doom's throne badly enough to chase a weapon across Battleworld. The weapon gave him exactly what he wished for, and nothing else, and Dystopia was left without its tyrant.
 
-**Next-episode pointer:** the next domain in the studio's order (see [README](README.md)).
+**Previous-episode pointer:** Greenland ([02](02-greenland-planet-hulk.md)), Episode 4 of the series.
+
+**Next-episode pointer:** the Domain of Apocalypse ([03](03-age-of-apocalypse.md)), Episode 6 of the series.
 
 ## Sources
 

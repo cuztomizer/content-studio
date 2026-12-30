@@ -132,7 +132,7 @@ Page numbers **to be confirmed** in the Marvel Comics App pass.
 
 **Working titles (≤ 40 characters):** `Greenland: Steve Rogers vs the Hulks` (36); `Planet Hulk on Battleworld` (26); `Captain America and Devil Dinosaur` (34).
 
-**Cold open (0:00–0:10):** Doc Green turns back into a Steve Rogers, and The Captain kills him (PH #5). Hook: in the land of Hulks, the man who betrayed Steve Rogers was another Steve Rogers.
+**Cold open (0:00–0:10):** The Battleworld map framed on Greenland, cutting to Steve Rogers and Devil Dinosaur in Arcade's Killiseum (PH #1), as in the [series bible](../../series/doom-battleworld/series_bible.md). Hook: Steve Rogers is fighting for his life in Doom's arena, and the only way to save Bucky is to kill one of Doom's own Barons. Do not reveal Doc Green's identity here or before chapter 8.
 
 **Quest #1:** Why was Steve Rogers sent into Greenland? Rewind to the Killiseum.
 
@@ -145,11 +145,11 @@ Page numbers **to be confirmed** in the Marvel Comics App pass.
 | 5 | The Barrens | Devil kills the Sea Hulk. The skull wall. The Tribal Hulks capture them (PH #3). | Every mile costs blood. | Steve is to be sold as a slave. |
 | 6 | The Red King's Castle | Doc Green frees Steve. Steve faces the Red King (PH #4). | The rescue is finally within reach. | The Red King holds up Bucky's arm. |
 | 7 | Bucky Was Already Dead | The Red King says Doom lied. Steve kills him (PH #4–#5). | Doom used Steve's grief. | Doc Green says he will rule now. |
-| 8 (finale) | The Other Steve | Doc Green is revealed as a Steve Rogers. Steve kills him and leaves with Devil (PH #5). | Steve refuses to become the monster Doom wanted. | Steve and Devil walk into the wild. |
+| 8 (finale, past 70%) | The Other Steve | Doc Green is revealed as a Steve Rogers. Steve kills him and leaves with Devil (PH #5). | Steve refuses to become the monster Doom wanted. | Steve and Devil walk into the wild. |
 
 **Story-specific closer:** Doom sent Steve Rogers into Greenland to kill for him, and lied about Bucky to make sure he would. Steve killed the Red King, and then killed the version of himself that had become a monster.
 
-**Next-episode pointer:** the Domain of Apocalypse ([03](03-age-of-apocalypse.md)).
+**Next-episode pointer:** Dystopia, ruled by Maestro ([04](04-dystopia-future-imperfect.md)), Episode 5 of the series.
 
 ## Sources
 

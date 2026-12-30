@@ -15,8 +15,10 @@ Issue-cited reference for the Comics Lane Truth long-form series on **Battleworl
 | — | [`00-doom-builds-battleworld.md`](00-doom-builds-battleworld.md) | How Doom Built Battleworld (*Time Runs Out*, SW #1–#9, the map) | Done (panel pass pending) |
 | 1 | [`01-wastelands-old-man-logan.md`](01-wastelands-old-man-logan.md) | The Wastelands: *Old Man Logan* #1–5 | Done (panel pass pending) |
 | 2 | [`02-greenland-planet-hulk.md`](02-greenland-planet-hulk.md) | Greenland: *Planet Hulk* #1–5 | Done (panel pass pending) |
-| 3 | [`03-age-of-apocalypse.md`](03-age-of-apocalypse.md) | Domain of Apocalypse: *Age of Apocalypse* #1–5 | Done (panel pass pending) |
-| 4 | [`04-dystopia-future-imperfect.md`](04-dystopia-future-imperfect.md) | Dystopia: *Future Imperfect* #1–5 (added as a priority alongside Greenland) | Done (panel pass pending) |
+| 3 | [`04-dystopia-future-imperfect.md`](04-dystopia-future-imperfect.md) | Dystopia: *Future Imperfect* #1–5 (added as a priority alongside Greenland) | Done (panel pass pending) |
+| 4 | [`03-age-of-apocalypse.md`](03-age-of-apocalypse.md) | Domain of Apocalypse: *Age of Apocalypse* #1–5 | Done (panel pass pending) |
+
+The order above follows [`series/doom-battleworld/series_bible.md`](../../series/doom-battleworld/series_bible.md): Dystopia (Episode 5) comes before the Age of Apocalypse (Episode 6). File names keep their original numbers.
 
 The *Doom* episode itself is covered by [`docs/DOCTOR_DOOM_SAGA_PLAN.md`](../DOCTOR_DOOM_SAGA_PLAN.md). File 00 covers how Doom built Battleworld.
 
@@ -94,7 +96,7 @@ What was checked:
 
 **Why the idea may have come up (not comic canon):**
 
-- The studio's Multiverse What Ifs pilot lists "Red Hulk vs Doom on Battleworld" (18.5K views) as a proven **What-If** Short. That is a hypothetical matchup, not a published comic event. ([`channels/multiverse-what-ifs/PILOT_2026-12_RANKINGS_AND_PAYOFFS.md`](../../channels/multiverse-what-ifs/PILOT_2026-12_RANKINGS_AND_PAYOFFS.md)) The saga plan also lists Red Hulk among What-If matchups already made, and among those ruled out. ([`docs/DOCTOR_DOOM_SAGA_PLAN.md`](../DOCTOR_DOOM_SAGA_PLAN.md), Ep 9C)
+- The studio's Multiverse What Ifs pilot lists "Red Hulk vs Doom on Battleworld" as a proven **What-If** Short. That is a hypothetical matchup, not a published comic event. ([`channels/multiverse-what-ifs/PILOT_2026-12_RANKINGS_AND_PAYOFFS.md`](../../channels/multiverse-what-ifs/PILOT_2026-12_RANKINGS_AND_PAYOFFS.md)) The saga plan also lists Red Hulk among What-If matchups already made, and among those ruled out. ([`docs/DOCTOR_DOOM_SAGA_PLAN.md`](../DOCTOR_DOOM_SAGA_PLAN.md), Ep 9C)
 - A December 2026 *Avengers: Doomsday* post-credits scene shows red figures riding dinosaurs. Press coverage calls them Red Hulks ([India Times, Dec 17, 2026](https://www.indiatimes.com/trending/why-is-red-hulk-riding-dinosaurs-in-avengers-doomsday-secret-wars-battleworld-connection-and-steve-rogers-comic-storyline-explained/articleshow/136806680.html)). The Marvel Database Red King page instead says the scene adapts the Red King, riding Devil Dinosaur ([MDB Red King](https://marvel.fandom.com/wiki/Red_King_(Earth-71612))). The two sources disagree, and neither is 2015 comic canon.
 
 Limit of this check: it relies on Marvel Database appearance lists and issue pages, not a page-by-page read of every tie-in. A background cameo cannot be ruled out completely, but none was found.
@@ -107,7 +109,7 @@ Domain numbers follow the Marvel Database map list. "Queued" means planned for a
 |---|---|---|---|---|---|---|
 | 31 | Wastelands | none listed | *Old Man Logan* #1–5 | Bendis / Sorrentino | Old Man Logan leaves his villain-ruled wasteland and crosses Battleworld. | **Done** — [01](01-wastelands-old-man-logan.md) |
 | 1 | Greenland | formerly the Red King | *Planet Hulk* #1–5 | Humphries / Laming | Gladiator Steve Rogers and Devil Dinosaur hunt the Red King in a land of Hulks. | **Done** — [02](02-greenland-planet-hulk.md) |
-| 3 | Domain of Apocalypse | Apocalypse | *Age of Apocalypse* #1–5 | Nicieza / Sandoval, Coello | Magneto's X-Men fight Apocalypse and the Legacy Virus. | **Done** — [03](03-age-of-apocalypse.md) |
+| 3 | Domain of Apocalypse | Unknown (formerly Apocalypse) | *Age of Apocalypse* #1–5 | Nicieza / Sandoval, Coello | Magneto's X-Men fight Apocalypse and the Legacy Virus. | **Done** — [03](03-age-of-apocalypse.md) |
 | 2 | Dystopia | formerly Maestro | *Future Imperfect* #1–5 | Peter David / Greg Land | Maestro plots to overthrow Doom with the Destroyer. | **Done** — [04](04-dystopia-future-imperfect.md) |
 | 19 | Doomstadt (19A Killiseum, 19B Norseheim) | God Emperor Doom | *Secret Wars* #1–9; *Ghost Racers* #1–4 | Hickman / Ribić; Felipe Smith / Juan Gedeon | The capital, Castle Doom, and Arcade's arena. | Partly covered in [00](00-doom-builds-battleworld.md); **Done** — [13](13-doomstadt-killiseum-ghost-racers.md) |
 | 41 | The Shield | formerly Brand and Fury | *Secret Wars* #5–#8; *Siege* #1–4 | Hickman / Ribić; Kieron Gillen / Filipe Andrade | The living wall, a giant Ben Grimm. | Partly covered in [00](00-doom-builds-battleworld.md); **Done** — [18](18-shield-siege.md) |
@@ -127,9 +129,9 @@ Domain numbers follow the Marvel Database map list. "Queued" means planned for a
 | 4 | Egyptia | Khonshu | *Siege*; *Secret Wars Journal* | Gillen / Andrade | Egyptian-themed kingdoms. | **Done (short)** — [31](31-egyptia.md) |
 | 6 | Valley of Doom | Governor Roxxon | *1872* #1–4 | Gerry Duggan / Nik Virella | Western town of Timely. | **Done** — [32](32-valley-of-doom-1872.md) |
 | 8 | Regency | formerly the Regent | *Amazing Spider-Man: Renew Your Vows* #1–5 | Dan Slott / Adam Kubert | Peter and MJ raise Annie under the Regent. | **Done** — [20](20-regency-renew-your-vows.md) |
-| 9 | King James' England | formerly King James | *1602: Witch Hunter Angela* #1–4 | Gillen & Bennett / Hans | The 1602 domain. | **Done** — [33](33-king-james-england-witch-hunter-angela.md) |
+| 9 | King James' England | King Charles I (formerly King James) | *1602: Witch Hunter Angela* #1–4 | Gillen & Bennett / Hans | The 1602 domain. | **Done** — [33](33-king-james-england-witch-hunter-angela.md) |
 | 10 | Weirdworld | Witch Queen le Fay | *Weirdworld* #1–5 | Jason Aaron / Mike del Mundo | Sword-and-sorcery realm. | **Done** — [24](24-weirdworld.md) |
-| 11 | K'un-Lun | Emperor Shang-Chi | *Master of Kung Fu* #1–4 | Haden Blackman / Dalibor Talajic | Martial-arts tournament for the throne. | **Done** — [25](25-kun-lun-master-of-kung-fu.md) |
+| 11 | K'un-Lun | Emperor Shang-Chi (formerly Emperor Zheng Zu) | *Master of Kung Fu* #1–4 | Haden Blackman / Dalibor Talajic | Martial-arts tournament for the throne. | **Done** — [25](25-kun-lun-master-of-kung-fu.md) |
 | 12 | Utopolis | formerly King Hyperion | *Squadron Sinister* #1–4 | Marc Guggenheim / Carlos Pacheco | Hyperion's domain. | **Done** — [22](22-utopolis-squadron-sinister.md) |
 | 14 | Doomgard | Thor Corps | *Thors* #1–4 | Jason Aaron / Chris Sprouse | Home of the Thor Corps. | **Done** — [21](21-doomgard-thors.md) |
 | 16 | Arachnia | formerly Mayor Norman Osborn | *Spider-Verse* #1–5 | Mike Costa / Araújo | Spider-heroes' domain. | **Done** — [23](23-arachnia-spider-verse.md) |

@@ -4,6 +4,7 @@ Issue-cited reference for the **How Doom Built Battleworld** episode: the *Time 
 
 - **Wave:** 1 (December 29, 2026)
 - **Status:** `Study ready (panel pass pending)`. Beats are cited to issue level from the Marvel Database issue synopses, Wikipedia, and the studio's own bible. **Page numbers are not given here** because none of the sources consulted listed them. A Marvel Comics App page pass is still required before scripting.
+- **Scripting:** [`series/doom-battleworld/series_bible.md`](../../series/doom-battleworld/series_bible.md) governs scripting, lengths and release gates. Where this file's outline differs, follow the series bible.
 - **Companion files:** [`docs/SECRET_WARS_2015_BIBLE.md`](../SECRET_WARS_2015_BIBLE.md) (master 2015 canon and lane rules), [`docs/DOCTOR_DOOM_SAGA_PLAN.md`](../DOCTOR_DOOM_SAGA_PLAN.md) (Ep 9B *Time Runs Out*, Ep 9C *Secret Wars*), [`README.md`](README.md) (domain index).
 - **Lane:** Comics Lane Truth canon only. No *Avengers: Doomsday* movie beats.
 
@@ -245,7 +246,7 @@ Described in words only. No images are stored in this repo. Page numbers are **t
 
 1. **Strange's timeline.** The survivors were in stasis for eight years. Strange found their raft three years before SW #3. Both facts are in SW #3 ([MDB](https://marvel.fandom.com/wiki/Secret_Wars_Vol_1_3)). Do not say Strange hid the raft "for eight years."
 2. **Who killed the Beyonders.** SW #4 has Strange say "he and Doom" killed them. SW #5 explains that the Molecule Man bomb killed them and Owen channelled the power to Doom. Narrate both as the comic presents them.
-3. **Sinister's end in SW #7.** The Marvel Database synopsis says **Holocaust** decapitates Sinister and brings him before Apocalypse. The studio bible says Sinister "is struck down by Apocalypse." Prefer the synopsis wording, and confirm on the page.
+3. **Sinister's end in SW #7.** **Holocaust** decapitates Sinister and brings his still-living head to Apocalypse. The Marvel Database synopsis and the corrected studio bible agree on this.
 4. **Doom's early Molecule Man killings.** The studio bible says Doom worked with the Earth-616 Molecule Man. NA #33 shows Owen directing Doom to do it. Consistent, but keep the wording tied to the issue.
 5. **Thanos beyond the Shield.** See §4.4. Unverified detail from Wikipedia.
 6. **Earth-15513.** The Battleworld reality. Marvel Database notes it was first called Earth-BW00. ([MDB Earth-15513](https://marvel.fandom.com/wiki/Earth-15513))
@@ -255,7 +256,7 @@ Described in words only. No images are stored in this repo. Page numbers are **t
 
 ## 7. Episode-ready chapter outline (Comics Lane Truth long-form)
 
-Rules: cold open on a climax, Brian narration, 100% real panels, every chapter lands its beat and leads into the next, story-specific closer, no CTA, no Doom closer, no hypotheticals. Runtime target about 8–10 minutes, following the saga-plan long-form format.
+Rules: cold open on a climax, Brian narration, 100% real panels, every chapter lands its beat and leads into the next, story-specific closer, no CTA, no Doom closer, no hypotheticals. Runtime target **18–22 minutes** for Episode 2, which stops at the end of *Secret Wars* #6 (release gate: after *Secret Wars* #6), per the [series bible](../../series/doom-battleworld/series_bible.md). That supersedes this file's earlier 8–10 minute outline running through #9. Use the series bible's seven chapters for scripting; the chapters below remain only as a map to the source material through #6, and chapter 11 is later reference material, outside Episode 2. Episode 2 also opens on the Battleworld map, not on the cold open described below.
 
 **Working titles (≤ 40 characters):** `How Doom Built Battleworld` (26); `God Emperor Doom's Patchwork World` (34); `The Day Doom Became God` (23).
 
@@ -274,10 +275,10 @@ Rules: cold open on a climax, Brian narration, 100% real panels, every chapter l
 | 7 | The Map and the Shield | Domains, borders, the living Shield, the sun (SW #2–#3; map). | Battleworld is held together by walls and fear. | Strange has been hiding a second raft. |
 | 8 | The Hidden Survivors | Strange opens the 616 raft and reveals that God is Doom (SW #3). | The people who remember the old world are back. | Doom sees Reed. |
 | 9 | The Sheriff Falls | Phoenix Cyclops dies. Strange saves the survivors and is killed (SW #4). | Doom destroys the one man he trusted. | Doom goes down to the Molecule Man. |
-| 10 | The Secret Under the Statue | Owen explains the power and warns of an unraveling. Later, Miles's hamburger (SW #5–#6). | Doom's godhood depends on one lonely man. | The Shield rises. |
-| 11 (finale) | The Siege and the End | Maestro, the Thors, the zombies, Ben and Galactus, Groot, Reed vs Doom, Owen chooses Reed (SW #7–#9). | The world Doom built comes apart. | Reed takes the power. |
+| 10 | The Secret Under the Statue (Episode 2 ends at SW #6) | Owen explains the power and warns of an unraveling. Later, Miles's hamburger (SW #5–#6). | Doom's godhood depends on one lonely man. | The Shield rises. |
+| 11 (not in Episode 2) | The Siege and the End | Maestro, the Thors, the zombies, Ben and Galactus, Groot, Reed vs Doom, Owen chooses Reed (SW #7–#9). | The world Doom built comes apart. | Reed takes the power. |
 
-**Story-specific closer:** Doom built Battleworld from the pieces of dead worlds, and he held it together with stolen power. When the Molecule Man gave that power to Reed, Battleworld ended, and Doom walked away with his face healed.
+**Story-specific closer:** Doom built Battleworld from the pieces of dead worlds, and he held it together with stolen power. When the Shield rose and marched north, the world Doom built was already coming apart (SW #6).
 
 **Next-episode pointer:** the first domain episode, Old Man Logan in the Wastelands ([01](01-wastelands-old-man-logan.md)).
 
