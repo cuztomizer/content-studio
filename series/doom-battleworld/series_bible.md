@@ -3,7 +3,7 @@
 **Studio:** Gabriel Jimenez Content Studios — Station 1 (Script & Story)  
 **Date:** December 29, 2026  
 **Format:** Comics Lane Truth (`@comicslanetruth`) flagship strict-canon long-form series  
-**Distribution:** Single master English cut posted on **Comics Lane Truth** (`@comicslanetruth`) and **Multiverse What Ifs** (`@MultiverseWhatIfs` — override of the MWI canon-recap ban for this series came from Gabriel's brief, relayed by Content Creation Lead (ask-jy3eer, Dec 29, 2026); pending Gabriel's direct confirmation), plus a Latin American Spanish dub on **Multiverso ¿Qué Pasaría Si?** (`@MultiversoQuePasariaSi`). All episodes live in one ordered playlist.
+**Distribution:** Comics Lane Truth (`@comicslanetruth`) is the **confirmed home** for the English master cut. Two additional releases are **pending Gabriel's direct confirmation**: an English cross-post on **Multiverse What Ifs** (`@MultiverseWhatIfs`), which would require an exception to MWI's canon-recap ban, and a Latin American Spanish dub on **Multiverso ¿Qué Pasaría Si?** (`@MultiversoQuePasariaSi`). Both were proposed in Gabriel's brief as relayed by Content Creation Lead (ask-jy3eer, Dec 29, 2026). On each channel where the series is released, all episodes live in one ordered playlist.
 
 ---
 
@@ -48,16 +48,23 @@
 
 ## 2A. Format Model: Comics Explained
 
-References: [Secret Wars 2015 full story](https://www.youtube.com/watch?v=tQ-kClO560I) for Episodes 2–15, and [Dr. Doom: The complete comic history](https://www.youtube.com/watch?v=Gq0HsTbV2uE) specifically for Episode 1. Studies: `comics_explained_sw2015_format_study.md` and `comics_explained_doom_history_format_study.md`. Use the format only; write original narration and use only our own comic captures.
+References: [Secret Wars 2015 full story](https://www.youtube.com/watch?v=tQ-kClO560I) for Episodes 2–15, and [Dr. Doom: The complete comic history](https://www.youtube.com/watch?v=Gq0HsTbV2uE) specifically for Episode 1. Studies: [`docs/reference/comics_explained_sw2015_format_study.md`](../../docs/reference/comics_explained_sw2015_format_study.md) and [`docs/reference/comics_explained_doom_history_format_study.md`](../../docs/reference/comics_explained_doom_history_format_study.md). Use the format only; write original narration and use only our own comic captures.
 
 - **Observed format:** Both are long, nearly continuous single-host narrations at about 200–207 words per minute. Secret Wars follows the issues in order, recaps briefly at new issues, and mainly uses wide panel crops with slow pans and zooms. The Doom video follows publication history and names the comics behind each era.
 - **Our adaptation:** Keep the standing rules in Section 2. Narrate in Brian's voice at a planned 150 wpm over orchestral music. Open immediately on a crisis, start Quest #1 right after the hook, and keep each Episode 1 chapter at or under 3 minutes.
 - **Storytelling:** Follow issue order and explain cause and effect. Name the issue or era when starting a new one, and introduce each character in one plain sentence. From Episode 2, allow one short orientation sentence after the opening crisis. Episode 1 and Episode 2 retain zero story overlap.
 - **Chapter endings:** End each chapter on an unresolved moment from the comics. Cut directly to the next chapter's first panel; no black cards or host commentary. Put chapter markers in the description.
-- **Framing:** Every beat carries `framing`, one of `full_page`, `panel_crop`, `pan`, or `zoom`. Prefer `panel_crop` for dialogue and action, `pan` for wide scenes and the map, `zoom` for revelations, and `full_page` for establishing splashes. Keep faces uncropped and narrate only what the tagged visual shows.
+- **Framing:** Every beat carries `framing`, one of `full_page`, `panel_crop`, `pan`, or `zoom`. Prefer `panel_crop` for dialogue and action, `pan` for wide scenes and the map, and `zoom` for revelations. Use `full_page` only for real establishing splash pages of comic art, never for text-only pages, credits or recap pages, or title pages. Keep faces uncropped and narrate only what the tagged visual shows.
 - **Ending:** Close on the story's own final moment, then use the published Battleworld Map handoff.
 
-**Battleworld domain source:** Episodes 2–6 use the Battleworld Lore notes in PR #56, `docs/battleworld/` (00 Doom Builds Battleworld, 01 Wastelands, 02 Greenland, 03 Age of Apocalypse, 04 Dystopia, and README). Those notes cite issues only. Every visual taken from them remains **page TBD_PAGE_PASS / capture_needed** until the Marvel Comics App page pass, except the map and other pages independently verified on the box.
+**Dependency on unmerged PR #56:** The following content depends on [PR #56](https://github.com/cuztomizer/content-studio/pull/56), which has not been merged. Recheck it if that PR changes:
+- Section 2, the Red Hulk and Doc Green canon notes under **Canon Verification Flag — Greenland / Red Hulk Note**.
+- Episode 2, Chapters 1–7, for the Battleworld creation, laws, survivors, and the rise of the Shield.
+- Episodes 3–6, all cold opens, chapter outlines, and continuity notes for the Wastelands, Greenland, Dystopia, and the 2015 Age of Apocalypse.
+- Episode 4 continuity note on Ross as War Machine, and Episode 7 optional detail on Commander Ross.
+- The correction that the Shield rises in *Secret Wars* #6 (Episode 2, Chapter 7, and Episode 11, Chapter 5) and the name **Molecule Man statue** (Episode 2, Chapter 6).
+
+**Battleworld domain source (unmerged PR #56):** Episodes 2–6 use the Battleworld Lore notes in PR #56, `docs/battleworld/` (00 Doom Builds Battleworld, 01 Wastelands, 02 Greenland, 03 Age of Apocalypse, 04 Dystopia, and README). Those notes cite issues only. Every visual taken from them remains **page TBD_PAGE_PASS / capture_needed** until the Marvel Comics App page pass, except the map and other pages independently verified on the box.
 
 ---
 

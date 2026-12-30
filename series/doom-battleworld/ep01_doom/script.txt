@@ -1,7 +1,7 @@
 COMICS LANE TRUTH — DOOM & BATTLEWORLD EPISODE 1: DOCTOR DOOM: THE COMPLETE STORY
 Strict canon. 100% real comic panels. Single narrator: Brian (en-US-BrianMultilingualNeural).
 Orchestral music bed only. Zero SFX. Zero Subscribe CTA. Zero Doom closer.
-Same master cut posts on Comics Lane Truth + Multiverse What Ifs; Spanish dub for Multiverso.
+Confirmed home: Comics Lane Truth. Cross-post to Multiverse What Ifs and Spanish dub for Multiverso: both pending Gabriel's direct confirmation.
 Tags in brackets are production cues and are NOT spoken.
 Framing cues: full_page / panel_crop / pan / zoom.
 
@@ -271,11 +271,11 @@ Back on Earth, Doom's obsession with Reed Richards took its most personal turn. 
 [BEAT 082 | Fantastic Four (1998) #67 | PAGE TBD_PAGE_PASS | UNTHINKABLE_ARMOR_PANEL — Doom clad in dark demonic armor launching his occult war on the Fantastic Four | FRAMING panel_crop | CAPTURE_NEEDED]
 In Unthinkable, Doom proved how dark that obsession could go. He bargained with the Haazareth demons for supreme black magic, sent Franklin Richards to Hell, and tortured the Fantastic Four.
 
-[BEAT 083 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | REED_SCARRED_PANEL — Reed Richards with the scarred face inflicted by Doom | FRAMING zoom | CAPTURE_NEEDED]
-Before Doom was taken, he used his magic to scar Reed's face. Even in defeat, Victor had made his rival suffer the kind of injury that had defined his own life.
-
-[BEAT 084 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | UNTHINKABLE_DEFEAT_PANEL — Haazareth demons dragging Doom to Hell after Reed's magical challenge | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 083 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | UNTHINKABLE_DEFEAT_PANEL — Haazareth demons dragging Doom to Hell after Reed's magical challenge | FRAMING pan | CAPTURE_NEEDED]
 Reed turned to Doctor Strange and learned enough magic to fight back. He provoked Doom into claiming that he had gained his power alone, and the insulted demons dragged Doom down to Hell.
+
+[BEAT 084 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | REED_SCARRED_PANEL — Reed Richards with the scarred face inflicted by Doom | FRAMING zoom | CAPTURE_NEEDED]
+Reed had defeated Doom, but Doom had left him with a face scarred by magic. Victor had made his rival suffer the kind of injury that had defined his own life.
 
 [BEAT 085 | Fantastic Four (1961) #600 | PAGE TBD_PAGE_PASS | UNCLE_DOOM_VALERIA_PANEL — Young Valeria Richards speaking fearlessly to Uncle Doom | FRAMING panel_crop | CAPTURE_NEEDED]
 As Valeria Richards grew into a genius who rivaled her father, she could walk into Castle Doom without fear and call its tyrant Uncle Doom. Yet Doom was still hunting for a power that Reed could never take away.

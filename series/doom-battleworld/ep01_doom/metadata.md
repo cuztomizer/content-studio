@@ -4,7 +4,7 @@
 - **Episode Number:** Ep 01 of 15
 - **YouTube Title (EN):** `Doctor Doom: The Complete Story` *(31 chars — ≤ 40 lock, zero hashtags)*
 - **YouTube Title (ES — Multiverso):** `Doctor Doom: Su Historia Completa` *(33 chars — ≤ 40 lock, zero hashtags)*
-- **Channels:** Comics Lane Truth (`@comicslanetruth`) + Multiverse What Ifs (`@MultiverseWhatIfs`) [English master cut]; Multiverso ¿Qué Pasaría Si? (`@MultiversoQuePasariaSi`) [Latin American Spanish dub]
+- **Channels:** Comics Lane Truth (`@comicslanetruth`) [English master cut] — **confirmed home**. Multiverse What Ifs (`@MultiverseWhatIfs`) [English cross-post] and Multiverso ¿Qué Pasaría Si? (`@MultiversoQuePasariaSi`) [Latin American Spanish dub] — **both pending Gabriel's direct confirmation**.
 - **Voice:** Single Narrator — Brian (`en-US-BrianMultilingualNeural`), zero Doom character voice
 - **Music / Audio:** Sweeping orchestral score (YouTube Audio Library), zero SFX
 - **Length Estimate:** ~23.8 minutes at 150 wpm (3564 words across 124 strict 1-to-1 beats). Existing Brian recordings average about 168 wpm (~21.2 minutes). Recheck chapters against recorded TTS.
@@ -41,7 +41,7 @@ Next in the playlist — Episode 2: *Battleworld: How Doom Built It*.
 
 ---
 
-## Description Notes (ES — Multiverso ¿Qué Pasaría Si?)
+## Description Notes (ES — Multiverso ¿Qué Pasaría Si?) — pending Gabriel's direct confirmation
 - **Título:** `Doctor Doom: Su Historia Completa` (33 caracteres)
 - **Playlist:** `Doom y Battleworld: La Saga Completa`
 - **Hashtags al final de la descripción:** `#DoctorDoom #MarvelComics #SecretWars #Battleworld #Multiverso`

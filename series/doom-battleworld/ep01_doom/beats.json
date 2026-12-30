@@ -35,7 +35,7 @@
         "capture_needed": false
       },
       "framing": "zoom",
-      "start_sec": 0.0,
+      "start_sec": 0,
       "end_sec": 2.8
     },
     {
@@ -2311,34 +2311,6 @@
       "chapter": "Chapter 9: Valeria Richards and Unthinkable",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Before Doom was taken, he used his magic to scar Reed's face. Even in defeat, Victor had made his rival suffer the kind of injury that had defined his own life.",
-      "word_count": 31,
-      "issue": "Fantastic Four (1961) #500",
-      "page": "TBD_PAGE_PASS",
-      "panel_region": "REED_SCARRED_PANEL — Reed Richards with the scarred face inflicted by Doom",
-      "asset_path": null,
-      "capture_needed": true,
-      "beat_id": "b083",
-      "spoken": "Before Doom was taken, he used his magic to scar Reed's face. Even in defeat, Victor had made his rival suffer the kind of injury that had defined his own life.",
-      "tts_audio": "audio/beat_083.mp3",
-      "visual": {
-        "kind": "comic_panel",
-        "issue": "Fantastic Four (1961) #500",
-        "page": "TBD_PAGE_PASS",
-        "region": "REED_SCARRED_PANEL — Reed Richards with the scarred face inflicted by Doom",
-        "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
-      },
-      "framing": "zoom",
-      "start_sec": 956.0,
-      "end_sec": 968.4
-    },
-    {
-      "beat": 84,
-      "chapter": "Chapter 9: Valeria Richards and Unthinkable",
-      "speaker": "NARRATOR",
-      "voice": "en-US-BrianMultilingualNeural",
       "text": "Reed turned to Doctor Strange and learned enough magic to fight back. He provoked Doom into claiming that he had gained his power alone, and the insulted demons dragged Doom down to Hell.",
       "word_count": 33,
       "issue": "Fantastic Four (1961) #500",
@@ -2346,9 +2318,9 @@
       "panel_region": "UNTHINKABLE_DEFEAT_PANEL — Haazareth demons dragging Doom to Hell after Reed's magical challenge",
       "asset_path": null,
       "capture_needed": true,
-      "beat_id": "b084",
+      "beat_id": "b083",
       "spoken": "Reed turned to Doctor Strange and learned enough magic to fight back. He provoked Doom into claiming that he had gained his power alone, and the insulted demons dragged Doom down to Hell.",
-      "tts_audio": "audio/beat_084.mp3",
+      "tts_audio": "audio/beat_083.mp3",
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four (1961) #500",
@@ -2359,7 +2331,35 @@
         "capture_needed": true
       },
       "framing": "pan",
-      "start_sec": 968.4,
+      "start_sec": 956.0,
+      "end_sec": 969.2
+    },
+    {
+      "beat": 84,
+      "chapter": "Chapter 9: Valeria Richards and Unthinkable",
+      "speaker": "NARRATOR",
+      "voice": "en-US-BrianMultilingualNeural",
+      "text": "Reed had defeated Doom, but Doom had left him with a face scarred by magic. Victor had made his rival suffer the kind of injury that had defined his own life.",
+      "word_count": 31,
+      "issue": "Fantastic Four (1961) #500",
+      "page": "TBD_PAGE_PASS",
+      "panel_region": "REED_SCARRED_PANEL — Reed Richards with the scarred face inflicted by Doom",
+      "asset_path": null,
+      "capture_needed": true,
+      "beat_id": "b084",
+      "spoken": "Reed had defeated Doom, but Doom had left him with a face scarred by magic. Victor had made his rival suffer the kind of injury that had defined his own life.",
+      "tts_audio": "audio/beat_084.mp3",
+      "visual": {
+        "kind": "comic_panel",
+        "issue": "Fantastic Four (1961) #500",
+        "page": "TBD_PAGE_PASS",
+        "region": "REED_SCARRED_PANEL — Reed Richards with the scarred face inflicted by Doom",
+        "framing": "zoom",
+        "asset_path": null,
+        "capture_needed": true
+      },
+      "framing": "zoom",
+      "start_sec": 969.2,
       "end_sec": 981.6
     },
     {

@@ -180,8 +180,8 @@
 
 ## 30. Fantastic Four (1961) #500 (2 beats)
 - **Search on marvelcomicsapp.com:** `Fantastic Four #500`
-  - **Beat 083** (Chapter 9: Valeria Richards and Unthinkable): `REED_SCARRED_PANEL — Reed Richards with the scarred face inflicted by Doom` — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 084** (Chapter 9: Valeria Richards and Unthinkable): `UNTHINKABLE_DEFEAT_PANEL — Haazareth demons dragging Doom to Hell after Reed's magical challenge` — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 083** (Chapter 9: Valeria Richards and Unthinkable): `UNTHINKABLE_DEFEAT_PANEL — Haazareth demons dragging Doom to Hell after Reed's magical challenge` — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 084** (Chapter 9: Valeria Richards and Unthinkable): `REED_SCARRED_PANEL — Reed Richards with the scarred face inflicted by Doom` — framing: zoom — page: TBD_PAGE_PASS
 
 ## 31. Fantastic Four (1961) #600 (2 beats)
 - **Search on marvelcomicsapp.com:** `Fantastic Four #600`
