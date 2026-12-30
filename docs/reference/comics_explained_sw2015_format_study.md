@@ -2,7 +2,7 @@
 
 **Reference:** Comics Explained, "Death of The Marvel Multiverse (Secret Wars 2015 Full Story)", https://www.youtube.com/watch?v=tQ-kClO560I (published June 23, 2018).
 **Companion:** `comics_explained_doom_history_format_study.md` (the specific model for Episode 1).
-**Files:** `/workspace/clipper/reference/comics_explained_sw2015/` — 240p video with audio, English auto-captions, contact sheets in `analysis/`.
+**Files:** Local study files (240p video with audio, English auto-captions, contact sheets) are kept off-repo on the studio box under `clipper/reference/comics_explained_sw2015/`.
 **Use:** Format and approach only. Do not reuse this video's wording, footage, or audio.
 
 ## Measurements
@@ -54,7 +54,7 @@ Approximate starts: #1 at 0:00, #2 at 5:25, #3 at 16:06, #4 around 21:40, #5 aro
 1. Tell the story in issue order, with cause and effect, and name the source issue when a new era or issue begins.
 2. Briefly explain who a character is the first time they matter.
 3. Open each later chapter with at most one short callback, folded into the action. Use a one-sentence recap only after the opening crisis in Episodes 2–15, and never let Episode 2 retell Episode 1.
-4. Favor wide panel crops with slow, face-safe pans and zooms. Use the full page for establishing splashes and for orientation, which is more frequent than what was seen in this reference.
+4. Favor wide panel crops with slow, face-safe pans and zooms. Use `full_page` framing only as `series_bible.md` allows: real comic art establishing splashes, never text, credits, recap or title pages.
 5. Mark transitions by cutting directly to the next story panel or cover. Do not insert black title cards that interrupt the story; publish written chapter markers in the description.
 6. End each chapter on an unresolved story moment and finish the video on the story itself, then hand off through the published Battleworld map.
 

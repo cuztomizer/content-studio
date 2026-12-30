@@ -1,7 +1,7 @@
 # Format Study — Comics Explained: Dr. Doom: The Complete Comic History
 
 **Reference:** Comics Explained, "Dr. Doom: The complete comic history", https://www.youtube.com/watch?v=Gq0HsTbV2uE (uploaded December 14, 2026).
-**Files:** `/workspace/clipper/reference/comics_explained_doom_history/` — 360p video with audio, English auto-captions, contact sheets in `analysis/`.
+**Files:** Local study files (360p video with audio, English auto-captions, contact sheets) are kept off-repo on the studio box under `clipper/reference/comics_explained_doom_history/`.
 **Use:** Format and coverage model for Episode 1 only. Do not reuse the video's wording, footage, or audio.
 
 ## Measurements and comparison
@@ -10,7 +10,7 @@
 |---|---|---|---|
 | Runtime | 4,984 s = **1:23:04** | 1:12:54 | 23.8 min estimated at 150 wpm |
 | Chapters | No chapters in the downloaded metadata or public page; description is promotional | 12 auto-generated chapters | 13 story chapters plus cold open |
-| Narration | About **16,621 words**, **~200 wpm**; complete five-minute windows 182.6–217.2 wpm | ~207 wpm | 3,567 words at a planned 150 wpm |
+| Narration | About **16,621 words**, **~200 wpm**; complete five-minute windows 182.6–217.2 wpm | ~207 wpm | 3,564 words at a planned 150 wpm |
 | Pauses | Only 5 silences of 0.5 s or more below −35 dB, the longest about 0.77 s | 16 silences of 1 s or more | Keep narration continuous, with brief natural pauses |
 | Visual changes | Eight 90-second samples: 33 complete detected intervals, median 11.25 s, mean 13.55 s. Merging detections within 3 s: 36 changes in 720 s, about **one every 20 s**. Estimate only. | About one every 29 s by the same merged estimate | One framing per 1–3 sentence beat |
 
