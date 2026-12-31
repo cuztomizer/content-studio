@@ -1,265 +1,206 @@
 # Origin Episode 5 — Doctor Doom vs the Avengers
-# Status: fully narrated | Beats: 82 | Words: 2667 | Est: 17.8 min @ 150 wpm (Target: 30 min)
+# Status: fully narrated | Beats: 61 | Words: 2703 | Est: 18.0 min @ 150 wpm
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
 
-[BEAT 001 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | EMPEROR_DOOM_GLOBE_PANEL — Doctor Doom towering over a conquered Earth as the Avengers kneel | FRAMING zoom | CAPTURE_NEEDED]
-Without firing a single missile, Doctor Doom conquered the entire planet and forced the Avengers to kneel before his throne. To see how Victor von Doom broke Earth's Mightiest Heroes, we have to trace his war against the Avengers.
+[BEAT 001 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 25 | AVENGERS_KNEEL_PANEL — The Avengers fall under Doom's control and docilely leave; they do not bow. Captain America is not clearly identified on this page. | FRAMING pan | ON_BOX]
+Doom told the Avengers they were too late, because the Purple Man's power, controlled through Doom's armor circuitry, was already permeating the atmosphere above. The heroes stood confused, wondering why they were there, then agreed to leave. Doom watched them go and said they would stop annoying him.
 
-[BEAT 002 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | AVENGERS_KNEEL_PANEL — Captain America, Iron Man, and the Avengers bowing silently before Doctor Doom | FRAMING pan | CAPTURE_NEEDED]
-Even the Hulk, Magneto, and Earth's Mightiest Heroes had all fallen under Victor von Doom's banner more than once. Whenever the Avengers thought they had taken Latveria's measure, Doom turned their own power against them.
+[BEAT 002 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 26 | EMPEROR_DOOM_GLOBE_PANEL — Doom accepts the position of Emperor of the Earth at the United Nations; no kneeling Avengers are shown. | FRAMING zoom | ON_BOX]
+Two days after the conquest, the General Assembly of the United Nations applauded Doctor Doom of Latveria. Delegates said the world stood on the brink of destruction and that the only hope for global peace was an emperor of the entire planet. Doom accepted the position, and he told Namor that his help would not be needed any more that day.
+
 
 ## Chapter 1: Major Bowman and the First Avengers Trap
 
-[BEAT 003 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | AVENGERS_DEBUT_PANEL — The Avengers' televised debut | FRAMING pan | CAPTURE_NEEDED]
-An early encounter was told in Avengers issue one and a half, published in nineteen ninety-nine, and set just after the first issue of the Avengers in nineteen sixty-three.
+[BEAT 003 | Avengers (1963) #1.5 | PAGE 4 | AVENGERS_DEBUT_PANEL — Top-left: televised Avengers press conference. | FRAMING panel_crop | ON_BOX]
+On television, Iron Man confirmed that Tony Stark had opened his midtown mansion to the new Avengers. The Wasp, Thor, Giant-Man, and Iron Man stood together as the team met the press.
 
-[BEAT 004 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | TV_DEBUT_PANEL — Doom glaring at a television broadcast announcing the newly formed Avengers | FRAMING zoom | CAPTURE_NEEDED]
-Watching Thor, Iron Man, Giant-Man, the Wasp, and the Hulk bask in public applause on global television offended Victor von Doom's pride instantly. To Doom, any team calling itself Earth's Mightiest Heroes was an open insult to the sovereign of Latveria.
+[BEAT 004 | Avengers (1963) #1.5 | PAGE 4 | TV_DEBUT_PANEL — Doom destroys the television showing the Avengers. | FRAMING zoom | ON_BOX]
+Doom smashed the television and treated the broadcast with contempt. He decided the new heroes had to be dealt with before they became a problem.
 
-[BEAT 005 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | MAJOR_BOWMAN_PANEL — Major Bowman calling in the Avengers | FRAMING panel_crop | CAPTURE_NEEDED]
-Watching the Avengers appear on television for the first time enraged Doom. Shortly afterward, the army's Major Bowman summoned the heroes to help take control of Doom's airborne fortress.
+[BEAT 005 | Avengers (1963) #1.5 | PAGE 5 | MAJOR_BOWMAN_PANEL — Major Bowman with the Avengers; he arrives to see them on page 4. | FRAMING panel_crop | ON_BOX]
+When the others learned the Hulk would be among the regular visitors, they resigned. Jarvis announced Major Bowman, who had come to see the Avengers, and Iron Man told him the team stood ready to assist the government.
 
-[BEAT 006 | Fantastic Four (1961) #17 | PAGE TBD_PAGE_PASS | FLYING_FORTRESS_PANEL — Doom's flying fortress | FRAMING pan | CAPTURE_NEEDED]
-The military had captured that fortress after Doom abandoned it in Fantastic Four issue seventeen.
+[BEAT 006 | Avengers (1963) #1.5 | PAGE 11 | AVENGERS_BOARDING_PANEL — Avengers moving through the interior of the vessel. | FRAMING panel_crop | ON_BOX]
+Inside the vessel, Thor said the Hulk might have the right idea if Doom was aboard. Giant-Man told the Wasp to stay with the copter, and Major Bowman drew a gun and ordered her to join the action, but she refused. He struck her with gas and said she would sleep, declaring that such was the will of Doctor Doom.
 
-[BEAT 007 | Fantastic Four (1961) #17 | PAGE TBD_PAGE_PASS | FLYING_FORTRESS_PANEL — Doom's abandoned airborne fortress hovering in United States military custody | FRAMING pan | CAPTURE_NEEDED]
-That colossal flying fortress was packed with Latverian weapons systems the Pentagon barely understood. By posing as an army officer asking the rookie Avengers for a security inspection, Doom baited Earth's newest super-team into walking straight into his own house.
+[BEAT 007 | Avengers (1963) #1.5 | PAGE 15 | BOWMAN_REVEALED_PANEL — Top and middle: Major Bowman disguised robot reveals Doom. | FRAMING panel_crop | ON_BOX]
+The face on the monitor told the Avengers they had been easy to fool, and that all had gone as planned. The Major Bowman disguise came away, and the metal mask beneath it belonged to Doctor Doom. He said they had fallen as individuals, and the Hulk was caught in his grip.
 
-[BEAT 008 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | AVENGERS_BOARDING_PANEL — Iron Man, Thor, and Giant-Man stepping inside the cavernous metallic corridors of the fortress | FRAMING panel_crop | CAPTURE_NEEDED]
-The newly minted Avengers were still learning how to trust each other, let alone spot a Latverian deception. The moment they crossed the main threshold, blast doors slammed shut behind them and knockout restraints locked every hero in place.
+[BEAT 008 | Avengers (1963) #1.5 | PAGE 22 | HULK_DOOMBOT_PANEL — Hulk strikes Doom, revealing a robot. | FRAMING panel_crop | ON_BOX]
+The Hulk seized Doom and tore at the armored figure while the others shouted for him to stop. The blow ripped the face away and revealed a robot, not the real monarch. Thor said they had to hasten to find the real Doom before it was too late.
 
-[BEAT 009 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | BOWMAN_REVEALED_PANEL — Major Bowman revealed as Doom | FRAMING zoom | CAPTURE_NEEDED]
-Once the Avengers entered, Doom made them prisoners and disclosed that he himself had been posing as Major Bowman.
+[BEAT 009 | Avengers (1963) #1.5 | PAGE 22 | HULK_SMASH_DOOMBOT_PANEL — Hulk strikes Doom and holds the severed robot head; no sparking chassis shown. | FRAMING panel_crop | ON_BOX]
+The Hulk held the severed robot head and stared at the broken machine. An explosion shook the craft, and the forward corridors became impassable as the whole vessel listed. Doom was scuttling the ship, and the Avengers had to find another way out.
 
-[BEAT 010 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | MAJOR_BOWMAN_UNMASK_PANEL — Major Bowman peeling back his disguise to reveal Doctor Doom's steel mask underneath | FRAMING zoom | CAPTURE_NEEDED]
-Peeling away the Major Bowman disguise, Victor von Doom reveled in how easily he had outsmarted America's greatest champions on their very first encounter. He had not needed an army — only a uniform and their own eagerness to be praised.
+[BEAT 010 | Avengers (1963) #1.5 | PAGE 24 | FORTRESS_EXPLODES_PANEL — Avengers escaping the exploding airship. | FRAMING pan | ON_BOX]
+The airship blew apart, and the Hulk, Thor, and Iron Man burst clear of the wreckage. Iron Man marveled that Doom had sacrificed the craft just to try to stop them. Doom himself was not in the wreck.
 
-[BEAT 011 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | HULK_DOOMBOT_PANEL — The Hulk smashing the Doom who is revealed as a Doombot | FRAMING panel_crop | CAPTURE_NEEDED]
-The Hulk, still a member in those early days, struck Doom down, but the defeated figure was only a Doombot.
+[BEAT 011 | Fantastic Four (1961) #17 | PAGE 10 | FLYING_FORTRESS_PANEL — Bottom panel: Doctor Doom's floating laboratory. | FRAMING panel_crop | ON_BOX]
+In Fantastic Four issue seventeen, Doctor Doom's floating laboratory hung above the city, disguised as a cloud. Alicia was lifted off the street and drawn upward into the craft, asking what was happening to her.
 
-[BEAT 012 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | HULK_SMASH_DOOMBOT_PANEL — The Hulk tearing apart the sparking robotic chassis of a Doombot | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom's one miscalculation was the raw, uncontrollable fury of the Hulk. Breaking straight through Latverian steel restraints, the jade giant smashed the monarch to pieces — only for tangled wires and smoking circuits to spill out of the shattered armor.
-
-[BEAT 013 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | FORTRESS_EXPLODES_PANEL — The Avengers escaping the exploding fortress | FRAMING pan | CAPTURE_NEEDED]
-With the ruined fortress about to blow up, the Avengers had no choice but to escape.
-
-[BEAT 014 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | FORTRESS_EXPLOSION_PANEL — The Avengers streaking clear as Doom's flying fortress erupts in a fireball against the sky | FRAMING full_page | CAPTURE_NEEDED]
-The real Victor von Doom had never even risked his own skin aboard the ship, watching safely from afar as the self-destruct sequence blew the fortress into flaming scrap. The Avengers survived their first lesson — yet Doom was already planning a far wider conquest.
 
 ## Chapter 2: The Neuro-Gas Conquest
 
-[BEAT 015 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | MAGNETO_DOOM_PANEL — Magneto proposing an alliance to Doom | FRAMING panel_crop | CAPTURE_NEEDED]
-A bigger conflict followed in Super-Villain Team-Up issue fourteen, published in nineteen seventy-seven, when Magneto proposed that he and Doom join forces to rule the world.
+[BEAT 012 | Super-Villain Team-Up (1975) #14 | PAGE 6 | MAGNETO_CASTLE_DOOM_PANEL — Magneto and Doctor Doom talking inside Doom's castle. | FRAMING panel_crop | ON_BOX]
+Years later, in Super-Villain Team-Up issue fourteen, Magneto entered Doom's castle unannounced and said he had come to talk, not to fight. Doom received him and asked how Magneto had become a man again after being an infant.
 
-[BEAT 016 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | MAGNETO_CASTLE_DOOM_PANEL — Magneto standing beside Doctor Doom inside Castle Doom's war room | FRAMING panel_crop | CAPTURE_NEEDED]
-After years of clashing with heroes individually, Doom decided to conquer the world in a single stroke. In Super-Villain Team-Up issue fourteen, he formed a cold alliance with Magneto, promising the Master of Magnetism a place in a new global order.
+[BEAT 013 | Super-Villain Team-Up (1975) #14 | PAGE 8 | MAGNETO_DOOM_PANEL — Magneto challenges Doom over his goal of global rule; Magneto first approaches him on page 6. | FRAMING panel_crop | ON_BOX]
+Magneto objected that ruling Doom's mountain kingdom was one thing, but ruling the whole world was another. Doom answered that he was looking beyond political power, toward the world itself. Magneto began to lose control of his own body.
 
-[BEAT 017 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | NEURO_GAS_PANEL — Doom using neuro-gas on Magneto | FRAMING zoom | CAPTURE_NEEDED]
-Doom announced that his mind-control neuro-gas would already give him the world, and he used it to bend Magneto to his will.
+[BEAT 014 | Super-Villain Team-Up (1975) #14 | PAGE 8 | NEURO_GAS_PANEL — Doom reveals his neuro-canisters as Magneto falls under his control. | FRAMING zoom | ON_BOX]
+Doom showed his neuro-canisters and said their contents were already in the air. He said every living thing would become his unconscious servant, Magneto included. Magneto collapsed and knelt, unable to stay standing.
 
-[BEAT 018 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | NEURO_GAS_CLOUD_PANEL — Billowing green neuro-gas flooding an American city street as citizens freeze in obedience | FRAMING pan | CAPTURE_NEEDED]
-Doom's neuro-gas did not kill its victims; it rewired their minds to obey Victor von Doom's slightest command without question. Within hours, entire military installations and political hubs bowed to Latveria without firing a single shot.
+[BEAT 015 | The Champions (1975) #16 | PAGE 13 | CHAMPIONS_CHARGE_PANEL — Champions fighting Doom's controlled forces outside the White House; not the entire team charging together. | FRAMING pan | ON_BOX]
+In The Champions issue sixteen, soldiers, Ghost Rider, Iceman, and Angel fought outside the White House. Angel was the zoned-out one, dropping from the sky, while Darkstar was bound by a lamppost. Doom struck and declared that the fight would be his alone.
 
-[BEAT 019 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | AVENGERS_CONTROLLED_PANEL — The mind-controlled Avengers | FRAMING pan | CAPTURE_NEEDED]
-On Doom's orders, Magneto brought in the Avengers, who quickly became another set of controlled followers.
+[BEAT 016 | The Champions (1975) #16 | PAGE 16 | GHOST_RIDER_PANEL — Middle row: Ghost Rider sets Doom ablaze with hellfire. | FRAMING panel_crop | ON_BOX]
+The Beast closed with Doom and held him in the fight. Doom warned that the Beast's ignorance would cost him his life. Ghost Rider answered by throwing hellfire into the struggle, and the flames struck Doom.
 
-[BEAT 020 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | MIND_CONTROLLED_AVENGERS_PANEL — Captain America and the Avengers standing rigidly at attention under Doom's banner | FRAMING zoom | CAPTURE_NEEDED]
-Even the Avengers could not hold their breath forever once Magneto drove them straight into Doom's trap. One by one, Earth's Mightiest Heroes inhaled the green vapor and knelt before Victor von Doom as his personal shock troops.
+[BEAT 017 | The Champions (1975) #16 | PAGE 16 | GHOST_RIDER_HELLFIRE_PANEL — Middle row: Doom's mask engulfed in hellfire. | FRAMING panel_crop | ON_BOX]
+Flames caught Doom's mask, and he cried out for his face. He said he had to remove the faceplate, or without its air filters he would breathe his own neuro-gas.
 
-[BEAT 021 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | DOOM_GOVERNMENT_PANEL — Doom dealing with mind-controlled politicians | FRAMING panel_crop | CAPTURE_NEEDED]
-The neuro-gas put the United States government under Doom's command, although dealing with its politicians, the president among them, irritated him.
+[BEAT 018 | The Champions (1975) #16 | PAGE 17 | DOOM_IMMOBILE_PANEL — Top-left: Doom replaces his mask after inhaling his own neuro-gas. | FRAMING panel_crop | ON_BOX]
+Doom put his cooled mask back on, but the damage was already done. He had breathed his own neuro-gas, and his hold over the heroes began to fail.
 
-[BEAT 022 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | DOOM_WHITE_HOUSE_PANEL — Doctor Doom seated behind an American desk surrounded by hypnotized bureaucrats | FRAMING panel_crop | CAPTURE_NEEDED]
-Seizing the United States government turned out to be far less glamorous than Doom had imagined. Instead of grand imperial decrees, he found himself annoyed by endless petty paperwork and timid bureaucrats waiting to be told when to blink.
+[BEAT 019 | The Champions (1975) #16 | PAGE 17 | DOOM_PARALYZED_GAS_PANEL — Doom appears blank after inhaling neuro-gas; the page does not explicitly say he is waiting for his own orders. | FRAMING zoom | ON_BOX]
+Doom stood blank after inhaling the neuro-gas, and the heroes woke confused on the White House lawn. The Hulk and Hercules shook off the control. Another freed hero told the Beast that, without Doom's conscious control, they had all returned to normal.
 
-[BEAT 023 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | HULK_BODYGUARD_PANEL — The mind-controlled Hulk guarding Doom | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom also placed the Hulk under his influence and used him for personal protection.
 
-[BEAT 024 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | HULK_BODYGUARD_PANEL — The mind-controlled Hulk looming silently beside Doctor Doom's throne | FRAMING panel_crop | CAPTURE_NEEDED]
-With the Hulk standing silently at his right hand as a docile bodyguard and the Avengers neutralized, Doom looked completely untouchable. Only one mismatched West Coast team had avoided the neuro-gas cloud.
+## Chapter 3: The Lost Throne and Kristoff Vernard
 
-[BEAT 025 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | CHAMPIONS_ARRIVE_PANEL — The Champions battling the controlled Avengers | FRAMING pan | CAPTURE_NEEDED]
-The Champions, a superhero team from Los Angeles, intervened and fought the controlled Avengers, while Doom and Magneto clashed above Washington.
+[BEAT 020 | Fantastic Four (1961) #200 | PAGE 2 | DOOM_CLONE_PANEL — Doom laments being forced to slay his own clone while holding its body. | FRAMING zoom | ON_BOX]
+In Fantastic Four issue two hundred, Doom held the body of his own clone and asked why he had been forced to slay it. He demanded to know why he had been cheated of the victory that should have been his. Reed Richards told the others to hold back and wait.
 
-[BEAT 026 | The Champions (1975) #16 | PAGE TBD_PAGE_PASS | CHAMPIONS_CHARGE_PANEL — Ghost Rider, Iceman, Angel, Black Widow, and Hercules charging into Doom's compound | FRAMING pan | CAPTURE_NEEDED]
-In The Champions issue sixteen, Ghost Rider, Hercules, Black Widow, Iceman, and Angel stormed Doom's headquarters to shatter his grip on America. They fought straight through mind-controlled Avengers and the enraged Hulk just to reach the monarch himself.
+[BEAT 021 | Fantastic Four (1961) #200 | PAGE 7 | VORTEX_PANEL — Artificial tornado sweeps through Latveria as Doom watches. | FRAMING pan | ON_BOX]
+An artificial whirlwind tore through Latveria and threw people through the air. Doom's laugh carried through the storm-torn streets, and cries came from the castle windows.
 
-[BEAT 027 | The Champions (1975) #16 | PAGE TBD_PAGE_PASS | GHOST_RIDER_PANEL — Ghost Rider setting Doom on fire | FRAMING zoom | CAPTURE_NEEDED]
-Ghost Rider turned the tide by setting Doom ablaze, leaving him no option but to take off his mask.
+[BEAT 022 | Fantastic Four (1961) #200 | PAGE 28 | UN_STATUE_PANEL — Doom's statue controls the United Nations delegates. | FRAMING panel_crop | ON_BOX]
+Doom's statue bathed the General Assembly of the United Nations in an eerie amber glow. Through control of the delegates, Doom meant to rule the world, and the delegates sat blank under that influence. The Fantastic Four saw them coming, and the Thing said they could not even smash them, while Sue said they had to decide now.
 
-[BEAT 028 | The Champions (1975) #16 | PAGE TBD_PAGE_PASS | GHOST_RIDER_HELLFIRE_PANEL — Ghost Rider engulfing Doctor Doom's armor in blistering hellfire | FRAMING zoom | CAPTURE_NEEDED]
-Ghost Rider's hellfire did not care about diplomatic immunity or Latverian steel. As the flames roasted the inside of Doom's suit, Victor was forced to rip off his own sealed mask just to breathe — inhaling the exact neuro-gas he had pumped into the air.
+[BEAT 023 | Fantastic Four (1961) #200 | PAGE 31 | REED_VS_DOOM_FISTFIGHT_PANEL — Reed and Doom exchange blows after Doom's armor loses power. | FRAMING panel_crop | ON_BOX]
+Reed and Doom fought hand to hand after the armor lost its power. Doom insisted he was no helpless opponent, and that the armor still outweighed Reed's stretching. He ordered Reed to call him master, and Reed refused.
 
-[BEAT 029 | The Champions (1975) #16 | PAGE TBD_PAGE_PASS | DOOM_IMMOBILE_PANEL — Doom overcome by his own neuro-gas | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom's own neuro-gas paralyzed him. He stood motionless, awaiting an order from Doctor Doom that could never arrive, because Doctor Doom was the one waiting.
+[BEAT 024 | Fantastic Four (1961) #200 | PAGE 33 | MIRROR_ROOM_PANEL — Unmasked Doom recoils from countless reflections of his face. | FRAMING zoom | ON_BOX]
+Unmasked, Doom stood among mirrored reflections and said that without the protective lenses in his mask, the intensified reflections could drive him mad. Grotesque reflections of his face surrounded him, and he cried out.
 
-[BEAT 030 | The Champions (1975) #16 | PAGE TBD_PAGE_PASS | DOOM_PARALYZED_GAS_PANEL — Doctor Doom standing frozen in blank obedience, waiting for orders from himself | FRAMING zoom | CAPTURE_NEEDED]
-It was the ultimate humiliation: the neuro-gas programmed everyone who breathed it to wait for orders from Doctor Doom. Standing blank-eyed and motionless, Victor von Doom became a prisoner of his own mind-control formula.
+[BEAT 025 | Fantastic Four (1961) #200 | PAGE 33 | MASKLESS_DOOM_SCREAM_PANEL — Doom recoils in agony from the multiplied reflections of his scarred face. | FRAMING zoom | ON_BOX]
+Unmasked among the mirrored walls, Doom threw up his hands as the repeated image of his scarred face closed in around him. His mask lay on the floor beneath the glass.
 
-## Chapter 3: The Venom Bomb and the Time-Trap
+[BEAT 026 | Fantastic Four (1961) #200 | PAGE 35 | DOOM_DEFEATED_PANEL — Zorba takes leadership of Latveria with the Fantastic Four. | FRAMING panel_crop | ON_BOX]
+Zorba stood with the Fantastic Four outside the castle and thanked them, saying Latveria was now a free nation among others. As heir to Rudolph, he said he was its leader until the elections the next month. The Fantastic Four told him he would rule wisely.
 
-[BEAT 031 | Mighty Avengers (2007) #8 | PAGE TBD_PAGE_PASS | SYMBIOTE_INVASION_PANEL — Alien symbiotes invading the streets of New York | FRAMING pan | CAPTURE_NEEDED]
-Not every fight with the Avengers involved Doombots or mind control. In Mighty Avengers issue eight, in two thousand eight, a satellite crashed to Earth and released an invasion of alien symbiotes.
+[BEAT 027 | Fantastic Four (1961) #200 | PAGE 35 | ZORBA_EPILOGUE_PANEL — Zorba announces Latveria is free and will hold elections. | FRAMING panel_crop | ON_BOX]
+Zorba said the choice was for the people to decide, and that they had given him hope and faith. He said Doom's mind had been destroyed and that the poor man writhed in eternal torment, and he promised Doom the best care they could provide. Latveria, the epilogue said, was a nation anew.
 
-[BEAT 032 | Mighty Avengers (2007) #8 | PAGE TBD_PAGE_PASS | VENOM_BOMB_MANHATTAN_PANEL — Black alien symbiotes raining down across Manhattan, turning New Yorkers into Venom monsters | FRAMING full_page | CAPTURE_NEEDED]
-Decades later, in two thousand seven's Mighty Avengers issue eight, a sleek orbital satellite ruptured over New York City and rained a weaponized Venom symbiote virus across Manhattan. Within minutes, thousands of innocent civilians mutated into shrieking, black-fanged symbiote hosts.
+[BEAT 028 | Fantastic Four (1961) #247 | PAGE 5 | KRISTOFF_MOTHER_PANEL — Kristoff and his mother kneel before Doctor Doom in the street. | FRAMING pan | ON_BOX]
+In Fantastic Four issue two hundred forty-seven, Kristoff's mother cried out for her son and begged that he not be killed. She stood in the doorway, terrified that the armored figure had come for the boy. The child was caught between her fear and the return of the master.
 
-[BEAT 033 | Mighty Avengers (2007) #8 | PAGE TBD_PAGE_PASS | WASP_GIANT_PANEL — Wasp and the Mighty Avengers battling a tidal wave of symbiote-infected New Yorkers | FRAMING pan | CAPTURE_NEEDED]
-Iron Man, Ms. Marvel, Ares, the Sentry, and the Wasp fought desperately through the flooded avenues of Manhattan just to contain the outbreak. Even Earth's strongest heroes could barely keep the infected crowds from tearing the city apart.
+[BEAT 029 | Fantastic Four (1961) #247 | PAGE 5 | FANTASTIC_FOUR_REACT_PANEL — Bottom panel: Sue, Reed, the Human Torch, and the Thing react to Kristoff's reunion with his mother. | FRAMING panel_crop | ON_BOX]
+The Human Torch was amazed at how glad Kristoff's mother was to see him. Sue asked Reed whether they had made a terrible mistake. Reed said it was too soon to tell, but there was more to this than met the eye, and the Thing smelled a setup.
 
-[BEAT 034 | Mighty Avengers (2007) #8 | PAGE TBD_PAGE_PASS | AVENGERS_INVADE_PANEL — The Avengers invading Latveria | FRAMING pan | CAPTURE_NEEDED]
-The Avengers battled the intruders in New York, where Iron Man traced the satellite back to Latveria, prompting the team to invade Doom's country.
+[BEAT 030 | Fantastic Four (1961) #247 | PAGE 8 | ZORBA_TYRANNY_PANEL — Poverty and hunger under Zorba, followed by martial law and robotic police. | FRAMING pan | ON_BOX]
+Zorba's promised golden age fell apart as crime returned and the people faced poverty and hunger. The day before the first free elections, he imposed martial law, and the guardian robots became a mechanical secret police.
 
-[BEAT 035 | Mighty Avengers (2007) #9 | PAGE TBD_PAGE_PASS | AVENGERS_INVADE_LATVERIA_PANEL — The Mighty Avengers descending in force over Castle Doom's towers | FRAMING full_page | CAPTURE_NEEDED]
-In Mighty Avengers issue nine, Tony Stark traced the satellite's telemetry straight back to Latveria and refused to wait for United Nations diplomats. Leading the Mighty Avengers across the border in full battle formation, Iron Man smashed straight into Castle Doom to make Victor answer for the biological attack.
+[BEAT 031 | Fantastic Four (1961) #247 | PAGE 9 | MOTHER_KILLED_PANEL — Zorba's robot strikes Kristoff's mother; Doom holds her body. | FRAMING panel_crop | ON_BOX]
+Doom said he had returned, and that the woman and child were once more under his protection. A robot struck, and Doom held the slain mother and demanded to know who had dared do this.
 
-[BEAT 036 | Mighty Avengers (2007) #9 | PAGE TBD_PAGE_PASS | CASTLE_DOOM_BATTLE_PANEL — Ares, Ms. Marvel, and Iron Man clashing with Doom's armored guard inside the fortress | FRAMING panel_crop | CAPTURE_NEEDED]
-Castle Doom erupted into all-out warfare as Doom refused to surrender or even explain himself to an invading American strike force. Amid the chaos, Tony Stark forced his way into Doom's private laboratory, where Victor's time platform hummed at full charge.
+[BEAT 032 | Fantastic Four (1961) #247 | PAGE 9 | ROBOT_CURFEW_PANEL — Right panel: Zorba's robot police announce the curfew execution order. | FRAMING zoom | ON_BOX]
+The robot police said the people were already out of their homes past curfew, and that by order of Zorba the First they must surrender for execution. The robots added that the order would not be repeated.
 
-[BEAT 037 | Mighty Avengers (2007) #10 | PAGE TBD_PAGE_PASS | TIME_MACHINE_COLLISION_PANEL — Iron Man and Doom knocked into the time machine | FRAMING zoom | CAPTURE_NEEDED]
-Inside Doom's laboratory, Iron Man and Doom wrestled until the Avenger known as the Sentry unintentionally sent both of them into Doom's time machine.
+[BEAT 033 | Fantastic Four (1961) #247 | PAGE 21 | ZORBA_CONFRONTATION_PANEL — Doom overpowers Zorba. | FRAMING zoom | ON_BOX]
+Doom struck Zorba down and said the only man who deserved to be called master was Doom himself. Zorba insisted he was king. Doom answered that no one stood above him, and that Zorba had no claim to the crown while Doom lived.
 
-[BEAT 038 | Mighty Avengers (2007) #10 | PAGE TBD_PAGE_PASS | PAST_NEW_YORK_PANEL — Iron Man, the Sentry, and Doctor Doom tumbling out into a retro past era of Marvel history | FRAMING pan | CAPTURE_NEEDED]
-In Mighty Avengers issue ten, the Sentry's accidental blast hurled Iron Man, the Sentry, and Doctor Doom straight backward through time. Stranded in the past with the unstable Sentry teetering on the edge of a catastrophic meltdown, Tony Stark faced a nightmare choice: trust Doctor Doom's genius or risk fracturing the entire timeline.
 
-[BEAT 039 | Mighty Avengers (2007) #10 | PAGE TBD_PAGE_PASS | BAXTER_TIME_MACHINE_PANEL — Iron Man and Doom using Reed's time machine | FRAMING panel_crop | CAPTURE_NEEDED]
-Unable to return the way they had before, they broke into the Baxter Building and used Reed Richards' time machine to get home.
+## Chapter 4: Emperor Doom
 
-[BEAT 040 | Mighty Avengers (2007) #10 | PAGE TBD_PAGE_PASS | BAXTER_BUILDING_HEIST_PANEL — Iron Man and Doctor Doom sneaking through the classic Baxter Building toward Reed's time platform | FRAMING panel_crop | CAPTURE_NEEDED]
-Forced into yet another tense truce, Doom and Stark infiltrated the classic Baxter Building to hijack Reed Richards's own time machine without alerting their younger selves. For Victor, using Reed's hardware to escape the past was almost as galling as working beside Tony Stark.
+[BEAT 034 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 7 | PSYCHO_PRISM_PANEL — Doom shows Namor the Psycho-Prism. | FRAMING pan | ON_BOX]
+In the nineteen eighty-seven graphic novel Emperor Doom, Doom showed Namor a Psycho-Prism powered by a single strand of hair from the Purple Man. He said he now controlled the Purple Man, and that he intended to use a mammoth prism to convince the people of the planet that Victor von Doom was the only logical person to rule the entire world.
 
-[BEAT 041 | Mighty Avengers (2007) #11 | PAGE TBD_PAGE_PASS | DOOM_CUSTODY_PANEL — Doom taken into S.H.I.E.L.D. custody | FRAMING panel_crop | CAPTURE_NEEDED]
-The Avengers eventually overcame Doom and delivered him to S.H.I.E.L.D.
+[BEAT 035 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 9 | NAMOR_LIEUTENANT_PANEL — Namor stands with Doom in his citadel beside a model of Earth; the main Psycho-Prism is not shown. | FRAMING panel_crop | ON_BOX]
+Doom told Namor that exceptionally strong-willed people like Namor, and mechanical beings like the Vision, were immune to the Psycho-Prism. He gave Namor adhesive discs to bring the three stragglers into line, and said he had to oversee the final construction of the large prism. Namor asked if there was really a choice, and accepted the deal for a lasting peace for the undersea world.
 
-[BEAT 042 | Mighty Avengers (2007) #11 | PAGE TBD_PAGE_PASS | DOOM_ARRESTED_PANEL — Doctor Doom led away in heavy S.H.I.E.L.D. restraints after the Avengers overpower him | FRAMING zoom | CAPTURE_NEEDED]
-Back in the present in issue eleven, the Avengers finally overwhelmed Doom in a brutal knock-down brawl and hauled Latveria's monarch away in S.H.I.E.L.D. chains. Yet losing his throne was nothing new to Victor von Doom — years earlier, an even darker betrayal had stripped him of Latveria and handed him an heir.
+[BEAT 036 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 19 | PURPLE_MAN_CAPTURED_PANEL — Purple Man is bound inside Doom's containment chamber. | FRAMING panel_crop | ON_BOX]
+On Doom Island, the Purple Man raged inside his containment chamber and said that if Doom should own the world, the true power belonged to him, and that Doom was just a manipulator. He said Doom used trickery and did not deserve to rule. Doom watched from the controls as Kilgrave demanded to be left alone.
 
-## Chapter 4: The Lost Throne and Kristoff Vernard
+[BEAT 037 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 19 | PURPLE_MAN_PANEL — Doom removes his mask before the imprisoned Purple Man. | FRAMING panel_crop | ON_BOX]
+Doom said he was removing his mask, because the circuitry within it shielded him from Kilgrave's power, and that he was totally vulnerable. He stood unmasked before the imprisoned Purple Man. The test of wills was about to begin without the mask's protection.
 
-[BEAT 043 | Fantastic Four (1961) #200 | PAGE TBD_PAGE_PASS | DOOM_CLONE_PANEL — Doom lamenting over the death of his clone | FRAMING zoom | CAPTURE_NEEDED]
-But long before that, Doom had lost and regained his own throne, and he had tasted the power of a god.
+[BEAT 038 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 19 | DOOM_RESISTS_KILLGRAVE_PANEL — Doom, with his face uncovered, resists Killgrave's commands at close range. | FRAMING zoom | ON_BOX]
+Kilgrave ordered Doom to release him, then ordered him to kill himself. Doom refused, and Kilgrave cried that it was impossible, because no one had a will that strong. Doom asked who deserved to rule, and Kilgrave could not break him.
 
-[BEAT 044 | Fantastic Four (1961) #200 | PAGE 35 | DOOM_DEFEATED_PANEL — Doom losing his throne to Zorba with the Fantastic Four | FRAMING panel_crop | ON_BOX | OLD b053]
-Back in Latveria, the throne Victor had taken from the Baron did not stay his. In Fantastic Four issue two hundred, Doom was defeated, his mind broke, and Prince Zorba, heir to the old royal line, became king.
+[BEAT 039 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 24 | ACTIVATION_PANEL — Doom activates the Psycho-Prism before the Avengers. | FRAMING zoom | ON_BOX]
+The Avengers entered the chamber on Doom's island, and Doom greeted them and said he wanted them there to witness his ultimate triumph. He said his greatest invention was finally complete. He threw the switch before they could stop him, and the machine slammed down.
 
-[BEAT 045 | Fantastic Four (1961) #200 | PAGE TBD_PAGE_PASS | ZORBA_REBELLION_PANEL — Prince Zorba leading Latverian rebels through the streets of Doomstadt against Doom's rule | FRAMING pan | CAPTURE_NEEDED]
-In Fantastic Four issue two hundred, Prince Zorba — the exiled heir of the old royal family Doom had overthrown years earlier — returned to Latveria to ignite a full-scale revolution. Backed by the Fantastic Four, Zorba pushed all the way to the doors of Castle Doom.
+[BEAT 040 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 25 | PRISM_BROADCAST_PANEL — The Psycho-Prism erupts with purple energy that spreads across the globe as the Avengers depart. | FRAMING panel_crop | ON_BOX]
+The Psycho-Prism erupted, and Doom told the Avengers they were too late: the Purple Man's power, controlled through Doom's armor circuitry, was already permeating the atmosphere above, and the confused heroes agreed to leave. Mr. Kranstein said the prism worked and that they would now destroy the world's governments, and Doom answered that Kranstein had no imagination whatsoever.
 
-[BEAT 046 | Fantastic Four (1961) #200 | PAGE TBD_PAGE_PASS | CLONE_BETRAYAL_PANEL — Doom with the remains of his clone | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom's plan had been to leave a clone as a puppet successor on the Latverian throne to appease the United Nations, but the clone betrayed him, and Doom killed it.
+[BEAT 041 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 26 | UN_PANEL — Doom addresses the United Nations and is acclaimed Emperor of the Earth. | FRAMING panel_crop | ON_BOX]
+Two days later, Doctor Doom of Latveria was presented to the General Assembly of the United Nations. Delegates said the world was in chaos and asked for an emperor of the Earth, and they raised their hands in support. Doom accepted, and he told Namor that his help would not be needed any more that day.
 
-[BEAT 047 | Fantastic Four (1961) #200 | PAGE TBD_PAGE_PASS | VORTEX_PANEL — Doom's vortex machine creating a tornado against the rebels | FRAMING pan | CAPTURE_NEEDED]
-When rebels rose up, Doom answered with his vortex machine, creating a massive tornado.
+[BEAT 042 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 28 | UTOPIA_UNDER_DOOM_PANEL — Soldiers surrender their weapons; people harvest food and travel peacefully under Doom. | FRAMING pan | ON_BOX]
+Under Doom, Russian troops began an unconditional withdrawal, Ethiopia redistributed land, and the rule of South Africa was turned over to its majority. The stock market rose, interest rates fell, and crime and hunger dwindled. Armies began to disband, and missiles were turned to peaceful uses.
 
-[BEAT 048 | Fantastic Four (1961) #200 | PAGE TBD_PAGE_PASS | UN_STATUE_PANEL — Doom's statue hypnotizing the United Nations | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom sent a statue to the United Nations that hypnotized the delegates, while Reed confronted him in his castle in upstate New York.
+[BEAT 043 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 29 | WONDER_MAN_WAKES_PANEL — Simon Williams emerges from the isolation tank and learns that an emperor now rules. | FRAMING panel_crop | ON_BOX]
+Weeks later, Simon Williams emerged from the isolation tank, groggy, and wondered where everybody was. He thought someone would be there to welcome him back to the land of the living. Tony Stark greeted him, and Simon heard talk of the Emperor's private transport and asked about the Emperor.
 
-[BEAT 049 | Fantastic Four (1961) #200 | PAGE TBD_PAGE_PASS | REED_VS_DOOM_FISTFIGHT_PANEL — Reed Richards and Doctor Doom trading bare-knuckle blows after Doom's armor shorts out | FRAMING panel_crop | CAPTURE_NEEDED]
-Inside the castle, Reed Richards neutralized Doom's armor systems, stripping the dictator down to a desperate, brutal fistfight. Without force fields or gauntlet blasts to hide behind, Victor von Doom fought on pure hatred alone.
+[BEAT 044 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 30 | WONDER_MAN_PANEL — Wonder Man returns to the Avengers and discovers their submission to Doom. | FRAMING pan | ON_BOX]
+Wonder Man found Captain America and the others renovating the compound. The Wasp said she was polishing the filigree, and Captain America said Jan was redecorating and that he had been brought in to supervise. The Wasp added that the Emperor had chosen the compound for his winter home, and Wonder Man told Tigra he had to talk to her.
 
-[BEAT 050 | Fantastic Four (1961) #200 | PAGE TBD_PAGE_PASS | MIRROR_ROOM_PANEL — Unmasked Doom seeing his reflection in the mirrors | FRAMING zoom | CAPTURE_NEEDED]
-Reed disabled Doom's armor and the fight became a fistfight. Then Reed removed Doom's mask, and Doom saw his reflection in thousands of mirrors.
+[BEAT 045 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 44 | WONDER_MAN_FREES_AVENGERS_PANEL — Wonder Man uses an electric shock to free Captain America from Doom's conditioning. | FRAMING pan | ON_BOX]
+Wonder Man showed Captain America history tapes and told him the tapes were reality, and that Doom was a dictator and a maniac. Cap fought the conditioning, shouting that it could not be, then broke free and cried out. He gasped Doom's name, and Wonder Man said he had got him to stop.
 
-[BEAT 051 | Fantastic Four (1961) #200 | PAGE TBD_PAGE_PASS | MASKLESS_DOOM_SCREAM_PANEL — Doom recoiling in primal agony as Reed forces him to look at his own scarred reflection | FRAMING zoom | CAPTURE_NEEDED]
-When Reed tore off the iron mask and forced Doom to look at his own scarred face inside a hypnotic mirror trap, Victor's mind snapped under the horror of his own vanity. Defeated and catatonic, Doom lost his crown on the spot.
+[BEAT 046 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 57 | NAMOR_TURNS_PANEL — Namor attacks Doom's guards after learning of Doom's betrayal. | FRAMING panel_crop | ON_BOX]
+The small crystal around Namor's neck was shattered, but he was still under Doom's control because he was too near the big prism. The Avengers fought Doom's purple guards down the corridor toward the Psycho-Prism. They broke into the chamber, and another Avenger shouted that Namor had Jan.
 
-[BEAT 052 | Fantastic Four (1961) #200 | PAGE TBD_PAGE_PASS | ZORBA_EPILOGUE_PANEL — Zorba promising democracy for Latveria | FRAMING panel_crop | CAPTURE_NEEDED]
-In the epilogue, Zorba promised to turn Latveria into a democracy.
+[BEAT 047 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 60 | NAMOR_DESTROYS_PRISM_PANEL — Namor smashes the Psycho-Prism. | FRAMING panel_crop | ON_BOX]
+Doom considered whether it would be wiser to let fate decide. Namor smashed the Psycho-Prism, shouting that Doom had made a fool of him, of Atlantis, and of the world. The Purple Man said Doom's tyranny would not be allowed to continue.
 
-[BEAT 053 | Fantastic Four (1961) #247 | PAGE TBD_PAGE_PASS | ZORBA_TYRANNY_PANEL — Starving Latverian citizens cowering beneath Zorba's ruthless Servo-Guards in ruined streets | FRAMING pan | CAPTURE_NEEDED]
-Yet Prince Zorba's promised democracy rotted into something far worse than Doom's iron order. By Fantastic Four issue two hundred forty-seven, Zorba had driven Latveria into poverty, starvation, and martial law, unleashing brutal Servo-Guards to crush anyone who complained.
+[BEAT 048 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 60 | PURPLE_MAN_SHATTERED_GLASS_PANEL — The Purple Man is hurled through the breaking glass as the Psycho-Prism shatters. | FRAMING zoom | ON_BOX]
+As the prism broke apart, the Purple Man was thrown through the glass and cried out, asking what was happening.
 
-[BEAT 054 | Fantastic Four (1961) #247 | PAGE 5 | KRISTOFF_MOTHER_PANEL — Kristoff and his mother kneeling before Doom in Latveria | FRAMING pan | ON_BOX | OLD b054]
-When Doom returned in issue two hundred forty-seven, he brought the Fantastic Four to see Zorba's martial law. A Latverian woman and her young son, Kristoff, told them how the country had suffered.
+[BEAT 049 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 61 | AVENGERS_DOUBT_PANEL — Conflict resumes around the world as the Psycho-Prism shatters; the Avengers are not shown watching news reports. | FRAMING pan | ON_BOX]
+As the purple light faded and the shards fell, old conflicts resumed around the world. Troops were ordered to return to Kabul, the old order returned in Johannesburg, and gang members in Los Angeles rejected Doom's orders. In Washington, an officer ordered the missiles put back and armed at once.
 
-[BEAT 055 | Fantastic Four (1961) #247 | PAGE TBD_PAGE_PASS | MOTHER_PLEA_PANEL — A desperate Latverian mother and her young son Kristoff kneeling before Doctor Doom in the street | FRAMING panel_crop | CAPTURE_NEEDED]
-Walking through the ruined capital beside the stunned Fantastic Four, Doom was approached by a terrified Latverian mother clutching her young son, Kristoff Vernard. She begged Victor to save her country from Zorba's madness.
+[BEAT 050 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 62 | AVENGERS_AFTERMATH_PANEL — The Avengers discuss the world after the Psycho-Prism's destruction. | FRAMING panel_crop | ON_BOX]
+On Doom Island, the heroes gathered in the flooded aftermath, and Namor said the threat of the Psycho-Prism could never be repeated. Captain America slipped away from the others, hoping to surprise Doom before he escaped.
 
-[BEAT 056 | Fantastic Four (1961) #247 | PAGE 9 | MOTHER_KILLED_PANEL — Zorba's Servo-Mech killing Kristoff's mother as Kristoff and Doom look on | FRAMING panel_crop | ON_BOX | OLD b055]
-Doom promised the woman his protection. Moments later, one of Zorba's robots shot her dead in front of her son.
 
-[BEAT 057 | Fantastic Four (1961) #247 | PAGE TBD_PAGE_PASS | DOOM_RAGE_OVER_MOTHER_PANEL — Doctor Doom standing rigid over the slain woman while young Kristoff weeps beside her | FRAMING zoom | CAPTURE_NEEDED]
-When Zorba's robot gunned the woman down right in front of Doom's eyes — seconds after Victor had sworn to protect her — Doom's fury turned ice-cold. Nobody broke a promise made by Doctor Doom.
+## Chapter 5: The Venom Bomb and the Mighty Avengers
 
-[BEAT 058 | Fantastic Four (1961) #247 | PAGE 21 | ZORBA_CONFRONTATION_PANEL — Doom overpowering Prince Zorba inside Castle Doom | FRAMING zoom | ON_BOX | OLD b056]
-Doom freed Boris from Zorba's prison and overpowered the prince inside the castle. The orphan who had lost his own parents to a tyrant had now watched history repeat itself.
+[BEAT 051 | Mighty Avengers (2007) #8 | PAGE 4 | SYMBIOTE_INVASION_PANEL — Symbiote-infected people swarm a New York street. | FRAMING pan | ON_BOX]
+In Mighty Avengers issue eight, symbiote-infected people swarmed Seventh Avenue in Manhattan. Iron Man's armor counted twelve thousand, nine hundred and forty-three symbiote entities and warned that data retrieval was underway. The Avengers Initiative team stood surrounded as the street filled with the infected.
 
-[BEAT 059 | Fantastic Four (1961) #247 | PAGE TBD_PAGE_PASS | DOOM_RECLAIMS_CROWN_PANEL — Latverian citizens cheering as Doctor Doom steps back onto Castle Doom's balcony | FRAMING full_page | CAPTURE_NEEDED]
-Doom tore through Zorba's guards, freed his loyal confidant Boris, and reclaimed the throne while Latveria's citizens wept with relief to have their tyrant back. Even the Fantastic Four had to leave in silence, realizing Latveria had chosen Doom's order over Zorba's chaos.
+[BEAT 052 | Mighty Avengers (2007) #8 | PAGE 9 | VENOM_BOMB_MANHATTAN_PANEL — Symbiotes spread through New York City; the initial rain of symbiotes is not shown. | FRAMING panel_crop | ON_BOX]
+The symbiotes spread through New York, and Iron Man told Carol Danvers this was not an enemy invasion, but the people of New York themselves. He told the team not to fight them hand to hand and to keep the damage down, while she said they needed a cure.
 
-[BEAT 060 | Fantastic Four (1961) #258 | PAGE 12 | KRISTOFF_WARD_PANEL — Kristoff beside Doom as Doom's ward in Latveria | FRAMING panel_crop | ON_BOX | OLD b057]
-Doom took Kristoff in as his ward. But another force was already gathering the world's heroes and villains, and Doom would learn there how it felt to hold the power of a god.
+[BEAT 053 | Mighty Avengers (2007) #8 | PAGE 17 | WASP_GIANT_PANEL — Avengers battling a crowd of symbiote-infected New Yorkers. | FRAMING pan | ON_BOX]
+The Avengers battled a crowd of symbiote-infected New Yorkers among the towers. When the attack broke, the victims stood dazed in the rubble, asking what they were, and a child cried out for her mother. The city had been turned against itself, and the heroes still had to find who was behind it.
 
-[BEAT 061 | Fantastic Four (1961) #258 | PAGE TBD_PAGE_PASS | KRISTOFF_PANEL — Doom with the young Kristoff | FRAMING zoom | CAPTURE_NEEDED]
-Kristoff would carry Doom's memories and one day rule Latveria in his place. But first, a being from beyond the stars was about to gather Earth's heroes and villains.
+[BEAT 054 | Mighty Avengers (2007) #8 | PAGE 22 | AVENGERS_INVADE_PANEL — Avengers and military aircraft head toward Latveria. | FRAMING pan | ON_BOX]
+The Sentry, Iron Man, the Wasp, Wonder Man, and military aircraft flew toward the next fight, heading for Latveria. The strike force crossed the sky after the symbiote attack on Manhattan. Doom's country was the next target.
 
-[BEAT 062 | Fantastic Four (1961) #258 | PAGE TBD_PAGE_PASS | KRISTOFF_TRAINING_PANEL — Young Kristoff Vernard studying beneath Doctor Doom's watchful gaze in Castle Doom | FRAMING panel_crop | CAPTURE_NEEDED]
-Adopting orphaned Kristoff Vernard as his ward and future heir, Doom began imprinting his own genius, discipline, and memories into the boy's mind. Yet ruling one small European kingdom was never the ceiling of Victor von Doom's ambition.
+[BEAT 055 | Mighty Avengers (2007) #9 | PAGE 7 | AVENGERS_INVADE_LATVERIA_PANEL — The Avengers and an air force approach Castle Doom. | FRAMING panel_crop | ON_BOX]
+In Mighty Avengers issue nine, the Avengers and an air force approached Castle Doom in the mountains. Someone called for Ares, and Ares told the women inside that they might want to step outside. A flaming figure streaked toward the castle wall, and an explosion struck the fortress.
 
-## Chapter 5: Emperor Doom — Conquering Earth
+[BEAT 056 | Mighty Avengers (2007) #9 | PAGE 10 | CASTLE_DOOM_BATTLE_PANEL — Ares, Ms. Marvel, and the Avengers battle Doom's robotic army at the castle walls; not clearly inside the fortress. | FRAMING panel_crop | ON_BOX]
+Ares, Ms. Marvel, Spider-Woman, and the Avengers battled a swarm of purple robots and giant stone figures at the castle walls. Doom's robotic army met the invaders outside the fortress, and the fight for Latveria was underway at the walls.
 
-[BEAT 063 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 7 | PSYCHO_PRISM_PANEL — Doom showing Namor the Psycho-Prism | FRAMING pan | ON_BOX | OLD b067]
-In the nineteen eighty-seven graphic novel Emperor Doom, Victor tried a different kind of conquest. He built a machine called the Psycho-Prism, powered by a single hair from the mind-controlling Purple Man.
+[BEAT 057 | Mighty Avengers (2007) #10 | PAGE 8 | PAST_NEW_YORK_PANEL — Iron Man and Doctor Doom realize they are in the past after the time-platform accident. | FRAMING pan | ON_BOX]
+In Mighty Avengers issue ten, Iron Man and Doctor Doom emerged from a time field, and Iron Man demanded to know what Doom had done with the time platform. Doom accused him of destroying his castle and invading his homeland. They realized Avengers Tower was gone and Times Square looked old, and Doom warned that he would stop Iron Man from altering history.
 
-[BEAT 064 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | PURPLE_MAN_CAPTURED_PANEL — Zebediah Killgrave, the Purple Man, bound inside Doom's gleaming steel containment chamber | FRAMING panel_crop | CAPTURE_NEEDED]
-Doctor Doom abducted Zebediah Killgrave — the villain known as the Purple Man, whose pheromones could force anyone within earshot to obey his every word. Rather than killing Killgrave, Doom saw a scientific shortcut to ruling seven billion minds at once.
+[BEAT 058 | Mighty Avengers (2007) #10 | PAGE 17 | BAXTER_BUILDING_HEIST_PANEL — Iron Man and Doom move through the building toward the time platform. | FRAMING panel_crop | ON_BOX]
+Iron Man and Doom moved through the building toward the time platform. Iron Man told Doom to set the fields on the platform and get them out of here. Iron Man warned Doom not to touch anything or use his armor, or Bob would fold the armor in half with him inside.
 
-[BEAT 065 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 19 | PURPLE_MAN_PANEL — Doom unmasked before the imprisoned Purple Man | FRAMING panel_crop | ON_BOX | OLD b068]
-Purple Man was imprisoned at the center of a giant version of the machine. Doom removed his mask in front of him to prove that his own will could not be controlled.
+[BEAT 059 | Mighty Avengers (2007) #10 | PAGE 18 | BAXTER_TIME_MACHINE_PANEL — Iron Man, the Sentry, and Doom activate the time platform to return. | FRAMING panel_crop | ON_BOX]
+Iron Man, the Sentry, and Doom activated the time platform to return, and the figures on it agreed that these were the time and coordinates they had left from. Iron Man said that when they got back, Doom would be under arrest for crimes against humanity, and Doom answered that he did not honor that authority. The flux completed, and Iron Man said, oh no.
 
-[BEAT 066 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | DOOM_RESISTS_KILLGRAVE_PANEL — Maskless Doctor Doom staring down Killgrave at point-blank range, shrugging off his mind control | FRAMING zoom | CAPTURE_NEEDED]
-To prove his absolute superiority before throwing the switch, Doom removed his helmet and stood inches from the Purple Man's face. Killgrave screamed commands at full power, yet Victor von Doom's sheer willpower shrugged off the mind control without blinking.
+[BEAT 060 | Mighty Avengers (2007) #11 | PAGE 20 | DOOM_CUSTODY_PANEL — News report aboard the S.H.I.E.L.D. Helicarrier announcing Doom was taken into custody; the arrest itself is not shown. | FRAMING panel_crop | ON_BOX]
+In Mighty Avengers issue eleven, a news report aboard the S.H.I.E.L.D. Helicarrier announced that Victor von Doom had been arrested for terrorist crimes against humanity and was held in an undisclosed location. Maria Hill congratulated the team, but Tony said Doom had tricked him and set himself back before them, so the reported arrest was not a clean win.
 
-[BEAT 067 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | NAMOR_LIEUTENANT_PANEL — Namor standing beside Doctor Doom inside his island citadel as the Psycho-Prism hums | FRAMING panel_crop | CAPTURE_NEEDED]
-Knowing that a handful of telepaths and armored beings might resist the broadcast, Doom recruited his old ally Namor the Sub-Mariner as his personal enforcer to handle anyone who stayed immune.
-
-[BEAT 068 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 24 | ACTIVATION_PANEL — Doom activating the giant Psycho-Prism before the Avengers | FRAMING zoom | ON_BOX | OLD b069]
-The Avengers stormed his island hideout, but Doom let them watch as he switched the giant Psycho-Prism on. The heroes forgot why they had come and left.
-
-[BEAT 069 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | PRISM_BROADCAST_PANEL — A blinding violet wave sweeping outward from Doom's island satellite across the entire Earth | FRAMING full_page | CAPTURE_NEEDED]
-As the Avengers burst into his island stronghold, Doom did not even bother fighting them. He calmly activated the colossal Psycho-Prism, beaming Killgrave's amplified will across every continent on Earth until even the Avengers lowered their weapons and bowed.
-
-[BEAT 070 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 26 | UN_PANEL — Doom addressing world leaders at the United Nations | FRAMING panel_crop | ON_BOX | OLD b070]
-Two days later, the world's leaders unanimously made Doom Emperor of the Earth. Under his control, wars, famine, and crime ended — but no one could choose to disobey him.
-
-[BEAT 071 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | UTOPIA_UNDER_DOOM_PANEL — Peaceful cities across Earth dismantling weapons, ending famine, and raising emerald banners of Doom | FRAMING pan | CAPTURE_NEEDED]
-What happened next shook the moral foundation of the Marvel Universe. Under Emperor Doom, every war stopped overnight, nuclear arsenals were dismantled, famine vanished, and global poverty collapsed under Victor's ruthless efficiency.
-
-[BEAT 072 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | DOOM_BORED_THRONE_PANEL — Emperor Doom slumped silently on his global throne, staring at peace reports with hollow dissatisfaction | FRAMING zoom | CAPTURE_NEEDED]
-Yet inside his palace, Victor von Doom began to discover a strange, hollow truth. Ruling a planet that could not fight back, argue, or challenge his intellect gave him zero joy — conquest without struggle was merely administration.
-
-## Chapter 6: The Price of a Free World
-
-[BEAT 073 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 30 | WONDER_MAN_PANEL — Wonder Man emerging to discover Doom's rule | FRAMING pan | ON_BOX | OLD b071]
-One Avenger had missed the signal. Wonder Man emerged from a thirty-day experiment, realized what had happened, and helped free Captain America and other heroes from the spell.
-
-[BEAT 074 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | WONDER_MAN_WAKES_PANEL — Simon Williams stepping out of a sealed isolation chamber into a strangely obedient world | FRAMING panel_crop | CAPTURE_NEEDED]
-Only one Avenger had escaped the Psycho-Prism's signal: Wonder Man, Simon Williams, who had been sealed inside a thirty-day sensory deprivation tank during the broadcast. Stepping outside into a world smiling blankly beneath Doom's banners, Simon realized humanity's free will had been stolen.
-
-[BEAT 075 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | WONDER_MAN_FREES_AVENGERS_PANEL — Wonder Man breaking Captain America, Wasp, and Hawkeye free from Doom's conditioning | FRAMING pan | CAPTURE_NEEDED]
-Working quietly from the shadows, Wonder Man managed to break the mental hold over a small strike team of Avengers, including Captain America, Iron Man, Hawkeye, and the Wasp. Even knowing the world was peaceful under Doom, Steve Rogers refused to accept a utopia built on slavery.
-
-[BEAT 076 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | NAMOR_TURNS_PANEL — Namor clashing furiously with Doom's forces after realizing Victor betrayed their terms | FRAMING panel_crop | CAPTURE_NEEDED]
-Meanwhile, Namor discovered that Doom's absolute global order left no room for an independent Atlantis either. Furious at Doom's betrayal, the Sub-Mariner joined the Avengers' final raid straight into the heart of the Psycho-Prism island.
-
-[BEAT 077 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 60 | NAMOR_DESTROYS_PRISM_PANEL — Namor destroying the Psycho-Prism | FRAMING panel_crop | ON_BOX | OLD b072]
-Namor, whom Doom had betrayed, destroyed the Psycho-Prism, and the world returned to normal. Doom escaped, still unable to win the one thing that mattered most: his mother's freedom.
-
-[BEAT 078 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | DOOM_LETS_PRISM_FALL_PANEL — Doctor Doom standing calmly with folded arms as the Psycho-Prism shatters in blinding light | FRAMING zoom | CAPTURE_NEEDED]
-When Namor smashed the giant Psycho-Prism and broke the Purple Man's signal forever, Doctor Doom had dozens of fail-safes that could have slaughtered the heroes on the spot. Instead, bored by effortless victory, Victor von Doom simply let his global empire shatter.
-
-[BEAT 079 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 62 | AVENGERS_AFTERMATH_PANEL — The Avengers discussing the world after Doom's Psycho-Prism is destroyed | FRAMING panel_crop | ON_BOX | OLD b073]
-The Avengers were left arguing over whether freeing everyone had been the right choice, because Doom's peace had been real. Doom himself had grown bored with ruling, and one unresolved mission still waited for him in Hell.
-
-[BEAT 080 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | AVENGERS_DOUBT_PANEL — Captain America and the Avengers staring grimly at news reports of wars and riots resuming across Earth | FRAMING pan | CAPTURE_NEEDED]
-Within hours, old borders closed, armies mobilized again, and the world's hatreds roared back to life. Standing amid the ruins of Doom's palace, the Avengers were left haunted by a question Victor had planted in their minds: had they saved humanity, or doomed it back to chaos?
-
-[BEAT 081 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | DOOM_ALONE_PANEL — Doom alone after the fall of his empire | FRAMING zoom | CAPTURE_NEEDED]
-Doom had ruled the world, and he had been a god. But the one soul he could never free was still waiting in Hell.
 
 ## Handoff to Origin Episode 6
 
-[BEAT 082 | Fantastic Four (1961) #57 | PAGE TBD_PAGE_PASS | SURFER_POWER_THEFT_PANEL — Doctor Doom draining the Power Cosmic from the Silver Surfer | FRAMING zoom | CAPTURE_NEEDED]
-Next: ruling Earth was never enough for Victor von Doom — from stealing the Silver Surfer's Power Cosmic to seizing the Beyonder's omnipotence in the original Secret Wars.
+[BEAT 061 | Fantastic Four (1961) #57 | PAGE 15 | SURFER_POWER_THEFT_PANEL — Doom drains the Silver Surfer's cosmic power into himself with his machine. | FRAMING zoom | ON_BOX]
+Next: Doctor Doom steals the Silver Surfer's Power Cosmic.
