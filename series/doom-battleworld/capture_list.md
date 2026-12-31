@@ -105,8 +105,8 @@ All 31 capture requests in sections 1–8 are preserved.
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
 - **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 959
-- **On-box verified / locked pages:** 166 (including 27/31 beats from sections 1–8 locked via V&A `ep01_doom/capture_map.jsonl`, plus locked captures and verified Secret Wars 2015 pages)
-- **Total beats still needing Marvel Comics App capture:** 793 (4 in sections 1–8 + 789 across 102 issues below)
+- **On-box verified / locked pages:** 165 (including 27/31 beats from sections 1–8 locked via V&A `ep01_doom/capture_map.jsonl`, plus locked captures and verified Secret Wars 2015 pages)
+- **Total beats still needing Marvel Comics App capture:** 794 (4 in sections 1–8 + 790 across 102 issues below)
 - **Ep 1 continuity lock:** All 31 requests in sections 1–8 above remain untouched and unrenumbered.
 
 ### Capture Summary by Episode
@@ -121,7 +121,7 @@ All 31 capture requests in sections 1–8 are preserved.
 | 06 | Origin Episode 6 | fully narrated | 63 | 15 | 48 |
 | 07 | Origin Episode 7 | fully narrated | 38 | 4 | 34 |
 | 08 | Origin Episode 8 | fully narrated | 43 | 6 | 37 |
-| 09 | Origin Episode 9 | fully narrated | 98 | 12 | 86 |
+| 09 | Origin Episode 9 | fully narrated | 98 | 11 | 87 |
 | 10 | Origin Episode 10 (origin finale) | fully narrated | 79 | 53 | 26 |
 | 11 | Episode 11 (Side Quest) | fully narrated | 70 | 13 | 57 |
 
@@ -1059,11 +1059,12 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 10 (origin finale), Beat 071** (Chapter 8: Facing the Beyonders) — new: FINAL_EXPLOSION_PANEL — Strange, Molecule Man, and Doom leaning forward wide-eyed; huge pink, white, and purple explosion — framing: panel_crop — page: 32
   - **Origin Episode 10 (origin finale), Beat 072** (Chapter 8: Facing the Beyonders) — new: AFTER_EXPLOSION_WHITE_PANEL — Strange shielding himself from light; Molecule Man staring; Doom's eyes; blank white final panel — framing: panel_crop — page: 33
 
-## 98. New Avengers (2013) #6 (24 beats)
+## 98. New Avengers (2013) #6 (25 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #6
   - **Origin Episode 8, Beat 043** (Handoff to Origin Episode 9) — new: LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 9, Beat 001** (Cold Open) — new: LATVERIA_BLUE_PLANET_PANEL — Large upper panel: Latverian castle beneath an enormous dark blue planet — framing: pan — page: 9
   - **Origin Episode 9, Beat 002** (Cold Open) — new: BRONZE_SOLDIERS_PANEL — Large bottom panel: bronze-armored soldiers leaping over the castle walls — framing: panel_crop — page: 10
+  - **Origin Episode 9, Beat 003** (Cold Open) — old b104: YELLOW_STREAKS_PANEL — Middle panel: yellow streaks crossing the sky beside the dark planet — framing: panel_crop — page: 14
   - **Origin Episode 9, Beat 004** (Chapter 1: Blue Hell over Latveria) — new: TETHERED_BLACK_SWAN_PANEL — Dark stone corridor: Reed Richards, Black Swan on a cable, and Iron Man — framing: panel_crop — page: 5
   - **Origin Episode 9, Beat 005** (Chapter 1: Blue Hell over Latveria) — new: ANTIMATTER_DEVICE_PANEL — Laboratory panels: Black Swan gesturing toward the tall cylindrical machine before the assembled heroes — framing: panel_crop — page: 6
   - **Origin Episode 9, Beat 006** (Chapter 1: Blue Hell over Latveria) — new: ILLUMINATI_PLATFORM_PANEL — Circular platform before the machine, followed by the yellow-white burst — framing: panel_crop — page: 7
@@ -1233,29 +1234,10 @@ All 31 capture requests in sections 1–8 are preserved.
 
 - **Origin Episode 6, Beat 018** (old b042) — Fantastic Four (1961) #60, page 21 — BOTTOM_MIDDLE_AND_BOTTOM_RIGHT_PANELS — Middle-right panel shows the Thing falling free; bottom panels show the Fantastic Four watching the empty surfboard return toward the castle — ON BOX: `../ep01_doom/pages/fantastic-four-1961-060/BARRIER_PANEL_p21.webp` (relative to `origin06_first_godhood/`)
 - **Origin Episode 6, Beat 027** (old b061) — Marvel Super Heroes Secret Wars (1984) #1, page 21 — MIDDLE_PANEL — Captain America leads the heroes as they react to the downed ship and set off to inspect the debris — ON BOX: `../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-01/KANG_SHOOTS_DOOM_PANEL_p21.webp` (relative to `origin06_first_godhood/`)
-- **Origin Episode 8, Beat 003** (old b085) — Fantastic Four (1998) #54, page 21 — BOTTOM_LEFT_PANEL — Doom holds newborn Valeria and places her under his royal protection — ON BOX: `../ep01_doom/pages/fantastic-four-1998-054/VALERIA_BIRTH_PANEL_p21.webp` (relative to `origin08_doomworld/`)
+- **Origin Episode 8, Beat 003** (old b085) — Fantastic Four (1961) #611, page 21 — MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp` (relative to `origin08_doomworld/`)
 - **Origin Episode 8, Beat 016** (old b099) — Fantastic Four (1961) #258, page 12 — BOTTOM_LEFT_PANEL — Young Kristoff in a red robe stands beside seated Doom in Doom's library — ON BOX: `../ep01_doom/pages/fantastic-four-1961-258/KRISTOFF_WARD_PANEL_p12.webp` (relative to `origin08_doomworld/`)
-- **Origin Episode 9, Beat 003** (old b104) — Secret Wars (2015) #1, page 35 — THIRD_PANEL — The two Earths shattering as they collide — ON BOX: `../../secret-wars-2015-issue01/panels/raw_pages/page_35.png` (relative to `origin09_rabum_alal/`)
+- **Origin Episode 9, Beat 003** (old b104) — New Avengers (2013) #6, page 14 — YELLOW_STREAKS_PANEL — Middle panel: yellow streaks crossing the sky beside the dark planet — ON BOX: `None` (relative to `origin09_rabum_alal/`)
 
-
-## Appendix: Trimmed Fallback for Origin Episode 10
-
-This optional fallback applies only if Visuals & Animation can capture just 10 of the 26 outstanding New Avengers (2013) #33 pages. The main plan remains to capture all 26 pages; current beats are unchanged. Each selected page retains the beat listed first without changes. To keep every fallback beat visually accurate, cut the other beats in that row, or rewrite them in a separate edit to describe only the selected page.
-
-| New Avengers (2013) #33 | Retain unchanged | Replace or cut | Scene |
-|---|---|---|---|
-| p6 | b046 | b047–b048 | Doom and Molecule Man travel back toward the beginning |
-| p9 | b049 | b050–b051 | Another Molecule Man disperses into particles |
-| p12 | b052 | — | The pair reaches the Library of Worlds |
-| p13 | b053 | b054 | Alternate versions of Doom and Molecule Man |
-| p15 | b055 | b056 | Doom becomes the knife |
-| p19 | b059 | b057–b058, b060 | The Black Swans gather |
-| p23 | b063 | b061–b062, b064 | Doctor Strange questions Doom |
-| p28 | b068 | b066 | Doom answers the Beyonders |
-| p30 | b069 | b067, b070 | Doom, Strange, and Molecule Man face the rupture |
-| p32 | b071 | b072 | The explosion |
-
-Retain the existing on-box pages, including New Avengers (2013) #33 pp. 5 and 25, the Secret Wars (2015) #1 pages, and the ending on Secret Wars (2015) #1 p. 4.
 
 ## Appendix: Trimmed Fallback for Origin Episode 10
 

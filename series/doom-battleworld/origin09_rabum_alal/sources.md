@@ -21,7 +21,6 @@ Every scene in Origin Episode 9 is verified against published Marvel Comics cont
 - [../page_reads/new_avengers_2013_30.md](../page_reads/new_avengers_2013_30.md) — New Avengers (2013) #30, pp. 5–24: Hank Pym's account of the Beyonders destroying cosmic beings and the golden embodiment of the multiverse.
 - [../page_reads/new_avengers_2013_31.md](../page_reads/new_avengers_2013_31.md) — New Avengers (2013) #31, pp. 5–23: the Black Priests at the Library of Worlds, Strange's betrayal, his capture, and Doom's confirmation that he is Rabum Alal.
 - [../page_reads/new_avengers_2013_33.md](../page_reads/new_avengers_2013_33.md) — New Avengers (2013) #33, pp. 5–33: Doom and Molecule Man.
-- [../page_reads/secret_wars_2015_01.md](../page_reads/secret_wars_2015_01.md) — Secret Wars (2015) #1, p. 35: the two Earths colliding.
 
 - **Resolved Cabal citation:** Doom's line "Doom is no man's second choice" is from *New Avengers* (2013) #24, p. 13, where Doom refuses Namor at dinner: "I THINK NOT." and "DOOM IS NO MAN'S SECOND CHOICE." See [../page_reads/new_avengers_2013_24.md](../page_reads/new_avengers_2013_24.md).
 
@@ -29,7 +28,7 @@ Every scene in Origin Episode 9 is verified against published Marvel Comics cont
 - Old beat b112 (Origin Episode 9, b052) uses [../page_reads/new_avengers_2013_33.md](../page_reads/new_avengers_2013_33.md), p. 14. Episode 9 does not narrate New Avengers (2013) #33, p. 5. Doom reveals himself as Rabum Alal on New Avengers (2013) #31, pp. 22–23.
 
 ## Legacy Capture Replacements
-- Old b104 → b003: original scene unavailable. Rewritten for *Secret Wars (2015) #1*, page 35: THIRD_PANEL — The two Earths shattering as they collide. Image checked on box.
+- Old b104 → b003: original scene unavailable. Rewritten for *New Avengers (2013) #6*, page 14: YELLOW_STREAKS_PANEL — Middle panel: yellow streaks crossing the sky beside the dark planet. [Page read](../page_reads/new_avengers_2013_06.md). Capture shared with Beat 014; the final collision on *Secret Wars (2015) #1*, page 35 remains in Origin Episode 10.
 
 ## Episode 9 Beat Sources — Expansion (Dec 31, 2026)
 - New Avengers (2013) #6, #7, #24, #30, and #31: beats assigned to these issues follow the corresponding page logs linked above.

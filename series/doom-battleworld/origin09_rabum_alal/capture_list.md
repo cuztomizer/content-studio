@@ -2,13 +2,14 @@
 
 - **Status:** fully narrated
 - **Total beats:** 98
-- **Needs capture:** 86
-- **On box:** 12
+- **Needs capture:** 87
+- **On box:** 11
 - **One page per beat:** Capture untouched full-resolution real comic pages from marvelcomicsapp.com. Several beats may use different regions of the same captured page.
 
-## New Avengers (2013) #6 (23 beats)
+## New Avengers (2013) #6 (24 beats)
   - **Beat 001** (Cold Open): LATVERIA_BLUE_PLANET_PANEL — Large upper panel: Latverian castle beneath an enormous dark blue planet — framing: pan — page: 9
   - **Beat 002** (Cold Open): BRONZE_SOLDIERS_PANEL — Large bottom panel: bronze-armored soldiers leaping over the castle walls — framing: panel_crop — page: 10
+  - **Beat 003** (Cold Open) [old b104]: YELLOW_STREAKS_PANEL — Middle panel: yellow streaks crossing the sky beside the dark planet — framing: panel_crop — page: 14
   - **Beat 004** (Chapter 1: Blue Hell over Latveria): TETHERED_BLACK_SWAN_PANEL — Dark stone corridor: Reed Richards, Black Swan on a cable, and Iron Man — framing: panel_crop — page: 5
   - **Beat 005** (Chapter 1: Blue Hell over Latveria): ANTIMATTER_DEVICE_PANEL — Laboratory panels: Black Swan gesturing toward the tall cylindrical machine before the assembled heroes — framing: panel_crop — page: 6
   - **Beat 006** (Chapter 1: Blue Hell over Latveria): ILLUMINATI_PLATFORM_PANEL — Circular platform before the machine, followed by the yellow-white burst — framing: panel_crop — page: 7
@@ -109,7 +110,6 @@
   - **Beat 098** (Chapter 10: The Secret of Rabum Alal): RABUM_ALAL_CONFIRMED_PANEL — Top panels of Doctor Doom facing Strange; middle panel of Doom gesturing toward figures behind him; lower panels of Molecule Man — framing: panel_crop — page: 23
 
 ## Reused / Locked On-Box Pages
-- **Beat 003** (Cold Open) [old b104]: Secret Wars (2015) #1, page 35 — THIRD_PANEL — The two Earths shattering as they collide — framing: panel_crop — ../../secret-wars-2015-issue01/panels/raw_pages/page_35.png
 - **Beat 045** (Chapter 7: The Molecule Man Bombs) [old b106]: Secret Wars (2015) #5, page 10 — MIDDLE_PANEL — Flashback of Doom reaching toward Owen Reece at the end of the old multiverse — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_10.webp
 - **Beat 046** (Chapter 7: The Molecule Man Bombs) [old b107]: Secret Wars (2015) #5, page 11 — TOP_AND_MIDDLE_PANELS — Owen Reece, the Molecule Man, sitting alone in the white chamber — framing: pan — ../../secret-wars-2015-issue05/pages/page_11.webp
 - **Beat 047** (Chapter 7: The Molecule Man Bombs) [old b108]: Secret Wars (2015) #5, page 12 — MIDDLE_PANEL — The white light of the Beyonders emerging beyond the multiverse — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_12.webp

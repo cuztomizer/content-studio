@@ -100,8 +100,8 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 82 | 2,667 | 17.8 min | 25–40 min (30 min) |
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 63 | 1,957 | 13.0 min | 25–40 min (30 min) |
 | **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,290 | 8.6 min | 25–40 min (32 min) |
-| **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 43 | 1,246 | 8.3 min | 25–40 min (30 min) |
-| **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 98 | 2,376 | 15.8 min | 25–40 min (34 min) |
+| **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 43 | 1,243 | 8.3 min | 25–40 min (30 min) |
+| **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 98 | 2,379 | 15.9 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 79 | 1,783 | 11.9 min | 25–40 min (32 min) |
 | — | **Origin Series Total (Ep 01–10)** | — | — | **all 10 fully narrated** | **889** | **26,968** | **179.8 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
@@ -170,7 +170,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 08 — `Doctor Doom & Valeria: Doomworld` *(32 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin08_doomworld/`
 - **ES Title:** `Doctor Doom y Valeria: Doomworld` *(32 chars)*
-- **Runtime:** Currently 43 beats, 1,246 words (8.3 min; 6 beats on box). **Target: ~30 min (~4,500 words).**
+- **Runtime:** Currently 43 beats, 1,243 words (8.3 min; 6 beats on box). **Target: ~30 min (~4,500 words).**
 - **Hook:** Armed with two Infinity Gauntlets and a Parliament of alternate selves, Doctor Doom builds an entire universe — and watches it turn on him.
 - **Planned Chapters & Verified Issues:** Ch 1 Intelligencia & The Broken Mind (*Fall of the Hulks: Alpha* #1 [resolved], *Fantastic Four* #570–572 [resolved: Council of Reeds lobotomizing Dooms], Valeria restoring Uncle Doom; carries old `b085`); Ch 2 Future Foundation & The Mad Celestials (*FF* 2011 #1–16, *Fantastic Four* #600–604 — Doom fighting the Mad Celestials; carries old `b098`–`b100`); Ch 3 Parliament of Doom & Doomworld (*Fantastic Four* #611 — two Infinity Gauntlets, Doom's created universe rebelling; carries old `b101`–`b103`). See `origin08_doomworld/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 09 (*The Secret of Rabum Alal*).
@@ -178,7 +178,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 09 — `Doctor Doom: The Secret of Rabum Alal` *(37 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin09_rabum_alal/`
 - **ES Title:** `Doctor Doom: El Secreto de Rabum Alal` *(37 chars)*
-- **Runtime:** Currently 98 beats, 2,376 words (15.8 min; 12 beats on box). **Target: ~34 min (~5,100 words).**
+- **Runtime:** Currently 98 beats, 2,379 words (15.9 min; 11 beats on box). **Target: ~34 min (~5,100 words).**
 - **Hook:** A dark blue planet hangs over Doom's castle in Latveria, and bronze-armored soldiers pour over the castle walls (*New Avengers* 2013 #6, pp. 9–10).
 - **Chapters & Verified Issues:** Ch 1–3 Blue Hell over Latveria, the destruction of the other world, and the fallen artifact (*New Avengers* 2013 #6, pp. 5–20, 24); Ch 4 Dinner at Castle Doom (*New Avengers* 2013 #7, pp. 13–16); Ch 5–6 Namor's proposal and Doom's laboratory, with the resolved refusal on p. 13: "I THINK NOT." / "DOOM IS NO MAN'S SECOND CHOICE." (*New Avengers* 2013 #24 [resolved], pp. 6–14, 31–35); Ch 7 The Molecule Man Bombs (*Fantastic Four* #20, *Secret Wars* #5, *New Avengers* 2013 #33); Ch 8 Doom's Twenty-Five-Year Campaign (*New Avengers* 2013 #33; *Secret Wars* #5); Ch 9 The Beyonders Kill the Gods (*New Avengers* 2013 #30, pp. 5–24); Ch 10 The Secret of Rabum Alal (*New Avengers* 2013 #31, pp. 5–23). See `origin09_rabum_alal/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 10 (*Doctor Doom vs the Beyonders*), ending on *New Avengers* (2013) #31 p. 23, where Doom confirms to Strange that he is Rabum Alal.

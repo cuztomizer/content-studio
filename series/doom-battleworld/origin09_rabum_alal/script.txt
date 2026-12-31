@@ -1,5 +1,5 @@
 # Origin Episode 9 — Doctor Doom: The Secret of Rabum Alal
-# Status: fully narrated | Beats: 98 | Words: 2376 | Est: 15.8 min @ 150 wpm (Target: 34 min)
+# Status: fully narrated | Beats: 98 | Words: 2379 | Est: 15.9 min @ 150 wpm (Target: 34 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -10,8 +10,8 @@ A dark blue planet filled the sky above Doctor Doom's castle. Another world had 
 [BEAT 002 | New Avengers (2013) #6 | PAGE 10 | BRONZE_SOLDIERS_PANEL — Large bottom panel: bronze-armored soldiers leaping over the castle walls | FRAMING panel_crop | CAPTURE_NEEDED]
 Then bronze-armored soldiers came pouring over the castle walls.
 
-[BEAT 003 | Secret Wars (2015) #1 | PAGE 35 | THIRD_PANEL — The two Earths shattering as they collide | FRAMING panel_crop | ON_BOX | OLD b104]
-Two Earths collided and broke apart. Each such encounter between worlds was called an Incursion.
+[BEAT 003 | New Avengers (2013) #6 | PAGE 14 | YELLOW_STREAKS_PANEL — Middle panel: yellow streaks crossing the sky beside the dark planet | FRAMING panel_crop | CAPTURE_NEEDED | OLD b104]
+Yellow streaks crossed the sky beside the dark planet above Latveria. Such encounters between worlds were called Incursions.
 
 ## Chapter 1: Blue Hell over Latveria
 
