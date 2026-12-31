@@ -714,7 +714,7 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 5, Beat 029** (Chapter 2: The Neuro-Gas Conquest) — new: DOOM_IMMOBILE_PANEL — Doom overcome by his own neuro-gas — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 030** (Chapter 2: The Neuro-Gas Conquest) — new: DOOM_PARALYZED_GAS_PANEL — Doctor Doom standing frozen in blank obedience, waiting for orders from himself — framing: zoom — page: TBD_PAGE_PASS
 
-## 107. X-Men (1963) #145 (20 beats)
+## 107. X-Men (1963) #145 (19 beats)
 - **Search on marvelcomicsapp.com:** X-Men (1963) #145
   - **Origin Episode 4, Beat 002** (Cold Open) — new: STORM_SHELL_PANEL — Storm sealed inside a metal shell — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 4, Beat 003** (Cold Open) — new: DOOM_HOST_PANEL — Doom receiving the X-Men in his castle — framing: panel_crop — page: TBD_PAGE_PASS

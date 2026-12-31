@@ -95,7 +95,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 |---|---|---|---|---|---:|---:|---:|---|
 | **01** | `origin01_doom` | `Doctor Doom: Origin of the King` | 31 | **fully narrated** | 175 | 3,854 | 25.7 min | 25–40 min (27 min) |
 | **02** | `origin02_mephisto_torment` | `Doctor Doom vs Mephisto: Torment` | 32 | **fully narrated** | 98 | 2,935 | 19.6 min | 25–40 min (27 min) |
-| **03** | `origin03_iron_man` | `Doctor Doom vs Iron Man: Camelot` | 32 | **fully narrated** | 91 | 2,171 | 14.5 min | 25–40 min (26 min) |
+| **03** | `origin03_iron_man` | `Doctor Doom vs Iron Man: Camelot` | 32 | **fully narrated** | 91 | 2,481 | 16.5 min | 25–40 min (26 min) |
 | **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 108 | 3,702 | 24.7 min | 25–40 min (28 min) |
 | **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 82 | 2,667 | 17.8 min | 25–40 min (30 min) |
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 63 | 1,957 | 13.0 min | 25–40 min (30 min) |
@@ -129,7 +129,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 03 — `Doctor Doom vs Iron Man: Camelot` *(32 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin03_iron_man/` (`script.txt`, `beats.json`, `metadata.md`, `capture_list.md`, `sources.md`)
 - **ES Title:** `Doctor Doom contra Iron Man: Camelot` *(36 chars)*
-- **Runtime:** 91 beats, 2,171 words, **14.5 min** @ 150 wpm (Target: 25–40 min). All 91 beats are locked to on-box captures.
+- **Runtime:** 91 beats, 2,481 words, **16.5 min** @ 150 wpm (Target: 25–40 min). All 91 beats are locked to on-box captures.
 - **Hook:** Stranded fourteen centuries before electricity existed, Iron Man blasts Doctor Doom over King Arthur's Camelot while an undead army storms the gates.
 - **Chapters & Verified Issues:** Cold Open; Ch 1 Doomquest — The Trap in Latveria (*Iron Man* #149: Zurrow, Hauptmann smashing the time platform); Ch 2 King Arthur's Camelot (*Iron Man* #150: Arthur's court, Morgan's bargain for Cynthia, Excalibur chip); Ch 3 Morgan le Fay's Undead War (*Iron Man* #150: undead legion, smithy truce); Ch 4 Recurring Knightmare — 2093 (*Iron Man* #249–250: twin relics, Merlin, boy King Arthur, Excalibur beneath the parking lot, aged future Doom & Andros Stark, memory wipe); Ch 5 Legacy of Doom — The Forgotten Circuit (*Iron Man: Legacy of Doom* #1–2: Mark VIII auto-save circuit, Morgan's Pendragon ritual); Ch 6 Legacy of Doom — Excalibur and Mephisto's Trap (*Iron Man: Legacy of Doom* #3–4: Merlin fusing Excalibur's scabbard into Stark's suit, thousand-eyed demon & Mephisto's trap). See `origin03_iron_man/sources.md`.
 - **Capture:** 91 beats locked on box; 0 beats queued.
@@ -207,8 +207,8 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | Ep | Title | Chars | Domain / Focus | Status | Target Length |
 |---|---|---:|---|---|---|
 | **01** | `Doctor Doom: Origin of the King` | 31 | Origin: childhood → Latveria → Namor → Black Panther / Doomwar | fully narrated | **27.0 min** |
-| **02** | Doctor Doom vs Mephisto: Torment | 32 | Origin: Cynthia's bargain, Midsummer's Eve, Triumph and Torment | fully narrated | **19.6 min** |
-| **03** | Doctor Doom vs Iron Man: Camelot | 32 | Origin: Doomquest, 2093 AD, Iron Man: Legacy of Doom | fully narrated | **14.5 min** |
+| **02** | `Doctor Doom vs Mephisto: Torment` | 32 | Origin: Cynthia's bargain, Midsummer's Eve, Triumph and Torment | fully narrated | **19.6 min** |
+| **03** | `Doctor Doom vs Iron Man: Camelot` | 32 | Origin: Doomquest, 2093 AD, Iron Man: Legacy of Doom | fully narrated | **16.5 min** |
 | **04** | `Doctor Doom vs the X-Men` | 24 | Origin: Murderworld, Beauty & the Beast, FF vs X-Men | fully narrated | **25–40 min** |
 | **05** | `Doctor Doom vs the Avengers` | 27 | Origin: Avengers, Kristoff Vernard, Emperor Doom | fully narrated | **25–40 min** |
 | **06** | `Doctor Doom: The First Godhood` | 30 | Origin: Silver Surfer Power Cosmic, 1984 Secret Wars | fully narrated | **25–40 min** |

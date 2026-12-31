@@ -5,7 +5,7 @@
 - **YouTube Title (EN):** Doctor Doom vs Iron Man: Camelot *(32 chars — ≤ 40 lock, zero hashtags)*
 - **YouTube Title (ES — Multiverso):** Doctor Doom contra Iron Man: Camelot *(36 chars — ≤ 40 lock, zero hashtags)*
 - **Target Length:** 25–40 min
-- **Current Draft:** 91 beats, 2171 words, ~14.5 min @ 150 wpm
+- **Current Draft:** 91 beats, 2481 words, ~16.5 min @ 150 wpm
 - **Audio:** Single Narrator Brian (`en-US-BrianMultilingualNeural`), orchestral music bed, zero SFX, zero Doom character voice.
 - **Visuals:** 100% real Marvel Comics panels (91 beats locked to verified on-box pages; 0 beats queued for Station 2 capture). One page per beat.
 - **Model:** Marvel Recap: Doctor Doom, Part 2, chapter Doom VS Iron Man, expanded across the full Camelot trilogy (Iron Man #149–150, #249–250, Legacy of Doom #1–4; narration rewritten).
@@ -18,11 +18,11 @@ When Doctor Doom's treacherous lieutenant hurls Doom and Iron Man back to sixth-
 ### Chapters (Estimated @ 150 wpm)
 - `00:00` Cold Open
 - `00:36` Chapter 1: Doomquest — The Trap in Latveria
-- `03:17` Chapter 2: King Arthur's Camelot
-- `05:50` Chapter 3: Morgan le Fay's Undead War
-- `07:48` Chapter 4: Recurring Knightmare — The Year 2093
-- `11:13` Chapter 5: Legacy of Doom — The Forgotten Circuit
-- `12:55` Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap
-- `14:18` Handoff to Origin Episode 4
+- `03:27` Chapter 2: King Arthur's Camelot
+- `06:22` Chapter 3: Morgan le Fay's Undead War
+- `08:28` Chapter 4: Recurring Knightmare — The Year 2093
+- `11:53` Chapter 5: Legacy of Doom — The Forgotten Circuit
+- `14:26` Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap
+- `16:22` Handoff to Origin Episode 4
 
 #DoctorDoom #IronMan #MarvelComics #ComicsLaneTruth #Camelot
