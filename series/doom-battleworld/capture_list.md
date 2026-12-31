@@ -105,25 +105,25 @@ All 31 capture requests in sections 1–8 are preserved.
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
 - **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 894
-- **On-box verified / locked pages:** 141 (including 31/31 beats from sections 1–8 locked via V&A `ep01_doom/capture_map.jsonl`, plus locked captures and verified Secret Wars 2015 pages)
-- **Total beats still needing Marvel Comics App capture:** 753 (0 in sections 1–8 + 753 across 103 issues below)
+- **On-box verified / locked pages:** 166 (including 27/31 beats from sections 1–8 locked via V&A `ep01_doom/capture_map.jsonl`, plus locked captures and verified Secret Wars 2015 pages)
+- **Total beats still needing Marvel Comics App capture:** 728 (4 in sections 1–8 + 724 across 103 issues below)
 - **Ep 1 continuity lock:** All 31 requests in sections 1–8 above remain untouched and unrenumbered.
 
 ### Capture Summary by Episode
 
 | Ep | Episode | Status | Total Beats | On Box | Needs Capture |
 |---|---|---|---|---|---|
-| 01 | Origin Episode 1 | fully narrated | 175 | 37 | 138 |
-| 02 | Origin Episode 2 | fully narrated | 108 | 0 | 108 |
+| 01 | Origin Episode 1 | fully narrated | 175 | 32 | 143 |
+| 02 | Origin Episode 2 | fully narrated | 108 | 7 | 101 |
 | 03 | Origin Episode 3 | fully narrated | 95 | 10 | 85 |
 | 04 | Origin Episode 4 | fully narrated | 108 | 0 | 108 |
 | 05 | Origin Episode 5 | fully narrated | 82 | 12 | 70 |
-| 06 | Origin Episode 6 | fully narrated | 63 | 12 | 51 |
+| 06 | Origin Episode 6 | fully narrated | 63 | 15 | 48 |
 | 07 | Origin Episode 7 | fully narrated | 38 | 4 | 34 |
-| 08 | Origin Episode 8 | fully narrated | 43 | 1 | 42 |
-| 09 | Origin Episode 9 | fully narrated | 33 | 11 | 22 |
+| 08 | Origin Episode 8 | fully narrated | 43 | 6 | 37 |
+| 09 | Origin Episode 9 | fully narrated | 33 | 14 | 19 |
 | 10 | Origin Episode 10 (origin finale) | fully narrated | 79 | 53 | 26 |
-| 11 | Episode 11 (Side Quest) | fully narrated | 70 | 1 | 69 |
+| 11 | Episode 11 (Side Quest) | fully narrated | 70 | 13 | 57 |
 
 ## 9. Astonishing Tales (1970) #6 (14 beats)
 - **Search on marvelcomicsapp.com:** Astonishing Tales (1970) #6
@@ -178,23 +178,21 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Episode 11 (Side Quest), Beat 009** (Chapter 1: The Sons Who Went Looking) — new: STATURE_SUGGESTS_PANEL — Stature suggesting they find Wanda — framing: panel_crop — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 010** (Chapter 1: The Sons Who Went Looking) — new: MAGNETO_ARRIVES_PANEL — Magneto arriving to meet Wiccan and Speed — framing: zoom — page: TBD_PAGE_PASS
 
-## 13. Avengers: The Children's Crusade (2010) #2 (4 beats)
+## 13. Avengers: The Children's Crusade (2010) #2 (3 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #2
   - **Episode 11 (Side Quest), Beat 011** (Chapter 1: The Sons Who Went Looking) — new: WUNDAGORE_PANEL — The search arriving at Wundagore — framing: pan — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 012** (Chapter 1: The Sons Who Went Looking) — new: STAKE_PANEL — A stake striking the woman who looks like Wanda — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 013** (Chapter 1: The Sons Who Went Looking) — old b086: WANDA_DOOMBOT_PANEL — Young Avengers discovering the Wanda at Wundagore is a Doombot — framing: panel_crop — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 014** (Chapter 1: The Sons Who Went Looking) — new: DOOMBOT_REVEAL_PANEL — The Wanda impostor revealed as a Doombot — framing: zoom — page: TBD_PAGE_PASS
 
-## 14. Avengers: The Children's Crusade (2010) #3 (6 beats)
+## 14. Avengers: The Children's Crusade (2010) #3 (5 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #3
   - **Episode 11 (Side Quest), Beat 003** (Cold Open) — new: WANDA_DOOM_PANEL — Doom entering as Wanda's betrothed — framing: pan — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 015** (Chapter 2: The Bride in Castle Doom) — new: MAGNETO_BLAMES_DOOM_PANEL — Magneto blaming Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 016** (Chapter 2: The Bride in Castle Doom) — new: WICCAN_DISGUISE_PANEL — Wiccan disguised as Wanda inside Castle Doom — framing: pan — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 017** (Chapter 2: The Bride in Castle Doom) — new: WANDA_ATTACKS_PANEL — Wanda confronting Wiccan — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 018** (Chapter 2: The Bride in Castle Doom) — old b087: WANDA_WEDDING_DOOM_PANEL — Amnesiac Wanda at Castle Doom as Doom enters as her betrothed — framing: pan — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 019** (Chapter 2: The Bride in Castle Doom) — new: DOOM_BETROTHED_PANEL — Doom standing beside Wanda as her betrothed — framing: panel_crop — page: TBD_PAGE_PASS
 
-## 15. Avengers: The Children's Crusade (2010) #4 (9 beats)
+## 15. Avengers: The Children's Crusade (2010) #4 (8 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #4
   - **Episode 11 (Side Quest), Beat 004** (Cold Open) — new: WEDDING_DRESS_PANEL — Wanda in her wedding dress in Castle Doom — framing: pan — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 020** (Chapter 3: The Wedding Dress) — new: WICCAN_VS_DOOM_PANEL — Wiccan fighting Doom — framing: pan — page: TBD_PAGE_PASS
@@ -203,10 +201,9 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Episode 11 (Side Quest), Beat 023** (Chapter 3: The Wedding Dress) — new: DOOM_HEALS_WICCAN_PANEL — Doom healing Wiccan — framing: panel_crop — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 024** (Chapter 3: The Wedding Dress) — new: POWERS_SUPPRESSED_PANEL — Doom suppressing Wiccan's powers — framing: zoom — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 025** (Chapter 3: The Wedding Dress) — new: MAGNETO_DISTRACTION_PANEL — Magneto wrecking an aircraft outside Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 026** (Chapter 3: The Wedding Dress) — old b088: WANDA_DRESS_PANEL — Wanda in her wedding dress talking with Wiccan — framing: panel_crop — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 027** (Chapter 3: The Wedding Dress) — new: WANDA_FINDS_WICCAN_PANEL — Wanda in her wedding dress finding Wiccan — framing: panel_crop — page: TBD_PAGE_PASS
 
-## 16. Avengers: The Children's Crusade (2010) #5 (8 beats)
+## 16. Avengers: The Children's Crusade (2010) #5 (7 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #5
   - **Episode 11 (Side Quest), Beat 028** (Chapter 3: The Wedding Dress) — new: IRON_LAD_PANEL — Iron Lad arriving — framing: zoom — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 029** (Chapter 4: Back to the Day It Broke) — new: DOOM_ATTACKS_WICCAN_PANEL — Doom attacking Wiccan as Wanda questions him — framing: panel_crop — page: TBD_PAGE_PASS
@@ -214,7 +211,6 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Episode 11 (Side Quest), Beat 031** (Chapter 4: Back to the Day It Broke) — new: TIMESTREAM_PANEL — Iron Lad taking the team into the timestream — framing: zoom — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 032** (Chapter 4: Back to the Day It Broke) — new: CASSIE_SCOTT_PANEL — Cassie hugging her father Scott Lang — framing: panel_crop — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 033** (Chapter 4: Back to the Day It Broke) — new: JACK_OF_HEARTS_PANEL — The undead Jack of Hearts arriving — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 034** (Chapter 4: Back to the Day It Broke) — old b089: WANDA_REMEMBERS_PANEL — Wanda remembering who she is after returning through time — framing: zoom — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 035** (Chapter 4: Back to the Day It Broke) — new: DOOM_WORRIES_PANEL — Doom reacting to Wanda's time jump — framing: zoom — page: TBD_PAGE_PASS
 
 ## 17. Avengers: The Children's Crusade (2010) #6 (4 beats)
@@ -224,27 +220,22 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Episode 11 (Side Quest), Beat 038** (Chapter 4: Back to the Day It Broke) — new: RICTOR_REPOWERED_PANEL — Wanda restoring Rictor's mutant powers — framing: zoom — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 039** (Chapter 4: Back to the Day It Broke) — new: XMEN_ARRIVE_PANEL — The X-Men arriving — framing: pan — page: TBD_PAGE_PASS
 
-## 18. Avengers: The Children's Crusade (2010) #7 (13 beats)
+## 18. Avengers: The Children's Crusade (2010) #7 (9 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #7
   - **Episode 11 (Side Quest), Beat 001** (Cold Open) — new: MASK_FALLS_PANEL — Doom's iron mask falling as the healed Doom rises — framing: zoom — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 002** (Cold Open) — new: HEALED_DOOM_PANEL — The healed Doom holding the Life Force — framing: panel_crop — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 040** (Chapter 4: Back to the Day It Broke) — new: AVENGERS_VS_XMEN_PANEL — The Avengers and X-Men fighting over Wanda — framing: pan — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 041** (Chapter 4: Back to the Day It Broke) — new: WANDA_RETURNS_DOOM_PANEL — Wanda reunited with Doom in Castle Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 042** (Chapter 5: The Life Force) — old b090: LIFE_FORCE_FLASHBACK_PANEL — Flashback of Wanda seeking Doom's help with the Life Force — framing: panel_crop — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 043** (Chapter 5: The Life Force) — new: LIFE_FORCE_FLASHBACK_PANEL — Wanda and Doom channeling the Life Force — framing: pan — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 044** (Chapter 5: The Life Force) — new: DOOM_FINDS_WANDA_PANEL — Doom finding the amnesiac Wanda in Transia — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 045** (Chapter 5: The Life Force) — old b091: DOOM_CONFESSION_PANEL — Doom speaking to Wanda in Castle Doom — framing: pan — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 046** (Chapter 5: The Life Force) — new: WANDA_PLAN_PANEL — Wanda explaining her plan — framing: panel_crop — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 047** (Chapter 5: The Life Force) — new: DOOM_REVEALS_SUPPRESSION_PANEL — Doom revealing Wiccan's powers were only suppressed — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 048** (Chapter 5: The Life Force) — old b092: PATRIOT_ARROW_PANEL — Patriot firing Kate Bishop's bow as the arrow strikes Wanda — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 049** (Chapter 5: The Life Force) — old b093: DOOM_TAKES_LIFE_FORCE_PANEL — Doom seizing the Life Force as his mask falls and his face heals — framing: zoom — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 050** (Chapter 5: The Life Force) — new: WANDA_WAKES_PANEL — Wanda waking to find the power gone — framing: zoom — page: TBD_PAGE_PASS
 
-## 19. Avengers: The Children's Crusade (2010) #8 (14 beats)
+## 19. Avengers: The Children's Crusade (2010) #8 (10 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #8
   - **Episode 11 (Side Quest), Beat 051** (Chapter 6: Doom's Second Proposal) — new: DOOM_PROMISES_PANEL — The empowered Doom promising a perfect world — framing: pan — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 052** (Chapter 6: Doom's Second Proposal) — new: DOOM_NEW_WORLD_PANEL — Doom explaining he can make a new world — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 053** (Chapter 6: Doom's Second Proposal) — old b094: SECOND_PROPOSAL_PANEL — Empowered, healed Doom proposing again to Wanda — framing: panel_crop — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 054** (Chapter 6: Doom's Second Proposal) — new: WANDA_REFUSES_PANEL — Wanda answering Doom's second proposal — framing: zoom — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 055** (Chapter 6: Doom's Second Proposal) — new: SENT_TO_MANSION_PANEL — Wanda and the Young Avengers sent to Avengers Mansion — framing: pan — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 056** (Chapter 6: Doom's Second Proposal) — new: EMMA_READS_PANEL — Emma Frost reading Wanda's mind — framing: panel_crop — page: TBD_PAGE_PASS
@@ -252,10 +243,7 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Episode 11 (Side Quest), Beat 058** (Chapter 6: Doom's Second Proposal) — new: DOOM_MIRACLES_PANEL — Doom offering miracles to the assembled heroes — framing: pan — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 059** (Chapter 6: Doom's Second Proposal) — new: GIANT_DOOM_PANEL — Doom growing giant before the heroes — framing: zoom — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 060** (Chapter 7: The Power That Burned Doom) — new: SCOTT_DISTRACTS_PANEL — Scott Lang distracting Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 061** (Chapter 7: The Power That Burned Doom) — old b095: CASSIE_DOOM_PANEL — Cassie Lang striking the giant Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 062** (Chapter 7: The Power That Burned Doom) — old b096: PORTAL_OVERLOAD_PANEL — Wanda and Wiccan reopening the portal as excess Life Force overwhelms Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 063** (Chapter 7: The Power That Burned Doom) — new: DOOM_DENIES_PANEL — Doom turning away from Wanda — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 064** (Chapter 7: The Power That Burned Doom) — old b097: DOOM_LEAVES_PANEL — Scarred Doom leaving after telling Wanda he never loved her — framing: zoom — page: TBD_PAGE_PASS
 
 ## 20. Avengers: The Children's Crusade (2010) #9 (5 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #9
@@ -432,11 +420,10 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Search on marvelcomicsapp.com:** FF (2011) #1
   - **Origin Episode 8, Beat 004** (Chapter 1: The Intelligencia and the Broken Mind) — new: FUTURE_FOUNDATION_PANEL — Valeria with the Future Foundation — framing: pan — page: TBD_PAGE_PASS
 
-## 41. FF (2011) #3 (7 beats)
+## 41. FF (2011) #3 (6 beats)
 - **Search on marvelcomicsapp.com:** FF (2011) #3
   - **Origin Episode 8, Beat 014** (Chapter 2: The Council of Reeds and Uncle Doom) — new: VALERIA_SEEKS_DOOM_PANEL — Valeria going to Doom for help — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 015** (Chapter 2: The Council of Reeds and Uncle Doom) — new: VALERIA_OFFER_PANEL — Valeria making her offer to Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 016** (Chapter 2: The Council of Reeds and Uncle Doom) — old b099: VALERIA_KRISTOFF_PANEL — Valeria and the Future Foundation using Kristoff's memories to restore Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 017** (Chapter 2: The Council of Reeds and Uncle Doom) — new: VALERIA_CASTLE_DOOM_PANEL — Young Valeria Richards walking fearlessly into Castle Doom to strike a bargain with her godfather — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 018** (Chapter 2: The Council of Reeds and Uncle Doom) — new: KRISTOFF_RULES_PANEL — Kristoff ruling Latveria as Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 019** (Chapter 2: The Council of Reeds and Uncle Doom) — new: REBUILD_MIND_PANEL — The Future Foundation restoring Doom's mind with Kristoff's help — framing: pan — page: TBD_PAGE_PASS
@@ -564,7 +551,7 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #59
   - **Origin Episode 6, Beat 013** (Chapter 2: The Barrier of Galactus) — new: EARTH_PANIC_PANEL — Military jets and world leaders watching helplessly as cosmic Doom hovers above the globe — framing: pan — page: TBD_PAGE_PASS
 
-## 60. Fantastic Four (1961) #6 (13 beats)
+## 60. Fantastic Four (1961) #6 (14 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #6
   - **Origin Episode 1, Beat 008** (Chapter 1: Who Is Doctor Doom?) — new: ARMOR_WEAPONS_PANEL — Doom firing energy blasts from his armor — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 1, Beat 014** (Chapter 1: Who Is Doctor Doom?) — new: DOOM_SCHEMING_PANEL — Doom plotting in his throne room — framing: panel_crop — page: TBD_PAGE_PASS
@@ -574,26 +561,25 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 1, Beat 097** (Chapter 5: Doom vs Namor) — new: TWO_MONARCHS_PANEL — Doom and Namor as rival monarchs — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 1, Beat 099** (Chapter 5: Doom vs Namor) — new: DOOM_PROPOSES_PANEL — Doom proposing an alliance to Namor — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 1, Beat 100** (Chapter 5: Doom vs Namor) — new: UNDERSEA_VILLA_PANEL — Doom and Namor in Namor's undersea home — framing: pan — page: TBD_PAGE_PASS
+  - **Origin Episode 1, Beat 101** (Chapter 5: Doom vs Namor) — old b035: NAMOR_ATTACK_PANEL — Namor attacking the Fantastic Four at the Baxter Building — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 1, Beat 103** (Chapter 5: Doom vs Namor) — new: DOOM_SPACESHIP_PANEL — Doom watching from his spaceship — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 1, Beat 105** (Chapter 5: Doom vs Namor) — new: WATER_TANK_PANEL — Namor drawing strength from the water tank — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 1, Beat 106** (Chapter 5: Doom vs Namor) — new: DOOM_STRANDED_PANEL — Doom stranded on a meteor — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 1, Beat 107** (Chapter 5: Doom vs Namor) — new: BAXTER_RETURNED_PANEL — The Baxter Building returned to Earth — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 1, Beat 108** (Chapter 5: Doom vs Namor) — new: OVOIDS_PANEL — The Ovoids rescuing Doom — framing: panel_crop — page: TBD_PAGE_PASS
 
-## 61. Fantastic Four (1961) #60 (5 beats)
+## 61. Fantastic Four (1961) #60 (4 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #60
   - **Origin Episode 6, Beat 014** (Chapter 2: The Barrier of Galactus) — new: REED_BAIT_PANEL — Reed Richards piloting a rocket straight toward the upper atmosphere while taunting Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 6, Beat 016** (Chapter 2: The Barrier of Galactus) — new: BARRIER_PANEL — Doom striking Galactus's barrier around Earth — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 6, Beat 017** (Chapter 2: The Barrier of Galactus) — new: BARRIER_COLLISION_PANEL — Doctor Doom slamming violently into Galactus's invisible cosmic barrier high above Earth — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 018** (Chapter 2: The Barrier of Galactus) — old b042: SURFER_RESTORED_PANEL — Silver Surfer reunited with his board after Doom loses the power — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 6, Beat 019** (Chapter 2: The Barrier of Galactus) — new: DOOM_POWERLESS_PANEL — Doom after losing the Power Cosmic — framing: panel_crop — page: TBD_PAGE_PASS
 
-## 62. Fantastic Four (1961) #600 (2 beats)
+## 62. Fantastic Four (1961) #600 (1 beat)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #600
   - **Origin Episode 7, Beat 037** (Chapter 5: The Hammer Falls — Escaping Hell) — new: YOUNG_VALERIA_PANEL — Young Valeria Richards — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 003** (Chapter 1: The Intelligencia and the Broken Mind) — old b085: UNCLE_DOOM_VALERIA_PANEL — Young Valeria Richards speaking fearlessly to Uncle Doom — framing: panel_crop — page: TBD_PAGE_PASS
 
-## 63. Fantastic Four (1961) #611 (23 beats)
+## 63. Fantastic Four (1961) #611 (20 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #611
   - **Origin Episode 8, Beat 001** (Cold Open) — new: DOOMWORLD_THRONE_PANEL — Doctor Doom wielding two Infinity Gauntlets over his own created universe — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 002** (Cold Open) — new: DOOMWORLD_REBELLION_PANEL — High priests of science and magic closing in on a chained Doctor Doom — framing: pan — page: TBD_PAGE_PASS
@@ -608,16 +594,13 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 8, Beat 029** (Chapter 4: Doomworld — The Universe That Rebelled) — old b100: INFINITY_GAUNTLETS_PANEL — Doom surviving the Celestials with the Infinity Gauntlets and alternate Dooms given by Valeria — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 030** (Chapter 4: Doomworld — The Universe That Rebelled) — new: GAUNTLETS_GIFT_PANEL — Doom finding Valeria's gift of Infinity Gauntlets and alternate Dooms — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 031** (Chapter 4: Doomworld — The Universe That Rebelled) — new: PARLIAMENT_OF_DOOM_PANEL — Doctor Doom presiding over a hall of lobotomized alternate Dooms with two Infinity Gauntlets — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 032** (Chapter 4: Doomworld — The Universe That Rebelled) — old b101: DOOMWORLD_PANEL — Doom creating Doomworld, a magical universe in his own image — framing: full_page — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 033** (Chapter 4: Doomworld — The Universe That Rebelled) — new: DOOMWORLD_CREATED_PANEL — Doom creating Doomworld — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 034** (Chapter 4: Doomworld — The Universe That Rebelled) — new: DOOMWORLD_CREATION_PANEL — Doctor Doom reshaping an empty universe into a sprawling realm of castles and magic — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 035** (Chapter 4: Doomworld — The Universe That Rebelled) — old b102: DOOMWORLD_REVOLT_PANEL — The creations of Doomworld imprisoning their creator — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 036** (Chapter 4: Doomworld — The Universe That Rebelled) — new: DOOMWORLD_PRIESTS_PANEL — The high priests of Doomworld imprisoning Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 037** (Chapter 4: Doomworld — The Universe That Rebelled) — new: DOOM_IMPRISONED_PANEL — Doom's own high priests of science and professors of magic chaining their creator in a dark dungeon — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 038** (Chapter 4: Doomworld — The Universe That Rebelled) — new: OLDER_VALERIA_PANEL — The older alternate Valeria recruiting Reed — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 039** (Chapter 4: Doomworld — The Universe That Rebelled) — new: DOOM_LEGION_PANEL — The legion of alternate Dooms saving the escape — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 040** (Chapter 4: Doomworld — The Universe That Rebelled) — new: VALERIA_THANKS_PANEL — Valeria asking Doom to say thank you — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 041** (Chapter 4: Doomworld — The Universe That Rebelled) — old b103: EVEN_RICHARDS_PANEL — Doom speaking to Valeria and Reed Richards after his rescue — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## 64. Fantastic Four (1998) #54 (10 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #54
@@ -831,13 +814,12 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 5, Beat 080** (Chapter 6: The Price of a Free World) — new: AVENGERS_DOUBT_PANEL — Captain America and the Avengers staring grimly at news reports of wars and riots resuming across Earth — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 081** (Chapter 6: The Price of a Free World) — new: DOOM_ALONE_PANEL — Doom alone after the fall of his empire — framing: zoom — page: TBD_PAGE_PASS
 
-## 83. Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) (90 beats)
+## 83. Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) (83 beats)
 - **Search on marvelcomicsapp.com:** Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989)
   - **Origin Episode 1, Beat 175** (Handoff to Origin Episode 2) — new: DOOM_STRANGE_HELL_PANEL — Doom and Doctor Strange descending toward Hell — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 001** (Cold Open) — new: TOP_PANEL — Doom seizing Doctor Strange before Mephisto's burning throne — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 002** (Cold Open) — new: MID_PANEL — Mephisto looming in flame, grinning over the broken alliance — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 003** (Cold Open) — new: BOTTOM_PANEL — Doom standing rigid in his armor amidst the fires of Hell — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 022** (Chapter 2: The Contest of the Aged Genghis) — old b074: VISHANTI_TRIAL_PANEL — Earth's greatest sorcerers competing in the Vishanti's Sorcerer Supreme trial — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 023** (Chapter 2: The Contest of the Aged Genghis) — new: TOP_PANEL — The Aged Genghis awakening in his Himalayan temple surrounded by cosmic light — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 024** (Chapter 2: The Contest of the Aged Genghis) — new: TOP_PANEL — The hidden Himalayan temple of the Aged Genghis shrouded in snow and mist — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 025** (Chapter 2: The Contest of the Aged Genghis) — new: MID_PANEL — Rival mystics Tareva, Wai Chee Yee, and Manuel Diego preparing their spells — framing: panel_crop — page: TBD_PAGE_PASS
@@ -856,9 +838,7 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 2, Beat 038** (Chapter 2: The Contest of the Aged Genghis) — new: BOTTOM_PANEL — Strange and Doom channeling twin streams of light into the fractured crystal — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 039** (Chapter 2: The Contest of the Aged Genghis) — new: MID_PANEL — Strange and Doom standing as the last two sorcerers before the crystal — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 040** (Chapter 2: The Contest of the Aged Genghis) — new: BOTTOM_PANEL — Strange reaching the core of the crystal a fraction of a second ahead of Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 041** (Chapter 2: The Contest of the Aged Genghis) — old b075: DOOM_BOON_PANEL — Doctor Strange winning the trial and bound by law to grant runner-up Doom one boon — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 042** (Chapter 2: The Contest of the Aged Genghis) — new: TOP_PANEL — The Aged Genghis sealing the mystic oath between Strange and Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 043** (Chapter 3: The Unbreakable Boon) — old b076: CASTLE_DOOM_DEMAND_PANEL — Doom demanding Strange help him rescue Cynthia von Doom from Mephisto — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 044** (Chapter 3: The Unbreakable Boon) — new: MID_PANEL — Strange stunned as Doom speaks of Cynthia von Doom — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 045** (Chapter 3: The Unbreakable Boon) — new: BOTTOM_PANEL — Strange agreeing to honor the boon and travel to Latveria — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 046** (Chapter 3: The Unbreakable Boon) — new: FULL_PAGE — Castle Doom towering over the snowy peaks of Doomstadt at dusk — framing: full_page — page: TBD_PAGE_PASS
@@ -876,7 +856,6 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 2, Beat 058** (Chapter 3: The Unbreakable Boon) — new: TOP_PANEL — Strange guiding Doom through a meditative mystic ritual — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 059** (Chapter 3: The Unbreakable Boon) — new: MID_PANEL — Doom secretly calibrating a small device hidden inside his armor — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 060** (Chapter 3: The Unbreakable Boon) — new: BOTTOM_PANEL — Strange opening a blazing crimson portal on the stone floor of Castle Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 061** (Chapter 4: Into the Pits of Mephisto) — old b077: HELL_DESCENT_PANEL — Doctor Strange and Doctor Doom marching into Mephisto's burning realm — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 062** (Chapter 4: Into the Pits of Mephisto) — new: FULL_PAGE — A vast surreal wasteland of jagged spires, rivers of fire, and tormented souls — framing: full_page — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 063** (Chapter 4: Into the Pits of Mephisto) — new: TOP_PANEL — Screaming winged demons swarming down from the red clouds — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 064** (Chapter 4: Into the Pits of Mephisto) — new: MID_PANEL — Strange unleashing the Winds of Watoomb while Doom fires mystic-laced blasts — framing: panel_crop — page: TBD_PAGE_PASS
@@ -895,7 +874,6 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 2, Beat 077** (Chapter 4: Into the Pits of Mephisto) — new: TOP_PANEL — Doom's eyes narrowing behind the narrow slits of his iron mask — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 078** (Chapter 4: Into the Pits of Mephisto) — new: MID_PANEL — Mephisto unleashing a colossal wave of hellfire that engulfs both Strange and Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 079** (Chapter 4: Into the Pits of Mephisto) — new: BOTTOM_PANEL — Strange on one knee, struggling to hold back the crushing weight of Hell — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 080** (Chapter 5: The Betrayal in Hell) — old b078: DOOM_BETRAYAL_PANEL — Doom seemingly offering Doctor Strange's soul to Mephisto in exchange for Cynthia — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 081** (Chapter 5: The Betrayal in Hell) — new: TOP_PANEL — Doom firing a blinding bolt directly into Doctor Strange's back — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 082** (Chapter 5: The Betrayal in Hell) — new: MID_PANEL — Doom kneeling before Mephisto and presenting the bound Sorcerer Supreme — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 083** (Chapter 5: The Betrayal in Hell) — new: TOP_PANEL — Doom speaking coldly over Strange's paralyzed body as smoke curls around them — framing: zoom — page: TBD_PAGE_PASS
@@ -908,7 +886,6 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 2, Beat 090** (Chapter 6: Cynthia's Renunciation and Ascension) — new: TOP_PANEL — Cynthia realizing what Victor has traded to buy her release — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 091** (Chapter 6: Cynthia's Renunciation and Ascension) — new: MID_PANEL — Cynthia stepping back from Doom's outstretched gauntlet in tears — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 092** (Chapter 6: Cynthia's Renunciation and Ascension) — new: TOP_PANEL — Cynthia pointing at the chained Sorcerer Supreme and condemning the trade — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 093** (Chapter 6: Cynthia's Renunciation and Ascension) — old b079: CYNTHIA_ASCENSION_PANEL — Cynthia horrified by Victor's cruelty, rejecting him as pure light lifts her out of Hell — framing: full_page — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 094** (Chapter 6: Cynthia's Renunciation and Ascension) — new: TOP_PANEL — Blinding white light erupting from Cynthia and burning Mephisto's claws — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 095** (Chapter 6: Cynthia's Renunciation and Ascension) — new: MID_PANEL — Hellfire recoiling from Cynthia's glowing silhouette like water off hot steel — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 096** (Chapter 6: Cynthia's Renunciation and Ascension) — new: BOTTOM_PANEL — Doom standing motionless beneath the beam of golden light as Cynthia vanishes — framing: panel_crop — page: TBD_PAGE_PASS
@@ -918,7 +895,6 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 2, Beat 100** (Chapter 6: Cynthia's Renunciation and Ascension) — new: MID_PANEL — Strange and Doom blasting Mephisto back into his collapsing throne — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 101** (Chapter 7: Triumph and Torment) — new: TOP_PANEL — Strange and Doom emerging back inside Castle Doom's silent stone chamber — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 102** (Chapter 7: Triumph and Torment) — new: MID_PANEL — Strange staring at Doom's back as Victor walks away without a word — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 103** (Chapter 7: Triumph and Torment) — old b080: DOOM_TEARS_PANEL — Strange wondering whether Doom planned the gambit as Doom stands alone behind his mask — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 104** (Chapter 7: Triumph and Torment) — new: BOTTOM_PANEL — Close-up of a single tear sliding behind the cold metal of Doom's mask — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 105** (Chapter 7: Triumph and Torment) — new: TOP_PANEL — Doctor Strange departing Latveria into the night sky — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 106** (Chapter 7: Triumph and Torment) — new: MID_PANEL — Doom returning to his iron throne, hardened once more — framing: panel_crop — page: TBD_PAGE_PASS
@@ -959,11 +935,9 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 6, Beat 052** (Chapter 5: The First Godhood and Klaw's Whisper) — new: BEYONDER_RECLAIMS_PANEL — Blinding cosmic light ripping out of Doctor Doom as the Beyonder restores himself — framing: full_page — page: TBD_PAGE_PASS
   - **Origin Episode 6, Beat 053** (Chapter 5: The First Godhood and Klaw's Whisper) — new: DOOM_SCARRED_RETURN_PANEL — Doom returned to Earth, scarred again — framing: zoom — page: TBD_PAGE_PASS
 
-## 88. Marvel Super Heroes Secret Wars (1984) #2 (3 beats)
+## 88. Marvel Super Heroes Secret Wars (1984) #2 (1 beat)
 - **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #2
   - **Origin Episode 6, Beat 026** (Chapter 3: Battleworld 1984 and the Fall of Kang) — new: DOOM_CRASH_PANEL — Doctor Doom's burning jet slamming into the alien rocks of Battleworld — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 027** (Chapter 3: Battleworld 1984 and the Fall of Kang) — old b061: CAP_HAND_REFUSED_PANEL — Captain America offering Doom a helping hand as Doom slaps it away — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 028** (Chapter 3: Battleworld 1984 and the Fall of Kang) — new: DOOM_VOWS_PANEL — Doom rejecting Captain America's offered hand — framing: zoom — page: TBD_PAGE_PASS
 
 ## 89. Marvel Super Heroes Secret Wars (1984) #4 (1 beat)
 - **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #4
@@ -1006,21 +980,18 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 9, Beat 018** (Chapter 3: The Beyonders Kill the Gods) — new: YELLOWJACKET_MULTIVERSE_PANEL — Hank Pym as Yellowjacket shrinking down the cosmic ladder to witness the Beyonders' slaughter — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 9, Beat 019** (Chapter 3: The Beyonders Kill the Gods) — new: CELESTIALS_SLAUGHTERED_PANEL — Towering ivory Beyonders annihilating the Celestials, Eternity, and Infinity across reality — framing: full_page — page: TBD_PAGE_PASS
 
-## 97. New Avengers (2013) #31 (6 beats)
+## 97. New Avengers (2013) #31 (4 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #31
   - **Origin Episode 9, Beat 001** (Cold Open) — new: RABUM_ALAL_UNMASKED_PANEL — Doctor Strange confronting the hooded Great Destroyer as Doom's mask is revealed — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 9, Beat 002** (Cold Open) — new: LIBRARY_OF_WORLDS_PANEL — Doctor Strange stepping through the Library of Worlds toward a towering white-robed throne — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 9, Beat 003** (Chapter 1: Blue Hell and the Illuminati) — old b104: INCURSION_SKIES_PANEL — Two alternate Earths hanging in the same sky during an Incursion — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 9, Beat 004** (Chapter 1: Blue Hell and the Illuminati) — new: INCURSION_PANEL — Two Earths closing in on each other — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 9, Beat 021** (Chapter 4: Twenty-Five Years as Rabum Alal) — old b105: RABUM_ALAL_PANEL — Doctor Strange brought before Rabum Alal, revealed as Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 9, Beat 022** (Chapter 4: Twenty-Five Years as Rabum Alal) — new: DOOM_UNMASKED_RABUM_ALAL_PANEL — Victor von Doom rising from his white throne before a stunned Doctor Strange in the Library of Worlds — framing: full_page — page: TBD_PAGE_PASS
 
-## 98. New Avengers (2013) #33 (32 beats)
+## 98. New Avengers (2013) #33 (31 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #33
   - **Origin Episode 9, Beat 017** (Chapter 2: The Molecule Man Bombs) — new: DOOM_OWEN_BARGAIN_PANEL — Doctor Doom standing beside a haunted Owen Reece as the timeline stretches backward — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 9, Beat 024** (Chapter 4: Twenty-Five Years as Rabum Alal) — new: DOOM_OWEN_TRAVEL_PANEL — Doom and Owen Reece traveling between realities — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 9, Beat 025** (Chapter 4: Twenty-Five Years as Rabum Alal) — new: DOOM_TWENTY_FIVE_YEARS_PANEL — Doctor Doom and Owen Reece stepping through portal after portal across twenty-five years of the multiverse — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 9, Beat 029** (Chapter 4: Twenty-Five Years as Rabum Alal) — old b115: STRANGE_HEARS_PLAN_PANEL — Doom explaining his plan to Doctor Strange beside Owen Reece — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 9, Beat 030** (Chapter 4: Twenty-Five Years as Rabum Alal) — new: DOOM_REALIZES_PANEL — Doom realizing the cost of his plan — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 9, Beat 032** (Chapter 4: Twenty-Five Years as Rabum Alal) — new: DOOM_STRANGE_PACT_PANEL — Doctor Doom clasping hands with Doctor Strange as the last universes count down toward zero — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 10 (origin finale), Beat 046** (Chapter 5: Molecule Man's Story) — new: JOURNEY_TO_BEGINNING_PANEL — Doom and Molecule Man on a flying platform; blue swirl, volcano, prehistoric forest, and space — framing: panel_crop — page: 6
@@ -1186,3 +1157,20 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 4, Beat 104** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: DOOM_XAVIER_PANEL — Doom speaking about Charles Xavier — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 4, Beat 105** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: LATVERIAN_MUTANTS_SAFE_PANEL — Doom's mutant team together — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 4, Beat 106** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: DOOM_RESOLVED_PANEL — Doom standing with his mutant team — framing: panel_crop — page: TBD_PAGE_PASS
+
+## Recapture Requests from Legacy Episode 1 Review
+
+- **Origin Episode 1, Beat 003** (old b003) — Books of Doom (2005) #6: MIDSUMMER_EVE_PANEL — Doom challenging Mephisto's demon hordes on Midsummer's Eve — Books of Doom (2005) #6, p. 18 shows Mephisto offering Doom one annual chance to fight for his mother. It does not show Doom fighting Mephisto's demon hordes or the repeated battles narrated here. Capture a page showing one of Doom's annual losing battles against Hell.
+- **Origin Episode 1, Beat 034** (old b010) — Books of Doom (2005) #1: YOUNG_VICTOR_VOW_PANEL — Young Victor beside Boris and young Valeria swearing revenge — Books of Doom (2005) #1, p. 12 shows young Victor with his father, Werner, and Boris as the Baron's men come for Werner; the girl in the bottom panel chases Victor. It does not show Boris taking Victor in after his father's death or being comforted by Valeria. Capture a later page showing Victor under Boris's care.
+- **Origin Episode 1, Beat 039** (old b013) — Astonishing Tales (1970) #8: SORCERY_STUDY_PANEL — Victor blending occult rituals with early scientific apparatus — Astonishing Tales (1970) #8, p. 27 shows adult, armored Doom performing a summoning ritual. Capture a page showing young Victor using inventions to raid the Baron's soldiers or receiving his scholarship to America.
+- **Origin Episode 1, Beat 085** (old b029) — Books of Doom (2005) #6: DOOMSTADT_CITIZENS_PANEL — Latverian citizens bowing as Doombots patrol the cobblestone streets — Additional low-confidence match: Books of Doom (2005) #6, p. 2 shows Doom leading armed Latverians and robots into war against the Baron. No citizens are bowing. Capture a page showing Latverian citizens bowing while Doombots patrol.
+- **Origin Episode 1, Beat 101** (old b035) — Fantastic Four (1961) #6: NAMOR_ATTACK_PANEL — Namor attacking the Fantastic Four at the Baxter Building — Fantastic Four (1961) #6, p. 13 shows Namor entering through a Baxter Building window, but not Doom persuading him, an attack by Namor, or Namor sparing Sue. Capture a page showing Namor's attack or his decision to spare Sue; verify the specific page before using it.
+- **Origin Episode 8, Beat 029** (old b100) — Fantastic Four (1961) #611: INFINITY_GAUNTLETS_PANEL — Doom surviving the Celestials with the Infinity Gauntlets and alternate Dooms given by Valeria — Fantastic Four (1961) #611, p. 4 contradicts the V&A description: it shows Doom wearing glowing Infinity Gauntlets and flying through a bridge to another universe, without Celestials or alternate Dooms. Capture a verified page showing Doom surviving the Celestials with the Infinity Gauntlets and his alternate selves.
+
+## Replacement Pages Already on Box
+
+- **Origin Episode 6, Beat 018** (old b042) — Fantastic Four (1961) #60, page 21 — BOTTOM_MIDDLE_AND_BOTTOM_RIGHT_PANELS — Middle-right panel shows the Thing falling free; bottom panels show the Fantastic Four watching the empty surfboard return toward the castle — ON BOX: `../ep01_doom/pages/fantastic-four-1961-060/BARRIER_PANEL_p21.webp` (relative to `origin06_first_godhood/`)
+- **Origin Episode 6, Beat 027** (old b061) — Marvel Super Heroes Secret Wars (1984) #1, page 21 — MIDDLE_PANEL — Captain America leads the heroes as they react to the downed ship and set off to inspect the debris — ON BOX: `../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-01/KANG_SHOOTS_DOOM_PANEL_p21.webp` (relative to `origin06_first_godhood/`)
+- **Origin Episode 8, Beat 003** (old b085) — Fantastic Four (1998) #54, page 21 — BOTTOM_LEFT_PANEL — Doom holds newborn Valeria and places her under his royal protection — ON BOX: `../ep01_doom/pages/fantastic-four-1998-054/VALERIA_BIRTH_PANEL_p21.webp` (relative to `origin08_doomworld/`)
+- **Origin Episode 8, Beat 016** (old b099) — Fantastic Four (1961) #258, page 12 — BOTTOM_LEFT_PANEL — Young Kristoff in a red robe stands beside seated Doom in Doom's library — ON BOX: `../ep01_doom/pages/fantastic-four-1961-258/KRISTOFF_WARD_PANEL_p12.webp` (relative to `origin08_doomworld/`)
+- **Origin Episode 9, Beat 003** (old b104) — Secret Wars (2015) #1, page 35 — THIRD_PANEL — The two Earths shattering as they collide — ON BOX: `../../secret-wars-2015-issue01/panels/raw_pages/page_35.png` (relative to `origin09_rabum_alal/`)

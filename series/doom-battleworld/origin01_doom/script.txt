@@ -10,7 +10,7 @@ Here, Victor von Doom rules all creation.
 [BEAT 002 | Secret Wars (2015) #5 | PAGE 15 | LOWER_PANEL — Doom standing in the white void facing the Beyonders | FRAMING zoom | ON_BOX | OLD b002]
 Before this throne, the beings facing Doom were ending the multiverse.
 
-[BEAT 003 | Books of Doom (2005) #6 | PAGE 18 | MIDSUMMER_EVE_PANEL — Doom challenging Mephisto's demon hordes on Midsummer's Eve | FRAMING panel_crop | ON_BOX | OLD b003]
+[BEAT 003 | Books of Doom (2005) #6 | PAGE TBD_PAGE_PASS | MIDSUMMER_EVE_PANEL — Doom challenging Mephisto's demon hordes on Midsummer's Eve | FRAMING panel_crop | CAPTURE_NEEDED | OLD b003]
 Every year, Doom fought this same losing war against Hell.
 
 [BEAT 004 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | YOUNG_VICTOR_PARENTS_PANEL — Young Victor with his parents in the Romani camp | FRAMING pan | CAPTURE_NEEDED]
@@ -107,13 +107,13 @@ The nineteen sixty-four Fantastic Four Annual tells it this way: Werner gave his
 [BEAT 033 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | PARENTS_POSSESSIONS_PANEL — Victor gathering his parents' belongings | FRAMING panel_crop | CAPTURE_NEEDED]
 Afterwards, Victor claimed his parents' possessions: his father's remedies and a chest of his mother's mystical items.
 
-[BEAT 034 | Books of Doom (2005) #1 | PAGE 12 | YOUNG_VICTOR_VOW_PANEL — Young Victor beside Boris and young Valeria swearing revenge | FRAMING pan | ON_BOX | OLD b010]
+[BEAT 034 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | YOUNG_VICTOR_VOW_PANEL — Young Victor beside Boris and young Valeria swearing revenge | FRAMING pan | CAPTURE_NEEDED | OLD b010]
 Taken in by Boris and comforted by Valeria, the girl he would one day love, Victor grew up determined that no ruler would ever hold such power over him again.
 
 [BEAT 035 | Books of Doom (2005) #1 | PAGE 12 | CLAN_PERSECUTION_PANEL — The Baron's soldiers harassing the Romani camp while Victor watches in cold fury | FRAMING panel_crop | ON_BOX | OLD b011]
 Every raid by the Baron's troops taught Victor the same brutal lesson: compassion without absolute power was just another way to die in the snow.
 
-[BEAT 036 | Fantastic Four Annual #2 (1964) | PAGE 6 | MYSTIC_CHEST_PANEL — Victor opening his mother's hidden chest of occult relics and tomes | FRAMING zoom | ON_BOX | OLD b012]
+[BEAT 036 | Fantastic Four Annual (1964) #2 | PAGE 6 | MYSTIC_CHEST_PANEL — Middle-center and middle-right panels: Victor discovers and opens his mother's hidden chest, finding magic potions and scientific secrets | FRAMING zoom | ON_BOX | OLD b012]
 Then Victor discovered his mother's hidden trunk of mystic books and instruments. He did not choose between magic and science — he mastered both.
 
 [BEAT 037 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | FREEZE_GRENADE_PANEL — Victor escaping the Baron's soldiers with his freeze grenade | FRAMING pan | CAPTURE_NEEDED]
@@ -122,7 +122,7 @@ He used his scientific skills to trick a nobleman into buying a fake violin, and
 [BEAT 038 | Astonishing Tales (1970) #8 | PAGE TBD_PAGE_PASS | FAILED_SUMMONING_PANEL — Victor attempting to reach his mother through magic | FRAMING zoom | CAPTURE_NEEDED]
 He mastered magic quickly, but he used it mainly to try to reach his mother in the underworld, and he failed.
 
-[BEAT 039 | Astonishing Tales (1970) #8 | PAGE 27 | SORCERY_STUDY_PANEL — Victor blending occult rituals with early scientific apparatus | FRAMING panel_crop | ON_BOX | OLD b013]
+[BEAT 039 | Astonishing Tales (1970) #8 | PAGE TBD_PAGE_PASS | SORCERY_STUDY_PANEL — Victor blending occult rituals with early scientific apparatus | FRAMING panel_crop | CAPTURE_NEEDED | OLD b013]
 Using his inventions, he began raiding the Baron's soldiers to protect his clan, until word of the boy genius crossed the Atlantic and earned him a scholarship to America.
 
 [BEAT 040 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | VICTOR_CLAN_LEADER_PANEL — Victor leading his clan | FRAMING pan | CAPTURE_NEEDED]
@@ -264,7 +264,7 @@ He crowned himself King of Latveria, rebuilt the nation into a technological for
 [BEAT 084 | Books of Doom (2005) #6 | PAGE TBD_PAGE_PASS | LIBERATOR_PANEL — Latverians hailing Doom as their new ruler | FRAMING pan | CAPTURE_NEEDED]
 The people of Latveria hailed him as a liberator. Doom had finally avenged the deaths of his parents.
 
-[BEAT 085 | Books of Doom (2005) #6 | PAGE 2 | DOOMSTADT_CITIZENS_PANEL — Latverian citizens bowing as Doombots patrol the cobblestone streets | FRAMING zoom | ON_BOX | OLD b029]
+[BEAT 085 | Books of Doom (2005) #6 | PAGE TBD_PAGE_PASS | DOOMSTADT_CITIZENS_PANEL — Latverian citizens bowing as Doombots patrol the cobblestone streets | FRAMING zoom | CAPTURE_NEEDED | OLD b029]
 Inside Latveria's borders, citizens bowed as Doombots patrolled the streets. To his people, Doom was both savior and jailer, and anyone who crossed him vanished.
 
 [BEAT 086 | Fantastic Four (1961) #5 | PAGE 22 | DOOM_VS_REED_FIRST_PANEL — Doom trapping Reed Richards inside Castle Doom's iron chambers | FRAMING panel_crop | ON_BOX | OLD b030]
@@ -314,7 +314,7 @@ Doom presented himself as an ally who shared Namor's goal: the total defeat of t
 [BEAT 100 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | UNDERSEA_VILLA_PANEL — Doom and Namor in Namor's undersea home | FRAMING pan | CAPTURE_NEEDED]
 In Namor's undersea home, Doom goaded him into revenge against the surface world for the destruction of Atlantis, which Namor believed had been destroyed.
 
-[BEAT 101 | Fantastic Four (1961) #6 | PAGE 13 | NAMOR_ATTACK_PANEL — Namor attacking the Fantastic Four at the Baxter Building | FRAMING zoom | ON_BOX | OLD b035]
+[BEAT 101 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | NAMOR_ATTACK_PANEL — Namor attacking the Fantastic Four at the Baxter Building | FRAMING zoom | CAPTURE_NEEDED | OLD b035]
 Doom talked Namor into attacking the Fantastic Four. Namor struck at the Baxter Building, but he spared Sue Storm.
 
 [BEAT 102 | Fantastic Four (1961) #6 | PAGE 16 | BAXTER_LAUNCH_PANEL — Baxter Building launched into space as Doom reveals his betrayal | FRAMING panel_crop | ON_BOX | OLD b036]

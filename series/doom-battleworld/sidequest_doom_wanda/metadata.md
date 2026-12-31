@@ -10,7 +10,7 @@
 - **Length Estimate:** ~8.7 minutes at 150 wpm (1303 words across 70 strict 1-to-1 beats). Target: 8–12 min.
 - **Script Status:** Full narration written.
 - **Format Model:** Strict-canon Children's Crusade walkthrough, following the corrected beats in docs/research/doctor-doom/DOOM_AND_WANDA_DOSSIER.md.
-- **Visuals:** 100% real Marvel Comics panels (1 beat on verified on-box pages; 69 beats queued for Station 2 capture). One page per beat.
+- **Visuals:** 100% real Marvel Comics panels (13 beats on verified on-box pages; 57 beats queued for Station 2 capture). One page per beat.
 - **Release Gate:** Hold until the Secret Wars (2015) issues this episode's framing spoils have aired on Comics Lane Truth. Origin Episode 1 and Origin Episode 5 use the #2 throne and #5 Beyonders flashback, so hold them until after Secret Wars #5. The side quest uses the #2 map at its end; hold it to the same gate.
 - **Review Gate:** Chapter 1 review before producing the rest.
 

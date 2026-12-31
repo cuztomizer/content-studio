@@ -16,3 +16,6 @@ Every scene in Origin Episode 9 is verified against published Marvel Comics cont
 
 ## Capture Correction
 - Old beat b112 (Origin Episode 9, b023) now describes `../page_reads/new_avengers_2013_33.md`, p. 5: Doom and Molecule Man beneath a huge machine. This page is not a Rabum Alal reveal; that reveal is on New Avengers (2013) #31, p. 22.
+
+## Legacy Capture Replacements
+- Old b104 → b003: original scene unavailable. Rewritten for *Secret Wars (2015) #1*, page 35: THIRD_PANEL — The two Earths shattering as they collide. Image checked on box.

@@ -1,5 +1,5 @@
 # Origin Episode 8 — Doctor Doom & Valeria: Doomworld
-# Status: fully narrated | Beats: 43 | Words: 1263 | Est: 8.4 min @ 150 wpm (Target: 30 min)
+# Status: fully narrated | Beats: 43 | Words: 1246 | Est: 8.3 min @ 150 wpm (Target: 30 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -12,8 +12,8 @@ Before he ever created Battleworld, Victor von Doom got a dress rehearsal for go
 
 ## Chapter 1: The Intelligencia and the Broken Mind
 
-[BEAT 003 | Fantastic Four (1961) #600 | PAGE TBD_PAGE_PASS | UNCLE_DOOM_VALERIA_PANEL — Young Valeria Richards speaking fearlessly to Uncle Doom | FRAMING panel_crop | CAPTURE_NEEDED | OLD b085]
-As Valeria Richards grew into a genius who rivaled her father, she could walk into Castle Doom without fear and call its tyrant Uncle Doom. Yet Doom was still hunting for a power that Reed could never take away.
+[BEAT 003 | Fantastic Four (1998) #54 | PAGE 21 | BOTTOM_LEFT_PANEL — Doom holds newborn Valeria and places her under his royal protection | FRAMING panel_crop | ON_BOX | OLD b085]
+Doom held the newborn Valeria in his arms. He declared her under his royal protection and warned that anyone foolish enough to attack her would answer to him.
 
 [BEAT 004 | FF (2011) #1 | PAGE TBD_PAGE_PASS | FUTURE_FOUNDATION_PANEL — Valeria with the Future Foundation | FRAMING pan | CAPTURE_NEEDED]
 Valeria belonged to the Future Foundation, which Reed had founded to educate gifted children who would help build the future.
@@ -53,8 +53,8 @@ On learning what had happened, Valeria decided her father was wrong. She turned 
 [BEAT 015 | FF (2011) #3 | PAGE TBD_PAGE_PASS | VALERIA_OFFER_PANEL — Valeria making her offer to Doom | FRAMING zoom | CAPTURE_NEEDED]
 After identifying the damage to his brain, Valeria proposed a bargain: she would repair his mind, and in exchange he would aid her mission to rescue the Council of Reeds. Doom accepted.
 
-[BEAT 016 | FF (2011) #3 | PAGE TBD_PAGE_PASS | VALERIA_KRISTOFF_PANEL — Valeria and the Future Foundation using Kristoff's memories to restore Doom | FRAMING panel_crop | CAPTURE_NEEDED | OLD b099]
-Valeria offered to restore her godfather if he helped save the Council of Reeds, a gathering of alternate versions of Reed Richards, from the Celestials. To rebuild Doom's missing knowledge, the Future Foundation turned to Kristoff, who carried Doom's memories.
+[BEAT 016 | Fantastic Four (1961) #258 | PAGE 12 | BOTTOM_LEFT_PANEL — Young Kristoff in a red robe stands beside seated Doom in Doom's library | FRAMING panel_crop | ON_BOX | OLD b099]
+Long before Valeria sought help for Doom, young Kristoff had lived beside him and called him master. Doom had let the boy into his private library, where he searched his archives for powerful allies.
 
 [BEAT 017 | FF (2011) #3 | PAGE TBD_PAGE_PASS | VALERIA_CASTLE_DOOM_PANEL — Young Valeria Richards walking fearlessly into Castle Doom to strike a bargain with her godfather | FRAMING panel_crop | CAPTURE_NEEDED]
 Walking right past Latveria's guards like she owned the castle, young Valeria Richards looked past the iron mask and diagnosed Victor's damaged mind in minutes. She offered Uncle Doom a straight deal: join the Future Foundation, help stop the rogue Reeds, and she would rebuild his brain.
@@ -105,7 +105,7 @@ Her hidden present consisted of two Infinity Gauntlets and an army of alternate 
 [BEAT 031 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | PARLIAMENT_OF_DOOM_PANEL — Doctor Doom presiding over a hall of lobotomized alternate Dooms with two Infinity Gauntlets | FRAMING pan | CAPTURE_NEEDED]
 In Fantastic Four issue six hundred eleven, Doom emerged from the wreckage of the Council of Reeds holding two Infinity Gauntlets salvaged from dead alternate Reeds, presiding over a Parliament of alternate Dooms. Yet ruling broken copies of himself was never enough — Victor wanted an entire universe of his own.
 
-[BEAT 032 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOMWORLD_PANEL — Doom creating Doomworld, a magical universe in his own image | FRAMING full_page | CAPTURE_NEEDED | OLD b101]
+[BEAT 032 | Fantastic Four (1961) #611 | PAGE 5 | DOOMWORLD_PANEL — Doom creates a new universe in a huge burst of light; narration says he worked to make all of it. | FRAMING full_page | ON_BOX | OLD b101]
 With that power, Doom built an entire world of magic in his own image and called it Doomworld. At last, he had created a reality where he alone made the rules.
 
 [BEAT 033 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOMWORLD_CREATED_PANEL — Doom creating Doomworld | FRAMING pan | CAPTURE_NEEDED]
@@ -114,7 +114,7 @@ Combining the gauntlets with magic, Doom fashioned an enchanted universe and the
 [BEAT 034 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOMWORLD_CREATION_PANEL — Doctor Doom reshaping an empty universe into a sprawling realm of castles and magic | FRAMING full_page | CAPTURE_NEEDED]
 Crossing through the Bridge into an empty universe, Doom poured the power of his Infinity Gauntlets and sorcery into forging Doomworld — a kingdom shaped down to every atom by his own image. Yet the Gauntlets only worked inside their own home realities, and his power began slipping away.
 
-[BEAT 035 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOMWORLD_REVOLT_PANEL — The creations of Doomworld imprisoning their creator | FRAMING pan | CAPTURE_NEEDED | OLD b102]
+[BEAT 035 | Fantastic Four (1961) #611 | PAGE 15 | DOOMWORLD_REVOLT_PANEL — Doom bound in his prison after the people of Doomworld defeated him and chained him beneath the mountain. | FRAMING pan | ON_BOX | OLD b102]
 His perfect world turned against him. The beings Doom had created overthrew him and imprisoned their own creator, until an older, alternate Valeria helped bring Reed to rescue him.
 
 [BEAT 036 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOMWORLD_PRIESTS_PANEL — The high priests of Doomworld imprisoning Doom | FRAMING panel_crop | CAPTURE_NEEDED]
@@ -132,7 +132,7 @@ Doom and those who came to free him seemed defeated during their flight from Doo
 [BEAT 040 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | VALERIA_THANKS_PANEL — Valeria asking Doom to say thank you | FRAMING zoom | CAPTURE_NEEDED]
 Once they were together again, Valeria pressed Doom to express his gratitude to her and to Reed.
 
-[BEAT 041 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | EVEN_RICHARDS_PANEL — Doom speaking to Valeria and Reed Richards after his rescue | FRAMING panel_crop | CAPTURE_NEEDED | OLD b103]
+[BEAT 041 | Fantastic Four (1961) #611 | PAGE 21 | EVEN_RICHARDS_PANEL — After his rescue, Doom greets Reed Richards while Valeria stands with Reed and kisses Doom on the cheek. | FRAMING panel_crop | ON_BOX | OLD b103]
 Rescued, Doom told Valeria and Reed that he and Richards were now even. He had lost another world, and soon he would face the loss of every world at once.
 
 [BEAT 042 | Fantastic Four (1961) #57 | PAGE TBD_PAGE_PASS | SURFER_WELCOME_PANEL — Doom welcoming the Silver Surfer to his castle | FRAMING pan | CAPTURE_NEEDED]

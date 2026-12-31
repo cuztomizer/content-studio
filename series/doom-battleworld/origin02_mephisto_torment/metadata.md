@@ -7,7 +7,7 @@
 - **Target Length:** 25–40 min
 - **Current Draft:** 108 beats, 4013 words, ~26.8 min @ 150 wpm
 - **Audio:** Single Narrator Brian (`en-US-BrianMultilingualNeural`), orchestral music bed, zero SFX, zero Doom character voice.
-- **Visuals:** 100% real Marvel Comics panels (0 beats on verified on-box pages; 108 beats queued for Station 2 capture). One page per beat.
+- **Visuals:** 100% real Marvel Comics panels (7 beats on verified on-box pages; 101 beats queued for Station 2 capture). One page per beat.
 - **Model:** Marvel Recap: Doctor Doom, Part 2, chapter Doom VS Mephisto, expanded with full verified Triumph and Torment (MGN #49), Astonishing Tales #8, and Books of Doom #1/#6 canon (narration rewritten).
 - **Next Episode:** Origin Episode 3: Doctor Doom vs Iron Man: Camelot
 

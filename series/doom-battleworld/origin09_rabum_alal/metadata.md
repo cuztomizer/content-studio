@@ -7,7 +7,7 @@
 - **Target Length:** 25–40 min (34 min target)
 - **Current Draft:** 33 beats, 1014 words, ~6.8 min @ 150 wpm
 - **Audio:** Single Narrator Brian (`en-US-BrianMultilingualNeural`), orchestral music bed, zero SFX, zero Doom character voice.
-- **Visuals:** 100% real Marvel Comics panels (11 beats on verified on-box pages; 22 beats queued for Station 2 capture). One page per beat.
+- **Visuals:** 100% real Marvel Comics panels (14 beats on verified on-box pages; 19 beats queued for Station 2 capture). One page per beat.
 - **Model:** Marvel Recap: Doctor Doom, Part 3, chapter Doom VS The Beyonders (first half: Incursions, Molecule Man bombs, Cabal, Beyonders killing the cosmic gods, and Doom's 25-year crusade as Rabum Alal), expanded to full narration.
 - **Next Episode:** Origin Episode 10: Doctor Doom vs. The Beyonders
 
