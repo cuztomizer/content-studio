@@ -104,9 +104,9 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
-- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 959
-- **On-box verified / locked pages:** 314 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
-- **Total beats still needing Marvel Comics App capture:** 645 (0 in sections 1–8 + 645 across 80 issue sections below)
+- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 949
+- **On-box verified / locked pages:** 405 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
+- **Total beats still needing Marvel Comics App capture:** 544 (0 in sections 1–8 + 544 across 75 issue sections below)
 - **Ep 1 continuity lock:** All 31 requests in sections 1–8 above remain untouched and unrenumbered.
 
 ### Capture Summary by Episode
@@ -114,7 +114,7 @@ All 31 capture requests in sections 1–8 are preserved.
 | Ep | Episode | Status | Total Beats | On Box | Needs Capture |
 |---|---|---|---|---|---|
 | 01 | Origin Episode 1 | fully narrated | 175 | 175 | 0 |
-| 02 | Origin Episode 2 | fully narrated | 108 | 7 | 101 |
+| 02 | Origin Episode 2 | fully narrated | 98 | 98 | 0 |
 | 03 | Origin Episode 3 | fully narrated | 95 | 10 | 85 |
 | 04 | Origin Episode 4 | fully narrated | 108 | 0 | 108 |
 | 05 | Origin Episode 5 | fully narrated | 82 | 12 | 70 |
@@ -124,15 +124,6 @@ All 31 capture requests in sections 1–8 are preserved.
 | 09 | Origin Episode 9 | fully narrated | 98 | 18 | 80 |
 | 10 | Origin Episode 10 (origin finale) | fully narrated | 79 | 53 | 26 |
 | 11 | Episode 11 (Side Quest) | fully narrated | 70 | 13 | 57 |
-
-## 10. Astonishing Tales (1970) #8 (6 beats)
-- **Search on marvelcomicsapp.com:** Astonishing Tales (1970) #8
-  - **Origin Episode 2, Beat 014** (Chapter 1: The Bargain of Cynthia von Doom) — new: TOP_PANEL — Doom standing inside a glowing pentagram on Midsummer's Eve — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 015** (Chapter 1: The Bargain of Cynthia von Doom) — new: MID_PANEL — A towering demon materializing inside Castle Doom's ritual chamber — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 016** (Chapter 1: The Bargain of Cynthia von Doom) — new: BOTTOM_PANEL — Doom blasted backward across the stone floor by hellfire — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 017** (Chapter 1: The Bargain of Cynthia von Doom) — new: TOP_PANEL — Frightened Latverian villagers closing their shutters as storm clouds gather over Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 018** (Chapter 1: The Bargain of Cynthia von Doom) — new: MID_PANEL — Doom chanting over an ancient hourglass as the clock strikes midnight — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 019** (Chapter 1: The Bargain of Cynthia von Doom) — new: BOTTOM_PANEL — Hellish claws ripping through the stone floor as Doom raises his gauntlets — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## 11. Avengers (1999) #1 1/2 (12 beats)
 - **Search on marvelcomicsapp.com:** Avengers (1999) #1 1/2
@@ -263,21 +254,6 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 4, Beat 068** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: FLYNN_SHATTERED_PANEL — Alexander Flynn staring in disbelief as Doom holds up Hugo's sparking mechanical head — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 4, Beat 069** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: DOOM_DENOUNCES_FLYNN_PANEL — Doom denouncing Alexander Flynn — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 4, Beat 070** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: DOOM_LEAVES_FLYNN_PANEL — Doom turning his back on a humiliated Alexander Flynn as Beast and Dazzler watch — framing: pan — page: TBD_PAGE_PASS
-
-## 27. Books of Doom (2005) #1 (6 beats)
-- **Search on marvelcomicsapp.com:** Books of Doom (2005) #1
-  - **Origin Episode 2, Beat 004** (Chapter 1: The Bargain of Cynthia von Doom) — new: TOP_PANEL — Cynthia von Doom kneeling inside her caravan surrounded by mystic candles — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 005** (Chapter 1: The Bargain of Cynthia von Doom) — new: MID_PANEL — Mephisto's crimson silhouette towering over Cynthia in the dark — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 006** (Chapter 1: The Bargain of Cynthia von Doom) — new: BOTTOM_PANEL — Arcane fire tearing through the Baron's soldiers and the village alike — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 007** (Chapter 1: The Bargain of Cynthia von Doom) — new: FULL_PAGE — Cynthia horrified as her own spell consumes the night — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 008** (Chapter 1: The Bargain of Cynthia von Doom) — new: TOP_PANEL — Werner von Doom hiding Cynthia's wooden trunk away from young Victor — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 010** (Chapter 1: The Bargain of Cynthia von Doom) — new: BOTTOM_PANEL — Boris guiding young Victor back to the camp after Werner's death — framing: panel_crop — page: TBD_PAGE_PASS
-
-## 32. Books of Doom (2005) #6 (3 beats)
-- **Search on marvelcomicsapp.com:** Books of Doom (2005) #6
-  - **Origin Episode 2, Beat 013** (Chapter 1: The Bargain of Cynthia von Doom) — new: TOP_PANEL — Newly crowned Doctor Doom in his hidden ritual chamber beneath Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 020** (Chapter 1: The Bargain of Cynthia von Doom) — new: MID_PANEL — Mephisto mocking Doom as the ritual fire dies out — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 021** (Chapter 1: The Bargain of Cynthia von Doom) — new: BOTTOM_PANEL — Doom staring down at his trembling gauntlets in silence — framing: zoom — page: TBD_PAGE_PASS
 
 ## 39. FF (2011) #1 (1 beat)
 - **Search on marvelcomicsapp.com:** FF (2011) #1
@@ -463,12 +439,6 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #70
   - **Origin Episode 7, Beat 023** (Chapter 3: Unthinkable — Magic Over Science) — new: TORTURE_OF_FF_PANEL — Ben Grimm, Johnny Storm, and Sue Storm pinned by demonic chains while Doom watches coldly — framing: pan — page: TBD_PAGE_PASS
 
-## 68. Fantastic Four Annual #2 (1964) (3 beats)
-- **Search on marvelcomicsapp.com:** Fantastic Four Annual #2 (1964)
-  - **Origin Episode 2, Beat 009** (Chapter 1: The Bargain of Cynthia von Doom) — new: MID_PANEL — The Baron's soldiers dragging Werner away to treat the Baron's dying wife — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 011** (Chapter 1: The Bargain of Cynthia von Doom) — new: TOP_PANEL — Young Victor opening his mother's hidden trunk of mystical relics — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 012** (Chapter 1: The Bargain of Cynthia von Doom) — new: MID_PANEL — Teenage Victor studying science equations alongside arcane scrolls — framing: panel_crop — page: TBD_PAGE_PASS
-
 ## 69. Fantastic Four vs. the X-Men (1987) #1 (4 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four vs. the X-Men (1987) #1
   - **Origin Episode 4, Beat 071** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: FRANKLIN_NIGHTMARE_PANEL — Young Franklin Richards screaming awake from a nightmare of Reed Richards standing over the fallen FF — framing: zoom — page: TBD_PAGE_PASS
@@ -509,9 +479,8 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 4, Beat 097** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: REED_SAVES_KITTY_PANEL — Reed Richards saving Kitty Pryde — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 4, Beat 098** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: SUE_CONFRONTS_DOOM_PANEL — Sue Richards confronting Doom — framing: panel_crop — page: TBD_PAGE_PASS
 
-## 73. Iron Man (1968) #149 (16 beats)
+## 73. Iron Man (1968) #149 (15 beats)
 - **Search on marvelcomicsapp.com:** Iron Man (1968) #149
-  - **Origin Episode 2, Beat 108** (Handoff to Origin Episode 3) — new: TIME_PLATFORM_CAMELOT_PANEL — Doctor Doom and Iron Man hurled backward through time toward Camelot — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 3, Beat 003** (Cold Open) — new: BOTTOM_PANEL — Doom's time platform sparking in the shadows of Castle Doom — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 3, Beat 004** (Chapter 1: Doomquest — The Trap in Latveria) — new: STARK_SHIP_PANEL — Iron Man intercepting mercenaries on a Stark International cargo ship — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 3, Beat 005** (Chapter 1: Doomquest — The Trap in Latveria) — new: BOARDROOM_PANEL — Tony Stark confronting plant chief Zurrow in a Stark International boardroom — framing: panel_crop — page: TBD_PAGE_PASS
@@ -527,6 +496,7 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 3, Beat 017** (Chapter 1: Doomquest — The Trap in Latveria) — new: SMASHED_CONTROLS_PANEL — Hauptmann laughing over the burning ruins of the time platform — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 3, Beat 018** (Chapter 1: Doomquest — The Trap in Latveria) — new: TEMPORAL_VORTEX_PANEL — Iron Man and Doctor Doom spinning helplessly through a blinding tunnel of fractured time — framing: full_page — page: TBD_PAGE_PASS
   - **Origin Episode 3, Beat 019** (Chapter 1: Doomquest — The Trap in Latveria) — new: ZURROW_FIRING_PANEL — Tony Stark confronting Zurrow with the shipping logs to Latveria — framing: panel_crop — page: TBD_PAGE_PASS
+
 
 ## 74. Iron Man (1968) #150 (29 beats)
 - **Search on marvelcomicsapp.com:** Iron Man (1968) #150
@@ -634,91 +604,6 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 5, Beat 078** (Chapter 6: The Price of a Free World) — new: DOOM_LETS_PRISM_FALL_PANEL — Doctor Doom standing calmly with folded arms as the Psycho-Prism shatters in blinding light — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 080** (Chapter 6: The Price of a Free World) — new: AVENGERS_DOUBT_PANEL — Captain America and the Avengers staring grimly at news reports of wars and riots resuming across Earth — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 081** (Chapter 6: The Price of a Free World) — new: DOOM_ALONE_PANEL — Doom alone after the fall of his empire — framing: zoom — page: TBD_PAGE_PASS
-
-## 82. Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) (82 beats)
-- **Search on marvelcomicsapp.com:** Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989)
-  - **Origin Episode 2, Beat 001** (Cold Open) — new: TOP_PANEL — Doom seizing Doctor Strange before Mephisto's burning throne — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 002** (Cold Open) — new: MID_PANEL — Mephisto looming in flame, grinning over the broken alliance — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 003** (Cold Open) — new: BOTTOM_PANEL — Doom standing rigid in his armor amidst the fires of Hell — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 023** (Chapter 2: The Contest of the Aged Genghis) — new: TOP_PANEL — The Aged Genghis awakening in his Himalayan temple surrounded by cosmic light — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 024** (Chapter 2: The Contest of the Aged Genghis) — new: TOP_PANEL — The hidden Himalayan temple of the Aged Genghis shrouded in snow and mist — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 025** (Chapter 2: The Contest of the Aged Genghis) — new: MID_PANEL — Rival mystics Tareva, Wai Chee Yee, and Manuel Diego preparing their spells — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 026** (Chapter 2: The Contest of the Aged Genghis) — new: MID_PANEL — Doctor Strange receiving the mystic summons inside the Sanctum Sanctorum — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 027** (Chapter 2: The Contest of the Aged Genghis) — new: BOTTOM_PANEL — Sorcerers arriving from across the globe in the shadowed temple hall — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 028** (Chapter 2: The Contest of the Aged Genghis) — new: TOP_PANEL — Doctor Doom striding into the assembly of stunned sorcerers — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 029** (Chapter 2: The Contest of the Aged Genghis) — new: MID_PANEL — Strange and Doom exchanging a cold glance across the temple floor — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 030** (Chapter 2: The Contest of the Aged Genghis) — new: BOTTOM_PANEL — The Aged Genghis transforming into a towering crystal prison — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 031** (Chapter 2: The Contest of the Aged Genghis) — new: TOP_PANEL — Bolts of violet energy erupting from the crystal toward the contestants — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 032** (Chapter 2: The Contest of the Aged Genghis) — new: MID_PANEL — Fallen contestants turned into hollow-eyed husks attacking the survivors — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 033** (Chapter 2: The Contest of the Aged Genghis) — new: BOTTOM_PANEL — Screamer and Khalid Inshallah lunging toward the crystal prison — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 034** (Chapter 2: The Contest of the Aged Genghis) — new: TOP_PANEL — Transformed contestants advancing with hollow, glowing eyes — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 035** (Chapter 2: The Contest of the Aged Genghis) — new: BOTTOM_PANEL — Doom unleashing crimson bands and repulsor blasts to clear his path — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 036** (Chapter 2: The Contest of the Aged Genghis) — new: TOP_PANEL — Doctor Strange weaving intricate shields while protecting fallen rivals — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 037** (Chapter 2: The Contest of the Aged Genghis) — new: MID_PANEL — Doom blasting a possessed sorcerer off Strange's flank — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 038** (Chapter 2: The Contest of the Aged Genghis) — new: BOTTOM_PANEL — Strange and Doom channeling twin streams of light into the fractured crystal — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 039** (Chapter 2: The Contest of the Aged Genghis) — new: MID_PANEL — Strange and Doom standing as the last two sorcerers before the crystal — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 040** (Chapter 2: The Contest of the Aged Genghis) — new: BOTTOM_PANEL — Strange reaching the core of the crystal a fraction of a second ahead of Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 042** (Chapter 2: The Contest of the Aged Genghis) — new: TOP_PANEL — The Aged Genghis sealing the mystic oath between Strange and Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 044** (Chapter 3: The Unbreakable Boon) — new: MID_PANEL — Strange stunned as Doom speaks of Cynthia von Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 045** (Chapter 3: The Unbreakable Boon) — new: BOTTOM_PANEL — Strange agreeing to honor the boon and travel to Latveria — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 046** (Chapter 3: The Unbreakable Boon) — new: FULL_PAGE — Castle Doom towering over the snowy peaks of Doomstadt at dusk — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 047** (Chapter 3: The Unbreakable Boon) — new: TOP_PANEL — Old Boris greeting Doctor Strange at the iron gates of Castle Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 048** (Chapter 3: The Unbreakable Boon) — new: MID_PANEL — Doom hosting Strange at a long candlelit banquet table — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 049** (Chapter 3: The Unbreakable Boon) — new: TOP_PANEL — Strange walking through the vast candlelit halls of Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 050** (Chapter 3: The Unbreakable Boon) — new: MID_PANEL — Doom standing beside an ancient portrait of Cynthia von Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 051** (Chapter 3: The Unbreakable Boon) — new: BOTTOM_PANEL — Strange sensing the weight of Victor's guilt through the Eye of Agamotto — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 052** (Chapter 3: The Unbreakable Boon) — new: TOP_PANEL — Strange inspecting Doom's arcane machinery and ritual circle — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 053** (Chapter 3: The Unbreakable Boon) — new: BOTTOM_PANEL — Strange studying rows of ancient leather-bound grimoires beside glowing monitors — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 054** (Chapter 3: The Unbreakable Boon) — new: TOP_PANEL — Doom's silhouette standing before a high arched window overlooking Latveria — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 055** (Chapter 3: The Unbreakable Boon) — new: MID_PANEL — Strange projecting the astral symbol of the Vishanti between them — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 056** (Chapter 3: The Unbreakable Boon) — new: MID_PANEL — Strange warning Doom that ego will destroy them in Mephisto's realm — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 057** (Chapter 3: The Unbreakable Boon) — new: BOTTOM_PANEL — Doom clenching his iron fist and rejecting Strange's caution — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 058** (Chapter 3: The Unbreakable Boon) — new: TOP_PANEL — Strange guiding Doom through a meditative mystic ritual — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 059** (Chapter 3: The Unbreakable Boon) — new: MID_PANEL — Doom secretly calibrating a small device hidden inside his armor — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 060** (Chapter 3: The Unbreakable Boon) — new: BOTTOM_PANEL — Strange opening a blazing crimson portal on the stone floor of Castle Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 062** (Chapter 4: Into the Pits of Mephisto) — new: FULL_PAGE — A vast surreal wasteland of jagged spires, rivers of fire, and tormented souls — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 063** (Chapter 4: Into the Pits of Mephisto) — new: TOP_PANEL — Screaming winged demons swarming down from the red clouds — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 064** (Chapter 4: Into the Pits of Mephisto) — new: MID_PANEL — Strange unleashing the Winds of Watoomb while Doom fires mystic-laced blasts — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 065** (Chapter 4: Into the Pits of Mephisto) — new: TOP_PANEL — Strange and Doom crossing a jagged stone bridge over a river of howling souls — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 066** (Chapter 4: Into the Pits of Mephisto) — new: MID_PANEL — Spectral figures of the Baron's victims rising from the smoke around Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 067** (Chapter 4: Into the Pits of Mephisto) — new: BOTTOM_PANEL — The Eye of Agamotto flaring gold on Strange's chest to pierce the smoke — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 068** (Chapter 4: Into the Pits of Mephisto) — new: BOTTOM_PANEL — Demons parting as the landscape warps into a dark mirror of Latveria — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 069** (Chapter 4: Into the Pits of Mephisto) — new: TOP_PANEL — Strange glimpsing a spectral vision of young Victor weeping over Werner's frozen body — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 070** (Chapter 4: Into the Pits of Mephisto) — new: MID_PANEL — Doom smashing through an illusion of Reed Richards laughing at his scarred face — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 071** (Chapter 4: Into the Pits of Mephisto) — new: BOTTOM_PANEL — Strange shielding Doom from a psychic ambush while their souls briefly link — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 072** (Chapter 4: Into the Pits of Mephisto) — new: TOP_PANEL — The two men approaching a towering citadel of black bone and fire — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 073** (Chapter 4: Into the Pits of Mephisto) — new: MID_PANEL — Mephisto lounging on his throne, towering twenty feet tall in crimson smoke — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 074** (Chapter 4: Into the Pits of Mephisto) — new: TOP_PANEL — Mephisto shifting shapes from a grinning courtier into a horned colossus — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 075** (Chapter 4: Into the Pits of Mephisto) — new: MID_PANEL — Strange's astral cape tattered as hellfire slams against his shields — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 076** (Chapter 4: Into the Pits of Mephisto) — new: BOTTOM_PANEL — Cynthia von Doom encased in dark stone and chains behind Mephisto's throne — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 077** (Chapter 4: Into the Pits of Mephisto) — new: TOP_PANEL — Doom's eyes narrowing behind the narrow slits of his iron mask — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 078** (Chapter 4: Into the Pits of Mephisto) — new: MID_PANEL — Mephisto unleashing a colossal wave of hellfire that engulfs both Strange and Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 079** (Chapter 4: Into the Pits of Mephisto) — new: BOTTOM_PANEL — Strange on one knee, struggling to hold back the crushing weight of Hell — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 081** (Chapter 5: The Betrayal in Hell) — new: TOP_PANEL — Doom firing a blinding bolt directly into Doctor Strange's back — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 082** (Chapter 5: The Betrayal in Hell) — new: MID_PANEL — Doom kneeling before Mephisto and presenting the bound Sorcerer Supreme — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 083** (Chapter 5: The Betrayal in Hell) — new: TOP_PANEL — Doom speaking coldly over Strange's paralyzed body as smoke curls around them — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 084** (Chapter 5: The Betrayal in Hell) — new: MID_PANEL — Mephisto leaning down from his throne to inspect Strange's powerless form — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 085** (Chapter 5: The Betrayal in Hell) — new: BOTTOM_PANEL — Mephisto grinning wide with wicked delight as he considers the offer — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 086** (Chapter 5: The Betrayal in Hell) — new: TOP_PANEL — Strange staring up at Doom in disbelief as demonic chains wrap around his wrists — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 087** (Chapter 5: The Betrayal in Hell) — new: MID_PANEL — Mephisto snapping his fingers to shatter Cynthia's stone prison — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 088** (Chapter 5: The Betrayal in Hell) — new: BOTTOM_PANEL — Cynthia turning toward Victor in confusion and rising dread — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 089** (Chapter 5: The Betrayal in Hell) — new: BOTTOM_PANEL — Cynthia stepping out of the broken stone, trembling as she looks at Victor's mask — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 090** (Chapter 6: Cynthia's Renunciation and Ascension) — new: TOP_PANEL — Cynthia realizing what Victor has traded to buy her release — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 091** (Chapter 6: Cynthia's Renunciation and Ascension) — new: MID_PANEL — Cynthia stepping back from Doom's outstretched gauntlet in tears — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 092** (Chapter 6: Cynthia's Renunciation and Ascension) — new: TOP_PANEL — Cynthia pointing at the chained Sorcerer Supreme and condemning the trade — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 094** (Chapter 6: Cynthia's Renunciation and Ascension) — new: TOP_PANEL — Blinding white light erupting from Cynthia and burning Mephisto's claws — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 095** (Chapter 6: Cynthia's Renunciation and Ascension) — new: MID_PANEL — Hellfire recoiling from Cynthia's glowing silhouette like water off hot steel — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 096** (Chapter 6: Cynthia's Renunciation and Ascension) — new: BOTTOM_PANEL — Doom standing motionless beneath the beam of golden light as Cynthia vanishes — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 097** (Chapter 6: Cynthia's Renunciation and Ascension) — new: MID_PANEL — Cynthia rising toward a break in the crimson sky, looking down one last time — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 098** (Chapter 6: Cynthia's Renunciation and Ascension) — new: BOTTOM_PANEL — Mephisto shrieking in fury as his bargain collapses into nothing — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 099** (Chapter 6: Cynthia's Renunciation and Ascension) — new: TOP_PANEL — Doom activating a hidden sonic device to snap Strange out of paralysis — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 100** (Chapter 6: Cynthia's Renunciation and Ascension) — new: MID_PANEL — Strange and Doom blasting Mephisto back into his collapsing throne — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 101** (Chapter 7: Triumph and Torment) — new: TOP_PANEL — Strange and Doom emerging back inside Castle Doom's silent stone chamber — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 102** (Chapter 7: Triumph and Torment) — new: MID_PANEL — Strange staring at Doom's back as Victor walks away without a word — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 104** (Chapter 7: Triumph and Torment) — new: BOTTOM_PANEL — Close-up of a single tear sliding behind the cold metal of Doom's mask — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 105** (Chapter 7: Triumph and Torment) — new: TOP_PANEL — Doctor Strange departing Latveria into the night sky — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 106** (Chapter 7: Triumph and Torment) — new: MID_PANEL — Doom returning to his iron throne, hardened once more — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 2, Beat 107** (Chapter 7: Triumph and Torment) — new: BOTTOM_PANEL — Castle Doom standing dark against the winter mountains of Latveria — framing: pan — page: TBD_PAGE_PASS
 
 ## 83. Marvel Super Heroes Secret Wars (1984) #1 (3 beats)
 - **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #1
