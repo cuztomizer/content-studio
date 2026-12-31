@@ -1,5 +1,5 @@
 # Origin Episode 8 — Doctor Doom & Valeria: Doomworld
-# Status: partially narrated — final chapter pending FF #600 and #611 | Beats: 63 | Words: 1962 | Est: 13.1 min @ 150 wpm (Target: 25–40 min, 30 min target)
+# Status: fully narrated | Beats: 55 | Words: 1707 | Est: 11.4 min @ 150 wpm
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -10,41 +10,43 @@ High above the kingdom he had built, Doctor Doom looked down from his throne. Th
 [BEAT 002 | FF (2011) #1 | PAGE 25 | SHADOWED_CAPED_FIGURE_PANEL — Valeria smiles beside a huge dark caped figure while Reed and his father face it; the figure's face stays hidden | FRAMING panel_crop | ON_BOX]
 Before Battleworld, Victor von Doom had a dress rehearsal for godhood. It began when Reed Richards's young daughter stood smiling beside a towering figure hidden under a dark cape, a visitor she had brought into the Future Foundation.
 
+
 ## Chapter 1: Uncle Doom Joins the Future Foundation
 
-[BEAT 003 | Fantastic Four (1998) #571 | PAGE 13 | BOUND_DOOM_PANEL — Upper panels: a bald Reed beside a bound, green-cloaked Doom and an ornate collar | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 003 | Fantastic Four (1998) #571 | PAGE 13 | BOUND_DOOM_PANEL — Upper panels: a bald Reed beside a bound, green-cloaked Doom and an ornate collar | FRAMING panel_crop | NEEDS_CAPTURE]
 In Fantastic Four issue five hundred seventy-one, in Universe 45, Reed Richards watched as an ornate collar was held up beside a bound captive. Another Reed gripped the blue helmet of that green-cloaked prisoner, an alternate Doctor Doom.
 
-[BEAT 004 | Fantastic Four (1998) #571 | PAGE 13 | COLLARED_DOOM_PANEL — Later panels: a flash as the collar is fitted, followed by Doom kneeling and repeating his name | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 004 | Fantastic Four (1998) #571 | PAGE 13 | COLLARED_DOOM_PANEL — Later panels: a flash as the collar is fitted, followed by Doom kneeling and repeating his name | FRAMING panel_crop | NEEDS_CAPTURE]
 A bright flash accompanied the fitting of the collar. The alternate Doom was left kneeling with his back to the group, repeating only his own name.
 
-[BEAT 005 | Fantastic Four (1998) #571 | PAGE 14 | THE_HOLE_PANEL — Upper panels show the entrance opening; wide middle panel shows the Hole beneath the Council chamber, filled with identical bald captives | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 005 | Fantastic Four (1998) #571 | PAGE 14 | THE_HOLE_PANEL — Upper panels show the entrance opening; wide middle panel shows the Hole beneath the Council chamber, filled with identical bald captives | FRAMING pan | NEEDS_CAPTURE]
 Reed questioned the other Reed, who opened an entrance deep beneath the Council's main chamber. Inside the huge dark prison called the Hole, countless identical bald captives chanted the name Doom.
 
-[BEAT 006 | FF (2011) #1 | PAGE 24 | REED_FORBIDS_VALERIA_PANEL — Reed descending a staircase with Valeria and his father, then pointing angrily at Valeria | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 006 | FF (2011) #1 | PAGE 24 | REED_FORBIDS_VALERIA_PANEL — Reed descending a staircase with Valeria and his father, then pointing angrily at Valeria | FRAMING panel_crop | NEEDS_CAPTURE]
 In FF issue one, Reed was shocked by news from his daughter, Valeria Richards, and from his father. As the three descended a staircase, Reed forbade Valeria to continue with her plan, but his father insisted that she was doing what she was meant to do.
 
-[BEAT 007 | FF (2011) #1 | PAGE 25 | SHADOWED_CAPED_FIGURE_PANEL — Valeria, Reed, and Reed's father approach a huge dark caped figure; Valeria smiles beside it | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 007 | FF (2011) #1 | PAGE 25 | SHADOWED_CAPED_FIGURE_PANEL — Valeria, Reed, and Reed's father approach a huge dark caped figure; Valeria smiles beside it | FRAMING panel_crop | NEEDS_CAPTURE]
 Valeria waved off the idea of being too careful and walked with the two men toward a huge, dark figure in a cape. She stood smiling beside it, certain her father would see that she had made the right choice.
 
 [BEAT 008 | FF (2011) #1 | PAGE 26 | UNCLE_DOOM_REVEAL_PANEL — Full-page splash: hooded, masked Doctor Doom stands before large windows at dusk | FRAMING full_page | ON_BOX]
 The figure was Doctor Doom, standing before the windows in his hood and metal mask. From out of sight, Valeria welcomed her Uncle Doom to the club.
 
+
 ## Chapter 2: An Unwelcome Guest at the Baxter Building
 
-[BEAT 009 | FF (2011) #2 | PAGE 3 | BEN_SMASHES_GROUND_PANEL — Ben smashes the ground and points angrily at Reed while Valeria and an older man stand nearby | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 009 | FF (2011) #2 | PAGE 3 | BEN_SMASHES_GROUND_PANEL — Ben smashes the ground and points angrily at Reed while Valeria and an older man stand nearby | FRAMING panel_crop | NEEDS_CAPTURE]
 FF issue two opened with Ben Grimm, the Thing, smashing the ground with both fists. He demanded that Reed explain himself, until a voice interrupted with an offer of insight.
 
-[BEAT 010 | FF (2011) #2 | PAGE 4 | DOOM_PROVOKES_BEN_PANEL — Reed holds back a lunging Ben while Doom speaks; final close-up of Doom's mask | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 010 | FF (2011) #2 | PAGE 4 | DOOM_PROVOKES_BEN_PANEL — Reed holds back a lunging Ben while Doom speaks; final close-up of Doom's mask | FRAMING panel_crop | NEEDS_CAPTURE]
 Doom asked whether Ben had only watched when Johnny Storm died. Reed stretched his arms to restrain Ben as he lunged, told Doom to be quiet, and Doom mocked his courage.
 
-[BEAT 011 | FF (2011) #2 | PAGE 5 | THROWN_CHAIR_PANEL — Doom stops a thrown chair with a blue blast; Ben charges while Reed shouts | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 011 | FF (2011) #2 | PAGE 5 | THROWN_CHAIR_PANEL — Doom stops a thrown chair with a blue blast; Ben charges while Reed shouts | FRAMING panel_crop | NEEDS_CAPTURE]
 Ben roared and hurled a chair, which Doom stopped with a blue energy blast, daring him to do more. Ben charged and threatened to tear Doom apart.
 
-[BEAT 012 | FF (2011) #2 | PAGE 6 | SUE_FORCE_FIELD_PANEL — Ben frozen in Sue's glowing blue force field as Doom holds a fiery orange orb | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 012 | FF (2011) #2 | PAGE 6 | SUE_FORCE_FIELD_PANEL — Ben frozen in Sue's glowing blue force field as Doom holds a fiery orange orb | FRAMING zoom | NEEDS_CAPTURE]
 Sue Richards, with one hand glowing, froze Ben in midair inside a blue force field. Doom stood braced with a fiery orange orb in his hand, and Sue ordered that this would not happen in the house.
 
-[BEAT 013 | FF (2011) #2 | PAGE 7 | VALERIA_ADMITS_INVITATION_PANEL — Ben questions Reed and Sue; Valeria admits responsibility before Ben leaves | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 013 | FF (2011) #2 | PAGE 7 | VALERIA_ADMITS_INVITATION_PANEL — Ben questions Reed and Sue; Valeria admits responsibility before Ben leaves | FRAMING panel_crop | NEEDS_CAPTURE]
 When Ben denounced the decision to invite Doom to live with the team, Valeria took responsibility. She said they needed Doom for something, but Ben left anyway.
 
 [BEAT 014 | FF (2011) #2 | PAGE 8 | SUE_WARNS_DOOM_PANEL — Sue confronts Reed and Doom before leaving; Spider-Man remains behind | FRAMING panel_crop | ON_BOX]
@@ -53,158 +55,140 @@ Doom insisted that only his restoration mattered now. Sue warned him not to test
 [BEAT 015 | FF (2011) #2 | PAGE 9 | CLASSROOM_DIAGNOSIS_PANEL — Circular classroom: Reed brings Doom before the children; Valeria frames it as data retrieval | FRAMING panel_crop | ON_BOX]
 Reed led Doom into a circular classroom and said Victor had recently suffered massive brain damage. He gave the children the task of restoring Doom to his former state. Valeria framed the problem as a standard data retrieval scenario.
 
-[BEAT 016 | FF (2011) #2 | PAGE 10 | BACKUP_NEEDED_PANEL — Repeated panels of Doom seated, Reed behind him, and Valeria trying to get Doom's attention | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 016 | FF (2011) #2 | PAGE 10 | BACKUP_NEEDED_PANEL — Repeated panels of Doom seated, Reed behind him, and Valeria trying to get Doom's attention | FRAMING panel_crop | NEEDS_CAPTURE]
 Valeria explained that they needed a backup of Doom's brain. Doom ignored her, answered vaguely when she repeated herself, and she mockingly imitated his reply.
 
-[BEAT 017 | FF (2011) #2 | PAGE 11 | DOOM_NAMES_KRISTOFF_PANEL — Seated Doom turns toward Valeria and names Kristoff | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 017 | FF (2011) #2 | PAGE 11 | DOOM_NAMES_KRISTOFF_PANEL — Seated Doom turns toward Valeria and names Kristoff | FRAMING zoom | NEEDS_CAPTURE]
 Doom turned to Valeria and warned that she was testing his patience. When she said it again, he finally gave them the answer: Kristoff.
+
 
 ## Chapter 3: The Backup Inside Kristoff
 
-[BEAT 018 | FF (2011) #2 | PAGE 14 | LATVERIA_ARRIVAL_PANEL — Silver craft flies over Latveria and lands; Doom and companions pass between rows of soldiers | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 018 | FF (2011) #2 | PAGE 14 | LATVERIA_ARRIVAL_PANEL — Silver craft flies over Latveria and lands; Doom and companions pass between rows of soldiers | FRAMING pan | NEEDS_CAPTURE]
 The next day, a silver craft carried Doom and his companions over the hills and villages of Latveria. It landed before the castle, where two rows of soldiers stood facing each other.
 
-[BEAT 019 | Fantastic Four (1961) #258 | PAGE 12 | BOTTOM_LEFT_PANEL — Young Kristoff in a red robe stands beside seated Doom in Doom's library | FRAMING panel_crop | ON_BOX | OLD b099]
+[BEAT 019 | Fantastic Four (1961) #258 | PAGE 12 | BOTTOM_LEFT_PANEL — Young Kristoff in a red robe stands beside seated Doom in Doom's library | FRAMING panel_crop | ON_BOX]
 Long before Valeria sought help for Doom, young Kristoff had lived beside him and called him master. Doom had let the boy into his private library, where he searched his archives for powerful allies.
 
-[BEAT 020 | FF (2011) #2 | PAGE 15 | KRISTOFF_UNMASKS_PANEL — Doom leads companions across the throne room; the enthroned masked figure opens his mask and bows | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 020 | FF (2011) #2 | PAGE 15 | KRISTOFF_UNMASKS_PANEL — Doom leads companions across the throne room; the enthroned masked figure opens his mask and bows | FRAMING panel_crop | NEEDS_CAPTURE]
 Doom crossed the red carpet of the throne room toward a green-cloaked figure on the throne. That figure's mask opened to reveal a scarred face, and the man bowed and welcomed Doom home as his father.
 
-[BEAT 021 | FF (2011) #2 | PAGE 16 | ENGRAM_BACKUP_PANEL — Bottom panel only: Valeria beside a red, tube-covered device | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 021 | FF (2011) #2 | PAGE 16 | ENGRAM_BACKUP_PANEL — Bottom panel only: Valeria beside a red, tube-covered device | FRAMING panel_crop | NEEDS_CAPTURE]
 Standing beside a red device covered in tubes, Valeria explained that she had stored a backup of Doom's memories in Kristoff's mind. She saw no way anything could go wrong now.
 
 [BEAT 022 | FF (2011) #2 | PAGE 17 | KRISTOFF_OBJECTS_PANEL — Laboratory: Doom, Kristoff, Valeria, Reed, and Sue discuss and prepare for the transfer | FRAMING panel_crop | ON_BOX]
 In the laboratory, Kristoff objected because the procedure could overwrite Doom with him. Valeria assured him they would copy only what needed fixing, and Reed said Victor's damage was confined to two specific areas of his brain.
 
-[BEAT 023 | FF (2011) #2 | PAGE 18 | REED_HESITATES_PANEL — Reed hesitates before a screen showing overwrite, transfer, and purge options; Franklin and Valeria nearby | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 023 | FF (2011) #2 | PAGE 18 | REED_HESITATES_PANEL — Reed hesitates before a screen showing overwrite, transfer, and purge options; Franklin and Valeria nearby | FRAMING panel_crop | NEEDS_CAPTURE]
 Franklin reported that everything looked ready, and Reed reached toward the controls. The screen offered to overwrite, transfer, or purge, and Reed's hand moved toward the option to purge.
 
-[BEAT 024 | FF (2011) #2 | PAGE 19 | TRANSFER_EXPLOSION_PANEL — Reed selects transfer; orange energy engulfs two figures before an explosion throws the others back | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 024 | FF (2011) #2 | PAGE 19 | TRANSFER_EXPLOSION_PANEL — Reed selects transfer; orange energy engulfs two figures before an explosion throws the others back | FRAMING panel_crop | NEEDS_CAPTURE]
 Reed glanced back at Doom and chose to transfer. Both figures disappeared into blazing orange energy, the machine lost stability, and an explosion hurled Reed, Valeria, and Franklin backward.
+
 
 ## Chapter 4: Doom Is Reborn
 
-[BEAT 025 | FF (2011) #2 | PAGE 20 | DOOM_IN_FLAMES_PANEL — Full-page image: Doom kneels amid fire and rubble with a glowing blue symbol above his open palm | FRAMING full_page | CAPTURE_NEEDED]
+[BEAT 025 | FF (2011) #2 | PAGE 20 | DOOM_IN_FLAMES_PANEL — Full-page image: Doom kneels amid fire and rubble with a glowing blue symbol above his open palm | FRAMING full_page | NEEDS_CAPTURE]
 Doom knelt among the rubble, surrounded by fire and swirling sparks. A glowing blue symbol hovered above his open palm as he declared that both his science and his magic had returned.
 
-[BEAT 026 | FF (2011) #2 | PAGE 21 | DOOM_REBORN_PANEL — Kristoff reaches toward kneeling Doom; close-up of Doom's mask as he refuses the throne | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 026 | FF (2011) #2 | PAGE 21 | DOOM_REBORN_PANEL — Kristoff reaches toward kneeling Doom; close-up of Doom's mask as he refuses the throne | FRAMING zoom | NEEDS_CAPTURE]
 Kristoff reached for him and asked if it had worked. Doom answered, "DOOM IS... REBORN!" When Kristoff offered to give up the throne, Doom said the time had not come and turned to Reed and Valeria.
 
-[BEAT 027 | FF (2011) #2 | PAGE 21 | PROMISE_REVEALED_PANEL — Doom addresses Reed and Valeria about his promise as an off-panel speaker mentions a deal | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 027 | FF (2011) #2 | PAGE 21 | PROMISE_REVEALED_PANEL — Doom addresses Reed and Valeria about his promise as an off-panel speaker mentions a deal | FRAMING panel_crop | NEEDS_CAPTURE]
 Doom reminded them that he had made a promise to Valeria, and she had kept her side. Reed wanted to know more, and a voice revealed that the two had struck a deal.
 
-[BEAT 028 | FF (2011) #2 | PAGE 22 | SECRET_DEAL_PANEL — Valeria and Doom face Reed; close-up of Doom revealing his side of the deal | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 028 | FF (2011) #2 | PAGE 22 | SECRET_DEAL_PANEL — Valeria and Doom face Reed; close-up of Doom revealing his side of the deal | FRAMING zoom | NEEDS_CAPTURE]
 Valeria admitted to her father that she and Doom had shaken on the deal. Doom then told Reed what he had agreed to do: help Valeria defeat Reed himself.
 
-[BEAT 029 | FF (2011) #3 | PAGE 3 | BAXTER_BUILDING_WARNING_PANEL — Silver craft leave trails around the Baxter Building; close-up of Doom beside Reed at a window | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 029 | FF (2011) #3 | PAGE 3 | BAXTER_BUILDING_WARNING_PANEL — Silver craft leave trails around the Baxter Building; close-up of Doom beside Reed at a window | FRAMING panel_crop | NEEDS_CAPTURE]
 In FF issue three, silver craft streaked around the Baxter Building. Watching from a window beside Reed, Doom warned that they would return, bringing war with them.
+
 
 ## Chapter 5: Doom's Symposium of Villains
 
-[BEAT 030 | FF (2011) #3 | PAGE 8 | WIZARD_INVITATION_PANEL — The Wizard with Bentley receives an invitation to Victor von Doom's symposium | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 030 | FF (2011) #3 | PAGE 8 | WIZARD_INVITATION_PANEL — The Wizard with Bentley receives an invitation to Victor von Doom's symposium | FRAMING panel_crop | NEEDS_CAPTURE]
 On Outlier Island, the Wizard received an invitation to a symposium on how to finally defeat Reed Richards. The host was Victor von Doom, and the Wizard decided they could not refuse.
 
-[BEAT 031 | FF (2011) #3 | PAGE 9 | ROUND_TABLE_SYMPOSIUM_PANEL — Doom, Reed, and invited villains around a round table; Valeria is invited to speak | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 031 | FF (2011) #3 | PAGE 9 | ROUND_TABLE_SYMPOSIUM_PANEL — Doom, Reed, and invited villains around a round table; Valeria is invited to speak | FRAMING pan | NEEDS_CAPTURE]
 Two days later, Doom and Reed sat at a round table in the Baxter Building with a gathering of villains. Doom welcomed them, Reed warned that the Avengers were on standby, and then Doom gave Valeria the floor.
 
-[BEAT 032 | FF (2011) #3 | PAGE 10 | WATCHER_APPEARS_PANEL — Towering bald Watcher with glowing orange eyes looms over the group as Reed confronts Valeria | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 032 | FF (2011) #3 | PAGE 10 | WATCHER_APPEARS_PANEL — Towering bald Watcher with glowing orange eyes looms over the group as Reed confronts Valeria | FRAMING zoom | NEEDS_CAPTURE]
 A towering bald figure with glowing orange eyes loomed over the gathering. Reed identified him as the Watcher and demanded to know what Valeria had done.
 
-[BEAT 033 | FF (2011) #3 | PAGE 11 | VALERIA_FINDS_COUNCIL_PANEL — Flashback: Valeria enters a blazing circular portal, crosses ruins, and faces alternate Reeds | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 033 | FF (2011) #3 | PAGE 11 | VALERIA_FINDS_COUNCIL_PANEL — Flashback: Valeria enters a blazing circular portal, crosses ruins, and faces alternate Reeds | FRAMING panel_crop | NEEDS_CAPTURE]
 Valeria told them she had found the machine her father was not supposed to build. Passing through it, she had discovered a crowd of alternate Reeds, some of whom had controlled their own universes.
 
-[BEAT 034 | FF (2011) #3 | PAGE 12 | FOUR_REEDS_RETURN_PANEL — Giant armored figures tear apart a structure; Valeria stands by a sealed portal with four alternate Reeds | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 034 | FF (2011) #3 | PAGE 12 | FOUR_REEDS_RETURN_PANEL — Giant armored figures tear apart a structure; Valeria stands by a sealed portal with four alternate Reeds | FRAMING panel_crop | NEEDS_CAPTURE]
 When giant armored figures attacked, Valeria fled home, and four of those Reeds came back with her. They mocked her father's life with his family and began searching for something they could use.
 
-[BEAT 035 | FF (2011) #3 | PAGE 13 | VALERIA_LEFT_ALONE_PANEL — Alternate Reeds locate energy sources and leave; final overhead view of Valeria alone by the portal | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 035 | FF (2011) #3 | PAGE 13 | VALERIA_LEFT_ALONE_PANEL — Alternate Reeds locate energy sources and leave; final overhead view of Valeria alone by the portal | FRAMING panel_crop | NEEDS_CAPTURE]
 The alternate Reeds found several energy sources and prepared to leave without her. One told Valeria to remind her father that he still had a place with them, leaving her standing alone beside the portal.
+
 
 ## Chapter 6: The Four Reeds Prepare for War
 
-[BEAT 036 | FF (2011) #3 | PAGE 15 | ALIEN_MEMORY_EXTRACTED_PANEL — Old Atlantis: green energy blasts a captured alien and an alternate Reed displays a hologram | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 036 | FF (2011) #3 | PAGE 15 | ALIEN_MEMORY_EXTRACTED_PANEL — Old Atlantis: green energy blasts a captured alien and an alternate Reed displays a hologram | FRAMING panel_crop | NEEDS_CAPTURE]
 Months later, in Old Atlantis, one alternate Reed blasted a captured alien with green energy and drew a hologram from the alien's brain. He offered to help the aliens remove a rival group, in exchange for a favor.
 
-[BEAT 037 | FF (2011) #3 | PAGE 17 | FOREVER_CITY_PANEL — An armored alternate Reed faces Mole Man and the Moloids | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 037 | FF (2011) #3 | PAGE 17 | FOREVER_CITY_PANEL — An armored alternate Reed faces Mole Man and the Moloids | FRAMING panel_crop | NEEDS_CAPTURE]
 In the Forever City, another Reed, who had built a machine that transformed people, dismissed the Mole Man's demand to stop taking his people. He wanted to know what the Mole Man would pay.
 
-[BEAT 038 | FF (2011) #3 | PAGE 19 | INHUMANS_DISCOVER_PLAN_PANEL — Blue Area of the Moon: a red monster pins down a bald alternate Reed before the Inhumans | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 038 | FF (2011) #3 | PAGE 19 | INHUMANS_DISCOVER_PLAN_PANEL — Blue Area of the Moon: a red monster pins down a bald alternate Reed before the Inhumans | FRAMING panel_crop | NEEDS_CAPTURE]
 On the Moon, a bald alternate Reed was pinned down by a red monster acting for the Inhumans. The creature revealed that this Reed and his kind posed a serious danger, and the Inhumans resolved to watch them.
 
-[BEAT 039 | FF (2011) #3 | PAGE 21 | ANNIHILUS_BARGAIN_PANEL — Negative Zone: an alternate Reed proposes a portal to the towering insectoid Annihilus | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 039 | FF (2011) #3 | PAGE 21 | ANNIHILUS_BARGAIN_PANEL — Negative Zone: an alternate Reed proposes a portal to the towering insectoid Annihilus | FRAMING panel_crop | NEEDS_CAPTURE]
 Another of the Reeds went to Annihilus, a ruler in the Negative Zone, seeking a portal home. When Annihilus demanded that the portal stay open for his armies to spread destruction, this Reed agreed.
 
-[BEAT 040 | FF (2011) #3 | PAGE 22 | ORCHESTRATE_A_WAR_PANEL — Three alternate Reeds regroup before a huge tower under construction; final close-up | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 040 | FF (2011) #3 | PAGE 22 | ORCHESTRATE_A_WAR_PANEL — Three alternate Reeds regroup before a huge tower under construction; final close-up | FRAMING zoom | NEEDS_CAPTURE]
 Three of the alternate Reeds regrouped beside a huge tower still under construction. One announced that they would sacrifice this world and orchestrate a war.
 
-## Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611
 
-[BEAT 041 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | CELESTIALS_CONFRONT_PANEL — Doom and the Future Foundation facing the Celestials | FRAMING pan | CAPTURE_NEEDED]
-Doom set off for the Council of Reeds' headquarters accompanied by the Future Foundation children, Kristoff, and Valeria's grandfather Nathaniel Richards, a time traveler. There, the Celestials awaited them.
+## Chapter 7: Infinity Gauntlets and Doomworld
 
-[BEAT 042 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | CELESTIALS_BRIDGE_STAND_PANEL — Doctor Doom stepping alone toward the towering golden Mad Celestials at the threshold of the Bridge | FRAMING full_page | CAPTURE_NEEDED]
-When the Mad Celestials breached the Bridge and threatened to annihilate Earth-616, Doom stood between the cosmic giants and the fleeing Future Foundation children. Even knowing no mortal armor could survive a Celestial's judgment, Victor refused to let Valeria die.
+[BEAT 041 | Fantastic Four (1961) #611 | PAGE 3 | INFINITY_GAUNTLETS_PANEL — Doom sits above the ruined chamber while the Parliament of Doom raises its fists | FRAMING zoom | ON_BOX]
+In the ruined chamber, Doom sits above the Parliament of Doom while the crowd below raises its fists and shouts his name. A caption calls on Uncle Doom to find a way, and the hall waits on him.
 
-[BEAT 043 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOM_SACRIFICE_PANEL — Doom offering to hold off the Celestials | FRAMING zoom | CAPTURE_NEEDED]
-Doom volunteered to give his life holding the Celestials back, so the others could shut the bridge and keep them from reaching Earth.
+[BEAT 042 | Fantastic Four (1961) #611 | PAGE 3 | VALERIA_WHISPERS_PANEL — Bottom-left inset: a blonde woman whispers to Doom to stay alive and mentions a secret gift | FRAMING zoom | ON_BOX]
+A blonde woman leans close to Doom and urges him to stay alive. She tells him she has a secret gift meant for him.
 
-[BEAT 044 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | VALERIA_CONFESSES_PANEL — Valeria confessing to Doom | FRAMING panel_crop | CAPTURE_NEEDED]
-Before Doom could act, Valeria admitted she had known that what she did would cause him to sacrifice himself for her sake.
+[BEAT 043 | Fantastic Four (1961) #611 | PAGE 3 | GAUNTLETS_GIFT_PANEL — Bottom panels: Doom rises and holds up a gem-studded gauntlet among cheering alternate Dooms | FRAMING zoom | ON_BOX]
+Doom rises above the chanting crowd and holds up a gem-studded gauntlet. The alternate Dooms cheer as he examines the power in his hand.
 
-[BEAT 045 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | VALERIA_WHISPERS_PANEL — Valeria whispering to Doom | FRAMING zoom | CAPTURE_NEEDED]
-She added that there was something else he ought to know, and leaned in to whisper it to him.
+[BEAT 044 | Fantastic Four (1961) #611 | PAGE 5 | DOOMWORLD_CREATED_PANEL — Upper panel: Doom floats in a gray void with green energy glowing from his hand | FRAMING pan | ON_BOX]
+Doom floats in a gray void, green energy glowing from his hand. The broken place around him is empty, and he speaks.
 
-[BEAT 046 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOM_ADMITS_PANEL — Doom facing the Celestials alone | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom reassured her that he could not die, because he was Doom. Privately, however, he recognized his own foolish pride and wondered whether this was the day he would pay too dearly for it.
+[BEAT 045 | Fantastic Four (1961) #611 | PAGE 5 | DOOMWORLD_PANEL — Lower panel: a vast explosion radiates around Doom's silhouette | FRAMING panel_crop | ON_BOX]
+Doom utters a single word, and a vast orange-and-white explosion spreads around his silhouette. Life begins in that burst.
 
-[BEAT 047 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOM_FALLS_PANEL — Doom struck down by the Celestials | FRAMING pan | CAPTURE_NEEDED]
-Doom delayed the Celestials long enough for the Future Foundation to get away, until their blows felled him. The world presumed he had died.
+[BEAT 046 | Fantastic Four (1961) #611 | PAGE 8 | DOOMWORLD_CREATION_PANEL — Upper panel: Doom enthroned above a long staircase; lower panel: monsters swarm him | FRAMING panel_crop | ON_BOX]
+Doom sits enthroned at the top of a long staircase while creatures bow below and perch on the surrounding towers. A swarm of monsters then attacks him, and on the seventh day he sees that the universe he shaped resembles himself.
 
-[BEAT 048 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOM_STRUCK_DOWN_PANEL — Blinding Celestial fire engulfing Doctor Doom as the portal seals behind Valeria | FRAMING zoom | CAPTURE_NEEDED]
-Celestial fire swallowed Victor von Doom whole as the dimensional gate slammed shut behind Valeria and the children. Everyone back on Earth believed Uncle Doom had finally died a hero.
+[BEAT 047 | Fantastic Four (1961) #611 | PAGE 11 | OLDER_VALERIA_PANEL — Reed, Sue, Valeria, and Nathaniel Richards stand before a glowing portal in the snowy ruins | FRAMING panel_crop | ON_BOX]
+Reed, Sue, Valeria, and Nathaniel Richards meet at a glowing portal in the snow. Sue wants proof that Doom survived, and Nathaniel says he gave himself up for them and that Valeria understands why. Reed tells the group to move, and they head for the portal.
 
-[BEAT 049 | Fantastic Four (1961) #611 | PAGE 3 | INFINITY_GAUNTLETS_PANEL — After surviving the Mad Celestials, Doom sits enthroned among alternate Dooms chanting his name; bottom panels show him examining the two Infinity Gauntlets. The Celestials themselves are not shown. | FRAMING zoom | ON_BOX | OLD b100]
-Doom sat enthroned while his alternate selves chanted his name. He then examined the two Infinity Gauntlets in his hands.
+[BEAT 048 | Fantastic Four (1961) #611 | PAGE 15 | DOOMWORLD_REVOLT_PANEL — Close-up of Doom's cracked mask and battered armor | FRAMING pan | ON_BOX]
+A close view shows Doom's cracked mask and battered armor after his defeat.
 
-[BEAT 050 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | GAUNTLETS_GIFT_PANEL — Doom finding Valeria's gift of Infinity Gauntlets and alternate Dooms | FRAMING zoom | CAPTURE_NEEDED]
-Her hidden present consisted of two Infinity Gauntlets and an army of alternate Dooms who had been lobotomized, providing everything he required to build a world under his sole rule.
+[BEAT 049 | Fantastic Four (1961) #611 | PAGE 15 | DOOMWORLD_PRIESTS_PANEL — Close-up of Doom's cracked mask as his captors ask if he will beg | FRAMING panel_crop | ON_BOX]
+Doom's captors ask whether he will beg for his life. He gives no answer, and his cracked mask fills the panel.
 
-[BEAT 051 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | PARLIAMENT_OF_DOOM_PANEL — Doctor Doom presiding over a hall of lobotomized alternate Dooms with two Infinity Gauntlets | FRAMING pan | CAPTURE_NEEDED]
-In Fantastic Four issue six hundred eleven, Doom emerged from the wreckage of the Council of Reeds holding two Infinity Gauntlets salvaged from dead alternate Reeds, presiding over a Parliament of alternate Dooms. Yet ruling broken copies of himself was never enough — Victor wanted an entire universe of his own.
+[BEAT 050 | Fantastic Four (1961) #611 | PAGE 15 | DOOM_IMPRISONED_PANEL — Sue, Nathaniel Richards, and Reed carry Doom away while the six rulers remain on the stairs | FRAMING zoom | ON_BOX]
+Five of the six rulers spare him, deciding that killing the man they call their father would make them no different from him.
 
-[BEAT 052 | Fantastic Four (1961) #611 | PAGE 5 | DOOMWORLD_PANEL — Doom creates a new universe in a huge burst of light; narration says he worked to make all of it. | FRAMING full_page | ON_BOX | OLD b101]
-With that power, Doom built an entire world of magic in his own image and called it Doomworld. At last, he had created a reality where he alone made the rules.
+[BEAT 051 | Fantastic Four (1961) #611 | PAGE 19 | DOOM_LEGION_PANEL — A crowd chanting Doom's name swarms the leviathan and saves the escaping group. | FRAMING pan | ON_BOX]
+The leviathan's tongue holds Doom and the struggling rescuers while a crowd runs along the bridge, shouting Doom's name. The crowd swarms the creature, the tongue recoils, and Reed catches the freed group and tells Valeria to close the bridge.
 
-[BEAT 053 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOMWORLD_CREATED_PANEL — Doom creating Doomworld | FRAMING pan | CAPTURE_NEEDED]
-Combining the gauntlets with magic, Doom fashioned an enchanted universe and then found that it mirrored himself.
+[BEAT 052 | Fantastic Four (1961) #611 | PAGE 21 | VALERIA_THANKS_PANEL — Valeria leans close to Doom and tells him to say thank you. | FRAMING zoom | ON_BOX]
+Valeria leans in close to Doom and tells him to say thank you. The others wait in silence for his answer.
 
-[BEAT 054 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOMWORLD_CREATION_PANEL — Doctor Doom reshaping an empty universe into a sprawling realm of castles and magic | FRAMING full_page | CAPTURE_NEEDED]
-Crossing through the Bridge into an empty universe, Doom poured the power of his Infinity Gauntlets and sorcery into forging Doomworld — a kingdom shaped down to every atom by his own image. Yet the Gauntlets only worked inside their own home realities, and his power began slipping away.
+[BEAT 053 | Fantastic Four (1961) #611 | PAGE 21 | MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek | FRAMING panel_crop | ON_BOX]
+Valeria Richards leans in and kisses Doctor Doom on the cheek, a gesture of affection she offers freely.
 
-[BEAT 055 | Fantastic Four (1961) #611 | PAGE 15 | DOOMWORLD_REVOLT_PANEL — Doom bound in his prison after the people of Doomworld defeated him and chained him beneath the mountain. | FRAMING pan | ON_BOX | OLD b102]
-His perfect world turned against him. The beings Doom had created overthrew him and imprisoned their own creator, until an older, alternate Valeria helped bring Reed to rescue him.
+[BEAT 054 | Fantastic Four (1961) #611 | PAGE 21 | EVEN_RICHARDS_PANEL — Bottom panels: close-up of Doom saying the debt is settled, then Reed smiling and telling Victor it is time to go home. | FRAMING panel_crop | ON_BOX]
+Doom tells Reed the debt between them is settled. Reed smiles, accepts that, and says it is time to go home.
 
-[BEAT 056 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOMWORLD_PRIESTS_PANEL — The high priests of Doomworld imprisoning Doom | FRAMING panel_crop | CAPTURE_NEEDED]
-The people Doom had brought into being turned their own world into his prison. Led by the realm's scientific and magical scholars, they deposed him.
-
-[BEAT 057 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOM_IMPRISONED_PANEL — Doom's own high priests of science and professors of magic chaining their creator in a dark dungeon | FRAMING zoom | CAPTURE_NEEDED]
-Without infinite power to enforce obedience, Doom's own creations — the high priests of science and professors of magic he had shaped in his own proud likeness — overthrew their creator and locked Victor von Doom inside his own dungeon.
-
-[BEAT 058 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | OLDER_VALERIA_PANEL — The older alternate Valeria recruiting Reed | FRAMING panel_crop | CAPTURE_NEEDED]
-An older Valeria from another reality joined forces with Reed's father, Nathaniel, and enlisted Reed to help Doom.
-
-[BEAT 059 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOM_LEGION_PANEL — The legion of alternate Dooms saving the escape | FRAMING pan | CAPTURE_NEEDED]
-Doom and those who came to free him seemed defeated during their flight from Doomworld, until the army of mentally damaged Dooms came to their rescue.
-
-[BEAT 060 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | VALERIA_THANKS_PANEL — Valeria asking Doom to say thank you | FRAMING zoom | CAPTURE_NEEDED]
-Once they were together again, Valeria pressed Doom to express his gratitude to her and to Reed.
-
-[BEAT 061 | Fantastic Four (1961) #611 | PAGE 21 | MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek | FRAMING panel_crop | ON_BOX | OLD b085]
-Years after her birth, Valeria Richards leaned in and kissed Doctor Doom on the cheek, a gesture of affection she offered freely.
-
-[BEAT 062 | Fantastic Four (1961) #611 | PAGE 21 | EVEN_RICHARDS_PANEL — After his rescue, Doom greets Reed Richards while Valeria stands with Reed and kisses Doom on the cheek. | FRAMING panel_crop | ON_BOX | OLD b103]
-Rescued, Doom told Valeria and Reed that he and Richards were now even. He had lost another world, and soon he would face the loss of every world at once.
 
 ## Handoff to Origin Episode 9
 
-[BEAT 063 | New Avengers (2013) #6 | PAGE TBD_PAGE_PASS | LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 055 | New Avengers (2013) #6 | PAGE TBD_PAGE_PASS | LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria | FRAMING zoom | NEEDS_CAPTURE]
 Next: a dead Earth hangs in the sky above Latveria, and Victor von Doom uncovers the secret behind the dying multiverse: Rabum Alal.
