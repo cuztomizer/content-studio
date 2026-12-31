@@ -1,0 +1,549 @@
+COMICS LANE TRUTH — DOOM & BATTLEWORLD ORIGIN EPISODE 1: DOCTOR DOOM: ORIGIN OF THE KING
+Strict canon. 100% real comic panels. Single narrator: Brian (en-US-BrianMultilingualNeural).
+Orchestral music bed only. Zero SFX. Zero Subscribe CTA. Zero Doom closer.
+Channels (confirmed by Gabriel, Dec 29, 2026): Comics Lane Truth and Multiverse What Ifs (same English cut), plus a Spanish dub on Multiverso.
+Tags in brackets are production cues and are NOT spoken. One page per beat.
+Framing cues: full_page / panel_crop / pan / zoom.
+
+=== COLD OPEN ===
+
+[BEAT 001 | Secret Wars (2015) #2 | PAGE 19 | BOTTOM_PANEL — God Emperor Doom seated on his throne woven into Yggdrasil | FRAMING zoom | ON_BOX | OLD b001]
+Here, Victor von Doom rules all creation.
+
+[BEAT 002 | Secret Wars (2015) #5 | PAGE 15 | LOWER_PANEL — Doom standing in the white void facing the Beyonders | FRAMING zoom | ON_BOX | OLD b002]
+Before this throne, the beings facing Doom were ending the multiverse.
+
+[BEAT 003 | Books of Doom (2005) #6 | PAGE TBD_PAGE_PASS | MIDSUMMER_EVE_PANEL — Doom challenging Mephisto's demon hordes on Midsummer's Eve | FRAMING panel_crop | CAPTURE_NEEDED | OLD b003]
+Every year, Doom fought this same losing war against Hell.
+
+[BEAT 004 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | YOUNG_VICTOR_PARENTS_PANEL — Young Victor with his parents in the Romani camp | FRAMING pan | CAPTURE_NEEDED]
+To understand how that boy reached the edge of existence, this story goes back to the two tragedies that made him.
+
+=== CHAPTER 1: WHO IS DOCTOR DOOM? ===
+
+[BEAT 005 | Fantastic Four (1961) #5 | PAGE TBD_PAGE_PASS | DOOM_ENTRANCE_PANEL — Doctor Doom in full armor and green cloak | FRAMING panel_crop | CAPTURE_NEEDED]
+Across the Marvel Universe, one name makes heroes and villains alike stop and listen: Doom.
+
+[BEAT 006 | Fantastic Four (1961) #5 | PAGE TBD_PAGE_PASS | DOOM_TOWERING_PANEL — Doom towering over his enemies | FRAMING zoom | CAPTURE_NEEDED]
+Victor von Doom, called Doctor Doom by his countless enemies, is feared for his genius, his power, and his endless hunger to rule everything he meets.
+
+[BEAT 007 | Fantastic Four (1961) #278 | PAGE TBD_PAGE_PASS | MASK_CLOSEUP_PANEL — Close-up of Doom's iron mask | FRAMING zoom | CAPTURE_NEEDED]
+But who is the man behind the iron mask, and why is he so feared?
+
+[BEAT 008 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | ARMOR_WEAPONS_PANEL — Doom firing energy blasts from his armor | FRAMING panel_crop | CAPTURE_NEEDED]
+He is a scientific genius who built an arsenal of weapons, including armor that fires energy blasts and projects force fields.
+
+[BEAT 009 | Fantastic Four (1961) #5 | PAGE TBD_PAGE_PASS | TIME_PLATFORM_DOOMBOTS_PANEL — Doom beside his time platform and his robots | FRAMING pan | CAPTURE_NEEDED]
+He invented his own time machine, and he commands an army of robots, including Doombots that can impersonate him on command.
+
+[BEAT 010 | Astonishing Tales (1970) #8 | PAGE TBD_PAGE_PASS | DOOM_SORCERY_PANEL — Doom casting a spell | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom is also a master of the mystic arts, with power that has rivaled Earth's Sorcerer Supreme, a title Doom would one day claim for himself.
+
+[BEAT 011 | Astonishing Tales (1970) #8 | PAGE TBD_PAGE_PASS | MAGIC_SCIENCE_PANEL — Doom combining occult ritual with machinery | FRAMING pan | CAPTURE_NEEDED]
+Again and again he has fused magic and science, creating wonders and horrors that only he could imagine.
+
+[BEAT 012 | Books of Doom (2005) #6 | PAGE TBD_PAGE_PASS | LATVERIA_CASTLE_PANEL — Castle Doom above the Latverian capital | FRAMING pan | CAPTURE_NEEDED]
+And he holds the resources of Latveria, the Eastern European nation he rules with an iron fist.
+
+[BEAT 013 | Books of Doom (2005) #6 | PAGE TBD_PAGE_PASS | LATVERIANS_REVERE_PANEL — Latverian citizens gathered beneath Doom | FRAMING panel_crop | CAPTURE_NEEDED]
+His people revere him, and many are ready to fight for their king at a moment's notice.
+
+[BEAT 014 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | DOOM_SCHEMING_PANEL — Doom plotting in his throne room | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom's life is an unbroken chain of plots, schemes, and battles, because his ego and ambition have set him against many of Earth's greatest heroes.
+
+[BEAT 015 | Fantastic Four (1961) #5 | PAGE TBD_PAGE_PASS | DOOM_REED_RIVALS_PANEL — Doom confronting Reed Richards | FRAMING panel_crop | CAPTURE_NEEDED]
+His greatest enemy is his old college rival, Reed Richards, Mister Fantastic of the Fantastic Four. They have fought so many times that their rivalry could fill a series of its own.
+
+[BEAT 016 | Books of Doom (2005) #6 | PAGE TBD_PAGE_PASS | MIDSUMMER_MEPHISTO_PANEL — Doom facing Mephisto | FRAMING pan | CAPTURE_NEEDED]
+So this story follows the other rivalries that shaped him: his lifelong war with the demon Mephisto for his mother's soul, and his battles with kings like Namor and Black Panther.
+
+[BEAT 017 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE TBD_PAGE_PASS | EMPEROR_DOOM_PANEL — Doom enthroned as Emperor of the Earth | FRAMING zoom | CAPTURE_NEEDED]
+It also follows his hunger for unlimited power, which drove him toward the titles of Emperor Doom and, much later, God Emperor Doom.
+
+[BEAT 018 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | ORIGIN_OPENING_PANEL — Young Victor in the Latverian countryside | FRAMING pan | CAPTURE_NEEDED]
+Before any of those battles, there is the origin, and the two great tragedies that shaped Victor von Doom.
+
+=== CHAPTER 2: THE ROMANI BOY AND CYNTHIA'S BARGAIN ===
+
+[BEAT 019 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | OPENING_GRAVE_PANEL — Boris leading Doom to a windswept grave in Latveria | FRAMING zoom | CAPTURE_NEEDED | OLD b004]
+This grave in Latveria leads back to Victor von Doom's childhood. He was born into a Romani clan persecuted by the country's cruel Baron.
+
+[BEAT 020 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | ZEFIRO_FAMILY_PANEL — Werner, Cynthia, and young Victor together in the camp | FRAMING pan | CAPTURE_NEEDED]
+His clan was the Zefiro, and Victor was raised by his loving parents, Werner von Doom and Cynthia von Doom.
+
+[BEAT 021 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | PARENTS_SKILLS_PANEL — Werner tending the sick while Cynthia studies her spells | FRAMING panel_crop | CAPTURE_NEEDED]
+Werner was renowned as a healer, while Cynthia studied magic, especially the dark arts. That mix of science and magic would one day define their son.
+
+[BEAT 022 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | BARON_SABBAT_PANEL — Baron Vladimir Fortunov and his soldiers looming over the Romani camp | FRAMING pan | CAPTURE_NEEDED]
+The tribe lived under the persecution of the local nobleman, Vladimir Fortunov, the Baron of Sabbat.
+
+[BEAT 023 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | CYNTHIA_BARGAIN_PANEL — Cynthia von Doom channeling dark power after her devil's bargain | FRAMING panel_crop | CAPTURE_NEEDED | OLD b005]
+His mother, Cynthia von Doom, was a mystic who made a desperate bargain with Mephisto for the power to protect her people from the Baron's soldiers.
+
+[BEAT 024 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | CYNTHIA_ATTACK_PANEL — Cynthia unleashing demonic power on the village | FRAMING pan | CAPTURE_NEEDED]
+One evening, while Cynthia cast her spells, a demon manipulated her into attacking a village that had done great harm to her tribe.
+
+[BEAT 025 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | CYNTHIA_FALL_PANEL — Cynthia horrified by the slaughter, renouncing the power as she dies | FRAMING pan | CAPTURE_NEEDED | OLD b006]
+Mephisto twisted the deal. Cynthia's power drove her into a bloody rampage, and when she realized innocent children had died, she gave up the magic and died — surrendering her soul straight to Hell.
+
+[BEAT 026 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | DEMON_PRICE_PANEL — The demon claiming its price as the village burns | FRAMING panel_crop | CAPTURE_NEEDED]
+As she struck down soldiers, the demon took the life of every child in the village as payment for her power.
+
+[BEAT 027 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | CYNTHIA_DEATH_PANEL — Cynthia dying in the woods | FRAMING zoom | CAPTURE_NEEDED]
+The surviving villagers chased Cynthia into the woods, where a soldier's sword mortally wounded her, and she died.
+
+[BEAT 028 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | VICTOR_DEFIES_ELDERS_PANEL — Young Victor confronting the clan elders | FRAMING panel_crop | CAPTURE_NEEDED]
+Afterwards, the clan asked Werner and Victor to leave. Victor refused, vowing that if the elders forced him out, he would one day use his mother's skills to take revenge on the camp.
+
+[BEAT 029 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | VICTOR_VALERIA_CHILDHOOD_PANEL — Young Victor and young Valeria together in the camp | FRAMING pan | CAPTURE_NEEDED]
+Afraid of the boy, they relented. Werner and Victor stayed, and Victor grew closer to his childhood friend Valeria, the daughter of Werner's close friend Boris.
+
+[BEAT 030 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | WERNER_HEALER_PANEL — Werner von Doom summoned by the Baron's soldiers to heal the Baron's wife | FRAMING panel_crop | CAPTURE_NEEDED | OLD b007]
+Victor's father, Werner von Doom, was a gifted medicine man. One winter, the Baron's soldiers dragged Werner to the castle to cure the Baron's dying wife.
+
+[BEAT 031 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | WERNER_FLIGHT_PANEL — Werner fleeing into the snowy mountains clutching young Victor | FRAMING zoom | CAPTURE_NEEDED | OLD b008]
+Her illness was incurable. When she died, the Baron blamed Werner and ordered his execution, forcing Werner to grab young Victor and flee into a freezing blizzard.
+
+[BEAT 032 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | WERNER_DEATH_PANEL — Werner giving his coat to Victor and freezing to death in the snow | FRAMING zoom | CAPTURE_NEEDED | OLD b009]
+The nineteen sixty-four Fantastic Four Annual tells it this way: Werner gave his coat to Victor, and by morning his father had frozen to death in the snow.
+
+[BEAT 033 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | PARENTS_POSSESSIONS_PANEL — Victor gathering his parents' belongings | FRAMING panel_crop | CAPTURE_NEEDED]
+Afterwards, Victor claimed his parents' possessions: his father's remedies and a chest of his mother's mystical items.
+
+[BEAT 034 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | YOUNG_VICTOR_VOW_PANEL — Young Victor beside Boris and young Valeria swearing revenge | FRAMING pan | CAPTURE_NEEDED | OLD b010]
+Taken in by Boris and comforted by Valeria, the girl he would one day love, Victor grew up determined that no ruler would ever hold such power over him again.
+
+[BEAT 035 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | CLAN_PERSECUTION_PANEL — The Baron's soldiers harassing the Romani camp while Victor watches in cold fury | FRAMING panel_crop | CAPTURE_NEEDED | OLD b011]
+Every raid by the Baron's troops taught Victor the same brutal lesson: compassion without absolute power was just another way to die in the snow.
+
+[BEAT 036 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | MYSTIC_CHEST_PANEL — Victor opening his mother's hidden chest of occult relics and tomes | FRAMING zoom | CAPTURE_NEEDED | OLD b012]
+Then Victor discovered his mother's hidden trunk of mystic books and instruments. He did not choose between magic and science — he mastered both.
+
+[BEAT 037 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | FREEZE_GRENADE_PANEL — Victor escaping the Baron's soldiers with his freeze grenade | FRAMING pan | CAPTURE_NEEDED]
+He used his scientific skills to trick a nobleman into buying a fake violin, and he escaped the Baron's soldiers with a freeze grenade of his own invention.
+
+[BEAT 038 | Astonishing Tales (1970) #8 | PAGE TBD_PAGE_PASS | FAILED_SUMMONING_PANEL — Victor attempting to reach his mother through magic | FRAMING zoom | CAPTURE_NEEDED]
+He mastered magic quickly, but he used it mainly to try to reach his mother in the underworld, and he failed.
+
+[BEAT 039 | Astonishing Tales (1970) #8 | PAGE TBD_PAGE_PASS | SORCERY_STUDY_PANEL — Victor blending occult rituals with early scientific apparatus | FRAMING panel_crop | CAPTURE_NEEDED | OLD b013]
+Using his inventions, he began raiding the Baron's soldiers to protect his clan, until word of the boy genius crossed the Atlantic and earned him a scholarship to America.
+
+[BEAT 040 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | VICTOR_CLAN_LEADER_PANEL — Victor leading his clan | FRAMING pan | CAPTURE_NEEDED]
+Victor gained a small measure of wealth and came to be seen as a leader of his clan.
+
+[BEAT 041 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | VALERIA_UNEASY_PANEL — Valeria watching Victor study dark magic | FRAMING panel_crop | CAPTURE_NEEDED]
+His long friendship with Valeria had grown into young love, but they began to drift apart as she grew uncomfortable with his study of the dark arts.
+
+[BEAT 042 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | SCHOLARSHIP_OFFER_PANEL — An American officer offering Victor a chance to study in the States | FRAMING panel_crop | CAPTURE_NEEDED]
+His inventions drew attention from America. The Dean of Science at New York's State University offered him a scholarship, and the U.S. military offered him top facilities if he would share his inventions.
+
+[BEAT 043 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | LEAVING_LATVERIA_PANEL — Victor leaving Valeria and Latveria behind for State University | FRAMING pan | CAPTURE_NEEDED | OLD b014]
+Victor left Valeria and Latveria behind for one reason: American labs had the equipment he needed to tear open Hell and pull his mother out. He had no idea his new classmate was about to ruin everything.
+
+[BEAT 044 | Books of Doom (2005) #1 | PAGE TBD_PAGE_PASS | VICTOR_DEPARTS_PANEL — Victor leaving Latveria for America | FRAMING pan | CAPTURE_NEEDED]
+Victor accepted both offers and left Boris behind to lead the tribe as he flew to America.
+
+=== CHAPTER 3: STATE UNIVERSITY, REED RICHARDS AND THE SCAR ===
+
+[BEAT 045 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | STATE_U_ARRIVAL_PANEL — Victor von Doom arriving at State University in America | FRAMING pan | CAPTURE_NEEDED | OLD b015]
+At State University in New York, Victor von Doom was brilliant, isolated, and completely intolerant of anyone questioning his genius.
+
+[BEAT 046 | Books of Doom (2005) #2 | PAGE TBD_PAGE_PASS | MILITARY_LAB_PANEL — Victor working in the lab provided for his government work | FRAMING pan | CAPTURE_NEEDED]
+Victor developed technology for the military while he studied at State University.
+
+[BEAT 047 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | MEETING_REED_PANEL — Young Reed Richards offering friendship and examining Victor's notes | FRAMING pan | CAPTURE_NEEDED | OLD b016]
+There he met the one mind on campus who could keep up with him: Reed Richards. Reed tried to be his friend, and Victor hated him on sight.
+
+[BEAT 048 | Books of Doom (2005) #2 | PAGE TBD_PAGE_PASS | REFUSES_ROOMMATE_PANEL — Victor turning away from Reed Richards | FRAMING panel_crop | CAPTURE_NEEDED]
+Victor dismissed Reed as his inferior, and he refused to share a room with him.
+
+[BEAT 049 | Books of Doom (2005) #2 | PAGE TBD_PAGE_PASS | BEN_ROOMMATE_PANEL — Ben Grimm with Reed Richards at State University | FRAMING pan | CAPTURE_NEEDED]
+That seemingly small decision mattered. The roommate spot went to the future test pilot Ben Grimm, and their lifelong friendship would lead to many of Doom's defeats.
+
+[BEAT 050 | Books of Doom (2005) #2 | PAGE TBD_PAGE_PASS | HELL_DEVICE_PANEL — Victor constructing the dimensional transceiver in his dorm room | FRAMING panel_crop | CAPTURE_NEEDED | OLD b017]
+Locked inside his dorm room, Victor built a dimensional machine designed to pierce the barrier between Earth and the netherworld so he could speak to Cynthia von Doom.
+
+[BEAT 051 | Books of Doom (2005) #2 | PAGE TBD_PAGE_PASS | ROBOTS_TIME_PLATFORM_PANEL — Victor's robots and his prototype time platform | FRAMING pan | CAPTURE_NEEDED]
+He kept up his military work too, building advanced robots and a prototype time machine, though he admitted his robots had a problem: they believed they were people.
+
+[BEAT 052 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | REED_WARNING_PANEL — Reed pointing out a flaw in Victor's equations while Victor snaps at him | FRAMING zoom | CAPTURE_NEEDED | OLD b018]
+Reed glanced at Victor's equations and spotted a flaw in the calculations. He warned Victor that the machine was unstable, and Victor threw him out of the room.
+
+[BEAT 053 | Books of Doom (2005) #2 | PAGE TBD_PAGE_PASS | MEPHISTO_GLIMPSE_PANEL — The portal opening briefly to Hell as Mephisto notices Victor | FRAMING panel_crop | CAPTURE_NEEDED | OLD b019]
+Refusing to believe Reed Richards could ever correct him, Victor threw the switch anyway. For one terrifying second, the portal tore open to Hell — and Mephisto stared right back.
+
+[BEAT 054 | Books of Doom (2005) #2 | PAGE TBD_PAGE_PASS | MEPHISTO_LAIR_PANEL — Victor glimpsing his mother in Mephisto's realm | FRAMING zoom | CAPTURE_NEEDED]
+For a moment, Victor found himself in Mephisto's lair, and he learned that his mother's soul was suffering in the demon's torment.
+
+[BEAT 055 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | LAB_EXPLOSION_PANEL — The machine exploding violently into Victor's face | FRAMING zoom | CAPTURE_NEEDED | OLD b020]
+Then the machine overloaded and exploded straight into Victor's face.
+
+[BEAT 056 | Books of Doom (2005) #2 | PAGE TBD_PAGE_PASS | HOSPITAL_PANEL — Bandaged Victor in a military hospital bed | FRAMING panel_crop | CAPTURE_NEEDED]
+Victor woke in a military hospital, where he learned he had been expelled, and that his lab assistant had been horribly wounded in the explosion.
+
+[BEAT 057 | Fantastic Four (1961) #278 | PAGE TBD_PAGE_PASS | SMALL_SCAR_PANEL — Victor seeing the scar on his face | FRAMING zoom | CAPTURE_NEEDED]
+He also learned that his face had been left with a slight scar. To Victor, that small mark made him hideous.
+
+[BEAT 058 | Fantastic Four (1961) #278 | PAGE TBD_PAGE_PASS | VOW_HIDDEN_FACE_PANEL — Victor covering his face | FRAMING panel_crop | CAPTURE_NEEDED]
+He vowed that no other eyes would ever look upon his face again.
+
+[BEAT 059 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | BANDAGED_VICTOR_PANEL — Bandaged Victor expelled from State University, blaming Reed | FRAMING panel_crop | CAPTURE_NEEDED | OLD b021]
+The university expelled him for conducting forbidden experiments. Lying in bandages, Victor refused to accept that his own pride had caused the blast — he convinced himself Reed Richards had sabotaged his work.
+
+[BEAT 060 | Books of Doom (2005) #2 | PAGE TBD_PAGE_PASS | ESCAPE_BASE_PANEL — Victor's robots destroying his lab as he leaves | FRAMING pan | CAPTURE_NEEDED]
+Bitter at the military, Victor used his robots to escape the base, destroying every copy of his inventions as he left.
+
+[BEAT 061 | Books of Doom (2005) #3 | PAGE TBD_PAGE_PASS | PRAGUE_NIGHTMARE_PANEL — Bandaged Victor haunted by nightmares in Prague | FRAMING zoom | CAPTURE_NEEDED]
+In the Books of Doom, Victor escapes to Prague, where nightmares of Mephisto and his mother's torment plague him.
+
+[BEAT 062 | Books of Doom (2005) #3 | PAGE TBD_PAGE_PASS | OTTO_FOLLOWS_PANEL — The old man Otto following the bandaged Victor | FRAMING pan | CAPTURE_NEEDED]
+A mysterious old man named Otto kept following him and tried to befriend him, but Victor spurned his offers of help.
+
+[BEAT 063 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | WANDERING_WORLD_PANEL — Victor wandering into the snowy peaks of Tibet | FRAMING pan | CAPTURE_NEEDED | OLD b022]
+Humiliated and expelled, Victor crossed the world searching for ancient secrets, until he reached the frozen mountains of Tibet and a hidden order of monks.
+
+=== CHAPTER 4: THE MONKS, THE IRON MASK AND THE KING OF LATVERIA ===
+
+[BEAT 064 | Books of Doom (2005) #3 | PAGE TBD_PAGE_PASS | VALERIA_PRAGUE_PANEL — Valeria reunited with the bandaged Victor | FRAMING panel_crop | CAPTURE_NEEDED]
+In Prague, Valeria found Victor again, and they rekindled their romance.
+
+[BEAT 065 | Books of Doom (2005) #3 | PAGE TBD_PAGE_PASS | KGB_ATTACK_PANEL — Soviet agents attacking Victor and Valeria | FRAMING pan | CAPTURE_NEEDED]
+Then KGB agents attacked them, trying to capture Victor for his technical knowledge.
+
+[BEAT 066 | Books of Doom (2005) #3 | PAGE TBD_PAGE_PASS | OTTO_REVEALS_MONKS_PANEL — The dying monk Otto telling Victor of his order | FRAMING zoom | CAPTURE_NEEDED]
+Victor fought them off, but Otto, still following him, was fatally wounded. As he died, Otto revealed he belonged to a mystical order of monks in Tibet who could give Victor forbidden knowledge.
+
+[BEAT 067 | Books of Doom (2005) #3 | PAGE TBD_PAGE_PASS | VICTOR_LEAVES_VALERIA_PANEL — Victor leaving Valeria behind | FRAMING pan | CAPTURE_NEEDED]
+Forced to choose between Valeria and the chance to master the science of magic, Victor walked away from her, choosing to protect her from the danger his ambitions brought.
+
+[BEAT 068 | Books of Doom (2005) #4 | PAGE TBD_PAGE_PASS | AGED_GENGHIS_PANEL — Victor confronting the Aged Genghis | FRAMING panel_crop | CAPTURE_NEEDED]
+Traveling through Tibet, he visited a mystic known as the Aged Genghis, and attacked him when the Genghis called his scar minor.
+
+[BEAT 069 | Books of Doom (2005) #4 | PAGE TBD_PAGE_PASS | STRANGE_GENGHIS_PANEL — Stephen Strange finding the Aged Genghis | FRAMING panel_crop | CAPTURE_NEEDED]
+The next morning, the Genghis was found by a friendlier visitor: Stephen Strange, who had just finished his magical studies with his master, the Ancient One, and would become a powerful rival to Doom.
+
+[BEAT 070 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | TIBET_MONKS_PANEL — Tibetan monks carrying Victor into their mountain monastery | FRAMING pan | CAPTURE_NEEDED | OLD b023]
+An ancient order of Tibetan monks rescued Victor from the snow and taught him their forgotten disciplines. Within months, the student had become their master.
+
+[BEAT 071 | Books of Doom (2005) #4 | PAGE TBD_PAGE_PASS | TV_BROADCAST_PANEL — Victor watching news of Latveria's new king | FRAMING zoom | CAPTURE_NEEDED]
+Victor built a television, and from its broadcasts he learned that Vladimir Fortunov had risen to the throne of Latveria.
+
+[BEAT 072 | Books of Doom (2005) #4 | PAGE TBD_PAGE_PASS | REED_BROADCAST_PANEL — Victor watching Reed Richards on television | FRAMING zoom | CAPTURE_NEEDED]
+He also saw Reed Richards hailed as one of the world's leading scientific minds. Victor became convinced that Reed had worked for the military to sabotage his work, and his hatred grew.
+
+[BEAT 073 | Books of Doom (2005) #4 | PAGE TBD_PAGE_PASS | NIGHTMARE_RESOLVE_PANEL — Victor resolving to cast off emotion | FRAMING panel_crop | CAPTURE_NEEDED]
+His nightmares about Mephisto continued, and Victor became convinced the demon was filling him with emotions to weaken him. He resolved to be unlike other men: no emotion, no pain, and no warmth would touch him again.
+
+[BEAT 074 | Fantastic Four Annual #2 (1964) | PAGE TBD_PAGE_PASS | FORGING_ARMOR_PANEL — Monks hammering plates of steel armor over blazing coals | FRAMING panel_crop | CAPTURE_NEEDED | OLD b024]
+Victor ordered the monks to forge a suit of iron armor that blended medieval steel with advanced weaponry — and a mask to hide his imperfect face from the world forever.
+
+[BEAT 075 | Fantastic Four (1961) #278 | PAGE TBD_PAGE_PASS | HOT_MASK_PANEL — Victor grabbing the glowing white-hot iron mask and pressing it to his face | FRAMING zoom | CAPTURE_NEEDED | OLD b025]
+In Fantastic Four issue two hundred seventy-eight, the truth of that scar is revealed. The college blast had only left a small mark on Victor's cheek, but in his vanity and impatience, he seized the iron mask while it was still white-hot from the forge and pressed it onto his own flesh.
+
+[BEAT 076 | Fantastic Four (1961) #278 | PAGE TBD_PAGE_PASS | DOOM_REBORN_PANEL — Steam rising from the seared iron mask as Doctor Doom rises | FRAMING panel_crop | CAPTURE_NEEDED | OLD b026]
+The searing metal burned Doom's face behind the iron. From that moment on, the man beneath the mask hid himself behind the name Doctor Doom.
+
+[BEAT 077 | Books of Doom (2005) #5 | PAGE TBD_PAGE_PASS | DOOM_RETURNS_BORIS_PANEL — Armored Doom reunited with Boris | FRAMING pan | CAPTURE_NEEDED]
+Doom and one of the monks traveled back to Latveria, where he reconnected with Boris and the members of his tribe.
+
+[BEAT 078 | Books of Doom (2005) #5 | PAGE TBD_PAGE_PASS | LATVERIA_COUP_PANEL — Doom storming Castle Doom and confronting Baron Vladimir Fortunov | FRAMING pan | CAPTURE_NEEDED | OLD b027]
+Clad in iron and backed by his first Doombots, Doom returned to Latveria, marched straight into the Baron's castle, and overthrew the regime that had murdered his parents.
+
+[BEAT 079 | Books of Doom (2005) #5 | PAGE TBD_PAGE_PASS | VALERIA_RETURNS_PANEL — Valeria confronting the armored Doom | FRAMING panel_crop | CAPTURE_NEEDED]
+As he gathered his forces to attack the capital, Valeria returned, and found him changed, even more driven than before.
+
+[BEAT 080 | Books of Doom (2005) #5 | PAGE TBD_PAGE_PASS | VALERIA_PLEADS_PANEL — Valeria pleading with Doom | FRAMING zoom | CAPTURE_NEEDED]
+She tried to turn him from his plans, telling him he had not gained power, but had only built better walls between himself and the world.
+
+[BEAT 081 | Books of Doom (2005) #5 | PAGE TBD_PAGE_PASS | REVOLT_PANEL — Doom leading rebels and robots against the king's forces | FRAMING pan | CAPTURE_NEEDED]
+Doom had Valeria smuggled out of the country for her safety, then led a revolt of the people against Fortunov.
+
+[BEAT 082 | Books of Doom (2005) #6 | PAGE TBD_PAGE_PASS | FORTUNOV_DEFEATED_PANEL — Doom confronting King Vladimir in the cathedral | FRAMING panel_crop | CAPTURE_NEEDED]
+When the king refused Doom's call to surrender, Doom marched on the capital, flew into Fortunov's cathedral, and strangled him.
+
+[BEAT 083 | Books of Doom (2005) #6 | PAGE TBD_PAGE_PASS | CROWN_OF_LATVERIA_PANEL — Doom claiming the throne of Latveria as absolute monarch | FRAMING panel_crop | CAPTURE_NEEDED | OLD b028]
+He crowned himself King of Latveria, rebuilt the nation into a technological fortress, and gave his people prosperity — on one condition: absolute obedience.
+
+[BEAT 084 | Books of Doom (2005) #6 | PAGE TBD_PAGE_PASS | LIBERATOR_PANEL — Latverians hailing Doom as their new ruler | FRAMING pan | CAPTURE_NEEDED]
+The people of Latveria hailed him as a liberator. Doom had finally avenged the deaths of his parents.
+
+[BEAT 085 | Books of Doom (2005) #6 | PAGE TBD_PAGE_PASS | DOOMSTADT_CITIZENS_PANEL — Latverian citizens bowing as Doombots patrol the cobblestone streets | FRAMING zoom | CAPTURE_NEEDED | OLD b029]
+Inside Latveria's borders, citizens bowed as Doombots patrolled the streets. To his people, Doom was both savior and jailer, and anyone who crossed him vanished.
+
+[BEAT 086 | Fantastic Four (1961) #5 | PAGE TBD_PAGE_PASS | DOOM_VS_REED_FIRST_PANEL — Doom trapping Reed Richards inside Castle Doom's iron chambers | FRAMING panel_crop | CAPTURE_NEEDED | OLD b030]
+Yet every victory felt incomplete to Doom. Reed Richards was still alive, and Cynthia was still trapped in Mephisto's Hell.
+
+[BEAT 087 | Books of Doom (2005) #6 | PAGE TBD_PAGE_PASS | MIDSUMMER_BARGAIN_PANEL — Doom striking the annual Midsummer's Eve challenge against Mephisto | FRAMING pan | CAPTURE_NEEDED | OLD b031]
+With a throne behind him, Doom began his annual Midsummer's Eve war against Mephisto. Once every year, he challenged the demon lord for his mother's soul — and every single year, Doom lost.
+
+[BEAT 088 | Fantastic Four (1961) #5 | PAGE TBD_PAGE_PASS | FF5_DEBUT_PANEL — Doctor Doom towering over the Fantastic Four in his classic debut | FRAMING panel_crop | CAPTURE_NEEDED | OLD b032]
+Meanwhile, Reed Richards had become Mister Fantastic. In Fantastic Four issue five, Doom captured Sue Storm and sent Reed, Johnny, and Ben back in time to steal Blackbeard's treasure, igniting the greatest rivalry in Marvel history.
+
+[BEAT 089 | Fantastic Four (1961) #5 | PAGE TBD_PAGE_PASS | BLACKBEARD_CHEST_PANEL — The Fantastic Four seeking Blackbeard's treasure | FRAMING pan | CAPTURE_NEEDED]
+Doom sent them back in time to steal Blackbeard's treasure chest, which held Merlin's mystical gems.
+
+[BEAT 090 | Fantastic Four (1961) #5 | PAGE TBD_PAGE_PASS | EMPTY_CHEST_DOOMBOT_PANEL — The empty treasure chest and the Doombot revealed | FRAMING panel_crop | CAPTURE_NEEDED]
+The Fantastic Four returned with the chest, but it was empty, and the Doom they faced turned out to be a Doombot.
+
+[BEAT 091 | Fantastic Four (1961) #5 | PAGE TBD_PAGE_PASS | TIME_PLATFORM_PANEL — Doom's time platform crackling with energy inside Castle Doom | FRAMING zoom | CAPTURE_NEEDED | OLD b033]
+The Fantastic Four escaped Doom's trap, but the time platform that had sent them into the past remained in his hands. Soon Doom would turn to allies and powers far greater than his armor.
+
+[BEAT 092 | Fantastic Four (1961) #5 | PAGE TBD_PAGE_PASS | REED_VOW_PANEL — Reed Richards vowing to hunt Doom | FRAMING zoom | CAPTURE_NEEDED]
+The real Doom escaped, and Reed vowed that the Fantastic Four would devote their lives to tracking him down.
+
+[BEAT 093 | Fantastic Four (1961) #5 | PAGE TBD_PAGE_PASS | DOOM_ESCAPES_PANEL — The real Doom watching from hiding | FRAMING panel_crop | CAPTURE_NEEDED]
+Reed kept that promise. For decades, Doom battled the Fantastic Four, always trying to prove himself superior to Reed.
+
+[BEAT 094 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | DOOM_SEEKS_ALLY_PANEL — Doom looking out over the sea | FRAMING pan | CAPTURE_NEEDED]
+But Doom's ambitions were far too large for only one enemy. Other mighty warriors would earn his wrath, and sometimes his respect.
+
+=== CHAPTER 5: DOOM VS NAMOR ===
+
+[BEAT 095 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | NAMOR_INTRO_PANEL — Namor, the Sub-Mariner | FRAMING panel_crop | CAPTURE_NEEDED]
+One of those warriors was Namor, the Sub-Mariner, prince of Atlantis, who had been both ally and enemy to the Fantastic Four since their earliest days.
+
+[BEAT 096 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | NAMOR_DOOM_PANEL — Doom and Namor face to face | FRAMING pan | CAPTURE_NEEDED]
+That made his relationship with Doom complicated. Over the years the two fought beside each other, fought against each other, betrayed each other, and even developed a grudging friendship.
+
+[BEAT 097 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | TWO_MONARCHS_PANEL — Doom and Namor as rival monarchs | FRAMING panel_crop | CAPTURE_NEEDED]
+They had much in common: both ruled kingdoms, both had massive egos, and both were known to speak of themselves in the third person.
+
+[BEAT 098 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | NAMOR_ALLIANCE_PANEL — Doom persuading Namor to attack the surface world | FRAMING panel_crop | CAPTURE_NEEDED | OLD b034]
+In Fantastic Four issue six, just after his first battle with Reed Richards, Doom went looking for an ally. He found Namor, the Sub-Mariner, king of Atlantis, who believed the surface world had destroyed his home.
+
+[BEAT 099 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | DOOM_PROPOSES_PANEL — Doom proposing an alliance to Namor | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom presented himself as an ally who shared Namor's goal: the total defeat of the Fantastic Four, and then of all mankind.
+
+[BEAT 100 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | UNDERSEA_VILLA_PANEL — Doom and Namor in Namor's undersea home | FRAMING pan | CAPTURE_NEEDED]
+In Namor's undersea home, Doom goaded him into revenge against the surface world for the destruction of Atlantis, which Namor believed had been destroyed.
+
+[BEAT 101 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | NAMOR_ATTACK_PANEL — Namor attacking the Fantastic Four at the Baxter Building | FRAMING zoom | CAPTURE_NEEDED | OLD b035]
+Doom talked Namor into attacking the Fantastic Four. Namor struck at the Baxter Building, but he spared Sue Storm.
+
+[BEAT 102 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | BAXTER_LAUNCH_PANEL — Baxter Building launched into space as Doom reveals his betrayal | FRAMING panel_crop | CAPTURE_NEEDED | OLD b036]
+Then Doom betrayed his new ally. He launched the entire Baxter Building into space and made clear that Namor stood in his way too.
+
+[BEAT 103 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | DOOM_SPACESHIP_PANEL — Doom watching from his spaceship | FRAMING zoom | CAPTURE_NEEDED]
+Doom watched from his nearby spaceship as the Baxter Building drifted into space, certain that Namor was now as helpless as the rest.
+
+[BEAT 104 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | NAMOR_THROUGH_SPACE_PANEL — Namor leaping through space toward Doom's ship | FRAMING pan | CAPTURE_NEEDED | OLD b037]
+Namor leaped through space toward Doom's ship. Doom fled the ship, and Namor survived the betrayal.
+
+[BEAT 105 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | WATER_TANK_PANEL — Namor drawing strength from the water tank | FRAMING panel_crop | CAPTURE_NEEDED]
+Namor had joined forces with his foes, using the Baxter Building's water tank to gather his strength before leaping through space.
+
+[BEAT 106 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | DOOM_STRANDED_PANEL — Doom stranded on a meteor | FRAMING zoom | CAPTURE_NEEDED]
+As Namor broke into the ship, Doom abandoned it and was left stranded on a nearby meteor.
+
+[BEAT 107 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | BAXTER_RETURNED_PANEL — The Baxter Building returned to Earth | FRAMING pan | CAPTURE_NEEDED]
+Namor used Doom's ship to return the Baxter Building to Earth.
+
+[BEAT 108 | Fantastic Four (1961) #6 | PAGE TBD_PAGE_PASS | OVOIDS_PANEL — The Ovoids rescuing Doom | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom was rescued by an alien race called the Ovoids, who brought him back to Earth and taught him their method of switching minds between bodies, a weapon Doom would use again.
+
+[BEAT 109 | Sub-Mariner (1968) #20 | PAGE TBD_PAGE_PASS | EMBASSY_SANCTUARY_PANEL — Namor entering the Latverian embassy | FRAMING pan | CAPTURE_NEEDED]
+Their rematch came in Sub-Mariner issue twenty. Hunted through the streets of New York by the army, Namor sought sanctuary in the Latverian embassy.
+
+[BEAT 110 | Sub-Mariner (1968) #20 | PAGE TBD_PAGE_PASS | DOOM_GREETS_NAMOR_PANEL — Doom greeting Namor in the embassy | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom greeted him and dismissed his earlier betrayal as ancient history, undeserving of memory.
+
+[BEAT 111 | Sub-Mariner (1968) #20 | PAGE TBD_PAGE_PASS | NAMOR_REFUSES_PANEL — Namor refusing Doom's toast | FRAMING zoom | CAPTURE_NEEDED]
+Namor asked for water to restore his powers, but Doom first wanted to toast an alliance to destroy the Fantastic Four. Namor refused.
+
+[BEAT 112 | Sub-Mariner (1968) #20 | PAGE TBD_PAGE_PASS | HEAT_RAYS_PANEL — Doom trapping Namor with heat rays | FRAMING panel_crop | CAPTURE_NEEDED]
+Enraged, Doom shut off all water to the embassy and captured Namor with heat rays, demanding that he pledge the armies of Atlantis to Doom's service or die.
+
+[BEAT 113 | Sub-Mariner (1968) #20 | PAGE TBD_PAGE_PASS | EMBASSY_FIRE_PANEL — The Latverian embassy on fire as firefighters spray water | FRAMING pan | CAPTURE_NEEDED]
+Namor chose death, until he used the heat rays to set the embassy on fire. As Doom fled, firefighters arrived, and Namor used their water to restore his powers and escape.
+
+[BEAT 114 | Super-Villain Team-Up (1975) #11–13 (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | ALLIANCE_REJECTED_PANEL — Doom rejecting Namor's offer of alliance | FRAMING panel_crop | CAPTURE_NEEDED]
+The next time they met, Namor proposed a new alliance, and Doom rejected it, convinced that one of them would betray the other.
+
+[BEAT 115 | Super-Villain Team-Up (1975) #11–13 (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | COMATOSE_ATLANTEANS_PANEL — Atlanteans lying comatose | FRAMING pan | CAPTURE_NEEDED]
+But Doom had another solution: blackmail. Namor was hiding a secret from the world, because much of Atlantis lay comatose after nerve gas was accidentally released from a sunken ship.
+
+[BEAT 116 | Super-Villain Team-Up (1975) #11–13 (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | DOOM_NAMOR_ALLIES_PANEL — Doom and Namor fighting side by side | FRAMING pan | CAPTURE_NEEDED]
+To keep the world from learning that Atlantis was vulnerable, Namor agreed to help Doom. Together they battled the Atlantean warlord Attuma, the Fantastic Four, and Iron Man.
+
+[BEAT 117 | Super-Villain Team-Up (1975) #11–13 (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | SHRUNKEN_DOOM_PANEL — Doom shrunk to doll size | FRAMING zoom | CAPTURE_NEEDED]
+Then the tables turned. The Red Skull invaded Latveria, and Doom was shrunk to the size of a doll.
+
+[BEAT 118 | Super-Villain Team-Up (1975) #11–13 (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | NAMOR_BARGAIN_PANEL — Namor bargaining with the shrunken Doom | FRAMING panel_crop | CAPTURE_NEEDED]
+Namor agreed to help Doom only if Doom would help wake his people, and Doom accepted.
+
+[BEAT 119 | Super-Villain Team-Up (1975) #11–13 (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | RED_SKULL_MOON_PANEL — The Red Skull stranded on the moon | FRAMING pan | CAPTURE_NEEDED]
+With Namor's aid, Doom fought the Red Skull in space, destroyed his space-bike, and left him stranded on the moon.
+
+[BEAT 120 | Super-Villain Team-Up (1975) #13 | PAGE TBD_PAGE_PASS | KRANG_ATLANTIS_PANEL — Warlord Krang and his army in Atlantis | FRAMING pan | CAPTURE_NEEDED]
+Namor returned to Atlantis, which the Atlantean warlord Krang had taken over.
+
+[BEAT 121 | Super-Villain Team-Up (1975) #13 | PAGE TBD_PAGE_PASS | DOOM_WAKES_ATLANTEANS_PANEL — Doom reviving the comatose Atlanteans | FRAMING panel_crop | CAPTURE_NEEDED]
+While Namor fought Krang's army, Doom kept his word and slipped in to wake Namor's people.
+
+[BEAT 122 | Super-Villain Team-Up (1975) #13 | PAGE TBD_PAGE_PASS | NAMOR_HAILED_PANEL — The revived Atlanteans hailing Namor | FRAMING pan | CAPTURE_NEEDED]
+As Namor regained his throne, Doom realized that although he had thought them similar monarchs, his own power came from strength, while Namor's came from his people's love.
+
+[BEAT 123 | Super-Villain Team-Up (1975) #13 | PAGE TBD_PAGE_PASS | DOOM_DEPARTS_ATLANTIS_PANEL — Doom leaving Atlantis | FRAMING zoom | CAPTURE_NEEDED]
+It was not a strength Doom could understand, but he could not deny its power. Through their time together, the two monarchs had reached a rare mutual respect.
+
+[BEAT 124 | Dark Reign / Cabal (2009) (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | CABAL_PANEL — Doom and Namor among the Cabal | FRAMING panel_crop | CAPTURE_NEEDED]
+Later, both served in the villainous group called the Cabal. When Namor left to form his own Cabal, Doom was insulted that Namor had not asked him first.
+
+[BEAT 125 | Dark Reign / Cabal (2009) (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | DOOM_INSULTED_PANEL — Doom reacting with cold fury | FRAMING zoom | CAPTURE_NEEDED]
+Doom is no man's second choice, he declared. And another king was about to test him: T'Challa, the Black Panther.
+
+=== CHAPTER 6: DOOM VS BLACK PANTHER ===
+
+[BEAT 126 | Astonishing Tales (1970) #6 | PAGE TBD_PAGE_PASS | BLACK_PANTHER_INTRO_PANEL — T'Challa as the Black Panther | FRAMING panel_crop | CAPTURE_NEEDED]
+T'Challa, the Black Panther and king of the African nation of Wakanda, battled Doom for years, both as a warrior and as a king.
+
+[BEAT 127 | Astonishing Tales (1970) #6 | PAGE TBD_PAGE_PASS | TCHALLA_KING_PANEL — T'Challa as king of Wakanda | FRAMING pan | CAPTURE_NEEDED]
+A scientific genius with mystical powers granted by a heart-shaped herb, T'Challa used his gifts for the good of his people and the world.
+
+[BEAT 128 | Astonishing Tales (1970) #6 | PAGE TBD_PAGE_PASS | TWO_KINGS_PANEL — Doom and Black Panther facing each other | FRAMING panel_crop | CAPTURE_NEEDED]
+That philosophy was the opposite of Doom's ambitions. It set the two sovereigns against each other and eventually brought their nations to war.
+
+[BEAT 129 | Black Panther (Doom and T'Challa first meeting — issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | DOOM_ON_THRONE_PANEL — Doom seated on the Wakandan throne | FRAMING zoom | CAPTURE_NEEDED]
+Their differences showed at their first meeting. T'Challa returned from a trip abroad to find Doom sitting on his throne.
+
+[BEAT 130 | Black Panther (Doom and T'Challa first meeting — issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | THRONE_DOOMBOT_PANEL — The throne exploding to reveal a Doombot | FRAMING panel_crop | CAPTURE_NEEDED]
+Asked for an audience, T'Challa blew up the throne instead, and discovered it was a Doombot.
+
+[BEAT 131 | Black Panther (Doom and T'Challa first meeting — issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | DOOM_QUESTIONS_TCHALLA_PANEL — Doom questioning T'Challa in Latveria | FRAMING pan | CAPTURE_NEEDED]
+T'Challa traveled to Latveria, where the real Doom suggested an alliance and asked why T'Challa's ancestors had never used their advanced technology to shape the world's destiny.
+
+[BEAT 132 | Black Panther (Doom and T'Challa first meeting — issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | TCHALLA_ANSWERS_PANEL — T'Challa answering Doom | FRAMING panel_crop | CAPTURE_NEEDED]
+T'Challa answered that, mighty as Wakanda was, it could not reorder the whole world alone, and it had no desire to be an empire.
+
+[BEAT 133 | Black Panther (Doom and T'Challa first meeting — issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | OPPOSING_PHILOSOPHIES_PANEL — Doom and T'Challa parting | FRAMING pan | CAPTURE_NEEDED]
+T'Challa wanted Wakanda to help make the world better, not conquer it. Doom believed that minds such as theirs need not be bound by the morals of lesser men.
+
+[BEAT 134 | Black Panther (Doom and T'Challa first meeting — issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | PARTING_PANEL — T'Challa leaving Castle Doom | FRAMING zoom | CAPTURE_NEEDED]
+The two monarchs parted without a fight, but their opposing beliefs made a future battle inevitable.
+
+[BEAT 135 | Astonishing Tales (1970) #6 | PAGE TBD_PAGE_PASS | VIBRANIUM_OBSESSION_PANEL — Doom studying Wakandan vibranium | FRAMING panel_crop | CAPTURE_NEEDED]
+That battle came in Astonishing Tales issue six, in nineteen seventy-one, when Doom's obsession with vibranium, the metal behind Wakanda's technology, drove him to conquer the nation.
+
+[BEAT 136 | Astonishing Tales (1970) #6 | PAGE TBD_PAGE_PASS | TUNNELER_PANEL — Doom's tunneling machine boring beneath Wakanda | FRAMING pan | CAPTURE_NEEDED]
+His plan was to use the vibranium to build an army of rockets superior to any on Earth, so he tunneled through the Earth until he was beneath Wakanda.
+
+[BEAT 137 | Astonishing Tales (1970) #6 | PAGE TBD_PAGE_PASS | PANTHER_RETURNS_PANEL — Black Panther racing back to Wakanda | FRAMING pan | CAPTURE_NEEDED]
+A nearby resident noticed the vibrations and contacted Black Panther, who was in New York with the Avengers. The king hurried home.
+
+[BEAT 138 | Astonishing Tales (1970) #6 | PAGE TBD_PAGE_PASS | VOLCANO_FIGHT_PANEL — Doom blasting Black Panther in the volcano | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom had tunneled into a nearby volcano, and there he goaded T'Challa into a fistfight, then blasted him when his guard was down.
+
+[BEAT 139 | Astonishing Tales (1970) #6 | PAGE TBD_PAGE_PASS | DOOM_REFLECTS_PANEL — Doom regarding the fallen Black Panther | FRAMING zoom | CAPTURE_NEEDED]
+Surprisingly, Doom found himself touched by T'Challa's nobility. Yet he believed no one could compare with Doom, and that it was his destiny to conquer until the world was his.
+
+[BEAT 140 | Astonishing Tales (1970) #6 | PAGE TBD_PAGE_PASS | DOOM_WARNS_PANEL — Doom warning the captured Black Panther | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom warned T'Challa not to try anything rash, because although he was inclined to treat him with the respect due a fellow ruler, he was not greatly inclined.
+
+[BEAT 141 | Astonishing Tales (1970) #6 | PAGE TBD_PAGE_PASS | PANTHER_FREES_HIMSELF_PANEL — Black Panther breaking free | FRAMING pan | CAPTURE_NEEDED]
+But for the Black Panther, defeat comes only in death. He soon freed himself as Doom tunneled on in search of more vibranium, even as the digging threatened to destroy his machine.
+
+[BEAT 142 | Astonishing Tales (1970) #6 | PAGE TBD_PAGE_PASS | ULTIMATUM_PANEL — Black Panther delivering his ultimatum to Doom | FRAMING zoom | CAPTURE_NEEDED]
+T'Challa gave Doom an ultimatum: stop the tunneler, or he would send a stun-blast into his country's vibranium, an act that would destroy all of Wakanda.
+
+[BEAT 143 | Astonishing Tales (1970) #6 | PAGE TBD_PAGE_PASS | TCHALLA_STANDS_FIRM_PANEL — T'Challa standing firm before Doom | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom questioned whether the vibranium was worth threatening his own people. T'Challa answered that Doom would not stop at theft, and would enslave Wakanda to hide his crimes.
+
+[BEAT 144 | Astonishing Tales (1970) #6 | PAGE TBD_PAGE_PASS | DOOM_RELENTS_PANEL — Doom withdrawing from Wakanda | FRAMING pan | CAPTURE_NEEDED]
+Doom relented and left the vibranium behind. T'Challa was left unsure whether he would really have destroyed his country.
+
+[BEAT 145 | Astonishing Tales (1970) #6 | PAGE TBD_PAGE_PASS | DOOM_DEPARTS_PANEL — Doom departing in his machine | FRAMING zoom | CAPTURE_NEEDED]
+As Doom left, he reflected that any of his weapons could have disarmed T'Challa, but a broken king would be useless as a pawn. As an ally, though, that remained to be seen.
+
+[BEAT 146 | Doomwar (2010) #1 | PAGE TBD_PAGE_PASS | DOOMWAR_SETUP_PANEL — Doom looking toward Wakanda | FRAMING pan | CAPTURE_NEEDED]
+Doom still hoped to turn T'Challa into an ally, but his hunger for vibranium would eventually drive their nations into the conflict known as the Doomwar.
+
+=== CHAPTER 7: DOOMWAR ===
+
+[BEAT 147 | Black Panther (2009) #1 | PAGE TBD_PAGE_PASS | CABAL_REFUSAL_PANEL — T'Challa refusing Namor's Cabal offer | FRAMING panel_crop | CAPTURE_NEEDED]
+It began when T'Challa turned down an offer from Namor to join the Cabal. As he left for home, another Cabal member confronted him: Doom.
+
+[BEAT 148 | Black Panther (2009) #1 | PAGE TBD_PAGE_PASS | DORA_MILAJE_FIGHT_PANEL — T'Challa and the Dora Milaje fighting Doom's forces | FRAMING pan | CAPTURE_NEEDED]
+T'Challa and his bodyguards, the Dora Milaje, fought through Doom's forces to escape, while Doom promised to raze Wakanda and wipe T'Challa's legacy from his people's memory.
+
+[BEAT 149 | Black Panther (2009) #1 | PAGE TBD_PAGE_PASS | TCHALLA_WOUNDED_PANEL — T'Challa struck by Doom's blasts protecting a bodyguard | FRAMING zoom | CAPTURE_NEEDED]
+To save one of his bodyguards, T'Challa threw himself in front of Doom's energy blasts and was terribly wounded.
+
+[BEAT 150 | Black Panther (2009) #1 | PAGE TBD_PAGE_PASS | BODYGUARD_SACRIFICE_PANEL — The explosion as Doom stands unharmed | FRAMING panel_crop | CAPTURE_NEEDED]
+He escaped only after another bodyguard blew herself up to stop Doom, who emerged unscathed.
+
+[BEAT 151 | Black Panther (2009) #1 | PAGE TBD_PAGE_PASS | STORM_FINDS_TCHALLA_PANEL — Storm finding the crashed T'Challa | FRAMING pan | CAPTURE_NEEDED]
+T'Challa's ship crashed in Wakanda, where his queen, Ororo Munroe, the X-Man called Storm, found him.
+
+[BEAT 152 | Black Panther (2009) #1 | PAGE TBD_PAGE_PASS | SHURI_PANTHER_PANEL — Shuri taking up the Black Panther mantle | FRAMING panel_crop | CAPTURE_NEEDED]
+Wakanda's healing technology saved T'Challa, but he could no longer serve as Black Panther, so his sister Shuri took up the mantle in his place.
+
+[BEAT 153 | Doomwar (2010) #1 | PAGE TBD_PAGE_PASS | DESTURI_PANEL — The Desturi movement in Wakanda | FRAMING pan | CAPTURE_NEEDED]
+Meanwhile, Doom worked with the Desturi, a group of Wakandan separatists determined to destabilize the country.
+
+[BEAT 154 | Doomwar (2010) #1 | PAGE TBD_PAGE_PASS | DOOM_PLANS_PANEL — Doom watching Wakanda through his spies | FRAMING zoom | CAPTURE_NEEDED]
+His plan was to distract Shuri and T'Challa with a civil war, so he could finally steal Wakanda's vibranium. The plan worked.
+
+[BEAT 155 | Doomwar (2010) #1 | PAGE TBD_PAGE_PASS | DESTURI_COUP_PANEL — The Desturi taking control of Wakanda | FRAMING pan | CAPTURE_NEEDED]
+While Shuri, the Fantastic Four, and Namor battled a team of supervillains assembled by Doom, the Desturi seized control of Wakanda.
+
+[BEAT 156 | Doomwar (2010) #1 | PAGE TBD_PAGE_PASS | STORM_ARRESTED_PANEL — Storm arrested by the Desturi | FRAMING panel_crop | CAPTURE_NEEDED]
+Queen Ororo was arrested, and the rest of the royal family fled the capital as Doom teleported in to seize Wakanda's vibranium himself.
+
+[BEAT 157 | Doomwar (2010) #1 | PAGE TBD_PAGE_PASS | VAULT_LOCKS_PANEL — Doom working through the locks of the vibranium vault | FRAMING zoom | CAPTURE_NEEDED]
+Doom struggled to open the vibranium vault, protected by a mystical barrier that would open only to someone with pure intentions.
+
+[BEAT 158 | Doomwar (2010) #2 (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | STORM_HOSTAGE_PANEL — Doom holding Storm hostage | FRAMING panel_crop | CAPTURE_NEEDED]
+As Shuri returned with the Fantastic Four and the X-Men, Doom held Ororo hostage and demanded that T'Challa hand over the vibranium. T'Challa refused, but Doom released her anyway.
+
+[BEAT 159 | Doomwar (2010) #2 (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | EMPTY_VAULT_PANEL — T'Challa discovering the plundered vault | FRAMING zoom | CAPTURE_NEEDED]
+Then T'Challa discovered that Doom had already raided the vault and plundered Wakanda's vibranium.
+
+[BEAT 160 | Doomwar (2010) #3 | PAGE TBD_PAGE_PASS | PURITY_ARCH_PANEL — Doom passing through the purity arch without his armor | FRAMING pan | CAPTURE_NEEDED]
+The last lock was a purity test. Doom removed his armor and passed through it, and it carried him to the ancestral plane, where the panther god Bast judged him.
+
+[BEAT 161 | Doomwar (2010) #3 (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | BAST_JUDGES_PANEL — Bast judging Doom on the ancestral plane | FRAMING zoom | CAPTURE_NEEDED]
+Doom revealed that he sought the vibranium because he had been receiving visions of the end of the world.
+
+[BEAT 162 | Doomwar (2010) #3 (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | DOOMWORLD_VISION_PANEL — Doom's vision of a world under his rule | FRAMING panel_crop | CAPTURE_NEEDED]
+The only vision in which the world survived was one that Doom dominated, a world he called Doomworld.
+
+[BEAT 163 | Doomwar (2010) #3 (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | BAST_ALLOWS_PANEL — Bast allowing Doom to take the vibranium | FRAMING pan | CAPTURE_NEEDED]
+Bast judged him truthful, and allowed Doom to carry the vibranium back to Latveria.
+
+[BEAT 164 | Doomwar (2010) #4 (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | HEROES_VS_DOOMBOTS_PANEL — Heroes battling Doombots in Latveria | FRAMING pan | CAPTURE_NEEDED]
+T'Challa sent the assembled heroes to Latveria, where they had to fight through Doom's army of Doombots.
+
+[BEAT 165 | Doomwar (2010) #4 (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | DEADPOOL_HIRED_PANEL — Deadpool recruited against Doom | FRAMING panel_crop | CAPTURE_NEEDED]
+Unable to outthink Doom, T'Challa turned to a plan he considered crazy: hiring the unpredictable mercenary Deadpool to take down Doom.
+
+[BEAT 166 | Doomwar (2010) #5 (issue TBD_PAGE_PASS) | PAGE TBD_PAGE_PASS | DEADPOOL_TELEPORT_PANEL — Deadpool teleported toward Doom | FRAMING pan | CAPTURE_NEEDED]
+Deadpool could not get into Doom's lab, so T'Challa found a way to use shadow physics to teleport him through the vibranium to Doom.
+
+[BEAT 167 | Doomwar (2010) #6 | PAGE TBD_PAGE_PASS | VIBRANIUM_ARMOR_PANEL — Doom in his vibranium-powered armor | FRAMING zoom | CAPTURE_NEEDED]
+Doom used his sorcery to charge the vibranium, greatly increasing the power of his armor.
+
+[BEAT 168 | Doomwar (2010) #6 | PAGE TBD_PAGE_PASS | TCHALLA_PLEADS_PANEL — T'Challa confronting Doom in Latveria | FRAMING panel_crop | CAPTURE_NEEDED]
+T'Challa tried to persuade Doom to stand down, arguing that they could find another way to prevent the future Doom had seen.
+
+[BEAT 169 | Doomwar (2010) #6 | PAGE TBD_PAGE_PASS | DOOM_REFUSES_PANEL — Doom refusing to stand down | FRAMING zoom | CAPTURE_NEEDED]
+Doom refused, accusing T'Challa of wasting Wakanda's vibranium and of depending on it too much.
+
+[BEAT 170 | Doomwar (2010) #6 | PAGE TBD_PAGE_PASS | VIBRANIUM_INERT_PANEL — T'Challa rendering the world's vibranium inert | FRAMING pan | CAPTURE_NEEDED]
+T'Challa agreed, and used his shadow physics to deactivate all vibranium on Earth, making it useless.
+
+[BEAT 171 | Doomwar (2010) #6 | PAGE TBD_PAGE_PASS | SHURI_ANSWERS_PANEL — Shuri answering Doom | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom argued that T'Challa had destroyed his own people, but Shuri declared that he had saved them.
+
+[BEAT 172 | Doomwar (2010) #6 | PAGE TBD_PAGE_PASS | SHURI_WARNS_PANEL — Shuri warning Doom | FRAMING zoom | CAPTURE_NEEDED]
+Shuri ended the war by warning Doom that if he ever set foot on Wakandan soil, she would kill him.
+
+[BEAT 173 | Doomwar (2010) #6 | PAGE TBD_PAGE_PASS | WAKANDA_REBUILDS_PANEL — T'Challa and Shuri with their allies in Wakanda | FRAMING pan | CAPTURE_NEEDED]
+T'Challa and Shuri returned to Wakanda and began rebuilding their shattered country with the one resource Doom did not have: friends.
+
+[BEAT 174 | Books of Doom (2005) #6 | PAGE TBD_PAGE_PASS | MIDSUMMER_MEPHISTO_END_PANEL — Doom facing Mephisto's forces | FRAMING zoom | CAPTURE_NEEDED]
+Doom had lost the vibranium, but not his oldest obsession. His mother's soul was still trapped in Hell, and the demon who held her was waiting.
+
+=== HANDOFF TO ORIGIN EPISODE 2 ===
+
+[BEAT 175 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | DOOM_STRANGE_HELL_PANEL — Doom and Doctor Strange descending toward Hell | FRAMING pan | CAPTURE_NEEDED]
+Next: Doom's greatest battle against Mephisto, when he asked Doctor Strange to descend into Hell with him.
