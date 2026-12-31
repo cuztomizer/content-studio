@@ -33,8 +33,9 @@ Plots are studied and locked with Gabriel **before** production starts: the upst
 1. **2 Shorts a day,** posted at **7:00 AM ET** and **5:00 PM ET**, at least 8 hours apart, each approved by Gabriel in chat before it goes Public. Why: the locked studio cadence. The flagship already posts about 45 a month, far above vidIQ's top band of 12 or more (channels with 1,000+ subscribers; a correlation), so no study sets the exact number ([vidIQ](https://vidiq.com/research/youtube-upload-frequency-study/)).
 2. **Secret Wars first.** Prefer Battleworld and Secret Wars matchups while the theme is hot, tied to Avengers: Doomsday where it fits.
 3. **No comedy or Doom sitcom slots.** Gabriel moved the flagship away from comedy Shorts on Dec 22, 2026.
+   *Note added Dec 27, 2026, not a rule change:* Gabriel's newer Dec 25 lock allows "funny Doom What-If stories" on this channel ([README](README.md) content mix, [Runbook](RUNBOOK.md) step 1). Which of the two wins is question 1 in [the 1,000-subscriber plan](../../docs/MWI_1000_SUBSCRIBERS_PLAN.md); the Runbook follows the newer Dec 25 text meanwhile (inferred).
 4. **Next tentpole:** after 3 pilot Shorts in a row under 917 views at 48 hours, propose the next hot Marvel theme to Gabriel (Owner only). Keep a dated list of the next moments (box-office milestones, home release, the next trailer).
-5. **Follow a winner:** when a pilot Short passes 5,000 views at 48 hours, follow it up within 3 days: same hybrid frame and length, new variant or twist against Doctor Doom, grouped with the winner in one Shorts series. Why: remakes of the comic channel's hits passed 1M views 2 times in 5, against 9 in 708 ([comic answer](../../handoffs/from-arbiter/2026-12-19-infinite-versus-study.md)); Super Geek Verso reuses its best opener on 10 of its 25 top Shorts (PR #6).
+5. **Follow a winner:** when a pilot Short passes 5,000 views at 48 hours, follow it up within 3 days: same hybrid frame and length, new variant or twist against Doctor Doom, grouped with the winner in one Shorts series. Why: remakes of the comic channel's hits passed 1M views 2 times in 5, against 9 in 708 ([comic answer](../../handoffs/from-arbiter/2026-12-19-infinite-versus-study.md)); Super Geek Verso reuses its best opener on 10 of its 25 top Shorts (PR #6). **Any other Short** on this channel that reaches 10,000 views in its first 24 hours or 5,000 at 48 hours is a winner too, and the [Runbook](RUNBOOK.md)'s breakout step (step 9) applies. Added Dec 27, 2026: the Dec 26 chipmunk Short went from 1,766 to 114,490 views in about 7 hours and no rule here covered it.
 
 ## Rules for What-If vs Doctor Doom Shorts
 
@@ -121,6 +122,8 @@ The Style Guide and the [channel persona](../../personas/multiverse-what-ifs.md)
 
 ## Multiverso dubs
 
+**Superseded on Dec 22, 2026 (inferred: [`docs/STUDIO_STRATEGY.md`](../../docs/STUDIO_STRATEGY.md) line 3 lets the lock override older cadence notes in channel docs, and the lock has Multiverso mirror every finished English What-If video on its own daily cadence, sections 1 and 2).** Gabriel hasn't said this filter is gone; this is Claude's reading. The filter below is kept as evidence; bringing it back is Proposal P4 in [the 1,000-subscriber plan](../../docs/MWI_1000_SUBSCRIBERS_PLAN.md), for Gabriel.
+
 Dub only flagship Shorts whose 48-hour views beat the latest flagship median (917 on December 19). Why: Multiverso's dubs beat their originals in both pairs (1,262 against 1,020; 185 against 37), but two pairs prove little. Multiverso strictly mirrors the finished English video: swap Spanish VO, captions, and thumbnail only. Zero duplicate video generation ([Multiverso Runbook](../multiverso-que-pasaria-si/RUNBOOK.md)).
 
 ## TikTok
@@ -129,11 +132,32 @@ Cross-post every approved flagship original once a TikTok account exists. Why: C
 
 ## Pilot log
 
-One row per upload: public views, likes and comments at 48 hours, 7 days and 30 days, from the daily pull nearest each age.
+One row per upload: public views, likes and comments at 48 hours, 7 days and 30 days, from the daily pull nearest each age. Before upload, write the Short's pass line in the Verdict cell ("line: ..."); add the verdict after the read.
+
+Rows from Dec 19 to 26 were filled on Dec 27 by Claude from the `docs/data.json` history: the refresh nearest each age, with its real age in hours in brackets. Day 0 isn't recorded, so the rows start on the day of the first film-clip hybrid (guess). Format tags are Claude's (inferred). The refresh's like and comment counts have known slips (its Dec 26, 9:20 PM read gave the chipmunk Short 2 likes, against 1,432 an hour earlier), so treat them as side notes.
 
 | Date (ET) | Format | Title, linked | Length (s) | Verdict | 48 h: views, likes, comments | 7 d | 30 d | Pictures per 10 s, motion shots, generations | Minutes | Dub, TikTok |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Dec 19 | Baseline | 21 uploads: median 917 views, 44 likes per 1,000, 64 subscribers | | | | | | | | |
+| Dec 19 | AI-animated teaser | [Doctor Doom: The Rise Begins](https://www.youtube.com/shorts/hAXPR-GgDHE) | 30 | | no read near 48 h | 450, 11, 1 (169 h) | | | | |
+| Dec 19 | Film-clip hybrid | [Superior Iron Man vs Doom?!](https://www.youtube.com/shorts/ciHaUrV5S-w) | 70 | | 8,796, 145, 2 (55 h) | 10,867, 171, 4 (169 h) | | | | |
+| Dec 20 | Film-clip hybrid | [Red Hulk vs Doom on Battleworld?!](https://www.youtube.com/shorts/b_y4Vr-v3ek) | 66 | | 18,977, 318, 0 (50 h) | due Dec 27 | | | | |
+| Dec 20 | Film-clip hybrid | [Rune King Thor vs Doom?!](https://www.youtube.com/shorts/gal9mz0FYYo) | 61 | | 4,022, 122, 3 (46 h) | due Dec 27 | | | | |
+| Dec 21 | Comic panels | [Doom vs the Beyonder: Secret Wars](https://www.youtube.com/shorts/5bUdCvK4R2w) | 59 | | 2,117, 36, 0 (51 h) | due Dec 28 | | | | |
+| Dec 22 | Film-clip hybrid | [Maestro vs God Emperor Doom!](https://www.youtube.com/shorts/Yru_FGKSw0I) | 28 | | 1,277, 23, 0 (49 h) | due Dec 29 | | | | |
+| Dec 22 | Long-form | [What If the MCU Avengers Were Dropped Into Secret Wars? (Part 1)](https://www.youtube.com/watch?v=elgpE_srxo4), unlisted by Dec 27 | 586 | | 7, 0, 0 (49 h) | | | | | |
+| Dec 22 | Long-form | [Secret Wars Prologue: Battleworld](https://www.youtube.com/watch?v=ijpb-8zcG0I) | 599 | | 223, 3, 1 (47 h) | due Dec 29 | | | | |
+| Dec 22 | Film-clip hybrid | [The Maker vs Doctor Doom (Part 1)](https://www.youtube.com/shorts/pNtQjploTr8) | 30 | | 1,805, 17, 0 (49 h) | due Dec 29 | | | | |
+| Dec 23 | AI-animated sitcom | [Doctor Doom Hosts an Open House?!](https://www.youtube.com/shorts/il5y8u9Pekw) | 36 | | 1,000, 35, 0 (48 h) | due Dec 30 | | | | |
+| Dec 23 | Film-clip hybrid | [What If Thanos Killed Doom? (Part 2)](https://www.youtube.com/shorts/fsWdso-eUqg) | 43 | | 1,212, 25, 1 (50 h) | due Dec 30 | | | | |
+| Dec 24 | Comic pages and AI stills, letterboxed | [Will Iron Man Meet Thanos's Fate?](https://www.youtube.com/shorts/ghRLtht6IZo) | 52 | | 1,023, 21, 1 (47 h) | due Dec 31 | | | | |
+| Dec 24 | Long-form | [What If Thanos Killed God Emperor Doom?](https://www.youtube.com/watch?v=0v2dWr2G8ME) | 560 | | 125, 0, 1 (46 h) | due Dec 31 | | | | |
+| Dec 24 | Film-clip hybrid | [Red Hulk Absorbs Beyonder Power?!](https://www.youtube.com/shorts/q8BsPm2faiE) | 42 | | 1,427, 34, 1 (48 h) | due Dec 31 | | | | |
+| Dec 25 | Film-clip hybrid | [Red Hulk vs World Breaker Hulk?!](https://www.youtube.com/shorts/EEHCPxV_bLI) | 44 | | due Dec 27 | due Jan 1 | | | | |
+| Dec 25 | Long-form ambience (3 h 20 min) | [(No Ads) What If You Spent Christmas in Castle Doom?](https://www.youtube.com/watch?v=83FIi_6iFwc) | 12,001 | | due Dec 27 | due Jan 1 | | | | |
+| Dec 26 | AI music gag, letterboxed | [What If Chipmunks Entered Battleworld?!](https://www.youtube.com/shorts/0UG6-YddTqE) | 18 | | due Dec 28 (114,490 at 20 h) | due Jan 2 | | | | |
+| Dec 26 | Long-form | [What If Phoenix Cyclops Killed Doom?](https://www.youtube.com/watch?v=8gVnRcBtFlg) | 564 | | due Dec 28 | due Jan 2 | | | | |
+| Dec 26 | Film-clip hybrid (guess) | [What If Phoenix Cyclops Killed Doom?!](https://www.youtube.com/shorts/EgzfUnHHRzQ) | 44 | | due Dec 28 | due Jan 2 | | | | |
 
 ## Day-14 and day-30 notes
 
