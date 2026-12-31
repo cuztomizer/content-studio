@@ -14,3 +14,9 @@ Every scene in Origin Episode 6 is verified against published Marvel Comics cont
 ## Legacy Capture Replacements
 - Old b042 → b018: original scene unavailable. Rewritten for *Fantastic Four (1961) #60*, page 21: BOTTOM_MIDDLE_AND_BOTTOM_RIGHT_PANELS — Middle-right panel shows the Thing falling free; bottom panels show the Fantastic Four watching the empty surfboard return toward the castle. Image checked on box.
 - Old b061 → b027: original scene unavailable. Rewritten for *Marvel Super Heroes Secret Wars (1984) #1*, page 21: MIDDLE_PANEL — Captain America leads the heroes as they react to the downed ship and set off to inspect the debris. Image checked on box.
+
+## Capture Lock
+- Locked to origin06_first_godhood/capture_map.jsonl.
+- Enriched from Secret Wars (1984) #10-12 and Fantastic Four (1961) #57-59 page logs.
+- Fantastic Four (1961) #60 log was not present.
+- Beat 031 still needs a captured page.

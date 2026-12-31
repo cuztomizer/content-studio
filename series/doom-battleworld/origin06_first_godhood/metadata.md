@@ -5,9 +5,9 @@
 - **YouTube Title (EN):** Doctor Doom: The First Godhood *(30 chars — ≤ 40 lock, zero hashtags)*
 - **YouTube Title (ES — Multiverso):** Doctor Doom: El Primer Dios *(27 chars — ≤ 40 lock, zero hashtags)*
 - **Target Length:** 25–40 min (30 min target)
-- **Current Draft:** 63 beats, 1957 words, ~13.0 min @ 150 wpm
+- **Current Draft:** 63 beats, 2,078 words, ~13.9 min @ 150 wpm
 - **Audio:** Single Narrator Brian (`en-US-BrianMultilingualNeural`), orchestral music bed, zero SFX, zero Doom character voice.
-- **Visuals:** 100% real Marvel Comics panels (15 beats on verified on-box pages; 48 beats queued for Station 2 capture). One page per beat.
+- **Visuals:** 100% real Marvel Comics panels (62 beats on verified on-box pages; 1 beat queued for Station 2 capture). One page per beat.
 - **Model:** Consolidates Doom's classic cosmic power thefts: Silver Surfer (FF #57–60, with b038 standalone time ref fixed and 4 on-box pages locked) and 1984 Secret Wars / Secret Wars II (FF #287–288), expanded to full narration.
 - **Next Episode:** Origin Episode 7: Doctor Doom: Unthinkable & Valeria
 
