@@ -1,0 +1,69 @@
+**Fantastic Four (1998) #54**
+URL: https://www.marvelcomicsapp.com/viewer/7965 — 24 pages total
+Page numbers are those shown by the reader; the cover is page 1.
+
+- 1: Cover (skipped): #54; Kesel, Bagley, Vey, Koblish. Ben bursts through rubble as Johnny flies above him. Doom is not pictured.
+
+### Story starts on page 2: "A CHOICE OF DOOMS"
+- 2: Title and credits splash page. Reed is stretched into tangled loops against a white background, slowly regaining awareness without knowing where he is or how he arrived.
+  - Quote: "HE DOESN'T KNOW WHERE HE IS." (narration)
+- 3: A dark-haired woman of the Hidden Ones explains their plan to remove the Inhumans and says Reed is trapped in the Vault's isolation pod. Ben sits in human form in a cell, unable to change, and plans to escape and warn Reed, Sue, and Johnny.
+  - Quote: "THE HIDDEN ONES -- MY PEOPLE..."
+  - Quote: "BUT I ALSO AIN'T NO QUITTER!" (Ben)
+- 4: Green-armored attackers invade a burning building and are struck down. Gorgon, Triton, Black Bolt, and Karnak stand among the defeated guardsmen; Karnak urges vigilance and warns that others are also in danger.
+  - Quote: "ALL WE CAN DO IS STAY VIGILANT, TRITON, AND SHOW NO WEAKNESS." (Karnak)
+- 5: Crystal, Medusa, and Lockjaw attend Sue, who is in difficult labor. Sue fears losing another baby and asks for Reed, who is not answering his communicator; energy then bursts from her body.
+  - Quote: "...DON'T WANT THE BABY... TO DIE... AGAIN!" (Sue)
+  - Quote: "GET REED!" (Sue)
+- 6: Sue surrounds herself with a force field to contain the negative energies and protect the others. Medusa wishes Lockjaw could take them somewhere helpful; Black Bolt's thoughts turn to "A CHOICE OF DOOMS," and the scene cuts to an armored hand holding a glass of wine before monitors while its unseen owner speaks of Latveria.
+  - Quote: "AH... AN EXCELLENT PINOT NOIR. NOT FROM ANY VINEYARDS ON LATVERIAN SOIL..." (Doom's voice)
+- 7: Doom, holding wine, muses about annexing territory from a neighboring nation and offering part of it to the homeless Inhumans if Black Bolt accepts his sanctuary. A perimeter alert shows Johnny flying toward the Latverian embassy; robotic sentries confront Johnny as he flies past.
+  - Quote: "WHAT FINER GIFT TO PRESENT THE HOMELESS INHUMANS THAN THEIR OWN..." (Doom)
+  - Quote: "...SHOULD BLACK BOLT ACCEPT MY MAGNANIMOUS OFFER OF SANCTUARY?" (Doom)
+- 8: Doom's robotic sentries fire at Johnny, who dodges and melts them. An off-panel voice, in the boxed speech style used by Doom, comments on Johnny's attack.
+  - Quote: "I AM SO SURPRISED." (Johnny)
+  - Quote: "CHILDISH -- BUT IMPRESSIVE." (Doom)
+- 9: Doom rises through an opening in the roof and tells Johnny he can see that Johnny cannot turn off his flame. Johnny says he came because Sue and the baby will die without help; Doom offers a terse expression of regret.
+  - Quote: "...YOU CAN'T TURN YOUR FLAME OFF." (Doom)
+  - Quote: "MY DEEPEST REGRETS." (Doom)
+- 10: Doom begins to suggest Richards will help, but Johnny tells him Reed is missing. Johnny recounts the previous lost baby and begs Doom to help Sue; the page ends on a silent close-up of Doom's mask and eyes.
+  - Quote: "I'M SURE RICHARDS WILL --" (Doom)
+  - Quote: "YOU GOTTA HELP, DOC. THERE'S NO ONE ELSE WHO CAN." (Johnny)
+- 11: Crystal sends Reed a distress message saying Sue needs him and that they need a miracle. In his cell, Ben strains to transform back into the Thing as glowing orange spots appear near him.
+  - Quote: "I THINK WE NEED A MIRACLE..." (Crystal)
+- 12: Two Hidden Ones guards monitor Reed's cell when Ben, now the Thing, smashes through the wall. Another armored guard reports that Ben has destroyed Reed's cell's life support systems. Doom does not appear.
+  - Quote: "IT'S CLOBBERIN' TIME!" (Ben)
+  - Quote: "YOU JUST TOOK OUT THE LIFE SUPPORT SYSTEMS TO THE CELL HOLDING..." (Hidden Ones guard)
+- 13: Ben overpowers a guard to get to Reed. Sue is monitored in labor as Doom and a dark-haired man in black stand with Medusa before a monitor; an unseen speaker says even Doom's will would be tested by such pain. Doom then asks Black Bolt directly to accept sanctuary for the Inhumans in Latveria, brushing Medusa aside.
+  - Quote: "GIVE ME A NOD, AND YOUR PEOPLE WILL BE PROTECTED -- WITHIN..." (Doom)
+  - Quote: "I'M NOT SPEAKING TO YOU, MEDUSA." (Doom)
+- 14: Black Bolt turns away, rejecting Doom's offer, and Medusa says lives are at stake. Johnny leads Doom to Sue, who is inside a force field, and warns him not to try anything. Sue refuses at first to let Doom near her child; Doom presses his hand to the field and demands her trust.
+  - Quote: "...IF I WANTED HARM TO BEFALL HER -- I WOULDN'T HAVE COME..." (Doom)
+  - Quote: "...WANT EVEN THE SMALLEST CHANCE AT SURVIVAL -- YOU MUST TRUST ME!" (Doom)
+- 15: Ben helps Reed recover from his mental imprisonment, and Reed finds Sue's distress signal on a Fantastic Four unit. The woman who mentally controlled the guards appears with her soldiers and threatens to break Reed and Ben; Reed suddenly realizes something about her. Doom does not appear.
+  - Quote: "HER PREGNANCY--!" (Reed)
+  - Quote: "SINCE I CAN'T BEND YOU TO MY WILL -- I'M AFRAID I'LL..." (woman controlling the guards)
+- 16: Reed knocks out a blonde military aide, which also stuns the guards through her psychic link, while Ben fights the remaining soldiers. Bound by Reed, she says she alters people's perception of her, and her face shifts from the aide to the dark-haired woman to a pale, yellow-eyed true form. Doom does not appear.
+  - Quote: "...OTHERS TO SEE THE PART OF ME THAT I CHOOSE TO REVEAL!" (Senso)
+- 17: Senso tells Reed the Hidden Ones' history: they were Inhumans from Attilan, distrusted for their powers of persuasion, who left and blended in with humans. After Nazi persecution they infiltrated positions of power, and they want the Inhumans removed so the Hidden Ones are not discovered. Doom does not appear.
+  - Quote: "...IT'S THAT TO SURVIVE WE MUST STAY HIDDEN. AT ANY COST." (Senso)
+- 18: Reed reveals his chest communicator recorded Senso's speech to the Baxter Building; she kicks and breaks the emblem, then disappears. Reed and Ben leave to reach Sue, and Reed hopes they aren't too late. Doom does not appear.
+  - Quote: "...MY CHEST COMMUNICATOR RECORDED YOUR ENTIRE SPEECH, THANK YOU VERY MUCH." (Reed)
+  - Quote: "I ONLY HOPE NOT TOO LONG!" (Reed)
+- 19: Reed and Ben enter the damaged building and find the Inhumans waiting. Crystal says Sue is in capable hands in the next room; Reed rushes in explaining a possible treatment and stops in shock at what he sees. Doom is not yet visible.
+  - Quote: "WE... DON'T KNOW, REED. BUT SHE'S IN VERY CAPABLE HANDS --" (Crystal)
+- 20: Full-page image of Doom cradling the newborn baby, who grasps his cloak's cord. He presents Reed's daughter to him and suggests that thanks are due.
+  - Quote: "...AT LAST, RICHARDS. ALLOW ME TO PRESENT -- YOUR NEW BABY DAUGHTER." (Doom)
+  - Quote: "I BELIEVE CONGRATULATIONS ARE IN ORDER. AND THANKS." (Doom)
+- 21: Doom assures Reed that Sue, the baby, and Johnny are fine. Sue explains that Doom used science and sorcery, siphoning Johnny's excess energy and restoring his control over his flames. Reed protests when Doom claims the right to name the girl, but Sue says she agreed; Doom names her Valeria, places her under his protection, and leaves.
+  - Quote: "NO. SHE SHALL BE CALLED... VALERIA." (Doom)
+  - Quote: "...WHEN, ONCE BEFORE, YOU COULD NOT." (Doom)
+  - Also on this page: Doom tells Valeria anyone who attacks her will deal with him, and tells Reed to remember that Doom saved his wife and daughter.
+- 22: Doom dismisses Ben's threat and asks Black Bolt once more for his decision. That night at the Latverian embassy, Doom watches a news report: the UN apologizes to the Fantastic Four, but the Inhumans rejected Latveria's sanctuary. Doom expected that outcome and reflects that the Inhumans have left Earth.
+  - Quote: "AH. RICHARDS MUST HAVE LIFTED THE ROCK THE HIDDEN ONES LIVE UNDER." (Doom)
+  - Quote: "AS EXPECTED. THE CHANCE TO HAVE BLACK BOLT'S ROYAL FAMILY AS EXTENDED..." (Doom)
+- 23: The news reports that the Inhumans are going to the Blue Area of the Moon. Johnny, who has lost his film role, feels guilty about turning to Doom; Reed thanks him and asks him to be Valeria's godfather. Doom is mentioned but does not appear.
+  - Quote: "...BUT I GOT DOCTOR DOOM TO DO IT! DOCTOR DOOM!" (Johnny)
+  - Quote: "AND THAT'S WHY SUE AND I WANT YOU TO BE VALERIA'S GODFATHER." (Reed)
+- 24: Sue, Reed, Franklin, Johnny, and Ben gather around baby Valeria while Crystal narrates the Fantastic Four's origin to Luna on the Moon. Crystal ends by saying the Fantastic Four were lucky never to reach the Moon. The End. Doom does not appear.
+  - Quote: "THEY'RE LUCKY, BABY LUNA. THEY'RE LUCKY THEY NEVER REACHED THE MOON." (Crystal)

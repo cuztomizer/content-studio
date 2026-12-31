@@ -104,9 +104,9 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
-- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 939
-- **On-box verified / locked pages:** 775 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
-- **Total beats still needing Marvel Comics App capture:** 164 (0 in sections 1–8 + 164 across the remaining issue sections below)
+- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 1,002
+- **On-box verified / locked pages:** 778 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
+- **Total beats still needing Marvel Comics App capture:** 224 (0 in sections 1–8 + 224 across the remaining issue sections below)
 - **Ep 1 continuity lock:** All 31 requests in sections 1–8 above remain untouched and unrenumbered.
 
 ### Capture Summary by Episode
@@ -119,7 +119,7 @@ All 31 capture requests in sections 1–8 are preserved.
 | 04 | Origin Episode 4 | fully narrated | 85 | 84 | 1 |
 | 05 | Origin Episode 5 | fully narrated | 61 | 61 | 0 |
 | 06 | Origin Episode 6 | fully narrated | 51 | 51 | 0 |
-| 07 | Origin Episode 7 | fully narrated | 38 | 4 | 34 |
+| 07 | Origin Episode 7 | fully narrated | 101 | 7 | 94 |
 | 08 | Origin Episode 8 | fully narrated | 55 | 21 | 34 |
 | 09 | Origin Episode 9 | fully narrated | 98 | 98 | 0 |
 | 10 | Origin Episode 10 (origin finale) | fully narrated | 79 | 79 | 0 |
@@ -275,37 +275,53 @@ All 31 capture requests in sections 1–8 are preserved.
 ## 46. Fantastic Four (1961) #258 (2 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #258
 
-## 51. Fantastic Four (1961) #500 (6 beats)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #500
-  - **Origin Episode 7, Beat 025** (Chapter 4: Reed's Scar and Doom in Hell) — new: REED_LEARNS_MAGIC_PANEL — Doctor Strange teaching Reed Richards magic — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 026** (Chapter 4: Reed's Scar and Doom in Hell) — new: STRANGE_ASTRAL_LESSON_PANEL — Doctor Strange's astral form instructing Reed Richards to let go of logic and accept magic — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 027** (Chapter 4: Reed's Scar and Doom in Hell) — new: REED_TAUNTS_DOOM_PANEL — Reed Richards provoking Doom into renouncing the Haazareth Three's help out of sheer pride — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 028** (Chapter 4: Reed's Scar and Doom in Hell) — new: DOOM_TO_HELL_PANEL — Doom dragged down to Hell by the demons — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 029** (Chapter 4: Reed's Scar and Doom in Hell) — new: HAAZARETH_DRAG_DOOM_PANEL — Furious Haazareth demons erupting from the floor and dragging Doctor Doom straight into Hell — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 031** (Chapter 4: Reed's Scar and Doom in Hell) — new: REED_SCARRED_FACE_PANEL — Close-up of Reed Richards's cheek bearing the jagged mystic scar Doom carved into him — framing: zoom — page: TBD_PAGE_PASS
+## 51. Fantastic Four (1998) #500 (18 beats)
+- **Search on marvelcomicsapp.com:** Fantastic Four (1998) #500
+  - **Origin Episode 7, Beat 064** (Chapter 5: Reed Learns Magic) — FIRST_SPELL_PANEL — Reed reads the incantation and lets Strange's astral form into the chamber — framing: panel_crop — page: 5 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 065** (Chapter 5: Reed Learns Magic) — TEACH_ME_PANEL — Strange explains Doom captured his body; a cutaway shows Strange bound and tormented by demons — framing: panel_crop — page: 6 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 066** (Chapter 5: Reed Learns Magic) — CASTLE_ROOF_PANEL — Doom, holding Valeria, torments the captive Fantastic Four on the castle roof — framing: panel_crop — page: 7 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 067** (Chapter 5: Reed Learns Magic) — ORB_OF_AGAMOTTO_PANEL — In the Orb of Agamotto, Franklin is tormented in Hell by the Haazareth — framing: panel_crop — page: 12 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 068** (Chapter 5: Reed Learns Magic) — FAILED_PENTAGRAM_PANEL — Doom holds a child; Reed's pentagram spell fails and causes the captives pain — framing: panel_crop — page: 13 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 069** (Chapter 5: Reed Learns Magic) — SET_ASIDE_EGO_PANEL — Doom realizes Reed is responsible; Strange tells Reed to set aside his ego — framing: panel_crop — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 070** (Chapter 5: Reed Learns Magic) — DOOM_FINDS_ESCAPE_PANEL — Doom blasts open a door while carrying the child, shocked that Reed escaped — framing: panel_crop — page: 15 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 071** (Chapter 5: Reed Learns Magic) — STRANGE_TORMENTED_PANEL — Doom plants his foot on Strange's bound body and blasts it; Strange's astral form screams — framing: panel_crop — page: 16 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 072** (Chapter 5: Reed Learns Magic) — MANHATTAN_STREET_PANEL — Doom teleports into a Manhattan street holding Valeria and summons demonic monsters — framing: panel_crop — page: 18 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 073** (Chapter 5: Reed Learns Magic) — SANCTUM_DOOR_PANEL — Doom, carrying Valeria, blasts open the sanctum door and calls for Richards — framing: panel_crop — page: 20 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 074** (Chapter 5: Reed Learns Magic) — WITH_MY_FAMILY_PANEL — Splash: Reed confronts Doom and Valeria, having freed Sue, Johnny, and Ben — framing: full_page — page: 21 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 075** (Chapter 5: Reed Learns Magic) — OVER_MY_HEAD_PANEL — Reed blasts Doom through a wall and hands Valeria to a caretaker — framing: panel_crop — page: 22 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 076** (Chapter 5: Reed Learns Magic) — INCOMPETENT_SORCERER_PANEL — Reed fires the talisman and says it works because he admits he is an incompetent sorcerer — framing: panel_crop — page: 25 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 077** (Chapter 5: Reed Learns Magic) — RUBBLE_CONFRONTATION_PANEL — The Fantastic Four confront a battered Doom in the rubble — framing: panel_crop — page: 31 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 078** (Chapter 5: Reed Learns Magic) — DEBT_DENIED_PANEL — Doom denies owing anything; an orange demon emerges from a portal behind him — framing: panel_crop — page: 32 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 079** (Chapter 5: Reed Learns Magic) — DEMONS_SEIZE_DOOM_PANEL — Demons seize Doom and drag him away as the team rushes through the portal — framing: panel_crop — page: 33 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 080** (Chapter 5: Reed Learns Magic) — FRANKLIN_RESCUED_PANEL — Reed and Sue reach Franklin in the fiery realm and embrace him — framing: panel_crop — page: 34 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 082** (Chapter 5: Reed Learns Magic) — LAST_SPELL_PANEL — Doom casts green magic into Reed's face while dangling over the demons — framing: panel_crop — page: 36 — NEEDS CAPTURE
 
-## 52. Fantastic Four (1961) #536 (1 beat)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #536
-  - **Origin Episode 7, Beat 032** (Chapter 5: The Hammer Falls — Escaping Hell) — new: MJOLNIR_CRASH_PANEL — Thor's enchanted hammer Mjolnir streaking out of the sky and crashing into an empty Oklahoma field — framing: pan — page: TBD_PAGE_PASS
+## 52. Fantastic Four (1998) #536 (3 beats)
+- **Search on marvelcomicsapp.com:** Fantastic Four (1998) #536
+  - **Origin Episode 7, Beat 084** (Chapter 6: The Hammer Falls) — DOOMBOT_ASSAULT_PANEL — Officers face a large force of Doombots in Doom's armor and green hoods — framing: panel_crop — page: 10 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 085** (Chapter 6: The Hammer Falls) — DOOM_RETURNS_PANEL — Doom appears behind Reed, surrounded by Doombots, and claims the fallen object — framing: panel_crop — page: 22 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 086** (Chapter 6: The Hammer Falls) — MJOLNIR_REVEAL_PANEL — Full-page reveal that the object in the crater is Thor's hammer — framing: full_page — page: 23 — NEEDS CAPTURE
 
-## 53. Fantastic Four (1961) #537 (4 beats)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #537
-  - **Origin Episode 7, Beat 033** (Chapter 5: The Hammer Falls — Escaping Hell) — new: DOOM_THOR_HAMMER_PANEL — Doom clinging to Thor's hammer — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 034** (Chapter 5: The Hammer Falls — Escaping Hell) — new: RAGNAROK_RIFT_HELL_PANEL — An interdimensional rift from Asgard's Ragnarok tearing open the burning sky of Hell as Doom dives through — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 035** (Chapter 5: The Hammer Falls — Escaping Hell) — new: DOOM_RETURNS_LATVERIA_PANEL — Doctor Doom executing Latveria's treacherous Prime Minister and ordering his cabinet to locate Mjolnir — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 036** (Chapter 5: The Hammer Falls — Escaping Hell) — new: DOOM_FAILS_MJOLNIR_PANEL — Doctor Doom gripping Mjolnir's handle at a research base as blinding energy erupts, unable to lift it — framing: zoom — page: TBD_PAGE_PASS
+## 53. Fantastic Four (1998) #537 (14 beats)
+- **Search on marvelcomicsapp.com:** Fantastic Four (1998) #537
+  - **Origin Episode 7, Beat 087** (Chapter 6: The Hammer Falls) — HOW_DID_I_GET_OUT_PANEL — Reed and Sue confront Doom in the ruins and ask how he got out of Hell — framing: panel_crop — page: 2 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 088** (Chapter 6: The Hammer Falls) — HELL_FLASHBACK_PANEL — Unmasked Doom in Hell, cloak sweeping over a lava chasm, faces a swarm of demons — framing: panel_crop — page: 3 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 089** (Chapter 6: The Hammer Falls) — UNBOWED_PANEL — Unmasked Doom declares he will not hide, tremble, or beg as demons swarm him — framing: panel_crop — page: 4 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 090** (Chapter 6: The Hammer Falls) — RAGNAROK_TEARS_PANEL — Doom sees the battle tearing Hell and leaps into the blinding energy — framing: panel_crop — page: 7 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 091** (Chapter 6: The Hammer Falls) — HAMMER_IN_THE_RIFT_PANEL — Doom rides the energy and discovers the object is Thor's hammer — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 092** (Chapter 6: The Hammer Falls) — FALL_TO_SHORE_PANEL — Doom falls from the night sky and lands unmasked on a rocky shore — framing: panel_crop — page: 9 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 093** (Chapter 6: The Hammer Falls) — USURPER_THRONE_PANEL — A usurper sits on Doom's throne; battered Doom appears behind him and seizes him — framing: panel_crop — page: 10 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 094** (Chapter 6: The Hammer Falls) — NEW_PRIME_MINISTER_PANEL — Doom kills the usurper and orders his officials to locate the fallen object — framing: panel_crop — page: 11 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 095** (Chapter 6: The Hammer Falls) — CLAIM_THE_HAMMER_PANEL — Masked Doom refuses to explain his escape and descends toward the hammer — framing: panel_crop — page: 12 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 096** (Chapter 6: The Hammer Falls) — HAMMER_TIME_PANEL — Full page: Doom blocks Ben's punch with blue-white energy; the hammer lies behind them — framing: full_page — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 097** (Chapter 6: The Hammer Falls) — BLINDING_FLASH_PANEL — Doom's cracked mask releases a blinding flash; he runs past Ben toward the hammer — framing: panel_crop — page: 16 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 098** (Chapter 6: The Hammer Falls) — LIGHT_COLUMN_PANEL — Wordless: a white flash, a shocked Reed, and a column of light and lightning — framing: full_page — page: 17 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 099** (Chapter 6: The Hammer Falls) — KNEELING_BEFORE_HAMMER_PANEL — Doom kneels before Thor's hammer, unable to lift it — framing: panel_crop — page: 19 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 100** (Chapter 6: The Hammer Falls) — LEAVES_THE_HAMMER_PANEL — Doom abandons the hammer and boards his aircraft, which flies out of the crater — framing: panel_crop — page: 20 — NEEDS CAPTURE
 
 ## 54. Fantastic Four (1961) #57 (6 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #57
   - **Origin Episode 5, Beat 061** (Handoff to Origin Episode 6) — Fantastic Four (1961) #57, page 15 — SURFER_POWER_THEFT_PANEL — Doom drains the Silver Surfer's cosmic power into himself with his machine. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1961-057/STEAL_POWER_PANEL_p15.webp
-
-## 56. Fantastic Four (1961) #572 (1 beat)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #572
-  - **Origin Episode 7, Beat 038** (Handoff to Origin Episode 8) — new: COUNCIL_OF_REEDS_PANEL — Alternate Reed Richards surrounding a fallen Doctor Doom — framing: zoom — page: TBD_PAGE_PASS
-
-## 61. Fantastic Four (1961) #600 (1 beat)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #600
-  - **Origin Episode 7, Beat 037** (Chapter 5: The Hammer Falls — Escaping Hell) — new: YOUNG_VALERIA_PANEL — Young Valeria Richards — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## 62. Fantastic Four (1961) #611 (15 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #611
@@ -325,41 +341,79 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 8, Beat 053** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 21 — MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
   - **Origin Episode 8, Beat 054** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 21 — EVEN_RICHARDS_PANEL — Bottom panels: close-up of Doom saying the debt is settled, then Reed smiling and telling Victor it is time to go home. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
 
-## 63. Fantastic Four (1998) #54 (10 beats)
+## 63. Fantastic Four (1998) #54 (9 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #54
-  - **Origin Episode 7, Beat 001** (Cold Open) — new: SUE_PREGNANCY_PANEL — Sue Storm in danger during her pregnancy — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 002** (Cold Open) — new: JOHNNY_ASKS_DOOM_PANEL — Johnny Storm asking Doom for help — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 003** (Cold Open) — new: DOOM_PRICE_PANEL — Doom naming his price — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 004** (Chapter 1: The Godfather) — new: DOOM_ALONE_PANEL — Doom alone in Castle Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 006** (Chapter 1: The Godfather) — new: JOHNNY_PLEADS_DOOM_PANEL — Human Torch standing inside Castle Doom, swallowing his pride to beg Victor for help — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 007** (Chapter 1: The Godfather) — new: DOOM_DELIVERS_VALERIA_PANEL — Doctor Doom working with surgical precision beside Sue Storm's hospital bed — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 008** (Chapter 1: The Godfather) — new: DOOM_NAMES_VALERIA_PANEL — Doom holding the newborn Valeria — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 009** (Chapter 1: The Godfather) — new: VALERIA_NAME_PANEL — Doom cradling the newborn infant gently in his armored hands as Sue watches in uneasy silence — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 010** (Chapter 1: The Godfather) — new: DOOM_PROTECTION_PANEL — Doom looking down at the child — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Origin Episode 7, Beat 001** (Cold Open) — LABOR_ENERGY_PANEL — Crystal, Medusa, and Lockjaw attend Sue in difficult labor as energy bursts from her body — framing: panel_crop — page: 5 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 002** (Cold Open) — FORCE_FIELD_AND_WINE_PANEL — Sue seals herself in a force field; an armored hand holds wine before monitors — framing: panel_crop — page: 6 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 003** (Cold Open) — DOOM_WINE_AND_JOHNNY_ALERT_PANEL — Doom holds wine and speaks of sanctuary for the Inhumans; a perimeter alert shows Johnny approaching the embassy — framing: panel_crop — page: 7 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 004** (Cold Open) — SENTRIES_FIRE_PANEL — Doom's robotic sentries fire at Johnny, who dodges and melts them — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 005** (Cold Open) — DOOM_RISES_TO_JOHNNY_PANEL — Doom rises through an opening in the roof and faces the flaming Johnny — framing: panel_crop — page: 9 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 006** (Cold Open) — JOHNNY_BEGS_PANEL — Johnny begs Doom for help; the page ends on a silent close-up of Doom's mask — framing: panel_crop — page: 10 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 007** (Chapter 1: The Godfather) — SANCTUARY_OFFER_PANEL — Doom stands with Medusa before a monitor showing Sue in labor and asks Black Bolt to accept sanctuary — framing: panel_crop — page: 13 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 008** (Chapter 1: The Godfather) — TRUST_ME_PANEL — Johnny leads Doom to Sue inside her force field; Doom presses his hand to the field and demands her trust — framing: panel_crop — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 009** (Chapter 1: The Godfather) — NEWBORN_PRESENTED_PANEL — Full-page image of Doom cradling the newborn, who grasps his cloak's cord — framing: full_page — page: 20 — NEEDS CAPTURE
 
-## 64. Fantastic Four (1998) #67 (6 beats)
+## 64. Fantastic Four (1998) #67 (13 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #67
-  - **Origin Episode 7, Beat 011** (Chapter 2: Under Her Skin) — new: PALM_READER_PANEL — Doctor Doom seated across from an American palm reader, listening to her read his scarred fate — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 012** (Chapter 2: Under Her Skin) — new: VALERIA_REUNION_PANEL — Victor von Doom standing on the doorstep of the older Valeria's quiet home — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 014** (Chapter 2: Under Her Skin) — new: HAAZARETH_BARGAIN_PANEL — Doom bargaining with the Haazareth demons — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 015** (Chapter 2: Under Her Skin) — new: HAAZARETH_PACT_PANEL — Three towering shadowy demons, the Haazareth Three, demanding Victor sacrifice what he loves most — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 016** (Chapter 2: Under Her Skin) — new: ORIGINAL_VALERIA_PANEL — Doom and the original Valeria — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 017** (Chapter 2: Under Her Skin) — new: LEATHER_ARMOR_PANEL — Doctor Doom rising clad in dark, rune-etched mystical armor forged from his horrific sacrifice — framing: zoom — page: TBD_PAGE_PASS
+  - **Origin Episode 7, Beat 013** (Chapter 2: Under Her Skin) — LOCKET_AND_PALM_PANEL — A man shows a locket portrait of Valeria to a fortune teller; the bottom panel reveals unmasked Victor in a suit — framing: panel_crop — page: 3 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 014** (Chapter 2: Under Her Skin) — NEW_LIFE_PANEL — Victor stands beside the fortune teller, puts on a fedora, and says he will find Valeria — framing: panel_crop — page: 4 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 015** (Chapter 2: Under Her Skin) — YOUTH_UNDER_TREE_PANEL — Flashback: young Victor and young Valeria sit beneath a tree near their caravans, and they kiss — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 016** (Chapter 2: Under Her Skin) — MOTHERS_HEIRLOOMS_PANEL — Valeria comforts young Victor after his father's death; he studies magic and machinery — framing: panel_crop — page: 9 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 017** (Chapter 2: Under Her Skin) — EXPLOSION_AND_MASK_PANEL — Flashback: an explosion engulfs Victor; later he stands bandaged, then robed beside a giant iron mask — framing: panel_crop — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 018** (Chapter 2: Under Her Skin) — DOWN_THE_STREET_PANEL — The crystal ball shows a house; the psychic says the woman is just down the street — framing: panel_crop — page: 15 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 019** (Chapter 2: Under Her Skin) — REUNION_PANEL — Victor finds an older Valeria, gives her the locket, and asks her to return to him — framing: panel_crop — page: 16 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 020** (Chapter 2: Under Her Skin) — REJECTION_PANEL — Valeria condemns what Victor has become and says the love she had for him is gone — framing: panel_crop — page: 17 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 021** (Chapter 2: Under Her Skin) — RENOUNCE_SCIENCE_PANEL — Victor, face blacked out except for his eyes, offers to abandon science and his armor — framing: panel_crop — page: 18 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 022** (Chapter 2: Under Her Skin) — MUSIC_BOX_PANEL — Valeria looks at the open locket while Victor opens a music box — framing: panel_crop — page: 19 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 023** (Chapter 2: Under Her Skin) — TAKES_HIS_HAND_PANEL — Locket portraits; Valeria says she is confused, then takes Victor's hand — framing: panel_crop — page: 20 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 024** (Chapter 2: Under Her Skin) — LOCKET_BLAZES_PANEL — The locket blazes and glowing symbols spread over Valeria's skin as Victor stands over her — framing: panel_crop — page: 21 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 025** (Chapter 2: Under Her Skin) — SACRIFICE_PANEL — Valeria disintegrates until only her skeleton remains beside the smoking locket — framing: panel_crop — page: 22 — NEEDS CAPTURE
 
-## 65. Fantastic Four (1998) #68 (2 beats)
+## 65. Fantastic Four (1998) #68 (7 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #68
-  - **Origin Episode 7, Beat 018** (Chapter 3: Unthinkable — Magic Over Science) — new: BEN_JOHNNY_PRANK_PANEL — Human Torch and Thing trading lighthearted pranks inside the Baxter Building before disaster strikes — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 019** (Chapter 3: Unthinkable — Magic Over Science) — new: VALERIA_FAMILIAR_PANEL — Baby Valeria's eyes glowing faintly as Doom uses his mystic link to his goddaughter — framing: zoom — page: TBD_PAGE_PASS
+  - **Origin Episode 7, Beat 027** (Chapter 3: Unthinkable) — BLOCK_BECOMES_DOOM_PANEL — Valeria plays with blocks; the lion image on one block becomes Doom's hooded face — framing: panel_crop — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 028** (Chapter 3: Unthinkable) — RITUAL_CIRCLE_PANEL — Doom stands in a candlelit ritual circle before a giant green projection of Valeria's face — framing: panel_crop — page: 15 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 029** (Chapter 3: Unthinkable) — FAMILIAR_PANEL — Doom presses his mask to his face and reveals that he bound Valeria as his familiar — framing: panel_crop — page: 16 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 030** (Chapter 3: Unthinkable) — PRANK_DEVICE_BLAST_PANEL — The prank device erupts in green energy and a blast strikes Reed as Franklin screams — framing: panel_crop — page: 18 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 031** (Chapter 3: Unthinkable) — FIRST_WORD_PANEL — Sue holds Valeria, whose first word is Doom; Ben hears a noise — framing: panel_crop — page: 20 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 032** (Chapter 3: Unthinkable) — FRANKLIN_VANISHES_PANEL — A green energy fist swats the Human Torch aside, and Franklin vanishes into a green surge — framing: panel_crop — page: 21 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 033** (Chapter 3: Unthinkable) — DEMONS_SEIZE_FRANKLIN_PANEL — Wide final page: Franklin screams as dark horned demons seize him in a fiery landscape — framing: full_page — page: 22 — NEEDS CAPTURE
 
-## 66. Fantastic Four (1998) #69 (3 beats)
+## 66. Fantastic Four (1998) #69 (14 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #69
-  - **Origin Episode 7, Beat 020** (Chapter 3: Unthinkable — Magic Over Science) — new: FRANKLIN_HELL_PANEL — Franklin Richards sent to Hell — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 021** (Chapter 3: Unthinkable — Magic Over Science) — new: FRANKLIN_HELL_PANEL — Young Franklin Richards dragged screaming through a fiery demonic portal while Sue tries to reach him — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 022** (Chapter 3: Unthinkable — Magic Over Science) — new: REED_LIBRARY_TRAP_PANEL — Reed Richards locked inside a mystic library, forced to read ancient spellbooks he cannot understand — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Origin Episode 7, Beat 034** (Chapter 3: Unthinkable) — JOHNNY_ENTERS_HELL_PANEL — Johnny leaps into Hell in Reed's place while Franklin calls to him — framing: panel_crop — page: 4 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 035** (Chapter 3: Unthinkable) — DEMON_BLASTS_JOHNNY_PANEL — Johnny burns demons and rushes toward Franklin; a crocodile-like demon blasts him — framing: panel_crop — page: 5 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 036** (Chapter 3: Unthinkable) — JOHNNY_BURNED_PANEL — Johnny is hurled back through the closing portal, burned, while Reed cries out for Franklin — framing: panel_crop — page: 6 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 037** (Chapter 3: Unthinkable) — BROWN_EYES_PANEL — Reed says Franklin is trapped in Hell; Valeria says Doom, and her eyes are brown — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 038** (Chapter 3: Unthinkable) — THROUGH_VALERIAS_EYE_PANEL — Reed shouts at Victor through Valeria; the view zooms through her eye to reveal Doom — framing: panel_crop — page: 9 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 039** (Chapter 3: Unthinkable) — HAAZARETH_PENTAGRAM_PANEL — In Latveria, Doom stands above a fiery pentagram with the Haazareth Three — framing: panel_crop — page: 10 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 040** (Chapter 3: Unthinkable) — ALLIES_NOT_MASTERS_PANEL — Doom tells the demons he acknowledges them as allies, not masters, and views the headquarters in green energy — framing: panel_crop — page: 11 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 041** (Chapter 3: Unthinkable) — FRANKLIN_IN_HELL_PANEL — Franklin tumbles onto fiery ground in Hell and a many-armed demon lifts him — framing: panel_crop — page: 13 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 042** (Chapter 3: Unthinkable) — STRANGE_POSSESSED_PANEL — Ben calls Doctor Strange, who looks possessed while imps swarm his wrecked sanctum — framing: panel_crop — page: 15 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 043** (Chapter 3: Unthinkable) — NO_SCIENCE_ZONE_PANEL — Over Latveria the aircraft loses power, the weapons explode, and the craft crashes — framing: panel_crop — page: 17 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 044** (Chapter 3: Unthinkable) — DOOM_ON_HILL_PANEL — Wordless splash: Doom stands on a rocky hill among dead trees, energy crackling around him — framing: full_page — page: 19 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 045** (Chapter 3: Unthinkable) — WHERE_IS_MY_SON_PANEL — Sue, holding Valeria, demands her son and blasts past Doom; Doom's armor looks stitched — framing: panel_crop — page: 20 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 046** (Chapter 3: Unthinkable) — BEN_STRIKES_REED_PANEL — Ben strikes a cloaked figure that turns out to be Reed — framing: panel_crop — page: 22 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 047** (Chapter 3: Unthinkable) — DO_YOUR_WORST_PANEL — Doom withstands Sue's blast and Johnny's fire and taunts Reed to use his science — framing: panel_crop — page: 23 — NEEDS CAPTURE
 
-## 67. Fantastic Four (1998) #70 (1 beat)
+## 67. Fantastic Four (1998) #70 (16 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #70
-  - **Origin Episode 7, Beat 023** (Chapter 3: Unthinkable — Magic Over Science) — new: TORTURE_OF_FF_PANEL — Ben Grimm, Johnny Storm, and Sue Storm pinned by demonic chains while Doom watches coldly — framing: pan — page: TBD_PAGE_PASS
+  - **Origin Episode 7, Beat 048** (Chapter 4: The Price of Surrender) — PULSE_WEAPON_PANEL — Reed rewires a weapon to produce an electromagnetic pulse while Ben carries Valeria away — framing: panel_crop — page: 4 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 049** (Chapter 4: The Price of Surrender) — DOOM_KNEELS_PANEL — Reed's pulse blasts Doom into the air, and Doom falls to his knees amid blue energy — framing: panel_crop — page: 5 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 050** (Chapter 4: The Price of Surrender) — ARMOR_REFORMS_PANEL — Doom appears as a mass of eyes and organs, then his armor reforms — framing: panel_crop — page: 7 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 051** (Chapter 4: The Price of Surrender) — NEW_RULES_PANEL — Doom blasts Reed, Sue, and Johnny, leaving them marked and writhing at his feet — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 052** (Chapter 4: The Price of Surrender) — VALERIA_TAKEN_PANEL — Green magic pulls Valeria from Ben's arms, and she rematerializes in Doom's arms — framing: panel_crop — page: 10 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 053** (Chapter 4: The Price of Surrender) — BEN_ARMS_BREAK_PANEL — Doom snaps his fingers while holding Valeria, and Ben's arms break — framing: panel_crop — page: 11 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 054** (Chapter 4: The Price of Surrender) — MINDLESS_ONES_PANEL — Stone giants rise and overwhelm Ben while Doom holds Valeria — framing: panel_crop — page: 12 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 055** (Chapter 4: The Price of Surrender) — FRANKLIN_VISION_PANEL — Doom shows the team Franklin trapped in a fiery vision and offers to release him if Reed surrenders — framing: panel_crop — page: 13 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 056** (Chapter 4: The Price of Surrender) — REED_SURRENDERS_PANEL — Seeing Franklin reach out from the fire, Reed drops to his knees and surrenders — framing: panel_crop — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 057** (Chapter 4: The Price of Surrender) — BARGAIN_UPHELD_PANEL — Doom sets Valeria down and declares the bargain upheld as Franklin screams from the portal — framing: panel_crop — page: 15 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 058** (Chapter 4: The Price of Surrender) — DUNGEON_TORTURE_PANEL — Doom carries Valeria through the dungeon past the bound Reed, Johnny, and Sue — framing: panel_crop — page: 17 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 059** (Chapter 4: The Price of Surrender) — BETTER_MAN_PANEL — Doom brings Valeria to Reed's cell; Reed begs him to stop hurting the family — framing: panel_crop — page: 18 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 060** (Chapter 4: The Price of Surrender) — ONE_CHANCE_PANEL — Doom tells Reed the room holds everything needed to learn magic, then closes the shutter — framing: panel_crop — page: 19 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 061** (Chapter 4: The Price of Surrender) — SKULL_LIBRARY_PANEL — Reed stands in a vast torchlit library lined with books and stacks of skulls — framing: panel_crop — page: 20 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 062** (Chapter 4: The Price of Surrender) — HE_KNOWS_PANEL — Reed studies books and a scroll by candlelight and realizes Doom knows — framing: panel_crop — page: 21 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 063** (Chapter 4: The Price of Surrender) — FIERY_MESSAGE_PANEL — Reed hurls the books away; fire forms the message Knowledge Isn't Everything — framing: panel_crop — page: 22 — NEEDS CAPTURE
 
 ## 69. Fantastic Four vs. the X-Men (1987) #1 (3 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four vs. the X-Men (1987) #1
@@ -397,53 +451,53 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## 72. Iron Man (1968) #149 (7 beats)
 - **Search on marvelcomicsapp.com:** Iron Man (1968) #149
-  - **Origin Episode 3, Beat 007** (Chapter 1: Doomquest — The Trap in Latveria) — new: CAGLIOSTRO_PAYMENT_PANEL — Doom pays Cagliostro a chest of treasure for sorcery lessons. — framing: panel_crop — page: 8 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 008** (Chapter 1: Doomquest — The Trap in Latveria) — new: TIME_PORTAL_RETURN_PANEL — Doom returns through a glowing time portal while Cagliostro watches. — framing: panel_crop — page: 9 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 009** (Chapter 1: Doomquest — The Trap in Latveria) — new: HAUPTMANN_REPORT_PANEL — Hauptmann reports the withdrawn Stark electronics to Doom in the laboratory. — framing: panel_crop — page: 10 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 010** (Chapter 1: Doomquest — The Trap in Latveria) — new: DOCKS_AMBUSH_PANEL — An amphibious vehicle with mechanical arms bursts from the water near Iron Man. — framing: panel_crop — page: 11 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 012** (Chapter 1: Doomquest — The Trap in Latveria) — new: GENERAL_KRAIG_PANEL — General Kraig directs Tony Stark toward the castle of Victor von Doom. — framing: panel_crop — page: 16 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 019** (Chapter 1: Doomquest — The Trap in Latveria) — new: BOULDER_TRAP_PANEL — Iron Man throws off the boulders Doom dropped on him, leaving Doom slumped over the balcony. — framing: panel_crop — page: 20 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 021** (Chapter 1: Doomquest — The Trap in Latveria) — new: HAND_TO_HAND_PANEL — Doom and Iron Man fight hand to hand and are engulfed in energy. — framing: panel_crop — page: 22 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 007** (Chapter 1: Doomquest — The Trap in Latveria) — new: CAGLIOSTRO_PAYMENT_PANEL — Doom pays Cagliostro a chest of treasure for sorcery lessons. — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 008** (Chapter 1: Doomquest — The Trap in Latveria) — new: TIME_PORTAL_RETURN_PANEL — Doom returns through a glowing time portal while Cagliostro watches. — framing: panel_crop — page: 9 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 009** (Chapter 1: Doomquest — The Trap in Latveria) — new: HAUPTMANN_REPORT_PANEL — Hauptmann reports the withdrawn Stark electronics to Doom in the laboratory. — framing: panel_crop — page: 10 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 010** (Chapter 1: Doomquest — The Trap in Latveria) — new: DOCKS_AMBUSH_PANEL — An amphibious vehicle with mechanical arms bursts from the water near Iron Man. — framing: panel_crop — page: 11 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 012** (Chapter 1: Doomquest — The Trap in Latveria) — new: GENERAL_KRAIG_PANEL — General Kraig directs Tony Stark toward the castle of Victor von Doom. — framing: panel_crop — page: 16 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 019** (Chapter 1: Doomquest — The Trap in Latveria) — new: BOULDER_TRAP_PANEL — Iron Man throws off the boulders Doom dropped on him, leaving Doom slumped over the balcony. — framing: panel_crop — page: 20 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 021** (Chapter 1: Doomquest — The Trap in Latveria) — new: HAND_TO_HAND_PANEL — Doom and Iron Man fight hand to hand and are engulfed in energy. — framing: panel_crop — page: 22 — NEEDS CAPTURE
 
 ## 73. Iron Man (1968) #150 (12 beats)
 - **Search on marvelcomicsapp.com:** Iron Man (1968) #150
-  - **Origin Episode 3, Beat 030** (Chapter 2: King Arthur's Camelot) — new: TRUCE_WITH_KNIGHTS_PANEL — Iron Man stops Doom, and the two walk with the knights toward Camelot. — framing: panel_crop — page: 6 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 034** (Chapter 2: King Arthur's Camelot) — new: THRONE_DEMONSTRATION_PANEL — Iron Man lifts Arthur's throne with a reverse magnetic field. — framing: panel_crop — page: 8 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 039** (Chapter 2: King Arthur's Camelot) — new: MORGANA_IMPRISONED_PANEL — Arthur recounts Morgana's imprisonment while Iron Man offers to fight Doom. — framing: panel_crop — page: 14 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 040** (Chapter 2: King Arthur's Camelot) — new: DOOM_APPROACHES_CASTLE_PANEL — Doom rides toward Morgana's castle and studies the open drawbridge. — framing: panel_crop — page: 15 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 041** (Chapter 2: King Arthur's Camelot) — new: ILLUSORY_DRAWBRIDGE_PANEL — The object falls through the illusory drawbridge into the steaming moat. — framing: panel_crop — page: 16 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 044** (Chapter 2: King Arthur's Camelot) — new: DOOM_MOTHER_STORY_PANEL — Doom tells Morgan about his mother and his yearly battle with the demons of Hell. — framing: panel_crop — page: 19 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 052** (Chapter 3: Morgan le Fay's Undead War) — new: ARTHUR_ASKS_IRON_MAN_PANEL — Arthur asks Iron Man to fight beside him, and Iron Man confronts Doom above the armies. — framing: panel_crop — page: 23 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 057** (Chapter 3: Morgan le Fay's Undead War) — new: IRON_MAN_PUNCHES_DOOM_PANEL — Iron Man punches Doom and flies away toward Morgan's castle. — framing: panel_crop — page: 26 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 059** (Chapter 3: Morgan le Fay's Undead War) — new: BLACK_LIGHT_PANEL — Iron Man breaks free of black-light tendrils with a burst of white light. — framing: panel_crop — page: 28 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 061** (Chapter 3: Morgan le Fay's Undead War) — new: DOOM_SMASHES_WALL_PANEL — Doom smashes through the castle wall and demands to know where Morgana is. — framing: panel_crop — page: 33 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 062** (Chapter 3: Morgan le Fay's Undead War) — new: DOOM_PROPOSES_ALLIANCE_PANEL — Doom confronts Iron Man, then proposes combining their armor components to return home. — framing: panel_crop — page: 34 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 066** (Chapter 3: Morgan le Fay's Undead War) — new: WARP_DEVICE_PANEL — Iron Man and Doom activate the makeshift warp device as time rips open. — framing: panel_crop — page: 37 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 030** (Chapter 2: King Arthur's Camelot) — new: TRUCE_WITH_KNIGHTS_PANEL — Iron Man stops Doom, and the two walk with the knights toward Camelot. — framing: panel_crop — page: 6 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 034** (Chapter 2: King Arthur's Camelot) — new: THRONE_DEMONSTRATION_PANEL — Iron Man lifts Arthur's throne with a reverse magnetic field. — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 039** (Chapter 2: King Arthur's Camelot) — new: MORGANA_IMPRISONED_PANEL — Arthur recounts Morgana's imprisonment while Iron Man offers to fight Doom. — framing: panel_crop — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 040** (Chapter 2: King Arthur's Camelot) — new: DOOM_APPROACHES_CASTLE_PANEL — Doom rides toward Morgana's castle and studies the open drawbridge. — framing: panel_crop — page: 15 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 041** (Chapter 2: King Arthur's Camelot) — new: ILLUSORY_DRAWBRIDGE_PANEL — The object falls through the illusory drawbridge into the steaming moat. — framing: panel_crop — page: 16 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 044** (Chapter 2: King Arthur's Camelot) — new: DOOM_MOTHER_STORY_PANEL — Doom tells Morgan about his mother and his yearly battle with the demons of Hell. — framing: panel_crop — page: 19 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 052** (Chapter 3: Morgan le Fay's Undead War) — new: ARTHUR_ASKS_IRON_MAN_PANEL — Arthur asks Iron Man to fight beside him, and Iron Man confronts Doom above the armies. — framing: panel_crop — page: 23 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 057** (Chapter 3: Morgan le Fay's Undead War) — new: IRON_MAN_PUNCHES_DOOM_PANEL — Iron Man punches Doom and flies away toward Morgan's castle. — framing: panel_crop — page: 26 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 059** (Chapter 3: Morgan le Fay's Undead War) — new: BLACK_LIGHT_PANEL — Iron Man breaks free of black-light tendrils with a burst of white light. — framing: panel_crop — page: 28 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 061** (Chapter 3: Morgan le Fay's Undead War) — new: DOOM_SMASHES_WALL_PANEL — Doom smashes through the castle wall and demands to know where Morgana is. — framing: panel_crop — page: 33 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 062** (Chapter 3: Morgan le Fay's Undead War) — new: DOOM_PROPOSES_ALLIANCE_PANEL — Doom confronts Iron Man, then proposes combining their armor components to return home. — framing: panel_crop — page: 34 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 066** (Chapter 3: Morgan le Fay's Undead War) — new: WARP_DEVICE_PANEL — Iron Man and Doom activate the makeshift warp device as time rips open. — framing: panel_crop — page: 37 — NEEDS CAPTURE
 
 ## 74. Iron Man (1968) #249 (7 beats)
 - **Search on marvelcomicsapp.com:** Iron Man (1968) #249
-  - **Origin Episode 3, Beat 068** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: ARTIFACT_APPEARS_PANEL — A strange object materializes in yellow energy before Doom. — framing: panel_crop — page: 3 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 071** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: GRUNDLING_REPORT_PANEL — Grundling hands Doom a report on the artifact. — framing: panel_crop — page: 10 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 072** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: RENOIR_PANEL — Doom stands before a Renoir painting and speaks with Tony Stark. — framing: panel_crop — page: 14 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 073** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: DOOM_DEMANDS_CYLINDER_PANEL — Doom tells Tony he wants the glowing cylinder and gives him until tomorrow. — framing: panel_crop — page: 15 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 074** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: VAULT_EXPLOSIVES_PANEL — The artifact sits among explosives while Tony gives Rhodey the remote. — framing: panel_crop — page: 17 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 076** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: ROBOT_SELF_DESTRUCT_PANEL — A robot explodes beside Iron Man while Doom walks through the defenses. — framing: panel_crop — page: 20 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 078** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: ARTIFACTS_JOINED_PANEL — Doom presses the two artifacts together as dark light gathers. — framing: panel_crop — page: 23 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 068** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: ARTIFACT_APPEARS_PANEL — A strange object materializes in yellow energy before Doom. — framing: panel_crop — page: 3 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 071** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: GRUNDLING_REPORT_PANEL — Grundling hands Doom a report on the artifact. — framing: panel_crop — page: 10 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 072** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: RENOIR_PANEL — Doom stands before a Renoir painting and speaks with Tony Stark. — framing: panel_crop — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 073** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: DOOM_DEMANDS_CYLINDER_PANEL — Doom tells Tony he wants the glowing cylinder and gives him until tomorrow. — framing: panel_crop — page: 15 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 074** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: VAULT_EXPLOSIVES_PANEL — The artifact sits among explosives while Tony gives Rhodey the remote. — framing: panel_crop — page: 17 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 076** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: ROBOT_SELF_DESTRUCT_PANEL — A robot explodes beside Iron Man while Doom walks through the defenses. — framing: panel_crop — page: 20 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 078** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: ARTIFACTS_JOINED_PANEL — Doom presses the two artifacts together as dark light gathers. — framing: panel_crop — page: 23 — NEEDS CAPTURE
 
 ## 75. Iron Man (1968) #250 (12 beats)
 - **Search on marvelcomicsapp.com:** Iron Man (1968) #250
-  - **Origin Episode 3, Beat 082** (Chapter 5: Recurring Knightmare — The Year 2093) — new: MERLIN_WELCOMES_PANEL — Merlin appears and welcomes Doom and Iron Man to London in 2093. — framing: panel_crop — page: 4 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 083** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DAISIES_PANEL — Merlin turns Doom's energy blast into daisies. — framing: panel_crop — page: 5 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 086** (Chapter 5: Recurring Knightmare — The Year 2093) — new: ARTHUR_PROOF_PANEL — Young Arthur recalls the flying throne, and Iron Man kneels before him. — framing: panel_crop — page: 8 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 087** (Chapter 5: Recurring Knightmare — The Year 2093) — new: STAR_MASS_PANEL — Arthur explains the Star Mass platforms, and Doom flies away. — framing: panel_crop — page: 9 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 090** (Chapter 5: Recurring Knightmare — The Year 2093) — new: ANDROS_REVEAL_PANEL — Andros Stark identifies himself to Iron Man. — framing: panel_crop — page: 17 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 093** (Chapter 5: Recurring Knightmare — The Year 2093) — new: FUTURE_DOOM_REVEAL_PANEL — The chair turns to reveal an ancient Doctor Doom. — framing: panel_crop — page: 24 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 095** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DOOM_CONFRONTS_MERLIN_PANEL — Doom confronts Merlin, then offers his service to young Arthur. — framing: panel_crop — page: 26 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 099** (Chapter 5: Recurring Knightmare — The Year 2093) — new: ARTHUR_ORDERS_PANEL — Arthur sends Iron Man against the platforms and Doom after the plot. — framing: panel_crop — page: 29 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 101** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DOOM_APPROACHES_FORTRESS_PANEL — Doom flies toward the fortress and is welcomed by his future self. — framing: panel_crop — page: 32 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 102** (Chapter 5: Recurring Knightmare — The Year 2093) — new: TWO_DOOMS_PANEL — Present-day Doom recoils from his machine-kept future self. — framing: panel_crop — page: 33 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 103** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DOOM_BREAKS_RESTRAINTS_PANEL — Doom breaks free of the robot and blasts the control system. — framing: panel_crop — page: 35 — NEEDS CAPTURE:
-  - **Origin Episode 3, Beat 106** (Chapter 5: Recurring Knightmare — The Year 2093) — new: RETURN_SPELL_PANEL — Merlin begins the spell that sends Iron Man and Doom home. — framing: panel_crop — page: 37 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 082** (Chapter 5: Recurring Knightmare — The Year 2093) — new: MERLIN_WELCOMES_PANEL — Merlin appears and welcomes Doom and Iron Man to London in 2093. — framing: panel_crop — page: 4 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 083** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DAISIES_PANEL — Merlin turns Doom's energy blast into daisies. — framing: panel_crop — page: 5 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 086** (Chapter 5: Recurring Knightmare — The Year 2093) — new: ARTHUR_PROOF_PANEL — Young Arthur recalls the flying throne, and Iron Man kneels before him. — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 087** (Chapter 5: Recurring Knightmare — The Year 2093) — new: STAR_MASS_PANEL — Arthur explains the Star Mass platforms, and Doom flies away. — framing: panel_crop — page: 9 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 090** (Chapter 5: Recurring Knightmare — The Year 2093) — new: ANDROS_REVEAL_PANEL — Andros Stark identifies himself to Iron Man. — framing: panel_crop — page: 17 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 093** (Chapter 5: Recurring Knightmare — The Year 2093) — new: FUTURE_DOOM_REVEAL_PANEL — The chair turns to reveal an ancient Doctor Doom. — framing: panel_crop — page: 24 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 095** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DOOM_CONFRONTS_MERLIN_PANEL — Doom confronts Merlin, then offers his service to young Arthur. — framing: panel_crop — page: 26 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 099** (Chapter 5: Recurring Knightmare — The Year 2093) — new: ARTHUR_ORDERS_PANEL — Arthur sends Iron Man against the platforms and Doom after the plot. — framing: panel_crop — page: 29 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 101** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DOOM_APPROACHES_FORTRESS_PANEL — Doom flies toward the fortress and is welcomed by his future self. — framing: panel_crop — page: 32 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 102** (Chapter 5: Recurring Knightmare — The Year 2093) — new: TWO_DOOMS_PANEL — Present-day Doom recoils from his machine-kept future self. — framing: panel_crop — page: 33 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 103** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DOOM_BREAKS_RESTRAINTS_PANEL — Doom breaks free of the robot and blasts the control system. — framing: panel_crop — page: 35 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 106** (Chapter 5: Recurring Knightmare — The Year 2093) — new: RETURN_SPELL_PANEL — Merlin begins the spell that sends Iron Man and Doom home. — framing: panel_crop — page: 37 — NEEDS CAPTURE
 
 ## 81. Marvel Graphic Novel #27: Emperor Doom (1987) (14 beats)
 - **Search on marvelcomicsapp.com:** Marvel Graphic Novel #27: Emperor Doom (1987)
