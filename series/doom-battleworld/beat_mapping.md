@@ -123,9 +123,9 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b116 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 15 | Origin Episode 9 | b031 | kept unchanged |
 | b117 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 11 | Origin Episode 10 (origin finale) | b001 | kept unchanged |
 | b118 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 35 | Origin Episode 10 (origin finale) | b004 | kept unchanged |
-| b119 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 35 | Origin Episode 10 (origin finale) | b005 | kept unchanged |
-| b120 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #5 | 15 | Origin Episode 10 (origin finale) | b007 | kept unchanged |
-| b121 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #5 | 15 | Origin Episode 10 (origin finale) | b008 | kept unchanged |
-| b122 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 4 | Origin Episode 10 (origin finale) | b009 | kept unchanged |
-| b123 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 4 | Origin Episode 10 (origin finale) | b010 | kept unchanged |
+| b119 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 35 | Origin Episode 10 (origin finale) | b007 | kept unchanged |
+| b120 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #5 | 15 | Origin Episode 10 (origin finale) | b010 | kept unchanged |
+| b121 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #5 | 15 | Origin Episode 10 (origin finale) | b011 | kept unchanged |
+| b122 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 4 | Origin Episode 10 (origin finale) | b014 | kept unchanged |
+| b123 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 4 | Origin Episode 10 (origin finale) | b015 | kept unchanged |
 | b124 | Battleworld Map Handoff | Secret Wars (2015) #2 | 46 | Episode 11 (Side Quest) | b070 | moved to Episode 11 (Side Quest) b070 Battleworld Map handoff (SW 2015 #2 p. 46 on box) |

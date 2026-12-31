@@ -102,8 +102,8 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 | **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,278 | 8.5 min | 25–40 min (32 min) |
 | **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 43 | 1,262 | 8.4 min | 25–40 min (30 min) |
 | **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 33 | 1,012 | 6.7 min | 25–40 min (34 min) |
-| **10** | `origin10_beyonders` | `Doctor Doom vs the Beyonders` | 28 | **beat-sheeted** | 11 | 241 | 1.6 min | 25–40 min (32 min) |
-| — | **Origin Series Total (Ep 01–10)** | — | — | **9 full / 1 beat-sheeted** | **756** | **23,954** | **159.7 min current** | **~296 min (~4h 56m / ~5 hrs)** |
+| **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 16 | 441 | 2.9 min | 25–40 min (32 min) |
+| — | **Origin Series Total (Ep 01–10)** | — | — | **all 10 fully narrated** | **761** | **24,154** | **161.0 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
 
 ---
@@ -183,7 +183,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 - **Planned Chapters & Verified Issues:** Ch 1 Blue Hell over Latveria (*New Avengers* 2013 #6–7 [resolved] — Mapmaker Incursion, Doom recovering the shard); Ch 2 The Cabal & Time Runs Out (*New Avengers* #24 [resolved] — Namor's visit); Ch 3 The Molecule Man Bombs & Rabum Alal (*New Avengers* #27, #31, #33; *Secret Wars* #5 — Doom & Owen Reece traveling back 25 years, founding the Black Swans, hunting Molecule Men across realities; carries old `b104`–`b116`); Ch 4 The Ivory Kings (*New Avengers* #30 — Beyonders slaughtering the Celestials and the Living Tribunal). See `origin09_rabum_alal/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 10 (*Doctor Doom vs the Beyonders*), on *Secret Wars* (2015) #5 p. 15 (on box).
 
-### Origin Episode 10 (origin finale) — `Doctor Doom vs the Beyonders` *(28 chars)* · **Status: `beat-sheeted`**
+### Origin Episode 10 (origin finale) — `Doctor Doom vs the Beyonders` *(28 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin10_beyonders/`
 - **ES Title:** `Doctor Doom contra los Beyonders` *(32 chars)*
 - **Runtime:** Currently 11 beats, 241 words (1.6 min beat sheet; 8 on-box *Secret Wars* #1 & #5 pages preserved). **Target: ~32 min (~4,800 words).**

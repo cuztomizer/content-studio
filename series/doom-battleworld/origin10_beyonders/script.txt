@@ -1,5 +1,5 @@
-# Origin Episode 10 (origin finale) — Doctor Doom vs the Beyonders
-# Status: beat-sheeted | Beats: 11 | Words: 241 | Est: 1.6 min @ 150 wpm (Target: 25–40 min)
+# Origin Episode 10 — Doctor Doom vs. The Beyonders
+# Status: fully narrated | Beats: 16 | Words: 441 | Est: 2.9 min @ 150 wpm (Target: 32 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -18,25 +18,44 @@ Before this throne, the beings facing Doom were ending the multiverse.
 [BEAT 004 | Secret Wars (2015) #1 | PAGE 35 | THIRD_PANEL — The two Earths shattering as they collide | FRAMING panel_crop | ON_BOX | OLD b118]
 Only two universes remained: Earth-616 and the Ultimate Universe, Earth-1610. Their two Earths smashed together and shattered into fragments.
 
-[BEAT 005 | Secret Wars (2015) #1 | PAGE 35 | FOURTH_PANEL — Fragments of the destroyed worlds drifting through white space | FRAMING pan | ON_BOX | OLD b119]
+[BEAT 005 | Secret Wars (2015) #1 | PAGE TBD_PAGE_PASS | MANHATTAN_HELIS_PANEL — Ultimate S.H.I.E.L.D. Helicarriers descending over Manhattan as Earth-616 heroes scramble | FRAMING full_page | CAPTURE_NEEDED]
+In Secret Wars issue one, Nick Fury and the Ultimate Universe launched an all-out invasion of Earth-616's Manhattan, desperate to wipe out one Earth so the other might live. The Avengers fought back in the burning skies while the clock ran out.
+
+[BEAT 006 | Secret Wars (2015) #1 | PAGE TBD_PAGE_PASS | REED_LIFE_RAFT_PANEL — Reed Richards and T'Challa launching the Future Foundation life raft as the hull tears apart | FRAMING pan | CAPTURE_NEEDED]
+As the last minutes evaporated, Reed Richards launched a dimensional life raft designed to survive the end of everything — only for the hull to split in half mid-launch, tearing Sue Storm, Franklin, Valeria, Johnny, and Ben straight out of Reed's reach into the blinding void.
+
+[BEAT 007 | Secret Wars (2015) #1 | PAGE 35 | FOURTH_PANEL — Fragments of the destroyed worlds drifting through white space | FRAMING pan | ON_BOX | OLD b119]
 Nothing remained of those two worlds but drifting fragments. Everything that Reed Richards and the heroes had tried to save was gone.
 
-[BEAT 006 | Secret Wars (2015) #5 | PAGE TBD_PAGE_PASS | DOOM_STRANGE_OWEN_PANEL — Doom, Doctor Strange, and Owen Reece setting out | FRAMING pan | CAPTURE_NEEDED]
+## Chapter 2: Into the White Void
+
+[BEAT 008 | Secret Wars (2015) #5 | PAGE TBD_PAGE_PASS | DOOM_STRANGE_OWEN_PANEL — Doom, Doctor Strange, and Owen Reece setting out | FRAMING pan | CAPTURE_NEEDED]
 Seeking to stop the Beyonders, Doom set out with Doctor Strange and the Molecule Man to confront them.
 
-[BEAT 007 | Secret Wars (2015) #5 | PAGE 15 | MIDDLE_PANEL — Doom, Doctor Strange, and Molecule Man stepping into the white void before the Beyonders | FRAMING pan | ON_BOX | OLD b120]
+[BEAT 009 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_STRANGE_OWEN_MARCH_PANEL — Doctor Doom in white robes marching beside Doctor Strange and Molecule Man into blazing white nothingness | FRAMING full_page | CAPTURE_NEEDED]
+While the heroes of both worlds were erased in white light, Victor von Doom stepped outside space and time alongside Doctor Strange and Owen Reece, carrying a weapon forged from thousands of slaughtered Molecule Men.
+
+[BEAT 010 | Secret Wars (2015) #5 | PAGE 15 | MIDDLE_PANEL — Doom, Doctor Strange, and Molecule Man stepping into the white void before the Beyonders | FRAMING pan | ON_BOX | OLD b120]
 At that exact instant, Victor von Doom, Doctor Strange, and Owen Reece stepped straight into the white void to face the Beyonders.
 
-[BEAT 008 | Secret Wars (2015) #5 | PAGE 15 | BOTTOM_PANEL — The Beyonders looming over Doom as Doom answers with his own name | FRAMING panel_crop | ON_BOX | OLD b121]
+[BEAT 011 | Secret Wars (2015) #5 | PAGE 15 | BOTTOM_PANEL — The Beyonders looming over Doom as Doom answers with his own name | FRAMING panel_crop | ON_BOX | OLD b121]
 The Beyonders declared that they destroy all reality on a whim, and demanded to know what insect dared stand before them. Victor von Doom stared up at the killers of the multiverse.
 
-[BEAT 009 | Secret Wars (2015) #1 | PAGE 4 | BOTTOM_PANEL — Close-up of Doom's eyes behind his mask as he answers the Beyonders: I. DOOM. | FRAMING zoom | ON_BOX | OLD b122]
+[BEAT 012 | Secret Wars (2015) #5 | PAGE TBD_PAGE_PASS | BEYONDERS_DETONATION_PANEL — Blinding cosmic detonation engulfing the Beyonders as Owen Reece channels their power into Doom | FRAMING full_page | CAPTURE_NEEDED]
+Doom unleashed the collected Molecule Men directly in the Beyonders' faces. The blast tore through the Ivory Kings themselves, shattering the omnipotent beings who had murdered the Living Tribunal — and Owen Reece funneled their stolen godhood straight into Victor von Doom.
+
+## Chapter 3: I. DOOM.
+
+[BEAT 013 | Secret Wars (2015) #5 | PAGE TBD_PAGE_PASS | BATTLEWORLD_PATCHWORK_FORGED_PANEL — Shards of dead realities pulling together into one patchwork planet under Doom's will | FRAMING pan | CAPTURE_NEEDED]
+With the Beyonders' power burning through him, Doom reached into the ashes of the dead multiverse, salvaged every surviving fragment of reality he could grasp, and hammered them into a single patchwork planet called Battleworld.
+
+[BEAT 014 | Secret Wars (2015) #1 | PAGE 4 | BOTTOM_PANEL — Close-up of Doom's eyes behind his mask as he answers the Beyonders: I. DOOM. | FRAMING zoom | ON_BOX | OLD b122]
 Victor von Doom answered the beings destroying all reality: I. DOOM.
 
-[BEAT 010 | Secret Wars (2015) #1 | PAGE 4 | TOP_PANEL — Doom standing at the front with Doctor Strange and Owen Reece before the Beyonders | FRAMING panel_crop | ON_BOX | OLD b123]
+[BEAT 015 | Secret Wars (2015) #1 | PAGE 4 | TOP_PANEL — Doom standing at the front with Doctor Strange and Owen Reece before the Beyonders | FRAMING panel_crop | ON_BOX | OLD b123]
 The Romani boy who lost both parents in Latveria had walked all the way to the edge of existence, and he still gave those destroyers only his name.
 
 ## Handoff to the Side Quest
 
-[BEAT 011 | Avengers: The Children's Crusade (2010) #3 | PAGE TBD_PAGE_PASS | WANDA_DOOM_PANEL — Doom entering as Wanda's betrothed | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 016 | Avengers: The Children's Crusade (2010) #3 | PAGE TBD_PAGE_PASS | WANDA_DOOM_PANEL — Doom entering as Wanda's betrothed | FRAMING zoom | CAPTURE_NEEDED]
 Before that final stand, Doom had lived through one more story the world rarely tells: the year the Scarlet Witch lived in his castle, and the wedding that never happened. Next: Doom and Wanda.
