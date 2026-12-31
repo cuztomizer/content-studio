@@ -1,5 +1,5 @@
 # Origin Episode 4 — Doctor Doom vs the X-Men
-# Status: fully narrated | Beats: 108 | Words: 3696 | Est: 24.6 min @ 150 wpm (Target: 28 min)
+# Status: fully narrated | Beats: 108 | Words: 3702 | Est: 24.7 min @ 150 wpm (Target: 28 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -329,13 +329,13 @@ That uneasy respect between Doom and mutantkind would echo across the decades to
 Still, Doom thought Xavier would never succeed in reconciling mutants and humans, and considered him unfit to rule.
 
 [BEAT 105 | X-Men (2021) #28 | PAGE TBD_PAGE_PASS | LATVERIAN_MUTANTS_SAFE_PANEL — Doom's mutant team together | FRAMING zoom | CAPTURE_NEEDED]
-Doom knew his Latverian mutants were in danger and did not let them join Xavier. They were alive when many of the X-Men were not, after brutal attacks by the anti-mutant organization Orchis.
+Doom kept his Latverian mutants away from Xavier because he knew their lives were at risk. They survived the savage assault by Orchis, the anti-mutant organization that killed many of the X-Men.
 
 [BEAT 106 | X-Men (2021) #28 | PAGE TBD_PAGE_PASS | DOOM_RESOLVED_PANEL — Doom standing with his mutant team | FRAMING panel_crop | CAPTURE_NEEDED]
 Doom respected Xavier's mission, but felt Xavier had not gone far enough. And that is not something anyone can say about Doom.
 
 [BEAT 107 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | AVENGERS_INTRO_PANEL — The early Avengers | FRAMING pan | CAPTURE_NEEDED]
-As Earth's mightiest heroes, the Avengers were bound to clash with Doom, Earth's mightiest ruler, at least according to Doom.
+A team celebrated as the planet's greatest heroes was certain to come into conflict with Doom. In his own estimation, Doom was just as great a ruler.
 
 ## Handoff to Origin Episode 5
 

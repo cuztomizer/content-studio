@@ -1174,3 +1174,42 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Origin Episode 8, Beat 003** (old b085) — Fantastic Four (1998) #54, page 21 — BOTTOM_LEFT_PANEL — Doom holds newborn Valeria and places her under his royal protection — ON BOX: `../ep01_doom/pages/fantastic-four-1998-054/VALERIA_BIRTH_PANEL_p21.webp` (relative to `origin08_doomworld/`)
 - **Origin Episode 8, Beat 016** (old b099) — Fantastic Four (1961) #258, page 12 — BOTTOM_LEFT_PANEL — Young Kristoff in a red robe stands beside seated Doom in Doom's library — ON BOX: `../ep01_doom/pages/fantastic-four-1961-258/KRISTOFF_WARD_PANEL_p12.webp` (relative to `origin08_doomworld/`)
 - **Origin Episode 9, Beat 003** (old b104) — Secret Wars (2015) #1, page 35 — THIRD_PANEL — The two Earths shattering as they collide — ON BOX: `../../secret-wars-2015-issue01/panels/raw_pages/page_35.png` (relative to `origin09_rabum_alal/`)
+
+
+## Appendix: Trimmed Fallback for Origin Episode 10
+
+This optional fallback applies only if Visuals & Animation can capture just 10 of the 26 outstanding New Avengers (2013) #33 pages. The main plan remains to capture all 26 pages; current beats are unchanged. Each selected page retains the beat listed first without changes. To keep every fallback beat visually accurate, cut the other beats in that row, or rewrite them in a separate edit to describe only the selected page.
+
+| New Avengers (2013) #33 | Retain unchanged | Replace or cut | Scene |
+|---|---|---|---|
+| p6 | b046 | b047–b048 | Doom and Molecule Man travel back toward the beginning |
+| p9 | b049 | b050–b051 | Another Molecule Man disperses into particles |
+| p12 | b052 | — | The pair reaches the Library of Worlds |
+| p13 | b053 | b054 | Alternate versions of Doom and Molecule Man |
+| p15 | b055 | b056 | Doom becomes the knife |
+| p19 | b059 | b057–b058, b060 | The Black Swans gather |
+| p23 | b063 | b061–b062, b064 | Doctor Strange questions Doom |
+| p28 | b068 | b066 | Doom answers the Beyonders |
+| p30 | b069 | b067, b070 | Doom, Strange, and Molecule Man face the rupture |
+| p32 | b071 | b072 | The explosion |
+
+Retain the existing on-box pages, including New Avengers (2013) #33 pp. 5 and 25, the Secret Wars (2015) #1 pages, and the ending on Secret Wars (2015) #1 p. 4.
+
+## Appendix: Trimmed Fallback for Origin Episode 10
+
+This optional fallback applies only if Visuals & Animation can capture just 10 of the 26 outstanding New Avengers (2013) #33 pages. The main plan remains to capture all 26 pages; current beats are unchanged. Each selected page retains the beat listed first without changes. To keep every fallback beat visually accurate, cut the other beats in that row, or rewrite them in a separate edit to describe only the selected page.
+
+| New Avengers (2013) #33 | Retain unchanged | Replace or cut | Scene |
+|---|---|---|---|
+| p6 | b046 | b047–b048 | Doom and Molecule Man travel back toward the beginning |
+| p9 | b049 | b050–b051 | Another Molecule Man disperses into particles |
+| p12 | b052 | — | The pair reaches the Library of Worlds |
+| p13 | b053 | b054 | Alternate versions of Doom and Molecule Man |
+| p15 | b055 | b056 | Doom becomes the knife |
+| p19 | b059 | b057–b058, b060 | The Black Swans gather |
+| p23 | b063 | b061–b062, b064 | Doctor Strange questions Doom |
+| p28 | b068 | b066 | Doom answers the Beyonders |
+| p30 | b069 | b067, b070 | Doom, Strange, and Molecule Man face the rupture |
+| p32 | b071 | b072 | The explosion |
+
+Retain the existing on-box pages, including New Avengers (2013) #33 pp. 5 and 25, the Secret Wars (2015) #1 pages, and the ending on Secret Wars (2015) #1 p. 4.

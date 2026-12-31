@@ -1,0 +1,36 @@
+# New Avengers (2013) #33 — "In Latveria, the Flowers Die in Summer"
+Reader: https://www.marvelcomicsapp.com/viewer/11838 — 34 pages (reader counts cover as p1). Read 2026-12-31 at normal viewer resolution. No ads.
+- p1 Cover: injured Doom kneeling over broken mask.
+- p2 Recap "PREVIOUSLY IN NEW AVENGERS": horned figure among floating rocks; library; white-haired vs pink-clad figure; Doom hugging a man; tower bursting with two flying figures.
+- p3 Character guide (Illuminati, Cabal, Doom, Molecule Man, Beyonders, Black Swans).
+- p4 Title/credits: grayscale hooded masked Doom against smoke.
+- p5 Huge circular machine above Doom and a slimmer man (Molecule Man); tilted panels: Doom stumbles/falls while other man gestures; receding panels Doom walking away. "DO YOU WANT TO HEAR A STORY?" / "THE WAY IS DOWN, VICTOR..."
+- p6 Four tilted panels: the two on a flying platform from behind; blue swirl, erupting volcano, forest with long-necked dinosaur and flying reptiles, into space toward a large structure. "...ALL THE WAY DOWN..." / "BACK TO THE VERY START OF IT..."
+- p7 Five stacked panels: Doom and companion talk on mottled pink; Doom looks down, companion faces forward. "AND NOW YOU WANT TO HEAR IT." / "NOTHING DID..."
+- p8 Inset TL companion points at viewer, Doom behind; large: companion raises arms in dark teal machine room; inset both side by side; BL companion raises glowing hand; BR pink-white energy burst. "WATCH." / "NATURAL AND UNNATURAL."
+- p9 Shirtless bandaged man with glowing eyes, hands in red light; face close-up; Doom watches Molecule Man approach him; he disperses into pink particles; close-up Doom's mask. "NO, WE HAVE TO SHOW HIM." / "HE IS ME..."
+- p10 Molecule Man reclines on dark floor w/ pink geometric marking; overhead Doom near him, another figure lying nearby; Doom close-up; MM kneels beside another version of himself lying down, then stands holding red-white glow. "WHAT ARE YOU DOING?" / "SENDING A MESSAGE."
+- p11 Wide: two men grimace as bright pink explosion flares; MM crouches hand on floor; right: MM extends arms to white-blue glow on blue; bottom: four figures around circular floor marking.
+- p12 Doom and MM before red arched double doorway in rocky slope; long dark hall to lit doorway; pair face each other; blue panel lineup of large armored mechanical beings; inset MM close-up. "THIS IS THE LIBRARY OF WORLDS." / "SO DO YOU KNOW WHAT I AM AT THIS POINT?"
+- p13 Top four vertical panels: different armored Dooms in different landscapes; bottom four: versions of Molecule Man in four settings. "I AM NOT. I WAS CONSTRUCTED..."
+- p14 Doom and MM walk long corridor toward pink light; side by side; Doom mask close-up; black silhouettes on white; MM points finger at Doom. "...BUT THAT ISN'T WHAT OCCURRED. YOU DIED AND NOTHING HAPPENED." / "YOU NEED TO START A BIG BANG."
+- p15 Doom arms spread against green splashes, becomes white glowing silhouette; large knife held by white glowing hand; MM traces glowing orange shape; glowing Doom encircled by orange interlocking-ring symbol while MM watches. "MISTER REECE..." / "SO I AM TO BE THE KNIFE..."
+- p16 Glowing white figure strikes MM amid red energy; grapple outdoors; MM grimacing reaching forward; struggle on rocky ground. "I HATE CLOUDS... CLOUDS... CLOUDS..." / "TOGETHER..."
+- p17 Early humans walk through desert past three large carved stone figures; three figures run beneath red sky; group looks up; wide: huge red planet looming over the stone figures. "EARTH-129061. THEN." / "TOGETHER..."
+- p18 Glowing hooded figure near bloodstain in woods; frightened light-haired child looks up; figure faces child among trees; child kneels as figure touches child's head. "WHY'D YOU HURT THAT MAN?" / "AND YOU'RE SPECIAL. I AM."
+- p19 Three women in pale bodysuits in ornate room; Doom grappling amid red speed lines; larger group of such women before columns; black silhouettes raise fists before two women; wide: many such women in a great hall. (Black Swans)
+- p20 Four stacked left panels: red-white energy cracks, dark armored figure w/ glowing red eyes (silhouette, crouching, close-up); large right: towering dark figure with spiky headdress, hooded figure below reaching up.
+- p21 Doom close-up on black; Doctor Strange concerned; overhead Doom, Strange, MM in dark chamber, MM arms extended; MM gesturing; Strange looking down. "NOW." / "WAIT."
+- p22 Doom mask close-up; two hunched figures in pink corridor; two wrapped figures before ruined buildings, fallen figures foreground; several women facing bright white vertical light. "ALL APOSTATES BEGIN AS BELIEVERS, STEPHEN." / "THERE ARE SOME SECRETS THAT CAN BE TRUSTED TO NO ONE."
+- p23 Two wide panels: monstrous red-eyed figures (one tentacled) in a line, some lower/close eyes in second; white-haired woman lying on red beside object with round protrusions; Strange questioning Doom. "WHAT HAPPENED, VICTOR?"
+- p24 Doom faces Strange; Strange questions; MM and Doom walk through purple smoke, silhouette watching foreground; overhead figures moving through smoky structure; tilted: Doom & MM one side, Strange other, looking down a shaft.
+- p25 Close-ups: angry Strange, Doom answering, MM; small overhead all three in smoke; large right: all three on flying platform high in dark space. "WHAT HAVE YOU DONE, VICTOR?" / "...I WENT WHERE THE ROAD LED ME."
+- p26 Platform approaches dark rectangular structure rising from pink-purple vortex; wide: structure splits apart around bright white center as platform moves away; pale figures look up, then stand backs to viewer facing purple vortex.
+- p27 Two panels: Thor's hammer among floating rocks in space; Strange, MM, Doom on tall pillar against starry sky, Strange leaning/falling from edge; Strange engulfed in white/pink light beside Doom; Doom close-up eyes closed. "WHAT'S THE FONT?" / "I HAVE TO ASK, VICTOR..."
+- p28 Large: tiny red silhouette faces towering burst of white and blue light; lower: Doom close-up against red/purple. "We are Beyond..." / "...I... DOOM."
+- p29 Six panels alternate glowing white humanoid radiating blue lightning and the group (Strange, woman in red horned headdress, MM, Doom); Doom pushes past MM toward Strange; black fragments form in glowing figure's center; extreme close-up Doom's mask. "MY NAME IS VICTOR VON DOOM, THE FIRSTBORN." / "I HAVE TAKEN WHAT IS YOURS..."
+- p30 Landscape single panel: Strange, MM, Doom on large floating platform (left) facing swirling vortex and bright white rupture (right).
+- p31 Four wide panels: purple vortex pushes rectangular structure toward blinding white burst with dark fragments; structure distorts; bottom: three dark figures with glowing eyes on red/white. "YOU DARED TO TEST US..." / "DAMN THE GODS."
+- p32 Top inset: Strange, MM, Doom lean forward wide-eyed; rest: huge pink/white/purple explosion. "NO!"
+- p33 Wordless: Strange squints, hand raised against light; MM staring mouth open; Doom's eyes through mask; final panel blank white.
+- p34 Black Panther behind seated bearded man at monitors in control room; seated man close-up; overhead both at glowing screens; "THERE IS ONLY SECRET WARS" logo. "THE NECROPOLIS. WAKANDA." / "ALL IS LOST..."

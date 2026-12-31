@@ -101,7 +101,7 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 
 ## Appendix: Newly Added Pages per Issue (5-Hour Expansion Pass — Dec 31, 2026)
 
-- **Newly added pages in Episode 11 (Side Quest):** 0 (already fully narrated at 8.7 min / 1,303 words / 70 beats, inside its 8–12 min target; 1 verified on-box Battleworld Map page, 69 beats queued for capture).
+- **Newly added pages in Episode 11 (Side Quest):** 0 (already fully narrated at 8.7 min / 1,303 words / 70 beats, inside its 8–12 min target; 13 beats on box, including the Battleworld Map, 57 beats queued for capture).
 
 ## Appendix: Legacy Episode 1 Capture Review (Dec 31, 2026)
 

@@ -1,5 +1,5 @@
 # Origin Episode 10 — Doctor Doom vs. The Beyonders
-# Status: fully narrated | Beats: 79 | Words: 1787 | Est: 11.9 min @ 150 wpm (Target: 32 min)
+# Status: fully narrated | Beats: 79 | Words: 1771 | Est: 11.8 min @ 150 wpm (Target: 32 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -27,7 +27,7 @@ Fury nevertheless ordered every available force out. One large ship after anothe
 [BEAT 007 | Secret Wars (2015) #1 | PAGE 8 | THANOS_CABAL_PANEL — Bottom-right panel, Thanos with the Cabal, including Black Swan, Namor, and a green five-eyed figure | FRAMING panel_crop | ON_BOX]
 Elsewhere on that same world, Thanos gathered with the Cabal. Black Swan and Namor stood among them as the Ultimate Universe sent its fleet into battle.
 
-[BEAT 008 | Secret Wars (2015) #1 | PAGE 11 | NAMOR_FOREGROUND_PANEL — Namor in the foreground, Spider-Man swinging, heroes and carriers in orange-pink sky over Earth-616 Manhattan | FRAMING full_page | ON_BOX]
+[BEAT 008 | Secret Wars (2015) #1 | PAGE 11 | NAMOR_FOREGROUND_PANEL — Lower half, from Namor in the lower-left foreground and Spider-Man swinging above him across to the other heroes over Earth-616 Manhattan | FRAMING pan | ON_BOX]
 The invasion reached the Manhattan of Earth-616, directly beneath the point where the two worlds would collide. Namor faced the city while Spider-Man swung beneath the approaching carriers.
 
 ## Chapter 2: The Heroes Defend Manhattan
@@ -147,7 +147,7 @@ Nothing remained of those two worlds but drifting fragments. Everything that Ree
 Before the final answer, Doctor Doom, Owen Reece, and Doctor Strange had made their own journey toward the beings responsible. Doom walked between the other two through a dark blue haze.
 
 [BEAT 045 | New Avengers (2013) #33 | PAGE 5 | DOOM_OWEN_MACHINE_PANEL — Doom and Molecule Man beneath a huge circular machine; Doom falling | FRAMING panel_crop | ON_BOX]
-In New Avengers issue thirty-three, Doom had opened a passage for Owen beneath a gigantic circular machine. Owen told him the way led downward, and Doom began to fall.
+Under this same circular machine, Owen had offered to tell Doom a story.
 
 [BEAT 046 | New Avengers (2013) #33 | PAGE 6 | JOURNEY_TO_BEGINNING_PANEL — Doom and Molecule Man on a flying platform; blue swirl, volcano, prehistoric forest, and space | FRAMING panel_crop | CAPTURE_NEEDED]
 Riding a flying platform, the pair traveled back toward the very beginning. They passed a blue swirl, an erupting volcano, and a prehistoric forest filled with dinosaurs, then emerged into space.
@@ -258,5 +258,5 @@ The Romani boy who lost both parents in Latveria had walked all the way to the e
 
 ## Handoff to the Side Quest
 
-[BEAT 079 | Avengers: The Children's Crusade (2010) #3 | PAGE 23 | WANDA_WEDDING_DOOM_PANEL — Doom entering with two Doombots, revealing himself as Wanda's betrothed | FRAMING full_page | ON_BOX]
+[BEAT 079 | Avengers: The Children's Crusade (2010) #3 | PAGE 23 | WANDA_WEDDING_DOOM_PANEL — Upper portion, Doom between two Doombots, announcing himself as Wanda's betrothed | FRAMING panel_crop | ON_BOX]
 Before that final stand, Doom had lived through one more story the world rarely tells: the year the Scarlet Witch lived in his castle, and the wedding that never happened. Next: Doom and Wanda.

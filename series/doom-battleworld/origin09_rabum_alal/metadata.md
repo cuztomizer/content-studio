@@ -19,8 +19,8 @@ As Incursions tear the multiverse apart and the Beyonders slaughter the Celestia
 - `00:00` Cold Open *(0.5 min)*
 - `00:32` Chapter 1: Blue Hell and the Illuminati *(1.1 min)*
 - `01:36` Chapter 2: The Molecule Man Bombs *(1.8 min)*
-- `03:26` Chapter 3: The Beyonders Kill the Gods *(0.7 min)*
-- `04:08` Chapter 4: Twenty-Five Years as Rabum Alal *(2.5 min)*
+- `03:25` Chapter 3: The Beyonders Kill the Gods *(0.7 min)*
+- `04:07` Chapter 4: Twenty-Five Years as Rabum Alal *(2.5 min)*
 - `06:37` Handoff to Origin Episode 10 *(0.1 min)*
 
 #DoctorDoom #RabumAlal #NewAvengers #SecretWars #MarvelComics #ComicsLaneTruth

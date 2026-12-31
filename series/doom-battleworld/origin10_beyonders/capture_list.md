@@ -42,7 +42,7 @@
 - **Beat 005** (Chapter 1: The Ultimate Universe Strikes First): Secret Wars (2015) #1, page 7 — FURY_DISTRUSTS_MAKER_PANEL — The Maker appearing on a screen before Hawkeye and seated Nick Fury; Fury grimacing — framing: panel_crop — ../../secret-wars-2015-issue01/panels/raw_pages/page_07.png
 - **Beat 006** (Chapter 1: The Ultimate Universe Strikes First): Secret Wars (2015) #1, page 8 — TOP_PANEL — Large ships launching from the Triskelion — framing: panel_crop — ../../secret-wars-2015-issue01/panels/raw_pages/page_08.png
 - **Beat 007** (Chapter 1: The Ultimate Universe Strikes First): Secret Wars (2015) #1, page 8 — THANOS_CABAL_PANEL — Bottom-right panel, Thanos with the Cabal, including Black Swan, Namor, and a green five-eyed figure — framing: panel_crop — ../../secret-wars-2015-issue01/panels/raw_pages/page_08.png
-- **Beat 008** (Chapter 1: The Ultimate Universe Strikes First): Secret Wars (2015) #1, page 11 — NAMOR_FOREGROUND_PANEL — Namor in the foreground, Spider-Man swinging, heroes and carriers in orange-pink sky over Earth-616 Manhattan — framing: full_page — ../../secret-wars-2015-issue01/panels/raw_pages/page_11.png
+- **Beat 008** (Chapter 1: The Ultimate Universe Strikes First): Secret Wars (2015) #1, page 11 — NAMOR_FOREGROUND_PANEL — Lower half, from Namor in the lower-left foreground and Spider-Man swinging above him across to the other heroes over Earth-616 Manhattan — framing: pan — ../../secret-wars-2015-issue01/panels/raw_pages/page_11.png
 - **Beat 009** (Chapter 2: The Heroes Defend Manhattan): Secret Wars (2015) #1, page 12 — SPIDERMAN_EVACUATES_PANEL — Spider-Man directing civilians as an explosion erupts near the Baxter Building — framing: panel_crop — ../../secret-wars-2015-issue01/panels/raw_pages/page_12.png
 - **Beat 010** (Chapter 2: The Heroes Defend Manhattan): Secret Wars (2015) #1, page 12 — FF_LOADS_SHIP_PANEL — Human Torch by a window while Thing carries a crate and Reed and Sue load a ship — framing: panel_crop — ../../secret-wars-2015-issue01/panels/raw_pages/page_12.png
 - **Beat 011** (Chapter 2: The Heroes Defend Manhattan): Secret Wars (2015) #1, page 13 — BLACK_WIDOW_ROUTE_PANEL — Black Widow piloting past debris with passengers aboard — framing: panel_crop — ../../secret-wars-2015-issue01/panels/raw_pages/page_13.png
@@ -87,10 +87,48 @@
 - **Beat 076** (Chapter 8: Facing the Beyonders) [old b121]: Secret Wars (2015) #5, page 15 — BOTTOM_PANEL — The Beyonders looming over Doom as Doom answers with his own name — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_15.webp
 - **Beat 077** (Chapter 9: I. DOOM.) [old b122]: Secret Wars (2015) #1, page 4 — BOTTOM_PANEL — Close-up of Doom's eyes behind his mask as he answers the Beyonders: I. DOOM. — framing: zoom — ../../secret-wars-2015-issue01/panels/raw_pages/page_04.png
 - **Beat 078** (Chapter 9: I. DOOM.) [old b123]: Secret Wars (2015) #1, page 4 — TOP_PANEL — Doom standing at the front with Doctor Strange and Owen Reece before the Beyonders — framing: panel_crop — ../../secret-wars-2015-issue01/panels/raw_pages/page_04.png
-- **Beat 079** (Handoff to the Side Quest): Avengers: The Children's Crusade (2010) #3, page 23 — WANDA_WEDDING_DOOM_PANEL — Doom entering with two Doombots, revealing himself as Wanda's betrothed — framing: full_page — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-03/WANDA_WEDDING_DOOM_PANEL_p23.webp
+- **Beat 079** (Handoff to the Side Quest): Avengers: The Children's Crusade (2010) #3, page 23 — WANDA_WEDDING_DOOM_PANEL — Upper portion, Doom between two Doombots, announcing himself as Wanda's betrothed — framing: panel_crop — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-03/WANDA_WEDDING_DOOM_PANEL_p23.webp
 
 ---
 
 ## Appendix: Additional Capture Pages from Verified Page Reads (Dec 31, 2026)
 
 - **New Avengers (2013) #33:** p. 6, p. 7, p. 8, p. 9, p. 10, p. 11, p. 12, p. 13, p. 14, p. 15, p. 16, p. 17, p. 18, p. 19, p. 20, p. 21, p. 22, p. 23, p. 24, p. 26, p. 27, p. 28, p. 30, p. 31, p. 32, p. 33
+
+## Appendix: Trimmed Fallback for Origin Episode 10
+
+This optional fallback applies only if Visuals & Animation can capture just 10 of the 26 outstanding New Avengers (2013) #33 pages. The main plan remains to capture all 26 pages; current beats are unchanged. Each selected page retains the beat listed first without changes. To keep every fallback beat visually accurate, cut the other beats in that row, or rewrite them in a separate edit to describe only the selected page.
+
+| New Avengers (2013) #33 | Retain unchanged | Replace or cut | Scene |
+|---|---|---|---|
+| p6 | b046 | b047–b048 | Doom and Molecule Man travel back toward the beginning |
+| p9 | b049 | b050–b051 | Another Molecule Man disperses into particles |
+| p12 | b052 | — | The pair reaches the Library of Worlds |
+| p13 | b053 | b054 | Alternate versions of Doom and Molecule Man |
+| p15 | b055 | b056 | Doom becomes the knife |
+| p19 | b059 | b057–b058, b060 | The Black Swans gather |
+| p23 | b063 | b061–b062, b064 | Doctor Strange questions Doom |
+| p28 | b068 | b066 | Doom answers the Beyonders |
+| p30 | b069 | b067, b070 | Doom, Strange, and Molecule Man face the rupture |
+| p32 | b071 | b072 | The explosion |
+
+Retain the existing on-box pages, including New Avengers (2013) #33 pp. 5 and 25, the Secret Wars (2015) #1 pages, and the ending on Secret Wars (2015) #1 p. 4.
+
+## Appendix: Trimmed Fallback for Origin Episode 10
+
+This optional fallback applies only if Visuals & Animation can capture just 10 of the 26 outstanding New Avengers (2013) #33 pages. The main plan remains to capture all 26 pages; current beats are unchanged. Each selected page retains the beat listed first without changes. To keep every fallback beat visually accurate, cut the other beats in that row, or rewrite them in a separate edit to describe only the selected page.
+
+| New Avengers (2013) #33 | Retain unchanged | Replace or cut | Scene |
+|---|---|---|---|
+| p6 | b046 | b047–b048 | Doom and Molecule Man travel back toward the beginning |
+| p9 | b049 | b050–b051 | Another Molecule Man disperses into particles |
+| p12 | b052 | — | The pair reaches the Library of Worlds |
+| p13 | b053 | b054 | Alternate versions of Doom and Molecule Man |
+| p15 | b055 | b056 | Doom becomes the knife |
+| p19 | b059 | b057–b058, b060 | The Black Swans gather |
+| p23 | b063 | b061–b062, b064 | Doctor Strange questions Doom |
+| p28 | b068 | b066 | Doom answers the Beyonders |
+| p30 | b069 | b067, b070 | Doom, Strange, and Molecule Man face the rupture |
+| p32 | b071 | b072 | The explosion |
+
+Retain the existing on-box pages, including New Avengers (2013) #33 pp. 5 and 25, the Secret Wars (2015) #1 pages, and the ending on Secret Wars (2015) #1 p. 4.

@@ -241,7 +241,8 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 - **Newly added pages in Origin Ep 1:** 0 (Origin Ep 1 already meets the 25–40 minute target at 27.0 min / 4,045 words / 175 beats).
 - **On-box pages locked from V&A `ep01_doom/capture_map.jsonl`:** 35 beats locked to verified on-box `.webp` captures (pages annotated inline above; original capture entries preserved for V&A continuity).
 - **Canon issue refs resolved in-place:** `Super-Villain Team-Up (1975) #11–12` (shrunken Doom/Cap & Moon duel), `Doomwar (2010) #2, #3, #4, #5`.
-- **Still flagged:** Doom & Black Panther first meeting issue; Dark Reign / Cabal "no man's second choice" exact issue.
+- **Still flagged:** Doom & Black Panther first meeting issue.
+- **Resolved:** The exact source of "Doom is no man's second choice" is New Avengers (2013) #24, p. 13 (../page_reads/new_avengers_2013_24.md). Beats 124–125 have not yet been reassigned.
 
 ## Appendix: Legacy Episode 1 Capture Review (Dec 31, 2026)
 
