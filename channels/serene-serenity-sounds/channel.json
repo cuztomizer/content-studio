@@ -1,0 +1,148 @@
+{
+  "channel_slug": "serene-serenity-sounds",
+  "channel_name": "Serene Serenity Sounds",
+  "handle": "@serene-serenity-sounds",
+  "channel_id": "UCTpvhG_0KG55cy7-erDbXxA",
+  "language": "en",
+  "status": "active",
+  "account_group": "Isolated nature-soundscape channel. Keep separate from flagship Marvel Studio Account A.",
+  "production": {
+    "mode": "self_contained",
+    "channel_bot_owns": [
+      "channel_strategy",
+      "visuals",
+      "audio",
+      "assembly",
+      "final_qc",
+      "metadata",
+      "publishing"
+    ],
+    "notes": "Serene Serenity Sounds is a scenic nature-soundscape channel. It is not on the Marvel 4-station production line. Keep it visually and sonically distinct from StillWaterAfterDark fireplaces and Melodic Sessions classical piano: waterfalls, misty forests, mountain lakes, and ocean waves only."
+  },
+  "closer": {
+    "type": "none",
+    "required": false,
+    "subscribe_cta": false,
+    "notes": "Nature uploads end on the living landscape. Zero Subscribe CTA."
+  },
+  "allow_cta": false,
+  "forbidden_phrases": [
+    "face my displeasure",
+    "Subscribe... or face my displeasure",
+    "enfrenta mi ira",
+    "Suscríbete... o enfrenta mi ira.",
+    "Subscribe to Crossover Clash... for the next clash.",
+    "like and subscribe",
+    "subscribe now"
+  ],
+  "cadence": {
+    "shorts_per_day": 0,
+    "long_form_per_day_min": 1,
+    "notes": "Serene Serenity Sounds ships a mix of 1-hour and 3-hour 20-minute nature sessions. Shorts are optional and never carry a Subscribe CTA."
+  },
+  "lane": {
+    "niche": "scenic_nature_soundscapes",
+    "allowed_scenes": [
+      "waterfalls",
+      "misty_forests",
+      "mountain_lakes",
+      "ocean_waves"
+    ],
+    "forbid_fireplace": true,
+    "forbid_cabin_jazz": true,
+    "forbid_classical_recital_room": true,
+    "notes": "Crystal-clear nature lane only. Do not ship StillWaterAfterDark fireplaces or Melodic Sessions piano-study rooms on this channel."
+  },
+  "long_form": {
+    "resolution": "1920x1080",
+    "allowed_resolutions": ["1920x1080"],
+    "fps": 30,
+    "aspect": "16:9",
+    "video_bitrate_mbps_min": 4,
+    "video_bitrate_mbps_max": 5,
+    "burned_in_captions": false,
+    "require_srt": false,
+    "chapter_micro_payoffs": false,
+    "duration_targets": ["1:00:00", "3:20:00"],
+    "duration_hours_min": 1,
+    "duration_hours_max": 3.333,
+    "living_scene": true,
+    "forbid_flat_loop": true,
+    "locked_camera": true,
+    "fade_in_from_black_seconds": 2,
+    "distinct_scene_per_upload": true
+  },
+  "packaging": {
+    "max_title_chars": 40,
+    "short_punchy_titles": true,
+    "shorts_thumbnail_desktop_safe_margin_pct": 18,
+    "zero_text_photoreal_thumbnails": true,
+    "warm_vs_cool_thumbnail_contrast": true,
+    "unique_thumbnail_scene_per_episode": true,
+    "description_hashtags_min": 3,
+    "description_hashtags_max": 5,
+    "forbid_title_hashtags": true,
+    "notes": "Zero-text photoreal thumbnails with warm-vs-cool contrast and a unique scene every episode. Concise punchy titles <= 40 characters. Never put hashtags in the title. Every video includes 3 to 5 targeted, niche-relevant hashtags at the bottom of the description. Zero Subscribe CTA."
+  },
+  "voices": {
+    "require_spoken_voices": false,
+    "require_distinct_character_voices": true,
+    "narrator_cannot_read_character_dialogue": true,
+    "notes": "No host voice. Scenic nature soundscapes only. If a speaking figure is ever added, voices must stay distinct and mouths are animated natively at generation time."
+  },
+  "video": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "widescreen_framing": "full_bleed_9x16_subject_centered",
+    "captions_optional": true,
+    "caption_margins": {
+      "left": 90,
+      "right": 90
+    }
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "target_lufs_min": -14.0,
+    "target_lufs_max": -13.5,
+    "max_true_peak_dbtp": -1.0,
+    "aac_bitrate_kbps": 256,
+    "music_source": "original_public_domain_or_cc0_only",
+    "require_audio_qa_pass": true,
+    "spatial_multilayer": true,
+    "forbid_loop_seams": true,
+    "forbid_volume_spikes": true,
+    "forbid_copyrighted_modern_covers": true
+  },
+  "copyright": {
+    "allowed_licenses": ["original", "public_domain", "cc0"],
+    "forbid_copyrighted_modern_covers": true,
+    "forbid_commercial_recordings": true,
+    "isolate_risky_copyright_experiments": true,
+    "notes": "Monetizable nature sessions use 100% original, public-domain, or CC0 audio. Never ship copyrighted modern covers or commercial recordings. Keep this clean channel isolated from risky copyright experiments."
+  },
+  "encoding": {
+    "resolution": "1920x1080",
+    "fps": 30,
+    "video_bitrate_mbps_min": 4,
+    "video_bitrate_mbps_max": 5,
+    "audio_codec": "aac",
+    "audio_bitrate_kbps": 256,
+    "target_lufs": -14.0
+  },
+  "surfaces": {
+    "videos": true,
+    "podcast_playlist": true,
+    "podcast_square_cover": true,
+    "course_playlist": true,
+    "mood_playlists": true,
+    "community_posts": true,
+    "behind_the_scenes_before_ypp": true
+  },
+  "dub_rules": {
+    "require_pinned_source_video": false
+  },
+  "approval": {
+    "require_owner_prepublish_approval": true,
+    "target_longform_per_day": 1
+  }
+}
