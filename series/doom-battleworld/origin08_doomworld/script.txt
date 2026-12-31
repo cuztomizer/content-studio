@@ -1,5 +1,5 @@
 # Origin Episode 8 — Doctor Doom & Valeria: Doomworld
-# Status: partially narrated — final chapter pending FF #600 and #611 | Beats: 63 | Words: 1953 | Est: 13.0 min @ 150 wpm (Target: 25–40 min, 30 min target)
+# Status: partially narrated — final chapter pending FF #600 and #611 | Beats: 63 | Words: 1962 | Est: 13.1 min @ 150 wpm (Target: 25–40 min, 30 min target)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -47,11 +47,11 @@ Sue Richards, with one hand glowing, froze Ben in midair inside a blue force fie
 [BEAT 013 | FF (2011) #2 | PAGE 7 | VALERIA_ADMITS_INVITATION_PANEL — Ben questions Reed and Sue; Valeria admits responsibility before Ben leaves | FRAMING panel_crop | CAPTURE_NEEDED]
 When Ben denounced the decision to invite Doom to live with the team, Valeria took responsibility. She said they needed Doom for something, but Ben left anyway.
 
-[BEAT 014 | FF (2011) #2 | PAGE 8 | SUE_WARNS_DOOM_PANEL — Sue confronts Reed and Doom before leaving; Spider-Man remains behind | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom said that getting back to what he had been was all that mattered now. Sue warned him not to push her, or she would put damaging air bubbles in his brain, then walked away.
+[BEAT 014 | FF (2011) #2 | PAGE 8 | SUE_WARNS_DOOM_PANEL — Sue confronts Reed and Doom before leaving; Spider-Man remains behind | FRAMING panel_crop | ON_BOX]
+Doom said that his restoration was all that mattered now. Sue warned him not to push her, saying she could always do a little more damage up there, a couple of strategically placed air bubbles in his brain, and then she walked away.
 
-[BEAT 015 | FF (2011) #2 | PAGE 9 | CLASSROOM_DIAGNOSIS_PANEL — Circular classroom: Reed brings Doom before the children; Valeria describes the damage | FRAMING panel_crop | CAPTURE_NEEDED]
-Reed led Doom into a circular classroom and gave the children a task: restore Doom to his former state. The children asked whether the damage was physical or a data problem, and Valeria said it was a matter of retrieving lost information.
+[BEAT 015 | FF (2011) #2 | PAGE 9 | CLASSROOM_DIAGNOSIS_PANEL — Circular classroom: Reed brings Doom before the children; Valeria frames it as data retrieval | FRAMING panel_crop | ON_BOX]
+Reed led Doom into a circular classroom and said Victor had recently suffered massive brain damage. He gave the children the task of restoring Doom to his former state. Valeria framed the problem as a standard data retrieval scenario.
 
 [BEAT 016 | FF (2011) #2 | PAGE 10 | BACKUP_NEEDED_PANEL — Repeated panels of Doom seated, Reed behind him, and Valeria trying to get Doom's attention | FRAMING panel_crop | CAPTURE_NEEDED]
 Valeria explained that they needed a backup of Doom's brain. Doom ignored her, answered vaguely when she repeated herself, and she mockingly imitated his reply.
@@ -73,8 +73,8 @@ Doom crossed the red carpet of the throne room toward a green-cloaked figure on 
 [BEAT 021 | FF (2011) #2 | PAGE 16 | ENGRAM_BACKUP_PANEL — Bottom panel only: Valeria beside a red, tube-covered device | FRAMING panel_crop | CAPTURE_NEEDED]
 Standing beside a red device covered in tubes, Valeria explained that she had stored a backup of Doom's memories in Kristoff's mind. She saw no way anything could go wrong now.
 
-[BEAT 022 | FF (2011) #2 | PAGE 17 | KRISTOFF_OBJECTS_PANEL — Laboratory: Doom, Kristoff, Valeria, Reed, and Sue discuss and prepare for the transfer | FRAMING panel_crop | CAPTURE_NEEDED]
-In the laboratory, Kristoff objected because the procedure could overwrite Doom with him. Valeria assured him they would copy only what needed fixing, and Reed said the damage was confined to two areas.
+[BEAT 022 | FF (2011) #2 | PAGE 17 | KRISTOFF_OBJECTS_PANEL — Laboratory: Doom, Kristoff, Valeria, Reed, and Sue discuss and prepare for the transfer | FRAMING panel_crop | ON_BOX]
+In the laboratory, Kristoff objected because the procedure could overwrite Doom with him. Valeria assured him they would copy only what needed fixing, and Reed said Victor's damage was confined to two specific areas of his brain.
 
 [BEAT 023 | FF (2011) #2 | PAGE 18 | REED_HESITATES_PANEL — Reed hesitates before a screen showing overwrite, transfer, and purge options; Franklin and Valeria nearby | FRAMING panel_crop | CAPTURE_NEEDED]
 Franklin reported that everything looked ready, and Reed reached toward the controls. The screen offered to overwrite, transfer, or purge, and Reed's hand moved toward the option to purge.

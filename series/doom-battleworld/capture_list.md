@@ -105,8 +105,8 @@ All 31 capture requests in sections 1–8 are preserved.
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
 - **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 969
-- **On-box verified / locked pages:** 513 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
-- **Total beats still needing Marvel Comics App capture:** 456 (0 in sections 1–8 + 456 across the remaining issue sections below)
+- **On-box verified / locked pages:** 516 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
+- **Total beats still needing Marvel Comics App capture:** 453 (0 in sections 1–8 + 453 across the remaining issue sections below)
 - **Ep 1 continuity lock:** All 31 requests in sections 1–8 above remain untouched and unrenumbered.
 
 ### Capture Summary by Episode
@@ -120,7 +120,7 @@ All 31 capture requests in sections 1–8 are preserved.
 | 05 | Origin Episode 5 | fully narrated | 82 | 12 | 70 |
 | 06 | Origin Episode 6 | fully narrated | 63 | 15 | 48 |
 | 07 | Origin Episode 7 | fully narrated | 38 | 4 | 34 |
-| 08 | Origin Episode 8 | partially narrated | 63 | 9 | 54 |
+| 08 | Origin Episode 8 | partially narrated | 63 | 12 | 51 |
 | 09 | Origin Episode 9 | fully narrated | 98 | 98 | 0 |
 | 10 | Origin Episode 10 (origin finale) | fully narrated | 79 | 79 | 0 |
 | 11 | Episode 11 (Side Quest) | fully narrated | 70 | 13 | 57 |
@@ -901,14 +901,14 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 8, Beat 011** (Chapter 2: An Unwelcome Guest at the Baxter Building) — new: THROWN_CHAIR_PANEL — Doom stops a thrown chair with a blue blast; Ben charges while Reed shouts — framing: panel_crop — page: 5
   - **Origin Episode 8, Beat 012** (Chapter 2: An Unwelcome Guest at the Baxter Building) — new: SUE_FORCE_FIELD_PANEL — Ben frozen in Sue's glowing blue force field as Doom holds a fiery orange orb — framing: zoom — page: 6
   - **Origin Episode 8, Beat 013** (Chapter 2: An Unwelcome Guest at the Baxter Building) — new: VALERIA_ADMITS_INVITATION_PANEL — Ben questions Reed and Sue; Valeria admits responsibility before Ben leaves — framing: panel_crop — page: 7
-  - **Origin Episode 8, Beat 014** (Chapter 2: An Unwelcome Guest at the Baxter Building) — new: SUE_WARNS_DOOM_PANEL — Sue confronts Reed and Doom before leaving; Spider-Man remains behind — framing: panel_crop — page: 8
-  - **Origin Episode 8, Beat 015** (Chapter 2: An Unwelcome Guest at the Baxter Building) — new: CLASSROOM_DIAGNOSIS_PANEL — Circular classroom: Reed brings Doom before the children; Valeria describes the damage — framing: panel_crop — page: 9
+  - **Origin Episode 8, Beat 014** (Chapter 2: An Unwelcome Guest at the Baxter Building) — new: SUE_WARNS_DOOM_PANEL — Sue confronts Reed and Doom before leaving; Spider-Man remains behind — framing: panel_crop — page: 8 — ON BOX
+  - **Origin Episode 8, Beat 015** (Chapter 2: An Unwelcome Guest at the Baxter Building) — new: CLASSROOM_DIAGNOSIS_PANEL — Circular classroom: Reed brings Doom before the children; Valeria frames it as data retrieval — framing: panel_crop — page: 9 — ON BOX
   - **Origin Episode 8, Beat 016** (Chapter 2: An Unwelcome Guest at the Baxter Building) — new: BACKUP_NEEDED_PANEL — Repeated panels of Doom seated, Reed behind him, and Valeria trying to get Doom's attention — framing: panel_crop — page: 10
   - **Origin Episode 8, Beat 017** (Chapter 2: An Unwelcome Guest at the Baxter Building) — new: DOOM_NAMES_KRISTOFF_PANEL — Seated Doom turns toward Valeria and names Kristoff — framing: zoom — page: 11
   - **Origin Episode 8, Beat 018** (Chapter 3: The Backup Inside Kristoff) — new: LATVERIA_ARRIVAL_PANEL — Silver craft flies over Latveria and lands; Doom and companions pass between rows of soldiers — framing: pan — page: 14
   - **Origin Episode 8, Beat 020** (Chapter 3: The Backup Inside Kristoff) — new: KRISTOFF_UNMASKS_PANEL — Doom leads companions across the throne room; the enthroned masked figure opens his mask and bows — framing: panel_crop — page: 15
   - **Origin Episode 8, Beat 021** (Chapter 3: The Backup Inside Kristoff) — new: ENGRAM_BACKUP_PANEL — Bottom panel only: Valeria beside a red, tube-covered device — framing: panel_crop — page: 16
-  - **Origin Episode 8, Beat 022** (Chapter 3: The Backup Inside Kristoff) — new: KRISTOFF_OBJECTS_PANEL — Laboratory: Doom, Kristoff, Valeria, Reed, and Sue discuss and prepare for the transfer — framing: panel_crop — page: 17
+  - **Origin Episode 8, Beat 022** (Chapter 3: The Backup Inside Kristoff) — new: KRISTOFF_OBJECTS_PANEL — Laboratory: Doom, Kristoff, Valeria, Reed, and Sue discuss and prepare for the transfer — framing: panel_crop — page: 17 — ON BOX
   - **Origin Episode 8, Beat 023** (Chapter 3: The Backup Inside Kristoff) — new: REED_HESITATES_PANEL — Reed hesitates before a screen showing overwrite, transfer, and purge options; Franklin and Valeria nearby — framing: panel_crop — page: 18
   - **Origin Episode 8, Beat 024** (Chapter 3: The Backup Inside Kristoff) — new: TRANSFER_EXPLOSION_PANEL — Reed selects transfer; orange energy engulfs two figures before an explosion throws the others back — framing: panel_crop — page: 19
   - **Origin Episode 8, Beat 025** (Chapter 4: Doom Is Reborn) — new: DOOM_IN_FLAMES_PANEL — Full-page image: Doom kneels amid fire and rubble with a glowing blue symbol above his open palm — framing: full_page — page: 20

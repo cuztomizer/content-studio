@@ -2,8 +2,8 @@
 
 - **Status:** partially narrated — final chapter pending FF #600 and #611
 - **Total beats:** 63 (previously 43)
-- **Needs capture:** 54
-- **On box:** 9
+- **Needs capture:** 51
+- **On box:** 12
 - **One page per beat:** Every beat uses one captured page from marvelcomicsapp.com.
 
 ## Fantastic Four (1961) #611 (18 beats)
@@ -43,14 +43,14 @@
   - **Beat 011** (Chapter 2: An Unwelcome Guest at the Baxter Building): THROWN_CHAIR_PANEL — Doom stops a thrown chair with a blue blast; Ben charges while Reed shouts — framing: panel_crop — page: 5
   - **Beat 012** (Chapter 2: An Unwelcome Guest at the Baxter Building): SUE_FORCE_FIELD_PANEL — Ben frozen in Sue's glowing blue force field as Doom holds a fiery orange orb — framing: zoom — page: 6
   - **Beat 013** (Chapter 2: An Unwelcome Guest at the Baxter Building): VALERIA_ADMITS_INVITATION_PANEL — Ben questions Reed and Sue; Valeria admits responsibility before Ben leaves — framing: panel_crop — page: 7
-  - **Beat 014** (Chapter 2: An Unwelcome Guest at the Baxter Building): SUE_WARNS_DOOM_PANEL — Sue confronts Reed and Doom before leaving; Spider-Man remains behind — framing: panel_crop — page: 8
-  - **Beat 015** (Chapter 2: An Unwelcome Guest at the Baxter Building): CLASSROOM_DIAGNOSIS_PANEL — Circular classroom: Reed brings Doom before the children; Valeria describes the damage — framing: panel_crop — page: 9
+  - **Beat 014** (Chapter 2: An Unwelcome Guest at the Baxter Building): SUE_WARNS_DOOM_PANEL — Sue confronts Reed and Doom before leaving; Spider-Man remains behind — framing: panel_crop — ON BOX: ../ep01_doom/pages/ff-2011-002/SUE_WARNS_DOOM_PANEL_p08.webp
+  - **Beat 015** (Chapter 2: An Unwelcome Guest at the Baxter Building): CLASSROOM_DIAGNOSIS_PANEL — Circular classroom: Reed brings Doom before the children; Valeria frames it as data retrieval — framing: panel_crop — ON BOX: ../ep01_doom/pages/ff-2011-002/CLASSROOM_DIAGNOSIS_PANEL_p09.webp
   - **Beat 016** (Chapter 2: An Unwelcome Guest at the Baxter Building): BACKUP_NEEDED_PANEL — Repeated panels of Doom seated, Reed behind him, and Valeria trying to get Doom's attention — framing: panel_crop — page: 10
   - **Beat 017** (Chapter 2: An Unwelcome Guest at the Baxter Building): DOOM_NAMES_KRISTOFF_PANEL — Seated Doom turns toward Valeria and names Kristoff — framing: zoom — page: 11
   - **Beat 018** (Chapter 3: The Backup Inside Kristoff): LATVERIA_ARRIVAL_PANEL — Silver craft flies over Latveria and lands; Doom and companions pass between rows of soldiers — framing: pan — page: 14
   - **Beat 020** (Chapter 3: The Backup Inside Kristoff): KRISTOFF_UNMASKS_PANEL — Doom leads companions across the throne room; the enthroned masked figure opens his mask and bows — framing: panel_crop — page: 15
   - **Beat 021** (Chapter 3: The Backup Inside Kristoff): ENGRAM_BACKUP_PANEL — Bottom panel only: Valeria beside a red, tube-covered device — framing: panel_crop — page: 16
-  - **Beat 022** (Chapter 3: The Backup Inside Kristoff): KRISTOFF_OBJECTS_PANEL — Laboratory: Doom, Kristoff, Valeria, Reed, and Sue discuss and prepare for the transfer — framing: panel_crop — page: 17
+  - **Beat 022** (Chapter 3: The Backup Inside Kristoff): KRISTOFF_OBJECTS_PANEL — Laboratory: Doom, Kristoff, Valeria, Reed, and Sue discuss and prepare for the transfer — framing: panel_crop — ON BOX: ../ep01_doom/pages/ff-2011-002/KRISTOFF_OBJECTS_PANEL_p17.webp
   - **Beat 023** (Chapter 3: The Backup Inside Kristoff): REED_HESITATES_PANEL — Reed hesitates before a screen showing overwrite, transfer, and purge options; Franklin and Valeria nearby — framing: panel_crop — page: 18
   - **Beat 024** (Chapter 3: The Backup Inside Kristoff): TRANSFER_EXPLOSION_PANEL — Reed selects transfer; orange energy engulfs two figures before an explosion throws the others back — framing: panel_crop — page: 19
   - **Beat 025** (Chapter 4: Doom Is Reborn): DOOM_IN_FLAMES_PANEL — Full-page image: Doom kneels amid fire and rubble with a glowing blue symbol above his open palm — framing: full_page — page: 20
@@ -88,7 +88,7 @@
 - **Fantastic Four (1961) #611:** 17 retained beats remain
 - **Fantastic Four (1998) #571:** pp. 13, 14 (2 pages)
 - **FF (2011) #1:** p. 24 (1 page); pp. 25 and 26 are on the box
-- **FF (2011) #2:** pp. 3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 16, 17, 18, 19, 20, 21, 22 (18 pages)
+- **FF (2011) #2:** pp. 3, 4, 5, 6, 7, 10, 11, 14, 15, 16, 18, 19, 20, 21, 22 (15 pages); pp. 8, 9, and 17 are on the box
 - **FF (2011) #3:** pp. 3, 8, 9, 10, 11, 12, 13, 15, 17, 19, 21, 22 (12 pages)
 - **New Avengers (2013) #6:** 1 retained beats awaiting a page assignment
 
