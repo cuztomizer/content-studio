@@ -87,7 +87,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 
 **Handoff choice (locked):** Origin Episode 10 (the origin finale) keeps the **Final Incursion / Beyonders cliffhanger ("I. DOOM.")** on *Secret Wars* (2015) #1 p. 4 (on box), followed by a one-beat bridge framing the Wanda / Children's Crusade side quest as an earlier chapter of Doom's life (*Children's Crusade* 2010–12 precedes *Secret Wars* 2015 in-universe). Episode 11 (Side Quest) then ends on the published **Battleworld Map** (*Secret Wars* (2015) #2, p. 46, on box, framed on Doomstadt 19, no overlay), which is the exact frame *Battleworld: How Doom Built It* (Ep 12) opens on — so nothing about building Battleworld is retold. Origin Episodes 01–09 hand off with tight story lines, not the map.
 
-**One page per beat & Ep 1 continuity lock:** Every beat in Episodes 01–11 names exactly one page. Origin Episode 1 preserves all 175 beats and all 31 old sections 1–8 capture requests verbatim and unrenumbered; 30 on-box captures from Visuals & Animation's `ep01_doom/capture_map.jsonl` are locked in-place; 5 earlier captures are queued for recapture. Old-to-new beat mapping: `beat_mapping.md` (124/124 old beats mapped).
+**One page per beat & Ep 1 continuity lock:** Every beat in Episodes 01–11 names exactly one page. Origin Episode 1 preserves all 175 beats and all 31 old sections 1–8 capture requests verbatim and unrenumbered; 30 on-box captures from Visuals & Animation's `ep01_doom/capture_map.jsonl` are locked in-place; 5 earlier captures are queued for recapture. Old-to-new beat mapping: `beat_mapping.md` (123 of 124 old beats carried; old b098 was dropped from Origin Episode 8).
 
 ### Runtime Table — Doom Origin Series (~5 Hours Planned) + Side Quest
 
@@ -99,11 +99,11 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 108 | 3,702 | 24.7 min | 25–40 min (28 min) |
 | **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 82 | 2,667 | 17.8 min | 25–40 min (30 min) |
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 63 | 1,957 | 13.0 min | 25–40 min (30 min) |
-| **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,290 | 8.6 min | 25–40 min (32 min) |
-| **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 43 | 1,235 | 8.2 min | 25–40 min (30 min) |
+| **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,291 | 8.6 min | 25–40 min (32 min) |
+| **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **partially narrated** | 63 | 1,962 | 13.1 min | 25–40 min (30 min) |
 | **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 98 | 2,398 | 16.0 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 79 | 1,783 | 11.9 min | 25–40 min (32 min) |
-| — | **Origin Series Total (Ep 01–10)** | — | — | **all 10 fully narrated** | **879** | **25,617** | **170.8 min current** | **~296 min (~4h 56m / ~5 hrs)** |
+| — | **Origin Series Total (Ep 01–10)** | — | — | **9 fully narrated; Ep 08 final chapter pending** | **899** | **26,345** | **175.7 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
 
 ---
@@ -162,17 +162,17 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 07 — `Doctor Doom: Unthinkable & Valeria` *(34 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin07_valeria_unthinkable/`
 - **ES Title:** `Doctor Doom: Impensable y Valeria` *(33 chars)*
-- **Runtime:** Currently 38 beats, 1,290 words (8.6 min; 4 beats on box). **Target: ~32 min (~4,800 words).**
+- **Runtime:** Currently 38 beats, 1,291 words (8.6 min; 4 beats on box). **Target: ~32 min (~4,800 words).**
 - **Hook:** Sue Storm's unborn baby threatens to kill both mother and child — and only Doctor Doom can deliver her.
 - **Planned Chapters & Verified Issues:** Ch 1 The Godfather (*Fantastic Four* 1998 #54 — Doom delivers and names Valeria; carries old `b081`); Ch 2 Under Her Skin & Unthinkable (*Fantastic Four* 1998 #67 [resolved], #68–70, #500 — Haazareth Three, sacrificing the original Valeria, torturing the FF, banishing Franklin to Hell, Reed outsmarting Doom with Strange's help; carries old `b082`–`b084`); Ch 3 Authoritative Action & Escaping Hell (*Fantastic Four* #503–508, #536–537 [resolved: escaping Hell via the Asgardian Ragnarok rift behind Mjolnir]). See `origin07_valeria_unthinkable/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 08 (*Valeria: Doomworld*).
 
-### Origin Episode 08 — `Doctor Doom & Valeria: Doomworld` *(32 chars)* · **Status: `fully narrated`**
+### Origin Episode 08 — `Doctor Doom & Valeria: Doomworld` *(32 chars)* · **Status: `partially narrated`**
 - **Folder:** `series/doom-battleworld/origin08_doomworld/`
 - **ES Title:** `Doctor Doom y Valeria: Doomworld` *(32 chars)*
-- **Runtime:** Currently 43 beats, 1,235 words (8.2 min; 7 beats on box). **Target: ~30 min (~4,500 words).**
-- **Hook:** Armed with two Infinity Gauntlets and a Parliament of alternate selves, Doctor Doom builds an entire universe — and watches it turn on him.
-- **Planned Chapters & Verified Issues:** Ch 1 Intelligencia & The Broken Mind (*Fall of the Hulks: Alpha* #1 [resolved], *Fantastic Four* #570–572 [resolved: Council of Reeds lobotomizing Dooms], Valeria restoring Uncle Doom; carries old `b085`); Ch 2 Future Foundation & The Mad Celestials (*FF* 2011 #1–16, *Fantastic Four* #600–604 — Doom fighting the Mad Celestials; carries old `b098`–`b100`); Ch 3 Parliament of Doom & Doomworld (*Fantastic Four* #611 — two Infinity Gauntlets, Doom's created universe rebelling; carries old `b101`–`b103`). See `origin08_doomworld/sources.md`.
+- **Runtime:** Currently 63 beats, 1,962 words (13.1 min; 12 beats on box). **Target: ~30 min (~4,500 words).**
+- **Hook:** High above the kingdom he built, Doctor Doom watches a swarm of monsters turn on him — a dress rehearsal for godhood that began beside a shadowed visitor Valeria brought into the Future Foundation.
+- **Planned Chapters & Verified Issues:** Ch 1 Uncle Doom Joins the Future Foundation (*Fantastic Four* (1998) #571, pp. 13–14; *FF* (2011) #1, pp. 24–26); Ch 2–4 Doom at the Baxter Building, Kristoff's backup, and Doom's restoration and deal with Valeria (*FF* (2011) #2, pp. 3–11, 14–22; *Fantastic Four* (1961) #258, p. 12; *FF* (2011) #3, p. 3, used by b029 at the end of Chapter 4); Ch 5–6 Doom's symposium and the four alternate Reeds (*FF* (2011) #3, pp. 8–13, 15, 17, 19, 21–22); Ch 7 **PENDING — Mad Celestials, Two Infinity Gauntlets, and Doomworld** (b041–b062; the out-of-order Castle Doom throne scene from *Fantastic Four* (1961) #600, p. 12 was dropped): retained existing beats, to be verified and completed when the *Fantastic Four* #600 and #611 page logs arrive. *Fantastic Four* (1998) #572 was reviewed and omitted because its Doom and Valeria connection does not add a necessary scene. See `origin08_doomworld/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 09 (*The Secret of Rabum Alal*).
 
 ### Origin Episode 09 — `Doctor Doom: The Secret of Rabum Alal` *(37 chars)* · **Status: `fully narrated`**
@@ -213,7 +213,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | **05** | `Doctor Doom vs the Avengers` | 27 | Origin: Avengers, Kristoff Vernard, Emperor Doom | fully narrated | **25–40 min** |
 | **06** | `Doctor Doom: The First Godhood` | 30 | Origin: Silver Surfer Power Cosmic, 1984 Secret Wars | fully narrated | **25–40 min** |
 | **07** | `Doctor Doom: Unthinkable & Valeria` | 34 | Origin: Valeria's birth, Unthinkable, escaping Hell via Mjolnir | fully narrated | **25–40 min** |
-| **08** | `Doctor Doom & Valeria: Doomworld` | 32 | Origin: Council of Reeds, Future Foundation, Mad Celestials, Doomworld | fully narrated | **25–40 min** |
+| **08** | `Doctor Doom & Valeria: Doomworld` | 32 | Origin: Council of Reeds, Future Foundation, Mad Celestials, Doomworld | partially narrated | **25–40 min** |
 | **09** | `Doctor Doom: The Secret of Rabum Alal` | 37 | Origin: Latveria Incursion, Black Swans, Rabum Alal, Ivory Kings | fully narrated | **25–40 min** |
 | **10** | `Doctor Doom vs the Beyonders` | 28 | Origin finale: Final Incursion, Beyonders cliffhanger + Side Quest bridge | fully narrated | **25–40 min** |
 | **11** | `Doom & Wanda: The Wedding` | 25 | Side quest: Children's Crusade #1–9 + Battleworld Map handoff | fully narrated | **8.7 min** |
