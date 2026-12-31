@@ -1,0 +1,12 @@
+# Film frames, stills and clips never go in this public repo.
+# Keep them in ~/Movies/content-studio/ and pass --inputs to genvideo.py.
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.heic
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.mp3

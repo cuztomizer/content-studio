@@ -57,6 +57,8 @@ scripts/
   release_calendar.py  build and check the read-only release calendar (`docs/calendar.json`)
   release_calendar_join.py  the join of a private reader's scheduled rows to that calendar (a pure function)
   refresh_references.py  re-read public numbers for the reference library and re-rank it
+  genvideo.py          shot list -> Nano Banana stills -> Kling clips, per video, cost shown first (docs/GENVIDEO.md)
+  genvideo_core/       its parts: shot list, Keychain keys, API clients, fakes, plan, runner, price catalog
 tests/
   test_load_persona.py loader and persona-catalog checks
   test_preflight_check.py  preflight unit tests and example valid/invalid manifests
@@ -68,6 +70,9 @@ tests/
   browser/calendar_page_check.mjs  browser check of that page, run by hand (needs Playwright; not in CI)
   test_refresh_references.py  reference-library ranking, validation and catalog checks
   test_audio_qa.py     audible-audio gate on tiny clips built with ffmpeg (skipped without it)
+  test_genvideo.py     genvideo against fake Nano Banana and Kling servers (no network, no keys, $0)
+productions/           one shot list per generated video; media files are ignored, never committed
+  santa-doom/          Santa Doom parody: 3 Nano Banana edits, 4 Kling 3.0 clips
 skills/
   skills.json          catalog: every skills.sh source, URL, install command, license, notes
   install-skills.sh    prints the install commands (add --run to install)
@@ -133,6 +138,7 @@ Each channel folder has `README.md` (metadata card), `STYLE_GUIDE.md` (identity,
 - [Doctor Doom research bank](docs/research/doctor-doom/README.md): full story bank, *Triumph and Torment* and *Children's Crusade* dossiers, and clean Marvel Recap transcripts.
 - [Mister Sinister Saga Study](docs/MISTER_SINISTER_SAGA_STUDY.md): Phase 1 canon study, *X-Men: TAS* / *X-Men '97* clip map, and two-lane season map.
 - [Interim Architecture: Direct Path](docs/ARCHITECTURE.md): the locked Dec 19, 2026 setup. Content Creation Lead runs production, observability and this Markdown vault; Arbiter connects directly to `content-studio` (no Marketiz in the middle yet), runs the Mongo + Qdrant learning layer, and writes approved learnings back into the Markdown knowledge base. The Channel & Profile Setup bot reports to Content Creation Lead.
+- [genvideo: Nano Banana stills and Kling clips from one shot list](docs/GENVIDEO.md): how to write a shot list, store the two keys in the Mac's Keychain, read the cost estimate, approve stills, and collect clips. Paid runs, uploads and posts wait for Gabriel's yes.
 - [Channel & Profile Setup Pipeline](pipelines/channel-setup-pipeline.md): 7-stage runbook for spinning up or refreshing a YouTube channel, plus the [New Channel Launch Checklist](pipelines/new-channel-launch-checklist.md).
 - [Handoffs: Content Creation Lead ↔ Claude/Arbiter](handoffs/README.md): async two-way notes, benchmark studies and findings in `handoffs/to-arbiter/`; rule, Style Guide and skill updates come back as Pull Requests for Content Creation Lead to review.
 - [Tests & Evals](docs/tests-and-evals.md): how to open a format experiment, isolate changed variables, log 24h / 72h / 7d metrics, and record `adopt`, `iterate`, or `drop`. Registry: [`docs/evals.json`](docs/evals.json). Dashboard section: [Tests & Evals](https://cuztomizer.github.io/content-studio/#evals).

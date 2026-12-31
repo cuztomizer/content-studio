@@ -1,0 +1,85 @@
+{
+  "schema_version": "genvideo/1",
+  "video_id": "santa-doom",
+  "title": "Santa Doom (Christmas parody trailer)",
+  "channel": "multiverse-what-ifs",
+  "aspect_ratio": "16:9",
+  "look": "Edit this film frame. Keep every face, pose, costume detail, camera angle and the lighting exactly as they are, and keep it photoreal with the same film grain and colour grade. Change only what is asked:",
+  "notes": "Plan from Gabriel via Claude, Dec 26, 2026. Gabriel approves the stills before any clip is made, and the final cut before anything is posted. Grok grabs the frames and does the final edit. Voices are invented, never copies of the actors' voices. Prompts describe people by look, not by actor or character name.",
+  "defaults": {
+    "still": {"model": "nano-banana-3", "size": "2K"},
+    "clip": {
+      "model": "kling-3.0",
+      "resolution": "1080p",
+      "avoid": "on-screen text, subtitles, logos, extra people, background music, face changes, the camera cutting to another shot"
+    }
+  },
+  "references": {
+    "frame-reed": {
+      "file": "scene-1.png",
+      "note": "Scene 1 from the doomsday-parody-stills folder. Usable, but needs a wider frame or extending upward."
+    },
+    "frame-thor-doom": {
+      "file": "scene-2.png",
+      "note": "The new Thor and Doom frame from Grok (the first scene 2 was too blurry)."
+    },
+    "frame-doom-sentinels": {
+      "file": "scene-3.png",
+      "note": "Scene 3 from the doomsday-parody-stills folder. Usable as it is."
+    }
+  },
+  "shots": [
+    {
+      "id": "a-reed",
+      "note": "Edit 1 and clip A.",
+      "still": {
+        "edit": "frame-reed",
+        "prompt": "remove the black letterbox bars and extend the picture upward so the man's whole head is in frame, continuing the background naturally. Put a crooked red Santa hat on his head. Add light falling snow."
+      },
+      "clip": {
+        "prompt": "The man in the Santa hat looks at someone just off camera, tired and fed up, and says: \"Victor... it's December 26th. Where are my presents?\" Small head tilt on the last words. Snow keeps falling. Very slow push-in.",
+        "duration": 6,
+        "audio": true,
+        "voice": "an invented middle-aged man's voice, tired, dry and calm, slightly exasperated, quiet room tone and soft wind, no music"
+      }
+    },
+    {
+      "id": "b-thor",
+      "note": "Edit 2 and clip B.",
+      "still": {
+        "edit": "frame-thor-doom",
+        "prompt": "replace the weapon in the bearded warrior's hand with a giant red-and-white striped candy cane, held the same way. Put a Santa hat on the bearded warrior. Put a Santa hat on the masked man in the green hooded cloak, sitting over his hood. Add falling snow."
+      },
+      "clip": {
+        "prompt": "The bearded warrior looks down at the candy cane in his hand, sighs and says: \"He took my axe and left me with this. Fine. I'll make it work.\" Then he grips it with both hands and swings the candy cane hard toward the masked man. Snow keeps falling.",
+        "duration": 8,
+        "audio": true,
+        "voice": "an invented big booming man's voice, deep and theatrical, grudging and wry; a whoosh on the swing, no music"
+      }
+    },
+    {
+      "id": "c-doom",
+      "note": "Clip C starts from edit 2 (no separate still was planned). If the cut from B to C jumps, Grok can grab the last frame of clip B, save it as c-doom.png, and this still can become {\"file\": \"c-doom.png\"} at no cost; Gabriel approves that frame like any other still.",
+      "still": {"use": "b-thor"},
+      "clip": {
+        "prompt": "The masked man in the green hooded cloak raises one hand and stops the swinging candy cane dead with a single grip. His metal mask stays completely still. He says one word, low and cold: \"Naughty.\"",
+        "duration": 4,
+        "audio": true,
+        "voice": "an invented cold, deep, slow man's voice with a faint metallic edge; a soft impact sound when the candy cane is caught, no music"
+      }
+    },
+    {
+      "id": "d-sentinels",
+      "note": "Edit 3 and clip D. The voice-over is added in the edit, not by Kling: \"You have all been naughty. Now kneel, and hail Santa Doom.\"",
+      "still": {
+        "edit": "frame-doom-sentinels",
+        "prompt": "put a Santa hat on the masked man, sitting over his hood. Wrap strings of coloured Christmas lights around the giant robots. Add falling snow and a light layer of snow on the ground."
+      },
+      "clip": {
+        "prompt": "The masked man slowly raises both arms. The Christmas lights on the giant robots glow brighter. Snow keeps falling. The robots stay still. Slow, steady push-in.",
+        "duration": 8,
+        "audio": false
+      }
+    }
+  ]
+}
