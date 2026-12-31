@@ -102,7 +102,7 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b095 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #8 | 17 | Episode 11 (Side Quest) | b061 | on-box page locked from V&A capture_map.jsonl (p. 17) |
 | b096 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #8 | 19 | Episode 11 (Side Quest) | b062 | on-box page locked from V&A capture_map.jsonl (p. 19) |
 | b097 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #8 | 20 | Episode 11 (Side Quest) | b064 | on-box page locked from V&A capture_map.jsonl (p. 20) |
-| b098 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #600 | 12 | Origin Episode 8 | b006 | on-box page locked from V&A capture_map.jsonl (p. 12) |
+| b098 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #600 | 12 | Origin Episode 8 | b006 | on-box page locked from V&A capture_map.jsonl (p. 12); page shows Kristoff on the throne at Castle Doom, not Doom's damaged mind |
 | b099 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #258 | 12 | Origin Episode 8 | b020 | unavailable original scene; rewritten for Fantastic Four (1961) #258 p. 12 (on box) |
 | b100 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 3 | Origin Episode 8 | b050 | legacy recapture locked to Fantastic Four (1961) #611 p. 3 |
 | b101 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 5 | Origin Episode 8 | b053 | on-box page locked from V&A capture_map.jsonl (p. 5) |

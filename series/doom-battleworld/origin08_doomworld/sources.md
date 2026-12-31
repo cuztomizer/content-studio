@@ -3,7 +3,7 @@
 All narration is written in original prose for Comics Lane Truth.
 
 ## Verified Page-by-Page Marvel Comics App Reads
-- [../page_reads/fantastic_four_1998_571.md](../page_reads/fantastic_four_1998_571.md) — Fantastic Four (1998) #571, pp. 13–14: the Council's captive Doom and the Dooms held in the Hole.
+- [../page_reads/fantastic_four_1998_571.md](../page_reads/fantastic_four_1998_571.md) — Fantastic Four (1998) #571, pp. 13–14: in Universe 45, the Council collars an alternate Doctor Doom, and bald captives in the Hole chant the name Doom.
 - [../page_reads/fantastic_four_1998_572.md](../page_reads/fantastic_four_1998_572.md) — Fantastic Four (1998) #572: reviewed; not used for narration. The issue centers on the Council, the Celestials, and Reed choosing his family. Valeria appears only briefly in pp. 11–14, without material needed for Doom's story.
 - [../page_reads/ff_2011_01.md](../page_reads/ff_2011_01.md) — FF (2011) #1, pp. 24–26: Valeria brings Uncle Doom into the Future Foundation.
 - [../page_reads/ff_2011_02.md](../page_reads/ff_2011_02.md) — FF (2011) #2, pp. 3–11 and 14–22: Doom at the Baxter Building, Kristoff as the backup, the transfer in Latveria, Doom's restoration, and his deal with Valeria.
@@ -11,7 +11,7 @@ All narration is written in original prose for Comics Lane Truth.
 
 ## Retained Legacy Captures
 - Old b085 → b062: *Fantastic Four (1961) #611*, page 21. Valeria kisses Doom on the cheek. Valeria's birth remains in Origin Episode 7.
-- Old b098 → b006: *Fantastic Four (1961) #600*, page 12. Doom with his damaged mind after the Intelligencia used him.
+- Old b098 → b006: *Fantastic Four (1961) #600*, page 12. Kristoff sits on the throne at Castle Doom; Nathaniel Richards, between an alternate Reed and a blue-masked figure, tells Kristoff to throw the doors open because Victor's life depends on it.
 - Old b099 → b020: *Fantastic Four (1961) #258*, page 12. Young Kristoff beside Doom in Doom's library.
 - Old b100 → b050: *Fantastic Four (1961) #611*, page 3. Doom sits enthroned among alternate Dooms and examines two Infinity Gauntlets.
 

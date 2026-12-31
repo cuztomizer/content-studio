@@ -5,7 +5,7 @@
 - **YouTube Title (EN):** Doctor Doom: Unthinkable & Valeria *(34 chars — ≤ 40 lock, zero hashtags)*
 - **YouTube Title (ES — Multiverso):** Doctor Doom: Impensable y Valeria *(33 chars — ≤ 40 lock, zero hashtags)*
 - **Target Length:** 25–40 min (32 min target)
-- **Current Draft:** 38 beats, 1290 words, ~8.6 min @ 150 wpm
+- **Current Draft:** 38 beats, 1291 words, ~8.6 min @ 150 wpm
 - **Audio:** Single Narrator Brian (`en-US-BrianMultilingualNeural`), orchestral music bed, zero SFX, zero Doom character voice.
 - **Visuals:** 100% real Marvel Comics panels (4 beats on verified on-box pages; 34 beats queued for Station 2 capture). One page per beat.
 - **Model:** Marvel Recap: Doctor Doom, Part 3, chapter Doom VS Valeria Richards (first half: Valeria's birth, Under Her Skin, Unthinkable, and The Hammer Falls Hell escape), expanded to full narration.

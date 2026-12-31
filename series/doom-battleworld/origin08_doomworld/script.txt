@@ -1,5 +1,5 @@
 # Origin Episode 8 — Doctor Doom & Valeria: Doomworld
-# Status: partially narrated — final chapter pending FF #600 and #611 | Beats: 64 | Words: 1961 | Est: 13.1 min @ 150 wpm (Target: 30 min)
+# Status: partially narrated — final chapter pending FF #600 and #611 | Beats: 64 | Words: 1979 | Est: 13.2 min @ 150 wpm (Target: 30 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -8,21 +8,21 @@
 Armed with two Infinity Gauntlets and a parliament of alternate selves, Doctor Doom built an entire universe in his own image — only to watch his own creations rise up and tear it down.
 
 [BEAT 002 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOMWORLD_REBELLION_PANEL — High priests of science and magic closing in on a chained Doctor Doom | FRAMING pan | CAPTURE_NEEDED]
-Before he ever created Battleworld, Victor von Doom got a dress rehearsal for godhood — and it began when his mind was shattered and only Reed Richards's young daughter could put him back together.
+Before he ever created Battleworld, Victor von Doom got a dress rehearsal for godhood — and it began when Reed Richards's young daughter brought him into the Future Foundation.
 
 ## Chapter 1: Uncle Doom Joins the Future Foundation
 
 [BEAT 003 | Fantastic Four (1998) #571 | PAGE 13 | BOUND_DOOM_PANEL — Upper panels: a bald Reed beside a bound, green-cloaked Doom and an ornate collar | FRAMING panel_crop | CAPTURE_NEEDED]
-In Fantastic Four issue five hundred seventy-one, Reed Richards watched as an ornate collar was held up beside a bound captive. Another Reed gripped the blue helmet of that green-cloaked prisoner: Doctor Doom.
+In Fantastic Four issue five hundred seventy-one, in Universe 45, Reed Richards watched as an ornate collar was held up beside a bound captive. Another Reed gripped the blue helmet of that green-cloaked prisoner, an alternate Doctor Doom.
 
 [BEAT 004 | Fantastic Four (1998) #571 | PAGE 13 | COLLARED_DOOM_PANEL — Later panels: a flash as the collar is fitted, followed by Doom kneeling and repeating his name | FRAMING panel_crop | CAPTURE_NEEDED]
-A bright flash accompanied the fitting of the collar. Doom was left kneeling with his back to the group, repeating only his own name.
+A bright flash accompanied the fitting of the collar. The alternate Doom was left kneeling with his back to the group, repeating only his own name.
 
 [BEAT 005 | Fantastic Four (1998) #571 | PAGE 14 | THE_HOLE_PANEL — Upper panels show the entrance opening; wide middle panel shows the Hole beneath the Council chamber, filled with identical bald captives | FRAMING pan | CAPTURE_NEEDED]
-Reed questioned the other Reed, who opened an entrance deep beneath the Council's main chamber. Inside the huge dark prison called the Hole, countless identical bald captives chanted Doom's name.
+Reed questioned the other Reed, who opened an entrance deep beneath the Council's main chamber. Inside the huge dark prison called the Hole, countless identical bald captives chanted the name Doom.
 
-[BEAT 006 | Fantastic Four (1961) #600 | PAGE 12 | DAMAGED_DOOM_PANEL — Doom with his mind damaged after the Intelligencia used him | FRAMING pan | ON_BOX | OLD b098]
-After the Intelligencia had used Doom's mind, Victor's own thoughts were badly damaged. The smartest man in Latveria could no longer rely on the mind that had built his empire.
+[BEAT 006 | Fantastic Four (1961) #600 | PAGE 12 | KRISTOFF_THRONE_PANEL — Kristoff sits on the throne in Castle Doom; Nathaniel Richards stands between an alternate Reed and a blue-masked figure | FRAMING pan | ON_BOX | OLD b098]
+At Castle Doom, Kristoff sat on the throne in a green hood and told Nathaniel Richards that he asked too much. Nathaniel stood between an alternate Reed and a blue-masked figure and told Kristoff to throw the doors open, because Victor's life depended on it.
 
 [BEAT 007 | FF (2011) #1 | PAGE 24 | REED_FORBIDS_VALERIA_PANEL — Reed descending a staircase with Valeria and his father, then pointing angrily at Valeria | FRAMING panel_crop | CAPTURE_NEEDED]
 In FF issue one, Reed was shocked by news from his daughter, Valeria Richards, and from his father. As the three descended a staircase, Reed forbade Valeria to continue with her plan, but his father insisted that she was doing what she was meant to do.
