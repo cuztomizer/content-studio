@@ -1511,7 +1511,7 @@ class RealRepoTests(unittest.TestCase):
 
 
 class CommittedCalendarTests(unittest.TestCase):
-    """docs/calendar.json as committed. It is rebuilt in PRs, so it may be older than docs/data.json."""
+    """docs/calendar.json as committed. Its own workflow rebuilds it after a refresh, so it may be older than docs/data.json."""
 
     def test_the_committed_calendar_passes_the_contract(self):
         committed = load(REPO_ROOT / "docs" / "calendar.json")

@@ -1,0 +1,69 @@
+name: Rebuild release calendar
+
+# Keeps the read-only release calendar (docs/calendar.html) current: after each refresh of docs/data.json it
+# rebuilds docs/calendar.json and commits that one file. The refresh pushes with the workflow token and [skip ci],
+# which starts no other workflow, so this one listens for the refresh finishing instead.
+# It reads only public files already in this repo, calls no network and uses no secret.
+
+on:
+  workflow_run:
+    workflows: ["Refresh observability dashboard"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-calendar
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    # No check of how the refresh ended: it pushes docs/data.json before its console step, so a run that
+    # failed may still have new data. When nothing changed, the build gives the same bytes and nothing is committed.
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # An error (for one, an upload from a channel the roster doesn't know) stops here and writes nothing.
+      # The run goes red, the committed file stays, and the page shows "Out of date" after 26 hours.
+      - name: Rebuild docs/calendar.json
+        run: python3 scripts/release_calendar.py build
+
+      # These pushes skip CI, so the two checks CI would run on the file run here before anything is committed.
+      - name: Check the rebuilt file
+        run: |
+          python3 scripts/release_calendar.py validate
+          python3 -I scripts/check_privacy.py --paths docs/calendar.json
+
+      - name: Commit and push when the calendar changed
+        run: |
+          if git diff --quiet -- docs/calendar.json; then
+            echo "docs/calendar.json is unchanged; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- docs/calendar.json
+          git commit -m "Rebuild release calendar [skip ci]" -- docs/calendar.json
+          # Another push may land first (a merge, or the next refresh). Take it and try again; the run after
+          # the next refresh rebuilds from whatever data that push brought.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push $attempt was rejected; rebasing on main."
+            git pull --rebase origin main
+          done
+          echo "Could not push docs/calendar.json after three tries."
+          exit 1
