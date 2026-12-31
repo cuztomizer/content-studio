@@ -1,0 +1,67 @@
+**Fantastic Four (1961) #60**
+URL: https://www.marvelcomicsapp.com/viewer/4987 — 23 pages total
+Page numbers are those shown by the reader; the cover is page 1.
+
+- 1: Cover (skipped). "THE PERIL AND THE POWER!" shows Doom fighting Ben, with Reed wrapped around a rock and Johnny flying below.
+- 2: Splash page for "THE PERIL AND THE POWER!" by Stan Lee and Jack Kirby. Reed, Sue, and Ben watch by satellite as Doom, on the Surfer's board, hurls an ocean liner onto rocks. Reed holds Ben back from attacking.
+  - Quote: "HE'S TOYING WITH THAT OCEAN LINER LIKE SOME SUPER-POWERED MADMAN!" (Sue)
+  - Quote: "NOT YET, BEN! WE WOULDN'T STAND A CHANCE!" (Reed)
+- 3: Doom absent (Ben watches the liner rescue and mentions him); the first panel shows the stranded ship. Reed restrains Ben and reveals Army Ordnance is building a full-size anti-Doom weapon. Wyatt arrives to say Johnny has gone after Doom alone.
+  - Quote: "BUT, WITH HIS COSMIC POWER, HE'D PUT YOU OUT OF ACTION BEFORE YOU COULD TOSS THE FIRST PUNCH!" (Reed)
+  - Quote: "YOU KNOW I DESIGNED A WEAPON TO DEFEAT DOOM--ARMY ORDNANCE IS MAKING A FULL-SIZE MODEL OF MY MINIATURE PROTOTYPE RIGHT NOW!" (Reed)
+- 4: Doom flies on the Surfer's board, planning to seize every nation's capital. Johnny ambushes him with a heat bolt, which Doom absorbs without being jolted.
+  - Quote: "I'LL FLY TO THE CAPITAL OF EACH HELPLESS NATION, ONE BY ONE...SEIZING THE REINS OF POWER...UNTIL, AT LAST, ALL OF EARTH IS AT MY FEET!" (Doom)
+  - Quote: "MY COSMIC ENERGY CAN ABSORB YOUR USELESS FLAME AS A SPONGE SOAKS UP WATER!" (Doom)
+- 5: Doom vaporizes Johnny's flames and turns his own body into a heat-resistant, diamond-like crystalline substance, then speeds away into a black cloud with Johnny in pursuit.
+  - Quote: "NOT WHILE I POSSESS THE BEWITCHED BOARD OF THE SILVER SURFER!" (Doom)
+  - Quote: "I CAN OUT-DISTANCE YOU WITH THE EASE OF A RANDOM THOUGHT!" (Doom)
+- 6: Doom's cloud turns out to be a trap: a cyclone pursues Johnny and catches him, while Doom stands holding the Surfer's board.
+  - Quote: "HE'S TURNED THE CLOUD INTO A DEADLY, WHIRLING SOLIDIFIED CYCLONE!" (Johnny)
+  - Quote: "BEFORE MY WONDROUS WHIRLPOOL DISAPPEARS, I SHALL HAVE TAKEN WITH IT THE VERY LIFE OF JOHNNY STORM!" (Doom)
+- 7: Doom absent (mentioned). In Doom's Latverian castle, a guard yanks the powerless, chained Silver Surfer from a window and taunts him. Meanwhile Reed, Sue, and Ben fly toward Latveria in a cruiser sent by the Black Panther.
+  - Quote: "ONCE THE MASTER HAS DELIVERED HIS ULTIMATUM TO THE OUTSIDE WORLD, HE WILL RETURN...AND THEN THE SILVER SURFER WILL HAVE BREATHED HIS LAST!" (guard)
+  - Quote: "--IT IS POWER USURPED!! NOW, AS SURELY AS THE COSMOS STANDS, IT SHALL--IT MUST--DESTROY HIM!" (Silver Surfer)
+- 8: With help from the Black Panther, the FF locate Doom on a mountain through their magnifying scope; he has already seen them. Doom causes a tree to grow rapidly and snare their ship.
+  - Quote: "BUT, THERE'S NO CHANCE FOR A SURPRISE ATTACK...HE SEES US!" (Reed)
+  - Quote: "HE ACCELERATED THE TREE'S GROWTH RATE...CAUSING IT TO ZOOM INTO THE AIR, ENTANGLING ITS LIMBS ABOUT US!" (Reed)
+- 9: Doom absent (mentioned). Ben clings to the tree and Reed parachutes down with Sue, but the ground below has become a sea of flame, so Reed prepares to swing her away quickly.
+  - Quote: "THE GROUND BELOW US... IT'S A SEETHING TORRENT OF FLAME!" and "DOOM DID IT... BUT, IT WON'T HELP HIM...NOT NOW!" (Reed)
+  - Quote: "WITHIN YOUR INVISIBLE FORCE FIELD WE'D BE LIKE SITTING DUCKS FOR DOOM!" (Reed)
+- 10: Reed and Sue escape the flames while Ben climbs down and challenges Doom. Doom, heard but not seen, hurls a giant rock at Ben, who shatters it.
+  - Quote: "AWRIGHT, DOOM... I KNOW YER HERE!" (Ben)
+  - Quote: "INDEED YOU SHALL NOT LEAVE, YOU GRIMY, GROTESQUE ABOMINATION..." / "YOU WILL REMAIN UPON THAT VERY SPOT...FOREVER!" (Doom)
+- 11: Ben survives and mocks Doom, who chooses hand-to-hand combat, increasing his own strength to exceed Ben's. Ben charges him shouting "IT'S CLOBBERIN' TIME!"
+  - Quote: "BY WILLING MY OWN STRENGTH TO BE GREATER THAN YOURS, I'LL BEST YOU AT YOUR OWN GAME!" (Doom)
+  - Quote: "THAT WILL BE THE LAST ARROGANT WAR CRY YOU EVER UTTER!" (Doom)
+- 12: Doom enlarges his arms with cosmic energy and drives Ben to his knees, demanding that he beg. Ben wills himself back up and punches Doom in the head.
+  - Quote: "ON YOUR KNEES, YOU SENTIENCELESS SAVAGE! BEG, DO YOU HEAR? BEG!!" (Doom)
+  - Quote: "OKAY, BIG MOUTH... LET'S HEAR YA MAKE WITH THE SPEECHES NOW!!" (Ben)
+- 13: The Watcher observes Doom's fight with Ben on a small monitor from his lunar sanctum. Resisting the urge to intervene, he leaves to observe a newly evolving race elsewhere.
+  - Quote: "THE ARCH-VILLAIN DOOM IS POSSESSED OF POWERS NOT MEANT FOR MORTAL MAN..." (Watcher)
+  - Quote: "...FOR IT IS MY DUTY MERELY TO WATCH..!" (Watcher)
+- 14: Doom absent (mentioned). Reed hopes Army Ordnance arrives in time. He and Sue find Johnny alive under fallen trees in the devastated forest; Johnny says he failed them, then asks about Ben.
+  - Quote: "BUT, WHAT CAN ARMY ORDINANCE DO AGAINST THE COSMIC POWER OF DR. DOOM? NO WEAPON IN THE WORLD CAN HURT HIM NOW!" (Sue)
+  - Quote: "I THOUGHT I COULD BEAT DOOM ALONE--WITH MY SPEED, AND MY FLAME--BUT...HE'S TOO POWERFUL!! HE CAN DO ANYTHING!" (Johnny)
+- 15: Doom has trapped Ben in an anti-gravity stasis field. A cosmic current stops Reed's attack, and Doom opens a bottomless pit around Reed, Sue, and Johnny.
+  - Quote: "TOO BAD, RICHARDS! I TOOK THE PRECAUTION OF CHARGING THE AREA WITH IMPENETRABLE COSMIC CURRENT!" (Doom)
+  - Quote: "THIS IS FAR TOO GLORIOUS A MOMENT FOR ME TO END IT QUICKLY---SO I BEG YOU TO BE PATIENT!" (Doom)
+- 16: Johnny melts through the pit wall and attacks Doom, who unbalances Reed and Sue's perch. Sue shields Johnny from Doom's cosmic frost and bombards Doom with force spheres to buy time; Doom takes to the Surfer's board, enjoying the fight.
+  - Quote: "YOU YOUNG FOOL! DO YOU ACTUALLY EXPECT TO TAKE DR. DOOM UNAWARES?" (Doom)
+  - Quote: "YOU'RE FIGHTING BACK...MAGNIFICENTLY! GOOD! GOOD!" (Doom)
+- 17: Doom's cosmic frost extinguishes Johnny's flame, and Doom charges down on the board. Sue ducks at the last instant, and Doom crashes into a cliff she had made invisible; his armor protects him and he only briefly loses consciousness.
+  - Quote: "FOR, I AM HURTLING TO DESTROY YOU...ON A CURRENT OF COSMIC ENERGY!" (Doom)
+  - Quote: "HE WAS SO CONFIDENT...SO SURE OF VICTORY..." (Sue)
+- 18: The flying board strikes Johnny as he rushes in. Doom declares he will disintegrate the Fantastic Four. Beyond the mountains, the Inhumans land, and Black Bolt taps a giant oak.
+  - Quote: "OUR LITTLE GAME IS ENDED NOW! YOUR FEEBLE EFFORTS AT SELF-PRESERVATION HAVE CEASED TO AMUSE ME!" (Doom)
+  - Quote: "---THE POWER TO COMPLETELY DISINTEGRATE ANY LIVING MATTER ...!" (Doom)
+- 19: Doom absent. Local villagers spy on the Inhumans and panic when Black Bolt cuts through a tree with his bare hand, Medusa's hair snatches a villager's rifle, and Gorgon knocks down the hillside. The villagers flee.
+  - Quote: "THE GIRL'S HAIR...IT'S ALIVE!!" / "IT PLUCKED MY RIFLE... RIGHT OUT OF MY HANDS!" (villager)
+  - Quote: "THEY'RE MAGICIANS... DEMONS...OR WORSE!! THEY'LL KILL US ALL!" (villager)
+- 20: As Doom prepares to finish the FF, Reed's anti-cosmic flying wing, built by Army Ordnance with Tony Stark's company, drains much of Doom's energy. Doom weakens but quickly recovers.
+  - Quote: "AT LAST...MY MOMENT SUPREME! THE MOMENT WHEN I FINALLY, IRREVOCABLY ANNIHILATE THOSE WHO HAVE BEEN MY GREATEST ENEMIES...!" (Doom)
+  - Quote: "MY COSMIC POWER IS STILL TOO GREAT FOR YOU! EVEN AS I STAND HERE, MY STRENGTH RETURNS TO ITS MATCHLESS PEAK!" (Doom)
+- 21: Doom scornfully chases the flying wing, which Reed reveals was a decoy programmed to head into outer space. An explosion follows, Ben drops free as Doom's power ends, and the empty board returns toward the castle holding the Surfer. Reed explains that Doom violated Galactus's order confining the Surfer to Earth; the FF head for the Iron Dungeon. Teaser: "A NEW DANGER DAWNS!"
+  - Quote: "I SHALL PROVE MY UTTER CONTEMPT FOR YOU... AND FOR YOUR INEFFECTUAL SHIP... BY PURSUING IT..." (Doom)
+  - Quote: "HE DIDN'T REALIZE THAT THE SILVER SURFER, WHOSE POWER HE STOLE, HAD BEEN CONDEMNED TO REMAIN ON EARTH FOR EVER...BY ORDER OF GALACTUS!" (Reed)
+- 22: Letters page (Fantastic Four Fan Page); skipped.
+- 23: Continued letters page; skipped.

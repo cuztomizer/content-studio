@@ -1,0 +1,102 @@
+**Secret Wars (1984) #12**
+URL: https://www.marvelcomicsapp.com/viewer/7111 — 43 pages total
+Page numbers are those shown by the reader; the cover is page 1.
+
+- 1: Cover (skipped). Unmasked Doom, in green with an armored gauntlet, reaches toward the viewer in anguish; captioned "AFTER THE BIG BANG!"
+- 2: Title splash, "...NOTHING TO FEAR...": Captain America's shattered shield lies amid smoking ruins. The narration says twenty-one heroes lie dead, blown to pieces by a bolt from the blue. Doom is not shown, but the recap attributes the heroes' destruction to him.
+  - Quote: "That one was Doctor Doom, who managed to wrest away the godlike power of the Beyonder himself, and use it to utterly destroy the Super Heroes." (recap)
+- 3: Doom is absent. The narration lists the dead heroes amid the destroyed fortress. Villagers from the alien village, including Zsaji, see the smoke and rush toward the scene; Zsaji fears Colossus is dead.
+- 4: In his tower, Doom is masked again and surrounded by a yellow aura. The narration calls him the author of the carnage, and he confirms to Klaw that the heroes are dead. He seals the power back inside himself because a careless gesture could destroy worlds, while Klaw mocks him.
+  - Quote: "YES, KLAW... THEY ARE DEAD!" (Doctor Doom)
+  - Quote: "NOW, ONCE AGAIN, I SHALL DRAW THE POWER IN... CONTAIN IT... SEAL IT UP SAFELY WITHIN THE DEPTHS OF MY BEING!" (Doctor Doom)
+- 5: Klaw pulls off Doom's boots as Doom relaxes. When Klaw asks whether the heroes are really dead, an unmasked Doom hesitantly insists they must be. Meanwhile, the villains in Volcana's apartment travel through space with the Denver suburb under Molecule Man's power.
+  - Quote: "OF COURSE THEY'RE DEAD! THEY MUST BE DEAD!" (Doctor Doom)
+- 6: Doom is absent. The Enchantress summons a water elemental and questions it about the Beyonder. It explains that the Beyonder was everything in his own realm until he glimpsed Earth and became curious about the desire of other beings.
+  - Quote: "ONE THING CONFOUNDED HIM ABOVE ALL ELSE--THIS INCOMPLETENESS BEINGS OF OUR UNIVERSE SEEMED TO HAVE--THIS THING CALLED...DESIRE!" (water elemental)
+- 7: Doom appears in the elemental's flashbacks among the chosen villains, fighting, and entering the Beyonder's realm. The elemental explains that the Beyonder sorted his subjects by their desires, and that Doom attacked him and stole his power while the others fought.
+  - Quote: "BUT, WHILE EVERYONE ELSE WAS FIGHTING ON THE PLANET BELOW, DOCTOR DOOM MANAGED TO GET INTO THE BEYONDER'S REALM, WHERE HE ATTACKED THE BEYONDER HIMSELF!" (water elemental)
+  - Quote: "RIGHT... AND STOLE AWAY THE BEYONDER'S POWER!" (water elemental)
+- 8: The Enchantress empowers the elemental and sees visions of the heroes' destruction, Doom resting in his tower with Klaw, and a vision of a masked Doom invading Mephisto's realm to free his mother. The elemental reveals that the Beyonder is not dead but is hiding near Doom, too weak to act.
+  - Quote: "N-NO... HE IS CLOSE BY DOOM, BUT TOO WEAK TO ACT... HE IS HIDING WHERE DOOM WOULD NEVER SUSPECT, AWAITING AN OPPORTUNITY... A MOMENT OF VULNERABILITY." (water elemental, about the Beyonder)
+- 9: Doom is absent. The Lizard goes berserk in the apartment, and Volcana protects him. Doctor Octopus doubts Molecule Man can ever get them back to Earth and smashes through a wall in anger.
+- 10: Doom is absent. Molecule Man returns from practicing matter-energy conversion and boasts that, as Doom said, he can do anything. Doctor Octopus argues it is impossible to reach Earth; Molecule Man offers to prove him wrong, and Volcana begins to dissolve.
+  - Quote: "OUT PRACTICING MATTER-ENERGY CONVERSION! IT'S LIKE DOOM SAID-- I CAN DO ANYTHING!" (Molecule Man)
+- 11: Doom is absent. The Enchantress summons Volcana and prepares to drain her life force to return to Asgard and warn its people, sensing that everyone's fates are imperiled. Meanwhile, Molecule Man shows the other villains that he restored the stars the Beyonder destroyed and is learning to create spacewarps; Doctor Octopus attacks him.
+- 12: Doom is absent. Molecule Man buries Doctor Octopus in the pavement, and the Lizard tells him the Enchantress has taken Volcana. The Enchantress justifies killing Volcana by citing the danger of Doom's plans.
+  - Quote: "...DOOM MEANS TO INVADE MEPHISTO'S REALM--AND THEN, WHO KNOWS? GOLDEN ASGARD ITSELF MAY BE NEXT!" (Enchantress)
+- 13: Doom is absent. Molecule Man and the Lizard interrupt the Enchantress, freeing Volcana. The Enchantress teleports back to Battleworld, and the Lizard is carried along with her and attacks her there.
+- 14: The Lizard claws the Enchantress's face. She kills him and drains his life force to attempt a journey to Asgard. Meanwhile, in the Tower of Doom, Doom has fallen asleep, and Klaw, his eyes glowing yellow, creeps up behind him with his sonic cannon aimed at him.
+  - Quote: "AT THAT MOMENT, IN THE TOWER OF DOOM, THE MASTER DOZES..." (narration)
+  - Quote: "...AND THE SERVANT...?" (narration)
+- 15: Doom wakes and scolds Klaw for letting him sleep, explaining that power controlled only by his subconscious could throw reality into chaos or destroy the universe. Klaw suggests he might have revived the heroes; Doom denies it and agrees to let Klaw stage a play with solidified sound-energy images.
+  - Quote: "I DID NOT! I AM IN FULL CONTROL OF THE POWER! I KNOW WHAT I HAVE DONE... AND WHOM I HAVE UNDONE!" (Doctor Doom)
+  - Quote: "SPEAK NO MORE OF THEM, KLAW! THEY ARE DEAD!" (Doctor Doom)
+- 16: Doom lounges in his chair while Klaw presents a sound-energy play. Klaw shows Zsaji preserving the heroes' remains at the edge of existence, then using the last of her life-force to revive Colossus, whom his armored form had partly protected. Zsaji dies in Colossus's arms.
+  - Quote: "MADE WHOLE AGAIN, HE OPENS HIS EYES TO SEE HIS BELOVED ZSAJI BREATHE HER LAST, DRAINED OF EVERY IOTA OF HER LIFE-FORCE. NOW... SHE DIES IN HIS ARMS!" (Klaw)
+- 17: Klaw's play continues: Colossus revives Reed Richards with the fortress's healing machines, and Reed builds a cell-regeneration device to save the others, who are now heading for Doom's tower. Doom calls this absurd; Klaw suggests Doom subconsciously wanted them to survive.
+  - Quote: "ABSURD! THAT COULDN'T HAPPEN! THE ODDS ARE IMPOSSIBLE!" (Doctor Doom)
+  - Quote: "MAYBE YOU SECRETLY, SUBCONSCIOUSLY WANTED THEM TO SURVIVE... TO RISE FROM THE ASHES AND LIVE AGAIN!" (Klaw)
+- 18: Klaw goads Doom into using his omniscience to check on the heroes. Doom blasts Klaw, fearing that releasing the power would let his doubts make Klaw's tale real, yet he will eventually grow weary and fall asleep without it. He recalls having thought Reed dead before and wonders whether Captain America could overcome the odds.
+  - Quote: "CURSE YOU, KLAW! NOW THAT YOU'VE TOLD ME YOUR WRETCHED TALE, I MAY MAKE IT COME TRUE IF I LET THE POWER RISE!" (Doctor Doom)
+  - Quote: "AND, IF THERE WERE ONE MAN WHO MIGHT OVERCOME THE ODDS... IS IT NOT CAPTAIN AMERICA?" (Doctor Doom)
+- 19: Full-page panel: Thor's hammer smashes through the wall of Doom's tower. Klaw, slumped on the stairs, wryly resumes his argument while Doom recoils in shock.
+  - Quote: "THEN, AGAIN..." (Klaw)
+  - Quote: "THE HAMMER OF THOR!" (unmasked Doom, apparently)
+- 20: Doom realizes the heroes live and releases the power to destroy them again. Energy erupts uncontrollably around him, and Klaw warns that it is running amok; the bottom panel shows a huge cosmic blast rending a planet.
+  - Quote: "THEY LIVE! IT... IS TRUE! IT HAPPENED!" (Doctor Doom)
+  - Quote: "I MUST LET THE POWER RISE--! DESTROY THEM AGAIN!" (Doctor Doom)
+- 21: Doom says he nearly destroyed all reality and struggles to govern the power. Klaw offers to destroy the heroes himself if Doom shares some power; Doom agrees, transfers energy through his hand, and cuts it off when Klaw greedily demands more.
+  - Quote: "CLOSE... VERY CLOSE! I NEARLY DESTROYED ALL REALITY, KLAW!" (Doctor Doom)
+  - Quote: "I HAVE GIVEN YOU AN INFINITESIMAL MICRO-FRACTION OF MY STRENGTH--ENOUGH TO BLACKEN TEN THOUSAND SUNS--FAR MORE THAN ENOUGH TO SLAY... THEM!" (Doctor Doom)
+- 22: Outside, the revived heroes charge Doom's tower with Captain America leading. A huge foot appears in the foreground, and Spider-Man warns that something extremely dangerous is coming. Doom is only mentioned.
+  - Quote: "EVERYONE--! ATTACK!!" (Captain America)
+  - Quote: "UH-OH, GUYS! MY SPIDER-SENSE JUST KICKED INTO OVERDRIVE! SOMETHING AWESOMELY DANGEROUS THIS WAY COMES!" (Spider-Man)
+- 23: A giant magenta monster attacks the heroes and terrified bystanders. Klaw delights in now being able to create real things; he revives Ultron, makes him captain of Doom's army, and conjures more monsters. Doom is absent.
+  - Quote: "HEE, HEE! THIS IS WONDERFUL! INSTEAD OF JUST SOUND IMAGES, NOW I CAN CREATE REAL THINGS!" (Klaw)
+  - Quote: "THERE! ULTRON IS ALIVE AGAIN! AS ALIVE AS ROBOTS GET ANYWAY!" (Klaw)
+- 24: Wordless wide battle scene shown by the reader as a single page. The heroes fight Klaw's army of monsters, including a giant green hooded creature; Captain America leads the charge on the ground. Doom is absent.
+- 25: The Thing begins turning back into Ben Grimm while fighting a monster, then forces himself back into his rocky form and realizes he can now control the transformation. Meanwhile, the Hulk punches Ultron away. Doom is absent.
+  - Quote: "I COULDN'T, BEFORE! BUT I JUST DID IT!" (The Thing)
+  - Quote: "--I CAN CONTROL IT NOW! I CAN FEEL IT! I KNOW IT!" (The Thing)
+- 26: Ultron wounds the Hulk's leg, and other heroes rush in. Ultron suddenly explodes because the Wasp slipped inside him and pulled his wires; then a giant monster's foot smashes down among the heroes. Doom is absent.
+  - Quote: "I GOT INSIDE THROUGH THE SPACE CREATED WHEN THE HULK DENTED ULTIE A LITTLE AND JUST STARTED YANKING WIRES!" (Wasp)
+- 27: Full-page battle against the monsters. Captain America decides he must get past them to reach Doom, but Klaw confronts him and boasts of his power. Doom is only mentioned.
+  - Quote: "THIS IS HOPELESS! WE'LL NEVER WIN, UNLESS I CAN GET PAST THESE CATSPAWS-- --AND CARRY THE FIGHT TO DOOM, HIMSELF!" (Captain America, thought)
+  - Quote: "I, KLAW, WIELD POWER BEYOND YOUR IMAGINING NOW!" (Klaw)
+- 28: Captain America kicks Klaw down and runs into the tower. Klaw smirks and follows, revealing he let Cap pass. Cap bursts in on Doom, who is lounging and calmly sipping tea.
+  - Quote: "POWER DOESN'T IMPRESS ME! OUT OF MY WAY, KLAW!" (Captain America)
+  - Quote: "IF ONE AMONG YOUR GROUP COULD GET THIS FAR, IT WOULD, OF COURSE, BE YOU!" (Doctor Doom)
+- 29: Doom boasts that he is omnipotent. Captain America reminds him that he conquered the Beyonder and suggests Doom killed the heroes out of fear. Enraged, Doom unleashes his power and fires a huge blast; Klaw watches gleefully.
+  - Quote: "AND WHY WOULD YOU HAVE GONE THROUGH THE TROUBLE OF KILLING US IN THE FIRST PLACE, UNLESS... YOU WERE AFRAID!" (Captain America)
+  - Quote: "YOU SHALL NOT CONQUER ME! BEHOLD! I LET THE INFINITE POWER, THE POWER WHICH MAKES ME SUPREME AND INVINCIBLE, RISE--" (Doctor Doom)
+- 30: Doom believes he has atomized Captain America, but Cap reappears unharmed. Doom blasts him again, and Cap returns once more, driving Doom into panic.
+  - Quote: "NOW, NOW I MUST CALM THE RAGING STORM IN MY SOUL--BRING ORDER TO MY THOUGHTS--LEST THE RANDOM SPILLAGE OF POWER COSMIC CAUSED BY MY INNER UNREST-- --CAUSE THE UNTHINKABLE!" (Doctor Doom)
+  - Quote: "YOU--YOU MUST DIE--AND STAY DEAD! DIE!" (Doctor Doom)
+- 31: As Captain America rushes him, Doom collapses without being touched, struggling inwardly to control his power. Energy bursts from the Tower of Doom, and Cap fears that Doom losing this inner conflict could doom the universe.
+  - Quote: "HE CRUMBLED... WITHOUT BEING TOUCHED! I THINK HE'S FIGHTING ANOTHER BATTLE INSIDE--TO CONTROL HIS ENDLESS POWER!" (Captain America, thought)
+- 32: Captain America removes his mask and pleads with the kneeling Doom to accept his help as an anchor to reality. Klaw's eyes begin to glow strangely, and the remnant of the Beyonder issues out of Klaw toward Doom.
+  - Quote: "DOOM, LISTEN TO ME! YOU'RE LOSING TOUCH WITH REALITY! YOU--YOU NEED AN ANCHOR--!" (Captain America)
+  - Quote: "AND THEN, EERILY SILENTLY, THE SHIMMERING RADIANCE WHICH IS ALL THAT REMAINS OF THE ONCE-OMNIPOTENT BEYONDER ISSUES FORTH..." (narration)
+- 33: The Beyonder suddenly reclaims his power, pulling it out of the kneeling Doom. Doom falls to the floor; Klaw begs forgiveness, saying the Beyonder took over his body and used his cunning to engineer this.
+  - Quote: "WITH SAVAGE SUDDENNESS, THE BEYONDER RECLAIMS HIS POWER!" (narration)
+  - Quote: "THE BEYONDER, HE TOOK OVER MY BODY--! HE USED MY GUILE, MY WITS, MY CUNNING TO ENGINEER THIS!" (Klaw)
+- 34: The Beyonder changes Doom back to how he was before, restoring his metal mask, armor, and hood, which implies his scarred face has returned. Klaw throws himself into the energy to stay with his master, and Doom, Klaw, and the Beyonder vanish, leaving Captain America alone.
+  - Quote: "THAT MEANS YOUR FACE--! OH, NO!" (Klaw)
+  - Quote: "THEY--THEY'RE GONE! KLAW...DOOM...AND THE BEYONDER!" (Captain America)
+- 35: Doom is absent. The heroes, having driven off Klaw's creatures, meet Captain America outside the tower. Cap says the conflict is over and promises to explain later, then leads them back to Doombase to deal with unfinished business.
+  - Quote: "FOR THE MOMENT, LET'S JUST SAY... IT'S OVER! I'LL TELL YOU THE WHOLE STORY LATER!" (Captain America)
+- 36: Doom is absent. Colossus mourns at Zsaji's grave while Wolverine leads Nightcrawler away. In Doombase, Reed Richards prepares to work on a way home; Spider-Man snacks and goes to investigate voices coming from a room.
+  - Quote: "I'VE GOT A LOT OF WORK TO DO IN THE LAB IF I'M GOING TO FIND A WAY TO GET US HOME." (Reed Richards)
+- 37: Doom is absent. Storm and Professor X argue over X-Men leadership, while Spider-Man learns that the others' costumes do not respond to thought as his does. In the lab, Reed Richards gives the injured Hulk a crutch and leg brace.
+  - Quote: "NO...THEY'RE JUST--JUST CLOTHES!" (one of the X-Men, about the costumes)
+- 38: Doom does not appear. Lockheed returns with another dragon. Reed Richards explains that the wish-fulfillment phenomenon comes from residual energy left in Battleworld after the battle against Doom. Later, Captain America stands over the shards of his broken shield and concentrates.
+  - Quote: "...THE PLANET ITSELF SEEMS TO HAVE BEEN CHARGED WITH RESIDUAL ENERGY WHICH SEEMS TO RESPOND TO STRONG DESIRE OR FORCE OF WILL!" (Reed Richards)
+- 39: Doom is absent. Captain America's shield is restored. Reed Richards gathers the heroes and begins transporting them home in groups through the Beyonder's alien construct. Magneto chooses to go his own way, and Colossus refuses to leave with the X-Men.
+  - Quote: "I MUST GO MY OWN WAY, SPIDER-MAN... FOR NOW!" (Magneto)
+- 40: Doom is absent. Professor X tells the grieving Colossus that Zsaji cannot be revived, and Colossus agrees to return home. The second dragon swoops into the departing X-Men's transport, causing an energy fluctuation.
+  - Quote: "APPARENTLY, AT SOME POINT, DEATH IS IRREVOCABLE!" (Professor X)
+- 41: Doom is absent. Ben Grimm decides to stay on Battleworld because he can become human there, and She-Hulk takes his place in the Fantastic Four. He changes into human form and asks Reed to leave him the transport device.
+  - Quote: "I GOT ME, KID! THE REAL ME!" (Ben Grimm)
+- 42: Doom is absent. The Avengers and then the Fantastic Four, now including She-Hulk, depart for home. Reed silently withholds his suspicions about Ben's transformations. Ben remains alone on Battleworld, perched on a huge red creature. The page is marked "THE END."
+  - Quote: "I'M GONNA BE FINE! A LITTLE LONESOME MEBBE--!" (Ben Grimm)
+- 43: Post-story page (skipped). The reader covered this final page with its "You're all caught up!" end screen; the page image itself was not visible.
