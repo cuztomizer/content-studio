@@ -1,0 +1,66 @@
+**Fantastic Four (1961) #287**
+URL: https://www.marvelcomicsapp.com/viewer/5435 — 23 pages total
+Page numbers are those shown by the reader; the cover is page 1.
+
+- 1: Cover (skipped). A frightened housewife recoils beside a framed portrait of Doctor Doom.
+- 2: Splash page for "PRISONER OF THE FLESH" by John Byrne. The Wasp finds Reed Richards wearing an elaborate mechanical headpiece and using Avengers equipment.
+  - Quote: "'SELF IS THE ONLY PRISON THAT CAN EVER BIND THE SOUL.'" (epigraph, Henry van Dyke)
+- 3: Doom is mentioned but absent. The FF are staying with the Avengers while their headquarters is rebuilt. Marvel Girl's apparent return from the dead has prompted Reed to reconsider Doom, whom he remembers as alive during their first encounter with the Beyonder, after Doom's supposed death.
+  - Quote: "AS YOU WELL KNOW, DOOM IS ONE OF THE GREATEST MENACES MANKIND HAS EVER FACED--AND HE IS SUPPOSED TO BE DEAD." (Reed)
+  - Quote: "NEVERTHELESS, HE WAS HALE AND HEARTY DURING OUR FIRST ENCOUNTER WITH THE BEYONDER**, AT A TIME AFTER DOOM'S DEATH..." (Reed)
+- 4: Doom is mentioned but absent. Reed explains that his device scans for Doom's unique brain waves. He recalls Doom apparently being blasted into sub-atomic dust in FF #260. Sue arrives, heading to She-Hulk's hairdresser with the Wasp.
+  - Quote: "LIKE ALL HUMAN BEINGS VICTOR VON DOOM'S BRAIN-WAVE PATTERNS ARE AS UNIQUE, AS INDIVIDUALIZED AS HIS FINGER-PRINTS." (Reed)
+- 5: Doom absent. Reed walks Sue, She-Hulk, and the Wasp toward the hangar. Behind them, the unattended scanner detects a possible match for Doom's brain waves but cannot confirm it.
+  - Quote: "ALERT■ ALERT■ POTENTIAL DELTA WAVE MATCH■ CONFLICTING DATA■ POSITIVE IDENTIFICATION NOT POSSIBLE■" (scanner)
+- 6: Doom absent. On Embassy Row, Janet's hairdresser Andre styles Sue's hair. An explosion interrupts them, and She-Hulk sees the embassy across the street under attack.
+  - Quote: "HOLY COW! IT'S THE EMBASSY ACROSS THE STREET!" / "IT'S BEING ATTACKED!!" (She-Hulk)
+- 7: A hooded attacker fires energy blasts at the Latverian embassy. Sue mistakes him for the Invincible Man, the Skrull who impersonated Janet's father; the women decide to stop him regardless of his identity.
+  - Quote: "...THAT'S THE EMBASSY OF LATVERIA! THE HOMELAND OF DOCTOR DOOM!" (She-Hulk)
+  - Quote: "WHOEVER THIS CLOWN IS, HE'S ENDANGERING CIVILIAN LIVES!" (Janet)
+- 8: The Wasp fires a low-power sting at the hooded attacker, who recoils. Sue reveals her costume and carries herself and She-Hulk across the street on an invisible ramp, and She-Hulk punches the attacker.
+  - Quote: "WHAT...? NO! DON'T!!" (hooded attacker)
+  - Quote: "IT'S CLOBBERING TIME!" (She-Hulk)
+- 9: Sue traps the attacker in a force field. He recognizes her and says she should be helping him destroy Doctor Doom. He insists Doom is alive and points to an embassy window.
+  - Quote: "DOCTOR DOOM!" / "HE IS THE ONE I SEEK TO PUNISH FOR HIS CRIMES AGAINST MYSELF AND MANKIND! HE IS THE ONE I SEEK TO DESTROY!" (hooded attacker)
+  - Quote: "DEAD?! OF COURSE HE ISN'T DEAD. HOW COULD YOU EVEN THINK HE MIGHT BE, AFTER ALL THE TIMES HE HAS ELUDED DEATH IN THE PAST?" (hooded attacker)
+- 10: An armored figure in Doctor Doom's green cloak silently watches from the embassy window. The attacker says Doom tried to steal his war-suit and holds his wife Anya and baby daughter Maria hostage. Despite noting Doom's diplomatic immunity, the women decide to storm the embassy.
+  - Quote: "DOCTOR DOOM!!" (identifying the figure at the window)
+  - Quote: "MY SWEET ANYA, MY LITTLE MARIA-- HE HOLDS THEM HOSTAGE! HE... HE..." (hooded attacker)
+- 11: Doom absent. In the suburbs, Peggy flees with her baby to her mother-in-law Sarah. She says her husband Norm suddenly changed after going out for groceries, just before an incident involving the Fantastic Four, and imprisoned them at home.
+  - Quote: "WE'VE BEEN HELD PRISONER, SARAH! IN OUR OWN HOUSE! BY MY OWN HUSBAND!" (Peggy)
+- 12: Peggy recalls that Norm disappeared when a supermarket was wrecked in an incident involving Doctor Doom. He returned cold, speaking with a foreign accent, kept her prisoner, and built electronics and a costume in the basement. On television, she recognizes that costume as the one worn by the man attacking the Latverian embassy.
+  - Quote: "NOW ALL OF A SUDDEN HE SOUNDED LIKE ARNOLD SCHWARZENEGGER." (Peggy)
+  - Quote: "YOU WILL BE PLEASED TO KNOW YOUR CONFINEMENT WILL SOON BE ENDED." / "THE TIME IS RIPE FOR ME TO STRIKE!" (Norm)
+- 13: She-Hulk smashes through an embassy window. The hooded man (Norm) reveals detailed knowledge of the embassy's defenses, just before armed robot guards appear and the women engage them.
+  - Quote: ""FIRST LINE"? HOW MANY LINES ARE THERE? AND HOW DO YOU KNOW SO MUCH ABOUT THIS EMBASSY'S SECURITY?" (She-Hulk)
+  - Quote: "I KNOW BECAUSE I HAVE TO KNOW. NOW, BEWARE. THE SECOND LINE IS MORE... EFFICIENT." (Norm)
+- 14: While the women fight the robots, Norm slips away through a door. Growing suspicious of his knowledge of the embassy, Sue turns invisible and follows him.
+  - Quote: "THERE ARE ONLY FIFTY ROBOT UNITS IN THE EMBASSY SECURITY STAFF! WE WILL PREVAIL!" (Norm)
+  - Quote: "HE SURE MUST'VE DONE HIS HOMEWORK! DOOM HIMSELF PROBABLY DOESN'T KNOW AS MUCH ABOUT THIS EMBASSY!" (She-Hulk)
+- 15: Sue loses track of Norm in a corridor of many doors and opens a room where the armored Doom figure stands by the window. Meanwhile, Peggy and Sarah enter the damaged embassy to find and help Norm.
+  - Quote: "WHO DARES??" (armored Doom figure)
+  - Quote: "IT'S MY NORM WHO'S CAUSING ALL THIS, SARAH. I JUST KNOW IT!" (Peggy)
+- 16: The armored figure fires at Sue, but its sloppy attacks against her force fields reveal it to be a robot, which Sue destroys from within. When she takes this as proof Doom is dead, an unseen speaker disagrees.
+  - Quote: "...IF YOU WERE THE REAL DOCTOR DOOM... AND NOT JUST A ROBOT IMITATION..." (Sue)
+  - Quote: "...THIS PROVES THE REAL DOOM IS DEAD!" / "NO, SUSAN..." (Sue / unseen speaker)
+- 17: The hooded attacker blasts Sue, who had instinctively raised a force field. He refers to their previous battles, so Sue concludes he is not who he pretended to be and turns his headgear invisible, revealing the face of an ordinary-looking man.
+  - Quote: "DOOM NEVER DIES!!" (Doom, in Norm's body)
+  - Quote: "THEN YOU'RE DEFINITELY NOT WHO YOU'RE PRETENDING TO BE!" (Sue)
+- 18: Peggy spots her husband as he fires at Sue. Sue throws him against a wall with her expanded powers and brings debris down on him; buried beneath it, he recalls their previous battle.
+  - Quote: "YOU WILL NOT FIND THIS FACE A FAMILIAR ONE..." / "...BUT YOU WILL FIND MY POWER QUITE FAMILIAR INDEED!" (Doom, in Norm's body)
+  - Quote: "WHEN... LAST WE BATTLED... YOU IMPRESSED ME WITH YOUR INNER FIRES." (Doom, in Norm's body)
+- 19: Sue begins to suspect who her opponent is. Peggy smashes a vase over Sue's head and goes to help the man, who tells her he is not her husband and only inhabits his body.
+  - Quote: "THERE'S ONLY ONE VILLAIN WHO'S EVER COMPLIMENTED ME ON MY \"FIRES.\"" (Sue)
+  - Quote: "I AM NOT YOUR HUSBAND, PEGGY MACARTHUR. I ONLY WEAR HIS SHELL... AND WITHIN..." (Doom, in Norm's body)
+- 20: Doom reveals himself, looming before Peggy in the image of his iron mask. In flashback, he explains that Terrax had fused his armor, so as Terrax exploded he escaped into Norm using mind-transfer powers learned from the alien Ovoids.
+  - Quote: "I AM THE REAL DOCTOR DOOM!" (Doom)
+  - Quote: "...UNTIL I USED THE MIND TRANSFERRAL POWER I HAD LEARNED FROM THE ALIEN OVOIDS..." (Doom)
+- 21: Doom continues to appear to the reader with his iron mask over Norm's body. He tells the distraught Peggy that Norm perished; locked out of his embassy, Doom used Norm's wallet and home as a base and tricked the heroines into helping him break in. He reprograms the computers and takes the signal device from Sue's belt to summon the rest of the Fantastic Four.
+  - Quote: "IT WAS YOUR HUSBAND WHO PERISHED!" (Doom)
+  - Quote: "I AM A PRISONER IN THIS LUMP OF FLESH, PEGGY MACARTHUR. I INTEND TO ESCAPE." (Doom)
+- 22: Doom finishes his threat off-panel. The scene shifts to Johnny and Alicia riding in a horse-drawn carriage through an autumn park; Alicia explains she feels a faint sadness and nostalgia for her past feelings for Ben.
+  - Quote: "...I SHALL AT LAST DESTROY THEM!" (Doom, off-panel)
+  - Quote: "...THAT VERY HAPPINESS THAT MAKES ME SAD..." (Alicia)
+- 23: Doom absent. Just as Johnny begins asking Alicia an important question, his beeper alerts him to what he believes is Sue in trouble, which is actually Doom's summons. Johnny flames on and flies off, leaving Alicia to pray. The issue ends with a preview of the next issue, "FULL CIRCLE!", a Secret Wars II crossover with the Beyonder.
+  - Quote: "IT'S THE NEW BEEPER REED BUILT TO SUPPLEMENT OUR SIGNAL FLARE! IT IS SUE! SHE'S IN TROUBLE!" (Johnny)
+  - Quote: "FLAME ON!" (Johnny)

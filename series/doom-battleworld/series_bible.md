@@ -154,7 +154,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 06 — `Doctor Doom: The First Godhood` *(30 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin06_first_godhood/`
 - **ES Title:** `Doctor Doom: El Primer Dios` *(27 chars)*
-- **Runtime:** Currently 63 beats, 1,957 words (13.0 min; 15 beats on box). **Target: ~30 min (~4,500 words).**
+- **Runtime:** Currently 51 beats, 1,565 words (10.4 min; 51 beats on box). **Target: ~30 min (~4,500 words).**
 - **Hook:** Thirty years before God Emperor Doom forged Battleworld, Victor von Doom stole the power of a god for the first time.
 - **Planned Chapters & Verified Issues:** Ch 1 The Silver Surfer's Power Cosmic (*Fantastic Four* #57–60 — carries old `b038`–`b042`, standalone 1966 time ref fixed, 4 on-box pages locked); Ch 2 Secret Wars (1984): Doom Steals the Beyonder's Power (*Marvel Super Heroes Secret Wars* #1–12 — Galactus siphon, Beyonder theft, Klaw, Doom undone by his own subconscious doubt; carries old `b058`–`b066`); Ch 3 Secret Wars II & Aftermath (*Fantastic Four* #200, #287–288). See `origin06_first_godhood/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 07 (*Unthinkable & Valeria*).

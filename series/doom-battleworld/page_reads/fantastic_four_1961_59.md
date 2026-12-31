@@ -1,0 +1,55 @@
+**Fantastic Four (1961) #59**
+URL: https://www.marvelcomicsapp.com/viewer/4989 — 23 pages total
+Page numbers are those shown by the reader; the cover is page 1.
+
+- 1: Cover (skipped). "DOOMSDAY!" shows Black Bolt breaking through a barrier while the Fantastic Four are thrown back, with the banner "The Inhumans Break Free!" Doom is not pictured.
+- 2: Splash page for "DOOMSDAY!" by Stan Lee and Jack Kirby. Doom absent (mentioned). Reed broadcasts a plea for the nations to unite against Doom while Sue despairs and Ben tries to encourage her.
+  - Quote: "OH, BEN-- WHAT GOOD CAN ALL THIS DO? HOW CAN ANYTHING STOP DOOM --NOW THAT HE POSSESSES THE POWER OF THE SILVER SURFER?" (Sue)
+- 3: Doom absent (mentioned). Reed warns military chiefs-of-staff about Doom and asks them to maintain their defenses while the Fantastic Four tries to stop him. Afterward, Reed breaks down over his helplessness, and Ben and Sue try to steady him.
+  - Quote: "HIS KINGDOM IS SMALL, GENERAL--BUT HIS POWER IS VIRTUALLY LIMITLESS!" (Reed)
+  - Quote: "ALL MY POWERS-- ALL MY KNOWLEDGE--AND I'M TOTALLY HELPLESS BEFORE THE THREAT OF DOCTOR DOOM!" (Reed)
+- 4: Doom absent (mentioned). Reinvigorated by Ben's deliberate provocation, Reed retires to his lab to find a way to defeat Doom. Soviet supersonic bombers head for Latveria to destroy Doom themselves.
+  - Quote: "HOW CAN ANY INDIVIDUAL--OR EVEN ANY SUPER-TEAM, LIKE OURSELVES, STAND UP TO A MAN WHO HAS THE POWER OF COSMIC ENERGY AT HIS COMMAND?!" (Sue)
+- 5: A corrosive cloud that forms out of a clear sky eats away the attacking bombers' metal, dropping the pilots by parachute. Doom watches from his castle observatory and declares himself master of the world.
+  - Quote: "IT'S THE PERFECT DEFENSE AGAINST AIR ATTACK! NO PLANE--NO MISSILE --CAN PENETRATE IT!" (Doom)
+  - Quote: "SUCH AN EMOTION IS FOR LESSER BEINGS--IT IS HARDLY SUITABLE FOR ONE WHO IS MASTER OF THE WORLD!" (Doom)
+- 6: Doom taunts the chained, powerless Silver Surfer, who warns that the stolen cosmic power can destroy a galaxy. Doom kicks the Surfer and says he will keep him alive to see humanity grovel.
+  - Quote: "POWER, SUCH AS THAT WHICH YOU HAVE STOLEN FROM ME, MAY NEVER BE USED FOR MERE INDIVIDUAL GAIN!" (Silver Surfer)
+  - Quote: "--SO THAT YOU TOO WILL GROVEL AT MY FEET--ALONG WITH THE REST OF MANKIND!" (Doom)
+- 7: Doom stands over the collapsed Surfer with cosmic energy blazing from his hands and vows to enslave the planet, then announces "DOOMSDAY!" In New York, an exhausted Reed is interrupted with a message from Wyatt about Johnny.
+  - Quote: "BUT, IN MY HANDS, THIS MATCHLESS, ALL-ENCOMPASSING COSMIC POWER SHALL ENSLAVE AN ENTIRE PLANET--AND, AFTER THAT--PERHAPS A UNIVERSE, AS WELL!" (Doom)
+  - Quote: "DOOMSDAY!" (Doom)
+- 8: Doom absent (mentioned). Wyatt warns the team that Johnny intends to attack Doom alone. Johnny trains by flying over a National Guard unit, whose soldiers mistake him for a target and fire a new solar-beam gun.
+  - Quote: "I'LL SHOW THAT I CAN HIT DOOM BEFORE HE GETS A CHANCE TO EVEN USE HIS POWERS!" (Johnny)
+- 9: Doom absent (mentioned). Johnny dodges the solar beam and is convinced he can outspeed Doom the same way. Wyatt agrees to accompany him despite Reed's warning as they drive off in a Ferrari; Johnny also wants to free Crystal from the Negative Zone.
+  - Quote: "IF I COULD ROCKET PAST THEM FAST ENOUGH, I'LL DO THE SAME WITH DOOM--I KNOW I WILL!" (Johnny)
+- 10: Doom absent (Latveria mentioned as Johnny and Wyatt's destination). The trapped Inhumans gather in the Great Square, hoping Black Bolt has found a way to free them, and hail him as he flies above them.
+  - Quote: "SO LONG AS BLACK BOLT LIVES, WE WILL NEVER DESPAIR--NEVER ABANDON HOPE!" (Inhuman)
+- 11: Doom absent. Black Bolt silently signals impending disaster and sends the Inhumans to underground shelters. Medusa says he is about to speak, and a frightened Maximus begs him to stop.
+  - Quote: "DON'T DO IT, BLACK BOLT--DON'T DO IT!" (Maximus)
+- 12: Doom absent. Black Bolt shelters Maximus, who admits creating the barrier around the Inhumans, beneath his gliding membrane. Black Bolt then opens his mouth, and his voice sets off a sonic chain reaction that shatters the city.
+  - Quote: "AND THE VOICE OF BLACK BOLT IS HEARD THRUOUT THE LAND--!" (caption)
+- 13: Doom absent. Amid falling debris, Black Bolt's sonic force strikes the barrier and the dome vanishes. Maximus acknowledges that the Inhumans are free.
+  - Quote: "YOU'VE GIVEN THE INHUMANS--THEIR FREEDOM!!" (Maximus)
+- 14: Doom rides the Surfer's board over a European town and makes the air absorb all light, plunging panicked villagers into darkness for 24 hours. He then flies to the Aegean Islands to unleash more cosmic power.
+  - Quote: "HAH! USING THE POWERS OF THE SILVER SURFER, HOW SIMPLE IT IS TO CAUSE THE AIR MOLECULES TO ABSORB ALL LIGHT--THUS TURNING THE SKIES PITCH BLACK!" (Doom)
+  - Quote: "I HAVE CREATED TOTAL DARKNESS--A DARKNESS WHICH WILL LAST 24 HOURS--TO SHOW THE HELPLESS WORLD HOW MIRACULOUS I AM!" (Doom)
+- 15: Doom freezes an Aegean island for 24 hours and turns a gorilla into a giant red monster that will rampage for the same length of time. Reed watches him by satellite and resolves to outthink him.
+  - Quote: "HOW SIMPLE IT IS TO EFFECT A SUDDEN BIOLOGICAL CHANGE IN ANY LIVING BEING THRU USE OF COSMIC POWER!" (Doom)
+  - Quote: "IF I CAN'T OUT-FIGHT HIM, I MUST SOMEHOW OUT-THINK HIM!" (Reed)
+- 16: Doom absent (mentioned). Reed fears a world military attack on Doom would still fail; he tests a winged prototype device on Ben, which shocks him.
+  - Quote: "AND STILL THE ODDS WILL FAVOR DOOM--SO LONG AS HE HOLDS ONTO THE SPACE-SPAWNED POWERS WHICH ONLY THE SILVER SURFER HAS THE RIGHT TO POSSESS!" (Reed)
+  - Quote: "IT'S ONLY A PROTOTYPE--BUT IF LUCK IS WITH ME--IT CAN MEAN THE SALVATION OF THE HUMAN RACE!" (Reed)
+- 17: Doom absent (mentioned). Reed binds the enraged Ben and explains the gadget temporarily weakens its target and, more importantly, angers Doom.
+  - Quote: "IF IT CAN AFFECT A POWER-HOUSE LIKE YOU THAT WAY--THINK OF THE EFFECT IT MAY HAVE ON DR. DOOM!" (Reed)
+  - Quote: "HOWEVER, ITS MOST IMPORTANT FUNCTION IS TO MAKE DOOM ANGRY--THE MORE FURIOUS HE GETS, THE BETTER CHANCE WE'LL HAVE TO BEAT HIM!" (Reed)
+- 18: Doom absent. The freed Inhumans celebrate in their ruined city; Crystal longs to rejoin Johnny, and Medusa thanks Black Bolt.
+  - Quote: "NOW I CAN FIND JOHNNY AGAIN! NOTHING WILL EVER SEPARATE US--WE'LL BE TOGETHER AT LAST!" (Crystal)
+- 19: Doom absent. Crystal sets out to find Johnny; Karnak strikes Maximus, and the Council of Elders sends the Inhuman royal family into the human world.
+  - Quote: "WE, THE SIX WHO FORM THE ROYAL FAMILY AND COURT, SHALL ENTER THE WORLD OF THE HUMANS!" (elder)
+- 20: Doom absent. Black Bolt approves the plan and the Inhumans fly toward the human world in a Magno-Ship; Maximus fails to gain followers and cannot remember his weapons and plans.
+- 21: Reed and Ben work through the day on Reed's device. Doom rises from a volcanic eruption, satisfied with his tested cosmic power, and declares he will take over Earth. End of story; next issue teaser "THE TIDE TURNS!"
+  - Quote: "IF WE CAN'T STOP HIM--NEXT TIME HE APPEARS--THE WHOLE PLANET MIGHT BE HELPLESS BEFORE HIM!" (Reed)
+  - Quote: "BEFORE THIS DAY IS ENDED, MANKIND SHALL GROVEL HELPLESSLY AT MY FEET-- AND, AS FATE HAS OBVIOUSLY ORDAINED--DOCTOR DOOM SHALL BE MASTER OF EARTH!" (Doom)
+- 22: Letters page (skipped).
+- 23: Letters page (skipped).
