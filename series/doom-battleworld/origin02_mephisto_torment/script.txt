@@ -1,5 +1,5 @@
 # Origin Episode 2 — Doctor Doom vs Mephisto: Torment
-# Status: fully narrated | Beats: 108 | Words: 3304 | Est: 22.0 min @ 150 wpm (Target: 25–40 min)
+# Status: fully narrated | Beats: 98 | Words: 2930 | Est: 19.5 min @ 150 wpm (Target: 25–40 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -15,331 +15,301 @@ Yet that betrayal was only the climax of a war Victor had been fighting since ch
 
 ## Chapter 1: The Bargain of Cynthia von Doom
 
-[BEAT 004 | Books of Doom (2005) #1 | PAGE 4 | TOP_PANEL — Cynthia kneels in the forest practicing magic over a cauldron | FRAMING panel_crop | ON_BOX]
-Before Victor von Doom ever forged a suit of armor or ruled a nation, his mother Cynthia turned to magic to save her people from the Baron of Latveria. Kneeling in the forest, she practiced her spells over a cauldron.
+[BEAT 004 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 38 | BURIAL_PANEL — Upper-left panel: mourners at Cynthia's unmarked grave | FRAMING panel_crop | ON_BOX]
+Cynthia was buried in an unmarked grave, and Werner fled with young Victor before dawn.
 
-[BEAT 005 | Books of Doom (2005) #1 | PAGE 6 | MID_PANEL — A huge, shadowy horned demon looms behind Cynthia amid blue lightning. | FRAMING zoom | ON_BOX]
-Desperate to protect her husband Werner and her infant son, Cynthia turned to dark magic and summoned the demon lord Mephisto. She asked for the power to break the Baron's grip over her village, and Mephisto gladly granted it.
+[BEAT 005 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 38 | WHOLE_PAGE — Whole-page flashback: Cynthia's burial and Werner's attempts to dispose of and hide her trunk of arcana | FRAMING panel_crop | ON_BOX]
+Werner tried to throw Cynthia's trunk of magical objects from a tall bridge. The trunk returned to his wagon, and when he could not destroy it by fire or force, he hid it among his own belongings to keep it from Victor.
 
-[BEAT 006 | Books of Doom (2005) #1 | PAGE 6 | BOTTOM_PANEL — Cynthia's arcane lightning strikes down the Baron's soldiers, and the village children die as the demon's payment. | FRAMING pan | ON_BOX]
-Every bargain with Mephisto carries a trap hidden inside the wording. The power Cynthia received did not merely defeat the Baron's men; it spiraled out of control and slaughtered the innocent children of the village alongside the soldiers.
-
-[BEAT 007 | Books of Doom (2005) #1 | PAGE 6 | FULL_PAGE — Cynthia cries out in horror at what her power has caused during the night. | FRAMING full_page | ON_BOX]
-Cynthia cried out in horror at the carnage her power had caused during the night. The bargain that was meant to save her people had destroyed innocent lives.
-
-[BEAT 008 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 38 | WHOLE_PAGE — Whole-page flashback: Cynthia's burial and Werner's attempts to dispose of and hide her trunk of arcana | FRAMING panel_crop | ON_BOX]
-After Cynthia died, Werner tried to throw her trunk of magical objects from a tall bridge. The trunk returned to his wagon, and when he could not destroy it by fire or force, he hid it among his own belongings to keep it from Victor.
-
-[BEAT 009 | Fantastic Four Annual #2 (1964) | PAGE 4 | MID_PANEL — The Baron's soldiers take Werner away from young Victor to treat the Baron's dying wife. | FRAMING pan | ON_BOX]
-Werner's caution could not save him. When the Baron's wife fell terminally ill, the Baron's soldiers took Werner away from young Victor and ordered him to treat her.
-
-[BEAT 010 | Books of Doom (2005) #1 | PAGE 16 | BOTTOM_PANEL — Boris and the others find frozen young Victor after Werner's death, and Victor is later shown back at camp; Boris is not shown guiding him there. | FRAMING panel_crop | ON_BOX]
-Boris and the others found young Victor half-frozen in the snow after Werner's death. Later, the orphaned boy was back at the Romani camp.
-
-[BEAT 011 | Fantastic Four Annual #2 (1964) | PAGE 6 | TOP_PANEL — Young Victor discovers and opens his mother's hidden chest of magic potions and scientific secrets. | FRAMING panel_crop | ON_BOX]
-Years later, after his father Werner froze to death shielding him from the Baron's hounds, young Victor discovered his mother's hidden chest of occult artifacts. Inside were vials, talismans, and hand-copied spells that revealed why Cynthia had died.
-
-[BEAT 012 | Fantastic Four Annual #2 (1964) | PAGE 10 | MID_PANEL — Victor conducts occult experiments beside an ornate mystic book while his scientific equations lie on the table; he appears as a young college student. | FRAMING panel_crop | ON_BOX]
-As a young college student, Victor conducted occult experiments beside an ornate book of magic. Scientific equations lay on the same table, bringing together the two kinds of knowledge he would spend his life mastering.
-
-[BEAT 013 | Books of Doom (2005) #6 | PAGE 17 | TOP_PANEL — Doom enters a secret dungeon chamber and performs a ritual over a flaming cauldron, surrounded by candles. | FRAMING pan | ON_BOX]
+[BEAT 006 | Books of Doom (2005) #6 | PAGE 17 | TOP_PANEL — Doom enters a secret dungeon chamber and performs a ritual over a flaming cauldron, surrounded by candles. | FRAMING pan | ON_BOX]
 Even after he conquered Latveria and placed the iron mask over his scarred face, the throne meant nothing while Cynthia still suffered in Hell. Doom built a secret sanctum deep inside Castle Doom dedicated solely to summoning the devil.
 
-[BEAT 014 | Astonishing Tales (1970) #8 | PAGE 26 | BOTTOM_PANEL — Bottom panels: Latverian villagers discuss Doom's annual Midsummer's Eve summoning | FRAMING panel_crop | ON_BOX]
-In Astonishing Tales issue eight, Latverian villagers explained what their ruler did every year on Midsummer's Eve. In the dungeon beneath his castle, Doom used his mother's spells to summon demons.
+[BEAT 007 | Books of Doom (2005) #6 | PAGE 17 | BOTTOM_PANEL — Bottom panel: the fiery face of Mephisto hears Doom ask him to free Cynthia | FRAMING panel_crop | ON_BOX]
+In Books of Doom issue six, a fiery Mephisto heard Doom ask him to free Cynthia's soul. The demon asked why he would do so when Cynthia's suffering delighted him, leaving Doom to hear his terms.
 
-[BEAT 015 | Astonishing Tales (1970) #8 | PAGE 27 | MID_PANEL — A huge demonic face materializes above Doom as he performs a summoning in the dungeon of Castle Doom. | FRAMING zoom | ON_BOX]
-In the dungeon of Castle Doom, a huge demonic face materialized above Doom as he performed his summoning. The demon warned him that there was still time to turn back and save his soul.
-
-[BEAT 016 | Astonishing Tales (1970) #8 | PAGE 28 | BOTTOM_PANEL — The demon hurls a fireball at Doom, knocking him backward. | FRAMING panel_crop | ON_BOX]
-When another demon appeared and predicted that Doom would fail, Victor insisted on continuing. The demon hurled a fireball at him and knocked him backward, but Doom remained defiant.
-
-[BEAT 017 | Astonishing Tales (1970) #8 | PAGE 26 | TOP_PANEL — Frightened Latverian villagers discuss Doom's Midsummer's Eve rituals during a lightning storm over Castle Doom; they are not shown closing shutters. | FRAMING pan | ON_BOX]
+[BEAT 008 | Astonishing Tales (1970) #8 | PAGE 26 | TOP_PANEL — Frightened Latverian villagers discuss Doom's Midsummer's Eve rituals during a lightning storm over Castle Doom; they are not shown closing shutters. | FRAMING pan | ON_BOX]
 Down in the streets of Doomstadt, frightened Latverians watched lightning strike above Castle Doom. They feared what their ruler was meddling with on Midsummer's Eve.
 
-[BEAT 018 | Astonishing Tales (1970) #8 | PAGE 29 | TOP_PANEL — Top and middle panels: Doom discusses his bargain before the stone creature Kagrok appears | FRAMING panel_crop | ON_BOX]
+[BEAT 009 | Astonishing Tales (1970) #8 | PAGE 26 | BOTTOM_PANEL — Bottom panels: Latverian villagers discuss Doom's annual Midsummer's Eve summoning | FRAMING panel_crop | ON_BOX]
+In Astonishing Tales issue eight, Latverian villagers explained what their ruler did every year on Midsummer's Eve. In the dungeon beneath his castle, Doom used his mother's spells to summon demons.
+
+[BEAT 010 | Astonishing Tales (1970) #8 | PAGE 28 | BOTTOM_PANEL — The demon hurls a fireball at Doom, knocking him backward. | FRAMING panel_crop | ON_BOX]
+When another demon appeared and predicted that Doom would fail, Victor insisted on continuing. The demon hurled a fireball at him and knocked him backward, but Doom remained defiant.
+
+[BEAT 011 | Astonishing Tales (1970) #8 | PAGE 29 | TOP_PANEL — Top and middle panels: Doom discusses his bargain before the stone creature Kagrok appears | FRAMING panel_crop | ON_BOX]
 Doom reminded the demon that their bargain called for combat against a creature of Hell. A stone creature named Kagrok appeared, and Doom learned that defeating it would free his mother.
 
-[BEAT 019 | Astonishing Tales (1970) #8 | PAGE 31 | MID_PANEL — Right-hand lower panel: exhausted Doom sits on the dungeon floor as a demon looms over him | FRAMING panel_crop | ON_BOX]
+[BEAT 012 | Astonishing Tales (1970) #8 | PAGE 31 | MID_PANEL — Right-hand lower panel: exhausted Doom sits on the dungeon floor as a demon looms over him | FRAMING panel_crop | ON_BOX]
 Doom sat exhausted on the dungeon floor after Kagrok broke through his force field. The demon told him Cynthia's soul would remain in Hell, while threatening that Doom's own soul would someday join it.
-
-[BEAT 020 | Books of Doom (2005) #6 | PAGE 18 | WHOLE_PAGE — Whole page: Mephisto offers Doom a bargain, and Doom accepts it | FRAMING panel_crop | ON_BOX]
-Mephisto offered Doom one chance each year to fight for Cynthia, warning that every loss would earn him his people's hatred. When Doom accepted, the demon mocked him as a foolish king.
-
-[BEAT 021 | Books of Doom (2005) #6 | PAGE 17 | BOTTOM_PANEL — Bottom panel: the fiery face of Mephisto hears Doom ask him to free Cynthia | FRAMING panel_crop | ON_BOX]
-In Books of Doom issue six, a fiery Mephisto heard Doom ask him to free Cynthia's soul. The demon asked why he would do so when Cynthia's suffering delighted him, leaving Doom to hear his terms.
 
 ## Chapter 2: The Contest of the Aged Genghis
 
-[BEAT 022 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 21 | VISHANTI_TRIAL_PANEL — Whole page: sorcerers compete in the Vishanti trial; the middle panel shows the crystal scattering their spells as they strike at it. | FRAMING pan | ON_BOX | OLD b074]
-By nineteen eighty-nine's Triumph and Torment, Doom had failed to free Cynthia through science, time travel, and conquest. Then the ancient Vishanti summoned Earth's greatest mystics to compete for the title of Sorcerer Supreme.
-
-[BEAT 023 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 8 | TOP_PANEL — Aged Genghis rises in mystic light as the Vishanti restore his mind. | FRAMING panel_crop | ON_BOX]
+[BEAT 013 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 8 | TOP_PANEL — Aged Genghis rises in mystic light as the Vishanti restore his mind. | FRAMING panel_crop | ON_BOX]
 Once every hundred years, the immortal mystic known as the Aged Genghis wakes for a single lucid day. Empowered by the Vishanti, he calls the strongest sorcerers on Earth to a remote temple to test who deserves the mantle of Sorcerer Supreme.
 
-[BEAT 024 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 13 | TOP_PANEL — Doctor Strange arrives before the Temple of the Three, surrounded by white mist in the Javan rainforest; it is not a snowy Himalayan temple. | FRAMING pan | ON_BOX]
-Doctor Strange arrived before the Temple of the Three, surrounded by white mist in the Javan rainforest. He had come to compete for the mantle of Sorcerer Supreme.
-
-[BEAT 025 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 9 | MID_PANEL — A rival mystic receives the summons and begins preparing magic at a temple; Tareva, Wai Chee Yee, and Manuel Diego are not all shown together. | FRAMING panel_crop | ON_BOX]
+[BEAT 014 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 9 | MID_PANEL — A rival mystic receives the summons and begins preparing magic at a temple; Tareva, Wai Chee Yee, and Manuel Diego are not all shown together. | FRAMING panel_crop | ON_BOX]
 At another temple, a rival mystic received the summons to the contest and began preparing magic. Doctor Strange was far from the only sorcerer the Vishanti had called.
 
-[BEAT 026 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 11 | MID_PANEL — Doctor Strange receives the Aged Genghis's summons while sleeping in the Sanctum Sanctorum. | FRAMING panel_crop | ON_BOX]
+[BEAT 015 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 11 | MID_PANEL — Doctor Strange receives the Aged Genghis's summons while sleeping in the Sanctum Sanctorum. | FRAMING panel_crop | ON_BOX]
 In New York, Doctor Stephen Strange felt the summons pull at his mind and knew he could not refuse it. Even though he already held the title, the Vishanti demanded that every century's champion prove his worth all over again.
 
-[BEAT 027 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 14 | BOTTOM_PANEL — Sorcerers gathered from around the world assemble in the shadowed temple hall as the Aged Genghis welcomes them. | FRAMING pan | ON_BOX]
+[BEAT 016 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 13 | TOP_PANEL — Doctor Strange arrives before the Temple of the Three, surrounded by white mist in the Javan rainforest; it is not a snowy Himalayan temple. | FRAMING pan | ON_BOX]
+Doctor Strange arrived before the Temple of the Three, surrounded by white mist in the Javan rainforest. He had come to compete for the mantle of Sorcerer Supreme.
+
+[BEAT 017 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 14 | BOTTOM_PANEL — Sorcerers gathered from around the world assemble in the shadowed temple hall as the Aged Genghis welcomes them. | FRAMING pan | ON_BOX]
 Mystics arrived from every corner of the world, including Tareva, Wai Chee Yee, Manuel Diego, Jules Saint Thomas, Khalid Inshallah, and the mutant mystic known as Screamer. None of them expected the armored figure who stepped through the final portal.
 
-[BEAT 028 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 15 | TOP_PANEL — Doctor Doom strides into the temple chamber while the assembled sorcerers stop and stare. | FRAMING zoom | ON_BOX]
+[BEAT 018 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 15 | TOP_PANEL — Doctor Doom strides into the temple chamber while the assembled sorcerers stop and stare. | FRAMING zoom | ON_BOX]
 Doctor Doom entered the temple in full steel armor and emerald cloak, radiating both scientific menace and genuine arcane power. Strange immediately sensed that Doom had not come out of mere vanity.
 
-[BEAT 029 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 19 | MID_PANEL — Successive close-ups show Strange and Doom looking toward one another during the crystal transformation. | FRAMING panel_crop | ON_BOX]
+[BEAT 019 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 19 | MID_PANEL — Successive close-ups show Strange and Doom looking toward one another during the crystal transformation. | FRAMING panel_crop | ON_BOX]
 During the crystal transformation, Doctor Strange and Doctor Doom looked toward one another. Most contestants saw Doom as a technological warlord pretending to be a wizard, but Strange knew that Victor had studied forbidden magic for decades.
 
-[BEAT 030 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 19 | BOTTOM_PANEL — The Aged Genghis, joined with the Vishanti, becomes a towering crystal before the sorcerers. | FRAMING panel_crop | ON_BOX]
+[BEAT 020 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 19 | BOTTOM_PANEL — The Aged Genghis, joined with the Vishanti, becomes a towering crystal before the sorcerers. | FRAMING panel_crop | ON_BOX]
 The Aged Genghis announced the rules of the trial and immediately encased himself inside a colossal, jagged prison of living crystal. Whoever shattered the crystal and freed him would claim the title of Sorcerer Supreme.
 
-[BEAT 031 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 20 | TOP_PANEL — Sorcerers attack the crystal and its energy lashes back at them; the blast is yellow rather than violet. | FRAMING panel_crop | ON_BOX]
+[BEAT 021 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 20 | TOP_PANEL — Sorcerers attack the crystal and its energy lashes back at them; the blast is yellow rather than violet. | FRAMING panel_crop | ON_BOX]
 The sorcerers attacked the crystal, but it did not simply sit there waiting to be broken. Its yellow energy lashed back at them, putting the contestants themselves in danger.
 
-[BEAT 032 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 22 | MID_PANEL — Entranced contestants rise like zombie-like attackers while Strange and the other sorcerers raise shields. | FRAMING pan | ON_BOX]
-One by one, the other mystics fell to the crystal's blasts and turned on the remaining competitors. Within minutes, the temple floor became a chaotic battlefield of spells, shattered stone, and corrupted sorcerers.
+[BEAT 022 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 21 | VISHANTI_TRIAL_PANEL — Whole page: sorcerers compete in the Vishanti trial; the middle panel shows the crystal scattering their spells as they strike at it. | FRAMING pan | ON_BOX]
+The sorcerers struck at the crystal, and it scattered their spells. The contest for the title of Sorcerer Supreme was already underway.
 
-[BEAT 033 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 22 | TOP_PANEL — Top panels: Doom uses his visor displays to analyze entranced sorcerers | FRAMING panel_crop | ON_BOX]
+[BEAT 023 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 22 | TOP_PANEL — Top panels: Doom uses his visor displays to analyze entranced sorcerers | FRAMING panel_crop | ON_BOX]
 Inside his mask, Doom watched three displays analyzing the battle. Even while his rivals fell under the crystal's power, he studied their magic and recorded their techniques.
 
-[BEAT 034 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 23 | TOP_PANEL — Entranced sorcerers swarm Strange and Doom with blank, pale faces while Strange shields himself. | FRAMING zoom | ON_BOX]
-Pale-faced, entranced sorcerers swarmed Doctor Strange and Doctor Doom. Strange raised a shield against them as the fallen contestants closed in.
-
-[BEAT 035 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 25 | BOTTOM_PANEL — Doom uses crimson bands to restrain Strange in the final stage of the contest. | FRAMING panel_crop | ON_BOX]
-Doom turned on his last remaining rival and restrained Strange with crimson bands of magic. He refused to let anyone keep him from his goal.
-
-[BEAT 036 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 22 | TOP_PANEL — Doctor Strange creates and strengthens magical shields while the entranced rivals advance. | FRAMING panel_crop | ON_BOX]
+[BEAT 024 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 22 | TOP_PANEL — Doctor Strange creates and strengthens magical shields while the entranced rivals advance. | FRAMING panel_crop | ON_BOX]
 Stephen Strange took the opposite approach, deflecting the crystal's blasts while trying to keep the corrupted sorcerers from being killed. Even under lethal pressure, Strange refused to abandon his oath to preserve life.
 
-[BEAT 037 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 24 | MID_PANEL — Doom fights off entranced sorcerers with energy blasts near Strange; the attacker is not clearly shown on Strange's flank. | FRAMING panel_crop | ON_BOX]
+[BEAT 025 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 22 | MID_PANEL — Entranced contestants rise like zombie-like attackers while Strange and the other sorcerers raise shields. | FRAMING pan | ON_BOX]
+One by one, the other mystics fell to the crystal's blasts and turned on the remaining competitors. Within minutes, the temple floor became a chaotic battlefield of spells, shattered stone, and corrupted sorcerers.
+
+[BEAT 026 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 23 | TOP_PANEL — Entranced sorcerers swarm Strange and Doom with blank, pale faces while Strange shields himself. | FRAMING zoom | ON_BOX]
+Pale-faced, entranced sorcerers swarmed Doctor Strange and Doctor Doom. Strange raised a shield against them as the fallen contestants closed in.
+
+[BEAT 027 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 24 | MID_PANEL — Doom fights off entranced sorcerers with energy blasts near Strange; the attacker is not clearly shown on Strange's flank. | FRAMING panel_crop | ON_BOX]
 Doom fired energy blasts at the entranced sorcerers near Doctor Strange. Neither rival had room to relent while the other contestants stood between them and the crystal.
 
-[BEAT 038 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 25 | BOTTOM_PANEL — Bottom panels: Strange's astral form flies between green streams of energy toward the crystal | FRAMING panel_crop | ON_BOX]
-Strange realized that a physical body could not break through the crystal. He separated his astral form and sent it flying between the streams of energy toward the Aged Genghis.
-
-[BEAT 039 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 24 | MID_PANEL — Bottom panel: Doctor Strange and Doctor Doom remain standing before the crystal after defeating the entranced contestants. | FRAMING pan | ON_BOX]
+[BEAT 028 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 24 | MID_PANEL — Bottom panel: Doctor Strange and Doctor Doom remain standing before the crystal after defeating the entranced contestants. | FRAMING pan | ON_BOX]
 When the fighting with the entranced contestants ended, Doctor Strange and Doctor Doom remained standing before the crystal. They praised each other's performance, but the trial was not yet won.
 
-[BEAT 040 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 26 | BOTTOM_PANEL — Strange's astral form reaches the crystal and releases the Aged Genghis; Doom is not shown arriving just behind him. | FRAMING zoom | ON_BOX]
+[BEAT 029 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 25 | BOTTOM_PANEL — Doom uses crimson bands to restrain Strange in the final stage of the contest. | FRAMING panel_crop | ON_BOX]
+Doom turned on his last remaining rival and restrained Strange with crimson bands of magic. He refused to let anyone keep him from his goal.
+
+[BEAT 030 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 25 | BOTTOM_PANEL — Bottom panels: Strange's astral form flies between green streams of energy toward the crystal | FRAMING panel_crop | ON_BOX]
+Strange realized that a physical body could not break through the crystal. He separated his astral form and sent it flying between the streams of energy toward the Aged Genghis.
+
+[BEAT 031 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 26 | BOTTOM_PANEL — Strange's astral form reaches the crystal and releases the Aged Genghis; Doom is not shown arriving just behind him. | FRAMING zoom | ON_BOX]
 Strange's astral form reached the crystal and released the Aged Genghis. With that, Doctor Strange had won the trial.
 
-[BEAT 041 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 28 | DOOM_BOON_PANEL — Top row and lower-left panel: runner-up Doom claims a boon, and Doctor Strange is told that as Sorcerer Supreme he is duty-bound to fulfill Doom's wishes; it is the way of the Vishanti. | FRAMING panel_crop | ON_BOX | OLD b075]
+[BEAT 032 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 28 | DOOM_BOON_PANEL — Top row and lower-left panel: runner-up Doom claims a boon, and Doctor Strange is told that as Sorcerer Supreme he is duty-bound to fulfill Doom's wishes; it is the way of the Vishanti. | FRAMING panel_crop | ON_BOX]
 Stephen Strange won the contest — and Doctor Doom finished second. By the ancient laws of the trial, the winner owed the runner-up a single, unbreakable boon.
 
-[BEAT 042 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 28 | TOP_PANEL — The Aged Genghis grants runner-up Doom a boon and binds Doctor Strange, as Sorcerer Supreme, to fulfill it according to the way of the Vishanti; no separate oath-sealing ritual is shown. | FRAMING zoom | ON_BOX]
+[BEAT 033 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 28 | TOP_PANEL — The Aged Genghis grants runner-up Doom a boon and binds Doctor Strange, as Sorcerer Supreme, to fulfill it according to the way of the Vishanti; no separate oath-sealing ritual is shown. | FRAMING zoom | ON_BOX]
 The Aged Genghis granted runner-up Doom a boon. As Sorcerer Supreme, Doctor Strange was bound by the way of the Vishanti to fulfill a favor for one of the most dangerous men on the planet.
 
 ## Chapter 3: The Unbreakable Boon
 
-[BEAT 043 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 29 | CASTLE_DOOM_DEMAND_PANEL — Top panel: Doom tells Doctor Strange his mother's soul is captive in an infernal netherworld and demands help to free her. This occurs at the temple after the trial, before they travel to Castle Doom. | FRAMING panel_crop | ON_BOX | OLD b076]
+[BEAT 034 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 29 | CASTLE_DOOM_DEMAND_PANEL — Top panel: Doom tells Doctor Strange his mother's soul is captive in an infernal netherworld and demands help to free her. This occurs at the temple after the trial, before they travel to Castle Doom. | FRAMING panel_crop | ON_BOX]
 Doom did not ask for wealth, conquest, or the death of Reed Richards. He walked up to the Sorcerer Supreme and demanded help to descend into Hell and free his mother's soul.
 
-[BEAT 044 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 29 | MID_PANEL — Strange is taken aback as Doom reveals that his mother's soul was surrendered to a demon. | FRAMING zoom | ON_BOX]
+[BEAT 035 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 29 | MID_PANEL — Strange is taken aback as Doom reveals that his mother's soul was surrendered to a demon. | FRAMING zoom | ON_BOX]
 Stephen Strange stared at the iron mask in disbelief. He had braced himself for a demand for forbidden relics or political power, never expecting a plea rooted in a son's grief.
 
-[BEAT 045 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 29 | BOTTOM_PANEL — Strange reluctantly agrees to grant Doom's boon and help free his mother. | FRAMING panel_crop | ON_BOX]
+[BEAT 036 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 29 | BOTTOM_PANEL — Strange reluctantly agrees to grant Doom's boon and help free his mother. | FRAMING panel_crop | ON_BOX]
 Bound by the Vishanti's law and moved by the rare glimpse of humanity beneath the steel, Strange agreed to honor the debt. Doom did not thank him; he simply ordered the Sorcerer Supreme to meet him in Latveria.
 
-[BEAT 046 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 32 | TOP_PANEL — Top panel: Castle Doom silhouetted against the dusk sky above Doomstadt | FRAMING panel_crop | ON_BOX]
+[BEAT 037 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 32 | TOP_PANEL — Top panel: Castle Doom silhouetted against the dusk sky above Doomstadt | FRAMING panel_crop | ON_BOX]
 As dusk fell, Castle Doom stood silhouetted against the sky above Doomstadt. Doctor Strange had come to Latveria to honor the debt he owed its ruler.
 
-[BEAT 047 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 32 | TOP_PANEL — Doom introduces Strange to Boris, who bows and escorts Strange into Castle Doom; iron gates are not shown. | FRAMING panel_crop | ON_BOX]
+[BEAT 038 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 32 | TOP_PANEL — Doom introduces Strange to Boris, who bows and escorts Strange into Castle Doom; iron gates are not shown. | FRAMING panel_crop | ON_BOX]
 Inside the castle, Doom introduced Doctor Strange to Boris, his aging childhood guardian. Boris bowed and escorted Strange farther into Castle Doom.
 
-[BEAT 048 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 32 | MID_PANEL — Large central panel: Strange dines at a small table while Doom stands at the fireplace beneath Cynthia's portrait | FRAMING pan | ON_BOX]
+[BEAT 039 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 32 | MID_PANEL — Large central panel: Strange dines at a small table while Doom stands at the fireplace beneath Cynthia's portrait | FRAMING pan | ON_BOX]
 Strange ate at a small table while Boris offered him some local wine. Doom stood before the fireplace beneath his mother's portrait, his scarred face still hidden behind his iron mask.
 
-[BEAT 049 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 41 | BOTTOM_PANEL — Bottom-right panel: Doctor Strange walks with Boris through a stone corridor of Castle Doom | FRAMING pan | ON_BOX]
-Boris led Doctor Strange along a stone corridor inside Castle Doom, carrying a lantern ahead of him.
-
-[BEAT 050 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 32 | MID_PANEL — Doom stands before the fireplace directly beneath a large portrait of Cynthia von Doom. | FRAMING panel_crop | ON_BOX]
-Doom stood before the fireplace directly beneath a large portrait of Cynthia von Doom.
-
-[BEAT 051 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 32 | MID_PANEL — Large central panel: Strange and Doom discuss Cynthia beneath her portrait | FRAMING panel_crop | ON_BOX]
+[BEAT 040 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 32 | MID_PANEL — Large central panel: Strange and Doom discuss Cynthia beneath her portrait | FRAMING panel_crop | ON_BOX]
 Strange asked Doom what he remembered about Cynthia. Doom answered that he remembered his mother's face, her smile, and her touch.
 
-[BEAT 052 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 43 | TOP_PANEL — Top panels: Strange and Doom stand at the ritual site where Doom summons the powers of Hades | FRAMING panel_crop | ON_BOX]
-Strange and Doom stood at the ritual site in Castle Doom where Victor had repeatedly summoned the powers of Hades. Doom had fought those powers for his mother's sake, and every battle had ended in a stalemate.
+[BEAT 041 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 41 | BOTTOM_PANEL — Bottom-right panel: Doctor Strange walks with Boris through a stone corridor of Castle Doom | FRAMING pan | ON_BOX]
+Boris led Doctor Strange along a stone corridor inside Castle Doom, carrying a lantern ahead of him.
 
-[BEAT 053 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 39 | BOTTOM_PANEL — Bottom-left panel: young Victor removes objects from Cynthia's trunk while Valeria watches | FRAMING panel_crop | ON_BOX]
-Doom recalled opening his mother's trunk less than a year after his father died. Valeria watched as he began his search for power, which would consume him with both science and sorcery.
+[BEAT 042 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 41 | BORIS_REUNION_PANEL — Top panels: Boris comes to Victor, who wakes and calls his name | FRAMING panel_crop | ON_BOX]
+Boris remembered finding Victor again, years after they had last met. Victor woke to the sound of boots and called out Boris's name.
 
-[BEAT 054 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 41 | MID_PANEL — Large lower panel: Doom stands with folded arms before Castle Doom and his robots | FRAMING panel_crop | ON_BOX]
+[BEAT 043 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 41 | DOOM_LEARNING_PANEL — Middle panels: close-up of masked Doom speaking with Boris | FRAMING panel_crop | ON_BOX]
+Boris asked what had happened to him. Victor answered that he had been learning and hardening himself, and that he had made himself powerful.
+
+[BEAT 044 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 41 | MID_PANEL — Large lower panel: Doom stands with folded arms before Castle Doom and his robots | FRAMING panel_crop | ON_BOX]
 Boris told Strange that Doom had seized Latveria's throne and ruled through his technology, demanding complete obedience. Yet years of conquest had never eased Victor's torment over his mother's fate.
 
-[BEAT 055 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 42 | MID_PANEL — Strange recalls the Vishanti and the Eye of Agamotto glows; Strange does not project a distinct Vishanti symbol between them. | FRAMING panel_crop | ON_BOX]
-The Eye of Agamotto glowed on Strange's chest as he watched his unusual pupil. Doom was learning quickly, and Strange wondered how the dictator would use that magic if they survived.
-
-[BEAT 056 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 43 | MID_PANEL — Strange warns Doom that they are risking their souls by entering Hades to face Mephisto; he does not specifically mention Doom's ego. | FRAMING panel_crop | ON_BOX]
-Strange warned Doom that freeing Cynthia meant facing Mephisto himself in Hades. Both men would be risking their souls.
-
-[BEAT 057 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 43 | BOTTOM_PANEL — Doom dismisses Strange's caution and raises his hand; his fist is not clearly clenched. | FRAMING zoom | ON_BOX]
-Doom dismissed Strange's caution and raised his hand. Strange insisted that caution was not cowardice, and the two men joined in casting their spell.
-
-[BEAT 058 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 42 | TOP_PANEL — Strange instructs Doom in the mystic arts over weeks of study as Doom meditates and levitates within glowing spheres. | FRAMING pan | ON_BOX]
+[BEAT 045 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 42 | TOP_PANEL — Strange instructs Doom in the mystic arts over weeks of study as Doom meditates and levitates within glowing spheres. | FRAMING pan | ON_BOX]
 For days, the Sorcerer Supreme and the Lord of Latveria prepared together inside the castle walls. Strange was startled by how fast Doom learned, absorbing centuries of mystic theory with the same cold speed he applied to quantum physics.
 
-[BEAT 059 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 42 | BOTTOM_PANEL — Bottom panels: Doom secretly boosts his armor's power after Strange retires | FRAMING panel_crop | ON_BOX]
+[BEAT 046 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 42 | MID_PANEL — Strange recalls the Vishanti and the Eye of Agamotto glows; Strange does not project a distinct Vishanti symbol between them. | FRAMING panel_crop | ON_BOX]
+The Eye of Agamotto glowed on Strange's chest as he watched his unusual pupil. Doom was learning quickly, and Strange wondered how the dictator would use that magic if they survived.
+
+[BEAT 047 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 42 | BOTTOM_PANEL — Bottom panels: Doom secretly boosts his armor's power after Strange retires | FRAMING panel_crop | ON_BOX]
 After Strange retired for the night, Doom secretly increased the power of his armor. He knew Strange was still stronger in sorcery, and he intended to make up the difference with technology.
 
-[BEAT 060 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 44 | WHOLE_PAGE — Whole page: Castle Doom melts away and Strange leads Doom through a yellow-white portal inside a magical sphere | FRAMING zoom | ON_BOX]
+[BEAT 048 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 43 | TOP_PANEL — Top panels: Strange and Doom stand at the ritual site where Doom summons the powers of Hades | FRAMING panel_crop | ON_BOX]
+Strange and Doom stood at the ritual site in Castle Doom where Victor had repeatedly summoned the powers of Hades. Doom had fought those powers for his mother's sake, and every battle had ended in a stalemate.
+
+[BEAT 049 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 43 | MID_PANEL — Strange warns Doom that they are risking their souls by entering Hades to face Mephisto; he does not specifically mention Doom's ego. | FRAMING panel_crop | ON_BOX]
+Strange warned Doom that freeing Cynthia meant facing Mephisto himself in Hades. Both men would be risking their souls.
+
+[BEAT 050 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 43 | BOTTOM_PANEL — Doom dismisses Strange's caution and raises his hand; his fist is not clearly clenched. | FRAMING zoom | ON_BOX]
+Doom dismissed Strange's caution and raised his hand. Strange insisted that caution was not cowardice, and the two men joined in casting their spell.
+
+[BEAT 051 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 44 | WHOLE_PAGE — Whole page: Castle Doom melts away and Strange leads Doom through a yellow-white portal inside a magical sphere | FRAMING zoom | ON_BOX]
 Castle Doom seemed to melt away as Doctor Strange led Doom toward a yellow-white portal to Hades. Protected inside a magical sphere, the two crossed a boundary with no turning back.
 
 ## Chapter 4: Into the Pits of Mephisto
 
-[BEAT 061 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 45 | HELL_DESCENT_PANEL — Large bottom panel: Doctor Doom and Doctor Strange wade together through the burning infernal realm while demons block their way. | FRAMING pan | ON_BOX | OLD b077]
+[BEAT 052 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 45 | HELL_DESCENT_PANEL — Large bottom panel: Doctor Doom and Doctor Strange wade together through the burning infernal realm while demons block their way. | FRAMING pan | ON_BOX]
 Strange and Doom entered Mephisto's domain and fought their way toward Cynthia's trapped spirit.
 
-[BEAT 062 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 49 | BOTTOM_PANEL — Bottom-left panel: Strange and Doom emerge onto a vast barren wasteland under a dark sky | FRAMING pan | ON_BOX]
-Strange and Doom emerged onto a vast, barren wasteland beneath a dark sky. Doom could not tell how they had arrived there, and Strange warned that Mephisto would give them no time to get their bearings.
-
-[BEAT 063 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 46 | TOP_PANEL — Winged demons swoop down while a horde of demons surrounds Strange and Doom. | FRAMING pan | ON_BOX]
+[BEAT 053 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 46 | TOP_PANEL — Winged demons swoop down while a horde of demons surrounds Strange and Doom. | FRAMING pan | ON_BOX]
 Mephisto knew they had arrived the instant their boots touched the sulfur ground. He unleashed swarms of jagged, shrieking demons to test how quickly the unlikely partners would fracture under pressure.
 
-[BEAT 064 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 50 | TOP_PANEL — Top panel: Strange fires green magic and Doom fires a red energy blast at giant crows | FRAMING panel_crop | ON_BOX]
-Giant crows descended on the pair, and Strange warned Doom not to let the birds surround them. Strange fired green magic while Doom sent a red energy blast into the flock.
-
-[BEAT 065 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 49 | TOP_PANEL — Top panels: Strange calls Doom through falling rocks, and the two combine their power | FRAMING panel_crop | ON_BOX]
-As rocks fell around them, Strange called Doom to his side and told him to join his power to Strange's. Doom obeyed, and together they raised a column of yellow light.
-
-[BEAT 066 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 50 | BOTTOM_PANEL — Bottom panels: Mephisto watches Strange and Doom cross a river in Hell | FRAMING panel_crop | ON_BOX]
-From a rocky height, Mephisto watched Strange and Doom make their way across his realm. He recognized that the pair were formidable together and decided to deny them even the smallest victory.
-
-[BEAT 067 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 59 | BOTTOM_PANEL — The Eye of Agamotto blazes with golden light on Strange's chest and shatters Mephisto's illusion. | FRAMING zoom | ON_BOX]
-Doctor Strange called upon the Eye of Agamotto, flooding the cavern with pure truth that burned Mephisto's illusions into drifting cinders. Even in the belly of Hell, the light of the Vishanti carved a narrow path forward.
-
-[BEAT 068 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 52 | BOTTOM_PANEL — Bottom panels: Doctor Strange struggles alone against a storm of wind on rocky ledges | FRAMING panel_crop | ON_BOX]
-Mephisto began showing his guests the torments of Hades by turning on Doom's ally. Alone on a rocky ledge, Strange fought against a fierce wind that blinded him at every dangerous step.
-
-[BEAT 069 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 39 | MID_PANEL — Flashback panels: young Victor lies unconscious beside his frozen father in the snow, then rages in grief | FRAMING panel_crop | ON_BOX]
-In a flashback Doom recounted to Strange, Boris found young Victor unconscious beside his frozen father in the snow. When Victor recovered, his grief turned into rage, and he vowed to make mankind pay.
-
-[BEAT 070 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 60 | TOP_PANEL — Top and right panels: Mephisto holds another figure aloft and shows Doom a vision of the planets | FRAMING panel_crop | ON_BOX]
-Mephisto reclined before Doom, with another figure held aloft above a crouched man. He praised Doom's schemes and offered him the entire planet if Victor would obey him.
-
-[BEAT 071 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 60 | MID_PANEL — Left lower panel: Doom stands defiant beside a fiery cliff | FRAMING panel_crop | ON_BOX]
-Doom refused to be intimidated. Standing beside the fiery chasm, he warned Mephisto never to underestimate human will and insisted that Strange would not break either.
-
-[BEAT 072 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 61 | TOP_PANEL — Top panels: Doom waves away Mephisto's offer while Mephisto holds a ball of white energy | FRAMING panel_crop | ON_BOX]
-Doom waved away the offer, declaring that he could take the world without any gift from Mephisto. The demon replied that there was still one thing Doom could never claim by himself.
-
-[BEAT 073 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 52 | MID_PANEL — Mephisto sits on his throne amid fire and mentions the souls of Hades, including victims of Doctor Doom. | FRAMING zoom | ON_BOX]
-From his place amid the fire, Mephisto welcomed Strange and Doom to his kingdom. He reminded Doom that many of the souls in Hades had once been victims of Doom himself.
-
-[BEAT 074 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 48 | TOP_PANEL — Mephisto laughs at Strange and Doom and then appears as a huge red horned demon looming over them. | FRAMING panel_crop | ON_BOX]
+[BEAT 054 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 48 | TOP_PANEL — Mephisto laughs at Strange and Doom and then appears as a huge red horned demon looming over them. | FRAMING panel_crop | ON_BOX]
 Mephisto laughed at Doom's demand to free Cynthia. Then he appeared as a huge red horned demon towering over Doom and Strange.
 
-[BEAT 075 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 73 | MID_PANEL — Mephisto's hellfire erupts against the shield around Strange and Doom; Strange's cape is not visibly torn. | FRAMING panel_crop | ON_BOX]
-Mephisto's hellfire erupted against the shield surrounding Strange and Doom. The two had reached the devil himself, and now they had to withstand his power.
+[BEAT 055 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 49 | BOTTOM_PANEL — Bottom-left panel: Strange and Doom emerge onto a vast barren wasteland under a dark sky | FRAMING pan | ON_BOX]
+Strange and Doom emerged onto a vast, barren wasteland beneath a dark sky. Doom could not tell how they had arrived there, and Strange warned that Mephisto would give them no time to get their bearings.
 
-[BEAT 076 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 61 | BOTTOM_PANEL — Mephisto reveals Cynthia's spirit hanging above Doom; she is not shown encased in stone and chains. | FRAMING zoom | ON_BOX]
+[BEAT 056 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 49 | TOP_PANEL — Top panels: Strange calls Doom through falling rocks, and the two combine their power | FRAMING panel_crop | ON_BOX]
+As rocks fell around them, Strange called Doom to his side and told him to join his power to Strange's. Doom obeyed, and together they raised a column of yellow light.
+
+[BEAT 057 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 50 | TOP_PANEL — Top panel: Strange fires green magic and Doom fires a red energy blast at giant crows | FRAMING panel_crop | ON_BOX]
+Giant crows descended on the pair, and Strange warned Doom not to let the birds surround them. Strange fired green magic while Doom sent a red energy blast into the flock.
+
+[BEAT 058 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 50 | BOTTOM_PANEL — Bottom panels: Mephisto watches Strange and Doom cross a river in Hell | FRAMING panel_crop | ON_BOX]
+From a rocky height, Mephisto watched Strange and Doom make their way across his realm. He recognized that the pair were formidable together and decided to deny them even the smallest victory.
+
+[BEAT 059 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 52 | MID_PANEL — Mephisto sits on his throne amid fire and mentions the souls of Hades, including victims of Doctor Doom. | FRAMING zoom | ON_BOX]
+From his place amid the fire, Mephisto welcomed Strange and Doom to his kingdom. He reminded Doom that many of the souls in Hades had once been victims of Doom himself.
+
+[BEAT 060 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 52 | BOTTOM_PANEL — Bottom panels: Doctor Strange struggles alone against a storm of wind on rocky ledges | FRAMING panel_crop | ON_BOX]
+Mephisto began showing his guests the torments of Hades by turning on Doom's ally. Alone on a rocky ledge, Strange fought against a fierce wind that blinded him at every dangerous step.
+
+[BEAT 061 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 59 | BOTTOM_PANEL — The Eye of Agamotto blazes with golden light on Strange's chest and shatters Mephisto's illusion. | FRAMING zoom | ON_BOX]
+Doctor Strange called upon the Eye of Agamotto, flooding the cavern with pure truth that burned Mephisto's illusions into drifting cinders. Even in the belly of Hell, the light of the Vishanti carved a narrow path forward.
+
+[BEAT 062 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 60 | TOP_PANEL — Top and right panels: Mephisto holds another figure aloft and shows Doom a vision of the planets | FRAMING panel_crop | ON_BOX]
+Mephisto reclined before Doom, holding a small green winged figure above him. He praised Doom's schemes and offered him the entire planet if Victor would obey him.
+
+[BEAT 063 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 60 | MID_PANEL — Left lower panel: Doom stands defiant beside a fiery cliff | FRAMING panel_crop | ON_BOX]
+Doom refused to be intimidated. Standing beside the fiery chasm, he warned Mephisto never to underestimate human will and insisted that Strange would not break either.
+
+[BEAT 064 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 61 | TOP_PANEL — Top panels: Doom waves away Mephisto's offer while Mephisto holds a ball of white energy | FRAMING panel_crop | ON_BOX]
+Doom waved away the offer, declaring that he could take the world without any gift from Mephisto. The demon replied that there was still one thing Doom could never claim by himself.
+
+[BEAT 065 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 61 | BOTTOM_PANEL — Mephisto reveals Cynthia's spirit hanging above Doom; she is not shown encased in stone and chains. | FRAMING zoom | ON_BOX]
 Mephisto revealed Cynthia's spirit hanging above Doom. Victor reached toward his mother, the one thing the devil possessed that he wanted above all else.
 
-[BEAT 077 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 61 | BOTTOM_PANEL — Bottom close-up: Doom's narrowed eyes through his iron mask as he asks Mephisto's price | FRAMING zoom | ON_BOX]
+[BEAT 066 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 61 | BOTTOM_PANEL — Bottom close-up: Doom's narrowed eyes through his iron mask as he asks Mephisto's price | FRAMING zoom | ON_BOX]
 Through the slits of his iron mask, Doom's narrowed eyes fixed on Mephisto. Victor asked what price the demon wanted for his mother's freedom.
-
-[BEAT 078 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 72 | MID_PANEL — Mephisto unleashes a huge blast that strikes both Strange and Doom and hurls them backward. | FRAMING panel_crop | ON_BOX]
-Mephisto did not even bother standing up from his throne. He unleashed a tidal wave of absolute infernal power that battered Strange's strongest shields and scorched Doom's armor down to bare metal.
-
-[BEAT 079 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 73 | BOTTOM_PANEL — Strange struggles to shield Doom and Cynthia's effigy against Mephisto's overwhelming power; he is not shown on one knee. | FRAMING panel_crop | ON_BOX]
-Strange struggled to shield Doom and the image of Cynthia from Mephisto's overwhelming power. Even the Sorcerer Supreme could not match the devil's raw strength inside Hell.
 
 ## Chapter 5: The Betrayal in Hell
 
-[BEAT 080 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 64 | DOOM_BETRAYAL_PANEL — Bottom panels: Doom strikes Doctor Strange down and tells the demons, by the terms of his bargain, he delivers the Sorcerer Supreme to their master. | FRAMING panel_crop | ON_BOX | OLD b078]
+[BEAT 067 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 64 | DOOM_BETRAYAL_PANEL — Bottom panels: Doom strikes Doctor Strange down and tells the demons, by the terms of his bargain, he delivers the Sorcerer Supreme to their master. | FRAMING panel_crop | ON_BOX]
 Mephisto was too strong in his own realm to defeat by force. So Doom did the unthinkable: he appeared to betray Strange, offering the Sorcerer Supreme's soul in exchange for his mother.
 
-[BEAT 081 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 64 | WHOLE_PAGE — Whole page: Doctor Strange fights demons, then Doom turns and strikes him | FRAMING zoom | ON_BOX]
+[BEAT 068 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 64 | WHOLE_PAGE — Whole page: Doctor Strange fights demons, then Doom turns and strikes him | FRAMING zoom | ON_BOX]
 While Doctor Strange was still holding off Mephisto's demons, Doom turned on him. Victor fired an energy blast into the sorcerer who had been fighting beside him.
 
-[BEAT 082 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 65 | TOP_PANEL — Upper-right panels: close-ups of Doom answering the imprisoned Strange | FRAMING panel_crop | ON_BOX]
-Strange asked Doom what Mephisto had offered him. Doom only replied that he and Mephisto had made a bargain.
-
-[BEAT 083 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 64 | BOTTOM_PANEL — Bottom-right panel: Doom stands over fallen Doctor Strange and delivers him to the demons | FRAMING zoom | ON_BOX]
+[BEAT 069 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 64 | BOTTOM_PANEL — Bottom-right panel: Doom stands over fallen Doctor Strange and delivers him to the demons | FRAMING zoom | ON_BOX]
 Standing over the fallen Doctor Strange, Doom told the demons that he was delivering the Sorcerer Supreme to Mephisto under the terms of their bargain.
 
-[BEAT 084 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 68 | MID_PANEL — Mephisto stands beside the imprisoned Strange and tells him to look at what has happened. | FRAMING panel_crop | ON_BOX]
-Mephisto stood beside the imprisoned Doctor Strange and told him to look at what had happened. The devil now held the Sorcerer Supreme at his mercy.
+[BEAT 070 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 65 | TOP_PANEL — Upper-right panels: close-ups of Doom answering the imprisoned Strange | FRAMING panel_crop | ON_BOX]
+Strange asked Doom what Mephisto had offered him. Doom only replied that he and Mephisto had made a bargain.
 
-[BEAT 085 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 65 | BOTTOM_PANEL — Mephisto laughs with delight after Doom delivers Strange to him. | FRAMING zoom | ON_BOX]
+[BEAT 071 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 65 | BOTTOM_PANEL — Mephisto laughs with delight after Doom delivers Strange to him. | FRAMING zoom | ON_BOX]
 Mephisto's eyes lit up with pure greed. Cynthia von Doom was a minor trophy kept alive mostly to torment her son, whereas the soul of Doctor Stephen Strange was a prize that could tip the balance of the cosmos.
 
-[BEAT 086 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 65 | TOP_PANEL — Top-left panels: Strange is trapped in a white crystal prison while Doom and Mephisto stand nearby | FRAMING panel_crop | ON_BOX]
+[BEAT 072 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 65 | TOP_PANEL — Top-left panels: Strange is trapped in a white crystal prison while Doom and Mephisto stand nearby | FRAMING panel_crop | ON_BOX]
 Strange remained trapped in a white, crystal prison that blocked his spells. Mephisto laughed and told the captive sorcerer that he should have chosen his allies more carefully.
 
-[BEAT 087 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 66 | MID_PANEL — Mephisto releases Cynthia's soul into a newly formed body; he does not shatter a stone prison. | FRAMING pan | ON_BOX]
+[BEAT 073 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 66 | MID_PANEL — Mephisto releases Cynthia's soul into a newly formed body; he does not shatter a stone prison. | FRAMING pan | ON_BOX]
 Mephisto honored the bargain and released Cynthia's soul. Her spirit entered a newly formed human body, giving her a chance to live again.
 
-[BEAT 088 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 66 | BOTTOM_PANEL — Cynthia turns to Victor in confusion and asks who he is. | FRAMING zoom | ON_BOX]
+[BEAT 074 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 66 | BOTTOM_PANEL — Cynthia turns to Victor in confusion and asks who he is. | FRAMING zoom | ON_BOX]
 Cynthia turned to the towering figure in the green cloak and iron mask. Confused by the sight of him, she asked who he was.
 
-[BEAT 089 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 66 | BOTTOM_PANEL — Cynthia, newly given a body, walks with Doom and looks at him in bewilderment; she does not step out of broken stone. | FRAMING panel_crop | ON_BOX]
+[BEAT 075 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 66 | BOTTOM_PANEL — Cynthia, newly given a body, walks with Doom and looks at him in bewilderment; she does not step out of broken stone. | FRAMING panel_crop | ON_BOX]
 Cynthia, now in her new body, walked beside Doom and looked at him in bewilderment. The armored man beside her was the son she had left behind as a child, but what would she think of the price he had paid for her?
 
 ## Chapter 6: Cynthia's Renunciation and Ascension
 
-[BEAT 090 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 67 | TOP_PANEL — Mephisto points to the imprisoned Strange and tells Cynthia that Doom betrayed him to buy her a new life. | FRAMING zoom | ON_BOX]
+[BEAT 076 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 67 | TOP_PANEL — Mephisto points to the imprisoned Strange and tells Cynthia that Doom betrayed him to buy her a new life. | FRAMING zoom | ON_BOX]
 Mephisto pointed to the imprisoned Strange and told Cynthia what had happened. Doom had betrayed the sorcerer to buy his mother a new life.
 
-[BEAT 091 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 67 | MID_PANEL — Cynthia recoils from Doom, who reaches out with his gauntlet; she is horrified but not clearly crying. | FRAMING panel_crop | ON_BOX]
+[BEAT 077 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 67 | MID_PANEL — Cynthia recoils from Doom, who reaches out with his gauntlet; she is horrified but not clearly crying. | FRAMING panel_crop | ON_BOX]
 Doom reached out with his iron gauntlet, but Cynthia recoiled from him in horror. She would not accept the freedom he had bought.
 
-[BEAT 092 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 68 | TOP_PANEL — Cynthia rejects Doom in the presence of the imprisoned Strange, saying she will not be party to betrayal; she does not visibly point at Strange. | FRAMING panel_crop | ON_BOX]
+[BEAT 078 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 68 | MID_PANEL — Mephisto stands beside the imprisoned Strange and tells him to look at what has happened. | FRAMING panel_crop | ON_BOX]
+Mephisto stood beside the imprisoned Doctor Strange and told him to look at what had happened. The devil now held the Sorcerer Supreme at his mercy.
+
+[BEAT 079 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 68 | TOP_PANEL — Cynthia rejects Doom in the presence of the imprisoned Strange, saying she will not be party to betrayal; she does not visibly point at Strange. | FRAMING panel_crop | ON_BOX]
 With the imprisoned Strange nearby, Cynthia rejected Doom. She refused to be part of a betrayal, even one that had bought her freedom.
 
-[BEAT 093 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 77 | CYNTHIA_ASCENSION_PANEL — Bottom-right panel: Cynthia ascends in blinding sanctified light after rejecting Doom's apparent treachery. | FRAMING panel_crop | ON_BOX | OLD b079]
+[BEAT 080 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 69 | TOP_PANEL — A hidden device made by Doom frees Strange from his prison; it is not identified as sonic. | FRAMING panel_crop | ON_BOX]
+Doom triggered a hidden safeguard and shattered the restraints holding Doctor Strange. Free once more, the Sorcerer Supreme leaped to his feet and unleashed the full wrath of the Vishanti.
+
+[BEAT 081 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 70 | MID_PANEL — Strange and Doom jointly blast Mephisto backward; they do not hit a collapsing throne. | FRAMING pan | ON_BOX]
+Together, Strange and Doom unleashed their power against Mephisto. Their combined blasts drove the lord of Hell backward, but they were still in his realm.
+
+[BEAT 082 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 72 | MID_PANEL — Mephisto unleashes a huge blast that strikes both Strange and Doom and hurls them backward. | FRAMING panel_crop | ON_BOX]
+Mephisto did not even bother standing up from his throne. He unleashed a tidal wave of absolute infernal power that battered Strange's strongest shields and scorched Doom's armor down to bare metal.
+
+[BEAT 083 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 73 | MID_PANEL — Mephisto's hellfire erupts against the shield around Strange and Doom; Strange's cape is not visibly torn. | FRAMING panel_crop | ON_BOX]
+Mephisto's hellfire erupted against the shield surrounding Strange and Doom. The two had reached the devil himself, and now they had to withstand his power.
+
+[BEAT 084 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 73 | BOTTOM_PANEL — Strange struggles to shield Doom and Cynthia's effigy against Mephisto's overwhelming power; he is not shown on one knee. | FRAMING panel_crop | ON_BOX]
+Strange struggled to shield Doom and the image of Cynthia from Mephisto's overwhelming power. Even the Sorcerer Supreme could not match the devil's raw strength inside Hell.
+
+[BEAT 085 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 77 | CYNTHIA_ASCENSION_PANEL — Bottom-right panel: Cynthia ascends in blinding sanctified light after rejecting Doom's apparent treachery. | FRAMING panel_crop | ON_BOX]
 Seeing her son trade an innocent man to the devil broke Cynthia's heart. She renounced Victor and refused freedom bought with another's suffering — and that single act of selfless purity shattered Mephisto's hold and lifted her soul straight out of Hell.
 
-[BEAT 094 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 77 | TOP_PANEL — Blinding white sanctified light erupts from Cynthia and overpowers Mephisto, who recoils in pain. | FRAMING zoom | ON_BOX]
+[BEAT 086 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 77 | TOP_PANEL — Blinding white sanctified light erupts from Cynthia and overpowers Mephisto, who recoils in pain. | FRAMING zoom | ON_BOX]
 Mephisto roared in agony as radiant white light burst from Cynthia's spirit. Hell could only hold a soul stained by selfishness or sin, and by choosing eternal torment over an innocent man's damnation, Cynthia had erased every drop of darkness left in her.
 
-[BEAT 095 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 77 | MID_PANEL — Mephisto is driven back by Cynthia's glowing light as birds rise around her; hellfire itself is not depicted. | FRAMING zoom | ON_BOX]
+[BEAT 087 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 77 | MID_PANEL — Mephisto is driven back by Cynthia's glowing light as birds rise around her; hellfire itself is not depicted. | FRAMING zoom | ON_BOX]
 Cynthia glowed with light, and birds rose around her as Mephisto was driven back. By refusing freedom bought with a stranger's suffering, she had broken the devil's hold on her soul.
 
-[BEAT 096 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 77 | BOTTOM_PANEL — Doom stands still beside the rising column of light as Cynthia ascends out of Hades. | FRAMING panel_crop | ON_BOX]
+[BEAT 088 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 77 | BOTTOM_PANEL — Doom stands still beside the rising column of light as Cynthia ascends out of Hades. | FRAMING panel_crop | ON_BOX]
 Doom stood utterly motionless beneath the blinding pillar of light, watching his mother rise into heaven believing he was irredeemable. He did not cry out, and he did not beg her to forgive him.
 
-[BEAT 097 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 77 | MID_PANEL — Cynthia rises into the light with arms outstretched; she is not clearly looking back down. | FRAMING pan | ON_BOX]
+[BEAT 089 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 77 | MID_PANEL — Cynthia rises into the light with arms outstretched; she is not clearly looking back down. | FRAMING pan | ON_BOX]
 Cynthia rose into the light with her arms outstretched. At last, she was beyond Mephisto's reach forever.
 
-[BEAT 098 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 78 | BOTTOM_PANEL — Mephisto rages that Cynthia is lost to him forever and banishes Strange and Doom from Hades. | FRAMING panel_crop | ON_BOX]
+[BEAT 090 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 78 | BOTTOM_PANEL — Mephisto rages that Cynthia is lost to him forever and banishes Strange and Doom from Hades. | FRAMING panel_crop | ON_BOX]
 Mephisto's victory turned into total humiliation in an instant. Because Cynthia had refused the trade, the contract was void, and Mephisto had lost both Cynthia von Doom and his legal claim on Stephen Strange.
-
-[BEAT 099 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 69 | TOP_PANEL — A hidden device made by Doom frees Strange from his prison; it is not identified as sonic. | FRAMING panel_crop | ON_BOX]
-At that exact second, Doom triggered a hidden safeguard and shattered the restraints holding Doctor Strange. Free once more, the Sorcerer Supreme leaped to his feet and unleashed the full wrath of the Vishanti.
-
-[BEAT 100 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 70 | MID_PANEL — Strange and Doom jointly blast Mephisto backward; they do not hit a collapsing throne. | FRAMING pan | ON_BOX]
-Together, Strange and Doom unleashed their power against Mephisto. Their combined blasts drove the lord of Hell backward, but they were still in his realm.
 
 ## Chapter 7: Triumph and Torment
 
-[BEAT 101 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 79 | TOP_PANEL — Strange and Doom return to Castle Doom, where Boris greets them. | FRAMING pan | ON_BOX]
+[BEAT 091 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 79 | TOP_PANEL — Strange and Doom return to Castle Doom, where Boris greets them. | FRAMING pan | ON_BOX]
 The portal sealed behind them, leaving the two sorcerers standing in the cold quiet of Castle Doom. The debt of the Vishanti was paid in full, and Cynthia von Doom was free at last.
 
-[BEAT 102 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 79 | MID_PANEL — Doom turns his back on Strange while Strange watches; Doom speaks as he dismisses him rather than leaving silently. | FRAMING panel_crop | ON_BOX]
+[BEAT 092 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 79 | MID_PANEL — Doom turns his back on Strange while Strange watches; Doom speaks as he dismisses him rather than leaving silently. | FRAMING panel_crop | ON_BOX]
 Strange offered Doom a hand, but Doom turned his back and told him to get away. Victor dismissed the sorcerer, saying he had no further need of his help.
 
-[BEAT 103 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 80 | DOOM_TEARS_PANEL — Top panels: Strange wonders whether Doom planned it all; large bottom panel shows masked Doom standing alone. | FRAMING zoom | ON_BOX | OLD b080]
-Strange wondered whether Doom had staged the betrayal on purpose, knowing Cynthia's horror would purify her soul, or whether Victor had truly meant to trade him. The comic leaves that question open — his mother was free, though she had left believing her son was a monster.
-
-[BEAT 104 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 81 | BOTTOM_PANEL — Close-up of Doom's eye with a tear behind his metal mask. | FRAMING zoom | ON_BOX]
-Alone in his darkened chamber, Victor von Doom did not remove his armor or speak a single boast. Behind the steel slits of his mask, a solitary tear rolled down his scarred cheek: he had won his greatest triumph at the cost of his mother's love.
-
-[BEAT 105 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 79 | MID_PANEL — Middle panel: Doom orders Boris to arrange Strange's transportation back to America | FRAMING panel_crop | ON_BOX]
+[BEAT 093 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 79 | MID_PANEL — Middle panel: Doom orders Boris to arrange Strange's transportation back to America | FRAMING panel_crop | ON_BOX]
 Doom called Boris and ordered him to attend to Strange's needs and arrange his transportation back to America. Then Victor said he wished to be alone.
 
-[BEAT 106 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 81 | TOP_PANEL — Top-right panel: the Aged Genghis recalls the fate of Cynthia and Doom | FRAMING panel_crop | ON_BOX]
-The Aged Genghis reflected on the ending of the story. Cynthia, who had suffered for so long, had found her own salvation, while Doom lived on with the triumph and the torment of what he had done.
+[BEAT 094 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 80 | DOOM_TEARS_PANEL — Top panels: Strange wonders whether Doom planned it all; large bottom panel shows masked Doom standing alone. | FRAMING zoom | ON_BOX]
+Strange wondered whether Doom had staged the betrayal on purpose, knowing Cynthia's horror would purify her soul, or whether Victor had truly meant to trade him. The comic leaves that question open — his mother was free, though she had left believing her son was a monster.
 
-[BEAT 107 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 80 | BOTTOM_PANEL — Doom stands alone on the battlements of Castle Doom beneath a dark sky; winter snow is not shown. | FRAMING pan | ON_BOX]
+[BEAT 095 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 80 | BOTTOM_PANEL — Doom stands alone on the battlements of Castle Doom beneath a dark sky; winter snow is not shown. | FRAMING pan | ON_BOX]
 Doom stood alone on the battlements of Castle Doom beneath a dark sky. Yet Triumph and Torment was not the first time Doom had risked everything; another desperate gambit had thrown him across centuries into a collision with another armored genius.
+
+[BEAT 096 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 81 | BOTTOM_PANEL — Close-up of Doom's eye with a tear behind his metal mask. | FRAMING zoom | ON_BOX]
+Alone in his darkened chamber, Victor von Doom did not remove his armor or speak a single boast. Behind the steel slits of his mask, a solitary tear rolled down his scarred cheek: he had won his greatest triumph at the cost of his mother's love.
+
+[BEAT 097 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 81 | TOP_PANEL — Top-right panel: the Aged Genghis recalls the fate of Cynthia and Doom | FRAMING panel_crop | ON_BOX]
+The Aged Genghis reflected on the ending of the story. Cynthia, who had suffered for so long, had found her own salvation, while Doom lived on with the triumph and the torment of what he had done.
 
 ## Handoff to Origin Episode 3
 
-[BEAT 108 | Iron Man (1968) #149 | PAGE 23 | TIME_PLATFORM_CAMELOT_PANEL — Doctor Doom and Iron Man vanish as the time machine sends them tumbling into the past; Camelot is not named on this page. | FRAMING zoom | ON_BOX]
+[BEAT 098 | Iron Man (1968) #149 | PAGE 23 | TIME_PLATFORM_CAMELOT_PANEL — Doctor Doom and Iron Man vanish as the time machine sends them tumbling into the past; Camelot is not named on this page. | FRAMING zoom | ON_BOX]
 Next: a time machine sends Doctor Doom and Iron Man tumbling into the past.
