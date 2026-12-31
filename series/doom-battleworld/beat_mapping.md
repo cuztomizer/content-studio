@@ -42,7 +42,7 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b035 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #6 | 13 | Origin Episode 1 | b101 | on-box page locked from V&A capture_map.jsonl (p. 13) |
 | b036 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #6 | 16 | Origin Episode 1 | b102 | on-box page locked from V&A capture_map.jsonl (p. 16) |
 | b037 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #6 | 22 | Origin Episode 1 | b104 | on-box page locked from V&A capture_map.jsonl (p. 22) |
-| b038 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #57 | 6 | Origin Episode 6 | b002 | standalone time ref fixed ('In nineteen sixty-six, in Fantastic Four issue fifty-seven...'); on-box page locked |
+| b038 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #57 | 6 | Origin Episode 6 | b002 | wording fix ('Four years later' became 'In nineteen sixty-six'); on-box page locked |
 | b039 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #57 | 15 | Origin Episode 6 | b005 | on-box page locked from V&A capture_map.jsonl (p. 15) |
 | b040 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #58 | 21 | Origin Episode 6 | b006 | on-box page locked from V&A capture_map.jsonl (p. 21) |
 | b041 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #60 | 21 | Origin Episode 6 | b008 | on-box page locked from V&A capture_map.jsonl (p. 21) |
@@ -129,16 +129,3 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b122 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 4 | Origin Episode 10 (origin finale) | b009 | kept unchanged |
 | b123 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 4 | Origin Episode 10 (origin finale) | b010 | kept unchanged |
 | b124 | Battleworld Map Handoff | Secret Wars (2015) #2 | 46 | Episode 11 (Side Quest) | b070 | moved to Episode 11 (Side Quest) b070 Battleworld Map handoff (SW 2015 #2 p. 46 on box) |
-
-## Ranges
-
-- `b001`–`b037` → **Origin Episode 1** (`origin01_doom`: cold open, origin, Latveria, FF #5, Namor FF #6; 35 on-box pages locked).
-- `b074`–`b080` → **Origin Episode 2** (`origin02_mephisto_torment`: Triumph and Torment; `b077` Midsummer's Eve fix, `b080` softened).
-- `b043`–`b052` → **Origin Episode 3** (`origin03_iron_man`: Doomquest & Recurring Knightmare; all 10 on-box pages locked).
-- `b053`–`b057`, `b067`–`b073` → **Origin Episode 5** (`origin05_avengers`: Kristoff & Emperor Doom; 5 on-box pages locked).
-- `b038`–`b042`, `b058`–`b066` → **Origin Episode 6** (`origin06_first_godhood`: Silver Surfer FF #57–60 [b038 standalone time ref fixed, 4 on-box pages locked] & 1984 Secret Wars).
-- `b081`–`b084` → **Origin Episode 7** (`origin07_valeria_unthinkable`: Valeria's birth & Unthinkable).
-- `b085`, `b098`–`b103` → **Origin Episode 8** (`origin08_doomworld`: Council of Reeds, Future Foundation, Mad Celestials, Doomworld).
-- `b104`–`b116` → **Origin Episode 9** (`origin09_rabum_alal`: Incursions, Molecule Man bombs, Rabum Alal; 10 on-box pages preserved).
-- `b117`–`b123` + `b002` (reused) → **Origin Episode 10** (`origin10_beyonders`: Final Incursion & Beyonders cliffhanger + bridge to Side Quest; 8 on-box pages preserved).
-- `b086`–`b097` + `b124` → **Episode 11 (Side Quest)** (`sidequest_doom_wanda`: Children's Crusade + Battleworld Map handoff on SW 2015 #2 p. 46 on box).

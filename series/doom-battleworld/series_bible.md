@@ -52,7 +52,7 @@ References: [Secret Wars 2015 full story](https://www.youtube.com/watch?v=tQ-kCl
 
 - **Observed format:** Both are long, nearly continuous single-host narrations at about 200–207 words per minute. Secret Wars follows the issues in order, recaps briefly at new issues, and mainly uses wide panel crops with slow pans and zooms. The Doom video follows publication history and names the comics behind each era.
 - **Our adaptation:** Keep the standing rules in Section 2. Narrate in Brian's voice at a planned 150 wpm over orchestral music. Open immediately on a crisis, start Quest #1 right after the hook, and keep each origin-episode chapter at or under roughly 6 minutes (longer episodes need longer chapters; the earlier 3-minute cap applied only to the single-episode Ep 1 draft).
-- **Storytelling:** Follow issue order and explain cause and effect. Name the issue or era when starting a new one, and introduce each character in one plain sentence. From the Battleworld episodes, allow one short orientation sentence after the opening crisis. Origin Episodes 1–10, the Side Quest (Ep 11), and Battleworld: How Doom Built It (Ep 12) retain zero story overlap.
+- **Storytelling:** Follow issue order and explain cause and effect. Name the issue or era when starting a new one, and introduce each character in one plain sentence. From the Battleworld episodes, allow one short orientation sentence after the opening crisis. Origin Episodes 1–10, the Side Quest (Ep 11), and Battleworld: How Doom Built It (Ep 12) retain zero story overlap (with `b002` intentionally reused in both the Origin Episode 1 and Origin Episode 10 cold opens as a framing motif).
 - **Chapter endings:** End each chapter on an unresolved moment from the comics. Cut directly to the next chapter's first panel; no black cards or host commentary. Put chapter markers in the description.
 - **Framing:** Every beat carries `framing`, one of `full_page`, `panel_crop`, `pan`, or `zoom`. Prefer `panel_crop` for dialogue and action, `pan` for wide scenes and the map, and `zoom` for revelations. Use `full_page` only for real establishing splash pages of comic art, never for text-only pages, credits or recap pages, or title pages. Keep faces uncropped and narrate only what the tagged visual shows.
 - **Ending:** Close on the story's own final moment, then use the published Battleworld Map handoff.
@@ -96,14 +96,14 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 | **01** | `origin01_doom` | `Doctor Doom: Origin of the King` | 31 | **fully narrated** | 175 | 4,045 | 27.0 min | 25–40 min (27 min) |
 | **02** | `origin02_mephisto_torment` | `Doctor Doom vs Mephisto: Torment` | 32 | **fully narrated** | 108 | 4,013 | 26.8 min | 25–40 min (27 min) |
 | **03** | `origin03_iron_man` | `Doctor Doom vs Iron Man: Camelot` | 32 | **fully narrated** | 95 | 3,796 | 25.3 min | 25–40 min (26 min) |
-| **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **beat-sheeted** | 39 | 806 | 5.4 min | 25–40 min (28 min) |
+| **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 108 | 3,714 | 24.8 min | 25–40 min (28 min) |
 | **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **beat-sheeted** | 41 | 994 | 6.6 min | 25–40 min (30 min) |
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **beat-sheeted** | 40 | 999 | 6.7 min | 25–40 min (30 min) |
 | **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **beat-sheeted** | 18 | 399 | 2.7 min | 25–40 min (32 min) |
 | **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **beat-sheeted** | 32 | 803 | 5.4 min | 25–40 min (30 min) |
 | **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **beat-sheeted** | 23 | 619 | 4.1 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs the Beyonders` | 28 | **beat-sheeted** | 11 | 241 | 1.6 min | 25–40 min (32 min) |
-| — | **Origin Series Total (Ep 01–10)** | — | — | **3 full / 7 beat-sheeted** | **582** | **16,715** | **111.6 min current** | **~296 min (~4h 56m / ~5 hrs)** |
+| — | **Origin Series Total (Ep 01–10)** | — | — | **4 full / 6 beat-sheeted** | **651** | **19,623** | **131.0 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
 
 ---
@@ -135,7 +135,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 - **Capture:** 10 beats locked on box (`b043`–`b052` from V&A `capture_map.jsonl`); 85 beats queued.
 - **Handoff:** Story handoff to Origin Episode 04 (*Doctor Doom vs the X-Men*).
 
-### Origin Episode 04 — `Doctor Doom vs the X-Men` *(24 chars)* · **Status: `beat-sheeted`** *(needs follow-up narration expansion pass to 25–40 min)*
+### Origin Episode 04 — `Doctor Doom vs the X-Men` *(24 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin04_xmen/`
 - **ES Title:** `Doctor Doom contra los X-Men` *(28 chars)*
 - **Runtime:** Currently 39 beats, 806 words (5.4 min beat sheet). **Target: ~28 min (~4,200 words).**
@@ -143,7 +143,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 - **Planned Chapters & Verified Issues:** Ch 1 Murderworld & Castle Doom (*Uncanny X-Men* #145–147 — Arcade, chrome Storm, Rogue Storm); Ch 2 The Man Who Claimed to Be Doom's Son (*Beauty and the Beast* #1–4 resolved — Alexander Flynn, Underground Mutant Theater, Hugo Longride robot); Ch 3 Kitty Pryde and the Trap for Reed (*Fantastic Four vs. the X-Men* #1–4 resolved — Franklin's nightmare, Reed's journal, Doom healing Kitty out of pride); Ch 4 Modern Mutant Clash (*X-Men* 2024 #28). See `origin04_xmen/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 05 (*Doctor Doom vs the Avengers*).
 
-### Origin Episode 05 — `Doctor Doom vs the Avengers` *(27 chars)* · **Status: `beat-sheeted`** *(needs follow-up narration expansion pass to 25–40 min)*
+### Origin Episode 05 — `Doctor Doom vs the Avengers` *(27 chars)* · **Status: `beat-sheeted`**
 - **Folder:** `series/doom-battleworld/origin05_avengers/`
 - **ES Title:** `Doctor Doom contra los Avengers` *(31 chars)*
 - **Runtime:** Currently 41 beats, 994 words (6.6 min beat sheet). **Target: ~30 min (~4,500 words).**
@@ -151,7 +151,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 - **Planned Chapters & Verified Issues:** Ch 1 Early Avengers Clashes (*Avengers* #1 1/2, *The Champions* #16); Ch 2 The Lost Throne & Kristoff Vernard (*Fantastic Four* #258, #278 — carries old `b053`–`b057`); Ch 3 Emperor Doom (*Marvel Graphic Novel #27: Emperor Doom* — Purple Man psycho-prism, Wonder Man, world conquest without bloodshed, Doom letting himself lose out of boredom; carries old `b067`–`b073`); Ch 4 Symbiote Bomb & Mighty Avengers (*Mighty Avengers* #8–11). See `origin05_avengers/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 06 (*The First Godhood*).
 
-### Origin Episode 06 — `Doctor Doom: The First Godhood` *(30 chars)* · **Status: `beat-sheeted`** *(needs follow-up narration expansion pass to 25–40 min)*
+### Origin Episode 06 — `Doctor Doom: The First Godhood` *(30 chars)* · **Status: `beat-sheeted`**
 - **Folder:** `series/doom-battleworld/origin06_first_godhood/`
 - **ES Title:** `Doctor Doom: El Primer Dios` *(27 chars)*
 - **Runtime:** Currently 40 beats, 999 words (6.7 min beat sheet; 4 on-box pages locked for *FF* #57–60). **Target: ~30 min (~4,500 words).**
@@ -159,7 +159,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 - **Planned Chapters & Verified Issues:** Ch 1 The Silver Surfer's Power Cosmic (*Fantastic Four* #57–60 — carries old `b038`–`b042`, standalone 1966 time ref fixed, 4 on-box pages locked); Ch 2 Secret Wars (1984): Doom Steals the Beyonder's Power (*Marvel Super Heroes Secret Wars* #1–12 — Galactus siphon, Beyonder theft, Klaw, Doom undone by his own subconscious doubt; carries old `b058`–`b066`); Ch 3 Secret Wars II & Aftermath (*Fantastic Four* #200, #287–288). See `origin06_first_godhood/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 07 (*Unthinkable & Valeria*).
 
-### Origin Episode 07 — `Doctor Doom: Unthinkable & Valeria` *(34 chars)* · **Status: `beat-sheeted`** *(needs follow-up narration expansion pass to 25–40 min)*
+### Origin Episode 07 — `Doctor Doom: Unthinkable & Valeria` *(34 chars)* · **Status: `beat-sheeted`**
 - **Folder:** `series/doom-battleworld/origin07_valeria_unthinkable/`
 - **ES Title:** `Doctor Doom: Impensable y Valeria` *(33 chars)*
 - **Runtime:** Currently 18 beats, 399 words (2.7 min beat sheet). **Target: ~32 min (~4,800 words).**
@@ -167,7 +167,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 - **Planned Chapters & Verified Issues:** Ch 1 The Godfather (*Fantastic Four* 1998 #54 — Doom delivers and names Valeria; carries old `b081`); Ch 2 Under Her Skin & Unthinkable (*Fantastic Four* 1998 #67 [resolved], #68–70, #500 — Haazareth Three, sacrificing the original Valeria, torturing the FF, banishing Franklin to Hell, Reed outsmarting Doom with Strange's help; carries old `b082`–`b084`); Ch 3 Authoritative Action & Escaping Hell (*Fantastic Four* #503–508, #536–537 [resolved: escaping Hell via the Asgardian Ragnarok rift behind Mjolnir]). See `origin07_valeria_unthinkable/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 08 (*Valeria: Doomworld*).
 
-### Origin Episode 08 — `Doctor Doom & Valeria: Doomworld` *(32 chars)* · **Status: `beat-sheeted`** *(needs follow-up narration expansion pass to 25–40 min)*
+### Origin Episode 08 — `Doctor Doom & Valeria: Doomworld` *(32 chars)* · **Status: `beat-sheeted`**
 - **Folder:** `series/doom-battleworld/origin08_doomworld/`
 - **ES Title:** `Doctor Doom y Valeria: Doomworld` *(32 chars)*
 - **Runtime:** Currently 32 beats, 803 words (5.4 min beat sheet). **Target: ~30 min (~4,500 words).**
@@ -175,7 +175,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 - **Planned Chapters & Verified Issues:** Ch 1 Intelligencia & The Broken Mind (*Fall of the Hulks: Alpha* #1 [resolved], *Fantastic Four* #570–572 [resolved: Council of Reeds lobotomizing Dooms], Valeria restoring Uncle Doom; carries old `b085`); Ch 2 Future Foundation & The Mad Celestials (*FF* 2011 #1–16, *Fantastic Four* #600–604 — Doom fighting the Mad Celestials; carries old `b098`–`b100`); Ch 3 Parliament of Doom & Doomworld (*Fantastic Four* #611 — two Infinity Gauntlets, Doom's created universe rebelling; carries old `b101`–`b103`). See `origin08_doomworld/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 09 (*The Secret of Rabum Alal*).
 
-### Origin Episode 09 — `Doctor Doom: The Secret of Rabum Alal` *(37 chars)* · **Status: `beat-sheeted`** *(needs follow-up narration expansion pass to 25–40 min)*
+### Origin Episode 09 — `Doctor Doom: The Secret of Rabum Alal` *(37 chars)* · **Status: `beat-sheeted`**
 - **Folder:** `series/doom-battleworld/origin09_rabum_alal/`
 - **ES Title:** `Doctor Doom: El Secreto de Rabum Alal` *(37 chars)*
 - **Runtime:** Currently 23 beats, 619 words (4.1 min beat sheet; 10 on-box *Secret Wars* #5 pages preserved). **Target: ~34 min (~5,100 words).**
@@ -183,7 +183,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 - **Planned Chapters & Verified Issues:** Ch 1 Blue Hell over Latveria (*New Avengers* 2013 #6–7 [resolved] — Mapmaker Incursion, Doom recovering the shard); Ch 2 The Cabal & Time Runs Out (*New Avengers* #24 [resolved] — Namor's visit); Ch 3 The Molecule Man Bombs & Rabum Alal (*New Avengers* #27, #31, #33; *Secret Wars* #5 — Doom & Owen Reece traveling back 25 years, founding the Black Swans, hunting Molecule Men across realities; carries old `b104`–`b116`); Ch 4 The Ivory Kings (*New Avengers* #30 — Beyonders slaughtering the Celestials and the Living Tribunal). See `origin09_rabum_alal/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 10 (*Doctor Doom vs the Beyonders*), on *Secret Wars* (2015) #5 p. 15 (on box).
 
-### Origin Episode 10 (origin finale) — `Doctor Doom vs the Beyonders` *(28 chars)* · **Status: `beat-sheeted`** *(needs follow-up narration expansion pass to 25–40 min)*
+### Origin Episode 10 (origin finale) — `Doctor Doom vs the Beyonders` *(28 chars)* · **Status: `beat-sheeted`**
 - **Folder:** `series/doom-battleworld/origin10_beyonders/`
 - **ES Title:** `Doctor Doom contra los Beyonders` *(32 chars)*
 - **Runtime:** Currently 11 beats, 241 words (1.6 min beat sheet; 8 on-box *Secret Wars* #1 & #5 pages preserved). **Target: ~32 min (~4,800 words).**
@@ -209,7 +209,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 | **01** | `Doctor Doom: Origin of the King` | 31 | Origin: childhood → Latveria → Namor → Black Panther / Doomwar | fully narrated | **27.0 min** |
 | **02** | `Doctor Doom vs Mephisto: Torment` | 32 | Origin: Cynthia's bargain, Midsummer's Eve, Triumph and Torment | fully narrated | **26.8 min** |
 | **03** | `Doctor Doom vs Iron Man: Camelot` | 32 | Origin: Doomquest, 2093 AD, Iron Man: Legacy of Doom | fully narrated | **25.3 min** |
-| **04** | `Doctor Doom vs the X-Men` | 24 | Origin: Murderworld, Beauty & the Beast, FF vs X-Men | beat-sheeted | **25–40 min** |
+| **04** | `Doctor Doom vs the X-Men` | 24 | Origin: Murderworld, Beauty & the Beast, FF vs X-Men | fully narrated | **25–40 min** |
 | **05** | `Doctor Doom vs the Avengers` | 27 | Origin: Avengers, Kristoff Vernard, Emperor Doom | beat-sheeted | **25–40 min** |
 | **06** | `Doctor Doom: The First Godhood` | 30 | Origin: Silver Surfer Power Cosmic, 1984 Secret Wars | beat-sheeted | **25–40 min** |
 | **07** | `Doctor Doom: Unthinkable & Valeria` | 34 | Origin: Valeria's birth, Unthinkable, escaping Hell via Mjolnir | beat-sheeted | **25–40 min** |
