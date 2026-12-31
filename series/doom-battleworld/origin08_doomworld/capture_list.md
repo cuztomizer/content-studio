@@ -7,8 +7,8 @@
 - **One page per beat:** Every beat uses one captured page from marvelcomicsapp.com.
 
 ## Fantastic Four (1961) #611 (19 beats)
-  - **Beat 001** (Cold Open): DOOMWORLD_THRONE_PANEL — Doctor Doom wielding two Infinity Gauntlets over his own created universe — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 002** (Cold Open): DOOMWORLD_REBELLION_PANEL — High priests of science and magic closing in on a chained Doctor Doom — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 001** (Cold Open): Fantastic Four (1961) #611, page 8 — DOOMWORLD_CREATION_PANEL — Doom seated above his kingdom; a swarm of creatures attacks him below — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_CREATION_PANEL_p08.webp
+  - **Beat 002** (Cold Open): FF (2011) #1, page 26 — UNCLE_DOOM_REVEAL_PANEL — Full-page splash: hooded, masked Doctor Doom stands before large windows at dusk, welcomed by Valeria — framing: full_page — ON BOX: ../ep01_doom/pages/ff-2011-001/UNCLE_DOOM_REVEAL_PANEL_p26.webp
   - **Beat 042** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611): CELESTIALS_CONFRONT_PANEL — Doom and the Future Foundation facing the Celestials — framing: pan — page: TBD_PAGE_PASS
   - **Beat 043** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611): CELESTIALS_BRIDGE_STAND_PANEL — Doctor Doom stepping alone toward the towering golden Mad Celestials at the threshold of the Bridge — framing: full_page — page: TBD_PAGE_PASS
   - **Beat 044** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611): DOOM_SACRIFICE_PANEL — Doom offering to hold off the Celestials — framing: zoom — page: TBD_PAGE_PASS

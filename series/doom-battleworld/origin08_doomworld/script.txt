@@ -1,13 +1,13 @@
 # Origin Episode 8 — Doctor Doom & Valeria: Doomworld
-# Status: partially narrated — final chapter pending FF #600 and #611 | Beats: 64 | Words: 1979 | Est: 13.2 min @ 150 wpm (Target: 30 min)
+# Status: fully narrated | Beats: 64 | Words: 1983 | Est: 13.2 min @ 150 wpm (Target: 25–40 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
 
-[BEAT 001 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOMWORLD_THRONE_PANEL — Doctor Doom wielding two Infinity Gauntlets over his own created universe | FRAMING zoom | CAPTURE_NEEDED]
-Armed with two Infinity Gauntlets and a parliament of alternate selves, Doctor Doom built an entire universe in his own image — only to watch his own creations rise up and tear it down.
+[BEAT 001 | Fantastic Four (1961) #611 | PAGE 8 | DOOMWORLD_CREATION_PANEL — Doom seated above his kingdom; a swarm of creatures attacks him below | FRAMING pan | ON_BOX]
+Doctor Doom sat above the creatures of the kingdom he had built. Below, a swarm of monsters attacked him, and he realized he had made a universe in his own image, and that a mistake had been made.
 
-[BEAT 002 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOMWORLD_REBELLION_PANEL — High priests of science and magic closing in on a chained Doctor Doom | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 002 | FF (2011) #1 | PAGE 26 | UNCLE_DOOM_REVEAL_PANEL — Full-page splash: hooded, masked Doctor Doom stands before large windows at dusk, welcomed by Valeria | FRAMING full_page | ON_BOX]
 Before he ever created Battleworld, Victor von Doom got a dress rehearsal for godhood — and it began when Reed Richards's young daughter brought him into the Future Foundation.
 
 ## Chapter 1: Uncle Doom Joins the Future Foundation

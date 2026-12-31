@@ -5,7 +5,7 @@
 - **YouTube Title (EN):** Doctor Doom & Valeria: Doomworld *(32 chars — ≤ 40 lock, zero hashtags)*
 - **YouTube Title (ES — Multiverso):** Doctor Doom y Valeria: Doomworld *(32 chars — ≤ 40 lock, zero hashtags)*
 - **Target Length:** 25–40 min (30 min target)
-- **Current Draft:** 64 beats, 1979 words, ~13.2 min @ 150 wpm
+- **Current Draft:** 64 beats, 1983 words, ~13.2 min @ 150 wpm
 - **Audio:** Single Narrator Brian (`en-US-BrianMultilingualNeural`), orchestral music bed, zero SFX, zero Doom character voice.
 - **Visuals:** 100% real Marvel Comics panels (7 beats on verified on-box pages; 57 beats queued for Station 2 capture). One page per beat.
 - **Model:** Marvel Recap: Doctor Doom, Part 3, chapter Doom VS Valeria Richards (second half: Intelligencia, Council of Reeds, Future Foundation, Mad Celestials, Parliament of Doom, and Doomworld), expanded to full narration.
