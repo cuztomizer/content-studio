@@ -94,8 +94,5 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 068** (Chapter 7: The Power That Burned Doom): STATUES_PANEL — The statues honoring the Young Avengers — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 069** (Chapter 7: The Power That Burned Doom): SCOTT_MOURNS_PANEL — Scott Lang mourning Cassie — framing: zoom — page: TBD_PAGE_PASS
 
-## Secret Wars (2015) #2 (1 beat)
-  - **Beat 070** (Battleworld Map Handoff): MAP_RIGHT — Published Battleworld map, Doomstadt (19); no overlay — framing: zoom — page: TBD_PAGE_PASS
-
 ## Reused On-Box Pages
 - **Beat 070** (Battleworld Map Handoff): Secret Wars (2015) #2, page 46 — MAP_RIGHT — Published Battleworld map, Doomstadt (19); no overlay — framing: zoom — ../../secret-wars-2015-issue02/pages/page_46.webp

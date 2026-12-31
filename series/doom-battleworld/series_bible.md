@@ -153,7 +153,7 @@ Children's Crusade (2010–12) comes before Secret Wars (2015), so placing the s
 - **Spanish Title:** `Doctor Doom y Valeria: Doomworld` *(32 chars)*
 - **Format Model:** Marvel Recap: Doctor Doom, Part 3, chapter Doom VS Valeria Richards, plus the Silver Surfer beats that open Part 3's Beyonders chapter (narration rewritten).
 - **Issues:** Fantastic Four (1998) #54; Fantastic Four (1998) #67; Fantastic Four (1998) #68 (issue TBD_PAGE_PASS); Fantastic Four (1961) #500; Thor (1998) #80–85 (issue TBD_PAGE_PASS); Fantastic Four (1961) #600; FF (2011) #1 (issue TBD_PAGE_PASS); Hulk (2008) #19–21 (issue TBD_PAGE_PASS); Fantastic Four (1961) #570–572 (issue TBD_PAGE_PASS); FF (2011) #3; Fantastic Four (1961) #611; Fantastic Four (1961) #57; Fantastic Four (1961) #58; Fantastic Four (1961) #60; Secret Wars (2015) #5
-- **Capture:** 58 beats need Marvel Comics App capture; 0 reuse on-box pages.
+- **Capture:** 57 beats need Marvel Comics App capture; 1 reuses an on-box page.
 - **0:00–0:10 Cold-Open Hook:** Sue's unborn child is killing her, and Johnny turns to Doom (Fantastic Four (1998) #54). Follows Marvel Recap Part 3: Doom vs Valeria Richards, Unthinkable, the Future Foundation, Doomworld, then the Silver Surfer.
 - **Chapter Outline (estimated @ 150 wpm):**
   - `00:00` Cold Open — 3 beats, 52 words, ~0.3 min
@@ -187,7 +187,7 @@ Children's Crusade (2010–12) comes before Secret Wars (2015), so placing the s
 - **Spanish Title:** `Doom y Wanda: La Boda` *(21 chars)*
 - **Format Model:** Strict-canon Children's Crusade walkthrough, following the corrected beats in docs/research/doctor-doom/DOOM_AND_WANDA_DOSSIER.md.
 - **Issues:** Avengers: The Children's Crusade (2010) #7; Avengers: The Children's Crusade (2010) #3; Avengers: The Children's Crusade (2010) #4; Avengers: The Children's Crusade (2010) #1; Avengers: The Children's Crusade (2010) #2; Avengers: The Children's Crusade (2010) #5; Avengers: The Children's Crusade (2010) #6; Avengers: The Children's Crusade (2010) #8; Avengers: The Children's Crusade (2010) #9; Secret Wars (2015) #2
-- **Capture:** 70 beats need Marvel Comics App capture; 0 reuse on-box pages.
+- **Capture:** 69 beats need Marvel Comics App capture; 1 reuses the on-box map page.
 - **0:00–0:10 Cold-Open Hook:** Doom's iron mask falls from above, and the Scarlet Witch, who was about to marry him, sees the power is now in him (Children's Crusade #7).
 - **Chapter Outline (estimated @ 150 wpm):**
   - `00:00` Cold Open — 4 beats, 77 words, ~0.5 min
