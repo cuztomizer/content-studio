@@ -5,7 +5,7 @@
 - **YouTube Title (EN):** Doctor Doom & Valeria: Doomworld *(32 chars — ≤ 40 lock, zero hashtags)*
 - **YouTube Title (ES — Multiverso):** Doctor Doom y Valeria: Doomworld *(32 chars — ≤ 40 lock, zero hashtags)*
 - **Target Length:** 25–40 min (30 min target)
-- **Current Draft:** 55 beats, 1,753 words, ~11.7 min @ 150 wpm
+- **Current Draft:** 55 beats, 1,739 words, ~11.6 min @ 150 wpm
 - **Audio:** Single Narrator Brian (`en-US-BrianMultilingualNeural`), orchestral music bed, zero SFX, zero Doom character voice.
 - **Visuals:** 100% real Marvel Comics panels (21 beats on verified on-box pages; 34 beats queued for Station 2 capture). One page per beat.
 - **Model:** Marvel Recap: Doctor Doom, Part 3, chapter Doom VS Valeria Richards (second half: Intelligencia, Council of Reeds, Future Foundation, Mad Celestials, Parliament of Doom, and Doomworld), expanded to full narration.
@@ -23,7 +23,7 @@ After the Intelligencia and Bruce Banner leave Doctor Doom's mind shattered, you
 - `05:16` Chapter 4: Doom Is Reborn *(1.0 min)*
 - `06:18` Chapter 5: Doom's Symposium of Villains *(1.3 min)*
 - `07:38` Chapter 6: The Four Reeds Prepare for War *(1.1 min)*
-- `08:45` Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld *(2.8 min)*
-- `11:32` Handoff to Origin Episode 9 *(0.2 min)*
+- `08:45` Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld *(2.7 min)*
+- `11:26` Handoff to Origin Episode 9 *(0.2 min)*
 
 #DoctorDoom #ValeriaRichards #FantasticFour #MarvelComics #ComicsLaneTruth

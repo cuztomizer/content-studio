@@ -4,7 +4,7 @@
 - **Total beats:** 55
 - **Needs capture:** 34
 - **On box:** 21
-- **Runtime:** 1,753 words, 11.7 min @ 150 wpm
+- **Runtime:** 1,739 words, 11.6 min @ 150 wpm
 
 Chapter 7 no longer includes the Celestial confrontation and sacrifice beats. Those scenes are not in Fantastic Four #600 or #611. The only Celestial in the #600 log is the Galactus scene on page 88, which does not show Doom.
 

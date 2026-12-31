@@ -100,7 +100,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 82 | 2,667 | 17.8 min | 25–40 min (30 min) |
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 51 | 1,528 | 10.2 min | 25–40 min (30 min) |
 | **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,291 | 8.6 min | 25–40 min (32 min) |
-| **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 55 | 1,753 | 11.7 min | 25–40 min (30 min) |
+| **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 55 | 1,739 | 11.6 min | 25–40 min (30 min) |
 | **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 98 | 2,398 | 16.0 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 79 | 1,783 | 11.9 min | 25–40 min (32 min) |
 | — | **Origin Series Total (Ep 01–10)** | — | — | **fully narrated** | **852** | **22,513** | **150.1 min current** | **~296 min (~4h 56m / ~5 hrs)** |
@@ -170,7 +170,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 08 — `Doctor Doom & Valeria: Doomworld` *(32 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin08_doomworld/`
 - **ES Title:** `Doctor Doom y Valeria: Doomworld` *(32 chars)*
-- **Runtime:** Currently 55 beats, 1,753 words (11.7 min; 21 beats on box). **Target: ~30 min (~4,500 words).**
+- **Runtime:** Currently 55 beats, 1,739 words (11.6 min; 21 beats on box). **Target: ~30 min (~4,500 words).**
 - **Hook:** High above the kingdom he built, Doctor Doom watches a swarm of monsters turn on him — a dress rehearsal for godhood that began beside a shadowed visitor Valeria brought into the Future Foundation.
 - **Planned Chapters & Verified Issues:** Ch 1 Uncle Doom Joins the Future Foundation (*Fantastic Four* (1998) #571, pp. 13–14; *FF* (2011) #1, pp. 24–26); Ch 2–4 Doom at the Baxter Building, Kristoff's backup, and Doom's restoration and deal with Valeria (*FF* (2011) #2, pp. 3–11, 14–22; *Fantastic Four* (1961) #258, p. 12; *FF* (2011) #3, p. 3, used by b029 at the end of Chapter 4); Ch 5–6 Doom's symposium and the four alternate Reeds (*FF* (2011) #3, pp. 8–13, 15, 17, 19, 21–22); Ch 7 **Mad Celestials, Infinity Gauntlets, and Doomworld**: locked to *Fantastic Four* (1998) #611. The Celestial confrontation and sacrifice beats were cut because those scenes are not in #600 or #611. *Fantastic Four* (1998) #572 was reviewed and omitted because its Doom and Valeria connection does not add a necessary scene. See `origin08_doomworld/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 09 (*The Secret of Rabum Alal*).

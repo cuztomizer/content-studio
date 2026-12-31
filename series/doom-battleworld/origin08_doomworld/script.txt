@@ -1,5 +1,5 @@
 # Origin Episode 8 — Doctor Doom & Valeria: Doomworld
-# Status: fully narrated | Beats: 55 | Words: 1753 | Est: 11.7 min @ 150 wpm
+# Status: fully narrated | Beats: 55 | Words: 1739 | Est: 11.6 min @ 150 wpm
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -155,13 +155,13 @@ A blonde woman leans close to Doom and urges him to stay alive. She tells him sh
 Doom rises above the chanting crowd and holds up a gem-studded gauntlet. The alternate Dooms cheer as he examines the power in his hand.
 
 [BEAT 044 | Fantastic Four (1961) #611 | PAGE 5 | DOOMWORLD_CREATED_PANEL — Upper panel: Doom floats in a gray void with green energy glowing from his hand | FRAMING pan | ON_BOX]
-Doom floats in a gray void, green energy glowing from his hand. The narration says the once-broken place is now empty, and that on the first day Doom spoke.
+Doom floats in a gray void, green energy glowing from his hand. The broken place around him is empty, and he speaks.
 
 [BEAT 045 | Fantastic Four (1961) #611 | PAGE 5 | DOOMWORLD_PANEL — Lower panel: a vast explosion radiates around Doom's silhouette | FRAMING panel_crop | ON_BOX]
-Doom says one word, and a vast orange-and-white explosion spreads around his silhouette. The narration says that then there was life.
+Doom utters a single word, and a vast orange-and-white explosion spreads around his silhouette. Life begins in that burst.
 
 [BEAT 046 | Fantastic Four (1961) #611 | PAGE 8 | DOOMWORLD_CREATION_PANEL — Upper panel: Doom enthroned above a long staircase; lower panel: monsters swarm him | FRAMING panel_crop | ON_BOX]
-Doom sits enthroned at the top of a long staircase while creatures bow below and perch on the surrounding towers. In the lower panel, a swarm of monsters attacks him, and on the seventh day he realizes he had shaped a universe in his own image.
+Doom sits enthroned at the top of a long staircase while creatures bow below and perch on the surrounding towers. A swarm of monsters then attacks him, and on the seventh day he sees that the universe he shaped resembles himself.
 
 [BEAT 047 | Fantastic Four (1961) #611 | PAGE 11 | OLDER_VALERIA_PANEL — Reed, Sue, Valeria, and Nathaniel Richards stand before a glowing portal in the snowy ruins | FRAMING panel_crop | ON_BOX]
 In the snowy ruins, Reed, Sue, Valeria, and Nathaniel Richards stand before a glowing portal. Sue asks how they know Doom is alive, and Nathaniel says Doom sacrificed himself to save them, then says Val knows. Reed tells them to go, and all four walk toward the portal.
@@ -179,13 +179,13 @@ Five of the six rulers choose mercy, reasoning that killing the one they call th
 The leviathan's tongue holds Doom and the struggling rescuers while a crowd runs along the bridge, shouting Doom's name. The crowd swarms the creature, the tongue recoils, and Reed catches the freed group and tells Valeria to close the bridge.
 
 [BEAT 052 | Fantastic Four (1961) #611 | PAGE 21 | VALERIA_THANKS_PANEL — Valeria leans close to Doom and tells him to say thank you. | FRAMING zoom | ON_BOX]
-Valeria leans close to Doom and asks him to thank them. The others watch in silence, waiting to hear whether he will say it.
+Valeria leans in close to Doom and presses him to thank the people who brought him back. The others wait in silence for his answer.
 
 [BEAT 053 | Fantastic Four (1961) #611 | PAGE 21 | MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek | FRAMING panel_crop | ON_BOX]
 Valeria Richards leans in and kisses Doctor Doom on the cheek, a gesture of affection she offers freely.
 
 [BEAT 054 | Fantastic Four (1961) #611 | PAGE 21 | EVEN_RICHARDS_PANEL — After his rescue, Doom greets Reed Richards while Valeria stands with Reed and kisses Doom on the cheek. | FRAMING panel_crop | ON_BOX]
-Doom tells Reed to consider them even. Reed smiles and tells Victor that is good enough, and that they should go home.
+Doom tells Reed the debt between them is settled. Reed smiles, accepts that, and says it is time to go home.
 
 
 ## Handoff to Origin Episode 9
