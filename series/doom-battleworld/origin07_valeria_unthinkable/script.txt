@@ -1,131 +1,137 @@
 # Origin Episode 7 — Doctor Doom: Unthinkable & Valeria
-# Status: fully narrated | Beats: 38 | Words: 1291 | Est: 8.6 min @ 150 wpm (Target: 32 min)
+# Status: fully narrated | Beats: 38 | Words: 1292 | Est: 8.6 min @ 150 wpm
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
 
-[BEAT 001 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | SUE_PREGNANCY_PANEL — Sue Storm in danger during her pregnancy | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 001 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | SUE_PREGNANCY_PANEL — Sue Storm in danger during her pregnancy | FRAMING zoom | NEEDS_CAPTURE]
 An enormous discharge of energy from Sue Storm's unborn child threatened both their lives.
 
-[BEAT 002 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | JOHNNY_ASKS_DOOM_PANEL — Johnny Storm asking Doom for help | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 002 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | JOHNNY_ASKS_DOOM_PANEL — Johnny Storm asking Doom for help | FRAMING panel_crop | NEEDS_CAPTURE]
 Unable to count on Reed Richards for a solution, Sue's brother Johnny turned to Doctor Doom, the only other genius capable of saving them.
 
-[BEAT 003 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | DOOM_PRICE_PANEL — Doom naming his price | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 003 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | DOOM_PRICE_PANEL — Doom naming his price | FRAMING pan | NEEDS_CAPTURE]
 Doom agreed. His only price was the right to name the child.
+
 
 ## Chapter 1: The Godfather
 
-[BEAT 004 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | DOOM_ALONE_PANEL — Doom alone in Castle Doom | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 004 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | DOOM_ALONE_PANEL — Doom alone in Castle Doom | FRAMING panel_crop | NEEDS_CAPTURE]
 Doom had mostly kept attachment to other people at bay, seeing it as a weakness. Yet the child born to his bitterest enemies, Reed and Sue Richards, would become the greatest challenge to his isolation.
 
-[BEAT 005 | Fantastic Four (1998) #54 | PAGE 21 | VALERIA_BIRTH_PANEL — Doom delivering Sue Storm's baby and naming her Valeria | FRAMING zoom | ON_BOX | OLD b081]
-Back on Earth, Doom's obsession with Reed Richards took its most personal turn. When Sue Storm's pregnancy threatened to kill both mother and child and Reed was nowhere to be found, Doom delivered the baby safely and named her Valeria, after his lost love, becoming her godfather.
+[BEAT 005 | Fantastic Four (1998) #54 | PAGE 21 | VALERIA_BIRTH_PANEL — Doom delivering Sue Storm's baby and naming her Valeria | FRAMING zoom | ON_BOX]
+Doctor Doom tells Reed that Sue, the baby, and Johnny are all doing fine. Sue says Doom used a combination of science and sorcery, siphoning Johnny's excess energies and giving him control over his flames again.
 
-[BEAT 006 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | JOHNNY_PLEADS_DOOM_PANEL — Human Torch standing inside Castle Doom, swallowing his pride to beg Victor for help | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 006 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | JOHNNY_PLEADS_DOOM_PANEL — Human Torch standing inside Castle Doom, swallowing his pride to beg Victor for help | FRAMING panel_crop | NEEDS_CAPTURE]
 Johnny Storm knew he was walking into the lion's den when he flew to Latveria to beg for Sue's life. Yet Reed Richards was trapped across dimensions and every medical team on Earth had failed; only Victor von Doom possessed the genius to stabilize cosmic radiation inside an unborn child.
 
-[BEAT 007 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | DOOM_DELIVERS_VALERIA_PANEL — Doctor Doom working with surgical precision beside Sue Storm's hospital bed | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 007 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | DOOM_DELIVERS_VALERIA_PANEL — Doctor Doom working with surgical precision beside Sue Storm's hospital bed | FRAMING pan | NEEDS_CAPTURE]
 Inside the delivery room, Doom did not hesitate for a single heartbeat. Working with icy focus, he stabilized the lethal cosmic surge and brought Sue Storm's baby girl safely into the world — proving once again that Victor could succeed wherever Reed Richards fell short.
 
-[BEAT 008 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | DOOM_NAMES_VALERIA_PANEL — Doom holding the newborn Valeria | FRAMING zoom | CAPTURE_NEEDED]
-The birth went safely in Doom's hands. He named the infant Valeria in memory of the woman he had long loved and vowed to protect her forever.
+[BEAT 008 | Fantastic Four (1998) #54 | PAGE 21 | DOOM_NAMES_VALERIA_PANEL — Doom holding the newborn Valeria | FRAMING zoom | ON_BOX]
+Doom says he will receive some measure of satisfaction from naming the girl. Reed protests, but Sue says she agreed, and Doom declares that the child shall be called Valeria.
 
-[BEAT 009 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | VALERIA_NAME_PANEL — Doom cradling the newborn infant gently in his armored hands as Sue watches in uneasy silence | FRAMING zoom | CAPTURE_NEEDED]
-Naming Reed Richards's daughter Valeria — after the Romani woman Victor had loved in his youth — was both a tender tribute and an eternal reminder carved into Reed's family tree. Every single time Reed called his daughter's name, he would remember who had saved her.
+[BEAT 009 | Fantastic Four (1998) #54 | PAGE 21 | VALERIA_NAME_PANEL — Doom cradling the newborn infant gently in his armored hands as Sue watches in uneasy silence | FRAMING zoom | ON_BOX]
+Doom places the newborn under his royal protection and warns that anyone foolish enough to strike at little Valeria will deal with him. He tells Reed to remember every time he looks at his wife and daughter that Doom saved them both, when once before Reed could not.
 
-[BEAT 010 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | DOOM_PROTECTION_PANEL — Doom looking down at the child | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 010 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | DOOM_PROTECTION_PANEL — Doom looking down at the child | FRAMING panel_crop | NEEDS_CAPTURE]
 That sounds tender, but Doom's protection covered the baby, not her family.
+
 
 ## Chapter 2: Under Her Skin
 
-[BEAT 011 | Fantastic Four (1998) #67 | PAGE TBD_PAGE_PASS | PALM_READER_PANEL — Doctor Doom seated across from an American palm reader, listening to her read his scarred fate | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 011 | Fantastic Four (1998) #67 | PAGE TBD_PAGE_PASS | PALM_READER_PANEL — Doctor Doom seated across from an American palm reader, listening to her read his scarred fate | FRAMING panel_crop | NEEDS_CAPTURE]
 Months later, in Fantastic Four issue sixty-seven, titled Under Her Skin, Victor von Doom traveled quietly to the United States searching for the original Valeria — his long-lost childhood sweetheart. Visiting a fortune teller along the way, Doom was told his soul ached with remorse and that his technological triumphs had left him hollow.
 
-[BEAT 012 | Fantastic Four (1998) #67 | PAGE TBD_PAGE_PASS | VALERIA_REUNION_PANEL — Victor von Doom standing on the doorstep of the older Valeria's quiet home | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 012 | Fantastic Four (1998) #67 | PAGE TBD_PAGE_PASS | VALERIA_REUNION_PANEL — Victor von Doom standing on the doorstep of the older Valeria's quiet home | FRAMING zoom | NEEDS_CAPTURE]
 That truth struck Victor harder than any blast from Reed Richards. Tracking the original Valeria to her quiet life in America, Doom stepped back into the arms of the one woman who had ever loved the man beneath the iron mask.
 
-[BEAT 013 | Fantastic Four (1998) #67 | PAGE 23 | UNTHINKABLE_ARMOR_PANEL — Doom clad in dark demonic armor launching his occult war on the Fantastic Four | FRAMING panel_crop | ON_BOX | OLD b082]
-In Unthinkable, Doom proved how dark that obsession could go. He bargained with the Haazareth demons for supreme black magic, sent Franklin Richards to Hell, and tortured the Fantastic Four.
+[BEAT 013 | Fantastic Four (1998) #67 | PAGE 23 | UNTHINKABLE_ARMOR_PANEL — Doom clad in dark demonic armor launching his occult war on the Fantastic Four | FRAMING panel_crop | ON_BOX]
+Doom stands in dark armor over Valeria's skull, holding her memory close. He says he will always hold her close to him, and the sacrifice that bought his magic is already done.
 
-[BEAT 014 | Fantastic Four (1998) #67 | PAGE TBD_PAGE_PASS | HAAZARETH_BARGAIN_PANEL — Doom bargaining with the Haazareth demons | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 014 | Fantastic Four (1998) #67 | PAGE TBD_PAGE_PASS | HAAZARETH_BARGAIN_PANEL — Doom bargaining with the Haazareth demons | FRAMING pan | NEEDS_CAPTURE]
 Doom bargained with the Haazareth demons for supreme black magic.
 
-[BEAT 015 | Fantastic Four (1998) #67 | PAGE TBD_PAGE_PASS | HAAZARETH_PACT_PANEL — Three towering shadowy demons, the Haazareth Three, demanding Victor sacrifice what he loves most | FRAMING full_page | CAPTURE_NEEDED]
+[BEAT 015 | Fantastic Four (1998) #67 | PAGE TBD_PAGE_PASS | HAAZARETH_PACT_PANEL — Three towering shadowy demons, the Haazareth Three, demanding Victor sacrifice what he loves most | FRAMING full_page | NEEDS_CAPTURE]
 Yet Victor had not come back to Valeria to retire in peace. Desperate to master dark sorcery that Reed Richards's purely scientific mind could never comprehend, Doom summoned the ancient Haazareth Three — and they demanded a blood sacrifice of the one thing Victor truly loved.
 
-[BEAT 016 | Fantastic Four (1998) #67 | PAGE TBD_PAGE_PASS | ORIGINAL_VALERIA_PANEL — Doom and the original Valeria | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 016 | Fantastic Four (1998) #67 | PAGE TBD_PAGE_PASS | ORIGINAL_VALERIA_PANEL — Doom and the original Valeria | FRAMING panel_crop | NEEDS_CAPTURE]
 Doom also killed the original Valeria, the childhood love he had named the baby after, as part of his attack on Reed.
 
-[BEAT 017 | Fantastic Four (1998) #67 | PAGE TBD_PAGE_PASS | LEATHER_ARMOR_PANEL — Doctor Doom rising clad in dark, rune-etched mystical armor forged from his horrific sacrifice | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 017 | Fantastic Four (1998) #67 | PAGE TBD_PAGE_PASS | LEATHER_ARMOR_PANEL — Doctor Doom rising clad in dark, rune-etched mystical armor forged from his horrific sacrifice | FRAMING zoom | NEEDS_CAPTURE]
 Doom flayed away the last trace of his own humanity, sacrificing the original Valeria to the Haazareth Three so they could weave her essence into living mystical armor. Clad in black magic and unholy power, Victor von Doom marched straight back toward the Baxter Building.
+
 
 ## Chapter 3: Unthinkable — Magic Over Science
 
-[BEAT 018 | Fantastic Four (1998) #68 | PAGE TBD_PAGE_PASS | BEN_JOHNNY_PRANK_PANEL — Human Torch and Thing trading lighthearted pranks inside the Baxter Building before disaster strikes | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 018 | Fantastic Four (1998) #68 | PAGE TBD_PAGE_PASS | BEN_JOHNNY_PRANK_PANEL — Human Torch and Thing trading lighthearted pranks inside the Baxter Building before disaster strikes | FRAMING pan | NEEDS_CAPTURE]
 In issue sixty-eight, Unthinkable Part One, the Fantastic Four were enjoying an ordinary afternoon at home, with Johnny Storm teasing Ben Grimm over company allowances — completely blind to the nightmare walking through their front door.
 
-[BEAT 019 | Fantastic Four (1998) #68 | PAGE TBD_PAGE_PASS | VALERIA_FAMILIAR_PANEL — Baby Valeria's eyes glowing faintly as Doom uses his mystic link to his goddaughter | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 019 | Fantastic Four (1998) #68 | PAGE TBD_PAGE_PASS | VALERIA_FAMILIAR_PANEL — Baby Valeria's eyes glowing faintly as Doom uses his mystic link to his goddaughter | FRAMING zoom | NEEDS_CAPTURE]
 Because Doom had delivered baby Valeria and named her, he had secretly bound her as his unwitting mystical familiar, using her presence inside the Baxter Building to bypass every scientific defense Reed Richards had ever built.
 
-[BEAT 020 | Fantastic Four (1998) #69 | PAGE TBD_PAGE_PASS | FRANKLIN_HELL_PANEL — Franklin Richards sent to Hell | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 020 | Fantastic Four (1998) #69 | PAGE TBD_PAGE_PASS | FRANKLIN_HELL_PANEL — Franklin Richards sent to Hell | FRAMING zoom | NEEDS_CAPTURE]
 He sent Franklin Richards to Hell and tortured the Fantastic Four.
 
-[BEAT 021 | Fantastic Four (1998) #69 | PAGE TBD_PAGE_PASS | FRANKLIN_HELL_PANEL — Young Franklin Richards dragged screaming through a fiery demonic portal while Sue tries to reach him | FRAMING full_page | CAPTURE_NEEDED]
+[BEAT 021 | Fantastic Four (1998) #69 | PAGE TBD_PAGE_PASS | FRANKLIN_HELL_PANEL — Young Franklin Richards dragged screaming through a fiery demonic portal while Sue tries to reach him | FRAMING full_page | NEEDS_CAPTURE]
 With a single word of black magic, Doom tore open a pit beneath the Baxter Building and banished Reed and Sue's young son, Franklin Richards, straight into Hell. Then Victor turned his demonic might on the rest of the team, dismantling them with spells science could not even measure.
 
-[BEAT 022 | Fantastic Four (1998) #69 | PAGE TBD_PAGE_PASS | REED_LIBRARY_TRAP_PANEL — Reed Richards locked inside a mystic library, forced to read ancient spellbooks he cannot understand | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 022 | Fantastic Four (1998) #69 | PAGE TBD_PAGE_PASS | REED_LIBRARY_TRAP_PANEL — Reed Richards locked inside a mystic library, forced to read ancient spellbooks he cannot understand | FRAMING panel_crop | NEEDS_CAPTURE]
 Doom did not simply kill Reed Richards; he wanted to break Reed's soul. Trapping Reed inside a magical prison lined with arcane grimoires, Doom told his rival that he could walk free the instant he solved a single spell — knowing Reed's rigid scientific brain refused to accept magic.
 
-[BEAT 023 | Fantastic Four (1998) #70 | PAGE TBD_PAGE_PASS | TORTURE_OF_FF_PANEL — Ben Grimm, Johnny Storm, and Sue Storm pinned by demonic chains while Doom watches coldly | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 023 | Fantastic Four (1998) #70 | PAGE TBD_PAGE_PASS | TORTURE_OF_FF_PANEL — Ben Grimm, Johnny Storm, and Sue Storm pinned by demonic chains while Doom watches coldly | FRAMING pan | NEEDS_CAPTURE]
 In issue seventy, Doom systematically tortured Ben, Johnny, and Sue to prove that Reed's genius could not protect the people he loved. Every scream echoed into Reed's prison, pushing the smartest man on Earth to the brink of total collapse.
+
 
 ## Chapter 4: Reed's Scar and Doom in Hell
 
-[BEAT 024 | Fantastic Four (1961) #500 | PAGE 35 | UNTHINKABLE_DEFEAT_PANEL — Haazareth demons dragging Doom to Hell after Reed's magical challenge | FRAMING pan | ON_BOX | OLD b083]
-Reed turned to Doctor Strange and learned enough magic to fight back. He provoked Doom into claiming that he had gained his power alone, and the insulted demons dragged Doom down to Hell.
+[BEAT 024 | Fantastic Four (1961) #500 | PAGE 35 | UNTHINKABLE_DEFEAT_PANEL — Haazareth demons dragging Doom to Hell after Reed's magical challenge | FRAMING pan | ON_BOX]
+The Haazareth demons seize Doctor Doom and drag him away, reminding him that years ago he tried to save them and that he should have listened. Doom cries that he is sorry, and Reed tells him that he is lying.
 
-[BEAT 025 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | REED_LEARNS_MAGIC_PANEL — Doctor Strange teaching Reed Richards magic | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 025 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | REED_LEARNS_MAGIC_PANEL — Doctor Strange teaching Reed Richards magic | FRAMING pan | NEEDS_CAPTURE]
 Undeterred by the attacks and traps Doom set for him, Reed sought help from Doctor Strange and learned sufficient magic to thwart Doom.
 
-[BEAT 026 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | STRANGE_ASTRAL_LESSON_PANEL — Doctor Strange's astral form instructing Reed Richards to let go of logic and accept magic | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 026 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | STRANGE_ASTRAL_LESSON_PANEL — Doctor Strange's astral form instructing Reed Richards to let go of logic and accept magic | FRAMING panel_crop | NEEDS_CAPTURE]
 In landmark issue five hundred, Doctor Strange's astral projection reached Reed inside his prison and handed him the one key Doom never expected Reed to turn: humility. By admitting that he did not understand everything in the universe, Reed finally unlocked enough magic to break free.
 
-[BEAT 027 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | REED_TAUNTS_DOOM_PANEL — Reed Richards provoking Doom into renouncing the Haazareth Three's help out of sheer pride | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 027 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | REED_TAUNTS_DOOM_PANEL — Reed Richards provoking Doom into renouncing the Haazareth Three's help out of sheer pride | FRAMING zoom | NEEDS_CAPTURE]
 Confronting Doom in the final showdown, Reed weaponized Victor's greatest weakness — his ego. Reed goaded Doom into loudly denying that the Haazareth demons had given him his power, insisting that everything belonged to Doom alone.
 
-[BEAT 028 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | DOOM_TO_HELL_PANEL — Doom dragged down to Hell by the demons | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 028 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | DOOM_TO_HELL_PANEL — Doom dragged down to Hell by the demons | FRAMING zoom | NEEDS_CAPTURE]
 Reed cast Doom into Hell, freeing Franklin from that fate.
 
-[BEAT 029 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | HAAZARETH_DRAG_DOOM_PANEL — Furious Haazareth demons erupting from the floor and dragging Doctor Doom straight into Hell | FRAMING full_page | CAPTURE_NEEDED]
+[BEAT 029 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | HAAZARETH_DRAG_DOOM_PANEL — Furious Haazareth demons erupting from the floor and dragging Doctor Doom straight into Hell | FRAMING full_page | NEEDS_CAPTURE]
 Hearing Doom break his oath and spit on their pact, the Haazareth Three tore through the floor in screaming fury. They stripped away his unholy armor and dragged Victor von Doom kicking and roaring straight down into Hell in Franklin's place.
 
-[BEAT 030 | Fantastic Four (1961) #500 | PAGE 38 | REED_SCARRED_PANEL — Reed Richards with the scarred face inflicted by Doom | FRAMING zoom | ON_BOX | OLD b084]
-Reed had defeated Doom, but Doom had left him with a face scarred by magic. Victor had made his rival suffer the kind of injury that had defined his own life.
+[BEAT 030 | Fantastic Four (1961) #500 | PAGE 38 | REED_SCARRED_PANEL — Reed Richards with the scarred face inflicted by Doom | FRAMING zoom | ON_BOX]
+Reed Richards's face is scarred, and Sue, Johnny, Ben, and Franklin look at him in shock. Franklin asks for Reed, and the family sees the injury Doom left behind.
 
-[BEAT 031 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | REED_SCARRED_FACE_PANEL — Close-up of Reed Richards's cheek bearing the jagged mystic scar Doom carved into him | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 031 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | REED_SCARRED_FACE_PANEL — Close-up of Reed Richards's cheek bearing the jagged mystic scar Doom carved into him | FRAMING zoom | NEEDS_CAPTURE]
 Before the flames swallowed him, Doom fired one last arcane bolt that carved a permanent jagged scar across Reed Richards's face. Even dragged to Hell in defeat, Victor von Doom had finally made Reed look like him.
+
 
 ## Chapter 5: The Hammer Falls — Escaping Hell
 
-[BEAT 032 | Fantastic Four (1961) #536 | PAGE TBD_PAGE_PASS | MJOLNIR_CRASH_PANEL — Thor's enchanted hammer Mjolnir streaking out of the sky and crashing into an empty Oklahoma field | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 032 | Fantastic Four (1961) #536 | PAGE TBD_PAGE_PASS | MJOLNIR_CRASH_PANEL — Thor's enchanted hammer Mjolnir streaking out of the sky and crashing into an empty Oklahoma field | FRAMING pan | NEEDS_CAPTURE]
 Doom was supposed to burn in the Haazareth's pit forever. Yet in Fantastic Four issue five hundred thirty-six, titled The Hammer Falls, a blinding metallic object tore through Earth's atmosphere and slammed into a quiet field in Oklahoma: Thor's hammer, Mjolnir.
 
-[BEAT 033 | Fantastic Four (1961) #537 | PAGE TBD_PAGE_PASS | DOOM_THOR_HAMMER_PANEL — Doom clinging to Thor's hammer | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 033 | Fantastic Four (1961) #537 | PAGE TBD_PAGE_PASS | DOOM_THOR_HAMMER_PANEL — Doom clinging to Thor's hammer | FRAMING pan | NEEDS_CAPTURE]
 Much later, during Ragnarok, Doom grabbed Thor's hammer as it traveled through Hell and rode it out. Before long, he was once again ruling Latveria.
 
-[BEAT 034 | Fantastic Four (1961) #537 | PAGE TBD_PAGE_PASS | RAGNAROK_RIFT_HELL_PANEL — An interdimensional rift from Asgard's Ragnarok tearing open the burning sky of Hell as Doom dives through | FRAMING full_page | CAPTURE_NEEDED]
+[BEAT 034 | Fantastic Four (1961) #537 | PAGE TBD_PAGE_PASS | RAGNAROK_RIFT_HELL_PANEL — An interdimensional rift from Asgard's Ragnarok tearing open the burning sky of Hell as Doom dives through | FRAMING full_page | NEEDS_CAPTURE]
 In issue five hundred thirty-seven, Victor revealed how he had clawed his way out of damnation. While battling endless hordes of demons in Hell, the final pitched battle of Asgard's Ragnarok tore a glowing rift straight through the fabric of Hell itself — and Doom dove headlong into the breach right behind Mjolnir.
 
-[BEAT 035 | Fantastic Four (1961) #537 | PAGE TBD_PAGE_PASS | DOOM_RETURNS_LATVERIA_PANEL — Doctor Doom executing Latveria's treacherous Prime Minister and ordering his cabinet to locate Mjolnir | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 035 | Fantastic Four (1961) #537 | PAGE TBD_PAGE_PASS | DOOM_RETURNS_LATVERIA_PANEL — Doctor Doom executing Latveria's treacherous Prime Minister and ordering his cabinet to locate Mjolnir | FRAMING panel_crop | NEEDS_CAPTURE]
 Back in Latveria ten days later, Doom walked into his throne room, executed the Prime Minister who had tried to repurpose his Doombots, and ordered his cabinet to track down the Asgardian relic that had fallen out of the rift beside him.
 
-[BEAT 036 | Fantastic Four (1961) #537 | PAGE TBD_PAGE_PASS | DOOM_FAILS_MJOLNIR_PANEL — Doctor Doom gripping Mjolnir's handle at a research base as blinding energy erupts, unable to lift it | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 036 | Fantastic Four (1961) #537 | PAGE TBD_PAGE_PASS | DOOM_FAILS_MJOLNIR_PANEL — Doctor Doom gripping Mjolnir's handle at a research base as blinding energy erupts, unable to lift it | FRAMING zoom | NEEDS_CAPTURE]
 Storming the research installation in Oklahoma and overpowering the Fantastic Four, Doom laid his iron gauntlet on Mjolnir's grip, triggering an energy detonation that blacked out the state. Yet even Victor von Doom could not budge Thor's hammer — forcing him to retreat to Latveria empty-handed.
 
-[BEAT 037 | Fantastic Four (1961) #600 | PAGE TBD_PAGE_PASS | YOUNG_VALERIA_PANEL — Young Valeria Richards | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 037 | Fantastic Four (1961) #600 | PAGE TBD_PAGE_PASS | YOUNG_VALERIA_PANEL — Young Valeria Richards | FRAMING panel_crop | NEEDS_CAPTURE]
 Years went by before Doom saw Valeria again. By their next meeting, she was a little girl whose brilliance equaled her father's.
+
 
 ## Handoff to Origin Episode 8
 
-[BEAT 038 | Fantastic Four (1961) #572 | PAGE TBD_PAGE_PASS | COUNCIL_OF_REEDS_PANEL — Alternate Reed Richards surrounding a fallen Doctor Doom | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 038 | Fantastic Four (1961) #572 | PAGE TBD_PAGE_PASS | COUNCIL_OF_REEDS_PANEL — Alternate Reed Richards surrounding a fallen Doctor Doom | FRAMING zoom | NEEDS_CAPTURE]
 Next: the Council of Reeds collars an alternate Doctor Doom, Valeria Richards brings Doom into the Future Foundation, and Doom builds his own Doomworld.

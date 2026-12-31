@@ -83,3 +83,22 @@
 - **Fantastic Four (1961) #537:** 4 total capture pages (1 existing, 3 newly appended)
 - **Fantastic Four (1961) #600:** 1 total capture pages (1 existing, 0 newly appended)
 - **Fantastic Four (1961) #572:** 1 total capture pages (1 existing, 0 newly appended)
+
+
+## Capture list for Visuals & Animation — expansion from page logs
+
+On the box now:
+- Fantastic Four (1998) #54, page 21: Doom names Valeria and places her under his protection. Used by beats 005, 008, and 009.
+- Fantastic Four (1998) #67, page 23: Doom stands over Valeria's skull. Used by beat 013.
+- Fantastic Four (1998) #500, page 35: the demons drag Doom away. Used by beat 024.
+- Fantastic Four (1998) #500, page 38: Reed's scarred face. Used by beat 030.
+
+Logged pages that would need capture before those scenes can be shown as on-box:
+- Fantastic Four (1998) #54, pages 5, 7, 9, 10, 14, and 20: Sue's labor, Johnny reaching Doom, Johnny begging for help, Doom demanding Sue's trust, and Doom presenting the newborn.
+- Fantastic Four (1998) #67, pages 19–22: the original Valeria, the pact, and her death. Page 23 is already on the box.
+- Fantastic Four (1998) #68, pages 14–16: Doom binds baby Valeria as his familiar.
+- Fantastic Four (1998) #69 and #70: Franklin sent to Hell, Reed's prison, and the torture of the Fantastic Four. No pages from these issues are on the box.
+- Fantastic Four (1998) #500: Reed learning magic and Doom's defeat, beyond pages 35 and 38 already on the box.
+- Fantastic Four (1998) #536 and #537, pages 14–20 of #537: Doom's fight for Thor's hammer and his failure to lift it. No pages from these issues are on the box.
+
+Do not treat the logged pages above as on the box.
