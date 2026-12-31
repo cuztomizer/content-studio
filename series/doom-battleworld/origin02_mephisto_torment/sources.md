@@ -13,6 +13,11 @@ Every scene in Origin Episode 2 is verified against published Marvel Comics cont
 - **Books of Doom (2005) #1, #6:** Marvel Chronology Project & Marvel Database (`https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_1`, `_6`) — Cynthia's pact, Boris, and Castle Doom's ritual chamber.
 - **Fantastic Four Annual #2 (1964):** Marvel Database (`https://marvel.fandom.com/wiki/Fantastic_Four_Annual_Vol_1_2`) — Werner von Doom's flight and Victor discovering Cynthia's trunk.
 
+## Visual Capture Lock
+- `origin02_mephisto_torment/capture_map.jsonl` — Visuals & Animation capture map; available on the box only.
+- All 108 beats are locked to existing captures. The 18 beats whose original narration had no matching page were rewritten for existing captures: b014, b018, b019, b021, b033, b038, b051, b053, b054, b065, b066, b068, b070, b071, b072, b082, b105, b106.
+- b008 uses a substitute page from *Triumph and Torment*, p. 38: Werner tries to dispose of and hide Cynthia's trunk.
+
 ## Canon Notes
 - Old beat `b077` keeps the corrected phrasing without placing the T&T descent on Midsummer's Eve.
 - Old beat `b080` has been softened per Gabriel's directive so it no longer states as fact that Doom staged the betrayal on purpose; it reflects that the comic leaves the question open.
