@@ -8,7 +8,7 @@ Page numbers are those shown by the reader; the cover is page 1.
 - 2: Title, recap, and credits (Mark Waid, Mike Wieringo, Karl Kesel). A large portrait of Doom is surrounded by portraits of Reed, Sue, Johnny, Ben, Franklin, and Valeria. The recap says Doom has banished Franklin to Hell and made Valeria his familiar; a panel shows Valeria.
   - Quote: "Doom." (Valeria)
 - 3: Ben tries to reassure Sue, who holds Valeria, about the baby's first word, then admits he doesn't believe his own explanation. Reed and the Human Torch watch demons close in on Franklin beyond the portal; Johnny warns Reed that entering is a bad plan.
-  - Quote: "Don't make too much of it, Suzie. It's nothin'. Just somethin' she... somethin' she overheard." (Ben)
+  - Quote: "Don't make too much of it, Suzie. It's nothin'. Just somethin' she..." (Ben)
   - Quote: "Franklin! Franklin, don't move! I'm coming!" (Reed)
 - 4: Johnny leaps into Hell in Reed's place, leaving Reed at the controls. Franklin calls to him and closes his eyes and covers his ears as Johnny tells him it's only a bad dream; demon claws reach for the frightened boy.
   - Quote: "You, smart. Controls. Me, fireproof. Hell." (Johnny)
@@ -26,13 +26,13 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "Hell. He's trapped in Hell." (Reed)
   - Quote: "Blue, Susan. Val's eyes are blue." (Reed)
 - 9: Reed shouts at Victor through Valeria while Sue says he's scaring her; Ben restrains Reed as he demands that Doom show himself. Doom answers in speech, and the view zooms through Valeria's eye to reveal Doom himself.
-  - Quote: "Don't hide behind my children, Victor, you coward! Where ARE you? SHOW YOURSELF!" (Reed)
+  - Quote: "Don't hide behind my children, Victor, you coward! Where ARE you?" (Reed)
   - Quote: "Soon enough, Richards." (Doom)
 - 10: In Latveria, Doom stands above a fiery pentagram mocking Ben's comments. He tells three demons, the Haazareth Three, that the sorcery he bargained for is satisfactory. The demons snicker that they were worried he felt cheated, and one calls his sacrifice quite equitable and palatable.
-  - Quote: "These are my methods now. The sorcerous power for which I bargained seems quite satisfactory, Haazareth Three." (Doom)
-  - Quote: "We must say, we find the sacrifice you offered in exchange quite equitable and... ...palatable." (demon)
+  - Quote: "...The sorcerous power for which I bargained seems quite satisfactory, Haazareth Three." (Doom)
+  - Quote: "...we find the sacrifice you offered in exchange quite equitable and... ...palatable." (demon)
 - 11: The demons remind Doom that he couldn't have done this without them and wants an acknowledgement. Doom calls them allies, not masters. He then views the Fantastic Four's headquarters engulfed in green energy and predicts their shared influence on Earth will grow.
-  - Quote: "Choose your words carefully, demon. Victor Von Doom bows before no other. I acknowledge you, yes...as allies, not masters." (Doom)
+  - Quote: "Choose your words carefully, demon. Victor Von Doom bows before no other..." (Doom)
   - Quote: "...our influence on this celestial sphere can only grow." (Doom)
 - 12: The Baxter Building smolders under green energy while Ben waits beside their aircraft. Holding Valeria, Sue rejects staying behind because the building isn't safe and she's unsure this is really Valeria; she says they're coming along. Reed supports the badly burned Johnny, who refuses to sit out and grabs a medicine kit.
   - Quote: "...if this is Val, really. No, we're coming along." (Sue)
@@ -41,16 +41,16 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "HELLO, LITTLE ONE..." (demon)
   - Quote: "MOMMY!" (Franklin)
 - 14: The Fantastic Four fly toward Latveria. Reed explains that with Franklin in Hell and Valeria possessed, his love for his children outweighs his distaste for weapons. Johnny blames himself for losing Franklin; Sue, still holding Valeria, reassures him while Reed treats his leg, and Johnny asks how they'll fight Doom this time.
-  - Quote: "My son is in Hell and my daughter is possessed. We are not, as Johnny would say, screwing around." (Reed)
-  - Quote: "We go to Victor, we hit him fast and we hit him hard until he sets things right." (Reed)
+  - Quote: "My son is in Hell and my daughter is possessed..." (Reed)
+  - Quote: "We go to Victor, we hit him fast and we hit him..." (Reed)
 - 15: Ben calls Doctor Strange for help against Doom. Strange dismisses Doom's activities as not a priority and bids Ben goodbye. Strange is shown possessed-looking, with green eyes, while purple imps swarm through his wrecked sanctum.
   - Quote: "I'm aware of Doom's activities, Benjamin. They're not a priority." (Strange)
-  - Quote: "Still, by employing a sufficiently arcane cloaking incantation, he could have taken even me by surprise with a demonic assault." (Strange)
+  - Quote: "...he could have taken even me by surprise with a demonic assault." (Strange)
 - 16: Reed calls Victor's behavior unthinkable and wonders why he uses magic; Ben attributes it to Doom's mother being a witch. Ben tells Reed he dislikes magic because it makes him feel less intelligent, comparing this to Victor. The aircraft is suddenly struck by an explosion.
   - Quote: "Victor's behavior is unthinkable." (Reed)
   - Quote: "Nobody likes feelin' stupid. Just ask Victor." (Ben)
 - 17: Entering Latverian airspace, the team loses all power and their weapons explode. Ben concludes Doom has created a zone where science doesn't work over Latveria. The aircraft crashes and bursts into flames.
-  - Quote: "...and figger our ol' pal set up a no-science zone over his homeland." (Ben)
+  - Quote: "...figger our ol' pal set up a no-science zone over his homeland." (Ben)
 - 18: Wordless page. Sue's force bubble shelters the Fantastic Four and Valeria from the burning wreckage. In the last panel, Reed, Ben, Sue holding Valeria, and the flaming Johnny look ahead warily.
 - 19: Wordless splash page. Doom stands on a rocky hill among dead trees, his green cape flowing and yellow-green energy crackling around him, facing the Fantastic Four below.
 - 20: Sue, holding Valeria, demands to know where Franklin is and launches a force blast that passes Doom and shatters a tree behind him. Doom, whose armor appears held together with crude stitches, blames Johnny for leaving Franklin behind.

@@ -1,0 +1,62 @@
+**Fantastic Four (1961) #58**
+URL: https://www.marvelcomicsapp.com/viewer/4980 — 23 pages total
+Page numbers are those shown by the reader; the cover is page 1.
+
+- 1: Cover (skipped). "The Dismal Dregs of Defeat!" shows Doom hovering above the dejected Fantastic Four and Namor amid rubble.
+- 2: Doom appears as a projected face. Splash page of "The Dismal Dregs of Defeat!" by Stan Lee and Jack Kirby, recapping that Doom now has the Silver Surfer's cosmic power. During a thunderstorm atop the Baxter Building, lightning reveals Doom's face; Reed dismisses it as a visual illusion.
+  - Quote: "THE MOST DIABOLICALLY DANGEROUS ARCH-VILLAIN THE WORLD HAS EVER KNOWN NOW POSSESSES THE COSMIC POWER OF THE SILVER SURFER HIMSELF!" (caption)
+- 3: Doom appears as an apparition. A second lightning burst shows Doom's full figure as the roof breaks apart under the heroes. The storm then vanishes abruptly; Reed realizes it was no coincidence but hides his concern from Sue.
+  - Quote: "THERE'S MORE TO THIS THAN A CASUAL PHENOMENON OF NATURE--BUT I MUSTN'T LET SUE BECOME ALARMED!" (Reed)
+- 4: Doom present. From his Latverian castle, Doom reveals he created the storm and apparitions to unsettle the Fantastic Four. He goes to the weakened Silver Surfer, taunts him, and vows to return and destroy him after defeating the team.
+  - Quote: "THEN, ONCE THE FANTASTIC FOUR HAVE BEEN DISPOSED OF, THE ENTIRE HUMAN RACE WILL GROVEL AT THE FEET OF DOCTOR DOOM!" (Doom)
+  - Quote: "YOU SHALL WHISTLE A DIFFERENT TUNE WHEN I RETURN TO DESTROY YOU--AFTER I HAVE REDUCED THE FANTASTIC FOUR TO WHIMPERING HELPLESSNESS!" (Doom)
+- 5: Doom present. Doom blasts through his castle wall with cosmic energy and flies west on the Silver Surfer's board. In New York, Ben is reading ghost stories when a shadowy hand lands on his shoulder.
+  - Quote: "NOTHING CAN STOP ME NOW!" (Doom)
+- 6: Doom absent. The startled Ben smashes through the room before realizing it was only Reed. Reed and Sue leave for a weekend at a cottage they rented in Southampton, and Ben is left alone with a growing sense of dread.
+- 7: Doom present. Doom pulls Ben through the Baxter Building wall into the air, where Ben sees him riding the Silver Surfer's board. Doom blasts him with cosmic power and punches him, boasting that he can increase his own atomic density.
+  - Quote: "FEEL!! FEEL THE LIMITLESS COSMIC POWER IN THE HAND WHICH YOU ONCE NEARLY CRUSHED!" (Doom)
+  - Quote: "SEE HOW EASILY--HOW EFFORTLESSLY--I CAN INCREASE THE DENSITY OF MY OWN PHYSICAL ATOMS--" (Doom)
+- 8: Doom present. Ben crashes into an electrified billboard and tears off an electrified piece of steel. When the surprised Doom prepares another blast, Ben strikes him with it.
+  - Quote: "WHAT? YOU STILL LIVE??!" (Doom)
+  - Quote: "WELL, I'LL PUT AN END TO--UHHH!" (Doom)
+- 9: Doom present. Ben jumps Doom on the board and drives them through trees, then pins Doom and demands to know what happened to the Silver Surfer. Doom counters by firing vibration rays from his masked eyes.
+  - Quote: "MEBBE YA DID MANAGE TO STEAL THE SILVER SURFER'S POWER-- BUT YA STILL GOT A LOT TO LEARN ABOUT HOW TO USE IT!" (Ben)
+  - Quote: "NOW THAT YOUR WITLESS PHYSICAL ONSLAUGHT HAS SPENT ITSELF, YOU WILL ONCE AGAIN FEEL THE FULL BRUNT OF MY MATCHLESS COSMIC POWERS--!" (Doom)
+- 10: Doom present. Doom slows Ben's bodily vibration until Ben becomes a motionless living statue, then leaves to deal with the other Fantastic Four. Later, passersby mistake the frozen Ben for a newly installed park statue.
+  - Quote: "--UNTIL, FINALLY, YOU ARE TRANSFORMED INTO A VIRTUAL LIVING STATUE--UNABLE TO MOVE--UNABLE TO SPEAK--THE MOST TOTALLY HELPLESS OF ALL MORTALS!" (Doom)
+  - Quote: "AND SO SHALL YOU REMAIN--UNTIL I RETURN FOR YOU--AT MY PLEASURE--AFTER I HAVE DISPOSED OF THE THREE WEAKER MEMBERS OF YOUR ACCURSED GROUP!" (Doom)
+- 11: Doom absent. Lockjaw teleports Johnny Storm and Wyatt Wingfoot to the Baxter Building roof and growls at a sensed danger. Wyatt spots the hole in the wall left by Doom's attack, and Johnny flames on to investigate.
+  - Quote: "THE WALL BELOW--SOMETHING HAS TORN A GAPING HOLE RIGHT THRU IT!" (Wyatt)
+  - Quote: "I CAN'T FIGURE OUT WHAT HAPPENED HERE--BUT, I KNOW ONE THING-- IT'S SERIOUS! DEADLY SERIOUS!" (Johnny)
+- 12: Doom present (his armored hands and cloak). In Southampton, Reed's device vanishes in a flash; Reed is then levitated and bound by adhesive cables. Doom extends both hands to trap Sue inside a swirling cosmic cone.
+  - Quote: "I HARDLY THINK WE NEED ANOTHER INTRODUCTION, MRS. RICHARDS!" (Doom)
+  - Quote: "AND NOW--SO THAT YOU WON'T FEEL NEGLECTED, TOO-- THIS WHIRLING COSMIC CONE WILL RENDER YOU HELPLESS!" (Doom)
+- 13: Doom present. Reed melts free against a heat induction unit and pummels Doom, dodging an anti-molecular bolt. He suspects Doom has acquired some new power without knowing its source, wraps his body around Doom, and frees Sue, who refuses to leave.
+  - Quote: "ONE MORE BOLT OF ANTI-MOLECULAR FORCE WILL DISINTEGRATE YOU FROM THE FACE OF THE EARTH!" (Doom)
+  - Quote: "I AM POSSESSED OF POWER WHICH DEFIES DESCRIPTION--AND YET YOU DARE LECTURE TO ME?!!" (Doom)
+- 14: Doom present. Doom uses cosmic power to conjure an energy-activated mace and strikes Reed down. Johnny finds the immobilized Ben and decides to send Wyatt for Reed's portable metabolism accelerator while he heads to the Southampton cottage.
+  - Quote: "NOT WHILE I CAN USE COSMIC POWER TO CREATE ANY TYPE OF WEAPON I DESIRE!" (Doom)
+  - Quote: "AND SO, DOCTOR DOOM IS SUPREME ONCE MORE-- AS HE SHALL EVER BE!" (Doom)
+- 15: Doom present. Standing over the battered Reed, Doom declares himself all-powerful. Johnny arrives to confront him, and Doom sends the Silver Surfer's board smashing into Johnny; Johnny recognizes the board and struggles to stay conscious.
+  - Quote: "WITH THE ABILITY TO CREATE--AND DESTROY MATTER-- I HAVE BECOME ALL-POWERFUL! THE WORLD IS MINE!" (Doom)
+  - Quote: "AND, MY INSTANTLY RESPONSIVE COSMIC BOARD SHALL DO THE REST FOR ME!" (Doom)
+- 16: Doom present. Johnny attacks Doom to give Reed and Sue time to escape; Doom absorbs his flames and grips him by the throat. Johnny raises his heat as Reed pulls the protesting Sue away before the cottage explodes.
+  - Quote: "SEE HOW EASILY I CAN NOW ABSORB YOUR FUTILE FLAMES--!" (Doom)
+  - Quote: "AND, SINCE FIRE IS THE ONLY POWER YOU POSSESS, MY ABILITY TO COSMICALLY RESIST IT REDUCES YOU TO ABJECT HELPLESSNESS!" (Doom)
+- 17: Doom absent (mentioned). The cottage explodes around Reed and Sue. In Central Park, Wyatt fires the metabolism accelerator at Ben, restoring the molecular vibration Doom had slowed, and Ben stiffly begins to move.
+  - Quote: "HANG ON, SUE, DARLING-- HANG ON!" (Reed)
+  - Quote: "DON'T WORRY, KID! JUST GOTTA GIT MY BEARINGS NOW--MUSCLES ALL STIFF FROM STANDIN' STOCK-STILL, FOR SO LONG!" (Ben)
+- 18: Doom present. In the smoldering ruins, Doom boasts of withstanding the extremes of outer space, confirming Johnny's guess that he has the Silver Surfer's power. Doom creates a sudden drop in temperature, frosting over Johnny and extinguishing his flame, then casts him aside.
+  - Quote: "OF WHAT USE IS YOUR BLAZING BODY, WHEN I AM ABLE TO CREATE A COSMIC DROP IN TEMPERATURE--OBLITERATING YOUR FLAME WITH A FAR MORE POTENT FROST!" (Doom)
+  - Quote: "I WOULD NO MORE WASTE MY COSMIC POWER ON YOU THAN I WOULD USE A CANNON TO SLAY A FLEA!" (Doom)
+- 19: Doom absent (mentioned). Johnny frees himself with a final flare-up and flies off to recover. Ben and Wyatt arrive on Lockjaw, and Wyatt raises Reed's experimental anti-grav disrupter against Doom while Reed warns him not to fire.
+  - Quote: "BUT, WHAT DOES IT MATTER! HOW LONG CAN IT LAST? WE'RE LIKE POWERLESS CHILDREN TO DOCTOR DOOM!" (Sue)
+  - Quote: "LOOK! IT'S DOOM! HE'S HEADING THIS WAY! I'LL STOP HIM!" (Wyatt)
+- 20: Doom present. Johnny bluffs with a threat of a super-nova blast, but Doom knows he cannot use it without killing half the hemisphere's population. Wyatt fires the anti-grav disrupter, tearing up the ground; Doom emerges completely unaffected, and Reed concedes defeat.
+  - Quote: "--I AM ALSO AWARE THAT SUCH A BLAST WOULD INSTANTLY KILL HALF THE POPULATION OF THIS HEMISPHERE!" (Doom)
+  - Quote: "WITH THE POWERS OF THE SILVER SURFER AT HIS DISPOSAL-- DOOM IS UNBEATABLE!" (Reed)
+- 21: Doom present. Doom stands triumphant above the Fantastic Four as Reed holds Ben back. Rather than kill them, Doom leaves them alive to suffer in helplessness and flies away on the cosmic board; Reed tells Sue he played on Doom's vanity and vows never to give up. End of story; next-issue teaser: "DOOMSDAY!"
+  - Quote: "YOU--WHO HAVE NEVER BEFORE BEEN VANQUISHED--SHALL LIVE OUT THE REST OF YOUR DAYS IN ABJECT HELPLESSNESS... NEVER KNOWING WHEN I SHALL SNUFF OUT YOUR WORTHLESS LIVES AT A WHIM!" (Doom)
+  - Quote: "YOU ARE NOT EVEN IMPORTANT ENOUGH FOR ME TO DESTROY!" (Doom)
+- 22: Letters page (Fantastic Four Fan Page) and Merry Marvel Marching Society membership ad (skipped).
+- 23: Letters page continued (skipped).

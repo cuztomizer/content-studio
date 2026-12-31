@@ -12,26 +12,26 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "Splintered. Broken. You've led quite a troubled life..." (fortune teller)
   - Quote: "Not often." (Victor, when asked if his skin rarely feels the sun's warmth)
 - 4: Victor stands in the candlelit room beside an elderly fortune teller, recounting his past achievements and a decision he made as a young man. He puts on a fedora and says he intends to begin a new life by finding Valeria; the fortune teller repeats her name.
-  - Quote: "My accomplishments are the stuff of legends. I have been king...a billionaire...a god." (Victor)
+  - Quote: "I have been king...a billionaire...a god." (Victor)
   - Quote: "...I will trade everything that I am for her love." (Victor)
 - 5: Caption "Cassamonte, Georgia." Victor walks in disguise through a crowded street lined with psychic and fortune-telling shops, past tourists eating cotton candy and ice cream. His narration dismisses the town and says he rarely visits America.
   - Quote: "Hardly the 'old country.'" (Victor, narration)
   - Quote: "I prefer civilization." (Victor, narration)
 - 6: A flashback shows armored Doom fighting Reed, Ben, Sue, and Johnny in a snowstorm. Back in the present, disguised Victor passes through a souvenir shop, and an overhead view shows him walking toward a shop with a sign for La Voie.
-  - Quote: "Those times I have come here, it has been to do battle with Reed Richards and his ill-witted family." (Victor, narration)
+  - Quote: "Those times I have come here, it has been to do battle..." (Victor, narration)
   - Quote: "Still, it is here that Valeria's trail ends..." (Victor, narration)
 - 7: The open locket now shows portraits of a smiling young man and the brown-haired woman. Victor sits among candles and skulls while a woman in a pink dress serves him tea; the tea leaves give way to falling leaves against the sky.
-  - Quote: "Tasseography. The reading of tea leaves to predict the future... ...and divine the past." (Victor, narration)
+  - Quote: "Tasseography. The reading of tea leaves to predict the future..." (Victor, narration)
   - Quote: "Autumn." (Victor)
 - 8: Flashback to Victor's youth in Hungary: young Victor and a dark-haired young woman sit beneath a tree near their caravans; she gives him a small handmade box, and they kiss. Victor narrates his tribe's travels and hardships.
-  - Quote: "I waited impatiently for the fall, eager to return to the woods outside Wakovic where, each year, we would set camp in readiness for winter." (Victor, narration)
+  - Quote: "I waited impatiently for the fall, eager to return to the woods..." (Victor, narration)
   - Quote: "It was the second most beautiful thing I knew." (Victor, narration)
 - 9: Flashback continues: Valeria comforts young Victor after his father's death. They open a decorated chest of his mother's heirlooms; Valeria watches Victor perform a fiery magical ritual and later work on machinery.
-  - Quote: "When he died, Valeria became my world...a world removed from the ignobility of the common man." (Victor, narration)
-  - Quote: "Suddenly, an entire new arena of knowledge lay before me. Fascinated, I devoted my nights to studying the dark arts..." (Victor, narration)
+  - Quote: "When he died, Valeria became my world...a world removed from the ignobility..." (Victor, narration)
+  - Quote: "Suddenly, an entire new arena of knowledge lay before me..." (Victor, narration)
 - 10: Young Victor shields himself and others from stone-throwers, and dogs stop before a barrier; an officer offers Victor and Valeria scholarships in America. Back in the present, suited Victor leaves the fortune teller.
   - Quote: "...inventions that served to protect my people from persecution and harm." (Victor, narration)
-  - Quote: "May my mother's spirit forever haunt you for cheapening our art. Good evening." (Victor)
+  - Quote: "May my mother's spirit forever haunt you for cheapening our art..." (Victor)
 - 11: Disguised Victor enters a large building at night. In the lobby, a boy named Colin screams at his approach; Victor blames his own disfigurement, but the boy's crying mother says Colin is blind.
   - Quote: "Your boy is obviously reacting to my...unfortunate physical condition." (Victor)
   - Quote: "My baby is blind." (Colin's mother)
@@ -40,31 +40,31 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "Another day. Another fraud." (Victor, narration)
   - Quote: "Exploration brings knowledge, I told her. Knowledge brings power." (Victor, narration)
 - 14: Flashback: young Victor argues with a college classmate (implied Reed Richards); an explosion engulfs Victor. A bandaged Victor follows, then a robed Victor beside a giant iron mask, and finally a hooded Doom in a workshop.
-  - Quote: "...he deliberately tampered with the design of one of my greatest inventions, causing it to explode in a paroxysm of hellfire. I survived..." (Victor, narration)
-  - Quote: "...if you could call it that. My face was hideously scarred, my reputation destroyed..." (Victor, narration)
+  - Quote: "...he deliberately tampered with the design of one of my greatest inventions..." (Victor, narration)
+  - Quote: "...if you could call it that. My face was hideously scarred..." (Victor, narration)
 - 15: The crystal ball shows armored Doom and then a house. The psychic tells Victor where to find Valeria; the last panel shows a shadowed woman at a table weaving sticks among scattered cards and broken shells, with the locket and Valeria's portrait nearby.
-  - Quote: "Valeria knows full well the man I have since become. So disapproving is she that she lives in hiding...striving to ensure our paths never again..." (Victor)
+  - Quote: "Valeria knows full well the man I have since become..." (Victor)
   - Quote: "The woman you seek is there. Just down the street." (psychic)
 - 16: Victor enters a room and finds an older Valeria, who is startled that he found her. He gives her the locket and asks her to return to him.
   - Quote: "You... ...you weren't supposed to find me." (Valeria)
   - Quote: "Valeria, I love you. Please...come back to me." (Victor)
 - 17: Valeria condemns what Victor has become; he says he regrets his path and wants to choose again. She rejects him, and Victor touches his face before holding up what appears to be a face or mask piece, leaving Valeria startled.
-  - Quote: "When we were young, I made a fateful choice. And it led me down a path I now regret. I want to choose again!" (Victor)
-  - Quote: "I can't help you, Victor. The love I had for you is gone." (Valeria)
+  - Quote: "...And it led me down a path I now regret..." (Victor)
+  - Quote: "...The love I had for you is gone." (Valeria)
 - 18: Victor now stands before Valeria with his face wholly blacked out except for his eyes. He insists she still has feelings for him and offers to abandon science and his armor if she accepts him.
   - Quote: "A mechanical device. A symbol of the technology I henceforth reject." (Victor, about his armor)
-  - Quote: "I am prepared to renounce science in all its forms if you will take my hand." (Victor)
+  - Quote: "...renounce science in all its forms if you will take my hand." (Victor)
 - 19: Valeria looks down at the open locket while Victor opens a small music box, which plays. Valeria smiles sadly as Victor's silhouetted figure stands behind her.
-  - Quote: "I give you my most solemn word of honor, Valeria: If you will save me." (Victor)
+  - Quote: "...my most solemn word of honor, Valeria: If you will save me." (Victor)
   - Quote: "Your love will make me a changed man." (Victor)
 - 20: Close-ups show the locket portraits of young Victor and Valeria in a hand. Victor holds Valeria, who says she is confused and cannot promise anything; he asks whether there is a chance, and she takes his hand.
   - Quote: "Understood. Just tell me that there is a chance for us." (Victor)
   - Quote: "Certainly." (voice from off-panel)
 - 21: The locket blazes with green-yellow energy, and Valeria screams as glowing symbols spread over her skin. Victor stands over her and explains his motive.
   - Quote: "My life is changing." (Victor)
-  - Quote: "When I was young, I made a fateful choice. I chose science over sorcery. And I wanted to choose again." (Victor)
+  - Quote: "...I chose science over sorcery. And I wanted to choose again." (Victor)
 - 22: Victor reveals that demons demanded a sacrifice in exchange for greater magical power. Valeria disintegrates in the green energy until only her skeleton remains beside the smoking locket at Victor's feet.
-  - Quote: "Thus, I made a pact. I conjured a cabal of netherdemons who claimed they would make me the magician I could have been...and greater besides." (Victor)
-  - Quote: "Dear, dear Valeria. I will miss you more than any will ever imagine..." (Victor)
+  - Quote: "...I conjured a cabal of netherdemons who claimed they would make me..." (Victor)
+  - Quote: "...dear Valeria. I will miss you more than any will ever imagine..." (Victor)
 - 23: Final splash page: Doom, fully armored and hooded, stands over Valeria's skull beneath a stormy sky, holding the locket to his chest; glowing red markings cover parts of his armor.
   - Quote: "...but I will always hold your memory in heart." (Doom)

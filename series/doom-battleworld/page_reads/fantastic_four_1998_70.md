@@ -11,12 +11,12 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "Ben, move Val to safety. Take her far away, and fast." (Reed)
   - Quote: "Whaddaya got?" (Ben)
 - 4: Doom endures the team's blasts as Reed reasons that his magic must come from a source. Reed rewires a weapon to produce an electromagnetic pulse, also hoping to destroy any circuitry hidden under Doom's new armor. Ben carries Valeria away while Reed fires the weapon.
-  - Quote: "You can call it magic if you like-- it still has to come from somewhere." (Reed)
+  - Quote: "...it magic if you like-- it still has to come from somewhere." (Reed)
   - Quote: "Block th' source." (Ben)
 - 5: Ben runs off cradling Valeria as Reed's pulse blasts Doom into the air. Doom falls to his knees amid crackling blue energy. Sue says her force fields are barely holding, and Johnny notes that his flames are weakened too, apparently because Doom has altered the laws of science locally.
   - Quote: "Good timing, Reed! My force-fields are holding like wet paper!" (Sue)
 - 6: Reed keeps firing his device while Johnny engulfs Doom in flames and Sue pelts him with shards of her force field. Doom screams in pain, and Sue tells Johnny not to let up until she gets her son back.
-  - Quote (Reed): "Are you breathing air? Can you hear sound? Then science still operates, all right?"
+  - Quote (Reed): "Are you breathing air? Can you hear sound? Then science still operates..."
   - Quote (Sue): "Not until he gives me my son back."
 - 7: Doom appears as a grotesque mass of eyes and organs; Sue warns Reed that Doom is controlling what he sees, and Johnny says Doom is faking. Doom's armor reforms around him, and he mocks Reed's reliance on technology.
   - Quote (Doom): "My world."
@@ -26,14 +26,14 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote (Doom): "The world I see is a harmonious symphony of inter-connectivity."
 - 9: Wordless full-page image: Reed, Johnny, and Sue, looking drained, are caught in a green lattice of energy that spreads through the ground and trees. Doom is not shown.
 - 10: Ben flees through the forest with Valeria, but green magic pulls the baby out of his arms. Valeria rematerializes in Doom's arms; Ben shouts at Doom to leave her alone, and a fearful captioned remark, apparently Sue's, calls Doom a monster.
-  - Quote (Ben): "...hate like hell runnin', but y'r dad's right...we gotta get ya away from..."
+  - Quote (Ben): "...hate like hell runnin', but y'r dad's right...we gotta get ya away..."
   - Quote: "DON'T YOU LAY A HAND ON HER!"
 - 11: Doom snaps his fingers while holding Valeria, and Ben's arms break, dropping him to his knees before Reed, Johnny, and Sue, whose faces bear glowing orange marks. Doom turns toward Reed with Valeria and taunts him.
   - Quote (Ben): "This might work."
   - Quote (Doom): "Any more bright ideas?"
 - 12: Reed tells the team to keep fighting as stone giants rise from the ground and overwhelm Ben. Still holding Valeria, Doom describes the creatures to her as Mindless Ones from a neighboring dimension and insults Ben.
   - Quote (Doom): "Remarkably strong, aren't they, Valeria?"
-  - Quote (Doom): "They are Mindless Ones. They exist only to destroy. I could not ask for better warriors."
+  - Quote (Doom): "...They exist only to destroy. I could not ask for better warriors."
 - 13: The Mindless Ones restrain the team. Holding Valeria, Doom shows them Franklin trapped in a fiery vision, and Sue cries out her son's name. Doom offers to release Franklin if Reed surrenders, while Ben protests that they can still win and is beaten down.
   - Quote (Doom): "Acknowledge my superiority."
   - Quote (Doom): "Very well. Surrender, and I will release your child."
@@ -45,7 +45,7 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote (Franklin): "DADDDDYYYYY..."
 - 16: At Doom's stronghold, Ben hangs upside down in chains while two Mindless Ones pummel him. Doom, holding an unhappy Valeria, remarks that Ben has held out all afternoon and says he returned the others' stolen powers.
   - Quote (Doom): "Only two? Well...it's only been an afternoon..."
-  - Quote (Doom): "I know. It wasn't really fair of me to steal the others' powers, was it?"
+  - Quote (Doom): "...It wasn't really fair of me to steal the others' powers..."
 - 17: Carrying Valeria through the dungeon, Doom adds that he returned the powers in his own way and examines the results. Reed and Johnny are stretched painfully among bonds; Sue kneels in a pentagram, her hands engulfed in fire, and Doom tells Valeria he wouldn't recommend that her mother hold her.
   - Quote (Doom): "It's fascinating to see the results."
   - Quote (Doom): "She'd love to hold you, I'm sure... ...but I wouldn't recommend it."
@@ -53,8 +53,8 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote (Reed): "Please, Victor. For the love of God, please stop hurting my family."
   - Quote (Doom): "Because I'm a better man than you."
 - 19: Doom tells Reed he is giving him one chance before declaring himself emperor: the room contains everything needed to learn magic and sorcery. With Valeria beside him, Doom closes the shutter and says a simple enchantment will open the door, hinting at Franklin's burning in Hell.
-  - Quote (Doom): "In there are all the tools you require to learn what I already know about magic and sorcery."
-  - Quote (Doom): "Whenever you think you're ready to face me, come find me. Take your time."
+  - Quote (Doom): "...you require to learn what I already know about magic and sorcery."
+  - Quote (Doom): "Whenever you think you're ready to face me, come find me..."
 - 20: Three connected panels show Reed in a vast, torchlit library lined with books and stacks of skulls; the last panel shows a flaming portrait and staircase. Doom's off-panel warning to hurry continues from the previous page.
   - Quote (Doom): "...I'd hurry."
 - 21: Doom is not shown. After the door shuts, Reed takes a candle and studies books and a scroll as the candle burns down. He becomes distressed and realizes Doom knew something, which explains why he was placed in this room.

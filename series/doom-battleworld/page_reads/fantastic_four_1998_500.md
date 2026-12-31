@@ -17,7 +17,7 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "Teach me." (Reed)
 - 7: Doom, holding Valeria, torments the captive Fantastic Four on the castle roof. He tortures a figure engulfed in flames, then hauls on a chained Johnny, and floats near the towers suspending Ben upside down in green magical energy. A captive calls for Reed.
   - Quote: "Run, Reed..." (captive)
-  - Quote: "Of all of you, it's Richards' skin that will make an armor worthy of my form." (Doom)
+  - Quote: "...it's Richards' skin that will make an armor worthy of my form." (Doom)
 - 8: Carrying Valeria among the shackled Fantastic Four and his gray monsters, Doom blames Reed for their suffering and says Reed alone interferes with his destiny. As green energy tears into Ben's rocky body, Doom says he and Reed have reached the endgame and doubts Reed can learn enough magic.
   - Quote: "Doom is nothing if not forgiving." (Doom)
   - Quote: "But it's too late. We've reached the endgame, Richards and I." (Doom)
@@ -25,22 +25,22 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "Like a formula." (Reed)
   - Quote: "Reed, don't attack the invocation! You must relax your guard!" (Dr. Strange)
 - 10: Doom is not shown. The car sends Reed flying into a city street market as bystanders watch; people rush to help him up. Strange criticizes the failed spell and says Reed would have died if his elasticity hadn't returned outside Doom's castle.
-  - Quote: "If your elasticity hadn't returned outside of Doom's castle, you'd be dead now." (Dr. Strange)
+  - Quote: "If your elasticity hadn't returned outside of Doom's castle, you'd be dead..." (Dr. Strange)
 - 11: Doom is not shown. Reed snaps at Strange in front of bewildered bystanders, who can't see the astral figure, then stretches across the street toward the sanctum. Inside the wrecked sanctum, Strange explains that magic isn't about exactitude and control.
   - Quote: "You did, by about seventy yards." (Dr. Strange)
   - Quote: "True knowledge of the mystic arts isn't about exactitude and control." (Dr. Strange)
 - 12: Doom is discussed but not shown. In the Orb of Agamotto, Strange and Reed see Franklin tormented in Hell by the Haazareth, the three demons Doom bargained with. The demons notice them, and Strange tells Reed he lacks the skill to breach Hell yet; he must first draw a pentagram to free those within reach.
-  - Quote: "Bargained? Usually, Victor simply takes what he wants. What's in this for them?" (Reed)
-  - Quote: "...all they demand is that Doom not forget he is in their debt--and that is unlikely." (Dr. Strange)
+  - Quote: "...Usually, Victor simply takes what he wants. What's in this for them?" (Reed)
+  - Quote: "...that Doom not forget he is in their debt--and that is unlikely." (Dr. Strange)
 - 13: Doom holds a child and muses aloud about what her fate would do to her father. Pink energy erupts around the captives, and Johnny screams, but Reed's pentagram spell fails and only causes them pain. Strange tells Reed to stop analyzing and to accept forces beyond his understanding, then try again.
-  - Quote: "And what shall be your fate, little one? Should anything happen to you...well... ...it would drive your father positively mad, wouldn't it...?" (Doom)
+  - Quote: "...Should anything happen to you...well... ...it would drive your father positively mad..." (Doom)
   - Quote: "It's not working! I'm torturing them!" (Reed)
 - 14: Doom, still holding the child, watches the captives writhe in magical energy and realizes Reed is responsible. In the sanctum, Reed struggles with the spellbook while Strange tells him magic won't respond until he sets aside his ego and accepts that there are things he can never know.
   - Quote: "Richards." (Doom)
-  - Quote: "And they will not respond to you until you remove your ego from that equation." (Dr. Strange)
+  - Quote: "And they will not respond to you until you remove your ego..." (Dr. Strange)
 - 15: Doom blasts open a door while carrying the child and shouts for Richards, shocked that he escaped. Strange senses that Doom knows and is coming, and conjures a glowing amulet-like object for Reed, calling it his only hope.
   - Quote: "How? How could your father have escaped without my--?" (Doom)
-  - Quote: "He's coming. We're out of time, and stealth is no longer an advantage." (Dr. Strange)
+  - Quote: "...We're out of time, and stealth is no longer an advantage." (Dr. Strange)
 - 16: Carrying the child, Doom plants his foot on the bound physical body of Dr. Strange. Strange begins telling Reed to find the magic words for the object, but Doom unleashes a green blast into his body, and Strange's astral form convulses and screams in front of Reed.
   - Quote: "What do I do with it? How does it work?" (Reed)
   - Quote: "Find the magic words." (Dr. Strange)
@@ -68,10 +68,10 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "He ain't feelin' it yet." (unconfirmed speaker)
 - 25: Reed fires the magical talisman at Doom as bystanders flee, explaining to his teammates that the device works because he admits he is an incompetent sorcerer. Sue surrounds Doom with glowing force constructs while Reed continues to belittle his own ability, and in the final panel Doom's face appears exposed and he coughs.
   - Quote: "You're insane to hold out on us at this point, Victor." (Reed)
-  - Quote: "Since I deduced the magic phrase that unlocks the power: When it comes to sorcery... ...I'm an imbecile." (Reed)
+  - Quote: "...the magic phrase that unlocks the power: When it comes to sorcery..." (Reed)
 - 26: Doom, whose mask appears damaged, blasts Reed with green energy and pins Ben and Sue against a wall. Thorny magical vines grow through Ben's body as he screams, while Johnny lies on the ground.
   - Quote: "--you're being kind." (Doom)
-  - Quote: "I can't imagine it's a painless process. At least... ...I certainly hope not." (Doom)
+  - Quote: "I can't imagine it's a painless process. At least... ...I certainly hope..." (Doom)
 - 27: Doom's mask is broken, exposing his green, stitched face. He realizes Johnny has vanished and angrily demands that Sue reveal him; Johnny appears in flames right behind Doom.
   - Quote: "You made him invisible! UNACCEPTABLE! REVEAL HIM!" (Doom)
   - Quote: "Here." (Johnny)
@@ -80,13 +80,13 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "I suppose that one was never much of a threat..." (Doom)
 - 29: Doom chokes Reed with a glowing green collar and mocks his use of magic as Ben, Sue and Johnny watch. Reed concentrates and fires a huge blast that hurls Doom backward in silhouette.
   - Quote: "A true magician would be embarrassed by the concept of "magic words."" (Doom)
-  - Quote: "You'll saw me in half? Or would you rather I pick a card?" (Doom)
+  - Quote: "...saw me in half? Or would you rather I pick a card?" (Doom)
 - 30: Reed casts again and launches Doom across the city into a nearby building, marked on impact by a Fantastic Four emblem. Ben notes that Reed didn't belittle himself this time; Reed says he accepted Strange's lesson about higher forces binding them, and he gives the team a plan.
   - Quote: "That's because I learned my lesson." (Reed)
   - Quote: "There are higher forces that bind us." (Reed)
 - 31: The Fantastic Four confront a battered Doom in the rubble. Doom gathers green energy and insists Reed doesn't know his limits; Reed argues that Doom is too arrogant to recognize them and wrongly sees himself as the center of the supernatural realm.
   - Quote: "You vainglorious cretin. You have no idea what my limits are." (Doom)
-  - Quote: "But you see yourself as the needle and the thread. And nothing could be further from the truth." (Reed)
+  - Quote: "But you see yourself as the needle and the thread..." (Reed)
 - 32: Reed taunts Doom, saying his pride limits him and that he is obligated to superior forces. Doom furiously denies owing anything to anyone, at which point an orange demon emerges from a portal behind him and responds.
   - Quote: "Halfwit! Doom is indebted to no one!" (Doom)
   - Quote: "Unthinkable." (Doom)
@@ -100,7 +100,7 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "Richards, please... help me..." (Doom)
   - Quote: "You're lying." (Reed)
 - 36: With Doom dangling over the demons, Reed condemns him for the pain he caused and vows to spend the rest of his life forgetting him. Doom responds by casting green magic directly into Reed's face; the scene then returns to the others, with Johnny supporting Strange and Sue comforting Franklin.
-  - Quote: "...but I swear to you that I will spend the rest of my life forgetting you." (Reed)
+  - Quote: "...you that I will spend the rest of my life forgetting you." (Reed)
   - Quote: "Think again." (Doom)
 - 37: Ben pulls Reed back through the portal as green magic fades around him. Reed confirms Doom is gone, then approaches a mirror and punches it.
   - Quote: "I... I had one... ...one last encounter with Victor." (Reed)

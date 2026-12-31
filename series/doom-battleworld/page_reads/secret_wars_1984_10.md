@@ -1,0 +1,67 @@
+**Secret Wars (1984) #10**
+URL: https://www.marvelcomicsapp.com/viewer/7106 — 27 pages total
+Page numbers are those shown by the reader; the cover is page 1.
+
+- 1: Cover (skipped). A battered Doom stands amid fire under the caption "Against the Beyonder... to the death!"
+- 2: Title page, "Death to the Beyonder!" The heroes stand before the remains of Galactus's machine as his mothership dissolves into pure energy, a sign that Galactus intends to return and destroy them. Doom is not present.
+  - Quote: "WE'RE DEAD MEN!" (Reed Richards, quoted in caption)
+- 3: Blinding light silhouettes the heroes as Galactus prepares to absorb the energy of his converted worldship. The energy is suddenly ripped away from him, and Captain America points to where it is moving.
+  - Quote: "BUT, SUDDENLY, THE ENERGY IS RIPPED AWAY FROM HIM!" (caption)
+- 4: The stolen energy streams down into Doom's base. Johnny doubts Doom is responsible because the villains were imprisoned, but Captain America sends Captain Marvel to scout Doombase.
+  - Quote: "THIS CAN'T BE DOCTOR DOOM'S DOING! WE LEFT HIM IMPRISONED ALONG WITH THE OTHER BAD GUYS!" (Human Torch)
+- 5: Captain Marvel finds Doom lying on a platform beneath a huge machine, absorbing the stolen energy; his body appears mottled black. Professor X telepathically links her to Reed so Reed can see through her eyes.
+  - Quote: "...AND IT LOOKS LIKE HE'S USING IT TO DRAW ALL THAT ENERGY INTO HIMSELF!" (Captain Marvel)
+- 6: Doom rises and declares he has obtained the power. His mask and surroundings cartoonishly distort, and he tries to separate stray thoughts from reality as his senses expand.
+  - Quote: "IT IS FINISHED! THE POWER IS MINE!" (Doom)
+  - Quote: "BY THE DARK GODS! MY LEAST WHIM ALTERS THE WORLD AROUND ME!" (Doom)
+- 7: Doom perceives the whole base and reads the thoughts and desires of the imprisoned villains. He then senses a spy, and Captain Marvel realizes she has been detected.
+  - Quote: "THOSE IMPRISONED IN THE DUNGEONS--I KNOW THEIR EVERY THOUGHT, EVERY SECRET, EVERY SMOULDERING, GNAWING DESIRE!" (Doom)
+  - Quote: "FOR NOW...I AM... AWARE! AWARE OF ALL THINGS...INCLUDING... ...A SPY!" (Doom)
+- 8: The mind-link to Captain Marvel is cut off, and the heroes find the X-Men's ship wrecked. Magneto tells everyone to board, supplies the power himself, and lifts the ship into the air.
+  - Quote: "...AND AID CAPTAIN MARVEL...TAKE WHATEVER ACTION AGAINST DOOM YOU DEEM NECESSARY! THOR WILL BE IN COMMAND!" (Captain America)
+- 9: Aboard the flying ship, Captain America reminds Magneto of his past attempts at world conquest. Wolverine interjects that mutants have always been at war and accuses Cap of ignoring their persecution.
+- 10: Captain America rebukes Wolverine's defense of violence. Meanwhile Doom watches the approaching heroes and recognizes the Beyonder as the only being truly worthy of him; two strange entities hover nearby, one a black-and-blue shape and the other a grotesque disembodied head.
+  - Quote: "NOW I HAVE THE POWER TO SLAY EVERY BEING ON THIS PLANET WITH BUT A WAVE OF MY HAND!" (Doom)
+  - Quote: "NO! I AM DOOM! AS LONG AS I KNEW THERE WAS ONE GREATER, I COULD NEVER REST!" (Doom)
+- 11: Doom explains that he infiltrated the Beyonder's mind and modified Galactus's energy-absorbing device into a concealed weapon, then vanished in a burst of energy. The heroes smash into Doombase, find Doom gone, and discover in the dungeon that Klaw is also missing.
+  - Quote: "...AND I HAVE MY 'SLING' CONCEALED IN THE BREASTPLATE OF MY ARMOR!" (Doom)
+  - Quote: "HE'S GONE! DOOM IS NO LONGER WITHIN THIS STRUCTURE!" (Professor X)
+- 12: Spider-Woman finds Captain Marvel frozen into a living hologram of light. The heroes identify the detached head as Klaw; Reed deduces Doom used most of Klaw's body to build his power-absorbing device, and Klaw confirms it just before the room shakes violently.
+  - Quote: "DOOM MUST HAVE FORCIBLY CHANGED HER TO HER LIGHT FORM..." (Reed Richards)
+  - Quote: "HMM! I WOULD GUESS THAT DOOM SLICED AWAY MOST OF YOUR BODY AND USED IT TO MAKE THE ENERGY-LENSES FOR HIS POWER-ABSORBING DEVICE! CORRECT?" (Reed Richards)
+- 13: Klaw reveals Doom's plan to steal the Beyonder's power. Beyond the Beyonder's portal, Doom faces a concentric burst of light; the Beyonder orders him to stop, and Doom defies him.
+  - Quote: "HE'S OFF USING SOME GADGET IN HIS CHESTPLATE TO STEAL ALL THE BE-YONDER'S POWER AND CONQUER HIM!" (Klaw)
+  - Quote: "THEN APPROACH ME, COWARD--ON YOUR KNEES, IF YOU HAVE KNEES! COME! CRINGE BEFORE YOUR MASTER! GROVEL BEFORE DOOM!" (Doom)
+- 14: Shockwaves from the Beyonder's portal shake Doombase apart. Reed decides to bring Galactus back as a safeguard against Doom, while another shockwave knocks the Thing, She-Hulk, and Spider-Man off their feet.
+  - Quote: "NO MATTER, THOUGH! IT'S POWERFUL ENOUGH TO LOCATE GALACTUS, SO I CAN BRING HIM BACK HERE...HELP HIM...REVITALIZE HIM!" (Reed Richards)
+- 15: Falling debris injures Reed and Professor X; the Thing and Johnny rush to help. The Hulk shows worldwide destruction on a monitor, and Colossus tells Johnny that Zsaji has been injured.
+- 16: Johnny dismisses Zsaji's injuries to Colossus's outrage, then the strongest shock yet hits Doombase. The planet is battered by the battle, and its sun seems on the verge of being extinguished.
+  - Quote: "SHRIEKING WINDS PROTEST THE AGONY OF A PLANET BATTERED AND DISTORTED BY FORCES BEYOND COMPREHENSION--" (caption)
+- 17: In the Beyonder's realm, Doom is overwhelmed: his power is not enough and he cannot get close enough to use his weapon. The Beyonder's blasts tear into his armor and he collapses, still refusing to die.
+  - Quote: "IT IS HOPELESS! I CANNOT REACH HIM--ANY MORE THAN THE ANVIL CAN RISE TO STRIKE THE HAMMER!" (Doom)
+  - Quote: "I--I DENY YOU, DEATH! VICTOR VON DOOM MUST NOT DIE!" (Doom)
+- 18: Everything suddenly falls silent, and a glowing Doom appears before the assembled heroes. He presents himself as humanity's champion, says he is about to crush the Beyonder, and falsely claims the Beyonder is cowering in terror.
+  - Quote: "GREETINGS! I AM DOCTOR DOOM! THOUGH I AM FAR MORE THAN THE BEING YOU ONCE KNEW! INDEED, I HAVE TRANSCENDED MORTALITY--AND YET, I AM YOUR CHAMPION--FIGHTING FOR YOUR SAKES!" (Doom)
+  - Quote: "EVEN NOW, THE BEYONDER CRINGES IN TERROR, MARSHALLING HIS FAILING STRENGTH AGAINST MY FINAL ASSAULT..." (Doom)
+- 19: Doom reaches out and asks the heroes to lend him their power by touching his hand, promising immense rewards. Magneto responds, hesitates after meeting Xavier's eyes, and is tackled by Iron Man and Hawkeye.
+  - Quote: "LEND ME YOUR POWER! HASTEN HIS CERTAIN DEFEAT!" (Doom)
+- 20: Doom's projection fades as he curses the heroes. Captain America suggests Doom used mental control and vouches for Magneto, adding that they may regret not helping Doom; meanwhile Doom lies defenseless as the Beyonder's onslaught resumes.
+  - Quote: "C-CANNOT MAINTAIN... HUMAN SCUM--! YOU DARE?!!" (Doom)
+  - Quote: "THE LAST, DESPERATE PLOY HAS FAILED, AND NOW, AS IF ON CUE, THE ONSLAUGHT BEGINS AGAIN. THIS TIME THERE IS NO DEFENSE." (caption)
+- 21: Doom lies motionless with his armor breached. The Beyonder lifts him and probes his memories: young Victor, his mother's execution and damnation, his discovery of her secrets, and the attempt to contact her that scarred his face.
+  - Quote: "LONG MINUTES PASS, AND THEN, FINALLY... ...SILENCE." (caption)
+- 22: The Beyonder sees Doom's desires: power, freeing his mother from Mephisto, and restoring his face. While the Beyonder dissects him, Doom awakens and reaches for his floating breastplate.
+  - Quote: "POWER!" (caption, describing Doom's desire)
+  - Quote: "...BUT HE IS DOOM!" (caption)
+- 23: Doom is absent. A huge shock brings Doombase down, and Captain America sends the others outside before going to the dungeon to free the imprisoned villains. Wolverine and Spider-Woman join him.
+  - Quote: "I WASN'T GOING TO LET THESE MEN DIE IN CAGES, NO MATTER WHAT THEY DONE OR WHOSE SIDE THEY'RE ON." (Captain America)
+- 24: Doom is absent. The freed villains run out of the dungeon, and Wolverine acknowledges Captain America's ideals. Outside, the heroes escape the collapsing base and fear the planet is about to break apart.
+  - Quote: "SOME OF MY BEST FRIENDS ARE PEOPLE!" (Captain America)
+- 25: Doom is not yet visible. The shaking stops and a brilliant light descends toward the assembled heroes and villains, with something forming inside it.
+  - Quote: "SOMETHING'S FORMING INSIDE OF IT!" (unidentified speaker among the group)
+- 26: Full-page splash: a restored, towering Doom looms over the heroes and declares that the Beyonder is dead and that he is now the supreme being in the universe.
+  - Quote: "THE BEYONDER IS DEAD!" (Doom)
+  - Quote: "NOW, THE SUPREME BEING IN THE UNIVERSE... ...IS DOOM!" (Doom)
+- 27: The heroes prepare to attack, but Doom stops them and shrinks to human size, explaining that absorbing the Beyonder's energy made him swell. He stands before them unhooded, seen from behind, and declares there is no enemy left; the issue ends with "THE WAR IS OVER!"
+  - Quote: "ABSORBING THE BEYONDER'S VAST ENERGIES CAUSED MY FORM TO SWELL TO ENORMOUS PROPORTIONS-- BUT I AM WHAT I WISH TO BE NOW!" (Doom)
+  - Quote: "THE BEYONDER NO LONGER EXISTS... AND DOOM HAS BEEN REBORN! THUS, HAVE TWO EVILS COME TO AN END!" (Doom)

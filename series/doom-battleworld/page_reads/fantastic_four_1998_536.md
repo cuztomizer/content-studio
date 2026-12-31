@@ -38,7 +38,7 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "--LET'S GET THIS PARTY STARTED!" (Ben)
 - 13: Wide wordless splash: Ben punches the Doom-like figure ("KER-WHAMMMMM!") as Johnny flies overhead, soldiers fire, and other Doombots close in among the wreckage.
 - 14: Reed asks for General Ray while he and Sue face a crowd of Doombots. Sue blasts several away, and Reed restrains one that speaks of Doom as it menaces her.
-  - Quote: "...IT LOOKS AS IF THEY'VE USED EVERY DOOMBOT THEY HAD LEFT FOR THIS ONE ASSAULT..." (Sue)
+  - Quote: "...IF THEY'VE USED EVERY DOOMBOT THEY HAD LEFT FOR THIS ONE ASSAULT..." (Sue)
   - Quote: "FOOLISH. TO BELIEVE YOU COULD STAND BEFORE DOOM AND HIS--" (Doombot)
 - 15: Reed flings a Doom-like figure away as Johnny burns Doombots. Another masked attacker strikes Johnny with an energy blast and stands over him, taunting him.
   - Quote: "YOUR EXCESSIVE CONFIDENCE HAS ALWAYS BEEN YOUR DOWNFALL, STORM." (Doom-like figure)
@@ -66,5 +66,5 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "THAT WHICH BELONGS RIGHTLY AND SOLELY TO VICTOR VON DOOM." (Doom)
 - 23: A full-page cliffhanger reveals that the object in the crater is Thor's hammer, Mjolnir. A small off-panel speaker reacts; Doom is not visible.
   - Quote: "...IT CAN'T BE..." (off-panel speaker)
-  - Quote: "WHOSOEVER HOLDS THIS HAMMER, IF HE BE WORTHY, SHALL POSSESS THE POWER OF...THOR." (inscription on the hammer)
+  - Quote: "WHOSOEVER HOLDS THIS HAMMER, IF HE BE WORTHY, SHALL POSSESS THE POWER..." (inscription on the hammer)
 - 24: Letters page (skipped): "Fantastic Four Fan Page," readers' letters and a teaser for the next issue.

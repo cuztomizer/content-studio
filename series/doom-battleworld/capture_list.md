@@ -104,9 +104,9 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
-- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 1004
-- **On-box verified / locked pages:** 683 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
-- **Total beats still needing Marvel Comics App capture:** 321 (0 in sections 1–8 + 321 across the remaining issue sections below)
+- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 1001
+- **On-box verified / locked pages:** 777 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
+- **Total beats still needing Marvel Comics App capture:** 224 (0 in sections 1–8 + 224 across the remaining issue sections below)
 - **Ep 1 continuity lock:** All 31 requests in sections 1–8 above remain untouched and unrenumbered.
 
 ### Capture Summary by Episode
@@ -115,12 +115,12 @@ All 31 capture requests in sections 1–8 are preserved.
 |---|---|---|---|---|---|
 | 01 | Origin Episode 1 | fully narrated | 175 | 175 | 0 |
 | 02 | Origin Episode 2 | fully narrated | 98 | 98 | 0 |
-| 03 | Origin Episode 3 | fully narrated | 91 | 91 | 0 |
+| 03 | Origin Episode 3 | fully narrated | 129 | 91 | 38 |
 | 04 | Origin Episode 4 | fully narrated | 85 | 84 | 1 |
-| 05 | Origin Episode 5 | fully narrated | 82 | 12 | 70 |
-| 06 | Origin Episode 6 | fully narrated | 63 | 15 | 48 |
+| 05 | Origin Episode 5 | fully narrated | 61 | 61 | 0 |
+| 06 | Origin Episode 6 | fully narrated | 51 | 51 | 0 |
 | 07 | Origin Episode 7 | fully narrated | 100 | 6 | 94 |
-| 08 | Origin Episode 8 | partially narrated | 63 | 12 | 51 |
+| 08 | Origin Episode 8 | fully narrated | 55 | 21 | 34 |
 | 09 | Origin Episode 9 | fully narrated | 98 | 98 | 0 |
 | 10 | Origin Episode 10 (origin finale) | fully narrated | 79 | 79 | 0 |
 | 11 | Episode 11 (Side Quest) | fully narrated | 70 | 13 | 57 |
@@ -129,16 +129,6 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Search on marvelcomicsapp.com:** Avengers (1999) #1 1/2
   - **Origin Episode 4, Beat 084** (Chapter 6: A Matter of Faith & Latveria's Mutants) — AVENGERS_INTRO_PANEL — The early Avengers stand together. [App lists this issue as Avengers (1963) #1.5, Dec 1, 1999.] — framing: pan — page: 2 — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/AVENGERS_INTRO_PANEL_p02.webp
   - **Origin Episode 4, Beat 085** (Handoff to Origin Episode 5) — AVENGERS_DOOM_CLASH_PANEL — The Avengers fight each other and a robot, while Doom, in the communications room, gloats about broadcasting the Wasp helpless in his hands. [App lists this issue as Avengers (1963) #1.5, Dec 1, 1999.] — framing: zoom — page: 19 — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/AVENGERS_DOOM_CLASH_PANEL_p19.webp
-  - **Origin Episode 5, Beat 003** (Chapter 1: Major Bowman and the First Avengers Trap) — new: AVENGERS_DEBUT_PANEL — The Avengers' televised debut — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 004** (Chapter 1: Major Bowman and the First Avengers Trap) — new: TV_DEBUT_PANEL — Doom glaring at a television broadcast announcing the newly formed Avengers — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 005** (Chapter 1: Major Bowman and the First Avengers Trap) — new: MAJOR_BOWMAN_PANEL — Major Bowman calling in the Avengers — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 008** (Chapter 1: Major Bowman and the First Avengers Trap) — new: AVENGERS_BOARDING_PANEL — Iron Man, Thor, and Giant-Man stepping inside the cavernous metallic corridors of the fortress — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 009** (Chapter 1: Major Bowman and the First Avengers Trap) — new: BOWMAN_REVEALED_PANEL — Major Bowman revealed as Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 010** (Chapter 1: Major Bowman and the First Avengers Trap) — new: MAJOR_BOWMAN_UNMASK_PANEL — Major Bowman peeling back his disguise to reveal Doctor Doom's steel mask underneath — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 011** (Chapter 1: Major Bowman and the First Avengers Trap) — new: HULK_DOOMBOT_PANEL — The Hulk smashing the Doom who is revealed as a Doombot — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 012** (Chapter 1: Major Bowman and the First Avengers Trap) — new: HULK_SMASH_DOOMBOT_PANEL — The Hulk tearing apart the sparking robotic chassis of a Doombot — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 013** (Chapter 1: Major Bowman and the First Avengers Trap) — new: FORTRESS_EXPLODES_PANEL — The Avengers escaping the exploding fortress — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 014** (Chapter 1: Major Bowman and the First Avengers Trap) — new: FORTRESS_EXPLOSION_PANEL — The Avengers streaking clear as Doom's flying fortress erupts in a fireball against the sky — framing: full_page — page: TBD_PAGE_PASS
 
 ## 12. Avengers: The Children's Crusade (2010) #1 (6 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #1
@@ -275,158 +265,155 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## 42. Fantastic Four (1961) #17 (2 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #17
-  - **Origin Episode 5, Beat 006** (Chapter 1: Major Bowman and the First Avengers Trap) — new: FLYING_FORTRESS_PANEL — Doom's flying fortress — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 007** (Chapter 1: Major Bowman and the First Avengers Trap) — new: FLYING_FORTRESS_PANEL — Doom's abandoned airborne fortress hovering in United States military custody — framing: pan — page: TBD_PAGE_PASS
 
 ## 44. Fantastic Four (1961) #200 (9 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #200
-  - **Origin Episode 5, Beat 043** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: DOOM_CLONE_PANEL — Doom lamenting over the death of his clone — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 045** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: ZORBA_REBELLION_PANEL — Prince Zorba leading Latverian rebels through the streets of Doomstadt against Doom's rule — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 046** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: CLONE_BETRAYAL_PANEL — Doom with the remains of his clone — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 047** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: VORTEX_PANEL — Doom's vortex machine creating a tornado against the rebels — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 048** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: UN_STATUE_PANEL — Doom's statue hypnotizing the United Nations — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 049** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: REED_VS_DOOM_FISTFIGHT_PANEL — Reed Richards and Doctor Doom trading bare-knuckle blows after Doom's armor shorts out — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 050** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: MIRROR_ROOM_PANEL — Unmasked Doom seeing his reflection in the mirrors — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 051** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: MASKLESS_DOOM_SCREAM_PANEL — Doom recoiling in primal agony as Reed forces him to look at his own scarred reflection — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 052** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: ZORBA_EPILOGUE_PANEL — Zorba promising democracy for Latveria — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## 45. Fantastic Four (1961) #247 (4 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #247
-  - **Origin Episode 5, Beat 053** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: ZORBA_TYRANNY_PANEL — Starving Latverian citizens cowering beneath Zorba's ruthless Servo-Guards in ruined streets — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 055** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: MOTHER_PLEA_PANEL — A desperate Latverian mother and her young son Kristoff kneeling before Doctor Doom in the street — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 057** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: DOOM_RAGE_OVER_MOTHER_PANEL — Doctor Doom standing rigid over the slain woman while young Kristoff weeps beside her — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 059** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: DOOM_RECLAIMS_CROWN_PANEL — Latverian citizens cheering as Doctor Doom steps back onto Castle Doom's balcony — framing: full_page — page: TBD_PAGE_PASS
 
 ## 46. Fantastic Four (1961) #258 (2 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #258
-  - **Origin Episode 5, Beat 061** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: KRISTOFF_PANEL — Doom with the young Kristoff — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 062** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: KRISTOFF_TRAINING_PANEL — Young Kristoff Vernard studying beneath Doctor Doom's watchful gaze in Castle Doom — framing: panel_crop — page: TBD_PAGE_PASS
 
-## 48. Fantastic Four (1961) #287 (2 beats)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #287
-  - **Origin Episode 6, Beat 055** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — new: MCARTHUR_DOOM_PANEL — Doom in the body of Norm McArthur — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 056** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — new: NORMAN_MCARTHUR_PANEL — Doctor Doom trapped inside the ordinary human body of sporting goods salesman Norman McArthur — framing: panel_crop — page: TBD_PAGE_PASS
+## 51. Fantastic Four (1998) #500 (18 beats)
+- **Search on marvelcomicsapp.com:** Fantastic Four (1998) #500
+  - **Origin Episode 7, Beat 064** (Chapter 5: Reed Learns Magic) — FIRST_SPELL_PANEL — Reed reads the incantation and lets Strange's astral form into the chamber — framing: panel_crop — page: 5 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 065** (Chapter 5: Reed Learns Magic) — TEACH_ME_PANEL — Strange explains Doom captured his body; a cutaway shows Strange bound and tormented by demons — framing: panel_crop — page: 6 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 066** (Chapter 5: Reed Learns Magic) — CASTLE_ROOF_PANEL — Doom, holding Valeria, torments the captive Fantastic Four on the castle roof — framing: panel_crop — page: 7 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 067** (Chapter 5: Reed Learns Magic) — ORB_OF_AGAMOTTO_PANEL — In the Orb of Agamotto, Franklin is tormented in Hell by the Haazareth — framing: panel_crop — page: 12 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 068** (Chapter 5: Reed Learns Magic) — FAILED_PENTAGRAM_PANEL — Doom holds a child; Reed's pentagram spell fails and causes the captives pain — framing: panel_crop — page: 13 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 069** (Chapter 5: Reed Learns Magic) — SET_ASIDE_EGO_PANEL — Doom realizes Reed is responsible; Strange tells Reed to set aside his ego — framing: panel_crop — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 070** (Chapter 5: Reed Learns Magic) — DOOM_FINDS_ESCAPE_PANEL — Doom blasts open a door while carrying the child, shocked that Reed escaped — framing: panel_crop — page: 15 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 071** (Chapter 5: Reed Learns Magic) — STRANGE_TORMENTED_PANEL — Doom plants his foot on Strange's bound body and blasts it; Strange's astral form screams — framing: panel_crop — page: 16 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 072** (Chapter 5: Reed Learns Magic) — MANHATTAN_STREET_PANEL — Doom teleports into a Manhattan street holding Valeria and summons demonic monsters — framing: panel_crop — page: 18 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 073** (Chapter 5: Reed Learns Magic) — SANCTUM_DOOR_PANEL — Doom, carrying Valeria, blasts open the sanctum door and calls for Richards — framing: panel_crop — page: 20 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 074** (Chapter 5: Reed Learns Magic) — WITH_MY_FAMILY_PANEL — Splash: Reed confronts Doom and Valeria, having freed Sue, Johnny, and Ben — framing: full_page — page: 21 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 075** (Chapter 5: Reed Learns Magic) — OVER_MY_HEAD_PANEL — Reed blasts Doom through a wall and hands Valeria to a caretaker — framing: panel_crop — page: 22 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 076** (Chapter 5: Reed Learns Magic) — INCOMPETENT_SORCERER_PANEL — Reed fires the talisman and says it works because he admits he is an incompetent sorcerer — framing: panel_crop — page: 25 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 077** (Chapter 5: Reed Learns Magic) — RUBBLE_CONFRONTATION_PANEL — The Fantastic Four confront a battered Doom in the rubble — framing: panel_crop — page: 31 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 078** (Chapter 5: Reed Learns Magic) — DEBT_DENIED_PANEL — Doom denies owing anything; an orange demon emerges from a portal behind him — framing: panel_crop — page: 32 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 079** (Chapter 5: Reed Learns Magic) — DEMONS_SEIZE_DOOM_PANEL — Demons seize Doom and drag him away as the team rushes through the portal — framing: panel_crop — page: 33 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 080** (Chapter 5: Reed Learns Magic) — FRANKLIN_RESCUED_PANEL — Reed and Sue reach Franklin in the fiery realm and embrace him — framing: panel_crop — page: 34 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 082** (Chapter 5: Reed Learns Magic) — LAST_SPELL_PANEL — Doom casts green magic into Reed's face while dangling over the demons — framing: panel_crop — page: 36 — NEEDS CAPTURE
 
-## 49. Fantastic Four (1961) #288 (7 beats)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #288
-  - **Origin Episode 6, Beat 054** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — new: BEYONDER_EARTH_PANEL — The Beyonder arriving on Earth — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 057** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — new: DOOM_SUMMONS_BEYONDER_PANEL — Doom summoning the Beyonder — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 058** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — new: BEYONDER_FURY_PANEL — The human-bodied Beyonder flaring with lethal white fire over a helpless Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 059** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — new: REED_PLEADS_PANEL — Reed Richards pleading for Doom's life — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 060** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — new: REED_PLEADS_PANEL — Reed Richards stepping between the Beyonder and Doom, arguing passionately to spare his mortal enemy — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 061** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — new: DOOM_RESTORED_PANEL — Doom restored to his own body — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 062** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — new: REED_DOOM_PANEL — Reed Richards and Doom — framing: zoom — page: TBD_PAGE_PASS
+## 52. Fantastic Four (1998) #536 (3 beats)
+- **Search on marvelcomicsapp.com:** Fantastic Four (1998) #536
+  - **Origin Episode 7, Beat 084** (Chapter 6: The Hammer Falls) — DOOMBOT_ASSAULT_PANEL — Officers face a large force of Doombots in Doom's armor and green hoods — framing: panel_crop — page: 10 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 085** (Chapter 6: The Hammer Falls) — DOOM_RETURNS_PANEL — Doom appears behind Reed, surrounded by Doombots, and claims the fallen object — framing: panel_crop — page: 22 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 086** (Chapter 6: The Hammer Falls) — MJOLNIR_REVEAL_PANEL — Full-page reveal that the object in the crater is Thor's hammer — framing: full_page — page: 23 — NEEDS CAPTURE
 
-## 51. Fantastic Four (1961) #500 (6 beats)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #500
-  - **Origin Episode 7, Beat 025** (Chapter 4: Reed's Scar and Doom in Hell) — new: REED_LEARNS_MAGIC_PANEL — Doctor Strange teaching Reed Richards magic — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 026** (Chapter 4: Reed's Scar and Doom in Hell) — new: STRANGE_ASTRAL_LESSON_PANEL — Doctor Strange's astral form instructing Reed Richards to let go of logic and accept magic — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 027** (Chapter 4: Reed's Scar and Doom in Hell) — new: REED_TAUNTS_DOOM_PANEL — Reed Richards provoking Doom into renouncing the Haazareth Three's help out of sheer pride — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 028** (Chapter 4: Reed's Scar and Doom in Hell) — new: DOOM_TO_HELL_PANEL — Doom dragged down to Hell by the demons — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 029** (Chapter 4: Reed's Scar and Doom in Hell) — new: HAAZARETH_DRAG_DOOM_PANEL — Furious Haazareth demons erupting from the floor and dragging Doctor Doom straight into Hell — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 031** (Chapter 4: Reed's Scar and Doom in Hell) — new: REED_SCARRED_FACE_PANEL — Close-up of Reed Richards's cheek bearing the jagged mystic scar Doom carved into him — framing: zoom — page: TBD_PAGE_PASS
-
-## 52. Fantastic Four (1961) #536 (1 beat)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #536
-  - **Origin Episode 7, Beat 032** (Chapter 5: The Hammer Falls — Escaping Hell) — new: MJOLNIR_CRASH_PANEL — Thor's enchanted hammer Mjolnir streaking out of the sky and crashing into an empty Oklahoma field — framing: pan — page: TBD_PAGE_PASS
-
-## 53. Fantastic Four (1961) #537 (4 beats)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #537
-  - **Origin Episode 7, Beat 033** (Chapter 5: The Hammer Falls — Escaping Hell) — new: DOOM_THOR_HAMMER_PANEL — Doom clinging to Thor's hammer — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 034** (Chapter 5: The Hammer Falls — Escaping Hell) — new: RAGNAROK_RIFT_HELL_PANEL — An interdimensional rift from Asgard's Ragnarok tearing open the burning sky of Hell as Doom dives through — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 035** (Chapter 5: The Hammer Falls — Escaping Hell) — new: DOOM_RETURNS_LATVERIA_PANEL — Doctor Doom executing Latveria's treacherous Prime Minister and ordering his cabinet to locate Mjolnir — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 036** (Chapter 5: The Hammer Falls — Escaping Hell) — new: DOOM_FAILS_MJOLNIR_PANEL — Doctor Doom gripping Mjolnir's handle at a research base as blinding energy erupts, unable to lift it — framing: zoom — page: TBD_PAGE_PASS
+## 53. Fantastic Four (1998) #537 (14 beats)
+- **Search on marvelcomicsapp.com:** Fantastic Four (1998) #537
+  - **Origin Episode 7, Beat 087** (Chapter 6: The Hammer Falls) — HOW_DID_I_GET_OUT_PANEL — Reed and Sue confront Doom in the ruins and ask how he got out of Hell — framing: panel_crop — page: 2 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 088** (Chapter 6: The Hammer Falls) — HELL_FLASHBACK_PANEL — Unmasked Doom in Hell, cloak sweeping over a lava chasm, faces a swarm of demons — framing: panel_crop — page: 3 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 089** (Chapter 6: The Hammer Falls) — UNBOWED_PANEL — Unmasked Doom declares he will not hide, tremble, or beg as demons swarm him — framing: panel_crop — page: 4 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 090** (Chapter 6: The Hammer Falls) — RAGNAROK_TEARS_PANEL — Doom sees the battle tearing Hell and leaps into the blinding energy — framing: panel_crop — page: 7 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 091** (Chapter 6: The Hammer Falls) — HAMMER_IN_THE_RIFT_PANEL — Doom rides the energy and discovers the object is Thor's hammer — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 092** (Chapter 6: The Hammer Falls) — FALL_TO_SHORE_PANEL — Doom falls from the night sky and lands unmasked on a rocky shore — framing: panel_crop — page: 9 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 093** (Chapter 6: The Hammer Falls) — USURPER_THRONE_PANEL — A usurper sits on Doom's throne; battered Doom appears behind him and seizes him — framing: panel_crop — page: 10 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 094** (Chapter 6: The Hammer Falls) — NEW_PRIME_MINISTER_PANEL — Doom kills the usurper and orders his officials to locate the fallen object — framing: panel_crop — page: 11 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 095** (Chapter 6: The Hammer Falls) — CLAIM_THE_HAMMER_PANEL — Masked Doom refuses to explain his escape and descends toward the hammer — framing: panel_crop — page: 12 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 096** (Chapter 6: The Hammer Falls) — HAMMER_TIME_PANEL — Full page: Doom blocks Ben's punch with blue-white energy; the hammer lies behind them — framing: full_page — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 097** (Chapter 6: The Hammer Falls) — BLINDING_FLASH_PANEL — Doom's cracked mask releases a blinding flash; he runs past Ben toward the hammer — framing: panel_crop — page: 16 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 098** (Chapter 6: The Hammer Falls) — LIGHT_COLUMN_PANEL — Wordless: a white flash, a shocked Reed, and a column of light and lightning — framing: full_page — page: 17 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 099** (Chapter 6: The Hammer Falls) — KNEELING_BEFORE_HAMMER_PANEL — Doom kneels before Thor's hammer, unable to lift it — framing: panel_crop — page: 19 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 100** (Chapter 6: The Hammer Falls) — LEAVES_THE_HAMMER_PANEL — Doom abandons the hammer and boards his aircraft, which flies out of the crater — framing: panel_crop — page: 20 — NEEDS CAPTURE
 
 ## 54. Fantastic Four (1961) #57 (6 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #57
-  - **Origin Episode 5, Beat 082** (Handoff to Origin Episode 6) — new: SURFER_POWER_THEFT_PANEL — Doctor Doom draining the Power Cosmic from the Silver Surfer — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 004** (Chapter 1: The Silver Surfer's Power Cosmic) — new: ROYAL_INVITATION_PANEL — The Silver Surfer arriving at Doom's castle — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 005** (Chapter 1: The Silver Surfer's Power Cosmic) — new: DOOM_SCHOLAR_PANEL — Doom presenting himself as a peaceful scholar — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 006** (Chapter 1: The Silver Surfer's Power Cosmic) — new: SURFER_DINNER_PANEL — Doctor Doom welcoming the naive Silver Surfer into Castle Doom's gleaming library — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 008** (Chapter 1: The Silver Surfer's Power Cosmic) — new: POWER_TRANSFER_PANEL — Blinding silver lightning ripping the Power Cosmic out of the Silver Surfer into Doom's armor — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 009** (Chapter 1: The Silver Surfer's Power Cosmic) — new: DOOM_ON_BOARD_PANEL — Doctor Doom stepping onto the gleaming silver surfboard and launching into the clouds — framing: zoom — page: TBD_PAGE_PASS
+  - **Origin Episode 5, Beat 061** (Handoff to Origin Episode 6) — Fantastic Four (1961) #57, page 15 — SURFER_POWER_THEFT_PANEL — Doom drains the Silver Surfer's cosmic power into himself with his machine. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1961-057/STEAL_POWER_PANEL_p15.webp
 
-## 56. Fantastic Four (1961) #572 (1 beat)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #572
-  - **Origin Episode 7, Beat 038** (Handoff to Origin Episode 8) — new: COUNCIL_OF_REEDS_PANEL — Alternate Reed Richards surrounding a fallen Doctor Doom — framing: zoom — page: TBD_PAGE_PASS
-
-## 57. Fantastic Four (1961) #58 (2 beats)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #58
-  - **Origin Episode 6, Beat 011** (Chapter 2: The Barrier of Galactus) — new: DOOM_ON_BOARD_PANEL — Doom riding the Silver Surfer's board — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 012** (Chapter 2: The Barrier of Galactus) — new: BAXTER_BUILDING_SHATTERED_PANEL — Cosmic-powered Doom blasting the Thing and Human Torch effortlessly across New York — framing: pan — page: TBD_PAGE_PASS
-
-## 58. Fantastic Four (1961) #59 (1 beat)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #59
-  - **Origin Episode 6, Beat 013** (Chapter 2: The Barrier of Galactus) — new: EARTH_PANIC_PANEL — Military jets and world leaders watching helplessly as cosmic Doom hovers above the globe — framing: pan — page: TBD_PAGE_PASS
-
-## 60. Fantastic Four (1961) #60 (4 beats)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #60
-  - **Origin Episode 6, Beat 014** (Chapter 2: The Barrier of Galactus) — new: REED_BAIT_PANEL — Reed Richards piloting a rocket straight toward the upper atmosphere while taunting Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 016** (Chapter 2: The Barrier of Galactus) — new: BARRIER_PANEL — Doom striking Galactus's barrier around Earth — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 017** (Chapter 2: The Barrier of Galactus) — new: BARRIER_COLLISION_PANEL — Doctor Doom slamming violently into Galactus's invisible cosmic barrier high above Earth — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 019** (Chapter 2: The Barrier of Galactus) — new: DOOM_POWERLESS_PANEL — Doom after losing the Power Cosmic — framing: panel_crop — page: TBD_PAGE_PASS
-
-## 61. Fantastic Four (1961) #600 (1 beat)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #600
-  - **Origin Episode 7, Beat 037** (Chapter 5: The Hammer Falls — Escaping Hell) — new: YOUNG_VALERIA_PANEL — Young Valeria Richards — framing: panel_crop — page: TBD_PAGE_PASS
-
-## 62. Fantastic Four (1961) #611 (18 beats)
+## 62. Fantastic Four (1961) #611 (15 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #611
   - **Origin Episode 8, Beat 001** (Cold Open) — Fantastic Four (1961) #611, page 8 — DOOMWORLD_CREATION_PANEL — Doom seated above his kingdom; a swarm of creatures attacks him below — framing: pan — ON BOX
-  - **Origin Episode 8, Beat 041** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: CELESTIALS_CONFRONT_PANEL — Doom and the Future Foundation facing the Celestials — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 042** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: CELESTIALS_BRIDGE_STAND_PANEL — Doctor Doom stepping alone toward the towering golden Mad Celestials at the threshold of the Bridge — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 043** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOM_SACRIFICE_PANEL — Doom offering to hold off the Celestials — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 044** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: VALERIA_CONFESSES_PANEL — Valeria confessing to Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 045** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: VALERIA_WHISPERS_PANEL — Valeria whispering to Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 046** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOM_ADMITS_PANEL — Doom facing the Celestials alone — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 047** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOM_FALLS_PANEL — Doom struck down by the Celestials — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 048** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOM_STRUCK_DOWN_PANEL — Blinding Celestial fire engulfing Doctor Doom as the portal seals behind Valeria — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 050** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: GAUNTLETS_GIFT_PANEL — Doom finding Valeria's gift of Infinity Gauntlets and alternate Dooms — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 051** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: PARLIAMENT_OF_DOOM_PANEL — Doctor Doom presiding over a hall of lobotomized alternate Dooms with two Infinity Gauntlets — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 053** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOMWORLD_CREATED_PANEL — Doom creating Doomworld — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 054** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOMWORLD_CREATION_PANEL — Doctor Doom reshaping an empty universe into a sprawling realm of castles and magic — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 056** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOMWORLD_PRIESTS_PANEL — The high priests of Doomworld imprisoning Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 057** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOM_IMPRISONED_PANEL — Doom's own high priests of science and professors of magic chaining their creator in a dark dungeon — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 058** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: OLDER_VALERIA_PANEL — The older alternate Valeria recruiting Reed — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 059** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOM_LEGION_PANEL — The legion of alternate Dooms saving the escape — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 060** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: VALERIA_THANKS_PANEL — Valeria asking Doom to say thank you — framing: zoom — page: TBD_PAGE_PASS
+  - **Origin Episode 8, Beat 041** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 3 — INFINITY_GAUNTLETS_PANEL — Doom sits above the ruined chamber while the Parliament of Doom raises its fists — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp
+  - **Origin Episode 8, Beat 042** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 3 — VALERIA_WHISPERS_PANEL — Bottom-left inset: a blonde woman whispers to Doom to stay alive and mentions a secret gift — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp
+  - **Origin Episode 8, Beat 043** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 3 — GAUNTLETS_GIFT_PANEL — Bottom panels: Doom rises and holds up a gem-studded gauntlet among cheering alternate Dooms — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp
+  - **Origin Episode 8, Beat 044** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 5 — DOOMWORLD_CREATED_PANEL — Upper panel: Doom floats in a gray void with green energy glowing from his hand — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_PANEL_p05.webp
+  - **Origin Episode 8, Beat 045** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 5 — DOOMWORLD_PANEL — Lower panel: a vast explosion radiates around Doom's silhouette — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_PANEL_p05.webp
+  - **Origin Episode 8, Beat 046** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 8 — DOOMWORLD_CREATION_PANEL — Upper panel: Doom enthroned above a long staircase; lower panel: monsters swarm him — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_CREATION_PANEL_p08.webp
+  - **Origin Episode 8, Beat 047** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 11 — OLDER_VALERIA_PANEL — Reed, Sue, Valeria, and Nathaniel Richards stand before a glowing portal in the snowy ruins — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/OLDER_VALERIA_PANEL_p11.webp
+  - **Origin Episode 8, Beat 048** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 15 — DOOMWORLD_REVOLT_PANEL — Close-up of Doom's cracked mask and battered armor — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp
+  - **Origin Episode 8, Beat 049** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 15 — DOOMWORLD_PRIESTS_PANEL — Close-up of Doom's cracked mask as his captors ask if he will beg — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp
+  - **Origin Episode 8, Beat 050** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 15 — DOOM_IMPRISONED_PANEL — Sue, Nathaniel Richards, and Reed carry Doom away while the six rulers remain on the stairs — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp
+  - **Origin Episode 8, Beat 051** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 19 — DOOM_LEGION_PANEL — A crowd chanting Doom's name swarms the leviathan and saves the escaping group. — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOM_LEGION_PANEL_p19.webp
+  - **Origin Episode 8, Beat 052** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 21 — VALERIA_THANKS_PANEL — Valeria leans close to Doom and tells him to say thank you. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
+  - **Origin Episode 8, Beat 053** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 21 — MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
+  - **Origin Episode 8, Beat 054** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 21 — EVEN_RICHARDS_PANEL — Bottom panels: close-up of Doom saying the debt is settled, then Reed smiling and telling Victor it is time to go home. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
 
-## 63. Fantastic Four (1998) #54 (10 beats)
+## 63. Fantastic Four (1998) #54 (9 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #54
-  - **Origin Episode 6, Beat 063** (Handoff to Origin Episode 7) — new: VALERIA_BIRTH_PANEL — Doctor Doom cradling Reed and Sue's newborn daughter Valeria — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 001** (Cold Open) — new: SUE_PREGNANCY_PANEL — Sue Storm in danger during her pregnancy — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 002** (Cold Open) — new: JOHNNY_ASKS_DOOM_PANEL — Johnny Storm asking Doom for help — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 003** (Cold Open) — new: DOOM_PRICE_PANEL — Doom naming his price — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 004** (Chapter 1: The Godfather) — new: DOOM_ALONE_PANEL — Doom alone in Castle Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 006** (Chapter 1: The Godfather) — new: JOHNNY_PLEADS_DOOM_PANEL — Human Torch standing inside Castle Doom, swallowing his pride to beg Victor for help — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 007** (Chapter 1: The Godfather) — new: DOOM_DELIVERS_VALERIA_PANEL — Doctor Doom working with surgical precision beside Sue Storm's hospital bed — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 008** (Chapter 1: The Godfather) — new: DOOM_NAMES_VALERIA_PANEL — Doom holding the newborn Valeria — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 009** (Chapter 1: The Godfather) — new: VALERIA_NAME_PANEL — Doom cradling the newborn infant gently in his armored hands as Sue watches in uneasy silence — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 010** (Chapter 1: The Godfather) — new: DOOM_PROTECTION_PANEL — Doom looking down at the child — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Origin Episode 7, Beat 001** (Cold Open) — LABOR_ENERGY_PANEL — Crystal, Medusa, and Lockjaw attend Sue in difficult labor as energy bursts from her body — framing: panel_crop — page: 5 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 002** (Cold Open) — FORCE_FIELD_AND_WINE_PANEL — Sue seals herself in a force field; an armored hand holds wine before monitors — framing: panel_crop — page: 6 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 003** (Cold Open) — DOOM_WINE_AND_JOHNNY_ALERT_PANEL — Doom holds wine and speaks of sanctuary for the Inhumans; a perimeter alert shows Johnny approaching the embassy — framing: panel_crop — page: 7 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 004** (Cold Open) — SENTRIES_FIRE_PANEL — Doom's robotic sentries fire at Johnny, who dodges and melts them — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 005** (Cold Open) — DOOM_RISES_TO_JOHNNY_PANEL — Doom rises through an opening in the roof and faces the flaming Johnny — framing: panel_crop — page: 9 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 006** (Cold Open) — JOHNNY_BEGS_PANEL — Johnny begs Doom for help; the page ends on a silent close-up of Doom's mask — framing: panel_crop — page: 10 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 007** (Chapter 1: The Godfather) — SANCTUARY_OFFER_PANEL — Doom stands with Medusa before a monitor showing Sue in labor and asks Black Bolt to accept sanctuary — framing: panel_crop — page: 13 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 008** (Chapter 1: The Godfather) — TRUST_ME_PANEL — Johnny leads Doom to Sue inside her force field; Doom presses his hand to the field and demands her trust — framing: panel_crop — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 009** (Chapter 1: The Godfather) — NEWBORN_PRESENTED_PANEL — Full-page image of Doom cradling the newborn, who grasps his cloak's cord — framing: full_page — page: 20 — NEEDS CAPTURE
 
-## 64. Fantastic Four (1998) #67 (6 beats)
+## 64. Fantastic Four (1998) #67 (13 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #67
-  - **Origin Episode 7, Beat 011** (Chapter 2: Under Her Skin) — new: PALM_READER_PANEL — Doctor Doom seated across from an American palm reader, listening to her read his scarred fate — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 012** (Chapter 2: Under Her Skin) — new: VALERIA_REUNION_PANEL — Victor von Doom standing on the doorstep of the older Valeria's quiet home — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 014** (Chapter 2: Under Her Skin) — new: HAAZARETH_BARGAIN_PANEL — Doom bargaining with the Haazareth demons — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 015** (Chapter 2: Under Her Skin) — new: HAAZARETH_PACT_PANEL — Three towering shadowy demons, the Haazareth Three, demanding Victor sacrifice what he loves most — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 016** (Chapter 2: Under Her Skin) — new: ORIGINAL_VALERIA_PANEL — Doom and the original Valeria — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 017** (Chapter 2: Under Her Skin) — new: LEATHER_ARMOR_PANEL — Doctor Doom rising clad in dark, rune-etched mystical armor forged from his horrific sacrifice — framing: zoom — page: TBD_PAGE_PASS
+  - **Origin Episode 7, Beat 013** (Chapter 2: Under Her Skin) — LOCKET_AND_PALM_PANEL — A man shows a locket portrait of Valeria to a fortune teller; the bottom panel reveals unmasked Victor in a suit — framing: panel_crop — page: 3 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 014** (Chapter 2: Under Her Skin) — NEW_LIFE_PANEL — Victor stands beside the fortune teller, puts on a fedora, and says he will find Valeria — framing: panel_crop — page: 4 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 015** (Chapter 2: Under Her Skin) — YOUTH_UNDER_TREE_PANEL — Flashback: young Victor and young Valeria sit beneath a tree near their caravans, and they kiss — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 016** (Chapter 2: Under Her Skin) — MOTHERS_HEIRLOOMS_PANEL — Valeria comforts young Victor after his father's death; he studies magic and machinery — framing: panel_crop — page: 9 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 017** (Chapter 2: Under Her Skin) — EXPLOSION_AND_MASK_PANEL — Flashback: an explosion engulfs Victor; later he stands bandaged, then robed beside a giant iron mask — framing: panel_crop — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 018** (Chapter 2: Under Her Skin) — DOWN_THE_STREET_PANEL — The crystal ball shows a house; the psychic says the woman is just down the street — framing: panel_crop — page: 15 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 019** (Chapter 2: Under Her Skin) — REUNION_PANEL — Victor finds an older Valeria, gives her the locket, and asks her to return to him — framing: panel_crop — page: 16 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 020** (Chapter 2: Under Her Skin) — REJECTION_PANEL — Valeria condemns what Victor has become and says the love she had for him is gone — framing: panel_crop — page: 17 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 021** (Chapter 2: Under Her Skin) — RENOUNCE_SCIENCE_PANEL — Victor, face blacked out except for his eyes, offers to abandon science and his armor — framing: panel_crop — page: 18 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 022** (Chapter 2: Under Her Skin) — MUSIC_BOX_PANEL — Valeria looks at the open locket while Victor opens a music box — framing: panel_crop — page: 19 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 023** (Chapter 2: Under Her Skin) — TAKES_HIS_HAND_PANEL — Locket portraits; Valeria says she is confused, then takes Victor's hand — framing: panel_crop — page: 20 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 024** (Chapter 2: Under Her Skin) — LOCKET_BLAZES_PANEL — The locket blazes and glowing symbols spread over Valeria's skin as Victor stands over her — framing: panel_crop — page: 21 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 025** (Chapter 2: Under Her Skin) — SACRIFICE_PANEL — Valeria disintegrates until only her skeleton remains beside the smoking locket — framing: panel_crop — page: 22 — NEEDS CAPTURE
 
-## 65. Fantastic Four (1998) #68 (2 beats)
+## 65. Fantastic Four (1998) #68 (7 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #68
-  - **Origin Episode 7, Beat 018** (Chapter 3: Unthinkable — Magic Over Science) — new: BEN_JOHNNY_PRANK_PANEL — Human Torch and Thing trading lighthearted pranks inside the Baxter Building before disaster strikes — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 019** (Chapter 3: Unthinkable — Magic Over Science) — new: VALERIA_FAMILIAR_PANEL — Baby Valeria's eyes glowing faintly as Doom uses his mystic link to his goddaughter — framing: zoom — page: TBD_PAGE_PASS
+  - **Origin Episode 7, Beat 027** (Chapter 3: Unthinkable) — BLOCK_BECOMES_DOOM_PANEL — Valeria plays with blocks; the lion image on one block becomes Doom's hooded face — framing: panel_crop — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 028** (Chapter 3: Unthinkable) — RITUAL_CIRCLE_PANEL — Doom stands in a candlelit ritual circle before a giant green projection of Valeria's face — framing: panel_crop — page: 15 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 029** (Chapter 3: Unthinkable) — FAMILIAR_PANEL — Doom presses his mask to his face and reveals that he bound Valeria as his familiar — framing: panel_crop — page: 16 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 030** (Chapter 3: Unthinkable) — PRANK_DEVICE_BLAST_PANEL — The prank device erupts in green energy and a blast strikes Reed as Franklin screams — framing: panel_crop — page: 18 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 031** (Chapter 3: Unthinkable) — FIRST_WORD_PANEL — Sue holds Valeria, whose first word is Doom; Ben hears a noise — framing: panel_crop — page: 20 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 032** (Chapter 3: Unthinkable) — FRANKLIN_VANISHES_PANEL — A green energy fist swats the Human Torch aside, and Franklin vanishes into a green surge — framing: panel_crop — page: 21 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 033** (Chapter 3: Unthinkable) — DEMONS_SEIZE_FRANKLIN_PANEL — Wide final page: Franklin screams as dark horned demons seize him in a fiery landscape — framing: full_page — page: 22 — NEEDS CAPTURE
 
-## 66. Fantastic Four (1998) #69 (3 beats)
+## 66. Fantastic Four (1998) #69 (14 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #69
-  - **Origin Episode 7, Beat 020** (Chapter 3: Unthinkable — Magic Over Science) — new: FRANKLIN_HELL_PANEL — Franklin Richards sent to Hell — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 021** (Chapter 3: Unthinkable — Magic Over Science) — new: FRANKLIN_HELL_PANEL — Young Franklin Richards dragged screaming through a fiery demonic portal while Sue tries to reach him — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 7, Beat 022** (Chapter 3: Unthinkable — Magic Over Science) — new: REED_LIBRARY_TRAP_PANEL — Reed Richards locked inside a mystic library, forced to read ancient spellbooks he cannot understand — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Origin Episode 7, Beat 034** (Chapter 3: Unthinkable) — JOHNNY_ENTERS_HELL_PANEL — Johnny leaps into Hell in Reed's place while Franklin calls to him — framing: panel_crop — page: 4 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 035** (Chapter 3: Unthinkable) — DEMON_BLASTS_JOHNNY_PANEL — Johnny burns demons and rushes toward Franklin; a crocodile-like demon blasts him — framing: panel_crop — page: 5 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 036** (Chapter 3: Unthinkable) — JOHNNY_BURNED_PANEL — Johnny is hurled back through the closing portal, burned, while Reed cries out for Franklin — framing: panel_crop — page: 6 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 037** (Chapter 3: Unthinkable) — BROWN_EYES_PANEL — Reed says Franklin is trapped in Hell; Valeria says Doom, and her eyes are brown — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 038** (Chapter 3: Unthinkable) — THROUGH_VALERIAS_EYE_PANEL — Reed shouts at Victor through Valeria; the view zooms through her eye to reveal Doom — framing: panel_crop — page: 9 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 039** (Chapter 3: Unthinkable) — HAAZARETH_PENTAGRAM_PANEL — In Latveria, Doom stands above a fiery pentagram with the Haazareth Three — framing: panel_crop — page: 10 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 040** (Chapter 3: Unthinkable) — ALLIES_NOT_MASTERS_PANEL — Doom tells the demons he acknowledges them as allies, not masters, and views the headquarters in green energy — framing: panel_crop — page: 11 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 041** (Chapter 3: Unthinkable) — FRANKLIN_IN_HELL_PANEL — Franklin tumbles onto fiery ground in Hell and a many-armed demon lifts him — framing: panel_crop — page: 13 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 042** (Chapter 3: Unthinkable) — STRANGE_POSSESSED_PANEL — Ben calls Doctor Strange, who looks possessed while imps swarm his wrecked sanctum — framing: panel_crop — page: 15 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 043** (Chapter 3: Unthinkable) — NO_SCIENCE_ZONE_PANEL — Over Latveria the aircraft loses power, the weapons explode, and the craft crashes — framing: panel_crop — page: 17 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 044** (Chapter 3: Unthinkable) — DOOM_ON_HILL_PANEL — Wordless splash: Doom stands on a rocky hill among dead trees, energy crackling around him — framing: full_page — page: 19 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 045** (Chapter 3: Unthinkable) — WHERE_IS_MY_SON_PANEL — Sue, holding Valeria, demands her son and blasts past Doom; Doom's armor looks stitched — framing: panel_crop — page: 20 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 046** (Chapter 3: Unthinkable) — BEN_STRIKES_REED_PANEL — Ben strikes a cloaked figure that turns out to be Reed — framing: panel_crop — page: 22 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 047** (Chapter 3: Unthinkable) — DO_YOUR_WORST_PANEL — Doom withstands Sue's blast and Johnny's fire and taunts Reed to use his science — framing: panel_crop — page: 23 — NEEDS CAPTURE
 
-## 67. Fantastic Four (1998) #70 (1 beat)
+## 67. Fantastic Four (1998) #70 (16 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #70
-  - **Origin Episode 7, Beat 023** (Chapter 3: Unthinkable — Magic Over Science) — new: TORTURE_OF_FF_PANEL — Ben Grimm, Johnny Storm, and Sue Storm pinned by demonic chains while Doom watches coldly — framing: pan — page: TBD_PAGE_PASS
+  - **Origin Episode 7, Beat 048** (Chapter 4: The Price of Surrender) — PULSE_WEAPON_PANEL — Reed rewires a weapon to produce an electromagnetic pulse while Ben carries Valeria away — framing: panel_crop — page: 4 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 049** (Chapter 4: The Price of Surrender) — DOOM_KNEELS_PANEL — Reed's pulse blasts Doom into the air, and Doom falls to his knees amid blue energy — framing: panel_crop — page: 5 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 050** (Chapter 4: The Price of Surrender) — ARMOR_REFORMS_PANEL — Doom appears as a mass of eyes and organs, then his armor reforms — framing: panel_crop — page: 7 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 051** (Chapter 4: The Price of Surrender) — NEW_RULES_PANEL — Doom blasts Reed, Sue, and Johnny, leaving them marked and writhing at his feet — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 052** (Chapter 4: The Price of Surrender) — VALERIA_TAKEN_PANEL — Green magic pulls Valeria from Ben's arms, and she rematerializes in Doom's arms — framing: panel_crop — page: 10 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 053** (Chapter 4: The Price of Surrender) — BEN_ARMS_BREAK_PANEL — Doom snaps his fingers while holding Valeria, and Ben's arms break — framing: panel_crop — page: 11 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 054** (Chapter 4: The Price of Surrender) — MINDLESS_ONES_PANEL — Stone giants rise and overwhelm Ben while Doom holds Valeria — framing: panel_crop — page: 12 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 055** (Chapter 4: The Price of Surrender) — FRANKLIN_VISION_PANEL — Doom shows the team Franklin trapped in a fiery vision and offers to release him if Reed surrenders — framing: panel_crop — page: 13 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 056** (Chapter 4: The Price of Surrender) — REED_SURRENDERS_PANEL — Seeing Franklin reach out from the fire, Reed drops to his knees and surrenders — framing: panel_crop — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 057** (Chapter 4: The Price of Surrender) — BARGAIN_UPHELD_PANEL — Doom sets Valeria down and declares the bargain upheld as Franklin screams from the portal — framing: panel_crop — page: 15 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 058** (Chapter 4: The Price of Surrender) — DUNGEON_TORTURE_PANEL — Doom carries Valeria through the dungeon past the bound Reed, Johnny, and Sue — framing: panel_crop — page: 17 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 059** (Chapter 4: The Price of Surrender) — BETTER_MAN_PANEL — Doom brings Valeria to Reed's cell; Reed begs him to stop hurting the family — framing: panel_crop — page: 18 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 060** (Chapter 4: The Price of Surrender) — ONE_CHANCE_PANEL — Doom tells Reed the room holds everything needed to learn magic, then closes the shutter — framing: panel_crop — page: 19 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 061** (Chapter 4: The Price of Surrender) — SKULL_LIBRARY_PANEL — Reed stands in a vast torchlit library lined with books and stacks of skulls — framing: panel_crop — page: 20 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 062** (Chapter 4: The Price of Surrender) — HE_KNOWS_PANEL — Reed studies books and a scroll by candlelight and realizes Doom knows — framing: panel_crop — page: 21 — NEEDS CAPTURE
+  - **Origin Episode 7, Beat 063** (Chapter 4: The Price of Surrender) — FIERY_MESSAGE_PANEL — Reed hurls the books away; fire forms the message Knowledge Isn't Everything — framing: panel_crop — page: 22 — NEEDS CAPTURE
 
 ## 69. Fantastic Four vs. the X-Men (1987) #1 (3 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four vs. the X-Men (1987) #1
@@ -462,93 +449,70 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 4, Beat 077** (Chapter 6: A Matter of Faith & Latveria's Mutants) — DOOM_STUNG_BY_SUE_PANEL — Sue stands facing Doom and accuses him of creating the forged diary and trapping Reed. — framing: panel_crop — page: 32 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/DOOM_STUNG_BY_SUE_PANEL_p32.webp
   - **Origin Episode 4, Beat 078** (Chapter 6: A Matter of Faith & Latveria's Mutants) — SUE_CONFRONTS_DOOM_PANEL — Sue confronts Doom about the forgery; Doom dismisses her accusations and asks for proof. — framing: panel_crop — page: 32 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/DOOM_STUNG_BY_SUE_PANEL_p32.webp
 
+## 72. Iron Man (1968) #149 (7 beats)
+- **Search on marvelcomicsapp.com:** Iron Man (1968) #149
+  - **Origin Episode 3, Beat 007** (Chapter 1: Doomquest — The Trap in Latveria) — new: CAGLIOSTRO_PAYMENT_PANEL — Doom pays Cagliostro a chest of treasure for sorcery lessons. — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 008** (Chapter 1: Doomquest — The Trap in Latveria) — new: TIME_PORTAL_RETURN_PANEL — Doom returns through a glowing time portal while Cagliostro watches. — framing: panel_crop — page: 9 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 009** (Chapter 1: Doomquest — The Trap in Latveria) — new: HAUPTMANN_REPORT_PANEL — Hauptmann reports the withdrawn Stark electronics to Doom in the laboratory. — framing: panel_crop — page: 10 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 010** (Chapter 1: Doomquest — The Trap in Latveria) — new: DOCKS_AMBUSH_PANEL — An amphibious vehicle with mechanical arms bursts from the water near Iron Man. — framing: panel_crop — page: 11 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 012** (Chapter 1: Doomquest — The Trap in Latveria) — new: GENERAL_KRAIG_PANEL — General Kraig directs Tony Stark toward the castle of Victor von Doom. — framing: panel_crop — page: 16 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 019** (Chapter 1: Doomquest — The Trap in Latveria) — new: BOULDER_TRAP_PANEL — Iron Man throws off the boulders Doom dropped on him, leaving Doom slumped over the balcony. — framing: panel_crop — page: 20 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 021** (Chapter 1: Doomquest — The Trap in Latveria) — new: HAND_TO_HAND_PANEL — Doom and Iron Man fight hand to hand and are engulfed in energy. — framing: panel_crop — page: 22 — NEEDS CAPTURE
+
+## 73. Iron Man (1968) #150 (12 beats)
+- **Search on marvelcomicsapp.com:** Iron Man (1968) #150
+  - **Origin Episode 3, Beat 030** (Chapter 2: King Arthur's Camelot) — new: TRUCE_WITH_KNIGHTS_PANEL — Iron Man stops Doom, and the two walk with the knights toward Camelot. — framing: panel_crop — page: 6 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 034** (Chapter 2: King Arthur's Camelot) — new: THRONE_DEMONSTRATION_PANEL — Iron Man lifts Arthur's throne with a reverse magnetic field. — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 039** (Chapter 2: King Arthur's Camelot) — new: MORGANA_IMPRISONED_PANEL — Arthur recounts Morgana's imprisonment while Iron Man offers to fight Doom. — framing: panel_crop — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 040** (Chapter 2: King Arthur's Camelot) — new: DOOM_APPROACHES_CASTLE_PANEL — Doom rides toward Morgana's castle and studies the open drawbridge. — framing: panel_crop — page: 15 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 041** (Chapter 2: King Arthur's Camelot) — new: ILLUSORY_DRAWBRIDGE_PANEL — The object falls through the illusory drawbridge into the steaming moat. — framing: panel_crop — page: 16 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 044** (Chapter 2: King Arthur's Camelot) — new: DOOM_MOTHER_STORY_PANEL — Doom tells Morgan about his mother and his yearly battle with the demons of Hell. — framing: panel_crop — page: 19 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 052** (Chapter 3: Morgan le Fay's Undead War) — new: ARTHUR_ASKS_IRON_MAN_PANEL — Arthur asks Iron Man to fight beside him, and Iron Man confronts Doom above the armies. — framing: panel_crop — page: 23 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 057** (Chapter 3: Morgan le Fay's Undead War) — new: IRON_MAN_PUNCHES_DOOM_PANEL — Iron Man punches Doom and flies away toward Morgan's castle. — framing: panel_crop — page: 26 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 059** (Chapter 3: Morgan le Fay's Undead War) — new: BLACK_LIGHT_PANEL — Iron Man breaks free of black-light tendrils with a burst of white light. — framing: panel_crop — page: 28 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 061** (Chapter 3: Morgan le Fay's Undead War) — new: DOOM_SMASHES_WALL_PANEL — Doom smashes through the castle wall and demands to know where Morgana is. — framing: panel_crop — page: 33 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 062** (Chapter 3: Morgan le Fay's Undead War) — new: DOOM_PROPOSES_ALLIANCE_PANEL — Doom confronts Iron Man, then proposes combining their armor components to return home. — framing: panel_crop — page: 34 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 066** (Chapter 3: Morgan le Fay's Undead War) — new: WARP_DEVICE_PANEL — Iron Man and Doom activate the makeshift warp device as time rips open. — framing: panel_crop — page: 37 — NEEDS CAPTURE
+
+## 74. Iron Man (1968) #249 (7 beats)
+- **Search on marvelcomicsapp.com:** Iron Man (1968) #249
+  - **Origin Episode 3, Beat 068** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: ARTIFACT_APPEARS_PANEL — A strange object materializes in yellow energy before Doom. — framing: panel_crop — page: 3 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 071** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: GRUNDLING_REPORT_PANEL — Grundling hands Doom a report on the artifact. — framing: panel_crop — page: 10 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 072** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: RENOIR_PANEL — Doom stands before a Renoir painting and speaks with Tony Stark. — framing: panel_crop — page: 14 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 073** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: DOOM_DEMANDS_CYLINDER_PANEL — Doom tells Tony he wants the glowing cylinder and gives him until tomorrow. — framing: panel_crop — page: 15 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 074** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: VAULT_EXPLOSIVES_PANEL — The artifact sits among explosives while Tony gives Rhodey the remote. — framing: panel_crop — page: 17 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 076** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: ROBOT_SELF_DESTRUCT_PANEL — A robot explodes beside Iron Man while Doom walks through the defenses. — framing: panel_crop — page: 20 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 078** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: ARTIFACTS_JOINED_PANEL — Doom presses the two artifacts together as dark light gathers. — framing: panel_crop — page: 23 — NEEDS CAPTURE
+
+## 75. Iron Man (1968) #250 (12 beats)
+- **Search on marvelcomicsapp.com:** Iron Man (1968) #250
+  - **Origin Episode 3, Beat 082** (Chapter 5: Recurring Knightmare — The Year 2093) — new: MERLIN_WELCOMES_PANEL — Merlin appears and welcomes Doom and Iron Man to London in 2093. — framing: panel_crop — page: 4 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 083** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DAISIES_PANEL — Merlin turns Doom's energy blast into daisies. — framing: panel_crop — page: 5 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 086** (Chapter 5: Recurring Knightmare — The Year 2093) — new: ARTHUR_PROOF_PANEL — Young Arthur recalls the flying throne, and Iron Man kneels before him. — framing: panel_crop — page: 8 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 087** (Chapter 5: Recurring Knightmare — The Year 2093) — new: STAR_MASS_PANEL — Arthur explains the Star Mass platforms, and Doom flies away. — framing: panel_crop — page: 9 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 090** (Chapter 5: Recurring Knightmare — The Year 2093) — new: ANDROS_REVEAL_PANEL — Andros Stark identifies himself to Iron Man. — framing: panel_crop — page: 17 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 093** (Chapter 5: Recurring Knightmare — The Year 2093) — new: FUTURE_DOOM_REVEAL_PANEL — The chair turns to reveal an ancient Doctor Doom. — framing: panel_crop — page: 24 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 095** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DOOM_CONFRONTS_MERLIN_PANEL — Doom confronts Merlin, then offers his service to young Arthur. — framing: panel_crop — page: 26 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 099** (Chapter 5: Recurring Knightmare — The Year 2093) — new: ARTHUR_ORDERS_PANEL — Arthur sends Iron Man against the platforms and Doom after the plot. — framing: panel_crop — page: 29 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 101** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DOOM_APPROACHES_FORTRESS_PANEL — Doom flies toward the fortress and is welcomed by his future self. — framing: panel_crop — page: 32 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 102** (Chapter 5: Recurring Knightmare — The Year 2093) — new: TWO_DOOMS_PANEL — Present-day Doom recoils from his machine-kept future self. — framing: panel_crop — page: 33 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 103** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DOOM_BREAKS_RESTRAINTS_PANEL — Doom breaks free of the robot and blasts the control system. — framing: panel_crop — page: 35 — NEEDS CAPTURE
+  - **Origin Episode 3, Beat 106** (Chapter 5: Recurring Knightmare — The Year 2093) — new: RETURN_SPELL_PANEL — Merlin begins the spell that sends Iron Man and Doom home. — framing: panel_crop — page: 37 — NEEDS CAPTURE
+
 ## 81. Marvel Graphic Novel #27: Emperor Doom (1987) (14 beats)
 - **Search on marvelcomicsapp.com:** Marvel Graphic Novel #27: Emperor Doom (1987)
-  - **Origin Episode 5, Beat 001** (Cold Open) — new: EMPEROR_DOOM_GLOBE_PANEL — Doctor Doom towering over a conquered Earth as the Avengers kneel — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 002** (Cold Open) — new: AVENGERS_KNEEL_PANEL — Captain America, Iron Man, and the Avengers bowing silently before Doctor Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 064** (Chapter 5: Emperor Doom — Conquering Earth) — new: PURPLE_MAN_CAPTURED_PANEL — Zebediah Killgrave, the Purple Man, bound inside Doom's gleaming steel containment chamber — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 066** (Chapter 5: Emperor Doom — Conquering Earth) — new: DOOM_RESISTS_KILLGRAVE_PANEL — Maskless Doctor Doom staring down Killgrave at point-blank range, shrugging off his mind control — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 067** (Chapter 5: Emperor Doom — Conquering Earth) — new: NAMOR_LIEUTENANT_PANEL — Namor standing beside Doctor Doom inside his island citadel as the Psycho-Prism hums — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 069** (Chapter 5: Emperor Doom — Conquering Earth) — new: PRISM_BROADCAST_PANEL — A blinding violet wave sweeping outward from Doom's island satellite across the entire Earth — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 071** (Chapter 5: Emperor Doom — Conquering Earth) — new: UTOPIA_UNDER_DOOM_PANEL — Peaceful cities across Earth dismantling weapons, ending famine, and raising emerald banners of Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 072** (Chapter 5: Emperor Doom — Conquering Earth) — new: DOOM_BORED_THRONE_PANEL — Emperor Doom slumped silently on his global throne, staring at peace reports with hollow dissatisfaction — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 074** (Chapter 6: The Price of a Free World) — new: WONDER_MAN_WAKES_PANEL — Simon Williams stepping out of a sealed isolation chamber into a strangely obedient world — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 075** (Chapter 6: The Price of a Free World) — new: WONDER_MAN_FREES_AVENGERS_PANEL — Wonder Man breaking Captain America, Wasp, and Hawkeye free from Doom's conditioning — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 076** (Chapter 6: The Price of a Free World) — new: NAMOR_TURNS_PANEL — Namor clashing furiously with Doom's forces after realizing Victor betrayed their terms — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 078** (Chapter 6: The Price of a Free World) — new: DOOM_LETS_PRISM_FALL_PANEL — Doctor Doom standing calmly with folded arms as the Psycho-Prism shatters in blinding light — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 080** (Chapter 6: The Price of a Free World) — new: AVENGERS_DOUBT_PANEL — Captain America and the Avengers staring grimly at news reports of wars and riots resuming across Earth — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 081** (Chapter 6: The Price of a Free World) — new: DOOM_ALONE_PANEL — Doom alone after the fall of his empire — framing: zoom — page: TBD_PAGE_PASS
-
-## 83. Marvel Super Heroes Secret Wars (1984) #1 (3 beats)
-- **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #1
-  - **Origin Episode 6, Beat 021** (Chapter 3: Battleworld 1984 and the Fall of Kang) — new: BEYONDER_COMMAND_PANEL — The Beyonder addressing the heroes and villains — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 022** (Chapter 3: Battleworld 1984 and the Fall of Kang) — new: VILLAINS_BRAWL_PANEL — Ultron, Absorbing Man, Wrecking Crew, and Kang arguing violently inside the villains' base — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 024** (Chapter 3: Battleworld 1984 and the Fall of Kang) — new: DOOM_EYES_BEYONDER_PANEL — Close-up of Doom's visor staring straight up into the rift where the Beyonder watches — framing: zoom — page: TBD_PAGE_PASS
-
-## 84. Marvel Super Heroes Secret Wars (1984) #10 (11 beats)
-- **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #10
-  - **Origin Episode 6, Beat 001** (Cold Open) — new: DOOM_BEYONDER_LIGHT_PANEL — Doctor Doom bathed in blinding cosmic power as he steals the Beyonder's might — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 002** (Cold Open) — new: DOOM_COSMIC_AURA_PANEL — Doctor Doom crackling with blinding cosmic energy while villains and heroes stare up in terror — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 032** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — new: GALACTUS_POWER_PANEL — Doom absorbing the Power Cosmic from Galactus — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 033** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — new: GALACTUS_WORLD_SHIP_PANEL — Galactus's colossal world-ship Taa II looming above Battleworld as Doom breaches its hull — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 034** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — new: DOOM_SENSES_PANEL — Doom overwhelmed by the Power Cosmic — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 035** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — new: DOOM_PONDERS_PANEL — Doom considering his next move — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 036** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — new: DOOM_SEEKS_BEYONDER_PANEL — Doom setting out to confront the Beyonder — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 038** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — new: BEYONDER_DISSECTION_PANEL — The Beyonder's blinding white light tearing open Doom's armor layer by layer in agonizing curiosity — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 039** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — new: DOOM_ATTACKS_BEYONDER_PANEL — Doom attacking the Beyonder — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 040** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — new: DOOM_RETURNS_PANEL — Doom returning and declaring himself supreme — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 041** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — new: DOOM_TAKES_BEYONDER_PANEL — Blinding white energy pouring from the stunned Beyonder straight into Doctor Doom's outstretched hands — framing: zoom — page: TBD_PAGE_PASS
-
-## 85. Marvel Super Heroes Secret Wars (1984) #11 (5 beats)
-- **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #11
-  - **Origin Episode 6, Beat 043** (Chapter 5: The First Godhood and Klaw's Whisper) — new: DOOM_HEALED_FACE_PANEL — Victor von Doom standing maskless with his handsome, unscarred face restored in golden light — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 044** (Chapter 5: The First Godhood and Klaw's Whisper) — new: XAVIER_MOLECULE_MAN_PANEL — Professor X probing Doom as Doom helps the Molecule Man — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 045** (Chapter 5: The First Godhood and Klaw's Whisper) — new: DOOM_TOWER_PANEL — Doom addressing the heroes and villains from his tower — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 047** (Chapter 5: The First Godhood and Klaw's Whisper) — new: HEROES_VOTE_PANEL — The heroes voting to fight Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 048** (Chapter 5: The First Godhood and Klaw's Whisper) — new: HEROES_DISTRUST_PANEL — Reed Richards and the heroes debating fiercely whether they can ever trust an omnipotent Doctor Doom — framing: panel_crop — page: TBD_PAGE_PASS
-
-## 86. Marvel Super Heroes Secret Wars (1984) #12 (4 beats)
-- **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #12
-  - **Origin Episode 6, Beat 049** (Chapter 5: The First Godhood and Klaw's Whisper) — new: KLAW_BEYONDER_PANEL — The Beyonder hidden within Klaw — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 050** (Chapter 5: The First Godhood and Klaw's Whisper) — new: KLAW_WHISPER_PANEL — Klaw creeping beside the sleepless, exhausted God-Doom, whispering paranoid poison into his ear — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 052** (Chapter 5: The First Godhood and Klaw's Whisper) — new: BEYONDER_RECLAIMS_PANEL — Blinding cosmic light ripping out of Doctor Doom as the Beyonder restores himself — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 6, Beat 053** (Chapter 5: The First Godhood and Klaw's Whisper) — new: DOOM_SCARRED_RETURN_PANEL — Doom returned to Earth, scarred again — framing: zoom — page: TBD_PAGE_PASS
-
-## 87. Marvel Super Heroes Secret Wars (1984) #2 (1 beat)
-- **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #2
-  - **Origin Episode 6, Beat 026** (Chapter 3: Battleworld 1984 and the Fall of Kang) — new: DOOM_CRASH_PANEL — Doctor Doom's burning jet slamming into the alien rocks of Battleworld — framing: panel_crop — page: TBD_PAGE_PASS
-
-## 88. Marvel Super Heroes Secret Wars (1984) #4 (1 beat)
-- **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #4
-  - **Origin Episode 6, Beat 029** (Chapter 3: Battleworld 1984 and the Fall of Kang) — new: ULTRON_REPROGRAMMED_PANEL — Doctor Doom wiring glowing control circuits directly into Ultron's adamantium skull — framing: panel_crop — page: TBD_PAGE_PASS
-
-## 89. Marvel Super Heroes Secret Wars (1984) #7 (1 beat)
-- **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #7
-  - **Origin Episode 6, Beat 031** (Chapter 3: Battleworld 1984 and the Fall of Kang) — new: TITANIA_VOLCANA_PANEL — Doctor Doom standing beside the newly empowered supervillains Titania and Volcana inside his alien machine — framing: pan — page: TBD_PAGE_PASS
 
 ## 90. Mighty Avengers (2007) #10 (4 beats)
 - **Search on marvelcomicsapp.com:** Mighty Avengers (2007) #10
-  - **Origin Episode 5, Beat 037** (Chapter 3: The Venom Bomb and the Time-Trap) — new: TIME_MACHINE_COLLISION_PANEL — Iron Man and Doom knocked into the time machine — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 038** (Chapter 3: The Venom Bomb and the Time-Trap) — new: PAST_NEW_YORK_PANEL — Iron Man, the Sentry, and Doctor Doom tumbling out into a retro past era of Marvel history — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 039** (Chapter 3: The Venom Bomb and the Time-Trap) — new: BAXTER_TIME_MACHINE_PANEL — Iron Man and Doom using Reed's time machine — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 040** (Chapter 3: The Venom Bomb and the Time-Trap) — new: BAXTER_BUILDING_HEIST_PANEL — Iron Man and Doctor Doom sneaking through the classic Baxter Building toward Reed's time platform — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## 91. Mighty Avengers (2007) #11 (2 beats)
 - **Search on marvelcomicsapp.com:** Mighty Avengers (2007) #11
-  - **Origin Episode 5, Beat 041** (Chapter 3: The Venom Bomb and the Time-Trap) — new: DOOM_CUSTODY_PANEL — Doom taken into S.H.I.E.L.D. custody — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 042** (Chapter 3: The Venom Bomb and the Time-Trap) — new: DOOM_ARRESTED_PANEL — Doctor Doom led away in heavy S.H.I.E.L.D. restraints after the Avengers overpower him — framing: zoom — page: TBD_PAGE_PASS
 
 ## 92. Mighty Avengers (2007) #8 (4 beats)
 - **Search on marvelcomicsapp.com:** Mighty Avengers (2007) #8
-  - **Origin Episode 5, Beat 031** (Chapter 3: The Venom Bomb and the Time-Trap) — new: SYMBIOTE_INVASION_PANEL — Alien symbiotes invading the streets of New York — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 032** (Chapter 3: The Venom Bomb and the Time-Trap) — new: VENOM_BOMB_MANHATTAN_PANEL — Black alien symbiotes raining down across Manhattan, turning New Yorkers into Venom monsters — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 033** (Chapter 3: The Venom Bomb and the Time-Trap) — new: WASP_GIANT_PANEL — Wasp and the Mighty Avengers battling a tidal wave of symbiote-infected New Yorkers — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 034** (Chapter 3: The Venom Bomb and the Time-Trap) — new: AVENGERS_INVADE_PANEL — The Avengers invading Latveria — framing: pan — page: TBD_PAGE_PASS
 
 ## 93. Mighty Avengers (2007) #9 (2 beats)
 - **Search on marvelcomicsapp.com:** Mighty Avengers (2007) #9
-  - **Origin Episode 5, Beat 035** (Chapter 3: The Venom Bomb and the Time-Trap) — new: AVENGERS_INVADE_LATVERIA_PANEL — The Mighty Avengers descending in force over Castle Doom's towers — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 036** (Chapter 3: The Venom Bomb and the Time-Trap) — new: CASTLE_DOOM_BATTLE_PANEL — Ares, Ms. Marvel, and Iron Man clashing with Doom's armored guard inside the fortress — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## 94. New Avengers (2013) #24 (14 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #24
@@ -641,7 +605,7 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## 98. New Avengers (2013) #6 (25 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #6
-  - **Origin Episode 8, Beat 063** (Handoff to Origin Episode 9) — new: LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria — framing: zoom — page: TBD_PAGE_PASS
+  - **Origin Episode 8, Beat 055** (Handoff to Origin Episode 9) — new: LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 9, Beat 001** (Cold Open) — new: LATVERIA_BLUE_PLANET_PANEL — Large upper panel: Latverian castle beneath an enormous dark blue planet — framing: pan — page: 9 — ON BOX
   - **Origin Episode 9, Beat 002** (Cold Open) — new: BRONZE_SOLDIERS_PANEL — Large bottom panel: bronze-armored soldiers leaping over the castle walls — framing: panel_crop — page: 10 — ON BOX
   - **Origin Episode 9, Beat 003** (Cold Open) — old b104: YELLOW_STREAKS_PANEL — Middle panel: yellow streaks crossing the sky beside the dark planet — framing: panel_crop — page: 14 — ON BOX
@@ -677,25 +641,9 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## 105. Super-Villain Team-Up (1975) #14 (11 beats)
 - **Search on marvelcomicsapp.com:** Super-Villain Team-Up (1975) #14
-  - **Origin Episode 5, Beat 015** (Chapter 2: The Neuro-Gas Conquest) — new: MAGNETO_DOOM_PANEL — Magneto proposing an alliance to Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 016** (Chapter 2: The Neuro-Gas Conquest) — new: MAGNETO_CASTLE_DOOM_PANEL — Magneto standing beside Doctor Doom inside Castle Doom's war room — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 017** (Chapter 2: The Neuro-Gas Conquest) — new: NEURO_GAS_PANEL — Doom using neuro-gas on Magneto — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 018** (Chapter 2: The Neuro-Gas Conquest) — new: NEURO_GAS_CLOUD_PANEL — Billowing green neuro-gas flooding an American city street as citizens freeze in obedience — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 019** (Chapter 2: The Neuro-Gas Conquest) — new: AVENGERS_CONTROLLED_PANEL — The mind-controlled Avengers — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 020** (Chapter 2: The Neuro-Gas Conquest) — new: MIND_CONTROLLED_AVENGERS_PANEL — Captain America and the Avengers standing rigidly at attention under Doom's banner — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 021** (Chapter 2: The Neuro-Gas Conquest) — new: DOOM_GOVERNMENT_PANEL — Doom dealing with mind-controlled politicians — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 022** (Chapter 2: The Neuro-Gas Conquest) — new: DOOM_WHITE_HOUSE_PANEL — Doctor Doom seated behind an American desk surrounded by hypnotized bureaucrats — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 023** (Chapter 2: The Neuro-Gas Conquest) — new: HULK_BODYGUARD_PANEL — The mind-controlled Hulk guarding Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 024** (Chapter 2: The Neuro-Gas Conquest) — new: HULK_BODYGUARD_PANEL — The mind-controlled Hulk looming silently beside Doctor Doom's throne — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 025** (Chapter 2: The Neuro-Gas Conquest) — new: CHAMPIONS_ARRIVE_PANEL — The Champions battling the controlled Avengers — framing: pan — page: TBD_PAGE_PASS
 
 ## 106. The Champions (1975) #16 (5 beats)
 - **Search on marvelcomicsapp.com:** The Champions (1975) #16
-  - **Origin Episode 5, Beat 026** (Chapter 2: The Neuro-Gas Conquest) — new: CHAMPIONS_CHARGE_PANEL — Ghost Rider, Iceman, Angel, Black Widow, and Hercules charging into Doom's compound — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 027** (Chapter 2: The Neuro-Gas Conquest) — new: GHOST_RIDER_PANEL — Ghost Rider setting Doom on fire — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 028** (Chapter 2: The Neuro-Gas Conquest) — new: GHOST_RIDER_HELLFIRE_PANEL — Ghost Rider engulfing Doctor Doom's armor in blistering hellfire — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 029** (Chapter 2: The Neuro-Gas Conquest) — new: DOOM_IMMOBILE_PANEL — Doom overcome by his own neuro-gas — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 5, Beat 030** (Chapter 2: The Neuro-Gas Conquest) — new: DOOM_PARALYZED_GAS_PANEL — Doctor Doom standing frozen in blank obedience, waiting for orders from himself — framing: zoom — page: TBD_PAGE_PASS
 
 ## 107. X-Men (1963) #145 (14 beats)
 - **Search on marvelcomicsapp.com:** X-Men (1963) #145
@@ -794,7 +742,7 @@ No outstanding recapture requests from this review.
 - **Origin Episode 1, Beat 039** (old b013) — Books of Doom (2005) #1, page 18 — SORCERY_STUDY_PANEL — Top panel: young Victor works on a device at his workbench while describing his attempt to combine science and magic — ON BOX: `../ep01_doom/pages/books-of-doom-2005-01/FREEZE_GRENADE_PANEL_p18.webp` (relative to `origin01_doom/`)
 - **Origin Episode 1, Beat 085** (old b029) — Books of Doom (2005) #6, page 16 — NEW_CAPITAL_MARKET_PANEL — Second row, right panel: Latverian citizens shop at a market in the new capital — ON BOX: `../ep01_doom/pages/books-of-doom-2005-06/CROWN_OF_LATVERIA_PANEL_p16.webp` (relative to `origin01_doom/`)
 - **Origin Episode 1, Beat 101** (old b035) — Fantastic Four (1961) #6, page 10 — NAMOR_ATTACK_PANEL — Top-right panel: Namor tells Doom, "I...I... I cannot harm the girl! But I will aid you in defeating the others!" Verified in the viewer. — ON BOX: `../ep01_doom/pages/fantastic-four-1961-006/NAMOR_ATTACK_PANEL_p10.webp` (relative to `origin01_doom/`)
-- **Origin Episode 8, Beat 049** (old b100) — Fantastic Four (1961) #611, page 3 — INFINITY_GAUNTLETS_PANEL — After surviving the Mad Celestials, Doom sits enthroned among alternate Dooms chanting his name; bottom panels show him examining the two Infinity Gauntlets. The Celestials themselves are not shown. — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp` (relative to `origin08_doomworld/`)
+- **Origin Episode 8, Beat 041** (old b100) — Fantastic Four (1961) #611, page 3 — INFINITY_GAUNTLETS_PANEL — Doom sits above the ruined chamber while the Parliament of Doom raises its fists — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp` (relative to `origin08_doomworld/`)
 
 ## Replacement Pages Needing Capture
 
@@ -802,13 +750,11 @@ No outstanding recapture requests from this review.
 
 ## Replacement Pages Already on Box
 
-- **Origin Episode 6, Beat 018** (old b042) — Fantastic Four (1961) #60, page 21 — BOTTOM_MIDDLE_AND_BOTTOM_RIGHT_PANELS — Middle-right panel shows the Thing falling free; bottom panels show the Fantastic Four watching the empty surfboard return toward the castle — ON BOX: `../ep01_doom/pages/fantastic-four-1961-060/BARRIER_PANEL_p21.webp` (relative to `origin06_first_godhood/`)
-- **Origin Episode 6, Beat 027** (old b061) — Marvel Super Heroes Secret Wars (1984) #1, page 21 — MIDDLE_PANEL — Captain America leads the heroes as they react to the downed ship and set off to inspect the debris — ON BOX: `../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-01/KANG_SHOOTS_DOOM_PANEL_p21.webp` (relative to `origin06_first_godhood/`)
-- **Origin Episode 8, Beat 061** (old b085) — Fantastic Four (1961) #611, page 21 — MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp` (relative to `origin08_doomworld/`)
+- **Origin Episode 8, Beat 053** (old b085) — Fantastic Four (1961) #611, page 21 — MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp` (relative to `origin08_doomworld/`)
 - **Origin Episode 8, Beat 019** (old b099) — Fantastic Four (1961) #258, page 12 — BOTTOM_LEFT_PANEL — Young Kristoff in a red robe stands beside seated Doom in Doom's library — ON BOX: `../ep01_doom/pages/fantastic-four-1961-258/KRISTOFF_WARD_PANEL_p12.webp` (relative to `origin08_doomworld/`)
-- **Origin Episode 8, Beat 052** (old b101) — Fantastic Four (1961) #611, page 5 — DOOMWORLD_PANEL — Doom creates a new universe in a huge burst of light — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_PANEL_p05.webp` (relative to `origin08_doomworld/`)
-- **Origin Episode 8, Beat 055** (old b102) — Fantastic Four (1961) #611, page 15 — DOOMWORLD_REVOLT_PANEL — Doom bound in his prison after the people of Doomworld defeated him — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp` (relative to `origin08_doomworld/`)
-- **Origin Episode 8, Beat 062** (old b103) — Fantastic Four (1961) #611, page 21 — EVEN_RICHARDS_PANEL — After his rescue, Doom greets Reed Richards while Valeria stands with Reed — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp` (relative to `origin08_doomworld/`)
+- **Origin Episode 8, Beat 045** (old b101) — Fantastic Four (1961) #611, page 5 — DOOMWORLD_PANEL — Doom creates a new universe in a huge burst of light — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_PANEL_p05.webp` (relative to `origin08_doomworld/`)
+- **Origin Episode 8, Beat 048** (old b102) — Fantastic Four (1961) #611, page 15 — DOOMWORLD_REVOLT_PANEL — Close-up of Doom's cracked mask and battered armor — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp` (relative to `origin08_doomworld/`)
+- **Origin Episode 8, Beat 054** (old b103) — Fantastic Four (1961) #611, page 21 — EVEN_RICHARDS_PANEL — After his rescue, Doom greets Reed Richards while Valeria stands with Reed — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp` (relative to `origin08_doomworld/`)
 
 ## Appendix: Trimmed Fallback for Origin Episode 10
 
@@ -836,3 +782,57 @@ Origin Episode 9 is locked at 98 beats on box and 0 needing capture. Origin Epis
 Origin Episode 9, Beat 069, is rewritten onto New Avengers (2013) #30, page 16. New Avengers (2013) #30, page 15, is on the box as the mislabeled file STATION_BATTLE_PANEL_p13.webp. New Avengers (2013) #33, page 30, used by Origin Episode 10, Beat 069, is a full landscape spread.
 
 Secret Wars (2015) #5, pages 10-15, remain the Molecule Man bomb backstory in Origin Episode 9. Origin Episode 10 uses Secret Wars (2015) #5, page 15, for Doom in the white void facing the Beyonders. The scenes are different. Origin Episode 9 does not narrate the forging of Battleworld, which stays reserved for Episode 12.
+
+## Origin Episode 6 captured beats
+
+  - **Origin Episode 6, Beat 001** (Cold Open) — Marvel Super Heroes Secret Wars (1984) #10, page 25 — DOOM_BEYONDER_LIGHT_PANEL — Blinding light descends toward the heroes as Doom returns with the Beyonder's power; the transfer itself occurs off-page. — framing: zoom — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-10/DOOM_BEYONDER_LIGHT_PANEL_p25.webp
+  - **Origin Episode 6, Beat 002** (Cold Open) — Marvel Super Heroes Secret Wars (1984) #10, page 26 — DOOM_COSMIC_AURA_PANEL — Enlarged Doom towers over the heroes and others after taking the Beyonder's power. — framing: pan — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-10/DOOM_COSMIC_AURA_PANEL_p26.webp
+  - **Origin Episode 6, Beat 003** (Chapter 1: The Silver Surfer's Power Cosmic) — Fantastic Four (1961) #57, page 6 — Top panels: the Silver Surfer arrives in Doom's castle, and Doom welcomes him while calling himself a humble servant of his people. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-057/SURFER_WELCOME_PANEL_p06.webp
+  - **Origin Episode 6, Beat 004** (Chapter 1: The Silver Surfer's Power Cosmic) — Fantastic Four (1961) #57, page 6 — Lower panels: Doom asks about the surfboard, and the Surfer says it is composed of cosmic energy. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-057/SURFER_WELCOME_PANEL_p06.webp
+  - **Origin Episode 6, Beat 005** (Chapter 1: The Silver Surfer's Power Cosmic) — Fantastic Four (1961) #57, page 15 — Top panels: inductors clamp onto the startled Silver Surfer and begin drawing his cosmic power. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-057/STEAL_POWER_PANEL_p15.webp
+  - **Origin Episode 6, Beat 006** (Chapter 1: The Silver Surfer's Power Cosmic) — Fantastic Four (1961) #57, page 21 — DOOM_ON_BOARD_PANEL — Doom rides the silver surfboard through the air, declaring himself master of mankind. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-057/DOOM_ON_BOARD_PANEL_p21.webp
+  - **Origin Episode 6, Beat 007** (Chapter 2: The Barrier of Galactus) — Fantastic Four (1961) #58, page 7 — BAXTER_BUILDING_SHATTERED_PANEL — Doom on the Silver Surfer's board hurls the Thing across the city skyline with cosmic power. — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1961-058/BAXTER_BUILDING_SHATTERED_PANEL_p07.webp
+  - **Origin Episode 6, Beat 008** (Chapter 2: The Barrier of Galactus) — Fantastic Four (1961) #58, page 21 — DOOM_SURFBOARD_PANEL — Doom riding the Silver Surfer's board and overwhelming the Fantastic Four — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-058/DOOM_SURFBOARD_PANEL_p21.webp
+  - **Origin Episode 6, Beat 009** (Chapter 2: The Barrier of Galactus) — Fantastic Four (1961) #58, page 21 — DOOM_ON_BOARD_PANEL — Doom flies away on the Silver Surfer's board. — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1961-058/DOOM_SURFBOARD_PANEL_p21.webp
+  - **Origin Episode 6, Beat 010** (Chapter 2: The Barrier of Galactus) — Fantastic Four (1961) #59, page 5 — EARTH_PANIC_PANEL — Military planes encounter Doom's corrosive cloud while Doom boasts that he is master of the world. Partial match: Doom is shown watching from his castle observatory. — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1961-059/EARTH_PANIC_PANEL_p05.webp
+  - **Origin Episode 6, Beat 011** (Chapter 2: The Barrier of Galactus) — Fantastic Four (1961) #60, page 20 — Reed says the army delivered the anti-cosmic flying wing as planned, and the craft drains part of Doom's strength. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-060/REED_BAIT_PANEL_p20.webp
+  - **Origin Episode 6, Beat 012** (Chapter 2: The Barrier of Galactus) — Fantastic Four (1961) #60, page 21 — BARRIER_PANEL — Top panels: Doom pursues the flying wing and vows to reduce it to nothingness with one cosmic bolt. — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1961-060/BARRIER_PANEL_p21.webp
+  - **Origin Episode 6, Beat 013** (Chapter 2: The Barrier of Galactus) — Fantastic Four (1961) #60, page 21 — BARRIER_PANEL — Doom pursues the flying wing and vanishes in an explosion after striking the barrier beyond which the Silver Surfer cannot go. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1961-060/BARRIER_PANEL_p21.webp
+  - **Origin Episode 6, Beat 014** (Chapter 2: The Barrier of Galactus) — Fantastic Four (1961) #60, page 21 — Middle-right panel: the force holding Ben suspended vanishes, and he falls. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-060/BARRIER_PANEL_p21.webp
+  - **Origin Episode 6, Beat 015** (Chapter 2: The Barrier of Galactus) — Fantastic Four (1961) #60, page 21 — Bottom panels: Reed explains Doom's mistake about Galactus's barrier, and the Fantastic Four watch the empty surfboard return. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-060/BARRIER_PANEL_p21.webp
+  - **Origin Episode 6, Beat 016** (Chapter 2: The Barrier of Galactus) — Fantastic Four (1961) #60, page 21 — DOOM_POWERLESS_PANEL — Doom's power has ended; the Fantastic Four watch the empty surfboard return. Partial match: Doom himself is no longer shown after the loss. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-060/BARRIER_PANEL_p21.webp
+  - **Origin Episode 6, Beat 017** (Chapter 3: Battleworld 1984 and the Fall of Kang) — Marvel Super Heroes Secret Wars (1984) #1, page 11 — BEYONDER_SUMMON_PANEL — Heroes and villains transported to the original Battleworld as the Beyonder speaks — framing: pan — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-01/BEYONDER_SUMMON_PANEL_p11.webp
+  - **Origin Episode 6, Beat 018** (Chapter 3: Battleworld 1984 and the Fall of Kang) — Marvel Super Heroes Secret Wars (1984) #1, page 11 — BEYONDER_COMMAND_PANEL — The Beyonder speaks from a blazing rift: Slay your enemies and all you desire shall be yours. — framing: pan — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-01/BEYONDER_SUMMON_PANEL_p11.webp
+  - **Origin Episode 6, Beat 019** (Chapter 3: Battleworld 1984 and the Fall of Kang) — Marvel Super Heroes Secret Wars (1984) #1, page 11 — DOOM_EYES_BEYONDER_PANEL — Doom looks upward alongside other villains as the Beyonder speaks through the rift. Partial match: Doom shares the panel with others. — framing: zoom — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-01/BEYONDER_SUMMON_PANEL_p11.webp
+  - **Origin Episode 6, Beat 020** (Chapter 3: Battleworld 1984 and the Fall of Kang) — Marvel Super Heroes Secret Wars (1984) #1, page 19 — VILLAINS_BRAWL_PANEL — Inside the citadel, the villains welcome Doctor Doom and say they have been waiting for him to lead them; lower panels show villains arguing and fighting. — framing: pan — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-01/VILLAINS_BRAWL_PANEL_p19.webp
+  - **Origin Episode 6, Beat 021** (Chapter 3: Battleworld 1984 and the Fall of Kang) — Marvel Super Heroes Secret Wars (1984) #1, page 20 — GODS_ARE_INSECTS_PANEL — Doom blasts the villains aside, boards an alien vessel, and leaves while Kang watches him go. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-01/GODS_ARE_INSECTS_PANEL_p20.webp
+  - **Origin Episode 6, Beat 022** (Chapter 3: Battleworld 1984 and the Fall of Kang) — Marvel Super Heroes Secret Wars (1984) #1, page 21 — KANG_SHOOTS_DOOM_PANEL — Kang firing on Doom's jet and blasting it out of the sky — framing: zoom — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-01/KANG_SHOOTS_DOOM_PANEL_p21.webp
+  - **Origin Episode 6, Beat 023** (Chapter 3: Battleworld 1984 and the Fall of Kang) — Marvel Super Heroes Secret Wars (1984) #1, page 21 — MIDDLE_PANEL — Captain America leads the heroes as they react to the downed ship and set off to inspect the debris — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-01/KANG_SHOOTS_DOOM_PANEL_p21.webp
+  - **Origin Episode 6, Beat 024** (Chapter 3: Battleworld 1984 and the Fall of Kang) — Marvel Super Heroes Secret Wars (1984) #1, page 21 — STORM_CARRIES_HEROES_PANEL — Bottom panel: Storm carries Captain America and the other heroes on the wind toward the wreckage — framing: zoom — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-01/KANG_SHOOTS_DOOM_PANEL_p21.webp
+  - **Origin Episode 6, Beat 025** (Chapter 3: Battleworld 1984 and the Fall of Kang) — Marvel Super Heroes Secret Wars (1984) #4, page 13 — Ultron slays Kang on Doom's order, and the fallen Kang tells Doom he will need him later. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-04/ULTRON_KILLS_KANG_PANEL_p13.webp
+  - **Origin Episode 6, Beat 026** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — Marvel Super Heroes Secret Wars (1984) #10, page 5 — GALACTUS_POWER_PANEL — Top panel: Doom draws Galactus's energy into himself through a machine. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-10/GALACTUS_POWER_PANEL_p05.webp
+  - **Origin Episode 6, Beat 027** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — Marvel Super Heroes Secret Wars (1984) #10, page 7 — DOOM_SENSES_PANEL — Doom struggles with the overwhelming influx of Power Cosmic and sensory information. — framing: zoom — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-10/DOOM_SENSES_PANEL_p07.webp
+  - **Origin Episode 6, Beat 028** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — Marvel Super Heroes Secret Wars (1984) #10, page 10 — DOOM_PONDERS_PANEL — Doom contemplates confronting the Beyonder. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-10/DOOM_PONDERS_PANEL_p10.webp
+  - **Origin Episode 6, Beat 029** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — Marvel Super Heroes Secret Wars (1984) #10, page 11 — DOOM_SEEKS_BEYONDER_PANEL — Top row: Doom prepares his armor and leaves to confront the Beyonder. — framing: pan — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-10/DOOM_SEEKS_BEYONDER_PANEL_p11.webp
+  - **Origin Episode 6, Beat 030** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — Marvel Super Heroes Secret Wars (1984) #10, page 13 — DOOM_ATTACKS_BEYONDER_PANEL — Doom fires energy at the Beyonder in the Beyonder's realm. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-10/DOOM_ATTACKS_BEYONDER_PANEL_p13.webp
+  - **Origin Episode 6, Beat 031** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — Marvel Super Heroes Secret Wars (1984) #10, page 22 — BEYONDER_DISSECTION_PANEL — The curious Beyonder strips away Doom's armor and body layer by layer. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-10/BEYONDER_DISSECTION_PANEL_p22.webp
+  - **Origin Episode 6, Beat 032** (Chapter 4: Siphoning Galactus and Facing the Beyonder) — Marvel Super Heroes Secret Wars (1984) #10, page 27 — Doom stops the heroes, shrinks to human size, and says absorbing the Beyonder's energies enlarged him. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-10/STEALING_BEYONDER_POWER_PANEL_p27.webp
+  - **Origin Episode 6, Beat 033** (Chapter 5: The First Godhood and Klaw's Whisper) — Marvel Super Heroes Secret Wars (1984) #11, page 2 — Title splash: unmasked Doom holds his mask, shows his restored face, and says he could destroy them all with a thought. — framing: zoom — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-11/DOOM_HEALED_FACE_PANEL_p02.webp
+  - **Origin Episode 6, Beat 034** (Chapter 5: The First Godhood and Klaw's Whisper) — Marvel Super Heroes Secret Wars (1984) #11, page 6 — Doom removes the Molecule Man's mental block, and the Molecule Man finds he can control organic matter. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-11/XAVIER_MOLECULE_MAN_PANEL_p06.webp
+  - **Origin Episode 6, Beat 035** (Chapter 5: The First Godhood and Klaw's Whisper) — Marvel Super Heroes Secret Wars (1984) #11, page 18 — DOOM_TOWER_PANEL — Doom addresses the assembled heroes and villains from the steps inside his tower. — framing: pan — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-11/DOOM_TOWER_PANEL_p18.webp
+  - **Origin Episode 6, Beat 036** (Chapter 5: The First Godhood and Klaw's Whisper) — Marvel Super Heroes Secret Wars (1984) #11, page 19 — Doom reconstructs Kang and sends him home, then offers the heroes a wish. — framing: zoom — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-11/DOOM_RESURRECTS_KANG_PANEL_p19.webp
+  - **Origin Episode 6, Beat 037** (Chapter 5: The First Godhood and Klaw's Whisper) — Marvel Super Heroes Secret Wars (1984) #11, page 24 — HEROES_DISTRUST_PANEL — Reed Richards and the other heroes debate whether an omnipotent Doctor Doom can be trusted. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-11/HEROES_DISTRUST_PANEL_p24.webp
+  - **Origin Episode 6, Beat 038** (Chapter 5: The First Godhood and Klaw's Whisper) — Marvel Super Heroes Secret Wars (1984) #11, page 25 — HEROES_VOTE_PANEL — The heroes vote one after another to fight Doctor Doom. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-11/HEROES_VOTE_PANEL_p25.webp
+  - **Origin Episode 6, Beat 039** (Chapter 5: The First Godhood and Klaw's Whisper) — Marvel Super Heroes Secret Wars (1984) #11, page 27 — Full-page battle cliffhanger: a yellow and red explosion tears through the landscape, with figures blasted apart at its base. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-11/GOD_DOOM_1984_PANEL_p27.webp
+  - **Origin Episode 6, Beat 040** (Chapter 5: The First Godhood and Klaw's Whisper) — Marvel Super Heroes Secret Wars (1984) #12, page 15 — Doom wakes and scolds Klaw for letting him sleep; Klaw suggests Doom may have revived the heroes. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-12/KLAW_WHISPER_PANEL_p15.webp
+  - **Origin Episode 6, Beat 041** (Chapter 5: The First Godhood and Klaw's Whisper) — Marvel Super Heroes Secret Wars (1984) #12, page 33 — The Beyonder reclaims his power from the kneeling Doom, and Klaw says the Beyonder took over his body. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-12/KLAW_TRICK_PANEL_p33.webp
+  - **Origin Episode 6, Beat 042** (Chapter 5: The First Godhood and Klaw's Whisper) — Marvel Super Heroes Secret Wars (1984) #12, page 34 — DOOM_SCARRED_RETURN_PANEL — The Beyonder changes Doom back to his former armored self on Battleworld before Doom disappears; Doom's arrival back on Earth is not shown. — framing: zoom — ON BOX: ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-12/DOOM_SCARRED_RETURN_PANEL_p34.webp
+  - **Origin Episode 6, Beat 043** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — Fantastic Four (1961) #287, page 12 — NORMAN_MCARTHUR_PANEL — Flashbacks show Doom in the unmasked body of Norman McArthur, a sporting goods salesman, building a costume. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-287/NORMAN_MCARTHUR_PANEL_p12.webp
+  - **Origin Episode 6, Beat 044** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — Fantastic Four (1961) #287, page 21 — MCARTHUR_DOOM_PANEL — Doom, inhabiting Norm McArthur, explains that he assumed McArthur's form and intends to escape that body. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-287/MCARTHUR_DOOM_PANEL_p21.webp
+  - **Origin Episode 6, Beat 045** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — Fantastic Four (1961) #288, page 12 — DOOM_SUMMONS_BEYONDER_PANEL — Doom reshapes his spell to summon the greatest power in the universe into the flames. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1961-288/DOOM_SUMMONS_BEYONDER_PANEL_p12.webp
+  - **Origin Episode 6, Beat 046** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — Fantastic Four (1961) #288, page 13 — BEYONDER_EARTH_PANEL — The Beyonder appears before Doom in the embassy cellars, demanding to know who brought him there. — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1961-288/BEYONDER_EARTH_PANEL_p13.webp
+  - **Origin Episode 6, Beat 047** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — Fantastic Four (1961) #288, page 15 — BEYONDER_FURY_PANEL — The enraged Beyonder unleashes energy at the kneeling, helpless Doom. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1961-288/BEYONDER_FURY_PANEL_p15.webp
+  - **Origin Episode 6, Beat 048** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — Fantastic Four (1961) #288, page 19 — REED_PLEADS_PANEL — Reed urges the Beyonder to look beyond Doom's mortal form while the Beyonder holds Doom; Reed does not physically stand between them. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-288/REED_PLEADS_PANEL_p19.webp
+  - **Origin Episode 6, Beat 049** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — Fantastic Four (1961) #288, page 20 — REED_PLEADS_PANEL — Reed shouts No! and argues that the Beyonder cannot kill Doom. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-288/REED_PLEADS_PANEL_p20.webp
+  - **Origin Episode 6, Beat 050** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — Fantastic Four (1961) #288, page 22 — DOOM_RESTORED_PANEL — The Beyonder recreates Doom's true body and returns Doom's mind to it. — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1961-288/DOOM_RESTORED_PANEL_p22.webp
+  - **Origin Episode 6, Beat 051** (Handoff to Origin Episode 7) — Fantastic Four (1998) #54, page 21 — VALERIA_BIRTH_PANEL — Doctor Doom holds newborn Valeria. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1998-054/VALERIA_BIRTH_PANEL_p21.webp

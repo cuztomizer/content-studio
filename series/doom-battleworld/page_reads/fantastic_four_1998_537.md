@@ -6,7 +6,7 @@ Page numbers are those shown by the reader; the cover is page 1.
 
 ### Story starts on page 2
 - 2: Doom appears in person. Narration explains that he and his Doombots came to seize Thor's hammer, which crashed in Oklahoma six months earlier. Reed and Sue confront him in the ruins and ask how he got out of Hell.
-  - Quote: "YOU CAN'T BE HERE... WE LEFT YOU IN HELL, WITH NO WAY OUT." (Reed)
+  - Quote: "YOU CAN'T BE HERE... WE LEFT YOU IN HELL, WITH NO WAY..." (Reed)
   - Quote: "HOW... DID I GET OUT?" (Doom)
 - 3: Doom begins recounting his escape. In a flashback he is unmasked in Hell, his green cloak sweeping over a lava-filled chasm, and he faces a swarm of demons. He says he had lost his technology and his mystic armor was damaged.
   - Quote: "BEREFT OF MY TECHNOLOGY..." (Doom)
@@ -18,10 +18,10 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "--THERE IS DOOM ENOUGH FOR ALL!" (Doom)
 - 6: A huge blast interrupts the fight in Hell, and the demons realize the gods are dying. Doom stands in silhouette among them, watching a vision of Asgardians in their final battle.
   - Quote: "--THE GODS...ARE DYING." (demon)
-  - Quote: "I KNOW THESE FACES...THEY ARE ASGARDIANS... LOCKED IN A FINAL, PITCHED BATTLE... DYING...DYING..." (Doom)
+  - Quote: "I KNOW THESE FACES...THEY ARE ASGARDIANS... LOCKED IN A FINAL, PITCHED BATTLE..." (Doom)
 - 7: Doom recognizes Ragnarok, the death of the Nordic gods; an editor's note points to Thor #80–85. He sees that the battle is tearing the fabric of Hell, notices something moving through those dimensional tears beneath him, and leaps into the blinding energy as demons flee.
-  - Quote: "THE MAGNITUDE OF THEIR BATTLE IS ECHOING ACROSS CREATION...RENDING THE VERY FABRIC OF HELL ITSELF!" (Doom)
-  - Quote: "THERE! SOMETHING MOVES THROUGH THE TEARS IN HELL'S DIMENSIONAL PLANE...PASSING RIGHT BENEATH ME...NO TIME TO HESITATE." (Doom)
+  - Quote: "THE MAGNITUDE OF THEIR BATTLE IS ECHOING ACROSS CREATION...RENDING THE VERY FABRIC..." (Doom)
+  - Quote: "THERE! SOMETHING MOVES THROUGH THE TEARS IN HELL'S DIMENSIONAL PLANE...PASSING RIGHT BENEATH..." (Doom)
 - 8: Demons tumble through the collapsing rift while Doom rides the energy that is tearing at his flesh. Reaching into the light, he discovers that the object passing through the planes is Thor's hammer.
   - Quote: "...MUST FORCE MYSELF...TO MOVE WITH THE ENERGY...TO RIDE IT THROUGH--" (Doom)
   - Quote: "IT IS THE HAMMER OF THOR!" (Doom)
@@ -33,9 +33,9 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "--WOULD NOT BE VICTOR VON DOOM." (Doom)
 - 11: Doom kills the usurper with a crack, demands a bath and a new prime minister, and orders his frightened officials to locate the object that entered Earth's atmosphere ten nights earlier. He says those ten nights were spent recovering before his return to Latveria. The flashback ends with a caption repeating the question of how he escaped.
   - Quote: "I REQUIRE A BATH. ALSO A NEW PRIME MINISTER." (Doom)
-  - Quote: "OR THE NUMBER OF OPEN POSITIONS IN MY GOVERNMENT WILL GROW TO THREE." (Doom)
+  - Quote: "...THE NUMBER OF OPEN POSITIONS IN MY GOVERNMENT WILL GROW TO THREE." (Doom)
 - 12: Back in the present, the masked Doom refuses to tell Reed and Sue how he escaped and descends toward the hammer. Doombots close in on Reed and Sue until Ben crashes down among them and Johnny flies in overhead.
-  - Quote: "BECAUSE DOOM HAS COME TO CLAIM THAT WHICH SUMMONED HIM FROM THE DARKNESS... THAT WHICH IS HIS BY RIGHT..." (Doom)
+  - Quote: "...DOOM HAS COME TO CLAIM THAT WHICH SUMMONED HIM FROM THE DARKNESS..." (Doom)
   - Quote: "...AND SEVERELY OUT-NUMBERED." (Doom)
 - 13: Sue raises a force field while Reed hurls Ben into the crater, emphasizing that this is the real Doom. Ben lands in front of Doom just as Doom reaches the hammer.
   - Quote: "DOOM'S DOWN THERE, BEN...THE REAL DOOM...HE'S AFTER THOR'S HAMMER." (Reed)
@@ -52,13 +52,13 @@ Page numbers are those shown by the reader; the cover is page 1.
 - 18: The Fantastic Four recover from the blast under a starry sky; Reed calls to Ben, who says he feels like a toasted marshmallow. Ben starts to ask where Doom is, then spots something unusual.
   - Quote: "WELL. THERE'S SOMETHING YOU DON'T SEE EVERY DAY." (Ben)
 - 19: Doom kneels before Thor's hammer, unable to lift it, with his damaged gauntlet withdrawn. He explains that he briefly felt the power of Thor when Ragnarok tore through Hell and admits he was wrong to think that would be enough.
-  - Quote: "...FELT THE POWER OF THOR FOR JUST A MOMENT AS RAGNAROK TORE THROUGH HELL ITSELF." (Doom)
+  - Quote: "...FELT THE POWER OF THOR FOR JUST A MOMENT AS RAGNAROK TORE..." (Doom)
   - Quote: "--I WAS WRONG." (Doom)
 - 20: Doom abandons the hammer and boards his aircraft, which flies out of the crater. The exhausted Fantastic Four cannot pursue, and Reed does not know what the blast was.
   - Quote: "KEEP THE CURSED HAMMER... DOOM DOES NOT NEED IT." (Doom)
   - Quote: "LET IT BE...THOR'S TOMBSTONE!" (Doom)
 - 21: Doom is only mentioned. Reed guesses that touching the hammer woke it and that the blast may have been a signal; meanwhile Ben strains without success to lift the hammer.
-  - Quote: "DOOM SAID SOMETHING ABOUT HAVING BEEN TOUCHED BY THE POWER OF THE DYING ASGARDIANS WHILE HE WAS IN HELL." (Reed)
+  - Quote: "...BY THE POWER OF THE DYING ASGARDIANS WHILE HE WAS IN HELL." (Reed)
 - 22: Ben concludes that the hammer must belong to someone. The scene shifts to a rainy bus station, where a news report says the flash over Oklahoma caused a blackout across most of the state; a long-haired, bearded man in a cap buys a one-way bus ticket.
   - Quote: "BECAUSE AFTER ALL... IT HAS TA BELONG TA SOMEBODY." (Ben)
 - 23: Passengers board a bus bound for Oklahoma while the news reports explosions and thunder there. A long-haired blond passenger stands in the foreground; the bus then drives through a rainy city. The page carries the title and credits for "The Hammer Falls," part two.

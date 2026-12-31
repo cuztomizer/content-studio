@@ -1,0 +1,66 @@
+**Fantastic Four (1961) #288**
+URL: https://www.marvelcomicsapp.com/viewer/5429 — 23 pages total
+Page numbers are those shown by the reader; the cover is page 1.
+
+- 1: Cover (skipped). Doom faces the Beyonder while the Fantastic Four fight behind him; marked as a Secret Wars II issue.
+- 2: Splash page for "FULL CIRCLE," billed as "DOCTOR DOOM VERSUS THE BEYONDER!" Doom himself is absent. The Human Torch blasts robot guards outside the Latverian embassy, demanding his sister back.
+  - Quote: "YOU'VE GOT MY SISTER IN THERE, AND I WANT HER BACK!" (Johnny)
+- 3: Doom mentioned but absent. Johnny smashes more robots and enters the embassy searching for Sue. Inside he surprises the frightened Sarah MacArthur, whom he had mistaken for an enemy.
+  - Quote: "IN FACT, I'M KINDA SURPRISED TO SEE YOU BOZOS STILL IN ACTION... NOW THAT DOOM HIMSELF IS DEAD!" (Johnny)
+- 4: Sarah recaps the previous issue for Johnny. Flashbacks show Doom in Norm's body holding Peggy prisoner, making his costume, attacking the Latverian embassy, fighting Sue, and revealing himself.
+  - Quote: "THE TIME IS RIPE FOR ME TO STRIKE!" (Doom, in Norm's body)
+  - Quote: "HE WAS THE REAL DOCTOR DOOM!" (Sarah)
+- 5: Doom absent. Johnny is skeptical of Sarah's claim but lets her escape. Following the corridor she came from, he finds She-Hulk and the Wasp still fighting robots.
+  - Quote: "OH, POOR, POOR PEGGY! I LEFT HER ALL ALONE!" (Sarah)
+- 6: Reed joins the fight, and the heroes compare notes about Sue and the attacker, referred to as the Invincible Man. A close-up of Doom's iron mask appears as he addresses She-Hulk.
+  - Quote: "I ADMIRE YOUR POWER AND EXTRAORDINARY PERSONALITY, SHE-HULK. A PITY THAT OUR FIRST MEETING..." (Doom)
+- 7: Doom, now drawn in his full armor and green cloak, stuns Reed, Johnny, She-Hulk, and the Wasp with a concussion-ray weapon. She-Hulk resists longest before succumbing.
+  - Quote: "...SHALL ALSO BE OUR LAST!" (Doom)
+  - Quote: "MAGNIFICENT!" (Doom)
+- 8: Seated on a throne beside the bound Peggy, Doom explains the custom prison he prepared for each captive: a sphere for Reed and the Wasp, an energy cage for Sue, an inert fluid tank for Johnny, and invisible molecular lines for She-Hulk.
+  - Quote: "I DESIRE THAT YOU, MY OLDEST FOES, BE WITNESSES TO MY NEXT OPERATION--BEFORE YOU DIE." (Doom)
+  - Quote: "EACH PRISON HAS BEEN UNIQUELY PREPARED FOR YOU!" (Doom)
+- 9: She-Hulk cuts her arm on her invisible prison. When Reed doubts that this is the real Doom, Doom reveals Norm's face beneath his cloak and explains the mind transfer. Peggy begs Reed to help, angering Doom by praising Reed's brilliance.
+  - Quote: "WHAT YOU SAW WAS THE DEATH OF MY BODY. MY MIND SURVIVES..." (Doom)
+  - Quote: "...TRANSFERRED INTO THE BODY OF A BYSTANDER AT THE SITE OF MY \"DEATH.\"" (Doom)
+- 10: Unmasked, Doom lifts Peggy and threatens to kill her, saying he kept her alive only because she helped cover his absence. After Reed intervenes, he spares her and leads her to a pit of dark magical energy.
+  - Quote: "NO ONE IS MORE BRILLIANT THAN DOOM! NO ONE!" (Doom)
+  - Quote: "DOOM COMMANDS POWERS BEYOND HUMAN COMPREHENSION. ANCIENT POWERS. POWERS OUT OF DARKNESS AND LEGEND!" (Doom)
+- 11: Doom narrates a flashback: Terrax fused his armor, then Terrax's battle with the Silver Surfer sent an energy blast back onto Doom, destroying his body after he had escaped into another.
+  - Quote: "MY BODY, FOR I HAD ALREADY USED THE MIND TRANSFERENCE POWER TAUGHT TO ME BY THE ALIEN OVOIDS. USED IT TO ESCAPE INTO ANOTHER BODY." (Doom)
+  - Quote: "BUT MINE IS POWER OUTSIDE THE NARROW CONFINES OF SCIENCE." (Doom)
+- 12: In the embassy's deepest cellars, Doom uses black magic once conjured by his mother, the Flames of Falcoth, to gather the scattered particles of his body. Finding the flames insufficient, he recasts the spell to summon the greatest power in the universe, alarming the captives.
+  - Quote: "IT IS BENEATH THE DIGNITY OF THE RIGHTFUL MONARCH OF LATVERIA TO ALLOW HIS SPIRIT TO LONG RESIDE IN THE BODY OF A COMMONER!" (Doom)
+  - Quote: "HE HAS DRAWN TO THIS PLACE THE LIVING EMBODIMENT OF SUPREME POWER!" (Reed)
+- 13: Splash page. The angry Beyonder appears in white before Doom, who is still in Norm's body.
+  - Quote: "THE BEYONDER!!" (caption)
+  - Quote: "WHO HAS DARED BRING ME HERE?" (Beyonder)
+- 14: Doom demands obedience and blasts the Beyonder, who doubles over. Reed recalls that Doom once stole the Beyonder's power; the Beyonder does not recognize Doom in his new form.
+  - Quote: "HAVE A CARE, SLAVE! YOU WOULD DO WELL TO GUARD THE MANNER OF YOUR SPEECH IN THE PRESENCE OF YOUR MASTER!" (Doom)
+  - Quote: "IN FACT, IN THEIR LAST ENCOUNTER, DOOM WAS ACTUALLY ABLE TO STEAL THE BEYONDER'S POWER AND WIELD IT HIMSELF!" (Reed)
+- 15: The Beyonder brings Doom to his knees with a blast. Disillusioned by the darkness in humanity, he vows to end it, starting with Doom.
+  - Quote: "...BUT YOU MUST BE THE GREATEST FOOL IN THIS WORLD OF FOOLS!" (Beyonder)
+  - Quote: "I CAME SEEKING ENLIGHTENMENT, AND HAVE FOUND INSTEAD ONLY DESPAIR. I MEAN TO END IT. TO END IT FOREVER!" (Beyonder)
+- 16: Reed steps in to protest and is pulled out of his prison. The Beyonder still fails to recognize the kneeling Doom, and Reed wonders whether this is a different Beyonder.
+  - Quote: "WHY SHOULD I? BY HIS OWN WORDS, HE DOES NOT KNOW ME. CLEARLY, HE AND I HAVE NEVER MET." (Beyonder)
+  - Quote: "AND I KNOW THEM NOT." (Beyonder, asked to look at Doom's aura)
+- 17: Reed recounts the Secret Wars on Battleworld, including Doom stealing Galactus's power and attacking the Beyonder.
+  - Quote: "UNTIL ONE MAN, DRIVEN BY ANCIENT MADNESS, DARED TO TAKE FOR HIMSELF WHAT NO MERE HUMAN EVER WOULD--UNTIL DOCTOR DOOM STOLE THE NEARLY INFINITE POWER OF A LIVING FORCE OF NATURE, HE WHO IS CALLED GALACTUS..." (Reed)
+- 18: Reed continues: Doom used technology from Galactus to drain the Beyonder's power and was remade, but lost control. The Beyonder emerged from Klaw, reclaimed his power, and banished Doom and Klaw.
+  - Quote: "IN THAT MOMENT HE WAS REMADE... REBORN! HE RETURNED TO STAND AMONGST US SOMETHING VERY LIKE A GOD!" (Reed)
+  - Quote: "BUT A MAD GOD. INSANE HE HAD BEEN AS A HUMAN, MORTAL BEING. AND INSANE HE REMAINED." (Reed)
+- 19: The Beyonder chokes Doom. Reed explains that Norm's body disguises Doom's aura; looking deeper, the Beyonder recognizes Doom and seizes him by the throat.
+  - Quote: "YES!! IT IS HIM!! THE ONE WHO BESTED ME! HE WHO TREACHEROUSLY TORE MY BEING FROM ME EVEN AS I SOUGHT TO STUDY, TO AID HIM." (Beyonder)
+  - Quote: "I HAD THOUGHT TO BANISH HIM ACROSS THE REACHES OF TIME AND SPACE, BUT HE MUST HAVE CONFOUNDED MY DESIRE." (Beyonder)
+- 20: Reed stops the Beyonder, citing Norm McArthur's life. He deduces that the Doom who fought in the Secret Wars, whose body had been destroyed at that time, was taken from a future point; the Beyonder confirms this, so killing Doom now would create a paradox.
+  - Quote: "THAT IS CORRECT. I READ IN ALL YOUR MINDS THE MEMORY OF DOCTOR DOOM, BUT I COULD NOT FIND HIM ON YOUR TEMPORAL PLANE." (Beyonder)
+  - Quote: "SO I REACHED ACROSS THE CONTINUUM TO A SUITABLE FUTURE POINT, AND BROUGHT THAT DOCTOR DOOM TO THE WORLD I HAD CREATED FOR YOU." (Beyonder)
+- 21: Doom absent visually. Reed argues that killing Doom would break the time-loop the Beyonder created, and the Beyonder begins to concede.
+  - Quote: "WHEN YOU PLUCKED DOOM OUT OF HIS OWN FUTURE, YOU CREATED A TIME-LOOP! EVENTS THAT ALREADY EXIST IN THE PAST FOR US HAVE YET TO HAPPEN FOR HIM!" (Reed)
+  - Quote: "THUS IT MAY BE THAT EVEN I AM TIME'S CAPTIVE. THUS EVEN I MUST SURRENDER TO THIS POWER OF HISTORY OF WHICH YOU SPEAK." (Beyonder)
+- 22: The Beyonder recreates Doom's armored body, puts Doom's mind back into it, and restores Norm's own mind. He sends Doom back through time, without memory of this scene, to fight in the Secret Wars. Peggy embraces the restored Norm.
+  - Quote: "LET THE MIND OF VICTOR VON DOOM RE-ENTER HIS BODY, AS THE STRANGER'S MIND IS RETURNED TO HIS." (Beyonder)
+  - Quote: "THUS IS THE CIRCLE CLOSED. THUS IS HISTORY SATISFIED!" (Beyonder)
+- 23: The Beyonder vanishes, and Reed frees the others and hurries everyone out before Doom can reappear in the present. He explains that the banished Doom may return at any moment to fill the gap. The final image shows Doom's armored hand growing more solid in the empty cellar; next issue is "RIP WIDE THE SKY."
+  - Quote: "MAY WELL. THE BEYONDER MAY WELL HAVE CREATED A SELF-PERPETUATING CIRCLE IN TIME!" (Reed)
+  - Quote: "WHEN NEXT WE FACE VICTOR VON DOOM, IT WILL BE ON OUR TERMS, NOT HIS!" (Reed)

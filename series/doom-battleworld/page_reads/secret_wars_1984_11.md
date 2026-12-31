@@ -1,0 +1,69 @@
+**Secret Wars (1984) #11**
+URL: https://www.marvelcomicsapp.com/viewer/7110 — 27 pages total
+Page numbers are those shown by the reader; the cover is page 1.
+
+- 1: Cover (skipped). A glowing, unhooded Doom faces away from the reader as the heroes gather, under the caption "The Face of Doom".
+- 2: Title splash, "...AND DUST TO DUST!": Doom holds his removed mask and reveals his restored, handsome face, announcing that the Beyonder's power is now his.
+  - Quote: "THE BEYONDER IS DEAD--AND THE POWER WHICH ONCE WAS HIS IS NOW MINE! I, VICTOR VON DOOM, AM THE MIGHTIEST BEING IN THIS...OR ANY UNIVERSE!" (Doom)
+  - Quote: "I COULD DESTROY YOU ALL WITH BUT A THOUGHT--" (Doom)
+- 3: The heroes debate whether to attack; Spider-Man and Xavier sense no malice in Doom. A glowing Doom agrees to address them once, while the villains watch suspiciously from a distance.
+  - Quote: "LISTEN WELL, THEN...I SHALL SPEAK TO YOU BUT ONCE, FOR GREATER THINGS BECKON ME!" (Doom)
+- 4: Doom is absent. The villains complain that Doom has used them as pawns; the Lizard asks where Klaw is, and an enraged Molecule Man, who feels betrayed, threatens to kill Doom.
+  - Quote: "WHERE ISSS KLAW? KLAW WOULD KNOW WHAT TO DO!" (Lizard)
+  - Quote: "DO YOU HEAR ME, DOOM? THE MOLECULE MAN IS GOING TO KILL YOU!" (Molecule Man)
+- 5: Molecule Man hurls away a huge chunk of the planet to isolate Doom and attacks. Doom, again wearing his mask and cloak, calmly acknowledges Molecule Man's power and offers to show him how strong he really is.
+  - Quote: "INDEED, YOU ARE! MORE THAN YOU REALIZE! LET ME SHOW YOU!" (Doom)
+- 6: In a surreal cosmic space, Doom reveals the foundations of reality to Molecule Man and removes his self-imposed mental block, allowing him to control organic matter. Doom then flies away, and Molecule Man tells the other villains he will now lead them.
+  - Quote: "ALL THINGS, NOW, ARE KNOWN UNTO DOOM...AND THE SECRETS OF THE UNIVERSE HAVE BEEN LAID BARE TO ME!" (Doom)
+  - Quote: "I--I CAN CONTROL ORGANIC MOLECULES! I CAN DO...ANYTHING!" (Molecule Man)
+- 7: Doom is absent. Molecule Man creates a flying vehicle and takes the villains to Volcana's place. At the edge of space, the heroes regroup on the chunk of land Molecule Man launched and try to descend.
+  - Quote: "THIS IS NOTHING! WAIT'LL YOU SEE SOME OF THE OTHER THINGS I'M GOING TO DO NOW THAT I'M NOT AFRAID ANYMORE!" (Molecule Man)
+- 8: At the ruins of Doombase, Xavier reports he could not find Doom psychically. Captain America and Reed recap events, and Doom appears only in flashbacks: knocked down during the battle, facing the Beyonder, and unmasked after winning.
+  - Quote: "AND, APPARENTLY, HE WON! SOMEHOW HE KILLED THE BEYONDER--AND USURPED HIS POWER!" (Reed Richards)
+  - Quote: "AYE...AND NOW DOOM IS NIGH OMNIPOTENT!" (Thor)
+- 9: Doom is absent. In the transplanted Denver suburb, a red monster menaces civilians. The villains gather in Volcana's apartment; they want to go home, and Molecule Man promises to take them.
+  - Quote: "IF YOU WANT TO GO HOME, THEN GO HOME WE SHALL!" (Molecule Man)
+- 10: Doom is absent. A dome envelops the Denver suburb, which lifts away from the planet. Reed detects its departure and suspects Molecule Man; Spider-Woman worries about her friends there. Later, Colossus stays awake thinking of the woman he misses.
+  - Quote: "YES! IT APPEARS THAT THE SUBURB OF DENVER THE BEYONDER BROUGHT HERE...IS LEAVING--" (Reed Richards)
+- 11: Doom is not shown. Colossus leaves on a sky-sled to find his love, while an unidentified streak of light descends into Doombase and strikes the sleeping Hulk. Hulk then wanders past Spider-Woman in a trance.
+  - Quote: "HULK? HULK, WAKE UP!" (Spider-Woman)
+- 12: Doom is absent. Spider-Woman weaves a web of psionic force to restrain the entranced Hulk, but he struggles against it with great strength.
+  - Quote: "FOR SOMEONE WHO'S ASLEEP, HE'S A REGULAR SHERMAN TANK!" (Spider-Woman)
+- 13: Doom is absent; his former laboratory is named. Hulk knocks Spider-Woman down, and the mysterious yellow energy leaves him for her. Under another's control, she stalks through Doom's ruined lab, where Captain Marvel remains frozen as a glowing hologram.
+  - Quote: "HULK! HULK! COME ON, MAN, WAKE UP!" (Spider-Woman)
+- 14: Doom is not shown. Spider-Woman approaches Klaw's sleeping, disembodied head beside the machine Doom built from Klaw's body, and a brilliant light engulfs her. She later tells the heroes she saw Doom reassemble Klaw and take him and a restored Captain Marvel away; she has a buzzing in her head and points to something Doom left behind.
+  - Quote: "COMPOSED OF SOLIDIFIED SOUND ENERGY, KLAW IS UNDISCOMFITED BY DECAPITATION, AND DOZES PEACEFULLY..." (narration)
+  - Quote: "...I JUST WOKE UP HERE--JUST IN TIME TO SEE DOOM! HE CAME FOR KLAW!" (Spider-Woman)
+- 15: The heroes find a summons to the newly created Tower of Doom and see a towering golden spire that appears hundreds of miles high. Inside, unmasked Doom, still wearing his hood and aura, shows Klaw his temporary throne room; Klaw has a restored body.
+  - Quote: "YOU ARE SUMMONED TO THE TOWER OF DOOM AT DUSK TOMORROW." (Doom's written summons)
+  - Quote: "YES...HMM...ONCE I WOULD HAVE PROUDLY SAID "OF COURSE!" NOW...WELL...I AM NOT AS I ONCE WAS!" (Doctor Doom)
+- 16: Doom tells Klaw he will miss dreaming, then lies on a bed to contain his power and rest. His glow fades, and he orders Klaw to stand watch. Meanwhile, in the alien village, a massive silhouetted figure approaches the healer Zsaji.
+  - Quote: "NO! I DO NOT NEED SLEEP ANYMORE! ANY FURTHER--NONE--I DARE NOT SLEEP!" (Doctor Doom)
+  - Quote: "STAND WATCH, KLAW! I MUST NOT SLEEP!" (Doctor Doom)
+- 17: Doom is absent. Colossus brings Zsaji flowers and declares his love for her. Eighteen hours later at Doombase, the heroes gather to answer Doom's summons; several of them, including Thor and Magneto, mention bad dreams.
+  - Quote: "I LOVE YOU, ZSAJI!" (Colossus)
+- 18: Klaw welcomes the heroes to the tower and leads them to Doom, who stands glowing beside his throne, unmasked. Doom declares himself all-powerful and serene, above the desires that once drove him. He says he cannot undo all his past evil without disrupting reality, but can correct some recent wrongs.
+  - Quote: "NOW, I AM ALL-POWERFUL! I HAVE NOTHING TO PROVE TO LESSER CREATURES--AND NONE ARE MY EQUAL!" (Doctor Doom)
+  - Quote: "FOR AS ETERNITY IS TO YOU...I AM TO ETERNITY!" (Doctor Doom)
+- 19: Doom reconstructs Kang, whom he had previously disintegrated, and sends him back home. He says Galactus has been found by Nova and offers the heroes any wish to atone for their suffering. They refuse, and Doom dismisses them, threatening to destroy anyone who disturbs his coming ascension; Captain Marvel notices Spider-Woman staring at Klaw.
+  - Quote: "FIRST, I SHALL RESTORE ONE WHOM I HAD DISINTEGRATED!* ATOM BY ATOM I SHALL RE-CONSTRUCT HIM!" (Doctor Doom)
+  - Quote: "STATE YOUR DESIRE...ANYTHING! AND IT SHALL BE YOURS!" (Doctor Doom)
+- 20: Doom is not shown. The heroes find Spider-Woman missing, and Xavier says Doom's aura blocks his telepathy from probing the tower. Captain America goes back in alone and hears Klaw singing.
+  - Quote: "HMM...DOOM'S VERY AURA NEGATES MY TELEPATHIC POWERS--" (Professor X)
+- 21: Captain America surprises Doom, who is shirtless and unmasked among portraits of his mother. Doom sends Klaw to find the missing Spider-Woman and dresses in his armor while talking with Cap. Klaw is caught in a web as he searches.
+  - Quote: "THIS...WASN'T WHAT I EXPECTED FROM SOMEONE WHO HAS TRANSCENDED HUMANITY!" (Captain America)
+  - Quote: "VERY PERCEPTIVE, CAPTAIN..." (Doctor Doom, confirming the portraits are of his mother)
+- 22: The yellow energy passes from Spider-Woman into Klaw and sinks into his subconscious. Meanwhile, unmasked Doom tells Captain America he intends to free his mother from Mephisto and has lost interest in conquest. He explains that he keeps his power contained to avoid destroying worlds; Klaw returns confused, asking what is happening.
+  - Quote: "IT IS FOR YOUR PROTECTION THAT I KEEP THE POWER CONTAINED--CONSTANTLY BOTTLED UP INSIDE ME--" (Doctor Doom)
+  - Quote: "CONQUEST...DOMINION...THESE ARE THINGS WHICH NO LONGER HOLD MEANING FOR ME!" (Doctor Doom)
+- 23: Doom is absent. Spider-Woman returns with Captain America and says she remembers nothing and her headache is gone. Captain America tells Xavier to summon Colossus for an urgent decision; Colossus reluctantly leaves Zsaji, promising to return.
+  - Quote: "PROFESSOR X, SUMMON COLOSSUS, PLEASE! WE HAVE TO MAKE A DECISION WHICH AFFECTS ALL OF US...AND PERHAPS THE ENTIRE UNIVERSE!" (Captain America)
+- 24: Doom is not shown. At a council in Doombase, Captain America questions Doom's claim to have transcended human desire and points out that Doom's first act with the power was repairing his own face. Reed insists they must make Doom give up the power.
+  - Quote: "DOOM CLAIMS HE'S TRANSCENDED ALL HUMAN DESIRE! WHAT IF HE HASN'T?" (Captain America)
+  - Quote: "NO MATTER HOW ENLIGHTENED OR BENEVOLENT HE'S BECOME, FREEDOM TO DO WHAT DOOM ALLOWS IS NOT FREEDOM!" (Captain America)
+- 25: Doom is absent. One after another, the heroes, the X-Men, and Magneto agree to fight Doom before he goes too far.
+  - Quote: "WE'VE GOT TO MAKE A STAND BEFORE HE TAKES THIS SELF-APPOINTED DEITY STUFF TOO FAR!" (Wasp)
+- 26: Doom is absent. Colossus is the last to vote and hesitates, arguing that Doom now seems like a different being and that attacking him first would be wrong. Captain America says the vote must be unanimous and warns that Doom could annihilate them. Thinking of Zsaji, Colossus votes to fight.
+  - Quote: "HE SEEMS TO BE AN ENTIRELY DIFFERENT BEING THAN HE WAS BEFORE! IF WE STRIKE AT HIM UNPROVOKED, ARE WE NOT THE CRIMINALS?" (Colossus)
+  - Quote: "I SAY YES...WE FIGHT!" (Colossus)
+- 27: Full-page cliffhanger. A huge yellow and red energy explosion tears through the landscape, with figures apparently blasted apart at its base. Neither Doom nor anyone else is identifiable. Ends with "TO BE CONTINUED...?"

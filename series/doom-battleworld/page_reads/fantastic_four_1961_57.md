@@ -1,0 +1,51 @@
+**Fantastic Four (1961) #57**
+URL: https://www.marvelcomicsapp.com/viewer/4982 — 23 pages total
+Page numbers are those shown by the reader; the cover is page 1.
+
+- 1: Cover (skipped). "Enter... Doctor Doom!" shows Doom's giant hooded face with the Fantastic Four, the Silver Surfer, and Ben Grimm in human form around him.
+- 2: Doom absent. Splash page for "Enter... Dr. Doom!" by Stan Lee and Jack Kirby: Reed, Sue, and the Thing are lured to a state prison by a false report and find the guards unconscious as Sandman attacks.
+  - Quote: "BEN! SUE! LOOK SHARP! THE GUARDS ARE UNCONSCIOUS! WHEN WE ANSWERED THE CALL TO COME TO STATE PRISON, WE FELL INTO A TRAP!" (Reed)
+- 3: Doom absent. Sandman overwhelms the trio with a sandstorm, slips through the Thing's grasp, and hardens his body to punch him. He then turns toward Reed, calling him an easier target.
+  - Quote: "BUT, I AIN'T GONNA WASTE MY TIME WALKIN' NOW! NOT WHEN YOU'RE AN EASIER TARGET, RICHARDS!" (Sandman)
+- 4: Doom absent. Sandman escapes through an air duct while Reed wrestles the disguised Wizard. Guards seize the Wizard, who gloats that he planned to get Sandman outside to free him.
+  - Quote: "THIS WAS HOW I PLANNED TO PUT MY POWERFUL PARTNER TO WORK! IT'S ONLY A MATTER OF TIME BEFORE HE RETURNS FOR ME!" (the Wizard)
+- 5: Doom is present only through his castle and message. The Wizard explains how he obtained chloroform capsules, and Sue worries about the team's recurring dangers. In Latveria, a missile from Doom's royal castle delivers a royal summons to the Silver Surfer, who sets off for the castle.
+  - Quote: "Know Ye by all these presents-- We take delight in your valor -- and extend our welcome to thee -- and invite thee -- immediately to this castle -- by Royal Command -- Doom" (summons)
+- 6: Doom meets the Silver Surfer in his castle and pretends to be a humble servant of his people. He asks about the Surfer's board, which the Surfer says is made of indestructible cosmic energy.
+  - Quote: "IT IS YOU I WISH TO LEARN ABOUT! FOR POWER HAS EVER BEEN MY GOD-- AND, IN ALL THE UNIVERSE, THERE CAN BE NO GREATER TRUTH THAN-- KNOWLEDGE IS POWER!" (Doom)
+  - Quote: "I AM BUT A HUMBLE SERVANT OF MY PEOPLE!" (Doom)
+- 7: Doom present. Awed by cosmic energy, Doom asks the Surfer to create a weapon; the Surfer forms one molecule by molecule, and Doom's gentle tap on a wall brings down the entire tower room.
+  - Quote: "COSMIC ENERGY! BUT--THERE IS NOTHING TO EQUAL IT--NOT ANYWHERE ON EARTH!" (Doom)
+  - Quote: "LET US CONSIDER SOMETHING AS SIMPLE AS A WEAPON! CAN YOU CREATE A WEAPON WHICH WILL EMPLOY COSMIC ENERGY?" (Doom)
+- 8: Doom present. The Surfer destroys the weapon, fearing Earthlings would misuse it; Doom redirects him to other wonders in the castle. In New York, Ben searches for Sandman while Reed and Sue monitor him.
+  - Quote: "WITH A WEAPON SUCH AS THIS, I COULD CONTROL THE WORLD!" (Doom)
+  - Quote: "FOLLOW ME, MY FRIEND FROM THE COSMOS!" (Doom)
+- 9: Doom absent. Sandman breaks into Reed's lab to steal equipment for the Wizard and grabs Sue; Reed frees her as a spinning disc, and Sandman reforms and swings at Reed, who dodges.
+- 10: Doom absent. Sue traps Sandman in her force field; when she drops it, Reed grabs an electro-gun and fires at Sandman while Sue goes to alert the police.
+- 11: Doom absent. Sandman reflects the electrified sand at Reed, slips into the advanced equipment storage room and locks it; five minutes later he is gone with stolen equipment intended for the Wizard.
+- 12: Doom present. Full-page panel: Doom shows the Silver Surfer his secret Latverian workshop filled with machinery, workers and robots; the Surfer senses a destructive purpose.
+  - Quote: "IT IS ONE OF THE MOST CLOSELY-GUARDED INSTALLATIONS IN EXISTENCE!" (Doom)
+  - Quote: "THOUGH MUCH OF THIS IS STRANGE TO ME, I SENSE THAT YOUR PURPOSE IS ONE OF WORLD-WIDE DESTRUCTION!" (Silver Surfer)
+- 13: Doom present. Doom claims his giant "Pacifier" robot fights for peace and justice, and insists he is a gentle monarch; when a worker stumbles into him, Doom strikes him and the worker begs not to receive the ultimate punishment.
+  - Quote: "ACTUALLY, I AM THE GENTLEST, THE MOST UNAMBITIOUS OF MONARCHS!" (Doom)
+  - Quote: "WORTHLESS, INSUFFERABLE CLOD! DO YOU KNOW WHAT THIS MEANS?!" (Doom)
+- 14: Doom present. Noticing the Surfer watching, Doom pretends to forgive the worker; he then distracts the Surfer with a view of space while attendants strap an apparatus onto Doom.
+  - Quote: "IT WORKED! I KNEW HOW HE MUST MISS THE DEEPS OF SPACE! I KNEW THIS SCENE WOULD HOLD HIM ENTRANCED!" (Doom, thought)
+  - Quote: "NOW TURN, SILVER SURFER! TURN--AND PREPARE TO MEET YOUR FATE!" (Doom)
+- 15: Doom present. Inductors clamp onto the Silver Surfer's head and transfer his cosmic power to Doom, who then orders the Surfer released.
+  - Quote: "THE FINAL, MOST POWERFUL RELEASE OF ENERGY--THE LAST COSMIC INTERCHANGE FROM THE SILVER SURFER-- TO DOCTOR DOOM!" (Doom)
+  - Quote: "RELEASE THE SILVER SURFER! HE CAN MENACE US NO LONGER!" (Doom)
+- 16: Doom present. Full-page panel: Doom, crackling with stolen cosmic energy, towers over the collapsed Silver Surfer and boasts that he could challenge Galactus.
+  - Quote: "NOW, IT IS I WHO POSSESS THE COSMIC POWER WHICH ONCE WAS HIS!" (Doom)
+  - Quote: "NOW LET MANKIND BEWARE--FOR DOCTOR DOOM HAS ATTAINED POWER WITHOUT LIMIT--POWER ENOUGH TO CHALLENGE GALACTUS HIMSELF!" (Doom)
+- 17: Doom absent. Searching for Crystal, Johnny and Wyatt are teleported by Lockjaw to a primitive world full of giant creatures; Wyatt tries to make Lockjaw obey a spoken command.
+- 18: Doom absent. Lockjaw teleports Johnny and Wyatt away just before the creatures reach them. Meanwhile the Inhumans, still trapped behind a negative barrier, watch over the unconscious Black Bolt, who begins breathing more strongly.
+- 19: Doom absent. Black Bolt's powers return; Maximus arrives and reveals that Black Bolt could speak and free the Inhumans, stirring discord among them.
+- 20: Doom present. Terrified Latverian villagers flee as Doom, having taken the Silver Surfer's board, flies glowing through the sky and claims the world.
+  - Quote: "ALL THE POWER OF THE SILVER SURFER NOW IS MINE!" (Doom)
+  - Quote: "THE WORLD ITSELF BELONGS TO-- DOCTOR DOOM!" (Doom)
+- 21: Doom present. Doom races across the sky on the Silver Surfer's board, blasting the landscape, while Latverians fear for humanity's fate. The Fantastic Four remain unaware of the danger; Sue senses something horrible ahead. The story ends with a teaser, "NEXT: THE F.F.-- DEFEATED!"
+  - Quote: "FLEE, YOU MORTAL FOOLS! FLEE BEFORE THE MATCHLESS MIGHT, THE AWESOME MAJESTY OF THE NEW MASTER OF ALL MANKIND!" (Doom)
+  - Quote: "REED, I HAVE SUCH A STRANGE FEELING--AS THOUGH SOMETHING HORRIBLE LIES JUST AHEAD OF US!" (Sue)
+- 22: Fantastic Four Fan Page (readers' letters) and Merry Marvel Marching Society ad; skipped.
+- 23: Continuation of the readers' letters page; skipped.

@@ -43,41 +43,41 @@ Old source: `ep01_doom/beats.json` (124 beats). **123 of 124** old beats are car
 | b036 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #6 | 16 | Origin Episode 1 | b102 | on-box page locked from V&A capture_map.jsonl (p. 16) |
 | b037 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #6 | 22 | Origin Episode 1 | b104 | on-box page locked from V&A capture_map.jsonl (p. 22) |
 | b038 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #57 | 6 | Origin Episode 6 | b003 | wording fix ('Four years later' became 'In nineteen sixty-six'); on-box page locked |
-| b039 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #57 | 15 | Origin Episode 6 | b007 | on-box page locked from V&A capture_map.jsonl (p. 15) |
-| b040 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #58 | 21 | Origin Episode 6 | b010 | on-box page locked from V&A capture_map.jsonl (p. 21) |
-| b041 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #60 | 21 | Origin Episode 6 | b015 | on-box page locked from V&A capture_map.jsonl (p. 21) |
-| b042 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #60 | 21 | Origin Episode 6 | b018 | unavailable original scene; rewritten for Fantastic Four (1961) #60 p. 21 (on box) |
-| b043 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #149 | 19 | Origin Episode 3 | b011 | on-box page locked from V&A capture_map.jsonl (p. 19) |
-| b044 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #149 | 23 | Origin Episode 3 | b017 | on-box page locked from V&A capture_map.jsonl (p. 23) |
-| b045 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 7 | Origin Episode 3 | b025 | on-box page locked from V&A capture_map.jsonl (p. 7) |
-| b046 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 20 | Origin Episode 3 | b032 | on-box page locked from V&A capture_map.jsonl (p. 20) |
-| b047 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 25 | Origin Episode 3 | b042 | on-box page locked from V&A capture_map.jsonl (p. 25) |
-| b048 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 21 | Origin Episode 3 | b035 | on-box page locked from V&A capture_map.jsonl (p. 21) |
-| b049 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #249 | 24 | Origin Episode 3 | b053 | on-box page locked from V&A capture_map.jsonl (p. 24) |
-| b050 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 7 | Origin Episode 3 | b056 | on-box page locked from V&A capture_map.jsonl (p. 7) |
-| b051 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 28 | Origin Episode 3 | b065 | on-box page locked from V&A capture_map.jsonl (p. 28) |
-| b052 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 36 | Origin Episode 3 | b068 | on-box page locked from V&A capture_map.jsonl (p. 36) |
-| b053 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #200 | 35 | Origin Episode 5 | b044 | on-box page locked from V&A capture_map.jsonl (p. 35) |
-| b054 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 5 | Origin Episode 5 | b054 | on-box page locked from V&A capture_map.jsonl (p. 5) |
-| b055 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 9 | Origin Episode 5 | b056 | on-box page locked from V&A capture_map.jsonl (p. 9) |
-| b056 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 21 | Origin Episode 5 | b058 | on-box page locked from V&A capture_map.jsonl (p. 21) |
-| b057 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #258 | 12 | Origin Episode 5 | b060 | on-box page locked from V&A capture_map.jsonl (p. 12) |
-| b058 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | 11 | Origin Episode 6 | b020 | on-box page locked from V&A capture_map.jsonl (p. 11) |
-| b059 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | 20 | Origin Episode 6 | b023 | on-box page locked from V&A capture_map.jsonl (p. 20) |
-| b060 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | 21 | Origin Episode 6 | b025 | on-box page locked from V&A capture_map.jsonl (p. 21) |
-| b061 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | 21 | Origin Episode 6 | b027 | unavailable original scene; rewritten for Marvel Super Heroes Secret Wars (1984) #1 p. 21 (on box) |
-| b062 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #4 | 13 | Origin Episode 6 | b030 | on-box page locked from V&A capture_map.jsonl (p. 13) |
-| b063 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #10 | 27 | Origin Episode 6 | b037 | on-box page locked from V&A capture_map.jsonl (p. 27) |
-| b064 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #11 | 19 | Origin Episode 6 | b046 | on-box page locked from V&A capture_map.jsonl (p. 19) |
-| b065 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #11 | 27 | Origin Episode 6 | b042 | on-box page locked from V&A capture_map.jsonl (p. 27) |
-| b066 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #12 | 33 | Origin Episode 6 | b051 | on-box page locked from V&A capture_map.jsonl (p. 33) |
-| b067 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 7 | Origin Episode 5 | b063 | on-box page locked from V&A capture_map.jsonl (p. 7) |
-| b068 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 19 | Origin Episode 5 | b065 | on-box page locked from V&A capture_map.jsonl (p. 19) |
-| b069 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 24 | Origin Episode 5 | b068 | on-box page locked from V&A capture_map.jsonl (p. 24) |
-| b070 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 26 | Origin Episode 5 | b070 | on-box page locked from V&A capture_map.jsonl (p. 26) |
-| b071 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 30 | Origin Episode 5 | b073 | on-box page locked from V&A capture_map.jsonl (p. 30) |
-| b072 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 60 | Origin Episode 5 | b077 | on-box page locked from V&A capture_map.jsonl (p. 60) |
-| b073 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 62 | Origin Episode 5 | b079 | on-box page locked from V&A capture_map.jsonl (p. 62) |
+| b039 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #57 | 15 | Origin Episode 6 | b005 | on-box page locked from V&A capture_map.jsonl (p. 15) |
+| b040 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #58 | 21 | Origin Episode 6 | b008 | on-box page locked from V&A capture_map.jsonl (p. 21) |
+| b041 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #60 | 21 | Origin Episode 6 | b012 | on-box page locked from V&A capture_map.jsonl (p. 21) |
+| b042 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #60 | 21 | Origin Episode 6 | b015 | unavailable original scene; rewritten for Fantastic Four (1961) #60 p. 21 (on box) |
+| b043 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #149 | 19 | Origin Episode 3 | b016 | on-box page locked from V&A capture_map.jsonl (p. 19) |
+| b044 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #149 | 23 | Origin Episode 3 | b024 | on-box page locked from V&A capture_map.jsonl (p. 23) |
+| b045 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 7 | Origin Episode 3 | b033 | on-box page locked from V&A capture_map.jsonl (p. 7) |
+| b046 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 20 | Origin Episode 3 | b045 | on-box page locked from V&A capture_map.jsonl (p. 20) |
+| b047 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 25 | Origin Episode 3 | b056 | on-box page locked from V&A capture_map.jsonl (p. 25) |
+| b048 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 21 | Origin Episode 3 | b048 | on-box page locked from V&A capture_map.jsonl (p. 21) |
+| b049 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #249 | 24 | Origin Episode 3 | b079 | on-box page locked from V&A capture_map.jsonl (p. 24) |
+| b050 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 7 | Origin Episode 3 | b084 | on-box page locked from V&A capture_map.jsonl (p. 7) |
+| b051 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 28 | Origin Episode 3 | b098 | on-box page locked from V&A capture_map.jsonl (p. 28) |
+| b052 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 36 | Origin Episode 3 | b105 | on-box page locked from V&A capture_map.jsonl (p. 36) |
+| b053 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #200 | 35 | Origin Episode 5 | b026, b027 | on-box page locked from V&A capture_map.jsonl (p. 35); renumbered after the review reorder |
+| b054 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 5 | Origin Episode 5 | b028, b029 | on-box page locked from V&A capture_map.jsonl (p. 5); renumbered after the review reorder |
+| b055 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 9 | Origin Episode 5 | b031, b032 | on-box page locked from V&A capture_map.jsonl (p. 9); renumbered after the review reorder |
+| b056 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 21 | Origin Episode 5 | b033 | on-box page locked from V&A capture_map.jsonl (p. 21); renumbered after the review reorder |
+| b057 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #258 | 12 | Origin Episode 5 | — | dropped from Origin Episode 5; Fantastic Four (1961) #258 p. 12 is Origin Episode 8 b019 |
+| b058 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | 11 | Origin Episode 6 | b017 | on-box page locked from V&A capture_map.jsonl (p. 11) |
+| b059 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | 20 | Origin Episode 6 | b021 | on-box page locked from V&A capture_map.jsonl (p. 20) |
+| b060 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | 21 | Origin Episode 6 | b022 | on-box page locked from V&A capture_map.jsonl (p. 21) |
+| b061 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | 21 | Origin Episode 6 | b023 | unavailable original scene; rewritten for Marvel Super Heroes Secret Wars (1984) #1 p. 21 (on box) |
+| b062 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #4 | 13 | Origin Episode 6 | b025 | on-box page locked from V&A capture_map.jsonl (p. 13) |
+| b063 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #10 | 27 | Origin Episode 6 | b032 | on-box page locked from V&A capture_map.jsonl (p. 27) |
+| b064 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #11 | 19 | Origin Episode 6 | b036 | on-box page locked from V&A capture_map.jsonl (p. 19) |
+| b065 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #11 | 27 | Origin Episode 6 | b039 | on-box page locked from V&A capture_map.jsonl (p. 27) |
+| b066 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #12 | 33 | Origin Episode 6 | b041 | on-box page locked from V&A capture_map.jsonl (p. 33) |
+| b067 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 7 | Origin Episode 5 | b034 | on-box page locked from V&A capture_map.jsonl (p. 7); renumbered after the review reorder |
+| b068 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 19 | Origin Episode 5 | b036, b037, b038 | on-box page locked from V&A capture_map.jsonl (p. 19); renumbered after the review reorder |
+| b069 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 24 | Origin Episode 5 | b039 | on-box page locked from V&A capture_map.jsonl (p. 24); renumbered after the review reorder |
+| b070 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 26 | Origin Episode 5 | b002, b041 | on-box page locked from V&A capture_map.jsonl (p. 26); renumbered after the review reorder |
+| b071 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 30 | Origin Episode 5 | b044 | on-box page locked from V&A capture_map.jsonl (p. 30); renumbered after the review reorder |
+| b072 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 60 | Origin Episode 5 | b047, b048 | on-box page locked from V&A capture_map.jsonl (p. 60); renumbered after the review reorder |
+| b073 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 62 | Origin Episode 5 | b050 | on-box page locked from V&A capture_map.jsonl (p. 62); renumbered after the review reorder |
 | b074 | Chapter 8: Triumph and Torment — The Descent Into Hell | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | 21 | Origin Episode 2 | b022 | on-box page locked from V&A capture_map.jsonl (p. 21) |
 | b075 | Chapter 8: Triumph and Torment — The Descent Into Hell | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | 28 | Origin Episode 2 | b032 | on-box page locked from V&A capture_map.jsonl (p. 28) |
 | b076 | Chapter 8: Triumph and Torment — The Descent Into Hell | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | 29 | Origin Episode 2 | b034 | on-box page locked from V&A capture_map.jsonl (p. 29) |
@@ -85,11 +85,11 @@ Old source: `ep01_doom/beats.json` (124 beats). **123 of 124** old beats are car
 | b078 | Chapter 8: Triumph and Torment — The Descent Into Hell | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | 64 | Origin Episode 2 | b067 | on-box page locked from V&A capture_map.jsonl (p. 64) |
 | b079 | Chapter 8: Triumph and Torment — The Descent Into Hell | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | 77 | Origin Episode 2 | b085 | on-box page locked from V&A capture_map.jsonl (p. 77) |
 | b080 | Chapter 8: Triumph and Torment — The Descent Into Hell | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | 80 | Origin Episode 2 | b094 | canon fix: softened to reflect that the comic leaves Doom's intent open; on-box page locked from V&A capture_map.jsonl (p. 80) |
-| b081 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1998) #54 | 21 | Origin Episode 7 | b005 | on-box page locked from V&A capture_map.jsonl (p. 21) |
-| b082 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1998) #67 | 23 | Origin Episode 7 | b013 | on-box page locked from V&A capture_map.jsonl (p. 23) |
-| b083 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #500 | 35 | Origin Episode 7 | b024 | on-box page locked from V&A capture_map.jsonl (p. 35) |
-| b084 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #500 | 38 | Origin Episode 7 | b030 | on-box page locked from V&A capture_map.jsonl (p. 38) |
-| b085 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #611 | 21 | Origin Episode 8 | b061 | unavailable original scene; replaced with later Doom and Valeria scene from Fantastic Four (1961) #611 p. 21 (on box) |
+| b081 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1998) #54 | 21 | Origin Episode 7 | b011 | on-box page locked from V&A capture_map.jsonl (p. 21) |
+| b082 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1998) #67 | 23 | Origin Episode 7 | b026 | on-box page locked from V&A capture_map.jsonl (p. 23) |
+| b083 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #500 | 35 | Origin Episode 7 | b081 | on-box page locked from V&A capture_map.jsonl (p. 35) |
+| b084 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #500 | 38 | Origin Episode 7 | b083 | on-box page locked from V&A capture_map.jsonl (p. 38) |
+| b085 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #611 | 21 | Origin Episode 8 | b053 | unavailable original scene; replaced with later Doom and Valeria scene from Fantastic Four (1961) #611 p. 21 (on box) |
 | b086 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #2 | 24 | Episode 11 (Side Quest) | b013 | on-box page locked from V&A capture_map.jsonl (p. 24) |
 | b087 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #3 | 23 | Episode 11 (Side Quest) | b018 | on-box page locked from V&A capture_map.jsonl (p. 23) |
 | b088 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #4 | 14 | Episode 11 (Side Quest) | b026 | on-box page locked from V&A capture_map.jsonl (p. 14) |
@@ -104,10 +104,10 @@ Old source: `ep01_doom/beats.json` (124 beats). **123 of 124** old beats are car
 | b097 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #8 | 20 | Episode 11 (Side Quest) | b064 | on-box page locked from V&A capture_map.jsonl (p. 20) |
 | b098 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #600 | 12 | Origin Episode 8 | dropped | removed from Chapter 7 because Fantastic Four (1961) #600 p. 12, Kristoff on the throne at Castle Doom, sat between the dungeon and the rescue; page shows Kristoff, not Doom's damaged mind |
 | b099 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #258 | 12 | Origin Episode 8 | b019 | unavailable original scene; rewritten for Fantastic Four (1961) #258 p. 12 (on box) |
-| b100 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 3 | Origin Episode 8 | b049 | legacy recapture locked to Fantastic Four (1961) #611 p. 3 |
-| b101 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 5 | Origin Episode 8 | b052 | on-box page locked from V&A capture_map.jsonl (p. 5) |
-| b102 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 15 | Origin Episode 8 | b055 | on-box page locked from V&A capture_map.jsonl (p. 15) |
-| b103 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 21 | Origin Episode 8 | b062 | on-box page locked from V&A capture_map.jsonl (p. 21) |
+| b100 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 3 | Origin Episode 8 | b041 | legacy recapture locked to Fantastic Four (1961) #611 p. 3 |
+| b101 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 5 | Origin Episode 8 | b045 | on-box page locked from V&A capture_map.jsonl (p. 5) |
+| b102 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 15 | Origin Episode 8 | b048 | on-box page locked from V&A capture_map.jsonl (p. 15) |
+| b103 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 21 | Origin Episode 8 | b054 | on-box page locked from V&A capture_map.jsonl (p. 21) |
 | b104 | Chapter 11: Doomworld and the Incursions | New Avengers (2013) #6 | 14 | Origin Episode 9 | b003 | unavailable original scene; replaced with earlier Incursion from New Avengers (2013) #6 p. 14 (capture needed) |
 | b105 | Chapter 11: Doomworld and the Incursions | New Avengers (2013) #31 | 22 | Origin Episode 9 | b096 | New Avengers (2013) #31 p. 22 full-page reveal; existing on-box capture retained |
 | b106 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 10 | Origin Episode 9 | b044 | kept unchanged |
