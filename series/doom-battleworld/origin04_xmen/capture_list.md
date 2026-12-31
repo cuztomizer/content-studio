@@ -1,162 +1,94 @@
 # Origin Episode 4 Capture List — Doctor Doom vs the X-Men
 
 - **Status:** fully narrated
-- **Total beats:** 108 (previously 39)
-- **Needs capture:** 108 (+69 newly appended)
-- **On box:** 0
-- **One page per beat:** Every beat below needs one captured page from marvelcomicsapp.com. Existing capture requests preserved; new beats appended.
+- **Total beats:** 85
+- **On box:** 84
+- **Needs capture:** 1
+- **One page per beat:** Every beat uses one page from marvelcomicsapp.com.
+- Avengers (1999) #1 1/2 is listed on the app as Avengers (1963) #1.5.
 
-## Uncanny X-Men (1963) #146 (15 beats)
-  - **Beat 001** (Cold Open) [existing]: XMEN_TRAPS_PANEL — The X-Men caught in Doom's death traps — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 020** (Chapter 1: Kidnapped at the Ballet) [existing]: XMEN_CAPTURED_PANEL — The X-Men captured inside Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 022** (Chapter 2: Murderworld Inside Castle Doom) [existing]: DOOM_ARCADE_BARGAIN_PANEL — Doctor Doom looking down at his captured X-Men inside custom-built chambers — framing: full_page — page: TBD_PAGE_PASS
-  - **Beat 023** (Chapter 2: Murderworld Inside Castle Doom) [existing]: NIGHTCRAWLER_BOX_PANEL — Nightcrawler trapped inside a smooth, featureless dark cube with no landmarks — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 024** (Chapter 2: Murderworld Inside Castle Doom) [existing]: COLOSSUS_PEAK_PANEL — Colossus standing on a tiny mountain peak above a rising whirlpool as lasers lock onto his metal skin — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 025** (Chapter 2: Murderworld Inside Castle Doom) [existing]: WOLVERINE_TRAP_PANEL — Wolverine snarling inside a lethal mechanical chamber designed to shred him — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 026** (Chapter 2: Murderworld Inside Castle Doom) [appended]: NIGHTCRAWLER_PANIC_PANEL — Nightcrawler pressing his blue hands against the seamless dark walls, unable to judge distance — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 027** (Chapter 2: Murderworld Inside Castle Doom) [appended]: COLOSSUS_WATER_PANEL — Freezing water churning up to Piotr Rasputin's chest as red laser sights trace his shoulders — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 028** (Chapter 2: Murderworld Inside Castle Doom) [appended]: ARCADE_WATCHING_PANEL — Arcade staring nervously at Castle Doom's monitors, stunned by Doom's cold precision — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 029** (Chapter 2: Murderworld Inside Castle Doom) [existing]: STORM_SHELL_WEATHER_PANEL — Storm trapped in the metal shell amid violent weather — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 030** (Chapter 2: Murderworld Inside Castle Doom) [existing]: STORM_CHROME_STATUE_PANEL — Storm frozen from head to toe inside a gleaming silver chrome shell — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 031** (Chapter 2: Murderworld Inside Castle Doom) [existing]: STORM_PANIC_PANEL — Inside Storm's mind, memories of buried rubble triggering raw claustrophobic terror — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 032** (Chapter 2: Murderworld Inside Castle Doom) [existing]: STORM_CLOUDS_GATHER_PANEL — Black storm clouds violently twisting above Castle Doom's spires — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 033** (Chapter 2: Murderworld Inside Castle Doom) [existing]: DOOM_MONITORS_PANEL — Doom watching the barometric gauges spike across Castle Doom's control room — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 034** (Chapter 2: Murderworld Inside Castle Doom) [appended]: CHROME_HEARTBEAT_PANEL — Extreme close-up of Storm's terrified eyes frozen beneath gleaming metal — framing: zoom — page: TBD_PAGE_PASS
-
-## Uncanny X-Men (1963) #145 (19 beats)
-  - **Beat 002** (Cold Open) [existing]: STORM_SHELL_PANEL — Storm sealed inside a metal shell — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 003** (Cold Open) [existing]: DOOM_HOST_PANEL — Doom receiving the X-Men in his castle — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 004** (Chapter 1: Kidnapped at the Ballet) [existing]: DOOM_THRONE_PANEL — Doom seated on his throne — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 005** (Chapter 1: Kidnapped at the Ballet) [existing]: DOOM_STORM_PANEL — Doom speaking with Storm — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 006** (Chapter 1: Kidnapped at the Ballet) [existing]: ARCADE_CAPTURED_PANEL — Arcade held prisoner by Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 007** (Chapter 1: Kidnapped at the Ballet) [existing]: ROYAL_BALLET_BOX_PANEL — Ororo Munroe and Stevie Hunter seated in a velvet theater box watching Britain's Royal Ballet — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 008** (Chapter 1: Kidnapped at the Ballet) [existing]: MISS_LOCKE_POISON_PANEL — Miss Locke pressing a gloved hand against Ororo and Stevie with a lethal contact toxin — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 009** (Chapter 1: Kidnapped at the Ballet) [existing]: MISS_LOCKE_PANEL — Miss Locke pleading with the X-Men — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 010** (Chapter 1: Kidnapped at the Ballet) [existing]: ARCADE_TRUCK_PANEL — Arcade captured by Doom's forces after trying to play a deadly game with Latveria's monarch — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 011** (Chapter 1: Kidnapped at the Ballet) [appended]: ARCADE_CELL_PANEL — Arcade shivering in a stone cell beneath Castle Doom as Doom looks down on him — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 012** (Chapter 1: Kidnapped at the Ballet) [appended]: CYCLOPS_BRIEFING_PANEL — Cyclops and the X-Men grimly preparing aboard the Blackbird as Stevie lies poisoned — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 013** (Chapter 1: Kidnapped at the Ballet) [existing]: XMEN_LATVERIA_FLIGHT_PANEL — The X-Men approaching Castle Doom's jagged mountain towers in the Blackbird — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 014** (Chapter 1: Kidnapped at the Ballet) [existing]: PRIVATE_DINNER_PANEL — Doom hosting Storm at a private dinner — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 015** (Chapter 1: Kidnapped at the Ballet) [existing]: DOOM_STORM_DINNER_PANEL — Doctor Doom seated across a candlelit banquet table from Storm, offering courtly charm — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 016** (Chapter 1: Kidnapped at the Ballet) [existing]: STORM_WARY_PANEL — Storm watching Doom's iron mask across the table, sensing danger beneath the politeness — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 017** (Chapter 1: Kidnapped at the Ballet) [appended]: DOOM_PHILOSOPHY_PANEL — Doom raising a silver goblet across the table while debating order and freedom with Storm — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 018** (Chapter 1: Kidnapped at the Ballet) [appended]: DOOM_RISES_PANEL — Doctor Doom rising slowly from the banquet table as concealed shutters lock the room — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 019** (Chapter 1: Kidnapped at the Ballet) [existing]: XMEN_INFILTRATION_PANEL — Wolverine, Nightcrawler, and Colossus creeping through Castle Doom's stone corridors — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 021** (Chapter 1: Kidnapped at the Ballet) [existing]: TRAP_SPRUNG_PANEL — Steel shutters slamming down over the X-Men as knockout gas floods the hall — framing: zoom — page: TBD_PAGE_PASS
-
-## Uncanny X-Men (1963) #147 (17 beats)
-  - **Beat 035** (Chapter 3: Rogue Storm) [existing]: NIGHTCRAWLER_BLIND_BAMF_PANEL — Nightcrawler materializing high in the open sky above Castle Doom — framing: full_page — page: TBD_PAGE_PASS
-  - **Beat 036** (Chapter 3: Rogue Storm) [existing]: NIGHTCRAWLER_SKYDIVE_PANEL — Nightcrawler plummeting through storm clouds toward Castle Doom's lake — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 037** (Chapter 3: Rogue Storm) [existing]: XMEN_BREAKOUT_PANEL — Colossus shattering his laser trap while Wolverine slices through Castle Doom's bulkheads — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 038** (Chapter 3: Rogue Storm) [appended]: NIGHTCRAWLER_CONSOLE_PANEL — Soaking wet Nightcrawler teleporting into Castle Doom's auxiliary power room — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 039** (Chapter 3: Rogue Storm) [appended]: DOOMBOTS_SHREDDED_PANEL — Hurricane winds hurling armed Doombots against Castle Doom's outer walls — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 040** (Chapter 3: Rogue Storm) [existing]: WOLVERINE_FREES_STORM_PANEL — Wolverine freeing Storm from the shell — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 041** (Chapter 3: Rogue Storm) [existing]: CHROME_SHATTER_PANEL — Wolverine slicing open Storm's chrome shell as lightning erupts from her eyes — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 042** (Chapter 3: Rogue Storm) [existing]: STORM_HURRICANE_PANEL — Storm calling down hurricane winds over Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 043** (Chapter 3: Rogue Storm) [existing]: HURRICANE_LATVERIA_PANEL — Roaring hurricane winds and jagged lightning tearing roofs off Doomstadt — framing: full_page — page: TBD_PAGE_PASS
-  - **Beat 044** (Chapter 3: Rogue Storm) [existing]: DOOM_FACES_STORM_PANEL — Doctor Doom stepping out onto the wind-whipped balcony to confront Storm — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 045** (Chapter 3: Rogue Storm) [existing]: ARCADE_RELEASED_PANEL — Doom releasing Arcade to the X-Men — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 046** (Chapter 3: Rogue Storm) [existing]: ARCADE_HANDOVER_PANEL — Doom's guards delivering a bruised, terrified Arcade to the X-Men — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 047** (Chapter 3: Rogue Storm) [appended]: DOOM_DROPS_SHIELD_PANEL — Doctor Doom lowering his personal force field in the pouring rain to speak directly to Storm — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 048** (Chapter 3: Rogue Storm) [appended]: STORM_CALMS_SKY_PANEL — Storm raising her arms as the black funnel clouds slowly break apart into sunlight — framing: full_page — page: TBD_PAGE_PASS
-  - **Beat 049** (Chapter 3: Rogue Storm) [existing]: DOOM_ASKS_STORM_PANEL — Doom asking Storm to start over — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 050** (Chapter 3: Rogue Storm) [existing]: STORM_CLEAN_SLATE_PANEL — Storm answering Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 051** (Chapter 3: Rogue Storm) [existing]: XMEN_DEPART_DOOM_WATCHES_PANEL — Doom watching the Blackbird rise into the clearing sky from his parapet — framing: pan — page: TBD_PAGE_PASS
-
-## Beauty and the Beast (1984) #2 (7 beats)
-  - **Beat 052** (Chapter 3: Rogue Storm) [existing]: DOOM_XMEN_PANEL — Doom confronting the X-Men — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 055** (Chapter 4: The Man Who Claimed to Be Doom's Son) [existing]: FIGHTING_RING_PANEL — Beast and Dazzler forced to fight in the mutant ring — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 057** (Chapter 4: The Man Who Claimed to Be Doom's Son) [existing]: HEARTBREAK_HOTEL_PANEL — Beast tracking Dazzler to the neon-lit Heartbreak Hotel in Los Angeles — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 058** (Chapter 4: The Man Who Claimed to Be Doom's Son) [existing]: GLADIATOR_ARENA_PANEL — Mutants forced to fight inside Flynn's hidden underground arena — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 059** (Chapter 4: The Man Who Claimed to Be Doom's Son) [appended]: FLYNN_SPEECH_PANEL — Alexander Flynn addressing captive mutants beneath bright arena floodlights — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 060** (Chapter 4: The Man Who Claimed to Be Doom's Son) [appended]: DAZZLER_TRAPPED_PANEL — Dazzler firing blinding light beams inside the gladiatorial pit as crowds cheer — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 061** (Chapter 4: The Man Who Claimed to Be Doom's Son) [existing]: FLYNN_ARMY_PANEL — Flynn with his assembled mutant army — framing: pan — page: TBD_PAGE_PASS
-
-## Beauty and the Beast (1984) #1 (3 beats)
-  - **Beat 053** (Chapter 4: The Man Who Claimed to Be Doom's Son) [existing]: DOOM_SCULPTURES_PANEL — Doctor Doom admiring classical marble sculptures inside Castle Doom as his butler enters — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 054** (Chapter 4: The Man Who Claimed to Be Doom's Son) [existing]: DOOM_MEMORY_PANEL — Flashback silhouette of a woman years earlier claiming Doom had fathered her boy — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 056** (Chapter 4: The Man Who Claimed to Be Doom's Son) [existing]: FLYNN_PANEL — Alexander Flynn presiding over the fighting ring — framing: panel_crop — page: TBD_PAGE_PASS
-
-## Beauty and the Beast (1984) #3 (2 beats)
-  - **Beat 062** (Chapter 4: The Man Who Claimed to Be Doom's Son) [existing]: BEAST_DAZZLER_BEACH_PANEL — Beast and Dazzler walking along the California coast before deciding to strike back — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 063** (Chapter 4: The Man Who Claimed to Be Doom's Son) [appended]: ARENA_REVOLT_PANEL — Beast leaping across the rafters while Dazzler shatters the arena's sound rig — framing: pan — page: TBD_PAGE_PASS
-
-## Beauty and the Beast (1984) #4 (7 beats)
-  - **Beat 064** (Chapter 4: The Man Who Claimed to Be Doom's Son) [appended]: DOOM_ARRIVES_LA_PANEL — Doctor Doom stepping out of the shadows into the ruined Los Angeles theater — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 065** (Chapter 4: The Man Who Claimed to Be Doom's Son) [existing]: FLYNN_DEFEATED_PANEL — Beast and Dazzler defeating Flynn's forces — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 066** (Chapter 4: The Man Who Claimed to Be Doom's Son) [existing]: DOOM_HUGO_ROBOT_PANEL — Doctor Doom lifting the severed head of Hugo Longride, revealing robotic wiring inside — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 067** (Chapter 4: The Man Who Claimed to Be Doom's Son) [existing]: HUGO_MONITOR_REVEAL_PANEL — Doom standing over the robotic remains, mourning the loss of his loyal construct — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 068** (Chapter 4: The Man Who Claimed to Be Doom's Son) [appended]: FLYNN_SHATTERED_PANEL — Alexander Flynn staring in disbelief as Doom holds up Hugo's sparking mechanical head — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 069** (Chapter 4: The Man Who Claimed to Be Doom's Son) [existing]: DOOM_DENOUNCES_FLYNN_PANEL — Doom denouncing Alexander Flynn — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 070** (Chapter 4: The Man Who Claimed to Be Doom's Son) [existing]: DOOM_LEAVES_FLYNN_PANEL — Doom turning his back on a humiliated Alexander Flynn as Beast and Dazzler watch — framing: pan — page: TBD_PAGE_PASS
-
-## Fantastic Four vs. the X-Men (1987) #1 (4 beats)
-  - **Beat 071** (Chapter 5: Kitty Pryde and Reed's Doubt) [existing]: FRANKLIN_NIGHTMARE_PANEL — Young Franklin Richards screaming awake from a nightmare of Reed Richards standing over the fallen FF — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 072** (Chapter 5: Kitty Pryde and Reed's Doubt) [existing]: DOOM_OFFERS_PANEL — Doom offering to help the X-Men — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 073** (Chapter 5: Kitty Pryde and Reed's Doubt) [existing]: KITTY_INTANGIBLE_PANEL — Kitty Pryde trapped in her intangible form — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 074** (Chapter 5: Kitty Pryde and Reed's Doubt) [existing]: KITTY_FADING_PANEL — Shadowcat growing ghostly and translucent inside a containment pod as her molecules drift apart — framing: panel_crop — page: TBD_PAGE_PASS
-
-## Fantastic Four vs. the X-Men (1987) #2 (5 beats)
-  - **Beat 075** (Chapter 5: Kitty Pryde and Reed's Doubt) [existing]: REED_JOURNAL_PANEL — Reed Richards staring in horror at an old handwritten journal inside his Baxter Building lab — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 076** (Chapter 5: Kitty Pryde and Reed's Doubt) [existing]: REED_REFUSES_XMEN_PANEL — Reed Richards lowering his head and refusing to risk Kitty's life on the untested machine — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 077** (Chapter 5: Kitty Pryde and Reed's Doubt) [appended]: SUE_CONFRONTS_REED_PANEL — Sue Storm pleading with a shaken Reed Richards inside the Baxter Building — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 078** (Chapter 5: Kitty Pryde and Reed's Doubt) [appended]: XMEN_WALK_OUT_PANEL — Storm and Wolverine storming out of Four Freedoms Plaza with Kitty's stasis pod — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 079** (Chapter 5: Kitty Pryde and Reed's Doubt) [existing]: XMEN_ACCEPT_PANEL — The X-Men accepting Doom's offer — framing: panel_crop — page: TBD_PAGE_PASS
-
-## Fantastic Four vs. the X-Men (1987) #3 (6 beats)
-  - **Beat 080** (Chapter 5: Kitty Pryde and Reed's Doubt) [existing]: DOOM_HEALS_STORM_PANEL — Inside Castle Doom, Victor's glowing medical scanner effortlessly healing the burns on Storm's arm — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 081** (Chapter 5: Kitty Pryde and Reed's Doubt) [appended]: DOOM_LAB_KITTY_PANEL — Kitty Pryde floating inside Doom's gleaming Latverian stabilization chamber — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 082** (Chapter 5: Kitty Pryde and Reed's Doubt) [appended]: REED_DISCOVERS_LATVERIA_PANEL — Reed Richards staring grimly at telemetry showing the X-Men entering Latveria — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 083** (Chapter 5: Kitty Pryde and Reed's Doubt) [existing]: WOLVERINE_SUSPICION_PANEL — Wolverine gripping his fists in Castle Doom's lab while watching Doom calibrate his machines — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 084** (Chapter 5: Kitty Pryde and Reed's Doubt) [existing]: FF_ARRIVE_PANEL — The Fantastic Four arriving in Latveria — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 085** (Chapter 5: Kitty Pryde and Reed's Doubt) [existing]: FF_ARRIVES_LATVERIA_PANEL — The Fantasticar streaking over Latveria's mountains toward Castle Doom's gates — framing: pan — page: TBD_PAGE_PASS
-
-## Fantastic Four vs. the X-Men (1987) #4 (13 beats)
-  - **Beat 086** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: KITTY_BIRTHDAY_DESPAIR_PANEL — Translucent Kitty Pryde sitting alone on the eve of her fifteenth birthday, accepting death — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 087** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: DOOM_ORDERS_PANEL — Doom ordering the X-Men to stop the Fantastic Four — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 088** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: TEAMS_BRAWL_PANEL — The Fantastic Four and the X-Men fighting outside Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 089** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: HERO_VS_HERO_BRAWL_PANEL — Human Torch, Thing, Colossus, and Storm trading devastating blows across Castle Doom's courtyard — framing: full_page — page: TBD_PAGE_PASS
-  - **Beat 090** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: FRANKLIN_LOCKHEED_PANEL — Franklin Richards riding Lockheed between the two teams — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 091** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: FRANKLIN_SAVES_KITTY_SPIRIT_PANEL — Franklin Richards's dream-self reaching out to pull Kitty back from despair — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 092** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: DOOM_WATCHES_PANEL — Doom watching the battle from above — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 093** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: REED_DOUBTS_PANEL — Reed Richards doubting himself — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 094** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: FORGED_JOURNAL_REVEAL_PANEL — Doom's holographic schematic revealing how he planted the fake journal to shatter Reed's confidence — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 095** (Chapter 6: A Matter of Faith & Latveria's Mutants) [appended]: REED_BREAKTHROUGH_PANEL — Reed Richards stepping up to the controls with renewed resolve as his family stands beside him — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 096** (Chapter 6: A Matter of Faith & Latveria's Mutants) [appended]: DOOM_STUNG_BY_SUE_PANEL — Sue Storm standing inches from Doom's iron mask as he stands silent — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 097** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: REED_SAVES_KITTY_PANEL — Reed Richards saving Kitty Pryde — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 098** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: SUE_CONFRONTS_DOOM_PANEL — Sue Richards confronting Doom — framing: panel_crop — page: TBD_PAGE_PASS
-
-## X-Men (2021) #28 (8 beats)
-  - **Beat 099** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: LATVERIAN_MUTANTS_PANEL — Doom with his team of Latverian mutants — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 100** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: DOOM_RESCUES_MUTANTS_PANEL — Doom rescuing Latverian mutants — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 101** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: LATVERIAN_MUTANTS_PANEL — Latverian mutants training inside Castle Doom's halls under Victor's green banner — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 102** (Chapter 6: A Matter of Faith & Latveria's Mutants) [appended]: DOOM_XAVIER_IDEOLOGY_PANEL — Doctor Doom standing tall before his mutant squad, rejecting Xavier's assimilation — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 103** (Chapter 6: A Matter of Faith & Latveria's Mutants) [appended]: LATVERIA_BANNER_PANEL — Doom standing beside his loyal Latverian mutants beneath Castle Doom's emerald banner — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 104** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: DOOM_XAVIER_PANEL — Doom speaking about Charles Xavier — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 105** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: LATVERIAN_MUTANTS_SAFE_PANEL — Doom's mutant team together — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 106** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: DOOM_RESOLVED_PANEL — Doom standing with his mutant team — framing: panel_crop — page: TBD_PAGE_PASS
-
-## Avengers (1999) #1 1/2 (2 beats)
-  - **Beat 107** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: AVENGERS_INTRO_PANEL — The early Avengers — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 108** (Handoff to Origin Episode 5) [existing]: AVENGERS_DOOM_CLASH_PANEL — Doctor Doom facing the full Avengers roster — framing: zoom — page: TBD_PAGE_PASS
-
----
-
-## Appendix: Newly Added Pages per Issue (Full Narration Pass — Dec 31, 2026)
-
-- **Previous capture requests:** 39 (preserved; none removed)
-- **Newly appended capture pages in this pass:** 69
-
-- **Uncanny X-Men (1963) #146:** 15 total capture pages (11 existing, 4 newly appended)
-- **Uncanny X-Men (1963) #145:** 19 total capture pages (15 existing, 4 newly appended)
-- **Uncanny X-Men (1963) #147:** 17 total capture pages (13 existing, 4 newly appended)
-- **Beauty and the Beast (1984) #2:** 7 total capture pages (5 existing, 2 newly appended)
-- **Beauty and the Beast (1984) #1:** 3 total capture pages (3 existing, 0 newly appended)
-- **Beauty and the Beast (1984) #3:** 2 total capture pages (1 existing, 1 newly appended)
-- **Beauty and the Beast (1984) #4:** 7 total capture pages (5 existing, 2 newly appended)
-- **Fantastic Four vs. the X-Men (1987) #1:** 4 total capture pages (4 existing, 0 newly appended)
-- **Fantastic Four vs. the X-Men (1987) #2:** 5 total capture pages (3 existing, 2 newly appended)
-- **Fantastic Four vs. the X-Men (1987) #3:** 6 total capture pages (4 existing, 2 newly appended)
-- **Fantastic Four vs. the X-Men (1987) #4:** 13 total capture pages (11 existing, 2 newly appended)
-- **X-Men (2021) #28:** 8 total capture pages (6 existing, 2 newly appended)
-- **Avengers (1999) #1 1/2:** 2 total capture pages (2 existing, 0 newly appended)
+- **Beat 001** (Cold Open): Uncanny X-Men (1963) #146, page 4 — XMEN_TRAPS_PANEL — Doom and Arcade observe Nightcrawler and Colossus in Doom’s test chambers. — framing: pan — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/XMEN_TRAPS_PANEL_p04.webp
+- **Beat 002** (Cold Open): Uncanny X-Men (1963) #145, page 22 — STORM_SHELL_PANEL — Storm’s body turns completely into chrome. — framing: zoom — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/STORM_SHELL_PANEL_p22.webp
+- **Beat 003** (Cold Open): Uncanny X-Men (1963) #145, page 16 — DOOM_HOST_PANEL — Storm meets Doom in his castle and demands Arcade’s release. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/DOOM_HOST_PANEL_p16.webp
+- **Beat 004** (Chapter 1: Kidnapped at the Ballet): Uncanny X-Men (1963) #145, page 3 — ROYAL_BALLET_BOX_PANEL — Ororo and Stevie watch the ballet from Xavier’s private theater box. — framing: pan — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/ROYAL_BALLET_BOX_PANEL_p03.webp
+- **Beat 005** (Chapter 1: Kidnapped at the Ballet): Uncanny X-Men (1963) #145, page 3 — MISS_LOCKE_POISON_PANEL — Miss Locke touches Ororo and Stevie with a deadly touch. — framing: zoom — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/ROYAL_BALLET_BOX_PANEL_p03.webp
+- **Beat 006** (Chapter 1: Kidnapped at the Ballet): Uncanny X-Men (1963) #145, page 5 — ARCADE_CAPTURED_PANEL — Miss Locke explains and depicts Arcade chained as Doom’s prisoner. — framing: pan — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/ARCADE_CAPTURED_PANEL_p05.webp
+- **Beat 007** (Chapter 1: Kidnapped at the Ballet): Uncanny X-Men (1963) #145, page 5 — MISS_LOCKE_PANEL — Miss Locke asks Storm for the X-Men’s help rescuing Arcade. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/ARCADE_CAPTURED_PANEL_p05.webp
+- **Beat 008** (Chapter 1: Kidnapped at the Ballet): Uncanny X-Men (1963) #145, page 5 — ARCADE_TRUCK_PANEL — Miss Locke recounts Doom kidnapping Arcade after Arcade angered him. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/ARCADE_CAPTURED_PANEL_p05.webp
+- **Beat 009** (Chapter 1: Kidnapped at the Ballet): Uncanny X-Men (1963) #145, page 5 — ARCADE_CELL_PANEL — Arcade hangs chained in a dungeon beside an image of Doom. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/ARCADE_CAPTURED_PANEL_p05.webp
+- **Beat 010** (Chapter 1: Kidnapped at the Ballet): Uncanny X-Men (1963) #145, page 16 — DOOM_THRONE_PANEL — Doom seated on his throne. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/DOOM_HOST_PANEL_p16.webp
+- **Beat 011** (Chapter 1: Kidnapped at the Ballet): Uncanny X-Men (1963) #145, page 16 — DOOM_STORM_PANEL — Doom speaks with Storm and invites her to dinner. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/DOOM_HOST_PANEL_p16.webp
+- **Beat 012** (Chapter 1: Kidnapped at the Ballet): Uncanny X-Men (1963) #145, page 17 — XMEN_INFILTRATION_PANEL — The X-Men sneak through Castle Doom’s stone corridors. — framing: pan — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/XMEN_INFILTRATION_PANEL_p17.webp
+- **Beat 013** (Chapter 1: Kidnapped at the Ballet): Uncanny X-Men (1963) #145, page 19 — PRIVATE_DINNER_PANEL — Doom serves Storm dinner at a table. — framing: pan — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/XMEN_CASTLE_DOOM_PANEL_p19.webp
+- **Beat 014** (Chapter 1: Kidnapped at the Ballet): Uncanny X-Men (1963) #145, page 19 — DOOM_STORM_DINNER_PANEL — Doom and Storm converse during a candlelit dinner. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/XMEN_CASTLE_DOOM_PANEL_p19.webp
+- **Beat 015** (Chapter 1: Kidnapped at the Ballet): Uncanny X-Men (1963) #145, page 19 — STORM_WARY_PANEL — Storm watches Doom across the dinner table while enjoying his company; no particular wariness is shown. — framing: zoom — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/XMEN_CASTLE_DOOM_PANEL_p19.webp
+- **Beat 016** (Chapter 1: Kidnapped at the Ballet): Uncanny X-Men (1963) #146, page 4 — XMEN_CAPTURED_PANEL — Doom shows Arcade the captured X-Men on his display screen. — framing: pan — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/XMEN_TRAPS_PANEL_p04.webp
+- **Beat 017** (Chapter 2: Murderworld Inside Castle Doom): Uncanny X-Men (1963) #146, page 4 — DOOM_ARCADE_BARGAIN_PANEL — Doom shows Arcade Nightcrawler and Colossus trapped in custom chambers. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/XMEN_TRAPS_PANEL_p04.webp
+- **Beat 018** (Chapter 2: Murderworld Inside Castle Doom): Uncanny X-Men (1963) #146, page 4 — NIGHTCRAWLER_BOX_PANEL — Nightcrawler in a featureless cube; the cube is brightly lit rather than dark. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/XMEN_TRAPS_PANEL_p04.webp
+- **Beat 019** (Chapter 2: Murderworld Inside Castle Doom): Uncanny X-Men (1963) #146, page 4 — COLOSSUS_PEAK_PANEL — Bottom panel: Colossus stands on a rock surrounded by a rising whirlpool. — framing: pan — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/XMEN_TRAPS_PANEL_p04.webp
+- **Beat 020** (Chapter 2: Murderworld Inside Castle Doom): Uncanny X-Men (1963) #146, page 4 — NIGHTCRAWLER_PANIC_PANEL — Nightcrawler touches the seamless cube wall while uncertain of his surroundings; the wall is light. — framing: zoom — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/XMEN_TRAPS_PANEL_p04.webp
+- **Beat 021** (Chapter 2: Murderworld Inside Castle Doom): Uncanny X-Men (1963) #146, page 5 — WOLVERINE_TRAP_PANEL — Wolverine reacts inside Doom’s zero-gravity chamber; the chamber is optical and disorienting, not a shredding machine. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/WOLVERINE_TRAP_PANEL_p05.webp
+- **Beat 022** (Chapter 2: Murderworld Inside Castle Doom): Uncanny X-Men (1963) #146, page 5 — COLOSSUS_WATER_PANEL — Colossus clings to the eroding rock as whirlpool water rises and energy blasters fire; water is not at his chest. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/WOLVERINE_TRAP_PANEL_p05.webp
+- **Beat 023** (Chapter 2: Murderworld Inside Castle Doom): Uncanny X-Men (1963) #146, page 7 — ARCADE_WATCHING_PANEL — Arcade reacts with surprise as Doom reveals the transformed Storm. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/ARCADE_WATCHING_PANEL_p07.webp
+- **Beat 024** (Chapter 2: Murderworld Inside Castle Doom): Uncanny X-Men (1963) #146, page 7 — STORM_CHROME_STATUE_PANEL — Doom reveals Storm transformed into a full-body organic chrome statue. — framing: zoom — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/ARCADE_WATCHING_PANEL_p07.webp
+- **Beat 025** (Chapter 2: Murderworld Inside Castle Doom): Uncanny X-Men (1963) #146, page 8 — STORM_SHELL_WEATHER_PANEL — Chrome Storm's transformation, while violent weather spreads from Castle Doom. — framing: zoom — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/STORM_PANIC_PANEL_p08.webp
+- **Beat 026** (Chapter 2: Murderworld Inside Castle Doom): Uncanny X-Men (1963) #146, page 8 — STORM_PANIC_PANEL — Top panels recall young Storm being buried alive and show her distressed eye. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/STORM_PANIC_PANEL_p08.webp
+- **Beat 027** (Chapter 2: Murderworld Inside Castle Doom): Uncanny X-Men (1963) #146, page 8 — STORM_CLOUDS_GATHER_PANEL — Right panel: dark swirling clouds and lightning above Castle Doom. — framing: pan — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/STORM_PANIC_PANEL_p08.webp
+- **Beat 028** (Chapter 2: Murderworld Inside Castle Doom): Uncanny X-Men (1963) #146, page 8 — CHROME_HEARTBEAT_PANEL — Close-ups of Storm’s frightened eye as her metal form confines her. — framing: zoom — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/STORM_PANIC_PANEL_p08.webp
+- **Beat 029** (Chapter 3: Rogue Storm): Uncanny X-Men (1963) #147, page 3 — NIGHTCRAWLER_BLIND_BAMF_PANEL — Nightcrawler appears high in the storm after teleporting two miles straight up. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/NIGHTCRAWLER_BLIND_BAMF_PANEL_p03.webp
+- **Beat 030** (Chapter 3: Rogue Storm): Uncanny X-Men (1963) #147, page 3 — NIGHTCRAWLER_SKYDIVE_PANEL — Nightcrawler falls through the storm and spots the lake below. — framing: pan — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/NIGHTCRAWLER_BLIND_BAMF_PANEL_p03.webp
+- **Beat 031** (Chapter 3: Rogue Storm): Uncanny X-Men (1963) #147, page 9 — XMEN_BREAKOUT_PANEL — Colossus works out how to escape the whirlpool and its energy blasters. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/XMEN_BREAKOUT_PANEL_p09.webp
+- **Beat 032** (Chapter 3: Rogue Storm): Uncanny X-Men (1963) #147, page 16 — WOLVERINE_FREES_STORM_PANEL — Wolverine forces Doom to release Storm as Nightcrawler uses the reversing orb. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/WOLVERINE_FREES_STORM_PANEL_p16.webp
+- **Beat 033** (Chapter 3: Rogue Storm): Uncanny X-Men (1963) #147, page 17 — CHROME_SHATTER_PANEL — Storm emerges freed from chrome in an eruption of lightning. — framing: zoom — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/CHROME_SHATTER_PANEL_p17.webp
+- **Beat 034** (Chapter 3: Rogue Storm): Uncanny X-Men (1963) #147, page 20 — STORM_HURRICANE_PANEL — Storm hovers amid lightning and declares herself a goddess while winds tear at the castle. — framing: pan — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/STORM_HURRICANE_PANEL_p20.webp
+- **Beat 035** (Chapter 3: Rogue Storm): Uncanny X-Men (1963) #147, page 20 — HURRICANE_LATVERIA_PANEL — Storm winds and lightning batter the castle and its armored troops. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/STORM_HURRICANE_PANEL_p20.webp
+- **Beat 036** (Chapter 3: Rogue Storm): Uncanny X-Men (1963) #147, page 20 — DOOM_FACES_STORM_PANEL — Doom and the X-Men stand amid the storm beneath the hovering Storm. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/STORM_HURRICANE_PANEL_p20.webp
+- **Beat 037** (Chapter 3: Rogue Storm): Uncanny X-Men (1963) #147, page 21 — STORM_CALMS_SKY_PANEL — Storm struggles to control the storm and finally triumphs over it. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/STORM_CALMS_SKY_PANEL_p21.webp
+- **Beat 038** (Chapter 3: Rogue Storm): Uncanny X-Men (1963) #147, page 22 — ARCADE_RELEASED_PANEL — Doom stands with the X-Men, who restrain Arcade, and Storm demands his release. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/ARCADE_RELEASED_PANEL_p22.webp
+- **Beat 039** (Chapter 3: Rogue Storm): Uncanny X-Men (1963) #147, page 22 — ARCADE_HANDOVER_PANEL — The X-Men hold Arcade in chains while facing Doom. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/ARCADE_RELEASED_PANEL_p22.webp
+- **Beat 040** (Chapter 3: Rogue Storm): Uncanny X-Men (1963) #147, page 22 — DOOM_ASKS_STORM_PANEL — Doom proposes that he and Storm begin anew. — framing: zoom — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/ARCADE_RELEASED_PANEL_p22.webp
+- **Beat 041** (Chapter 3: Rogue Storm): Uncanny X-Men (1963) #147, page 22 — STORM_CLEAN_SLATE_PANEL — Storm replies that their slate is clean and the next move is Doom’s. — framing: panel_crop — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/ARCADE_RELEASED_PANEL_p22.webp
+- **Beat 042** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #1, page 3 — DOOM_SCULPTURES_PANEL — Doom admires sculptures in his gallery as a servant interrupts him with news of the man claiming to be his son. — framing: panel_crop — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-01/DOOM_SCULPTURES_PANEL_p03.webp
+- **Beat 043** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #1, page 3 — DOOM_MEMORY_PANEL — Sepia flashback of a woman telling Doom that her crying child is his son. — framing: zoom — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-01/DOOM_SCULPTURES_PANEL_p03.webp
+- **Beat 044** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #2, page 2 — HEARTBREAK_HOTEL_PANEL — Beast sits with Dazzler at the Heartbreak Hotel. — framing: pan — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/HEARTBREAK_HOTEL_PANEL_p02.webp
+- **Beat 045** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #2, page 13 — GLADIATOR_ARENA_PANEL — The wealthy audience watches mutants fighting in the underground arena; bottom-right, Beast looks down at the fighters, likening it to a gladiator match. — framing: panel_crop — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/GLADIATOR_ARENA_PANEL_p13.webp
+- **Beat 046** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #2, page 18 — DAZZLER_TRAPPED_PANEL — Dazzler uses her light powers against a red-clad opponent as the arena crowd cheers. — framing: panel_crop — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/DAZZLER_TRAPPED_PANEL_p18.webp
+- **Beat 047** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #2, page 18 — FLYNN_ARMY_PANEL — A group of Flynn’s armed mutant fighters rushes into the arena. — framing: pan — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/DAZZLER_TRAPPED_PANEL_p18.webp
+- **Beat 048** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #2, page 23 — FLYNN_SPEECH_PANEL — Backstage, Beast asks a hesitant Dazzler why she holds back; her thought bubble notes her glow returning. — framing: panel_crop — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/FLYNN_SPEECH_PANEL_p23.webp
+- **Beat 049** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #3, page 2 — BEAST_DAZZLER_BEACH_PANEL — Beast and Dazzler sit together on the beach and talk through their relationship. — framing: pan — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-03/BEAST_DAZZLER_BEACH_PANEL_p02.webp
+- **Beat 050** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #3, page 21 — BEAUTY_AND_THE_BEAST_3_P21 — pending capture — framing: panel_crop — CAPTURE NEEDED
+- **Beat 051** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #4, page 2 — DOOM_ARRIVES_LA_PANEL — Doom appears alone in the dark arena beside Hugo Longride’s body. — framing: zoom — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/DOOM_ARRIVES_LA_PANEL_p02.webp
+- **Beat 052** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #4, page 2 — DOOM_HUGO_ROBOT_PANEL — Doom lifts Hugo Longride’s severed head, with wires hanging from it. — framing: zoom — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/DOOM_ARRIVES_LA_PANEL_p02.webp
+- **Beat 053** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #4, page 2 — HUGO_MONITOR_REVEAL_PANEL — Doom mourns Hugo, revealing him as one of his sophisticated robots. — framing: panel_crop — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/DOOM_ARRIVES_LA_PANEL_p02.webp
+- **Beat 054** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #4, page 20 — FLYNN_DEFEATED_PANEL — Beast and Dazzler fight Doom while Flynn’s mutants turn against him. — framing: panel_crop — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/FLYNN_DEFEATED_PANEL_p20.webp
+- **Beat 055** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #4, page 22 — DOOM_DENOUNCES_FLYNN_PANEL — Doom denounces Flynn as a misbegotten miscreant and rejects his claim to Doom’s bloodline. — framing: zoom — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/DOOM_DENOUNCES_FLYNN_PANEL_p22.webp
+- **Beat 056** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #4, page 22 — DOOM_LEAVES_FLYNN_PANEL — Doom walks away from the kneeling Flynn as Beast and Dazzler look on. — framing: pan — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/DOOM_DENOUNCES_FLYNN_PANEL_p22.webp
+- **Beat 057** (Chapter 5: Kitty Pryde and Reed's Doubt): Fantastic Four vs. the X-Men (1987) #1, page 3 — FRANKLIN_NIGHTMARE_PANEL — Franklin’s nightmare shows Reed holding Sue among the fallen Fantastic Four; Franklin wakes on page 6. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-01/FRANKLIN_NIGHTMARE_PANEL_p03.webp
+- **Beat 058** (Chapter 5: Kitty Pryde and Reed's Doubt): Fantastic Four vs. the X-Men (1987) #1, page 11 — KITTY_INTANGIBLE_PANEL — Shadowcat is locked in phasing mode inside a life-support module. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-01/KITTY_INTANGIBLE_PANEL_p11.webp
+- **Beat 059** (Chapter 5: Kitty Pryde and Reed's Doubt): Fantastic Four vs. the X-Men (1987) #1, page 11 — KITTY_FADING_PANEL — Ghostly Shadowcat inside the life-support module; the atoms of her body are drifting apart. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-01/KITTY_INTANGIBLE_PANEL_p11.webp
+- **Beat 060** (Chapter 5: Kitty Pryde and Reed's Doubt): Fantastic Four vs. the X-Men (1987) #2, page 14 — XMEN_WALK_OUT_PANEL — The injured X-Men and Reed part after Doom’s offer; they are not shown leaving Four Freedoms Plaza with Kitty’s pod. — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-02/XMEN_WALK_OUT_PANEL_p14.webp
+- **Beat 061** (Chapter 5: Kitty Pryde and Reed's Doubt): Fantastic Four vs. the X-Men (1987) #2, page 16 — REED_REFUSES_XMEN_PANEL — Reed hesitates over the molecular reintegrator for Shadowcat; the confrontation that follows is with Ben Grimm. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-02/REED_REFUSES_XMEN_PANEL_p16.webp
+- **Beat 062** (Chapter 5: Kitty Pryde and Reed's Doubt): Fantastic Four vs. the X-Men (1987) #2, page 17 — REED_JOURNAL_PANEL — Sue confronts the team with Reed Richards’ personal journal as Reed holds it and reads it. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-02/REED_JOURNAL_PANEL_p17.webp
+- **Beat 063** (Chapter 5: Kitty Pryde and Reed's Doubt): Fantastic Four vs. the X-Men (1987) #2, page 23 — SUE_CONFRONTS_REED_PANEL — Sue and a shaken Reed stand apart after the discovery of his journal. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-02/SUE_CONFRONTS_REED_PANEL_p23.webp
+- **Beat 064** (Chapter 5: Kitty Pryde and Reed's Doubt): Fantastic Four vs. the X-Men (1987) #3, page 6 — DOOM_HEALS_STORM_PANEL — Storm shows Havok her completely healed arm beside Doom; Doom examines her burned arm on page 2. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-03/DOOM_HEALS_STORM_PANEL_p06.webp
+- **Beat 065** (Chapter 5: Kitty Pryde and Reed's Doubt): Fantastic Four vs. the X-Men (1987) #3, page 7 — DOOM_LAB_KITTY_PANEL — Kitty Pryde floats inside a life support cell in a tower of Castle Doom. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-03/DOOM_LAB_KITTY_PANEL_p07.webp
+- **Beat 066** (Chapter 5: Kitty Pryde and Reed's Doubt): Fantastic Four vs. the X-Men (1987) #3, page 11 — WOLVERINE_SUSPICION_PANEL — Behind a curtain, Doom vows to succeed where Reed failed; Franklin is there. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-03/WOLVERINE_SUSPICION_PANEL_p11.webp
+- **Beat 067** (Chapter 6: A Matter of Faith & Latveria's Mutants): Fantastic Four vs. the X-Men (1987) #4, page 2 — KITTY_BIRTHDAY_DESPAIR_PANEL — Translucent Kitty Pryde thinks about her approaching fifteenth birthday and expects to die. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/KITTY_BIRTHDAY_DESPAIR_PANEL_p02.webp
+- **Beat 068** (Chapter 6: A Matter of Faith & Latveria's Mutants): Fantastic Four vs. the X-Men (1987) #4, page 14 — FRANKLIN_SAVES_KITTY_SPIRIT_PANEL — Franklin comforts a despairing Kitty Pryde in her chamber. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/FRANKLIN_SAVES_KITTY_SPIRIT_PANEL_p14.webp
+- **Beat 069** (Chapter 6: A Matter of Faith & Latveria's Mutants): Fantastic Four vs. the X-Men (1987) #4, page 18 — DOOM_ORDERS_PANEL — Doom urges Magneto to stop the conflict as the Fantastic Four interfere with Shadowcat’s treatment. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/DOOM_ORDERS_PANEL_p18.webp
+- **Beat 070** (Chapter 6: A Matter of Faith & Latveria's Mutants): Fantastic Four vs. the X-Men (1987) #4, page 20 — HERO_VS_HERO_BRAWL_PANEL — The Thing, Human Torch, Rogue and Wolverine battle outside Castle Doom. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/HERO_VS_HERO_BRAWL_PANEL_p20.webp
+- **Beat 071** (Chapter 6: A Matter of Faith & Latveria's Mutants): Fantastic Four vs. the X-Men (1987) #4, page 21 — TEAMS_BRAWL_PANEL — The Thing knocks out Wolverine while the Fantastic Four and X-Men fight in the snow. — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/TEAMS_BRAWL_PANEL_p21.webp
+- **Beat 072** (Chapter 6: A Matter of Faith & Latveria's Mutants): Fantastic Four vs. the X-Men (1987) #4, page 24 — FRANKLIN_LOCKHEED_PANEL — Franklin Richards rides Lockheed above the two fighting teams. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/FRANKLIN_LOCKHEED_PANEL_p24.webp
+- **Beat 073** (Chapter 6: A Matter of Faith & Latveria's Mutants): Fantastic Four vs. the X-Men (1987) #4, page 26 — DOOM_WATCHES_PANEL — Doom watches the heroes below and considers whether to save Kitty or let her death be blamed on the others. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/DOOM_WATCHES_PANEL_p26.webp
+- **Beat 074** (Chapter 6: A Matter of Faith & Latveria's Mutants): Fantastic Four vs. the X-Men (1987) #4, page 29 — REED_DOUBTS_PANEL — Reed Richards doubts his own memories and judgment beside Shadowcat’s chamber. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/REED_DOUBTS_PANEL_p29.webp
+- **Beat 075** (Chapter 6: A Matter of Faith & Latveria's Mutants): Fantastic Four vs. the X-Men (1987) #4, page 30 — REED_BREAKTHROUGH_PANEL — Sue and Franklin encourage Reed, after which Kitty’s molecular structure is restored. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/REED_BREAKTHROUGH_PANEL_p30.webp
+- **Beat 076** (Chapter 6: A Matter of Faith & Latveria's Mutants): Fantastic Four vs. the X-Men (1987) #4, page 30 — REED_SAVES_KITTY_PANEL — Kitty’s disintegration is reversed after Sue and Franklin restore Reed’s confidence. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/REED_BREAKTHROUGH_PANEL_p30.webp
+- **Beat 077** (Chapter 6: A Matter of Faith & Latveria's Mutants): Fantastic Four vs. the X-Men (1987) #4, page 32 — DOOM_STUNG_BY_SUE_PANEL — Sue stands facing Doom and accuses him of creating the forged diary and trapping Reed. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/DOOM_STUNG_BY_SUE_PANEL_p32.webp
+- **Beat 078** (Chapter 6: A Matter of Faith & Latveria's Mutants): Fantastic Four vs. the X-Men (1987) #4, page 32 — SUE_CONFRONTS_DOOM_PANEL — Sue confronts Doom about the forgery; Doom dismisses her accusations and asks for proof. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/DOOM_STUNG_BY_SUE_PANEL_p32.webp
+- **Beat 079** (Chapter 6: A Matter of Faith & Latveria's Mutants): X-Men (2021) #28, page 7 — DOOM_RESCUES_MUTANTS_PANEL — Orchis discusses the mutants Doom shelters; no rescue is shown. — framing: pan — ON BOX: ../ep01_doom/pages/x-men-2021-028/DOOM_RESCUES_MUTANTS_PANEL_p07.webp
+- **Beat 080** (Chapter 6: A Matter of Faith & Latveria's Mutants): X-Men (2021) #28, page 23 — LATVERIAN_MUTANTS_PANEL — Full page: Doom leading his mutant group in Latveria. — framing: pan — ON BOX: ../ep01_doom/pages/x-men-2021-028/LATVERIAN_MUTANTS_PANEL_p23.webp
+- **Beat 081** (Chapter 6: A Matter of Faith & Latveria's Mutants): X-Men (2021) #28, page 23 — LATVERIA_BANNER_PANEL — Doom with his mutants in the forest; no Castle Doom banner. — framing: pan — ON BOX: ../ep01_doom/pages/x-men-2021-028/LATVERIAN_MUTANTS_PANEL_p23.webp
+- **Beat 082** (Chapter 6: A Matter of Faith & Latveria's Mutants): X-Men (2021) #28, page 23 — LATVERIAN_MUTANTS_SAFE_PANEL — Doom and his mutant team together. — framing: zoom — ON BOX: ../ep01_doom/pages/x-men-2021-028/LATVERIAN_MUTANTS_PANEL_p23.webp
+- **Beat 083** (Chapter 6: A Matter of Faith & Latveria's Mutants): X-Men (2021) #28, page 23 — DOOM_RESOLVED_PANEL — Doom standing in front of his mutant team. — framing: panel_crop — ON BOX: ../ep01_doom/pages/x-men-2021-028/LATVERIAN_MUTANTS_PANEL_p23.webp
+- **Beat 084** (Chapter 6: A Matter of Faith & Latveria's Mutants): Avengers (1963) #1.5, page 2 — AVENGERS_INTRO_PANEL — The early Avengers stand together. [App lists this issue as Avengers (1963) #1.5, Dec 1, 1999.] — framing: pan — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/AVENGERS_INTRO_PANEL_p02.webp
+- **Beat 085** (Handoff to Origin Episode 5): Avengers (1963) #1.5, page 19 — AVENGERS_DOOM_CLASH_PANEL — The Avengers fight each other and a robot, while Doom, in the communications room, gloats about broadcasting the Wasp helpless in his hands. [App lists this issue as Avengers (1963) #1.5, Dec 1, 1999.] — framing: zoom — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/AVENGERS_DOOM_CLASH_PANEL_p19.webp

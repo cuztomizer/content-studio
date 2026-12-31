@@ -96,14 +96,14 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | **01** | `origin01_doom` | `Doctor Doom: Origin of the King` | 31 | **fully narrated** | 175 | 3,854 | 25.7 min | 25–40 min (27 min) |
 | **02** | `origin02_mephisto_torment` | `Doctor Doom vs Mephisto: Torment` | 32 | **fully narrated** | 98 | 2,935 | 19.6 min | 25–40 min (27 min) |
 | **03** | `origin03_iron_man` | `Doctor Doom vs Iron Man: Camelot` | 32 | **fully narrated** | 91 | 2,481 | 16.5 min | 25–40 min (26 min) |
-| **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 108 | 3,702 | 24.7 min | 25–40 min (28 min) |
+| **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 85 | 1,823 | 12.2 min | 25–40 min (28 min) |
 | **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 82 | 2,667 | 17.8 min | 25–40 min (30 min) |
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 63 | 1,957 | 13.0 min | 25–40 min (30 min) |
 | **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,291 | 8.6 min | 25–40 min (32 min) |
 | **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **partially narrated** | 63 | 1,962 | 13.1 min | 25–40 min (30 min) |
 | **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 98 | 2,398 | 16.0 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 79 | 1,783 | 11.9 min | 25–40 min (32 min) |
-| — | **Origin Series Total (Ep 01–10)** | — | — | **9 fully narrated; Ep 08 final chapter pending** | **895** | **25,030** | **166.9 min current** | **~296 min (~4h 56m / ~5 hrs)** |
+| — | **Origin Series Total (Ep 01–10)** | — | — | **9 fully narrated; Ep 08 final chapter pending** | **872** | **23,151** | **154.3 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
 
 ---
@@ -138,7 +138,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 04 — `Doctor Doom vs the X-Men` *(24 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin04_xmen/`
 - **ES Title:** `Doctor Doom contra los X-Men` *(28 chars)*
-- **Runtime:** Currently 108 beats, 3,702 words (24.7 min; 0 beats on box). **Target: ~28 min (~4,200 words).**
+- **Runtime:** 85 beats, 1,823 words, **12.2 min** @ 150 wpm (84 beats on box; 1 beat queued). **Target: ~28 min (~4,200 words).**
 - **Hook:** The X-Men wake trapped inside Castle Doom's custom death traps while Storm sits across Victor's dinner table.
 - **Planned Chapters & Verified Issues:** Ch 1 Murderworld & Castle Doom (*Uncanny X-Men* #145–147 — Arcade, chrome Storm, Rogue Storm); Ch 2 The Man Who Claimed to Be Doom's Son (*Beauty and the Beast* #1–4 resolved — Alexander Flynn, Underground Mutant Theater, Hugo Longride robot); Ch 3 Kitty Pryde and the Trap for Reed (*Fantastic Four vs. the X-Men* #1–4 resolved — Franklin's nightmare, Reed's journal, Doom healing Kitty out of pride); Ch 4 Modern Mutant Clash (*X-Men* (2021) #28, published November 2023). See `origin04_xmen/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 05 (*Doctor Doom vs the Avengers*).
