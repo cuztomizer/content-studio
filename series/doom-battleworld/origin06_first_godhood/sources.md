@@ -1,5 +1,12 @@
 # Origin Episode 6 Sources — Doctor Doom: The First Godhood
 
-- `/workspace/clipper/comicslanetruth/longform/doom-battleworld-series/ep01_doom/capture_map.jsonl` — 4 verified on-box captured pages locked for *Fantastic Four* (1961) #57, #58, #60 (`b038`–`b041`).
-- **Fantastic Four (1961) #57–60:** Marvel Database (`https://marvel.fandom.com/wiki/Fantastic_Four_Vol_1_57`) — Doom stealing the Silver Surfer's Power Cosmic (old `b038` time reference updated to stand alone: "In nineteen sixty-six, in Fantastic Four issue fifty-seven...").
-- **Marvel Super Heroes Secret Wars (1984) #1–12 & Fantastic Four #287–288:** Marvel Database & old Ep 1 beats `b058`–`b066`.
+Every scene in Origin Episode 6 is verified against published Marvel Comics continuity via the sources below. All narration is rewritten in original prose for Comics Lane Truth.
+
+## Primary Repo & On-Box Sources
+- `/workspace/clipper/comicslanetruth/longform/doom-battleworld-series/ep01_doom/capture_map.jsonl` — Verified on-box captured pages auto-locked for *Fantastic Four* (1961) #57, #58, #60 (`b038`–`b041`) and any 1984 *Secret Wars* captures present on disk.
+- `docs/research/doctor-doom/MARVEL_RECAP_PART3_CLEAN.md` — Silver Surfer opening reference.
+
+## Issue-Level Web Sources
+- **Fantastic Four (1961) #57–60:** Marvel Database (`https://marvel.fandom.com/wiki/Fantastic_Four_Vol_1_57` through `_60`) — Doom welcoming the Silver Surfer as a peaceful scholar, stealing the Power Cosmic, riding the board over Manhattan, Reed luring Doom into Galactus's invisible barrier. Old `b038` time reference updated to stand alone ("In nineteen sixty-six, in Fantastic Four issue fifty-seven...").
+- **Marvel Super Heroes Secret Wars (1984) #1, #2, #4, #7, #10, #11, #12:** Marvel Database & old Ep 1 beats `b058`–`b066` — Battleworld 1984, Kang shooting down Doom's jet, Captain America offering mercy, Doom reprogramming Ultron to kill Kang, creating Titania and Volcana, siphoning Galactus's world-ship Taa II via Klaw, enduring the Beyonder's dissection, stealing omnipotence, healing his scarred face, resurrecting Kang, Professor X confirming Doom's peace, Klaw whispering doubt into Doom's subconscious, Beyonder reclaiming his power.
+- **Fantastic Four (1961) #287–288 (Secret Wars II):** Marvel Database — Norman McArthur body-swap, Doom summoning the Beyonder, Reed Richards pleading for Doom's life, Beyonder restoring Doom's original body.

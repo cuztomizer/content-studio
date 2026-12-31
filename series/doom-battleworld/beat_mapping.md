@@ -42,11 +42,11 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b035 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #6 | 13 | Origin Episode 1 | b101 | on-box page locked from V&A capture_map.jsonl (p. 13) |
 | b036 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #6 | 16 | Origin Episode 1 | b102 | on-box page locked from V&A capture_map.jsonl (p. 16) |
 | b037 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #6 | 22 | Origin Episode 1 | b104 | on-box page locked from V&A capture_map.jsonl (p. 22) |
-| b038 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #57 | 6 | Origin Episode 6 | b002 | wording fix ('Four years later' became 'In nineteen sixty-six'); on-box page locked |
-| b039 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #57 | 15 | Origin Episode 6 | b005 | on-box page locked from V&A capture_map.jsonl (p. 15) |
-| b040 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #58 | 21 | Origin Episode 6 | b006 | on-box page locked from V&A capture_map.jsonl (p. 21) |
-| b041 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #60 | 21 | Origin Episode 6 | b008 | on-box page locked from V&A capture_map.jsonl (p. 21) |
-| b042 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #60 | TBD_PAGE_PASS | Origin Episode 6 | b010 | kept unchanged |
+| b038 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #57 | 6 | Origin Episode 6 | b003 | wording fix ('Four years later' became 'In nineteen sixty-six'); on-box page locked |
+| b039 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #57 | 15 | Origin Episode 6 | b007 | on-box page locked from V&A capture_map.jsonl (p. 15) |
+| b040 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #58 | 21 | Origin Episode 6 | b010 | on-box page locked from V&A capture_map.jsonl (p. 21) |
+| b041 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #60 | 21 | Origin Episode 6 | b015 | on-box page locked from V&A capture_map.jsonl (p. 21) |
+| b042 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #60 | TBD_PAGE_PASS | Origin Episode 6 | b018 | kept unchanged |
 | b043 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #149 | 19 | Origin Episode 3 | b008 | on-box page locked from V&A capture_map.jsonl (p. 19) |
 | b044 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #149 | 23 | Origin Episode 3 | b016 | on-box page locked from V&A capture_map.jsonl (p. 23) |
 | b045 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 7 | Origin Episode 3 | b025 | on-box page locked from V&A capture_map.jsonl (p. 7) |
@@ -62,15 +62,15 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b055 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 9 | Origin Episode 5 | b056 | on-box page locked from V&A capture_map.jsonl (p. 9) |
 | b056 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 21 | Origin Episode 5 | b058 | on-box page locked from V&A capture_map.jsonl (p. 21) |
 | b057 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #258 | 12 | Origin Episode 5 | b060 | on-box page locked from V&A capture_map.jsonl (p. 12) |
-| b058 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | TBD_PAGE_PASS | Origin Episode 6 | b012 | kept unchanged |
-| b059 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | TBD_PAGE_PASS | Origin Episode 6 | b014 | kept unchanged |
-| b060 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | TBD_PAGE_PASS | Origin Episode 6 | b015 | kept unchanged |
-| b061 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #2 | TBD_PAGE_PASS | Origin Episode 6 | b016 | kept unchanged |
-| b062 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #4 | TBD_PAGE_PASS | Origin Episode 6 | b018 | kept unchanged |
-| b063 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #10 | TBD_PAGE_PASS | Origin Episode 6 | b023 | kept unchanged |
-| b064 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #11 | TBD_PAGE_PASS | Origin Episode 6 | b029 | kept unchanged |
-| b065 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #11 | TBD_PAGE_PASS | Origin Episode 6 | b026 | kept unchanged |
-| b066 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #12 | TBD_PAGE_PASS | Origin Episode 6 | b032 | kept unchanged |
+| b058 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | 11 | Origin Episode 6 | b020 | on-box page locked from V&A capture_map.jsonl (p. 11) |
+| b059 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | 20 | Origin Episode 6 | b023 | on-box page locked from V&A capture_map.jsonl (p. 20) |
+| b060 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | 21 | Origin Episode 6 | b025 | on-box page locked from V&A capture_map.jsonl (p. 21) |
+| b061 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #2 | TBD_PAGE_PASS | Origin Episode 6 | b027 | kept unchanged |
+| b062 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #4 | 13 | Origin Episode 6 | b030 | on-box page locked from V&A capture_map.jsonl (p. 13) |
+| b063 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #10 | 27 | Origin Episode 6 | b037 | on-box page locked from V&A capture_map.jsonl (p. 27) |
+| b064 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #11 | 19 | Origin Episode 6 | b046 | on-box page locked from V&A capture_map.jsonl (p. 19) |
+| b065 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #11 | 27 | Origin Episode 6 | b042 | on-box page locked from V&A capture_map.jsonl (p. 27) |
+| b066 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #12 | 33 | Origin Episode 6 | b051 | on-box page locked from V&A capture_map.jsonl (p. 33) |
 | b067 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 7 | Origin Episode 5 | b063 | on-box page locked from V&A capture_map.jsonl (p. 7) |
 | b068 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 19 | Origin Episode 5 | b065 | on-box page locked from V&A capture_map.jsonl (p. 19) |
 | b069 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 24 | Origin Episode 5 | b068 | on-box page locked from V&A capture_map.jsonl (p. 24) |
