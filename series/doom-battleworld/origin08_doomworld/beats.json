@@ -428,8 +428,8 @@
       "chapter": "Chapter 2: An Unwelcome Guest at the Baxter Building",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Doom said that his restoration was all that mattered now. Sue warned him not to push her, saying she could always do a little more damage up there, a couple of strategically placed air bubbles in his brain, and then she walked away.",
-      "spoken": "Doom said that his restoration was all that mattered now. Sue warned him not to push her, saying she could always do a little more damage up there, a couple of strategically placed air bubbles in his brain, and then she walked away.",
+      "text": "Doom insisted that only his restoration mattered now. Sue warned him not to test her patience, reminding him she could very easily cause more harm inside his skull with a few carefully positioned bubbles of air, and then she turned and walked away.",
+      "spoken": "Doom insisted that only his restoration mattered now. Sue warned him not to test her patience, reminding him she could very easily cause more harm inside his skull with a few carefully positioned bubbles of air, and then she turned and walked away.",
       "word_count": 43,
       "issue": "FF (2011) #2",
       "page": 8,
@@ -444,8 +444,9 @@
         "region": "SUE_WARNS_DOOM_PANEL — Sue confronts Reed and Doom before leaving; Spider-Man remains behind",
         "panel": "SUE_WARNS_DOOM_PANEL — Sue confronts Reed and Doom before leaving; Spider-Man remains behind",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/SUE_WARNS_DOOM_PANEL_p08.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/SUE_WARNS_DOOM_PANEL_p08.webp"
       },
       "panel_tag": "SUE_WARNS_DOOM_PANEL",
       "panel_hint": "Sue confronts Reed and Doom before leaving; Spider-Man remains behind",
@@ -473,11 +474,12 @@
         "kind": "comic",
         "issue": "FF (2011) #2",
         "page": 9,
-        "region": "CLASSROOM_DIAGNOSIS_PANEL — Circular classroom: Reed brings Doom before the children; Valeria describes the damage",
-        "panel": "CLASSROOM_DIAGNOSIS_PANEL — Circular classroom: Reed brings Doom before the children; Valeria describes the damage",
+        "region": "CLASSROOM_DIAGNOSIS_PANEL — Circular classroom: Reed brings Doom before the children; Valeria frames it as data retrieval",
+        "panel": "CLASSROOM_DIAGNOSIS_PANEL — Circular classroom: Reed brings Doom before the children; Valeria frames it as data retrieval",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/CLASSROOM_DIAGNOSIS_PANEL_p09.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/CLASSROOM_DIAGNOSIS_PANEL_p09.webp"
       },
       "panel_tag": "CLASSROOM_DIAGNOSIS_PANEL",
       "panel_hint": "Circular classroom: Reed brings Doom before the children; Valeria frames it as data retrieval",
@@ -695,8 +697,9 @@
         "region": "KRISTOFF_OBJECTS_PANEL — Laboratory: Doom, Kristoff, Valeria, Reed, and Sue discuss and prepare for the transfer",
         "panel": "KRISTOFF_OBJECTS_PANEL — Laboratory: Doom, Kristoff, Valeria, Reed, and Sue discuss and prepare for the transfer",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/KRISTOFF_OBJECTS_PANEL_p17.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/KRISTOFF_OBJECTS_PANEL_p17.webp"
       },
       "panel_tag": "KRISTOFF_OBJECTS_PANEL",
       "panel_hint": "Laboratory: Doom, Kristoff, Valeria, Reed, and Sue discuss and prepare for the transfer",
