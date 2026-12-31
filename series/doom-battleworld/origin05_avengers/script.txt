@@ -1,5 +1,5 @@
 # Origin Episode 5 — Doctor Doom vs the Avengers
-# Status: fully narrated | Beats: 61 | Words: 2702 | Est: 18.0 min @ 150 wpm
+# Status: fully narrated | Beats: 61 | Words: 2703 | Est: 18.0 min @ 150 wpm
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -86,7 +86,7 @@ Reed and Doom fought hand to hand after the armor lost its power. Doom insisted 
 Unmasked, Doom stood among mirrored reflections and said that without the protective lenses in his mask, the intensified reflections could drive him mad. Grotesque reflections of his face surrounded him, and he cried out.
 
 [BEAT 025 | Fantastic Four (1961) #200 | PAGE 33 | MASKLESS_DOOM_SCREAM_PANEL — Doom recoils in agony from the multiplied reflections of his scarred face. | FRAMING zoom | ON_BOX]
-Unmasked among the mirrored walls, Doom throws up his hands as the repeated image of his scarred face closes in around him. His mask lies on the floor beneath the glass.
+Unmasked among the mirrored walls, Doom threw up his hands as the repeated image of his scarred face closed in around him. His mask lay on the floor beneath the glass.
 
 [BEAT 026 | Fantastic Four (1961) #200 | PAGE 35 | DOOM_DEFEATED_PANEL — Zorba takes leadership of Latveria with the Fantastic Four. | FRAMING panel_crop | ON_BOX]
 Zorba stood with the Fantastic Four outside the castle and thanked them, saying Latveria was now a free nation among others. As heir to Rudolph, he said he was its leader until the elections the next month. The Fantastic Four told him he would rule wisely.
@@ -98,7 +98,7 @@ Zorba said the choice was for the people to decide, and that they had given him 
 In Fantastic Four issue two hundred forty-seven, Kristoff's mother cried out for her son and begged that he not be killed. She stood in the doorway, terrified that the armored figure had come for the boy. The child was caught between her fear and the return of the master.
 
 [BEAT 029 | Fantastic Four (1961) #247 | PAGE 5 | FANTASTIC_FOUR_REACT_PANEL — Bottom panel: Sue, Reed, the Human Torch, and the Thing react to Kristoff's reunion with his mother. | FRAMING panel_crop | ON_BOX]
-Sue asks Reed whether they have made a terrible mistake. Reed says it is too soon to tell, but that there is clearly more to this than meets the eye. The Human Torch answers only with a brief question, and the Thing says he smells a setup.
+The Human Torch was amazed at how glad Kristoff's mother was to see him. Sue asked Reed whether they had made a terrible mistake. Reed said it was too soon to tell, but there was more to this than met the eye, and the Thing smelled a setup.
 
 [BEAT 030 | Fantastic Four (1961) #247 | PAGE 8 | ZORBA_TYRANNY_PANEL — Poverty and hunger under Zorba, followed by martial law and robotic police. | FRAMING pan | ON_BOX]
 Zorba's promised golden age fell apart as crime returned and the people faced poverty and hunger. The day before the first free elections, he imposed martial law, and the guardian robots became a mechanical secret police.
@@ -107,7 +107,7 @@ Zorba's promised golden age fell apart as crime returned and the people faced po
 Doom said he had returned, and that the woman and child were once more under his protection. A robot struck, and Doom held the slain mother and demanded to know who had dared do this.
 
 [BEAT 032 | Fantastic Four (1961) #247 | PAGE 9 | ROBOT_CURFEW_PANEL — Right panel: Zorba's robot police announce the curfew execution order. | FRAMING zoom | ON_BOX]
-The robot police say the people are already out of their homes past curfew, and that by order of Zorba the First they must surrender for execution. The robots add that the order will not be repeated.
+The robot police said the people were already out of their homes past curfew, and that by order of Zorba the First they must surrender for execution. The robots added that the order would not be repeated.
 
 [BEAT 033 | Fantastic Four (1961) #247 | PAGE 21 | ZORBA_CONFRONTATION_PANEL — Doom overpowers Zorba. | FRAMING zoom | ON_BOX]
 Doom struck Zorba down and said the only man who deserved to be called master was Doom himself. Zorba insisted he was king. Doom answered that no one stood above him, and that Zorba had no claim to the crown while Doom lived.
@@ -158,7 +158,7 @@ The small crystal around Namor's neck was shattered, but he was still under Doom
 Doom considered whether it would be wiser to let fate decide. Namor smashed the Psycho-Prism, shouting that Doom had made a fool of him, of Atlantis, and of the world. The Purple Man said Doom's tyranny would not be allowed to continue.
 
 [BEAT 048 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 60 | PURPLE_MAN_SHATTERED_GLASS_PANEL — The Purple Man is hurled through the breaking glass as the Psycho-Prism shatters. | FRAMING zoom | ON_BOX]
-As the prism breaks apart, the Purple Man is thrown through the glass and cries out, asking what is happening.
+As the prism broke apart, the Purple Man was thrown through the glass and cried out, asking what was happening.
 
 [BEAT 049 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 61 | AVENGERS_DOUBT_PANEL — Conflict resumes around the world as the Psycho-Prism shatters; the Avengers are not shown watching news reports. | FRAMING pan | ON_BOX]
 As the purple light faded and the shards fell, old conflicts resumed around the world. Troops were ordered to return to Kabul, the old order returned in Johannesburg, and gang members in Los Angeles rejected Doom's orders. In Washington, an officer ordered the missiles put back and armed at once.
