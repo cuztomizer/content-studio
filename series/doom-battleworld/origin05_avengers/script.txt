@@ -1,11 +1,11 @@
 # Origin Episode 5 — Doctor Doom vs the Avengers
-# Status: fully narrated | Beats: 61 | Words: 2737 | Est: 18.2 min @ 150 wpm
+# Status: fully narrated | Beats: 61 | Words: 2702 | Est: 18.0 min @ 150 wpm
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
 
 [BEAT 001 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 25 | AVENGERS_KNEEL_PANEL — The Avengers fall under Doom's control and docilely leave; they do not bow. Captain America is not clearly identified on this page. | FRAMING pan | ON_BOX]
-Doom told the Avengers they were too late, because the Purple Man's power, controlled through his own armor's circuitry, was already permeating the atmosphere above. The heroes stood confused, wondering why they were there, then agreed to leave. Doom watched them go and said they would stop annoying him.
+Doom told the Avengers they were too late, because the Purple Man's power, controlled through Doom's armor circuitry, was already permeating the atmosphere above. The heroes stood confused, wondering why they were there, then agreed to leave. Doom watched them go and said they would stop annoying him.
 
 [BEAT 002 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 26 | EMPEROR_DOOM_GLOBE_PANEL — Doom accepts the position of Emperor of the Earth at the United Nations; no kneeling Avengers are shown. | FRAMING zoom | ON_BOX]
 Two days after the conquest, the General Assembly of the United Nations applauded Doctor Doom of Latveria. Delegates said the world stood on the brink of destruction and that the only hope for global peace was an emperor of the entire planet. Doom accepted the position, and he told Namor that his help would not be needed any more that day.
@@ -38,7 +38,7 @@ The Hulk held the severed robot head and stared at the broken machine. An explos
 The airship blew apart, and the Hulk, Thor, and Iron Man burst clear of the wreckage. Iron Man marveled that Doom had sacrificed the craft just to try to stop them. Doom himself was not in the wreck.
 
 [BEAT 011 | Fantastic Four (1961) #17 | PAGE 10 | FLYING_FORTRESS_PANEL — Bottom panel: Doctor Doom's floating laboratory. | FRAMING panel_crop | ON_BOX]
-In Fantastic Four issue seventeen, Doctor Doom's floating laboratory hung above the city, disguised as a cloud. Alicia walked the street beneath it, unaware of the craft overhead. Doom's trap was about to spring, and the hidden laboratory was already closing in.
+In Fantastic Four issue seventeen, Doctor Doom's floating laboratory hung above the city, disguised as a cloud. Alicia was lifted off the street and drawn upward into the craft, asking what was happening to her.
 
 
 ## Chapter 2: The Neuro-Gas Conquest
@@ -71,7 +71,7 @@ Doom stood blank after inhaling the neuro-gas, and the heroes woke confused on t
 ## Chapter 3: The Lost Throne and Kristoff Vernard
 
 [BEAT 020 | Fantastic Four (1961) #200 | PAGE 2 | DOOM_CLONE_PANEL — Doom laments being forced to slay his own clone while holding its body. | FRAMING zoom | ON_BOX]
-In Fantastic Four issue two hundred, Doom held the body of his own clone and asked why he had been forced to slay it. He demanded to know why he had been cheated of the victory that should have been his. Reed Richards told the others to stand back, because this was the wrong moment to press their attack.
+In Fantastic Four issue two hundred, Doom held the body of his own clone and asked why he had been forced to slay it. He demanded to know why he had been cheated of the victory that should have been his. Reed Richards told the others to hold back and wait.
 
 [BEAT 021 | Fantastic Four (1961) #200 | PAGE 7 | VORTEX_PANEL — Artificial tornado sweeps through Latveria as Doom watches. | FRAMING pan | ON_BOX]
 An artificial whirlwind tore through Latveria and threw people through the air. Doom's laugh carried through the storm-torn streets, and cries came from the castle windows.
@@ -86,7 +86,7 @@ Reed and Doom fought hand to hand after the armor lost its power. Doom insisted 
 Unmasked, Doom stood among mirrored reflections and said that without the protective lenses in his mask, the intensified reflections could drive him mad. Grotesque reflections of his face surrounded him, and he cried out.
 
 [BEAT 025 | Fantastic Four (1961) #200 | PAGE 33 | MASKLESS_DOOM_SCREAM_PANEL — Doom recoils in agony from the multiplied reflections of his scarred face. | FRAMING zoom | ON_BOX]
-Doom stood shocked and mute as the mirrored images burned through him. The last image he expected to see was his torn and ravaged face, and he saw that grotesquerie not once, but from a million directions. His discarded mask lay below the reflections.
+Unmasked among the mirrored walls, Doom throws up his hands as the repeated image of his scarred face closes in around him. His mask lies on the floor beneath the glass.
 
 [BEAT 026 | Fantastic Four (1961) #200 | PAGE 35 | DOOM_DEFEATED_PANEL — Zorba takes leadership of Latveria with the Fantastic Four. | FRAMING panel_crop | ON_BOX]
 Zorba stood with the Fantastic Four outside the castle and thanked them, saying Latveria was now a free nation among others. As heir to Rudolph, he said he was its leader until the elections the next month. The Fantastic Four told him he would rule wisely.
@@ -97,8 +97,8 @@ Zorba said the choice was for the people to decide, and that they had given him 
 [BEAT 028 | Fantastic Four (1961) #247 | PAGE 5 | KRISTOFF_MOTHER_PANEL — Kristoff and his mother kneel before Doctor Doom in the street. | FRAMING pan | ON_BOX]
 In Fantastic Four issue two hundred forty-seven, Kristoff's mother cried out for her son and begged that he not be killed. She stood in the doorway, terrified that the armored figure had come for the boy. The child was caught between her fear and the return of the master.
 
-[BEAT 029 | Fantastic Four (1961) #247 | PAGE 5 | MOTHER_PLEA_PANEL — Kristoff's mother pleads with Doom and kneels before him in the street. | FRAMING panel_crop | ON_BOX]
-The Fantastic Four watched the reunion and wondered whether they had made a terrible mistake. Reed said it was too soon to tell, and the Human Torch said the meeting clearly showed more than met the eye. The Thing smelled a setup.
+[BEAT 029 | Fantastic Four (1961) #247 | PAGE 5 | FANTASTIC_FOUR_REACT_PANEL — Bottom panel: Sue, Reed, the Human Torch, and the Thing react to Kristoff's reunion with his mother. | FRAMING panel_crop | ON_BOX]
+Sue asks Reed whether they have made a terrible mistake. Reed says it is too soon to tell, but that there is clearly more to this than meets the eye. The Human Torch answers only with a brief question, and the Thing says he smells a setup.
 
 [BEAT 030 | Fantastic Four (1961) #247 | PAGE 8 | ZORBA_TYRANNY_PANEL — Poverty and hunger under Zorba, followed by martial law and robotic police. | FRAMING pan | ON_BOX]
 Zorba's promised golden age fell apart as crime returned and the people faced poverty and hunger. The day before the first free elections, he imposed martial law, and the guardian robots became a mechanical secret police.
@@ -106,8 +106,8 @@ Zorba's promised golden age fell apart as crime returned and the people faced po
 [BEAT 031 | Fantastic Four (1961) #247 | PAGE 9 | MOTHER_KILLED_PANEL — Zorba's robot strikes Kristoff's mother; Doom holds her body. | FRAMING panel_crop | ON_BOX]
 Doom said he had returned, and that the woman and child were once more under his protection. A robot struck, and Doom held the slain mother and demanded to know who had dared do this.
 
-[BEAT 032 | Fantastic Four (1961) #247 | PAGE 9 | DOOM_RAGE_OVER_MOTHER_PANEL — Doom cradles the slain woman after the robot attack; Kristoff cries for his mother. | FRAMING zoom | ON_BOX]
-The robot police ordered everyone out of their dwellings for violating curfew. By order of Zorba, they said, the first person to break curfew would be surrendered for execution, and that order would not be repeated.
+[BEAT 032 | Fantastic Four (1961) #247 | PAGE 9 | ROBOT_CURFEW_PANEL — Right panel: Zorba's robot police announce the curfew execution order. | FRAMING zoom | ON_BOX]
+The robot police say the people are already out of their homes past curfew, and that by order of Zorba the First they must surrender for execution. The robots add that the order will not be repeated.
 
 [BEAT 033 | Fantastic Four (1961) #247 | PAGE 21 | ZORBA_CONFRONTATION_PANEL — Doom overpowers Zorba. | FRAMING zoom | ON_BOX]
 Doom struck Zorba down and said the only man who deserved to be called master was Doom himself. Zorba insisted he was king. Doom answered that no one stood above him, and that Zorba had no claim to the crown while Doom lived.
@@ -134,7 +134,7 @@ Kilgrave ordered Doom to release him, then ordered him to kill himself. Doom ref
 The Avengers entered the chamber on Doom's island, and Doom greeted them and said he wanted them there to witness his ultimate triumph. He said his greatest invention was finally complete. He threw the switch before they could stop him, and the machine slammed down.
 
 [BEAT 040 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 25 | PRISM_BROADCAST_PANEL — The Psycho-Prism erupts with purple energy that spreads across the globe as the Avengers depart. | FRAMING panel_crop | ON_BOX]
-The Psycho-Prism erupted, and Doom told the Avengers they were too late: the Purple Man's power, controlled through his own armor's circuitry, was already permeating the atmosphere above, and the confused heroes agreed to leave. Mr. Kranstein said the prism worked and that they would now destroy the world's governments, and Doom answered that Kranstein had no imagination whatsoever.
+The Psycho-Prism erupted, and Doom told the Avengers they were too late: the Purple Man's power, controlled through Doom's armor circuitry, was already permeating the atmosphere above, and the confused heroes agreed to leave. Mr. Kranstein said the prism worked and that they would now destroy the world's governments, and Doom answered that Kranstein had no imagination whatsoever.
 
 [BEAT 041 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 26 | UN_PANEL — Doom addresses the United Nations and is acclaimed Emperor of the Earth. | FRAMING panel_crop | ON_BOX]
 Two days later, Doctor Doom of Latveria was presented to the General Assembly of the United Nations. Delegates said the world was in chaos and asked for an emperor of the Earth, and they raised their hands in support. Doom accepted, and he told Namor that his help would not be needed any more that day.
@@ -157,8 +157,8 @@ The small crystal around Namor's neck was shattered, but he was still under Doom
 [BEAT 047 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 60 | NAMOR_DESTROYS_PRISM_PANEL — Namor smashes the Psycho-Prism. | FRAMING panel_crop | ON_BOX]
 Doom considered whether it would be wiser to let fate decide. Namor smashed the Psycho-Prism, shouting that Doom had made a fool of him, of Atlantis, and of the world. The Purple Man said Doom's tyranny would not be allowed to continue.
 
-[BEAT 048 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 60 | DOOM_LETS_PRISM_FALL_PANEL — Doom watches the Psycho-Prism shatter; folded arms are not clearly shown. | FRAMING zoom | ON_BOX]
-The Purple Man was hurled through the breaking glass and cried out in confusion. His face filled the panel as the shards flew, and he could only ask what was happening.
+[BEAT 048 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 60 | PURPLE_MAN_SHATTERED_GLASS_PANEL — The Purple Man is hurled through the breaking glass as the Psycho-Prism shatters. | FRAMING zoom | ON_BOX]
+As the prism breaks apart, the Purple Man is thrown through the glass and cries out, asking what is happening.
 
 [BEAT 049 | Marvel Graphic Novel #27: Emperor Doom (1987) | PAGE 61 | AVENGERS_DOUBT_PANEL — Conflict resumes around the world as the Psycho-Prism shatters; the Avengers are not shown watching news reports. | FRAMING pan | ON_BOX]
 As the purple light faded and the shards fell, old conflicts resumed around the world. Troops were ordered to return to Kabul, the old order returned in Johannesburg, and gang members in Los Angeles rejected Doom's orders. In Washington, an officer ordered the missiles put back and armed at once.
