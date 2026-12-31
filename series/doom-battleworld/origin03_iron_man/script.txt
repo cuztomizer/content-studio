@@ -63,7 +63,7 @@ Space dissolved into blinding ribbons of violet light as centuries peeled backwa
 [BEAT 019 | Iron Man (1968) #149 | PAGE TBD_PAGE_PASS | ZURROW_FIRING_PANEL — Tony Stark confronting Zurrow with the shipping logs to Latveria | FRAMING panel_crop | CAPTURE_NEEDED]
 Stark slammed the Latverian shipping logs onto the conference table and demanded to know how Stark International hardware had been funneled behind the Iron Curtain. When Zurrow stammered excuses about foreign intermediaries, Tony shut down the deal on the spot and decided to recover every stolen crate himself.
 
-## Chapter 2: King Arthur's Camelot and Morgan le Fay
+## Chapter 2: King Arthur's Camelot
 
 [BEAT 020 | Iron Man (1968) #150 | PAGE TBD_PAGE_PASS | KNIGHTS_AMBUSH_PANEL — Knights of the Round Table surrounding Iron Man and Doctor Doom in a misty forest | FRAMING pan | CAPTURE_NEEDED]
 In Iron Man issue one hundred fifty, the two armored rivals picked themselves up in a foggy medieval forest and immediately collided with a patrol of knights from the Round Table. Doom refused to kneel or acknowledge any mortal authority, triggering a brief skirmish until Iron Man talked him into riding to Camelot.
@@ -110,6 +110,8 @@ Morgan le Fay saw straight through the iron mask to the desperate son beneath it
 [BEAT 034 | Iron Man (1968) #150 | PAGE TBD_PAGE_PASS | EXCALIBUR_SHARD_PANEL — Morgan le Fay holding up a glowing metallic sliver broken from Excalibur | FRAMING zoom | CAPTURE_NEEDED]
 To seal their alliance, Morgan revealed a tiny chip broken from the legendary sword Excalibur. Channeling her dark sorcery through that relic, she could raise every warrior ever slain by Arthur's blade and bind them to Doom's command.
 
+## Chapter 3: Morgan le Fay's Undead War
+
 [BEAT 035 | Iron Man (1968) #150 | PAGE TBD_PAGE_PASS | UNDEAD_ARMY_RISING_PANEL — Skeletal warriors climbing from the mist behind Doctor Doom | FRAMING full_page | CAPTURE_NEEDED]
 Across the misty fields outside Camelot, the earth split open and an army of armored skeletons dragged themselves out of forgotten graves. Doctor Doom stood at their head, marching toward Arthur's walls with cold certainty.
 
@@ -152,7 +154,7 @@ The makeshift device hurled them back to the modern era in a blinding flash of l
 [BEAT 048 | Iron Man (1968) #150 | PAGE TBD_PAGE_PASS | CAMELOT_NIGHT_WATCH_PANEL — King Arthur's guards sounding the horn as mist rolls across the valley | FRAMING pan | CAPTURE_NEEDED]
 Just before midnight, an unnatural freezing fog rolled down from the northern hills toward Camelot's walls, silencing every bird in the forest. Sentries gripping iron spears peered into the mist and saw hundreds of glowing eye sockets marching out of the dark.
 
-## Chapter 3: Recurring Knightmare — The Year 2093
+## Chapter 4: Recurring Knightmare — The Year 2093
 
 [BEAT 049 | Iron Man (1968) #249 | PAGE 24 | MYSTIC_ARTIFACTS_PANEL — Matching glowing artifacts materializing before Doctor Doom and Tony Stark simultaneously | FRAMING panel_crop | ON_BOX | OLD b049]
 That rivalry wasn't finished. In Iron Man issues two hundred forty-nine and two hundred fifty, matching mystical artifacts pulled Doom and Iron Man forward in time to the year twenty ninety-three.
@@ -217,7 +219,7 @@ Back in the present day, neither Victor von Doom nor Tony Stark remembered a sin
 [BEAT 069 | Iron Man (1968) #249 | PAGE TBD_PAGE_PASS | STARK_ARTIFACT_SCAN_PANEL — Tony Stark running holographic diagnostics on the glowing Arthurian artifact | FRAMING panel_crop | CAPTURE_NEEDED]
 Inside his own workshop, Tony Stark ran every spectrometer and particle scanner he owned over the mysterious relic, only for his computers to return error after error. Before he could lock the artifact inside a containment vault, Doctor Doom's armored boot smashed through the wall.
 
-## Chapter 4: Legacy of Doom — The Forgotten Circuit
+## Chapter 5: Legacy of Doom — The Forgotten Circuit
 
 [BEAT 070 | Iron Man: Legacy of Doom (2008) #1 | PAGE TBD_PAGE_PASS | MARK_VIII_DISPOSAL_PANEL — Tony Stark inspecting an outdated Mark VIII armor and finding an auto-save circuit | FRAMING panel_crop | CAPTURE_NEEDED]
 Years later, in two thousand eight's Iron Man: Legacy of Doom issue one, Tony Stark was dismantling an outdated Mark Eight suit when he discovered an encrypted auto-save circuit. Inside the file lay full visual logs of an adventure he had zero memory of: his forgotten trip to twenty ninety-three with Doctor Doom.
@@ -252,6 +254,8 @@ With Morgan's Pendragon ritual complete, the reforged Excalibur sang with ancien
 [BEAT 080 | Iron Man: Legacy of Doom (2008) #2 | PAGE TBD_PAGE_PASS | SCABBARD_HUNT_PANEL — Doom consulting glowing mystic charts to locate Excalibur's lost scabbard | FRAMING panel_crop | CAPTURE_NEEDED]
 Uniting sword and sheath would turn Doctor Doom into an untouchable warlord beyond the reach of any Avenger or sorcerer. Doom immediately sent his forces across the globe to track the scabbard's hidden signature.
 
+## Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap
+
 [BEAT 081 | Iron Man: Legacy of Doom (2008) #3 | PAGE TBD_PAGE_PASS | EXCALIBUR_DOOM_VS_STARK_PANEL — Excalibur-empowered Doom slicing through Iron Man's repulsor shields | FRAMING panel_crop | CAPTURE_NEEDED]
 In Legacy of Doom issue three, Iron Man intercepted Doom and immediately learned how helpless modern science was against Arthurian sorcery. Wielding Excalibur, Doom tore through Stark's armor plating and forced Tony to retreat just to survive.
 
@@ -282,7 +286,7 @@ When the smoke cleared back on Earth, the Camelot trilogy ended with both men al
 [BEAT 090 | Iron Man: Legacy of Doom (2008) #4 | PAGE TBD_PAGE_PASS | MEPHISTO_DEAL_PANEL — Mephisto leaning close to Doom in Hell, offering power in exchange for Stark's soul | FRAMING zoom | CAPTURE_NEEDED]
 Even with the thousand-eyed horror bearing down on them, Mephisto whispered to Doom that he could walk out of Hell unharmed if he simply surrendered Tony Stark to the flames. Yet Iron Man's scabbard-infused armor broke the infernal snare before Doom could ever collect on the devil's offer.
 
-## Chapter 5: The Armor and the Ego — Why Doom Never Forgives
+## Chapter 7: The Armor and the Ego — Why Doom Never Forgives
 
 [BEAT 091 | Iron Man (1968) #150 | PAGE TBD_PAGE_PASS | DOOM_THRONE_REFLECTION_PANEL — Doom seated alone in Castle Doom examining his scarred gauntlets | FRAMING panel_crop | CAPTURE_NEEDED]
 Across Camelot, twenty ninety-three, and Legacy of Doom, one pattern never changed. Whenever Victor von Doom crossed paths with another man in iron armor, he saw a pale imitation of his own genius — a futurist who relied on gadgets where Doom commanded both science and sorcery.

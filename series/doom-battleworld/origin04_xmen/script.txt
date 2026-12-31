@@ -1,5 +1,5 @@
 # Origin Episode 4 — Doctor Doom vs the X-Men
-# Status: fully narrated | Beats: 108 | Words: 3714 | Est: 24.8 min @ 150 wpm (Target: 28 min)
+# Status: fully narrated | Beats: 108 | Words: 3696 | Est: 24.6 min @ 150 wpm (Target: 28 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -16,10 +16,10 @@ Doom had invited them in as a host. Now he held them as prisoners.
 ## Chapter 1: Kidnapped at the Ballet
 
 [BEAT 004 | Uncanny X-Men (1963) #145 | PAGE TBD_PAGE_PASS | DOOM_THRONE_PANEL — Doom seated on his throne | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom has fought many enemies one on one, but he is not afraid to take on entire teams of heroes at once.
+Doom often faces his foes individually, yet he will just as readily challenge a whole group of heroes.
 
 [BEAT 005 | Uncanny X-Men (1963) #145 | PAGE TBD_PAGE_PASS | DOOM_STORM_PANEL — Doom speaking with Storm | FRAMING panel_crop | CAPTURE_NEEDED]
-His history with the mutant team the X-Men led to several memorable encounters, and a surprising amount of flirting.
+His long history with the X-Men includes several fierce clashes, and some unexpectedly flirtatious moments.
 
 [BEAT 006 | Uncanny X-Men (1963) #145 | PAGE TBD_PAGE_PASS | ARCADE_CAPTURED_PANEL — Arcade held prisoner by Doom | FRAMING pan | CAPTURE_NEEDED]
 They first crossed paths in X-Men issue one hundred forty-five, in nineteen eighty-one, after Doom captured the supervillain Arcade.
@@ -31,7 +31,7 @@ The trap did not begin in Latveria at all; it began inside the quiet elegance of
 Miss Locke, the devoted assistant to the assassin Arcade, brushed against both women and infected them with a lethal contact poison. Only Miss Locke held the antidote, and she made her price painfully simple: the X-Men had to rescue Arcade from Doctor Doom's fortress before the toxin killed them.
 
 [BEAT 009 | Uncanny X-Men (1963) #145 | PAGE TBD_PAGE_PASS | MISS_LOCKE_PANEL — Miss Locke pleading with the X-Men | FRAMING panel_crop | CAPTURE_NEEDED]
-Arcade's assistant, Miss Locke, begged the X-Men to help free him, and the team traveled to Latveria.
+Arcade's aide, Miss Locke, pleaded with the X-Men to rescue him, bringing the mutants to Latveria.
 
 [BEAT 010 | Uncanny X-Men (1963) #145 | PAGE TBD_PAGE_PASS | ARCADE_TRUCK_PANEL — Arcade captured by Doom's forces after trying to play a deadly game with Latveria's monarch | FRAMING panel_crop | CAPTURE_NEEDED]
 Arcade had made the fatal mistake of targeting Victor von Doom like any ordinary rich mark, trying to drag Latveria's ruler into one of his carnival death traps. Doom had dismantled Arcade's schemes effortlessly and hauled the assassin back to Castle Doom in chains.
@@ -64,7 +64,7 @@ Doom set down his goblet with theatrical regret and informed Storm that her frie
 While Storm sat across from Doom, Wolverine, Nightcrawler, Colossus, and Kitty Pryde crept through the castle's lower vaults searching for Arcade. Every shadow felt too quiet, and every unlocked corridor led them straight toward a waiting ambush.
 
 [BEAT 020 | Uncanny X-Men (1963) #146 | PAGE TBD_PAGE_PASS | XMEN_CAPTURED_PANEL — The X-Men captured inside Castle Doom | FRAMING pan | CAPTURE_NEEDED]
-The other X-Men tried to sneak into Doom's castle, but they were soon captured and placed in ingenious death traps.
+The remaining X-Men attempted to slip into Doom's castle unnoticed. His forces caught them and subjected them to elaborate deadly traps.
 
 [BEAT 021 | Uncanny X-Men (1963) #145 | PAGE TBD_PAGE_PASS | TRAP_SPRUNG_PANEL — Steel shutters slamming down over the X-Men as knockout gas floods the hall | FRAMING zoom | CAPTURE_NEEDED]
 The moment the X-Men reached the inner wing, Doom's sensors tripped and sealed the hallways behind foot-thick steel. One by one, Earth's deadliest mutants dropped unconscious into the hands of Latveria's king.
@@ -93,7 +93,7 @@ In the neighboring chamber, freezing water surged past Piotr Rasputin's waist wh
 Watching the monitors from his guarded holding post, even Arcade looked unsettled by the ruthless efficiency of Doom's traps. Arcade built death rooms for sport and profit; Victor von Doom built them like a surgeon dissecting living specimens.
 
 [BEAT 029 | Uncanny X-Men (1963) #146 | PAGE TBD_PAGE_PASS | STORM_SHELL_WEATHER_PANEL — Storm trapped in the metal shell amid violent weather | FRAMING zoom | CAPTURE_NEEDED]
-For Storm, Doom used a device to seal her inside a metal shell, and her claustrophobia erupted as violent weather inside it.
+Doom locked Storm inside a metal casing, triggering her fear of enclosed spaces until a violent storm raged within her prison.
 
 [BEAT 030 | Uncanny X-Men (1963) #146 | PAGE TBD_PAGE_PASS | STORM_CHROME_STATUE_PANEL — Storm frozen from head to toe inside a gleaming silver chrome shell | FRAMING zoom | CAPTURE_NEEDED]
 For Storm, Doom's cruelty was even more intimate. Using a metallic stasis field, he encased Ororo inside a solid chrome statue — leaving her completely conscious, unable to move a finger, and trapped inside the exact suffocating darkness that had haunted her since childhood.
@@ -134,7 +134,7 @@ But the X-Men outthought their traps, and Wolverine freed Storm.
 When Wolverine slashed open the chrome casing around Storm, she did not emerge grateful or calm. Her eyes blazed solid white as weeks of repressed fury and claustrophobic terror exploded outward into the sky.
 
 [BEAT 042 | Uncanny X-Men (1963) #147 | PAGE TBD_PAGE_PASS | STORM_HURRICANE_PANEL — Storm calling down hurricane winds over Castle Doom | FRAMING pan | CAPTURE_NEEDED]
-Furious, Storm raged against Latveria, calling down hurricane-force winds that threatened to destroy Doom's castle, until she calmed herself.
+Enraged, Storm unleashed winds strong enough to bring down Doom's castle upon Latveria, before finally regaining control of herself.
 
 [BEAT 043 | Uncanny X-Men (1963) #147 | PAGE TBD_PAGE_PASS | HURRICANE_LATVERIA_PANEL — Roaring hurricane winds and jagged lightning tearing roofs off Doomstadt | FRAMING full_page | CAPTURE_NEEDED]
 Hurricane-force gales slammed into Castle Doom, ripping banners from the towers and battering the stone ramparts of Doomstadt. For a terrifying moment, Storm's wrath threatened to wipe Latveria's capital straight off the map.
@@ -143,7 +143,7 @@ Hurricane-force gales slammed into Castle Doom, ripping banners from the towers 
 Even with lightning cracking yards from his iron mask, Victor von Doom refused to cower inside his bunker. He stepped onto the exposed balcony and met Storm's fury head-on, realizing that brute force would only push her into destroying everything he ruled.
 
 [BEAT 045 | Uncanny X-Men (1963) #147 | PAGE TBD_PAGE_PASS | ARCADE_RELEASED_PANEL — Doom releasing Arcade to the X-Men | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom apologized and released Arcade into the X-Men's custody.
+Doom offered an apology and handed Arcade over to the X-Men.
 
 [BEAT 046 | Uncanny X-Men (1963) #147 | PAGE TBD_PAGE_PASS | ARCADE_HANDOVER_PANEL — Doom's guards delivering a bruised, terrified Arcade to the X-Men | FRAMING panel_crop | CAPTURE_NEEDED]
 Setting aside his wounded pride with stunning speed, Doom ordered Arcade brought out in chains and handed the assassin directly to the X-Men so they could force Miss Locke to surrender the antidote. Storm pulled back the hurricane just before it leveled the valley.
@@ -155,10 +155,10 @@ Seeing that no weapon in Castle Doom could calm a raging goddess, Doom did somet
 Hovering above the trembling spires of Latveria, Storm looked down at the terrified villagers huddled below and pulled the hurricane back into the sky. She had proven to Victor von Doom that she was no prisoner — and no pawn.
 
 [BEAT 049 | Uncanny X-Men (1963) #147 | PAGE TBD_PAGE_PASS | DOOM_ASKS_STORM_PANEL — Doom asking Storm to start over | FRAMING zoom | CAPTURE_NEEDED]
-Doom gallantly asked whether he could start over with Storm, because he wished to know her better.
+Acting the part of a gentleman, Doom proposed that he and Storm begin again, saying he wanted to learn more about her.
 
 [BEAT 050 | Uncanny X-Men (1963) #147 | PAGE TBD_PAGE_PASS | STORM_CLEAN_SLATE_PANEL — Storm answering Doom | FRAMING panel_crop | CAPTURE_NEEDED]
-Storm agreed to leave with a clean slate and said the next move was Doom's, making this possibly the most awkward first date in Marvel history.
+Storm consented to start fresh and left Doom to make the next move, ending what may have been one of Marvel's strangest first dates.
 
 [BEAT 051 | Uncanny X-Men (1963) #147 | PAGE TBD_PAGE_PASS | XMEN_DEPART_DOOM_WATCHES_PANEL — Doom watching the Blackbird rise into the clearing sky from his parapet | FRAMING pan | CAPTURE_NEEDED]
 As the X-Men flew home with Arcade in custody, Doom stood on his shattered parapet watching Storm disappear into the clouds. Most heroes earned only Victor's contempt, yet Ororo Munroe had earned something far rarer: Doctor Doom's genuine respect — and his watchful eye.
@@ -175,10 +175,10 @@ Three years later, in nineteen eighty-four's Beauty and the Beast issue one, Doc
 The rumor stirred a cold memory Victor had buried decades earlier. Years before, a woman had come to him claiming he had sired her child — a claim Doom had rejected out of hand before having her cast out of his sight.
 
 [BEAT 055 | Beauty and the Beast (1984) #2 | PAGE TBD_PAGE_PASS | FIGHTING_RING_PANEL — Beast and Dazzler forced to fight in the mutant ring | FRAMING pan | CAPTURE_NEEDED]
-In the nineteen eighty-four miniseries Beauty and the Beast, Beast and Dazzler investigated an underground mutant fighting ring, and were forced to fight each other.
+In the nineteen eighty-four miniseries Beauty and the Beast, Beast and Dazzler looked into a secret underground arena where mutants fought, only to be made to battle one another.
 
 [BEAT 056 | Beauty and the Beast (1984) #1 | PAGE TBD_PAGE_PASS | FLYNN_PANEL — Alexander Flynn presiding over the fighting ring | FRAMING panel_crop | CAPTURE_NEEDED]
-They discovered the ring was run by a Latverian mutant named Alexander Flynn, who claimed to be Doom's son.
+The arena's master turned out to be Alexander Flynn, a mutant from Latveria who insisted Doom was his father.
 
 [BEAT 057 | Beauty and the Beast (1984) #2 | PAGE TBD_PAGE_PASS | HEARTBREAK_HOTEL_PANEL — Beast tracking Dazzler to the neon-lit Heartbreak Hotel in Los Angeles | FRAMING pan | CAPTURE_NEEDED]
 In Beauty and the Beast issue two, Hank McCoy — the X-Man known as Beast — tracked his fellow mutant Dazzler to a Los Angeles refuge for runaways called the Heartbreak Hotel. There, Dazzler confessed how she had been lured into Alexander Flynn's Underground Mutant Theater.
@@ -205,7 +205,7 @@ Inside the packed Underground Mutant Theater, Beast swung across the iron catwal
 Just as the dust settled over the wrecked arena, emerald cloak and cold steel emerged from the shadows. Victor von Doom had crossed an ocean personally to inspect the young man who had dared borrow his name.
 
 [BEAT 065 | Beauty and the Beast (1984) #4 | PAGE TBD_PAGE_PASS | FLYNN_DEFEATED_PANEL — Beast and Dazzler defeating Flynn's forces | FRAMING panel_crop | CAPTURE_NEEDED]
-Beast and Dazzler defeated Flynn's forces.
+Together, Beast and Dazzler overcame the men fighting for Flynn.
 
 [BEAT 066 | Beauty and the Beast (1984) #4 | PAGE TBD_PAGE_PASS | DOOM_HUGO_ROBOT_PANEL — Doctor Doom lifting the severed head of Hugo Longride, revealing robotic wiring inside | FRAMING zoom | CAPTURE_NEEDED]
 In issue four, titled Checkmate, Doctor Doom arrived personally at Alexander Flynn's shattered theater in Los Angeles. Finding the body of Flynn's trusted advisor Hugo Longride, Doom calmly lifted Hugo's head off his shoulders — revealing sparks and steel circuitry inside.
@@ -217,7 +217,7 @@ Hugo Longride had never been human at all: he was a lifelike Doom construct plan
 For Alexander Flynn, the revelation was far crueler than any blast from Doom's gauntlets. Every triumph he thought he had earned in Los Angeles had been graded from afar by a Latverian robot — and Doom had judged him completely unworthy.
 
 [BEAT 069 | Beauty and the Beast (1984) #4 | PAGE TBD_PAGE_PASS | DOOM_DENOUNCES_FLYNN_PANEL — Doom denouncing Alexander Flynn | FRAMING zoom | CAPTURE_NEEDED]
-Then Doom appeared and declared that Flynn was not his son, calling him nothing but a contemptible, pitiful disgrace.
+Doom himself then arrived and disowned any connection to Flynn, dismissing him as a wretched disgrace.
 
 [BEAT 070 | Beauty and the Beast (1984) #4 | PAGE TBD_PAGE_PASS | DOOM_LEAVES_FLYNN_PANEL — Doom turning his back on a humiliated Alexander Flynn as Beast and Dazzler watch | FRAMING pan | CAPTURE_NEEDED]
 Finding Flynn weak, sloppy, and defeated by two X-Men, Doom disowned him coldly and walked away into the night. Yet Victor von Doom was far from finished testing the X-Men — and his next move would pit them directly against his oldest enemy, Reed Richards.
@@ -228,10 +228,10 @@ Finding Flynn weak, sloppy, and defeated by two X-Men, Doom disowned him coldly 
 Three years later, in nineteen eighty-seven's Fantastic Four versus the X-Men issue one, young Franklin Richards woke screaming from a prophetic nightmare. In his dream, his father Reed Richards had murdered Sue and the rest of the Fantastic Four, while Wolverine carried the lifeless body of Kitty Pryde.
 
 [BEAT 072 | Fantastic Four vs. the X-Men (1987) #1 | PAGE TBD_PAGE_PASS | DOOM_OFFERS_PANEL — Doom offering to help the X-Men | FRAMING panel_crop | CAPTURE_NEEDED]
-During the nineteen eighty-seven miniseries Fantastic Four versus the X-Men, Doom approached the X-Men with an offer to help heal their injured member Kitty Pryde, Shadowcat.
+During the nineteen eighty-seven miniseries Fantastic Four versus the X-Men, Doom came to the mutants offering to cure Kitty Pryde, also known as Shadowcat.
 
 [BEAT 073 | Fantastic Four vs. the X-Men (1987) #1 | PAGE TBD_PAGE_PASS | KITTY_INTANGIBLE_PANEL — Kitty Pryde trapped in her intangible form | FRAMING zoom | CAPTURE_NEEDED]
-Kitty had become trapped in her intangible form after she was hurt defending the Morlocks from the mutant assassins called the Marauders, during the Mutant Massacre.
+Kitty had been wounded while protecting the Morlocks from the Marauders, mutant killers, during the Mutant Massacre, and she was now stuck in an intangible state.
 
 [BEAT 074 | Fantastic Four vs. the X-Men (1987) #1 | PAGE TBD_PAGE_PASS | KITTY_FADING_PANEL — Shadowcat growing ghostly and translucent inside a containment pod as her molecules drift apart | FRAMING panel_crop | CAPTURE_NEEDED]
 Severely wounded by Harpoon's energy spear during the Mutant Massacre, Kitty Pryde had lost control of her phasing powers. Her body was slowly losing cohesion molecule by molecule; without a scientific miracle, she would evaporate into thin air within days.
@@ -249,7 +249,7 @@ Even inside his own home, Reed's sudden paralysis tore the Fantastic Four apart.
 Refusing to watch Kitty evaporate while Reed Richards wallowed in self-pity, the X-Men walked out of Four Freedoms Plaza and accepted the one offer left on the table: Doctor Doom's invitation to Castle Doom.
 
 [BEAT 079 | Fantastic Four vs. the X-Men (1987) #2 | PAGE TBD_PAGE_PASS | XMEN_ACCEPT_PANEL — The X-Men accepting Doom's offer | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom offered to save her life and said there would be no price, and the X-Men agreed to accept his help.
+Promising to save Kitty without asking for anything in return, Doom persuaded the X-Men to let him try.
 
 [BEAT 080 | Fantastic Four vs. the X-Men (1987) #3 | PAGE TBD_PAGE_PASS | DOOM_HEALS_STORM_PANEL — Inside Castle Doom, Victor's glowing medical scanner effortlessly healing the burns on Storm's arm | FRAMING panel_crop | CAPTURE_NEEDED]
 In issue three, having accepted Doom's offer, the X-Men flew Kitty Pryde straight to Castle Doom in Latveria. Before even touching Kitty, Doom placed Storm's burned arm — injured during a heated clash with the Human Torch — into his medical rig and healed the flesh instantly, gloating over his effortless superiority to Reed Richards.
@@ -264,7 +264,7 @@ Back in New York, learning that the X-Men had handed a dying teenager over to Vi
 Wolverine smelled a trap in every polished word Doom spoke, yet the X-Men had nowhere else to turn as Kitty grew fainter by the hour. Meanwhile, back in New York, Reed's family refused to believe Doom was offering charity out of the goodness of his heart.
 
 [BEAT 084 | Fantastic Four vs. the X-Men (1987) #3 | PAGE TBD_PAGE_PASS | FF_ARRIVE_PANEL — The Fantastic Four arriving in Latveria | FRAMING pan | CAPTURE_NEEDED]
-Convinced that Doom could not be trusted, the Fantastic Four flew to Latveria to stop him.
+The Fantastic Four distrusted Doom, so they flew to Latveria intending to put an end to his plan.
 
 [BEAT 085 | Fantastic Four vs. the X-Men (1987) #3 | PAGE TBD_PAGE_PASS | FF_ARRIVES_LATVERIA_PANEL — The Fantasticar streaking over Latveria's mountains toward Castle Doom's gates | FRAMING pan | CAPTURE_NEEDED]
 Convinced that Doom had lured the X-Men into a lethal snare, the Fantastic Four launched toward Latveria to rescue Kitty by force. High inside his castle tower, Victor von Doom smiled behind his iron mask — because the collision he had engineered was right on schedule.
@@ -275,25 +275,25 @@ Convinced that Doom had lured the X-Men into a lethal snare, the Fantastic Four 
 In issue four, titled A Matter of Faith, Doom's machines still had not stabilized Kitty Pryde. On the eve of her fifteenth birthday, exhausted from fighting off oblivion, Kitty gave up hope and prepared to fade away completely.
 
 [BEAT 087 | Fantastic Four vs. the X-Men (1987) #4 | PAGE TBD_PAGE_PASS | DOOM_ORDERS_PANEL — Doom ordering the X-Men to stop the Fantastic Four | FRAMING panel_crop | CAPTURE_NEEDED]
-With the Fantastic Four disrupting his attempts to save Kitty, Doom ordered the X-Men to stop them from entering the castle.
+As the Fantastic Four interfered with Kitty's treatment, Doom commanded the X-Men to bar them from the castle.
 
 [BEAT 088 | Fantastic Four vs. the X-Men (1987) #4 | PAGE TBD_PAGE_PASS | TEAMS_BRAWL_PANEL — The Fantastic Four and the X-Men fighting outside Castle Doom | FRAMING pan | CAPTURE_NEEDED]
-The two teams brawled outside the castle. The Thing knocked Wolverine unconscious, and Rogue absorbed the Human Torch's flame powers.
+A fight broke out beyond the castle walls. The Thing beat Wolverine senseless, while Rogue took on the Human Torch's powers of fire.
 
 [BEAT 089 | Fantastic Four vs. the X-Men (1987) #4 | PAGE TBD_PAGE_PASS | HERO_VS_HERO_BRAWL_PANEL — Human Torch, Thing, Colossus, and Storm trading devastating blows across Castle Doom's courtyard | FRAMING full_page | CAPTURE_NEEDED]
 Castle Doom's courtyard erupted into full-scale war between Marvel's two greatest families. Human Torch traded fire with Storm's lightning, Colossus slammed into Ben Grimm, and every blast shook the fragile life-support chamber keeping Kitty alive inside.
 
 [BEAT 090 | Fantastic Four vs. the X-Men (1987) #4 | PAGE TBD_PAGE_PASS | FRANKLIN_LOCKHEED_PANEL — Franklin Richards riding Lockheed between the two teams | FRAMING zoom | CAPTURE_NEEDED]
-Then Reed and Sue's young and incredibly powerful son, Franklin Richards, rode in on Kitty's dragon companion Lockheed and brought everyone to their senses.
+The fighting stopped when Franklin Richards, Reed and Sue's immensely powerful young son, arrived riding Kitty's dragon, Lockheed.
 
 [BEAT 091 | Fantastic Four vs. the X-Men (1987) #4 | PAGE TBD_PAGE_PASS | FRANKLIN_SAVES_KITTY_SPIRIT_PANEL — Franklin Richards's dream-self reaching out to pull Kitty back from despair | FRAMING panel_crop | CAPTURE_NEEDED]
 Riding Lockheed straight into the heart of the battle, young Franklin Richards reached Kitty just as she was slipping away and begged her to keep fighting. His pure faith broke the stalemate on the battlefield below — and forced Doctor Doom to make a decision.
 
 [BEAT 092 | Fantastic Four vs. the X-Men (1987) #4 | PAGE TBD_PAGE_PASS | DOOM_WATCHES_PANEL — Doom watching the battle from above | FRAMING panel_crop | CAPTURE_NEEDED]
-Watching from above, Doom considered letting Kitty die so he could blame Richards, but realized it would be a greater victory to cure her when Richards had failed.
+Looking down on them, Doom briefly weighed letting Kitty die and putting the blame on Richards. Saving her where Richards had given up, he decided, would humiliate his rival even more.
 
 [BEAT 093 | Fantastic Four vs. the X-Men (1987) #4 | PAGE TBD_PAGE_PASS | REED_DOUBTS_PANEL — Reed Richards doubting himself | FRAMING zoom | CAPTURE_NEEDED]
-The whole affair turned out to be a plot by Doom to undermine Reed's confidence, because Reed could not tell whether his fears about Doom were real or just his obsession.
+Behind all of this lay Doom's scheme to shake Reed's self-assurance. Reed could no longer separate genuine reasons to fear Doom from his own fixation on him.
 
 [BEAT 094 | Fantastic Four vs. the X-Men (1987) #4 | PAGE TBD_PAGE_PASS | FORGED_JOURNAL_REVEAL_PANEL — Doom's holographic schematic revealing how he planted the fake journal to shatter Reed's confidence | FRAMING zoom | CAPTURE_NEEDED]
 Every single piece of the crisis had been Victor von Doom's psychological masterstroke. Doom had forged and planted that damning journal inside Reed's own archives specifically to poison Reed's conscience and make the world's smartest man too paralyzed to save a child.
@@ -305,33 +305,33 @@ Once Sue and Franklin reminded Reed who he truly was, Doom's psychological poiso
 Doom tried to brush off Sue Storm's accusation with royal arrogance, insisting he knew nothing about any forged journal. Yet the cold look in Sue's eyes told him his greatest mind game had failed — and left Reed Richards stronger than before.
 
 [BEAT 097 | Fantastic Four vs. the X-Men (1987) #4 | PAGE TBD_PAGE_PASS | REED_SAVES_KITTY_PANEL — Reed Richards saving Kitty Pryde | FRAMING panel_crop | CAPTURE_NEEDED]
-In the end, Reed chose to trust his loved ones and himself, and he saved Kitty's life.
+Ultimately, Reed put his faith in his family, his friends, and his own judgment, and Kitty survived because of him.
 
 [BEAT 098 | Fantastic Four vs. the X-Men (1987) #4 | PAGE TBD_PAGE_PASS | SUE_CONFRONTS_DOOM_PANEL — Sue Richards confronting Doom | FRAMING panel_crop | CAPTURE_NEEDED]
 Afterwards, Sue confronted Doom for orchestrating the entire event, and Doom denied it. Sue did not care, because they had proved Doom wrong once again.
 
-[BEAT 099 | X-Men (2024) #28 | PAGE TBD_PAGE_PASS | LATVERIAN_MUTANTS_PANEL — Doom with his team of Latverian mutants | FRAMING pan | CAPTURE_NEEDED]
-Doom and the X-Men were not always on the same side, but Doom seemed to respect them. Years later, in X-Men issue twenty-eight, readers learned that Doom had built his own mutant team, modeled on the X-Men.
+[BEAT 099 | X-Men (2021) #28 | PAGE TBD_PAGE_PASS | LATVERIAN_MUTANTS_PANEL — Doom with his team of Latverian mutants | FRAMING pan | CAPTURE_NEEDED]
+Though Doom and the X-Men were frequently at odds, he appeared to hold them in some regard. Much later, X-Men issue twenty-eight revealed that Doom had formed a mutant squad of his own, patterned after theirs.
 
-[BEAT 100 | X-Men (2024) #28 | PAGE TBD_PAGE_PASS | DOOM_RESCUES_MUTANTS_PANEL — Doom rescuing Latverian mutants | FRAMING pan | CAPTURE_NEEDED]
-Doom had traveled across his country rescuing Latverian mutants from captivity, training them, and gathering them into a team, much as Charles Xavier had done with his X-Men.
+[BEAT 100 | X-Men (2021) #28 | PAGE TBD_PAGE_PASS | DOOM_RESCUES_MUTANTS_PANEL — Doom rescuing Latverian mutants | FRAMING pan | CAPTURE_NEEDED]
+Across Latveria, Doom had freed captive mutants, trained them, and united them under his command, echoing the way Charles Xavier gathered the X-Men.
 
-[BEAT 101 | X-Men (2024) #28 | PAGE TBD_PAGE_PASS | LATVERIAN_MUTANTS_PANEL — Latverian mutants training inside Castle Doom's halls under Victor's green banner | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 101 | X-Men (2021) #28 | PAGE TBD_PAGE_PASS | LATVERIAN_MUTANTS_PANEL — Latverian mutants training inside Castle Doom's halls under Victor's green banner | FRAMING pan | CAPTURE_NEEDED]
 Inside Latveria's borders, Doom did not hunt mutants or lock them in camps the way Western nations did; he rescued them from persecution, gave them citizenship, and forged them into a loyal team answerable strictly to the crown. To Doom, mutant power was simply another national asset — and another group of Latverians under his protection.
 
-[BEAT 102 | X-Men (2024) #28 | PAGE TBD_PAGE_PASS | DOOM_XAVIER_IDEOLOGY_PANEL — Doctor Doom standing tall before his mutant squad, rejecting Xavier's assimilation | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 102 | X-Men (2021) #28 | PAGE TBD_PAGE_PASS | DOOM_XAVIER_IDEOLOGY_PANEL — Doctor Doom standing tall before his mutant squad, rejecting Xavier's assimilation | FRAMING zoom | CAPTURE_NEEDED]
 In Victor von Doom's eyes, Charles Xavier begged humanity for tolerance while Doom simply enforced order by law. Within Latveria's borders, a mutant was neither freak nor martyr — only a subject of Doom.
 
-[BEAT 103 | X-Men (2024) #28 | PAGE TBD_PAGE_PASS | LATVERIA_BANNER_PANEL — Doom standing beside his loyal Latverian mutants beneath Castle Doom's emerald banner | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 103 | X-Men (2021) #28 | PAGE TBD_PAGE_PASS | LATVERIA_BANNER_PANEL — Doom standing beside his loyal Latverian mutants beneath Castle Doom's emerald banner | FRAMING pan | CAPTURE_NEEDED]
 That uneasy respect between Doom and mutantkind would echo across the decades to come. Yet while the X-Men walked away from Latveria with their lives intact, Earth's Mightiest Heroes were about to discover how terrifying Doom becomes when he sets his sights on the entire planet.
 
-[BEAT 104 | X-Men (2024) #28 | PAGE TBD_PAGE_PASS | DOOM_XAVIER_PANEL — Doom speaking about Charles Xavier | FRAMING panel_crop | CAPTURE_NEEDED]
-But Doom believed Xavier was destined to fail at bringing peace between mutants and humans, and that Xavier was not ready for a crown.
+[BEAT 104 | X-Men (2021) #28 | PAGE TBD_PAGE_PASS | DOOM_XAVIER_PANEL — Doom speaking about Charles Xavier | FRAMING panel_crop | CAPTURE_NEEDED]
+Still, Doom thought Xavier would never succeed in reconciling mutants and humans, and considered him unfit to rule.
 
-[BEAT 105 | X-Men (2024) #28 | PAGE TBD_PAGE_PASS | LATVERIAN_MUTANTS_SAFE_PANEL — Doom's mutant team together | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 105 | X-Men (2021) #28 | PAGE TBD_PAGE_PASS | LATVERIAN_MUTANTS_SAFE_PANEL — Doom's mutant team together | FRAMING zoom | CAPTURE_NEEDED]
 Doom knew his Latverian mutants were in danger and did not let them join Xavier. They were alive when many of the X-Men were not, after brutal attacks by the anti-mutant organization Orchis.
 
-[BEAT 106 | X-Men (2024) #28 | PAGE TBD_PAGE_PASS | DOOM_RESOLVED_PANEL — Doom standing with his mutant team | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 106 | X-Men (2021) #28 | PAGE TBD_PAGE_PASS | DOOM_RESOLVED_PANEL — Doom standing with his mutant team | FRAMING panel_crop | CAPTURE_NEEDED]
 Doom respected Xavier's mission, but felt Xavier had not gone far enough. And that is not something anyone can say about Doom.
 
 [BEAT 107 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | AVENGERS_INTRO_PANEL — The early Avengers | FRAMING pan | CAPTURE_NEEDED]

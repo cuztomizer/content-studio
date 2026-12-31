@@ -116,16 +116,16 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b109 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b014 | kept unchanged |
 | b110 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b015 | kept unchanged |
 | b111 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b016 | kept unchanged |
-| b112 | Chapter 12: Rabum Alal and the Beyonders | New Avengers (2013) #33 | TBD_PAGE_PASS | Origin Episode 9 | b023 | kept unchanged |
+| b112 | Chapter 12: Rabum Alal and the Beyonders | New Avengers (2013) #33 | 5 | Origin Episode 9 | b023 | corrected: New Avengers (2013) #33 p5 shows Doom and Molecule Man beneath a machine; narration and tag changed to match |
 | b113 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 14 | Origin Episode 9 | b026 | kept unchanged |
 | b114 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 14 | Origin Episode 9 | b027 | kept unchanged |
 | b115 | Chapter 12: Rabum Alal and the Beyonders | New Avengers (2013) #33 | TBD_PAGE_PASS | Origin Episode 9 | b029 | kept unchanged |
 | b116 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 15 | Origin Episode 9 | b031 | kept unchanged |
 | b117 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 11 | Origin Episode 10 (origin finale) | b001 | kept unchanged |
-| b118 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 35 | Origin Episode 10 (origin finale) | b004 | kept unchanged |
-| b119 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 35 | Origin Episode 10 (origin finale) | b007 | kept unchanged |
-| b120 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #5 | 15 | Origin Episode 10 (origin finale) | b010 | kept unchanged |
-| b121 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #5 | 15 | Origin Episode 10 (origin finale) | b011 | kept unchanged |
-| b122 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 4 | Origin Episode 10 (origin finale) | b014 | kept unchanged |
-| b123 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 4 | Origin Episode 10 (origin finale) | b015 | kept unchanged |
+| b118 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 35 | Origin Episode 10 (origin finale) | b042 | kept unchanged |
+| b119 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 35 | Origin Episode 10 (origin finale) | b043 | kept unchanged |
+| b120 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #5 | 15 | Origin Episode 10 (origin finale) | b075 | kept unchanged |
+| b121 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #5 | 15 | Origin Episode 10 (origin finale) | b076 | kept unchanged |
+| b122 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 4 | Origin Episode 10 (origin finale) | b077 | kept unchanged |
+| b123 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 4 | Origin Episode 10 (origin finale) | b078 | kept unchanged |
 | b124 | Battleworld Map Handoff | Secret Wars (2015) #2 | 46 | Episode 11 (Side Quest) | b070 | moved to Episode 11 (Side Quest) b070 Battleworld Map handoff (SW 2015 #2 p. 46 on box) |

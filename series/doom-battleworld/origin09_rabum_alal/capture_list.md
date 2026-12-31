@@ -2,8 +2,8 @@
 
 - **Status:** fully narrated
 - **Total beats:** 33 (previously 23)
-- **Needs capture:** 23 (+10 newly appended)
-- **On box:** 10
+- **Needs capture:** 22
+- **On box:** 11
 - **One page per beat:** Every beat below needs one captured page from marvelcomicsapp.com. Existing capture requests preserved; new beats appended.
 
 ## New Avengers (2013) #31 (6 beats)
@@ -29,9 +29,8 @@
   - **Beat 010** (Chapter 2: The Molecule Man Bombs) [existing]: MOLECULE_MEN_PANEL — Molecule Men across realities — framing: pan — page: TBD_PAGE_PASS
   - **Beat 028** (Chapter 4: Twenty-Five Years as Rabum Alal) [existing]: INCURSIONS_SPREAD_PANEL — Universes collapsing as Incursions spread — framing: pan — page: TBD_PAGE_PASS
 
-## New Avengers (2013) #33 (7 beats)
+## New Avengers (2013) #33 (6 beats)
   - **Beat 017** (Chapter 2: The Molecule Man Bombs) [appended]: DOOM_OWEN_BARGAIN_PANEL — Doctor Doom standing beside a haunted Owen Reece as the timeline stretches backward — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 023** (Chapter 4: Twenty-Five Years as Rabum Alal) [old b112]: RABUM_ALAL_REVEAL_PANEL — Doom masked as Rabum Alal, the Great Destroyer, standing over a dead Molecule Man — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 024** (Chapter 4: Twenty-Five Years as Rabum Alal) [existing]: DOOM_OWEN_TRAVEL_PANEL — Doom and Owen Reece traveling between realities — framing: pan — page: TBD_PAGE_PASS
   - **Beat 025** (Chapter 4: Twenty-Five Years as Rabum Alal) [appended]: DOOM_TWENTY_FIVE_YEARS_PANEL — Doctor Doom and Owen Reece stepping through portal after portal across twenty-five years of the multiverse — framing: pan — page: TBD_PAGE_PASS
   - **Beat 029** (Chapter 4: Twenty-Five Years as Rabum Alal) [old b115]: STRANGE_HEARS_PLAN_PANEL — Doom explaining his plan to Doctor Strange beside Owen Reece — framing: zoom — page: TBD_PAGE_PASS
@@ -46,6 +45,7 @@
   - **Beat 020** (Chapter 3: The Beyonders Kill the Gods) [appended]: NAMOR_CABAL_PANEL — Namor standing beside Thanos, Terrax, Proxima Midnight, Corvus Glaive, and Maximus as worlds burn — framing: pan — page: TBD_PAGE_PASS
 
 ## Reused / Locked On-Box Pages
+- **Beat 023** (Chapter 4: Twenty-Five Years as Rabum Alal) [old b112]: New Avengers (2013) #33, page 5 — DOOM_OWEN_MACHINE_PANEL — Doom and Molecule Man beneath a huge circular machine; Doom falling downward — framing: full_page — ../ep01_doom/pages/new-avengers-2013-033/RABUM_ALAL_REVEAL_PANEL_p05.webp
 - **Beat 011** (Chapter 2: The Molecule Man Bombs) [old b106]: Secret Wars (2015) #5, page 10 — MIDDLE_PANEL — Flashback of Doom reaching toward Owen Reece at the end of the old multiverse — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_10.webp
 - **Beat 012** (Chapter 2: The Molecule Man Bombs) [old b107]: Secret Wars (2015) #5, page 11 — TOP_AND_MIDDLE_PANELS — Owen Reece, the Molecule Man, sitting alone in the white chamber — framing: pan — ../../secret-wars-2015-issue05/pages/page_11.webp
 - **Beat 013** (Chapter 2: The Molecule Man Bombs) [old b108]: Secret Wars (2015) #5, page 12 — MIDDLE_PANEL — The white light of the Beyonders emerging beyond the multiverse — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_12.webp
@@ -69,6 +69,6 @@
 - **New Avengers (2013) #7:** 1 total capture pages (0 existing, 1 newly appended)
 - **Fantastic Four (1961) #20:** 1 total capture pages (1 existing, 0 newly appended)
 - **Secret Wars (2015) #5:** 2 total capture pages (2 existing, 0 newly appended)
-- **New Avengers (2013) #33:** 7 total capture pages (4 existing, 3 newly appended)
+- **New Avengers (2013) #33:** 6 total capture pages (4 existing, 3 newly appended)
 - **New Avengers (2013) #30:** 2 total capture pages (0 existing, 2 newly appended)
 - **New Avengers (2013) #24:** 1 total capture pages (0 existing, 1 newly appended)

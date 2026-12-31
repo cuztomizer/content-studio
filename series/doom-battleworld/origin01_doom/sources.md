@@ -5,8 +5,8 @@ Every scene in Origin Episode 1 is verified against published Marvel Comics cont
 ## Primary Repo & On-Box Sources
 - `docs/research/doctor-doom/MARVEL_RECAP_PART1_CLEAN.md` — Structure, chapter order, and canon reference for Part 1 (Cold Open, Who Is Doctor Doom, Romani Boy / Cynthia, State University, Monks / Mask / King, Doom vs Namor, Doom vs Black Panther, Doomwar).
 - `docs/DOCTOR_DOOM_SAGA_PLAN.md` — Master saga storyline and verified canon checks.
-- `/workspace/clipper/comicslanetruth/longform/doom-battleworld-series/ep01_doom/capture_map.jsonl` — 35 verified on-box captured pages locked into `beats.json` (Books of Doom #1, #2, #5, #6; Fantastic Four Annual #2; Astonishing Tales #8; Fantastic Four #5, #6, #278).
-- `/workspace/clipper/comicslanetruth/longform/secret-wars-2015-issue02/pages/page_19.webp` & `secret-wars-2015-issue05/pages/page_15.webp` — Verified on-box Secret Wars (2015) cold open pages.
+- `../ep01_doom/capture_map.jsonl` — 35 verified on-box captured pages locked into `beats.json` (Books of Doom #1, #2, #5, #6; Fantastic Four Annual #2; Astonishing Tales #8; Fantastic Four #5, #6, #278).
+- `../../secret-wars-2015-issue02/pages/page_19.webp` & `../../secret-wars-2015-issue05/pages/page_15.webp` — Verified on-box Secret Wars (2015) cold open pages.
 
 ## Issue-Level Web Sources
 - **Books of Doom (2005) #1–6:** Marvel Chronology Project & Marvel Database (`https://marvel.fandom.com/wiki/Books_of_Doom_Vol_1_1` through `_6`)

@@ -11,14 +11,14 @@
   - **Beat 002** (Cold Open): MID_PANEL — Mephisto looming in flame, grinning over the broken alliance — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 003** (Cold Open): BOTTOM_PANEL — Doom standing rigid in his armor amidst the fires of Hell — framing: pan — page: TBD_PAGE_PASS
   - **Beat 022** (Chapter 2: The Contest of the Aged Genghis) [old b074]: VISHANTI_TRIAL_PANEL — Earth's greatest sorcerers competing in the Vishanti's Sorcerer Supreme trial — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 023** (Chapter 2: The Contest of the Aged Genghis): TOP_PANEL — The Aged Genghis awakening in his Himalayan temple surrounded by cosmic light — framing: full_page — page: TBD_PAGE_PASS
+  - **Beat 023** (Chapter 2: The Contest of the Aged Genghis): TOP_PANEL — The Aged Genghis awakening in his Himalayan temple surrounded by cosmic light — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 024** (Chapter 2: The Contest of the Aged Genghis): TOP_PANEL — The hidden Himalayan temple of the Aged Genghis shrouded in snow and mist — framing: pan — page: TBD_PAGE_PASS
   - **Beat 025** (Chapter 2: The Contest of the Aged Genghis): MID_PANEL — Rival mystics Tareva, Wai Chee Yee, and Manuel Diego preparing their spells — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 026** (Chapter 2: The Contest of the Aged Genghis): MID_PANEL — Doctor Strange receiving the mystic summons inside the Sanctum Sanctorum — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 027** (Chapter 2: The Contest of the Aged Genghis): BOTTOM_PANEL — Sorcerers arriving from across the globe in the shadowed temple hall — framing: pan — page: TBD_PAGE_PASS
   - **Beat 028** (Chapter 2: The Contest of the Aged Genghis): TOP_PANEL — Doctor Doom striding into the assembly of stunned sorcerers — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 029** (Chapter 2: The Contest of the Aged Genghis): MID_PANEL — Strange and Doom exchanging a cold glance across the temple floor — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 030** (Chapter 2: The Contest of the Aged Genghis): BOTTOM_PANEL — The Aged Genghis transforming into a towering crystal prison — framing: full_page — page: TBD_PAGE_PASS
+  - **Beat 030** (Chapter 2: The Contest of the Aged Genghis): BOTTOM_PANEL — The Aged Genghis transforming into a towering crystal prison — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 031** (Chapter 2: The Contest of the Aged Genghis): TOP_PANEL — Bolts of violet energy erupting from the crystal toward the contestants — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 032** (Chapter 2: The Contest of the Aged Genghis): MID_PANEL — Fallen contestants turned into hollow-eyed husks attacking the survivors — framing: pan — page: TBD_PAGE_PASS
   - **Beat 033** (Chapter 2: The Contest of the Aged Genghis): BOTTOM_PANEL — Screamer and Khalid Inshallah lunging toward the crystal prison — framing: panel_crop — page: TBD_PAGE_PASS
@@ -66,7 +66,7 @@
   - **Beat 075** (Chapter 4: Into the Pits of Mephisto): MID_PANEL — Strange's astral cape tattered as hellfire slams against his shields — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 076** (Chapter 4: Into the Pits of Mephisto): BOTTOM_PANEL — Cynthia von Doom encased in dark stone and chains behind Mephisto's throne — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 077** (Chapter 4: Into the Pits of Mephisto): TOP_PANEL — Doom's eyes narrowing behind the narrow slits of his iron mask — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 078** (Chapter 4: Into the Pits of Mephisto): MID_PANEL — Mephisto unleashing a colossal wave of hellfire that engulfs both Strange and Doom — framing: full_page — page: TBD_PAGE_PASS
+  - **Beat 078** (Chapter 4: Into the Pits of Mephisto): MID_PANEL — Mephisto unleashing a colossal wave of hellfire that engulfs both Strange and Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 079** (Chapter 4: Into the Pits of Mephisto): BOTTOM_PANEL — Strange on one knee, struggling to hold back the crushing weight of Hell — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 080** (Chapter 5: The Betrayal in Hell) [old b078]: DOOM_BETRAYAL_PANEL — Doom seemingly offering Doctor Strange's soul to Mephisto in exchange for Cynthia — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 081** (Chapter 5: The Betrayal in Hell): TOP_PANEL — Doom firing a blinding bolt directly into Doctor Strange's back — framing: zoom — page: TBD_PAGE_PASS
@@ -84,7 +84,7 @@
   - **Beat 093** (Chapter 6: Cynthia's Renunciation and Ascension) [old b079]: CYNTHIA_ASCENSION_PANEL — Cynthia horrified by Victor's cruelty, rejecting him as pure light lifts her out of Hell — framing: full_page — page: TBD_PAGE_PASS
   - **Beat 094** (Chapter 6: Cynthia's Renunciation and Ascension): TOP_PANEL — Blinding white light erupting from Cynthia and burning Mephisto's claws — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 095** (Chapter 6: Cynthia's Renunciation and Ascension): MID_PANEL — Hellfire recoiling from Cynthia's glowing silhouette like water off hot steel — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 096** (Chapter 6: Cynthia's Renunciation and Ascension): BOTTOM_PANEL — Doom standing motionless beneath the beam of golden light as Cynthia vanishes — framing: full_page — page: TBD_PAGE_PASS
+  - **Beat 096** (Chapter 6: Cynthia's Renunciation and Ascension): BOTTOM_PANEL — Doom standing motionless beneath the beam of golden light as Cynthia vanishes — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 097** (Chapter 6: Cynthia's Renunciation and Ascension): MID_PANEL — Cynthia rising toward a break in the crimson sky, looking down one last time — framing: pan — page: TBD_PAGE_PASS
   - **Beat 098** (Chapter 6: Cynthia's Renunciation and Ascension): BOTTOM_PANEL — Mephisto shrieking in fury as his bargain collapses into nothing — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 099** (Chapter 6: Cynthia's Renunciation and Ascension): TOP_PANEL — Doom activating a hidden sonic device to snap Strange out of paralysis — framing: panel_crop — page: TBD_PAGE_PASS

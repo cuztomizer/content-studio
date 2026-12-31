@@ -75,7 +75,7 @@ Gabriel's expansion expands the Doom origin series from the interim 5-episode sp
 **Runtime target source (Dec 31, 2026):** Runtime targets come directly from Gabriel in Content Creation Lead's chat on Dec 31, 2026:
 - 1:01 AM: *"Multi episode 20 min or 30min long"*
 - *"I am thinking we can do 2 hours total or 3 hours"*
-- *"it can be longer"*
+- 1:28 AM: *"it can be longer"*
 - 1:28 AM: *"5 hours long"*
 
 This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour, 25–40 min/episode architecture. **Style & Storyline:** Follows *Marvel Recap: Doctor Doom* Parts 1–3 in storyline, beat order, and pacing — rewritten completely in our own words, using 100% real Marvel Comics panels and the single clean Narrator voice **Brian** (`en-US-BrianMultilingualNeural`). Zero fabricated scenes, zero padding.
@@ -96,14 +96,14 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 | **01** | `origin01_doom` | `Doctor Doom: Origin of the King` | 31 | **fully narrated** | 175 | 4,045 | 27.0 min | 25–40 min (27 min) |
 | **02** | `origin02_mephisto_torment` | `Doctor Doom vs Mephisto: Torment` | 32 | **fully narrated** | 108 | 4,013 | 26.8 min | 25–40 min (27 min) |
 | **03** | `origin03_iron_man` | `Doctor Doom vs Iron Man: Camelot` | 32 | **fully narrated** | 95 | 3,796 | 25.3 min | 25–40 min (26 min) |
-| **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 108 | 3,714 | 24.8 min | 25–40 min (28 min) |
-| **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 82 | 2,644 | 17.6 min | 25–40 min (30 min) |
-| **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 63 | 1,949 | 13.0 min | 25–40 min (30 min) |
-| **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,278 | 8.5 min | 25–40 min (32 min) |
-| **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 43 | 1,262 | 8.4 min | 25–40 min (30 min) |
-| **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 33 | 1,012 | 6.7 min | 25–40 min (34 min) |
-| **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 16 | 441 | 2.9 min | 25–40 min (32 min) |
-| — | **Origin Series Total (Ep 01–10)** | — | — | **all 10 fully narrated** | **761** | **24,154** | **161.0 min current** | **~296 min (~4h 56m / ~5 hrs)** |
+| **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 108 | 3,696 | 24.6 min | 25–40 min (28 min) |
+| **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 82 | 2,667 | 17.8 min | 25–40 min (30 min) |
+| **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 63 | 1,960 | 13.1 min | 25–40 min (30 min) |
+| **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,290 | 8.6 min | 25–40 min (32 min) |
+| **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 43 | 1,263 | 8.4 min | 25–40 min (30 min) |
+| **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 33 | 1,014 | 6.8 min | 25–40 min (34 min) |
+| **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 79 | 1,787 | 11.9 min | 25–40 min (32 min) |
+| — | **Origin Series Total (Ep 01–10)** | — | — | **all 10 fully narrated** | **824** | **25,531** | **170.3 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
 
 ---
@@ -131,7 +131,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 - **ES Title:** `Doctor Doom contra Iron Man: Camelot` *(36 chars)*
 - **Runtime:** 95 beats, 3,796 words, **25.3 min** @ 150 wpm (Target: 25–40 min).
 - **Hook:** Stranded fourteen centuries before electricity existed, Iron Man blasts Doctor Doom over King Arthur's Camelot while an undead army storms the gates.
-- **Chapters & Verified Issues:** Cold Open; Ch 1 Doomquest — The Trap in Latveria (*Iron Man* #149: Zurrow, Hauptmann smashing the time platform); Ch 2 King Arthur's Camelot & Morgan le Fay (*Iron Man* #150: levitating the throne, Morgan's bargain for Cynthia, Excalibur chip, undead legion, smithy truce); Ch 3 Recurring Knightmare — 2093 (*Iron Man* #249–250: twin relics, Merlin, boy King Arthur, Excalibur beneath the parking lot, aged future Doom & Andros Stark, memory wipe); Ch 4 Legacy of Doom (*Iron Man: Legacy of Doom* #1–4, all 4 issues resolved: Mark VIII auto-save circuit, Morgan's Pendragon ritual, Merlin fusing Excalibur's scabbard into Stark's suit, thousand-eyed demon & Mephisto's trap); Ch 5 The Armor and the Ego. See `origin03_iron_man/sources.md`.
+- **Chapters & Verified Issues:** Cold Open; Ch 1 Doomquest — The Trap in Latveria (*Iron Man* #149: Zurrow, Hauptmann smashing the time platform); Ch 2 King Arthur's Camelot (*Iron Man* #150: levitating the throne, Morgan's bargain for Cynthia, Excalibur chip); Ch 3 Morgan le Fay's Undead War (*Iron Man* #150: undead legion, smithy truce); Ch 4 Recurring Knightmare — 2093 (*Iron Man* #249–250: twin relics, Merlin, boy King Arthur, Excalibur beneath the parking lot, aged future Doom & Andros Stark, memory wipe); Ch 5 Legacy of Doom — The Forgotten Circuit (*Iron Man: Legacy of Doom* #1–2: Mark VIII auto-save circuit, Morgan's Pendragon ritual); Ch 6 Legacy of Doom — Excalibur and Mephisto's Trap (*Iron Man: Legacy of Doom* #3–4: Merlin fusing Excalibur's scabbard into Stark's suit, thousand-eyed demon & Mephisto's trap); Ch 7 The Armor and the Ego. See `origin03_iron_man/sources.md`.
 - **Capture:** 10 beats locked on box (`b043`–`b052` from V&A `capture_map.jsonl`); 85 beats queued.
 - **Handoff:** Story handoff to Origin Episode 04 (*Doctor Doom vs the X-Men*).
 
@@ -140,7 +140,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 - **ES Title:** `Doctor Doom contra los X-Men` *(28 chars)*
 - **Runtime:** Currently 39 beats, 806 words (5.4 min beat sheet). **Target: ~28 min (~4,200 words).**
 - **Hook:** The X-Men wake trapped inside Castle Doom's custom death traps while Storm sits across Victor's dinner table.
-- **Planned Chapters & Verified Issues:** Ch 1 Murderworld & Castle Doom (*Uncanny X-Men* #145–147 — Arcade, chrome Storm, Rogue Storm); Ch 2 The Man Who Claimed to Be Doom's Son (*Beauty and the Beast* #1–4 resolved — Alexander Flynn, Underground Mutant Theater, Hugo Longride robot); Ch 3 Kitty Pryde and the Trap for Reed (*Fantastic Four vs. the X-Men* #1–4 resolved — Franklin's nightmare, Reed's journal, Doom healing Kitty out of pride); Ch 4 Modern Mutant Clash (*X-Men* 2024 #28). See `origin04_xmen/sources.md`.
+- **Planned Chapters & Verified Issues:** Ch 1 Murderworld & Castle Doom (*Uncanny X-Men* #145–147 — Arcade, chrome Storm, Rogue Storm); Ch 2 The Man Who Claimed to Be Doom's Son (*Beauty and the Beast* #1–4 resolved — Alexander Flynn, Underground Mutant Theater, Hugo Longride robot); Ch 3 Kitty Pryde and the Trap for Reed (*Fantastic Four vs. the X-Men* #1–4 resolved — Franklin's nightmare, Reed's journal, Doom healing Kitty out of pride); Ch 4 Modern Mutant Clash (*X-Men* (2021) #28, published November 2023). See `origin04_xmen/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 05 (*Doctor Doom vs the Avengers*).
 
 ### Origin Episode 05 — `Doctor Doom vs the Avengers` *(27 chars)* · **Status: `fully narrated`**
@@ -186,9 +186,9 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 ### Origin Episode 10 (origin finale) — `Doctor Doom vs the Beyonders` *(28 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin10_beyonders/`
 - **ES Title:** `Doctor Doom contra los Beyonders` *(32 chars)*
-- **Runtime:** Currently 11 beats, 241 words (1.6 min beat sheet; 8 on-box *Secret Wars* #1 & #5 pages preserved). **Target: ~32 min (~4,800 words).**
+- **Runtime:** Currently 79 beats, 1,787 words (11.9 min; 53 beats on box). **Target: ~32 min (~4,800 words).**
 - **Hook:** During the Final Incursion, warships invade Manhattan on Earth-616 — and the Avengers, Illuminati, and Reed Richards run out of time.
-- **Planned Chapters & Verified Issues:** Cold Open (*Secret Wars* #1 p. 11, #5 p. 15 on box — carries old `b117`, reuses `b002`); Ch 1 The Final Incursion (*Avengers* #44, *New Avengers* #33, *Secret Wars* #1 — Earth-616 vs Earth-1610, Reed's life raft, heroes falling); Ch 2 Into the White Void (*Secret Wars* #5 p. 15, #1 p. 4 on box — Doom, Doctor Strange, and Molecule Man facing the Beyonders; carries old `b118`–`b123`, ending on "I. DOOM."). See `origin10_beyonders/sources.md`.
+- **Planned Chapters & Verified Issues:** Cold Open (*Secret Wars* #1 pp. 6, 11; *Secret Wars* #5 p. 15 — reuses old `b002`); Ch 1–4 The Final Incursion and the Life Raft (*Secret Wars* (2015) #1 pp. 6–8, 11–35); Ch 5–7 Molecule Man's Story, the Library of Worlds, and Doctor Strange (*Secret Wars* (2015) #1 p. 2; *New Avengers* (2013) #33 pp. 5–27); Ch 8 Facing the Beyonders (*New Avengers* (2013) #33 pp. 28, 30–33; *Secret Wars* (2015) #1 pp. 2–3; *Secret Wars* (2015) #5 p. 15); Ch 9 I. DOOM. (*Secret Wars* (2015) #1 p. 4). Battleworld's creation is reserved for Episode 12. See `origin10_beyonders/sources.md`.
 - **Handoff:** Keeps the Beyonders cliffhanger ("I. DOOM."), then bridges to Episode 11 (Side Quest): *"Before that final stand, Doom had lived through one more story the world rarely tells: the year the Scarlet Witch lived in his castle, and the wedding that never happened. Next: Doom and Wanda."*
 
 ### Episode 11 (Side Quest) — `Doom & Wanda: The Wedding` *(25 chars)* · **Status: `fully narrated`**
@@ -296,7 +296,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 ### Episode 14 — `Greenland: Planet Hulk's War` *(28 chars)*
 - **Target Length:** 15–18 minutes *(Gated: after SW #9)*
 - **Capture Status:** Unless a page is explicitly given, every visual is **page TBD_PAGE_PASS — capture_needed**. Source: Battleworld Lore notes, PR #56.
-- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Greenland (1)** map frame from Ep 3, cutting to Steve Rogers and Devil Dinosaur in Arcade's Killiseum (*Planet Hulk* (2015) #1). *"Steve Rogers is fighting for his life in Doom's arena — and the only way to save Bucky is to kill one of Doom's own Barons."*
+- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Greenland (1)** map frame from Ep 13, cutting to Steve Rogers and Devil Dinosaur in Arcade's Killiseum (*Planet Hulk* (2015) #1). *"Steve Rogers is fighting for his life in Doom's arena — and the only way to save Bucky is to kill one of Doom's own Barons."*
 - **Chapter Outline:**
   1. **Ch 1 — The Oath** (*Planet Hulk* (2015) #1): Steve and Devil Dinosaur survive the Killiseum and corner Arcade for information about Bucky. Brought before Doom, Steve receives his mission from **Sheriff Strange**: kill the Red King, Greenland's Baron, to free Bucky. Entering Greenland, they are saved by **Doc Green**. **Cliffhanger:** Steve has to trust a guide he knows nothing about.
   2. **Ch 2 — The Guide** (*Planet Hulk* (2015) #2): Doc Green recognizes Steve as a Steve Rogers and leads him toward the Mud Kingdom. Steve ends the suffering of an injured creature Doc Green was torturing. **Cliffhanger:** A Sea Hulk drags Steve under the Gamma Lake.
@@ -311,7 +311,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 ### Episode 15 — `Dystopia: Maestro Rules All` *(27 chars)*
 - **Target Length:** 15–18 minutes *(Gated: after SW #9)*
 - **Capture Status:** Unless a page is explicitly given, every visual is **page TBD_PAGE_PASS — capture_needed**. Source: Battleworld Lore notes, PR #56.
-- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Dystopia (2)** map frame from Ep 4, cutting to Maestro dropping his disguise and attacking the rebels in their hideout (*Future Imperfect* (2015) #1). *"Maestro tricked his way into the last rebel hideout in Dystopia — and the only thing standing between him and the rebels is the Thing."*
+- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Dystopia (2)** map frame from Ep 14, cutting to Maestro dropping his disguise and attacking the rebels in their hideout (*Future Imperfect* (2015) #1). *"Maestro tricked his way into the last rebel hideout in Dystopia — and the only thing standing between him and the rebels is the Thing."*
 - **Chapter Outline:**
   1. **Ch 1 — The Tyrant of Dystopia** (*Future Imperfect* (2015) #1): Baron Maestro exiles dissenters to Greenland. The rebels are led by **the Thing, who in this domain is Thaddeus Ross, not Ben Grimm**. **Cliffhanger:** Maestro disguises himself as an old man claiming to be Odin, gets Ruby Summers to bring him inside, and attacks.
   2. **Ch 2 — The Thing Is Thaddeus Ross** (*Future Imperfect* (2015) #2): Flashback to Ross becoming a rock creature after a shuttle passes through cosmic rays. Maestro defeats and captures Ross. **Cliffhanger:** Maestro offers his prisoner a place in a plot against Doom.
@@ -326,7 +326,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 ### Episode 16 — `Age of Apocalypse (2015 Battleworld)` *(36 chars)*
 - **Target Length:** 15–18 minutes *(Gated: after SW #9; explicitly labeled 2015 Battleworld tie-in)*
 - **Capture Status:** Unless a page is explicitly given, every visual is **page TBD_PAGE_PASS — capture_needed**. Source: Battleworld Lore notes, PR #56.
-- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Domain of Apocalypse (3)** map frame from Ep 5, cutting to Holocaust and the Infinite Soldiers invading the Savage Land sanctuary (*Age of Apocalypse* (2015) #1). *"In Battleworld's 2015 Age of Apocalypse, an army storms the last sanctuary for mutants and humans — and it's hunting one mutant who can barely fight."*
+- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Domain of Apocalypse (3)** map frame from Ep 15, cutting to Holocaust and the Infinite Soldiers invading the Savage Land sanctuary (*Age of Apocalypse* (2015) #1). *"In Battleworld's 2015 Age of Apocalypse, an army storms the last sanctuary for mutants and humans — and it's hunting one mutant who can barely fight."*
 - **Chapter Outline:**
   1. **Ch 1 — The Hunt for Cypher** (*Age of Apocalypse* (2015) #1): Doom forbade Baron Apocalypse from invading neighboring domains, so Apocalypse tightens his rule at home. Holocaust destroys the sanctuary while searching for Cypher, who is captured and taken to New Cairo. **Cliffhanger:** Cypher overhears that a virus could wipe out every mutant.
   2. **Ch 2 — Mutually Assured Destruction** (*Age of Apocalypse* (2015) #2): Magneto's X-Men rescue Cypher and capture Cyclops. Magneto needs Cypher's help to turn the Horsemen against Apocalypse. **Cliffhanger:** Apocalypse prepares for war against the humans.
@@ -340,7 +340,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 
 ### Episode 17 — `The Deadlands: Marvel Zombies` *(29 chars)*
 - **Target Length:** 15–18 minutes *(Gated: after SW #9)*
-- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Deadlands (38)** map frame from Ep 6, cutting to Elsa Bloodstone standing alone over a sea of undead Avengers (*Marvel Zombies* (2015) #1). *"Every exile Doom throws off the Shield is supposed to be eaten in minutes — except Elsa Bloodstone found a living child in the middle of the Deadlands."*
+- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Deadlands (38)** map frame from Ep 16, cutting to Elsa Bloodstone standing alone over a sea of undead Avengers (*Marvel Zombies* (2015) #1). *"Every exile Doom throws off the Shield is supposed to be eaten in minutes — except Elsa Bloodstone found a living child in the middle of the Deadlands."*
 - **Chapter Outline:**
   1. **Ch 1 — Exile Beyond the Shield** (*Marvel Zombies* (2015) #1): Elsa Bloodstone's post on the Shield, her father Ulysses's brutal training, and the ambush that strands her in the Deadlands.
   2. **Ch 2 — The Girl Who Shouldn't Exist** (*Marvel Zombies* #1–2): Elsa discovers a mysterious living girl pursued by zombie Mystique and undead superhumans.
@@ -354,7 +354,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 
 ### Episode 18 — `Perfection: Ultron vs Zombies` *(29 chars)*
 - **Target Length:** 15–18 minutes *(Gated: after SW #9)*
-- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Perfection (39)** map frame from Ep 12, cutting to Ultron drones tearing through a wave of undead heroes (*Age of Ultron vs. Marvel Zombies* (2015) #1). *"Doom put Ultron's killer machines right next to the Marvel Zombies — and trapped the last living humans directly between them."*
+- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Perfection (39)** map frame from Ep 17, cutting to Ultron drones tearing through a wave of undead heroes (*Age of Ultron vs. Marvel Zombies* (2015) #1). *"Doom put Ultron's killer machines right next to the Marvel Zombies — and trapped the last living humans directly between them."*
 - **Chapter Outline:**
   1. **Ch 1 — The City of Perfection** (*Age of Ultron vs. Marvel Zombies* #1): Hank Pym, Vision, Wonder Man, and Jim Hammond (the original Human Torch) struggle to survive in Ultron's sterile empire.
   2. **Ch 2 — Machines Meet the Undead** (*Age of Ultron vs. Marvel Zombies* #2): The Deadlands spill into Perfection; Ultron deploys endless drones against zombie heroes who refuse to stay down.
@@ -367,7 +367,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 
 ### Episode 19 — `Warzone: The Endless Civil War` *(30 chars)*
 - **Target Length:** 15–18 minutes *(Gated: after SW #9)*
-- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Warzone (22)** map frame from Ep 13, cutting to the smoking crater that split America into two rival nations (*Civil War* (2015) #1). *"In Warzone, the Superhuman Registration War never ended — a prison explosion tore the country in half, and Iron Man and Captain America became presidents of rival nations."*
+- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Warzone (22)** map frame from Ep 18, cutting to the smoking crater that split America into two rival nations (*Civil War* (2015) #1). *"In Warzone, the Superhuman Registration War never ended — a prison explosion tore the country in half, and Iron Man and Captain America became presidents of rival nations."*
 - **Chapter Outline:**
   1. **Ch 1 — The Iron and The Blue** (*Civil War* (2015) #1): Six years after the prison catastrophe, Tony Stark rules "The Iron" and Steve Rogers rules "The Blue" across the Divide.
   2. **Ch 2 — The Peace Summit Ambush** (*Civil War* #1–2): Tony and Steve meet to negotiate peace — until an assassin murders Miriam Sharpe and shatters the truce.
@@ -380,7 +380,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 
 ### Episode 20 — `House of M: Magneto's Throne` *(28 chars)*
 - **Target Length:** 15–18 minutes *(Gated: after SW #9)*
-- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Monarchy of M (29)** map frame from Ep 14, cutting to Baron Magnus presiding over a mutant aristocracy while a human underground strikes (*House of M* (2015) #1). *"Magneto got everything he ever wanted on Battleworld — a mutant kingdom with his children at his side. And now Quicksilver is plotting to take the crown."*
+- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Monarchy of M (29)** map frame from Ep 19, cutting to Baron Magnus presiding over a mutant aristocracy while a human underground strikes (*House of M* (2015) #1). *"Magneto got everything he ever wanted on Battleworld — a mutant kingdom with his children at his side. And now Quicksilver is plotting to take the crown."*
 - **Chapter Outline:**
   1. **Ch 1 — The Royal House of Magnus** (*House of M* (2015) #1): Magneto's rule over Genosha/Monarchy of M with Scarlet Witch, Quicksilver, and Polaris, while Luke Cage leads the human resistance.
   2. **Ch 2 — Quicksilver's Secret Coup** (*House of M* #2): Pietro conspires with Namor and secretly undermines his father's reign.
@@ -393,7 +393,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 
 ### Episode 21 — `The Shield: Battleworld's Wall` *(30 chars)*
 - **Target Length:** 15–18 minutes *(Gated: after SW #9)*
-- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Shield (41)** map frame from Ep 15, cutting to Commander Abigail Brand staring down a combined tide of zombies, Ultrons, and Annihilation bugs (*Siege* (2015) #1). *"Doom promised the Shield would never fall. Commander Abigail Brand just got a prophecy from the future: the wall falls in twenty-one days."*
+- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Shield (41)** map frame from Ep 20, cutting to Commander Abigail Brand staring down a combined tide of zombies, Ultrons, and Annihilation bugs (*Siege* (2015) #1). *"Doom promised the Shield would never fall. Commander Abigail Brand just got a prophecy from the future: the wall falls in twenty-one days."*
 - **Chapter Outline:**
   1. **Ch 1 — The Garrison of the Damned** (*Siege* (2015) #1): Abigail Brand, Miss America Chavez, Kang, Leonardo da Vinci, and Endless Summers holding the line on the Shield.
   2. **Ch 2 — The Twenty-One-Day Prophecy** (*Siege* #1–2): A time-displaced warning reveals Thanos is coming to break the wall from within.
@@ -406,7 +406,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 
 ### Episode 22 — `New Xandar: Infinity Gauntlet` *(29 chars)*
 - **Target Length:** 15–18 minutes *(Gated: after SW #9)*
-- **0:00–0:10 Cold-Open Hook:** Opens on the exact **New Xandar (40)** map frame from Ep 16, cutting to the Bakian family running through ruined skyscrapers chased by the Annihilation Wave (*Infinity Gauntlet* (2015) #1). *"In New Xandar, the Nova Corps is dead, bugs own the sky, and a teenage girl just found the one weapon Thanos will kill a world to steal."*
+- **0:00–0:10 Cold-Open Hook:** Opens on the exact **New Xandar (40)** map frame from Ep 21, cutting to the Bakian family running through ruined skyscrapers chased by the Annihilation Wave (*Infinity Gauntlet* (2015) #1). *"In New Xandar, the Nova Corps is dead, bugs own the sky, and a teenage girl just found the one weapon Thanos will kill a world to steal."*
 - **Chapter Outline:**
   1. **Ch 1 — Survivors of the Annihilation Wave** (*Infinity Gauntlet* (2015) #1): Anwen Bakian and her family scavenging ruined Xandar while the Nova Corps lies broken.
   2. **Ch 2 — The Star-Lord & The Mind Stone** (*Infinity Gauntlet* #2): Anwen finds the Mind Stone, joins the remaining Nova Corps alongside Peter Quill and Gamora, and draws Thanos's gaze.
@@ -419,7 +419,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 
 ### Episode 23 — `Doomgard: The Thor Corps` *(24 chars)*
 - **Target Length:** 15–18 minutes *(Gated: after SW #9)*
-- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Doomgard (14)** map frame from Ep 17, cutting to Ultimate Thor and Beta Ray Bill standing over the body of a murdered Jane Foster (*Thors* (2015) #1). *"Across Battleworld, the same woman keeps turning up dead in different domains — and the Thor investigating her murder is about to uncover Doom's greatest lie."*
+- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Doomgard (14)** map frame from Ep 22, cutting to Ultimate Thor and Beta Ray Bill standing over the body of a murdered Jane Foster (*Thors* (2015) #1). *"Across Battleworld, the same woman keeps turning up dead in different domains — and the Thor investigating her murder is about to uncover Doom's greatest lie."*
 - **Chapter Outline:**
   1. **Ch 1 — The Police of God Doom** (*Thors* (2015) #1): Ultimate Thor, Beta Ray Bill, and Storm-Thor enforcing Doom's law from Doomgard.
   2. **Ch 2 — The Dead Jane Fosters** (*Thors* #1–2): Identical Jane Foster corpses appear across separate domains, pointing to a killer who shouldn't know what a multiverse is.
@@ -432,7 +432,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 
 ### Episode 24 — `Limbo: Inferno Over Manhattan` *(29 chars)*
 - **Target Length:** 15–18 minutes *(Gated: after SW #9)*
-- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Limbo (37)** map frame from Ep 18, cutting to Colossus leading X-Men into demon-occupied Manhattan (*Inferno* (2015) #1). *"Every year on the anniversary of the Inferno, Colossus leads a suicide raid into demonic Manhattan to save his sister Illyana — and every year, she refuses to come home."*
+- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Limbo (37)** map frame from Ep 23, cutting to Colossus leading X-Men into demon-occupied Manhattan (*Inferno* (2015) #1). *"Every year on the anniversary of the Inferno, Colossus leads a suicide raid into demonic Manhattan to save his sister Illyana — and every year, she refuses to come home."*
 - **Chapter Outline:**
   1. **Ch 1 — Five Years After the Inferno** (*Inferno* (2015) #1): Demons wall off Manhattan under Darkchilde; Colossus, Nightcrawler, Domino, and Boom-Boom prepare their fifth annual raid.
   2. **Ch 2 — Inside the Goblin Queen's Empire** (*Inferno* #2): Madelyne Pryor (the Goblin Queen) and Mister Sinister's dark experiments inside Limbo.
@@ -445,7 +445,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 
 ### Episode 25 — `The Regency: Spider-Man's Vow` *(29 chars)*
 - **Target Length:** 15–18 minutes *(Gated: after SW #9)*
-- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Regency (8)** map frame from Ep 19, cutting to Regent executing the Avengers while Peter Parker hangs up his mask (*Amazing Spider-Man: Renew Your Vows* (2015) #1). *"Regent killed the Avengers and stole their powers. To keep Mary Jane and his daughter Annie alive, Peter Parker made one vow: never put on the Spider-Man suit again."*
+- **0:00–0:10 Cold-Open Hook:** Opens on the exact **Regency (8)** map frame from Ep 24, cutting to Regent executing the Avengers while Peter Parker hangs up his mask (*Amazing Spider-Man: Renew Your Vows* (2015) #1). *"Regent killed the Avengers and stole their powers. To keep Mary Jane and his daughter Annie alive, Peter Parker made one vow: never put on the Spider-Man suit again."*
 - **Chapter Outline:**
   1. **Ch 1 — The Night the Heroes Fell** (*Renew Your Vows* #1): Venom threatens Peter's family; Regent wipes out the Avengers and outlaws superhumans across the Regency.
   2. **Ch 2 — Eight Years in Hiding** (*Renew Your Vows* #2): Peter works quietly while Annie's spider-powers begin to awaken at school under Regent's surveillance.

@@ -4,7 +4,7 @@ Every scene in Origin Episode 5 is verified against published Marvel Comics cont
 
 ## Primary Repo & On-Box Sources
 - `docs/research/doctor-doom/MARVEL_RECAP_PART2_CLEAN.md` — Chapter 4 ("Doom VS The Avengers", 17:51–end, excluding Children's Crusade which lives in Ep 11 Side Quest).
-- `/workspace/clipper/comicslanetruth/longform/doom-battleworld-series/ep01_doom/capture_map.jsonl` — Verified on-box captured pages auto-locked where carried old Ep 1 beats (`b053`–`b057`, `b067`–`b073`) have captures on disk.
+- `../ep01_doom/capture_map.jsonl` — Verified on-box captured pages auto-locked where carried old Ep 1 beats (`b053`–`b057`, `b067`–`b073`) have captures on disk.
 
 ## Issue-Level Web Sources
 - **Avengers (1999) #1 1/2 & Fantastic Four (1961) #17:** Marvel Recap Part 2 & Marvel Database — Major Bowman disguise, captured flying fortress, Hulk smashing Doombot.

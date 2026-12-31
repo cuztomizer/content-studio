@@ -13,3 +13,6 @@ Every scene in Origin Episode 9 is verified against published Marvel Comics cont
 - **New Avengers (2013) #31 ("Rabum Alal"):** Marvel Database (`https://marvel.fandom.com/wiki/New_Avengers_Vol_3_31`) — Doctor Strange and the Black Priests discovering Doctor Doom is Rabum Alal inside the Library of Worlds.
 - **New Avengers (2013) #33 ("In Latveria, the Flowers Die in Summer"):** Marvel Database (`https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33`) — Doom's 25-year crusade with Owen Reece and the Black Swans hunting Molecule Men and forging a weapon to confront the Beyonders.
 - **Secret Wars (2015) #5:** Verified on-box pages 10–15.
+
+## Capture Correction
+- Old beat b112 (Origin Episode 9, b023) now describes `../page_reads/new_avengers_2013_33.md`, p. 5: Doom and Molecule Man beneath a huge machine. This page is not a Rabum Alal reveal; that reveal is on New Avengers (2013) #31, p. 22.

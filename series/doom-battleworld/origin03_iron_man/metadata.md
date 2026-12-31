@@ -18,10 +18,12 @@ When Doctor Doom's treacherous lieutenant hurls Doom and Iron Man back to sixth-
 ### Chapters (Estimated @ 150 wpm)
 - `00:00` Cold Open
 - `00:48` Chapter 1: Doomquest — The Trap in Latveria
-- `04:46` Chapter 2: King Arthur's Camelot and Morgan le Fay
-- `12:19` Chapter 3: Recurring Knightmare — The Year 2093
-- `17:52` Chapter 4: Legacy of Doom — The Forgotten Circuit
-- `23:54` Chapter 5: The Armor and the Ego — Why Doom Never Forgives
+- `04:46` Chapter 2: King Arthur's Camelot
+- `08:39` Chapter 3: Morgan le Fay's Undead War
+- `12:19` Chapter 4: Recurring Knightmare — The Year 2093
+- `17:52` Chapter 5: Legacy of Doom — The Forgotten Circuit
+- `20:59` Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap
+- `23:54` Chapter 7: The Armor and the Ego — Why Doom Never Forgives
 - `25:08` Handoff to Origin Episode 4
 
 #DoctorDoom #IronMan #MarvelComics #ComicsLaneTruth #Camelot

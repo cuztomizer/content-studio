@@ -3,7 +3,7 @@
 Every scene in Origin Episode 6 is verified against published Marvel Comics continuity via the sources below. All narration is rewritten in original prose for Comics Lane Truth.
 
 ## Primary Repo & On-Box Sources
-- `/workspace/clipper/comicslanetruth/longform/doom-battleworld-series/ep01_doom/capture_map.jsonl` — Verified on-box captured pages auto-locked for *Fantastic Four* (1961) #57, #58, #60 (`b038`–`b041`) and any 1984 *Secret Wars* captures present on disk.
+- `../ep01_doom/capture_map.jsonl` — Verified on-box captured pages auto-locked for *Fantastic Four* (1961) #57, #58, #60 (`b038`–`b041`) and any 1984 *Secret Wars* captures present on disk.
 - `docs/research/doctor-doom/MARVEL_RECAP_PART3_CLEAN.md` — Silver Surfer opening reference.
 
 ## Issue-Level Web Sources

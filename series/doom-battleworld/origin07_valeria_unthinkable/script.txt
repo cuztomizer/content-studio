@@ -1,14 +1,14 @@
 # Origin Episode 7 — Doctor Doom: Unthinkable & Valeria
-# Status: fully narrated | Beats: 38 | Words: 1278 | Est: 8.5 min @ 150 wpm (Target: 32 min)
+# Status: fully narrated | Beats: 38 | Words: 1290 | Est: 8.6 min @ 150 wpm (Target: 32 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
 
 [BEAT 001 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | SUE_PREGNANCY_PANEL — Sue Storm in danger during her pregnancy | FRAMING zoom | CAPTURE_NEEDED]
-Sue Storm's unborn baby was giving off massive amounts of energy, threatening to kill both mother and child.
+An enormous discharge of energy from Sue Storm's unborn child threatened both their lives.
 
 [BEAT 002 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | JOHNNY_ASKS_DOOM_PANEL — Johnny Storm asking Doom for help | FRAMING panel_crop | CAPTURE_NEEDED]
-Reed Richards could not help, and Sue's brother Johnny went to the only man with the genius to save them: Doctor Doom.
+Unable to count on Reed Richards for a solution, Sue's brother Johnny turned to Doctor Doom, the only other genius capable of saving them.
 
 [BEAT 003 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | DOOM_PRICE_PANEL — Doom naming his price | FRAMING pan | CAPTURE_NEEDED]
 Doom agreed. His only price was the right to name the child.
@@ -16,7 +16,7 @@ Doom agreed. His only price was the right to name the child.
 ## Chapter 1: The Godfather
 
 [BEAT 004 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | DOOM_ALONE_PANEL — Doom alone in Castle Doom | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom had largely resisted the weakness of caring for others. The greatest threat to that solitude would be the child of his greatest enemies, Reed and Sue Richards' brilliant daughter.
+Doom had mostly kept attachment to other people at bay, seeing it as a weakness. Yet the child born to his bitterest enemies, Reed and Sue Richards, would become the greatest challenge to his isolation.
 
 [BEAT 005 | Fantastic Four (1998) #54 | PAGE 21 | VALERIA_BIRTH_PANEL — Doom delivering Sue Storm's baby and naming her Valeria | FRAMING zoom | ON_BOX | OLD b081]
 Back on Earth, Doom's obsession with Reed Richards took its most personal turn. When Sue Storm's pregnancy threatened to kill both mother and child and Reed was nowhere to be found, Doom delivered the baby safely and named her Valeria, after his lost love, becoming her godfather.
@@ -28,7 +28,7 @@ Johnny Storm knew he was walking into the lion's den when he flew to Latveria to
 Inside the delivery room, Doom did not hesitate for a single heartbeat. Working with icy focus, he stabilized the lethal cosmic surge and brought Sue Storm's baby girl safely into the world — proving once again that Victor could succeed wherever Reed Richards fell short.
 
 [BEAT 008 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | DOOM_NAMES_VALERIA_PANEL — Doom holding the newborn Valeria | FRAMING zoom | CAPTURE_NEEDED]
-Doom delivered the girl safely, chose the name Valeria after his longtime love, and declared that the baby would always be under his protection.
+The birth went safely in Doom's hands. He named the infant Valeria in memory of the woman he had long loved and vowed to protect her forever.
 
 [BEAT 009 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | VALERIA_NAME_PANEL — Doom cradling the newborn infant gently in his armored hands as Sue watches in uneasy silence | FRAMING zoom | CAPTURE_NEEDED]
 Naming Reed Richards's daughter Valeria — after the Romani woman Victor had loved in his youth — was both a tender tribute and an eternal reminder carved into Reed's family tree. Every single time Reed called his daughter's name, he would remember who had saved her.
@@ -85,7 +85,7 @@ In issue seventy, Doom systematically tortured Ben, Johnny, and Sue to prove tha
 Reed turned to Doctor Strange and learned enough magic to fight back. He provoked Doom into claiming that he had gained his power alone, and the insulted demons dragged Doom down to Hell.
 
 [BEAT 025 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | REED_LEARNS_MAGIC_PANEL — Doctor Strange teaching Reed Richards magic | FRAMING pan | CAPTURE_NEEDED]
-Despite Doom's attacks and traps, Reed contacted Doctor Strange, who taught him enough magic to counter Doom's plan.
+Undeterred by the attacks and traps Doom set for him, Reed sought help from Doctor Strange and learned sufficient magic to thwart Doom.
 
 [BEAT 026 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | STRANGE_ASTRAL_LESSON_PANEL — Doctor Strange's astral form instructing Reed Richards to let go of logic and accept magic | FRAMING panel_crop | CAPTURE_NEEDED]
 In landmark issue five hundred, Doctor Strange's astral projection reached Reed inside his prison and handed him the one key Doom never expected Reed to turn: humility. By admitting that he did not understand everything in the universe, Reed finally unlocked enough magic to break free.
@@ -94,7 +94,7 @@ In landmark issue five hundred, Doctor Strange's astral projection reached Reed 
 Confronting Doom in the final showdown, Reed weaponized Victor's greatest weakness — his ego. Reed goaded Doom into loudly denying that the Haazareth demons had given him his power, insisting that everything belonged to Doom alone.
 
 [BEAT 028 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | DOOM_TO_HELL_PANEL — Doom dragged down to Hell by the demons | FRAMING zoom | CAPTURE_NEEDED]
-Reed sent Doom to Hell in Franklin's place.
+Reed cast Doom into Hell, freeing Franklin from that fate.
 
 [BEAT 029 | Fantastic Four (1961) #500 | PAGE TBD_PAGE_PASS | HAAZARETH_DRAG_DOOM_PANEL — Furious Haazareth demons erupting from the floor and dragging Doctor Doom straight into Hell | FRAMING full_page | CAPTURE_NEEDED]
 Hearing Doom break his oath and spit on their pact, the Haazareth Three tore through the floor in screaming fury. They stripped away his unholy armor and dragged Victor von Doom kicking and roaring straight down into Hell in Franklin's place.
@@ -111,7 +111,7 @@ Before the flames swallowed him, Doom fired one last arcane bolt that carved a p
 Doom was supposed to burn in the Haazareth's pit forever. Yet in Fantastic Four issue five hundred thirty-six, titled The Hammer Falls, a blinding metallic object tore through Earth's atmosphere and slammed into a quiet field in Oklahoma: Thor's hammer, Mjolnir.
 
 [BEAT 033 | Fantastic Four (1961) #537 | PAGE TBD_PAGE_PASS | DOOM_THOR_HAMMER_PANEL — Doom clinging to Thor's hammer | FRAMING pan | CAPTURE_NEEDED]
-Doom later escaped Hell by holding onto Thor's hammer as it passed through during Ragnarok, and soon he was back in control of Latveria.
+Much later, during Ragnarok, Doom grabbed Thor's hammer as it traveled through Hell and rode it out. Before long, he was once again ruling Latveria.
 
 [BEAT 034 | Fantastic Four (1961) #537 | PAGE TBD_PAGE_PASS | RAGNAROK_RIFT_HELL_PANEL — An interdimensional rift from Asgard's Ragnarok tearing open the burning sky of Hell as Doom dives through | FRAMING full_page | CAPTURE_NEEDED]
 In issue five hundred thirty-seven, Victor revealed how he had clawed his way out of damnation. While battling endless hordes of demons in Hell, the final pitched battle of Asgard's Ragnarok tore a glowing rift straight through the fabric of Hell itself — and Doom dove headlong into the breach right behind Mjolnir.
@@ -123,7 +123,7 @@ Back in Latveria ten days later, Doom walked into his throne room, executed the 
 Storming the research installation in Oklahoma and overpowering the Fantastic Four, Doom laid his iron gauntlet on Mjolnir's grip, triggering an energy detonation that blacked out the state. Yet even Victor von Doom could not budge Thor's hammer — forcing him to retreat to Latveria empty-handed.
 
 [BEAT 037 | Fantastic Four (1961) #600 | PAGE TBD_PAGE_PASS | YOUNG_VALERIA_PANEL — Young Valeria Richards | FRAMING panel_crop | CAPTURE_NEEDED]
-Time passed before Doom and Valeria met again, and by then Valeria was a young girl and a super-genius on par with her father.
+Years went by before Doom saw Valeria again. By their next meeting, she was a little girl whose brilliance equaled her father's.
 
 ## Handoff to Origin Episode 8
 

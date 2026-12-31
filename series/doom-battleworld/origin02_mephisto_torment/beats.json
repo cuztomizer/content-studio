@@ -600,7 +600,7 @@
       "issue": "Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989)",
       "page": "TBD_PAGE_PASS",
       "panel_region": "TOP_PANEL — The Aged Genghis awakening in his Himalayan temple surrounded by cosmic light",
-      "framing": "full_page",
+      "framing": "panel_crop",
       "capture_needed": true,
       "tts_audio": "audio/beat_023.mp3",
       "visual": {
@@ -609,7 +609,7 @@
         "page": "TBD_PAGE_PASS",
         "region": "TOP_PANEL — The Aged Genghis awakening in his Himalayan temple surrounded by cosmic light",
         "panel": "TOP_PANEL — The Aged Genghis awakening in his Himalayan temple surrounded by cosmic light",
-        "framing": "full_page",
+        "framing": "panel_crop",
         "asset_path": null,
         "capture_needed": true
       }
@@ -782,7 +782,7 @@
       "issue": "Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989)",
       "page": "TBD_PAGE_PASS",
       "panel_region": "BOTTOM_PANEL — The Aged Genghis transforming into a towering crystal prison",
-      "framing": "full_page",
+      "framing": "panel_crop",
       "capture_needed": true,
       "tts_audio": "audio/beat_030.mp3",
       "visual": {
@@ -791,7 +791,7 @@
         "page": "TBD_PAGE_PASS",
         "region": "BOTTOM_PANEL — The Aged Genghis transforming into a towering crystal prison",
         "panel": "BOTTOM_PANEL — The Aged Genghis transforming into a towering crystal prison",
-        "framing": "full_page",
+        "framing": "panel_crop",
         "asset_path": null,
         "capture_needed": true
       }
@@ -2033,7 +2033,7 @@
       "issue": "Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989)",
       "page": "TBD_PAGE_PASS",
       "panel_region": "MID_PANEL — Mephisto unleashing a colossal wave of hellfire that engulfs both Strange and Doom",
-      "framing": "full_page",
+      "framing": "panel_crop",
       "capture_needed": true,
       "tts_audio": "audio/beat_078.mp3",
       "visual": {
@@ -2042,7 +2042,7 @@
         "page": "TBD_PAGE_PASS",
         "region": "MID_PANEL — Mephisto unleashing a colossal wave of hellfire that engulfs both Strange and Doom",
         "panel": "MID_PANEL — Mephisto unleashing a colossal wave of hellfire that engulfs both Strange and Doom",
-        "framing": "full_page",
+        "framing": "panel_crop",
         "asset_path": null,
         "capture_needed": true
       }
@@ -2503,7 +2503,7 @@
       "issue": "Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989)",
       "page": "TBD_PAGE_PASS",
       "panel_region": "BOTTOM_PANEL — Doom standing motionless beneath the beam of golden light as Cynthia vanishes",
-      "framing": "full_page",
+      "framing": "panel_crop",
       "capture_needed": true,
       "tts_audio": "audio/beat_096.mp3",
       "visual": {
@@ -2512,7 +2512,7 @@
         "page": "TBD_PAGE_PASS",
         "region": "BOTTOM_PANEL — Doom standing motionless beneath the beam of golden light as Cynthia vanishes",
         "panel": "BOTTOM_PANEL — Doom standing motionless beneath the beam of golden light as Cynthia vanishes",
-        "framing": "full_page",
+        "framing": "panel_crop",
         "asset_path": null,
         "capture_needed": true
       }

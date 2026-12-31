@@ -1,5 +1,5 @@
 # Origin Episode 9 — Doctor Doom: The Secret of Rabum Alal
-# Status: fully narrated | Beats: 33 | Words: 1012 | Est: 6.7 min @ 150 wpm (Target: 34 min)
+# Status: fully narrated | Beats: 33 | Words: 1014 | Est: 6.8 min @ 150 wpm (Target: 34 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -22,10 +22,10 @@ If two alternate Earths collided in an Incursion, both universes died.
 In New Avengers issue six, Blue Hell, the crisis reached Doom's own doorstep. The sky over Latveria cracked open to reveal a dead blue Earth plunging straight toward Doomstadt, while the Illuminati rushed into Victor's kingdom to deploy an antimatter bomb.
 
 [BEAT 006 | New Avengers (2013) #6 | PAGE TBD_PAGE_PASS | LATVERIA_INCURSION_PANEL — An alternate Earth filling the sky over Latveria | FRAMING zoom | CAPTURE_NEEDED]
-One such Incursion threatened Doom's home reality in New Avengers. Over Latveria, the sky suddenly filled with an alternate Earth on a collision course with Earth.
+New Avengers brought one of these Incursions to Doom's own universe, as another Earth abruptly appeared above Latveria heading straight for it.
 
 [BEAT 007 | New Avengers (2013) #6 | PAGE TBD_PAGE_PASS | ILLUMINATI_PANEL — The Illuminati facing the Incursion | FRAMING panel_crop | CAPTURE_NEEDED]
-The secret alliance known as the Illuminati stopped that Incursion by destroying the alternate Earth.
+The Illuminati, a hidden group of powerful allies, ended that Incursion by annihilating the approaching Earth.
 
 [BEAT 008 | New Avengers (2013) #7 | PAGE TBD_PAGE_PASS | DOOM_MAPMAKER_SHARD_PANEL — Doctor Doom in his throne room studying a glowing hexagonal shard fallen from the Incursion | FRAMING zoom | CAPTURE_NEEDED]
 In New Avengers issue seven, Thrones, after the Illuminati slipped away believing Victor knew nothing, Doom stood in his throne room holding a glowing fragment recovered from the destroyed Earth — and realized someone outside reality was murdering the multiverse.
@@ -33,10 +33,10 @@ In New Avengers issue seven, Thrones, after the Illuminati slipped away believin
 ## Chapter 2: The Molecule Man Bombs
 
 [BEAT 009 | Fantastic Four (1961) #20 | PAGE TBD_PAGE_PASS | MOLECULE_MAN_ORIGIN_PANEL — The accident that created the Molecule Man | FRAMING panel_crop | CAPTURE_NEEDED]
-The Beyonders had engineered the accident that created the matter-manipulating villain Owen Reece, the Molecule Man, way back in Fantastic Four issue twenty, in nineteen sixty-three.
+Way back in Fantastic Four issue twenty, published in nineteen sixty-three, the Beyonders had arranged the accident that turned Owen Reece into Molecule Man, a villain able to control matter.
 
 [BEAT 010 | Secret Wars (2015) #5 | PAGE TBD_PAGE_PASS | MOLECULE_MEN_PANEL — Molecule Men across realities | FRAMING pan | CAPTURE_NEEDED]
-They duplicated that accident in every other reality. When a Molecule Man's life ended, the reality he lived in died with him.
+They repeated the accident throughout the multiverse. Each reality was bound to its own Molecule Man and perished when he died.
 
 [BEAT 011 | Secret Wars (2015) #5 | PAGE 10 | MIDDLE_PANEL — Flashback of Doom reaching toward Owen Reece at the end of the old multiverse | FRAMING panel_crop | ON_BOX | OLD b106]
 Long before that final collision, Doom had found the single man standing at the center of the crisis.
@@ -78,11 +78,11 @@ Doctor Strange traveled with the Black Priests to meet a mysterious figure calle
 [BEAT 022 | New Avengers (2013) #31 | PAGE TBD_PAGE_PASS | DOOM_UNMASKED_RABUM_ALAL_PANEL — Victor von Doom rising from his white throne before a stunned Doctor Strange in the Library of Worlds | FRAMING full_page | CAPTURE_NEEDED]
 In New Avengers issue thirty-one, Doctor Strange and the Black Priests breached the Library of Worlds and came face to face with the Great Destroyer himself — Victor von Doom, wearing white robes, flanked by Molecule Man.
 
-[BEAT 023 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | RABUM_ALAL_REVEAL_PANEL — Doom masked as Rabum Alal, the Great Destroyer, standing over a dead Molecule Man | FRAMING panel_crop | CAPTURE_NEEDED | OLD b112]
-Doom traveled through the multiverse under a terrifying new name: Rabum Alal, the Great Destroyer. On Owen's instructions, he began killing Molecule Men early to disarm the Beyonders' experiment.
+[BEAT 023 | New Avengers (2013) #33 | PAGE 5 | DOOM_OWEN_MACHINE_PANEL — Doom and Molecule Man beneath a huge circular machine; Doom falling downward | FRAMING full_page | ON_BOX | OLD b112]
+Beneath a gigantic circular machine, Doom had opened a passage for Owen Reece. Owen told Victor that the way led downward, and Doom began to fall.
 
 [BEAT 024 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_OWEN_TRAVEL_PANEL — Doom and Owen Reece traveling between realities | FRAMING pan | CAPTURE_NEEDED]
-Becoming aware of the Beyonders' plan while investigating the deaths of universes, Doom and his reality's Molecule Man began crossing the multiverse to kill Molecule Men and foil the experiment.
+While probing the destruction of universes, Doom uncovered what the Beyonders intended. He and the Molecule Man of his universe then traveled between realities, killing other Molecule Men in an effort to stop the experiment.
 
 [BEAT 025 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_TWENTY_FIVE_YEARS_PANEL — Doctor Doom and Owen Reece stepping through portal after portal across twenty-five years of the multiverse | FRAMING pan | CAPTURE_NEEDED]
 Using his time platform, Doom had traveled back twenty-five years before the first Incursion. For a quarter century, Victor and Owen hunted down alternate Molecule Men one by one, trying to deny the Beyonders the simultaneous explosion they wanted.
@@ -100,7 +100,7 @@ Each early death still destroyed a universe, and the shrinking multiverse pushed
 Killing Molecule Men had only made the collapse worse. Doom explained to Doctor Strange that he and Owen had changed their plan and begun capturing the remaining Molecule Men instead.
 
 [BEAT 030 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_REALIZES_PANEL — Doom realizing the cost of his plan | FRAMING zoom | CAPTURE_NEEDED]
-Doom soon understood that his own actions across the multiverse were causing the Incursions and threatening every reality.
+Before long, Doom realized that his travels and killings were themselves triggering the Incursions and endangering every universe.
 
 [BEAT 031 | Secret Wars (2015) #5 | PAGE 15 | TOP_PANEL — Doom revealing the mass of collected Molecule Men weaponized as a bomb | FRAMING panel_crop | ON_BOX | OLD b116]
 Doom and Owen had collected the remaining Molecule Men into one colossal weapon — a bomb built from the Beyonders' own bombs. Now he only needed to reach the Beyonders before the last two universes collided.

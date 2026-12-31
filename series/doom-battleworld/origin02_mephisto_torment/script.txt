@@ -74,7 +74,7 @@ Doom tried science, he tried time travel, and he tried every dark spell in Castl
 [BEAT 022 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | VISHANTI_TRIAL_PANEL — Earth's greatest sorcerers competing in the Vishanti's Sorcerer Supreme trial | FRAMING pan | CAPTURE_NEEDED | OLD b074]
 By nineteen eighty-nine's Triumph and Torment, Doom had failed to free Cynthia through science, time travel, and conquest. Then the ancient Vishanti summoned Earth's greatest mystics to compete for the title of Sorcerer Supreme.
 
-[BEAT 023 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | TOP_PANEL — The Aged Genghis awakening in his Himalayan temple surrounded by cosmic light | FRAMING full_page | CAPTURE_NEEDED]
+[BEAT 023 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | TOP_PANEL — The Aged Genghis awakening in his Himalayan temple surrounded by cosmic light | FRAMING panel_crop | CAPTURE_NEEDED]
 Once every hundred years, the immortal mystic known as the Aged Genghis wakes for a single lucid day. Empowered by the Vishanti, he calls the strongest sorcerers on Earth to a remote temple to test who deserves the mantle of Sorcerer Supreme.
 
 [BEAT 024 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | TOP_PANEL — The hidden Himalayan temple of the Aged Genghis shrouded in snow and mist | FRAMING pan | CAPTURE_NEEDED]
@@ -95,7 +95,7 @@ Doctor Doom entered the temple in full steel armor and emerald cloak, radiating 
 [BEAT 029 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | MID_PANEL — Strange and Doom exchanging a cold glance across the temple floor | FRAMING panel_crop | CAPTURE_NEEDED]
 Most of the other contestants dismissed Doom as a technological warlord pretending to be a wizard. Stephen Strange knew better: Victor had studied forbidden magic for decades, and his willpower rivaled anyone in the room.
 
-[BEAT 030 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | BOTTOM_PANEL — The Aged Genghis transforming into a towering crystal prison | FRAMING full_page | CAPTURE_NEEDED]
+[BEAT 030 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | BOTTOM_PANEL — The Aged Genghis transforming into a towering crystal prison | FRAMING panel_crop | CAPTURE_NEEDED]
 The Aged Genghis announced the rules of the trial and immediately encased himself inside a colossal, jagged prison of living crystal. Whoever shattered the crystal and freed him would claim the title of Sorcerer Supreme.
 
 [BEAT 031 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | TOP_PANEL — Bolts of violet energy erupting from the crystal toward the contestants | FRAMING panel_crop | CAPTURE_NEEDED]
@@ -243,7 +243,7 @@ With a lazy wave of his hand, Mephisto parted the flames behind his throne to re
 [BEAT 077 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | TOP_PANEL — Doom's eyes narrowing behind the narrow slits of his iron mask | FRAMING zoom | CAPTURE_NEEDED]
 Seeing his mother's agony stripped away the last trace of patience in Victor von Doom. He raised his gauntlets and demanded her release immediately, swearing to tear Mephisto's kingdom apart if the devil refused.
 
-[BEAT 078 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | MID_PANEL — Mephisto unleashing a colossal wave of hellfire that engulfs both Strange and Doom | FRAMING full_page | CAPTURE_NEEDED]
+[BEAT 078 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | MID_PANEL — Mephisto unleashing a colossal wave of hellfire that engulfs both Strange and Doom | FRAMING panel_crop | CAPTURE_NEEDED]
 Mephisto did not even bother standing up from his throne. He unleashed a tidal wave of absolute infernal power that battered Strange's strongest shields and scorched Doom's armor down to bare metal.
 
 [BEAT 079 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | BOTTOM_PANEL — Strange on one knee, struggling to hold back the crushing weight of Hell | FRAMING panel_crop | CAPTURE_NEEDED]
@@ -301,7 +301,7 @@ Mephisto roared in agony as radiant white light burst from Cynthia's spirit. Hel
 [BEAT 095 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | MID_PANEL — Hellfire recoiling from Cynthia's glowing silhouette like water off hot steel | FRAMING zoom | CAPTURE_NEEDED]
 That moment exposed the one cosmic law even Mephisto could never rewrite. Hell has no jurisdiction over a soul purged of selfishness; by choosing mercy for a stranger over her own escape, Cynthia shattered the devil's contract from the inside.
 
-[BEAT 096 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | BOTTOM_PANEL — Doom standing motionless beneath the beam of golden light as Cynthia vanishes | FRAMING full_page | CAPTURE_NEEDED]
+[BEAT 096 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | BOTTOM_PANEL — Doom standing motionless beneath the beam of golden light as Cynthia vanishes | FRAMING panel_crop | CAPTURE_NEEDED]
 Doom stood utterly motionless beneath the blinding pillar of light, watching his mother rise into heaven believing he was irredeemable. He did not cry out, and he did not beg her to forgive him.
 
 [BEAT 097 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE TBD_PAGE_PASS | MID_PANEL — Cynthia rising toward a break in the crimson sky, looking down one last time | FRAMING pan | CAPTURE_NEEDED]

@@ -1,5 +1,5 @@
 # Origin Episode 8 — Doctor Doom & Valeria: Doomworld
-# Status: fully narrated | Beats: 43 | Words: 1262 | Est: 8.4 min @ 150 wpm (Target: 30 min)
+# Status: fully narrated | Beats: 43 | Words: 1263 | Est: 8.4 min @ 150 wpm (Target: 30 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -16,19 +16,19 @@ Before he ever created Battleworld, Victor von Doom got a dress rehearsal for go
 As Valeria Richards grew into a genius who rivaled her father, she could walk into Castle Doom without fear and call its tyrant Uncle Doom. Yet Doom was still hunting for a power that Reed could never take away.
 
 [BEAT 004 | FF (2011) #1 | PAGE TBD_PAGE_PASS | FUTURE_FOUNDATION_PANEL — Valeria with the Future Foundation | FRAMING pan | CAPTURE_NEEDED]
-Valeria was a member of the Future Foundation, a group Reed organized to train young minds to help shape the future.
+Valeria belonged to the Future Foundation, which Reed had founded to educate gifted children who would help build the future.
 
 [BEAT 005 | Fantastic Four (1961) #600 | PAGE 12 | DAMAGED_DOOM_PANEL — Doom with his mind damaged after the Intelligencia used him | FRAMING pan | ON_BOX | OLD b098]
 After the Intelligencia had used Doom's mind, Victor's own thoughts were badly damaged. The smartest man in Latveria could no longer rely on the mind that had built his empire.
 
 [BEAT 006 | Fall of the Hulks: Alpha (2009) #1 | PAGE TBD_PAGE_PASS | INTELLIGENCIA_PANEL — The Intelligencia holding Doom | FRAMING panel_crop | CAPTURE_NEEDED]
-The Intelligencia, a group of supervillains, had kidnapped Doom as part of a scheme to absorb the minds of the world's greatest geniuses.
+A group of supervillains calling itself the Intelligencia abducted Doom, intending to combine the intellects of Earth's foremost geniuses.
 
 [BEAT 007 | Fall of the Hulks: Alpha (2009) #1 | PAGE TBD_PAGE_PASS | INTELLIGENCIA_CONCLAVE_PANEL — The Leader, Wizard, Mad Thinker, and Red Ghost plotting inside their secret citadel | FRAMING pan | CAPTURE_NEEDED]
 In Fall of the Hulks: Alpha, the Leader, the Wizard, the Mad Thinker, the Red Ghost, and Egghead had formed the Intelligencia — a cabal of criminal geniuses hungry for cosmic secrets. Kidnapping Doctor Doom to exploit his intellect was their boldest gamble yet.
 
 [BEAT 008 | Fall of the Hulks: Alpha (2009) #1 | PAGE TBD_PAGE_PASS | BANNER_OUTSMARTS_PANEL — Bruce Banner outsmarting Doom | FRAMING zoom | CAPTURE_NEEDED]
-When Doom tried to absorb the mind of Bruce Banner for himself, Banner outsmarted him, and Doom's brain was damaged.
+Doom attempted to take Bruce Banner's mind, but Banner outwitted him and left Doom with a damaged brain.
 
 [BEAT 009 | Fall of the Hulks: Alpha (2009) #1 | PAGE TBD_PAGE_PASS | DOOM_MIND_SHATTERED_PANEL — Doctor Doom staggering backward clutching his iron helmet as his genius collapses into static | FRAMING zoom | CAPTURE_NEEDED]
 When Bruce Banner turned Doom's own cosmic-ray siphoning trick back against him, Victor's razor-sharp intellect fractured overnight. For the first time in his life, the proudest genius on Earth could barely string two complex equations together.
@@ -36,22 +36,22 @@ When Bruce Banner turned Doom's own cosmic-ray siphoning trick back against him,
 ## Chapter 2: The Council of Reeds and Uncle Doom
 
 [BEAT 010 | Fantastic Four (1961) #571 | PAGE TBD_PAGE_PASS | COUNCIL_OF_REEDS_PANEL — The Council of Reeds assembled | FRAMING pan | CAPTURE_NEEDED]
-Not long before, Reed had been recruited by alternate versions of himself called the Council of Reeds, who worked to improve worlds across the multiverse.
+Shortly before then, the Council of Reeds had enlisted Reed. Its members were alternate Reeds dedicated to bettering worlds throughout the multiverse.
 
 [BEAT 011 | Fantastic Four (1961) #571 | PAGE TBD_PAGE_PASS | COUNCIL_BRIDGE_PANEL — Reed Richards stepping through the Bridge to meet an entire hall of alternate Reed Richards | FRAMING full_page | CAPTURE_NEEDED]
 In Fantastic Four issue five hundred seventy-one, Solve Everything, Reed Richards had built an interdimensional portal called the Bridge and discovered the Interdimensional Council of Reeds — alternate versions of himself who had abandoned their families to solve every problem in the multiverse, starting by lobotomizing their realities' Doctor Dooms.
 
 [BEAT 012 | Fantastic Four (1961) #572 | PAGE TBD_PAGE_PASS | CELESTIALS_ATTACK_PANEL — Celestials attacking the Council of Reeds | FRAMING pan | CAPTURE_NEEDED]
-When the cosmic beings known as the Celestials attacked the Council, Reed left them and returned to his own universe, leaving the Council to be destroyed.
+When the cosmic Celestials descended on the Council, Reed abandoned his counterparts to their destruction and went back to his home universe.
 
 [BEAT 013 | Fantastic Four (1961) #572 | PAGE TBD_PAGE_PASS | MAD_CELESTIALS_INVADE_PANEL — Towering Mad Celestials of Earth-4280 blasting their way into the Council of Reeds' headquarters | FRAMING full_page | CAPTURE_NEEDED]
 In issue five hundred seventy-two, the Mad Celestials of Earth-four-two-eight-zero invaded the Council's base and began slaughtering alternate Reeds effortlessly. Realizing the Council's cold arrogance would doom everyone he loved, Earth-616's Reed chose his family and walked away.
 
 [BEAT 014 | FF (2011) #3 | PAGE TBD_PAGE_PASS | VALERIA_SEEKS_DOOM_PANEL — Valeria going to Doom for help | FRAMING panel_crop | CAPTURE_NEEDED]
-When Valeria heard about this, she became convinced her father had made a mistake. So she went to the one man who could help her: her Uncle Doom.
+On learning what had happened, Valeria decided her father was wrong. She turned for help to Uncle Doom.
 
 [BEAT 015 | FF (2011) #3 | PAGE TBD_PAGE_PASS | VALERIA_OFFER_PANEL — Valeria making her offer to Doom | FRAMING zoom | CAPTURE_NEEDED]
-Valeria diagnosed his brain damage and made him an offer: she would restore his mind if he helped her save the Council of Reeds. Doom agreed.
+After identifying the damage to his brain, Valeria proposed a bargain: she would repair his mind, and in exchange he would aid her mission to rescue the Council of Reeds. Doom accepted.
 
 [BEAT 016 | FF (2011) #3 | PAGE TBD_PAGE_PASS | VALERIA_KRISTOFF_PANEL — Valeria and the Future Foundation using Kristoff's memories to restore Doom | FRAMING panel_crop | CAPTURE_NEEDED | OLD b099]
 Valeria offered to restore her godfather if he helped save the Council of Reeds, a gathering of alternate versions of Reed Richards, from the Celestials. To rebuild Doom's missing knowledge, the Future Foundation turned to Kristoff, who carried Doom's memories.
@@ -60,36 +60,36 @@ Valeria offered to restore her godfather if he helped save the Council of Reeds,
 Walking right past Latveria's guards like she owned the castle, young Valeria Richards looked past the iron mask and diagnosed Victor's damaged mind in minutes. She offered Uncle Doom a straight deal: join the Future Foundation, help stop the rogue Reeds, and she would rebuild his brain.
 
 [BEAT 018 | FF (2011) #3 | PAGE TBD_PAGE_PASS | KRISTOFF_RULES_PANEL — Kristoff ruling Latveria as Doom | FRAMING panel_crop | CAPTURE_NEEDED]
-Kristoff had been implanted with Doom's memories, and he was ruling Latveria while pretending to be Doom.
+Meanwhile, Kristoff, whose mind held Doom's memories, was governing Latveria in Doom's place and pretending to be him.
 
 [BEAT 019 | FF (2011) #3 | PAGE TBD_PAGE_PASS | REBUILD_MIND_PANEL — The Future Foundation restoring Doom's mind with Kristoff's help | FRAMING pan | CAPTURE_NEEDED]
-The Future Foundation used Kristoff's brain to rebuild Doom's mind.
+Kristoff's brain gave the Future Foundation what it needed to repair Doom's mind.
 
 [BEAT 020 | FF (2011) #3 | PAGE TBD_PAGE_PASS | DOOM_REFUSES_THRONE_PANEL — Doom refusing Kristoff's offer of the throne | FRAMING panel_crop | CAPTURE_NEEDED]
-When Kristoff tried to give up the throne, Doom refused, saying he had promised Valeria he would help her.
+Kristoff offered to step down, but Doom declined the throne because he had given Valeria his word that he would assist her.
 
 ## Chapter 3: The Mad Celestials
 
 [BEAT 021 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | CELESTIALS_CONFRONT_PANEL — Doom and the Future Foundation facing the Celestials | FRAMING pan | CAPTURE_NEEDED]
-Doom, the Future Foundation kids, Kristoff, and Valeria's grandfather, the time-traveling Nathaniel Richards, traveled to the Council of Reeds' headquarters and came face to face with the Celestials.
+Doom set off for the Council of Reeds' headquarters accompanied by the Future Foundation children, Kristoff, and Valeria's grandfather Nathaniel Richards, a time traveler. There, the Celestials awaited them.
 
 [BEAT 022 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | CELESTIALS_BRIDGE_STAND_PANEL — Doctor Doom stepping alone toward the towering golden Mad Celestials at the threshold of the Bridge | FRAMING full_page | CAPTURE_NEEDED]
 When the Mad Celestials breached the Bridge and threatened to annihilate Earth-616, Doom stood between the cosmic giants and the fleeing Future Foundation children. Even knowing no mortal armor could survive a Celestial's judgment, Victor refused to let Valeria die.
 
 [BEAT 023 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOM_SACRIFICE_PANEL — Doom offering to hold off the Celestials | FRAMING zoom | CAPTURE_NEEDED]
-Doom offered to sacrifice himself to hold off the Celestials, giving the others a chance to close the bridge before the Celestials could reach Earth.
+Doom volunteered to give his life holding the Celestials back, so the others could shut the bridge and keep them from reaching Earth.
 
 [BEAT 024 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | VALERIA_CONFESSES_PANEL — Valeria confessing to Doom | FRAMING panel_crop | CAPTURE_NEEDED]
-Before he could, Valeria confessed that she knew her actions would lead to Doom sacrificing himself for her.
+Before Doom could act, Valeria admitted she had known that what she did would cause him to sacrifice himself for her sake.
 
 [BEAT 025 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | VALERIA_WHISPERS_PANEL — Valeria whispering to Doom | FRAMING zoom | CAPTURE_NEEDED]
-She told him there was one thing he needed to know, and she whispered it in his ear.
+She added that there was something else he ought to know, and leaned in to whisper it to him.
 
 [BEAT 026 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOM_ADMITS_PANEL — Doom facing the Celestials alone | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom comforted her and said he would not die, for he was Doom. But to himself, he admitted he was a foolish, prideful man, and that perhaps this was the day he paid too high a price.
+Doom reassured her that he could not die, because he was Doom. Privately, however, he recognized his own foolish pride and wondered whether this was the day he would pay too dearly for it.
 
 [BEAT 027 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOM_FALLS_PANEL — Doom struck down by the Celestials | FRAMING pan | CAPTURE_NEEDED]
-The Celestials struck him down as he bought time for the Future Foundation to escape, and the world thought him dead.
+Doom delayed the Celestials long enough for the Future Foundation to get away, until their blows felled him. The world presumed he had died.
 
 [BEAT 028 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOM_STRUCK_DOWN_PANEL — Blinding Celestial fire engulfing Doctor Doom as the portal seals behind Valeria | FRAMING zoom | CAPTURE_NEEDED]
 Celestial fire swallowed Victor von Doom whole as the dimensional gate slammed shut behind Valeria and the children. Everyone back on Earth believed Uncle Doom had finally died a hero.
@@ -97,10 +97,10 @@ Celestial fire swallowed Victor von Doom whole as the dimensional gate slammed s
 ## Chapter 4: Doomworld — The Universe That Rebelled
 
 [BEAT 029 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | INFINITY_GAUNTLETS_PANEL — Doom surviving the Celestials with the Infinity Gauntlets and alternate Dooms given by Valeria | FRAMING zoom | CAPTURE_NEEDED | OLD b100]
-Facing the Celestials, Doom offered to sacrifice himself, but he survived. Valeria had given him a pair of Infinity Gauntlets and an army of alternate versions of himself.
+Though Doom had been ready to sacrifice himself against the Celestials, he lived. Valeria had supplied him with two Infinity Gauntlets and a host of his alternate selves.
 
 [BEAT 030 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | GAUNTLETS_GIFT_PANEL — Doom finding Valeria's gift of Infinity Gauntlets and alternate Dooms | FRAMING zoom | CAPTURE_NEEDED]
-Valeria's secret gift was a pair of Infinity Gauntlets and an army of lobotomized alternate versions of himself: everything Doom needed to create a world he could rule.
+Her hidden present consisted of two Infinity Gauntlets and an army of alternate Dooms who had been lobotomized, providing everything he required to build a world under his sole rule.
 
 [BEAT 031 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | PARLIAMENT_OF_DOOM_PANEL — Doctor Doom presiding over a hall of lobotomized alternate Dooms with two Infinity Gauntlets | FRAMING pan | CAPTURE_NEEDED]
 In Fantastic Four issue six hundred eleven, Doom emerged from the wreckage of the Council of Reeds holding two Infinity Gauntlets salvaged from dead alternate Reeds, presiding over a Parliament of alternate Dooms. Yet ruling broken copies of himself was never enough — Victor wanted an entire universe of his own.
@@ -109,7 +109,7 @@ In Fantastic Four issue six hundred eleven, Doom emerged from the wreckage of th
 With that power, Doom built an entire world of magic in his own image and called it Doomworld. At last, he had created a reality where he alone made the rules.
 
 [BEAT 033 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOMWORLD_CREATED_PANEL — Doom creating Doomworld | FRAMING pan | CAPTURE_NEEDED]
-Doom used the gauntlets and his sorcery to create a world of magic, only to discover he had made it in his own image.
+Combining the gauntlets with magic, Doom fashioned an enchanted universe and then found that it mirrored himself.
 
 [BEAT 034 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOMWORLD_CREATION_PANEL — Doctor Doom reshaping an empty universe into a sprawling realm of castles and magic | FRAMING full_page | CAPTURE_NEEDED]
 Crossing through the Bridge into an empty universe, Doom poured the power of his Infinity Gauntlets and sorcery into forging Doomworld — a kingdom shaped down to every atom by his own image. Yet the Gauntlets only worked inside their own home realities, and his power began slipping away.
@@ -118,19 +118,19 @@ Crossing through the Bridge into an empty universe, Doom poured the power of his
 His perfect world turned against him. The beings Doom had created overthrew him and imprisoned their own creator, until an older, alternate Valeria helped bring Reed to rescue him.
 
 [BEAT 036 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOMWORLD_PRIESTS_PANEL — The high priests of Doomworld imprisoning Doom | FRAMING panel_crop | CAPTURE_NEEDED]
-On Doomworld, Doom's creations, the high priests of science and the professors of magic, overthrew him and imprisoned their creator.
+The people Doom had brought into being turned their own world into his prison. Led by the realm's scientific and magical scholars, they deposed him.
 
 [BEAT 037 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOM_IMPRISONED_PANEL — Doom's own high priests of science and professors of magic chaining their creator in a dark dungeon | FRAMING zoom | CAPTURE_NEEDED]
 Without infinite power to enforce obedience, Doom's own creations — the high priests of science and professors of magic he had shaped in his own proud likeness — overthrew their creator and locked Victor von Doom inside his own dungeon.
 
 [BEAT 038 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | OLDER_VALERIA_PANEL — The older alternate Valeria recruiting Reed | FRAMING panel_crop | CAPTURE_NEEDED]
-An older, alternate version of Valeria recruited Reed to help Doom, aided by Reed's father Nathaniel.
+An older Valeria from another reality joined forces with Reed's father, Nathaniel, and enlisted Reed to help Doom.
 
 [BEAT 039 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | DOOM_LEGION_PANEL — The legion of alternate Dooms saving the escape | FRAMING pan | CAPTURE_NEEDED]
-As Doom and his rescuers tried to escape Doomworld, they were seemingly overcome, until the legion of brain-damaged Dooms saved them.
+Doom and those who came to free him seemed defeated during their flight from Doomworld, until the army of mentally damaged Dooms came to their rescue.
 
 [BEAT 040 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | VALERIA_THANKS_PANEL — Valeria asking Doom to say thank you | FRAMING zoom | CAPTURE_NEEDED]
-Afterwards, Valeria and Doom were reunited, and Valeria tried to make him thank her and Reed.
+Once they were together again, Valeria pressed Doom to express his gratitude to her and to Reed.
 
 [BEAT 041 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | EVEN_RICHARDS_PANEL — Doom speaking to Valeria and Reed Richards after his rescue | FRAMING panel_crop | CAPTURE_NEEDED | OLD b103]
 Rescued, Doom told Valeria and Reed that he and Richards were now even. He had lost another world, and soon he would face the loss of every world at once.

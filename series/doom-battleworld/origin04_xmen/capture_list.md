@@ -126,7 +126,7 @@
   - **Beat 097** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: REED_SAVES_KITTY_PANEL — Reed Richards saving Kitty Pryde — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 098** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: SUE_CONFRONTS_DOOM_PANEL — Sue Richards confronting Doom — framing: panel_crop — page: TBD_PAGE_PASS
 
-## X-Men (2024) #28 (8 beats)
+## X-Men (2021) #28 (8 beats)
   - **Beat 099** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: LATVERIAN_MUTANTS_PANEL — Doom with his team of Latverian mutants — framing: pan — page: TBD_PAGE_PASS
   - **Beat 100** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: DOOM_RESCUES_MUTANTS_PANEL — Doom rescuing Latverian mutants — framing: pan — page: TBD_PAGE_PASS
   - **Beat 101** (Chapter 6: A Matter of Faith & Latveria's Mutants) [existing]: LATVERIAN_MUTANTS_PANEL — Latverian mutants training inside Castle Doom's halls under Victor's green banner — framing: pan — page: TBD_PAGE_PASS
@@ -158,5 +158,5 @@
 - **Fantastic Four vs. the X-Men (1987) #2:** 5 total capture pages (3 existing, 2 newly appended)
 - **Fantastic Four vs. the X-Men (1987) #3:** 6 total capture pages (4 existing, 2 newly appended)
 - **Fantastic Four vs. the X-Men (1987) #4:** 13 total capture pages (11 existing, 2 newly appended)
-- **X-Men (2024) #28:** 8 total capture pages (6 existing, 2 newly appended)
+- **X-Men (2021) #28:** 8 total capture pages (6 existing, 2 newly appended)
 - **Avengers (1999) #1 1/2:** 2 total capture pages (2 existing, 0 newly appended)

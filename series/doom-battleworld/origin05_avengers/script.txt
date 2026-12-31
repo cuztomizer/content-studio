@@ -1,5 +1,5 @@
 # Origin Episode 5 — Doctor Doom vs the Avengers
-# Status: fully narrated | Beats: 82 | Words: 2644 | Est: 17.6 min @ 150 wpm (Target: 30 min)
+# Status: fully narrated | Beats: 82 | Words: 2667 | Est: 17.8 min @ 150 wpm (Target: 30 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -19,7 +19,7 @@ An early encounter was told in Avengers issue one and a half, published in ninet
 Watching Thor, Iron Man, Giant-Man, the Wasp, and the Hulk bask in public applause on global television offended Victor von Doom's pride instantly. To Doom, any team calling itself Earth's Mightiest Heroes was an open insult to the sovereign of Latveria.
 
 [BEAT 005 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | MAJOR_BOWMAN_PANEL — Major Bowman calling in the Avengers | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom was furious at the televised debut of the Avengers. Soon the army's Major Bowman called the team in to help secure Doom's flying fortress.
+Watching the Avengers appear on television for the first time enraged Doom. Shortly afterward, the army's Major Bowman summoned the heroes to help take control of Doom's airborne fortress.
 
 [BEAT 006 | Fantastic Four (1961) #17 | PAGE TBD_PAGE_PASS | FLYING_FORTRESS_PANEL — Doom's flying fortress | FRAMING pan | CAPTURE_NEEDED]
 The military had captured that fortress after Doom abandoned it in Fantastic Four issue seventeen.
@@ -31,19 +31,19 @@ That colossal flying fortress was packed with Latverian weapons systems the Pent
 The newly minted Avengers were still learning how to trust each other, let alone spot a Latverian deception. The moment they crossed the main threshold, blast doors slammed shut behind them and knockout restraints locked every hero in place.
 
 [BEAT 009 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | BOWMAN_REVEALED_PANEL — Major Bowman revealed as Doom | FRAMING zoom | CAPTURE_NEEDED]
-When the Avengers flew inside, Doom captured them, and revealed that he had been Major Bowman all along.
+Once the Avengers entered, Doom made them prisoners and disclosed that he himself had been posing as Major Bowman.
 
 [BEAT 010 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | MAJOR_BOWMAN_UNMASK_PANEL — Major Bowman peeling back his disguise to reveal Doctor Doom's steel mask underneath | FRAMING zoom | CAPTURE_NEEDED]
 Peeling away the Major Bowman disguise, Victor von Doom reveled in how easily he had outsmarted America's greatest champions on their very first encounter. He had not needed an army — only a uniform and their own eagerness to be praised.
 
 [BEAT 011 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | HULK_DOOMBOT_PANEL — The Hulk smashing the Doom who is revealed as a Doombot | FRAMING panel_crop | CAPTURE_NEEDED]
-This early version of the team still included the Hulk, who took Doom down. That Doom turned out to be a Doombot.
+The Hulk, still a member in those early days, struck Doom down, but the defeated figure was only a Doombot.
 
 [BEAT 012 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | HULK_SMASH_DOOMBOT_PANEL — The Hulk tearing apart the sparking robotic chassis of a Doombot | FRAMING panel_crop | CAPTURE_NEEDED]
 Doom's one miscalculation was the raw, uncontrollable fury of the Hulk. Breaking straight through Latverian steel restraints, the jade giant smashed the monarch to pieces — only for tangled wires and smoking circuits to spill out of the shattered armor.
 
 [BEAT 013 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | FORTRESS_EXPLODES_PANEL — The Avengers escaping the exploding fortress | FRAMING pan | CAPTURE_NEEDED]
-The Avengers had to flee the damaged fortress before it exploded.
+With the ruined fortress about to blow up, the Avengers had no choice but to escape.
 
 [BEAT 014 | Avengers (1999) #1 1/2 | PAGE TBD_PAGE_PASS | FORTRESS_EXPLOSION_PANEL — The Avengers streaking clear as Doom's flying fortress erupts in a fireball against the sky | FRAMING full_page | CAPTURE_NEEDED]
 The real Victor von Doom had never even risked his own skin aboard the ship, watching safely from afar as the self-destruct sequence blew the fortress into flaming scrap. The Avengers survived their first lesson — yet Doom was already planning a far wider conquest.
@@ -51,49 +51,49 @@ The real Victor von Doom had never even risked his own skin aboard the ship, wat
 ## Chapter 2: The Neuro-Gas Conquest
 
 [BEAT 015 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | MAGNETO_DOOM_PANEL — Magneto proposing an alliance to Doom | FRAMING panel_crop | CAPTURE_NEEDED]
-A larger battle came in Super-Villain Team-Up issue fourteen, in nineteen seventy-seven. Magneto tried to ally with Doom to conquer the world.
+A bigger conflict followed in Super-Villain Team-Up issue fourteen, published in nineteen seventy-seven, when Magneto proposed that he and Doom join forces to rule the world.
 
 [BEAT 016 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | MAGNETO_CASTLE_DOOM_PANEL — Magneto standing beside Doctor Doom inside Castle Doom's war room | FRAMING panel_crop | CAPTURE_NEEDED]
 After years of clashing with heroes individually, Doom decided to conquer the world in a single stroke. In Super-Villain Team-Up issue fourteen, he formed a cold alliance with Magneto, promising the Master of Magnetism a place in a new global order.
 
 [BEAT 017 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | NEURO_GAS_PANEL — Doom using neuro-gas on Magneto | FRAMING zoom | CAPTURE_NEEDED]
-Doom revealed he already planned to conquer the world with his mind-controlling neuro-gas, and he brainwashed Magneto.
+Doom announced that his mind-control neuro-gas would already give him the world, and he used it to bend Magneto to his will.
 
 [BEAT 018 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | NEURO_GAS_CLOUD_PANEL — Billowing green neuro-gas flooding an American city street as citizens freeze in obedience | FRAMING pan | CAPTURE_NEEDED]
 Doom's neuro-gas did not kill its victims; it rewired their minds to obey Victor von Doom's slightest command without question. Within hours, entire military installations and political hubs bowed to Latveria without firing a single shot.
 
 [BEAT 019 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | AVENGERS_CONTROLLED_PANEL — The mind-controlled Avengers | FRAMING pan | CAPTURE_NEEDED]
-Doom sent Magneto to recruit the Avengers, and they soon fell under his control too.
+On Doom's orders, Magneto brought in the Avengers, who quickly became another set of controlled followers.
 
 [BEAT 020 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | MIND_CONTROLLED_AVENGERS_PANEL — Captain America and the Avengers standing rigidly at attention under Doom's banner | FRAMING zoom | CAPTURE_NEEDED]
 Even the Avengers could not hold their breath forever once Magneto drove them straight into Doom's trap. One by one, Earth's Mightiest Heroes inhaled the green vapor and knelt before Victor von Doom as his personal shock troops.
 
 [BEAT 021 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | DOOM_GOVERNMENT_PANEL — Doom dealing with mind-controlled politicians | FRAMING panel_crop | CAPTURE_NEEDED]
-With the gas, Doom took over the United States government, though he was frustrated by the politicians he had to deal with, including the president.
+The neuro-gas put the United States government under Doom's command, although dealing with its politicians, the president among them, irritated him.
 
 [BEAT 022 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | DOOM_WHITE_HOUSE_PANEL — Doctor Doom seated behind an American desk surrounded by hypnotized bureaucrats | FRAMING panel_crop | CAPTURE_NEEDED]
 Seizing the United States government turned out to be far less glamorous than Doom had imagined. Instead of grand imperial decrees, he found himself annoyed by endless petty paperwork and timid bureaucrats waiting to be told when to blink.
 
 [BEAT 023 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | HULK_BODYGUARD_PANEL — The mind-controlled Hulk guarding Doom | FRAMING panel_crop | CAPTURE_NEEDED]
-He also recruited a mind-controlled Hulk as his bodyguard.
+Doom also placed the Hulk under his influence and used him for personal protection.
 
 [BEAT 024 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | HULK_BODYGUARD_PANEL — The mind-controlled Hulk looming silently beside Doctor Doom's throne | FRAMING panel_crop | CAPTURE_NEEDED]
 With the Hulk standing silently at his right hand as a docile bodyguard and the Avengers neutralized, Doom looked completely untouchable. Only one mismatched West Coast team had avoided the neuro-gas cloud.
 
 [BEAT 025 | Super-Villain Team-Up (1975) #14 | PAGE TBD_PAGE_PASS | CHAMPIONS_ARRIVE_PANEL — The Champions battling the controlled Avengers | FRAMING pan | CAPTURE_NEEDED]
-Then the Los Angeles super team the Champions arrived to challenge him, fighting the mind-controlled Avengers while Doom battled Magneto through the skies of Washington.
+The Champions, a superhero team from Los Angeles, intervened and fought the controlled Avengers, while Doom and Magneto clashed above Washington.
 
 [BEAT 026 | The Champions (1975) #16 | PAGE TBD_PAGE_PASS | CHAMPIONS_CHARGE_PANEL — Ghost Rider, Iceman, Angel, Black Widow, and Hercules charging into Doom's compound | FRAMING pan | CAPTURE_NEEDED]
 In The Champions issue sixteen, Ghost Rider, Hercules, Black Widow, Iceman, and Angel stormed Doom's headquarters to shatter his grip on America. They fought straight through mind-controlled Avengers and the enraged Hulk just to reach the monarch himself.
 
 [BEAT 027 | The Champions (1975) #16 | PAGE TBD_PAGE_PASS | GHOST_RIDER_PANEL — Ghost Rider setting Doom on fire | FRAMING zoom | CAPTURE_NEEDED]
-The day was saved when Ghost Rider set Doom on fire, forcing him to remove his mask.
+Ghost Rider turned the tide by setting Doom ablaze, leaving him no option but to take off his mask.
 
 [BEAT 028 | The Champions (1975) #16 | PAGE TBD_PAGE_PASS | GHOST_RIDER_HELLFIRE_PANEL — Ghost Rider engulfing Doctor Doom's armor in blistering hellfire | FRAMING zoom | CAPTURE_NEEDED]
 Ghost Rider's hellfire did not care about diplomatic immunity or Latverian steel. As the flames roasted the inside of Doom's suit, Victor was forced to rip off his own sealed mask just to breathe — inhaling the exact neuro-gas he had pumped into the air.
 
 [BEAT 029 | The Champions (1975) #16 | PAGE TBD_PAGE_PASS | DOOM_IMMOBILE_PANEL — Doom overcome by his own neuro-gas | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom was overcome by the neuro-gas and left immobile, waiting for commands from Doom that would never come, because he was Doom.
+Doom's own neuro-gas paralyzed him. He stood motionless, awaiting an order from Doctor Doom that could never arrive, because Doctor Doom was the one waiting.
 
 [BEAT 030 | The Champions (1975) #16 | PAGE TBD_PAGE_PASS | DOOM_PARALYZED_GAS_PANEL — Doctor Doom standing frozen in blank obedience, waiting for orders from himself | FRAMING zoom | CAPTURE_NEEDED]
 It was the ultimate humiliation: the neuro-gas programmed everyone who breathed it to wait for orders from Doctor Doom. Standing blank-eyed and motionless, Victor von Doom became a prisoner of his own mind-control formula.
@@ -110,7 +110,7 @@ Decades later, in two thousand seven's Mighty Avengers issue eight, a sleek orbi
 Iron Man, Ms. Marvel, Ares, the Sentry, and the Wasp fought desperately through the flooded avenues of Manhattan just to contain the outbreak. Even Earth's strongest heroes could barely keep the infected crowds from tearing the city apart.
 
 [BEAT 034 | Mighty Avengers (2007) #8 | PAGE TBD_PAGE_PASS | AVENGERS_INVADE_PANEL — The Avengers invading Latveria | FRAMING pan | CAPTURE_NEEDED]
-The Avengers fought them in New York, and Iron Man discovered the satellite came from Latveria. The Avengers invaded the country in retaliation.
+The Avengers battled the intruders in New York, where Iron Man traced the satellite back to Latveria, prompting the team to invade Doom's country.
 
 [BEAT 035 | Mighty Avengers (2007) #9 | PAGE TBD_PAGE_PASS | AVENGERS_INVADE_LATVERIA_PANEL — The Mighty Avengers descending in force over Castle Doom's towers | FRAMING full_page | CAPTURE_NEEDED]
 In Mighty Avengers issue nine, Tony Stark traced the satellite's telemetry straight back to Latveria and refused to wait for United Nations diplomats. Leading the Mighty Avengers across the border in full battle formation, Iron Man smashed straight into Castle Doom to make Victor answer for the biological attack.
@@ -119,7 +119,7 @@ In Mighty Avengers issue nine, Tony Stark traced the satellite's telemetry strai
 Castle Doom erupted into all-out warfare as Doom refused to surrender or even explain himself to an invading American strike force. Amid the chaos, Tony Stark forced his way into Doom's private laboratory, where Victor's time platform hummed at full charge.
 
 [BEAT 037 | Mighty Avengers (2007) #10 | PAGE TBD_PAGE_PASS | TIME_MACHINE_COLLISION_PANEL — Iron Man and Doom knocked into the time machine | FRAMING zoom | CAPTURE_NEEDED]
-Iron Man and Doom grappled in Doom's lab, where the Avenger called the Sentry accidentally knocked them into Doom's time machine.
+Inside Doom's laboratory, Iron Man and Doom wrestled until the Avenger known as the Sentry unintentionally sent both of them into Doom's time machine.
 
 [BEAT 038 | Mighty Avengers (2007) #10 | PAGE TBD_PAGE_PASS | PAST_NEW_YORK_PANEL — Iron Man, the Sentry, and Doctor Doom tumbling out into a retro past era of Marvel history | FRAMING pan | CAPTURE_NEEDED]
 In Mighty Avengers issue ten, the Sentry's accidental blast hurled Iron Man, the Sentry, and Doctor Doom straight backward through time. Stranded in the past with the unstable Sentry teetering on the edge of a catastrophic meltdown, Tony Stark faced a nightmare choice: trust Doctor Doom's genius or risk fracturing the entire timeline.
@@ -131,7 +131,7 @@ Unable to return the way they had before, they broke into the Baxter Building an
 Forced into yet another tense truce, Doom and Stark infiltrated the classic Baxter Building to hijack Reed Richards's own time machine without alerting their younger selves. For Victor, using Reed's hardware to escape the past was almost as galling as working beside Tony Stark.
 
 [BEAT 041 | Mighty Avengers (2007) #11 | PAGE TBD_PAGE_PASS | DOOM_CUSTODY_PANEL — Doom taken into S.H.I.E.L.D. custody | FRAMING panel_crop | CAPTURE_NEEDED]
-Afterwards, the Avengers defeated Doom and took him into S.H.I.E.L.D. custody.
+The Avengers eventually overcame Doom and delivered him to S.H.I.E.L.D.
 
 [BEAT 042 | Mighty Avengers (2007) #11 | PAGE TBD_PAGE_PASS | DOOM_ARRESTED_PANEL — Doctor Doom led away in heavy S.H.I.E.L.D. restraints after the Avengers overpower him | FRAMING zoom | CAPTURE_NEEDED]
 Back in the present in issue eleven, the Avengers finally overwhelmed Doom in a brutal knock-down brawl and hauled Latveria's monarch away in S.H.I.E.L.D. chains. Yet losing his throne was nothing new to Victor von Doom — years earlier, an even darker betrayal had stripped him of Latveria and handed him an heir.
