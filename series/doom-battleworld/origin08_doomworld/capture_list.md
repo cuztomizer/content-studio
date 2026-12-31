@@ -75,7 +75,7 @@ Chapter 7 no longer includes the Celestial confrontation and sacrifice beats. Th
   - **Beat 040** (Chapter 6: The Four Reeds Prepare for War) [ON BOX]: FF (2011) #3, page 22 — ORCHESTRATE_A_WAR_PANEL — Three alternate Reeds regroup before a huge tower under construction; final close-up — framing: zoom — ../ep01_doom/pages/ff-2011-003/ORCHESTRATE_A_WAR_PANEL_p22.webp
 
 ## New Avengers (2013) #6 (1 beats)
-  - **Beat 055** (Handoff to Origin Episode 9) [ON BOX]: New Avengers (2013) #6, page 9 — LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria — framing: zoom — ../ep01_doom/pages/new-avengers-2013-006/LATVERIA_BLUE_PLANET_PANEL_p09.webp
+  - **Beat 055** (Handoff to Origin Episode 9) [ON BOX]: New Avengers (2013) #6, page 9 — LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria — framing: zoom — ../ep01_doom/pages/new-avengers-2013-006/ANTIMATTER_DEVICE_PANEL_p06.webp
 
 ## Newly locked Chapter 7 beats
 

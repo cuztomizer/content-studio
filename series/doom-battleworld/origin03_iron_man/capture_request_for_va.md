@@ -30,7 +30,7 @@ Fulfilled request (retained for reference):
 | b066 | Iron Man (1968) #150 | https://www.marvelcomicsapp.com/viewer/6312 | 37 | WARP_DEVICE_PANEL — Iron Man and Doom activate the makeshift warp device as time rips open. |
 | b068 | Iron Man (1968) #249 | https://www.marvelcomicsapp.com/viewer/6418 | 3 | ARTIFACT_APPEARS_PANEL — A strange object materializes in yellow energy before Doom. |
 | b071 | Iron Man (1968) #249 | https://www.marvelcomicsapp.com/viewer/6418 | 10 | GRUNDLING_REPORT_PANEL — Grundling hands Doom a report on the artifact. |
-| b072 | Iron Man (1968) #249 | https://www.marvelcomicsapp.com/viewer/6418 | 14 | RENOIR_PANEL — Doom stands before a Renoir painting and speaks with Tony Stark. |
+| b072 | Iron Man (1968) #249 | https://www.marvelcomicsapp.com/viewer/6418 | 14 | RENOIR_PANEL — Doom stands before a Renoir painting of a ballerina and discusses the paintings he owns. |
 | b073 | Iron Man (1968) #249 | https://www.marvelcomicsapp.com/viewer/6418 | 15 | DOOM_DEMANDS_CYLINDER_PANEL — Doom tells Tony he wants the glowing cylinder and gives him until tomorrow. |
 | b074 | Iron Man (1968) #249 | https://www.marvelcomicsapp.com/viewer/6418 | 17 | VAULT_EXPLOSIVES_PANEL — The artifact sits among explosives while Tony gives Rhodey the remote. |
 | b076 | Iron Man (1968) #249 | https://www.marvelcomicsapp.com/viewer/6418 | 20 | ROBOT_SELF_DESTRUCT_PANEL — A robot explodes beside Iron Man while Doom walks through the defenses. |

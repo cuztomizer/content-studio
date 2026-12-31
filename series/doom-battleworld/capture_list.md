@@ -230,7 +230,7 @@ All 31 capture requests in sections 1–8 are preserved.
 ## 23. Beauty and the Beast (1984) #3 (2 beats)
 - **Search on marvelcomicsapp.com:** Beauty and the Beast (1984) #3
   - **Origin Episode 4, Beat 049** (Chapter 4: The Man Who Claimed to Be Doom's Son) — BEAST_DAZZLER_BEACH_PANEL — Beast and Dazzler sit together on the beach and talk through their relationship. — framing: pan — page: 2 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-03/BEAST_DAZZLER_BEACH_PANEL_p02.webp
-  - **Origin Episode 4, Beat 050** (Chapter 4: The Man Who Claimed to Be Doom's Son) — BEAUTY_AND_THE_BEAST_3_P21 — Full page: Dazzler threatens Beast under spotlights; Beast says they have both been drugged, and spectators shout and boo — framing: full_page — page: 21 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-03/BEAUTY_AND_THE_BEAST_3_P21_p21.webp
+  - **Origin Episode 4, Beat 050** (Chapter 4: The Man Who Claimed to Be Doom's Son) — BEAUTY_AND_THE_BEAST_3_P21 — Top and middle rows: Dazzler threatens Beast under spotlights; Beast says they have both been drugged, and spectators shout and boo — framing: panel_crop — page: 21 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-03/BEAUTY_AND_THE_BEAST_3_P21_p21.webp
 
 ## 24. Beauty and the Beast (1984) #4 (6 beats)
 - **Search on marvelcomicsapp.com:** Beauty and the Beast (1984) #4
@@ -478,7 +478,7 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Search on marvelcomicsapp.com:** Iron Man (1968) #249
   - **Origin Episode 3, Beat 068** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: ARTIFACT_APPEARS_PANEL — A strange object materializes in yellow energy before Doom. — framing: panel_crop — page: 3 — ON BOX: ../ep01_doom/pages/iron-man-1968-249/ARTIFACT_APPEARS_PANEL_p03.webp
   - **Origin Episode 3, Beat 071** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: GRUNDLING_REPORT_PANEL — Grundling hands Doom a report on the artifact. — framing: panel_crop — page: 10 — ON BOX: ../ep01_doom/pages/iron-man-1968-249/GRUNDLING_REPORT_PANEL_p10.webp
-  - **Origin Episode 3, Beat 072** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: RENOIR_PANEL — Doom stands before a Renoir painting and speaks with Tony Stark. — framing: panel_crop — page: 14 — ON BOX: ../ep01_doom/pages/iron-man-1968-249/RENOIR_PANEL_p14.webp
+  - **Origin Episode 3, Beat 072** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: RENOIR_PANEL — Doom stands before a Renoir painting of a ballerina and discusses the paintings he owns. — framing: panel_crop — page: 14 — ON BOX: ../ep01_doom/pages/iron-man-1968-249/RENOIR_PANEL_p14.webp
   - **Origin Episode 3, Beat 073** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: DOOM_DEMANDS_CYLINDER_PANEL — Doom tells Tony he wants the glowing cylinder and gives him until tomorrow. — framing: panel_crop — page: 15 — ON BOX: ../ep01_doom/pages/iron-man-1968-249/DOOM_DEMANDS_CYLINDER_PANEL_p15.webp
   - **Origin Episode 3, Beat 074** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: VAULT_EXPLOSIVES_PANEL — The artifact sits among explosives while Tony gives Rhodey the remote. — framing: panel_crop — page: 17 — ON BOX: ../ep01_doom/pages/iron-man-1968-249/VAULT_EXPLOSIVES_PANEL_p17.webp
   - **Origin Episode 3, Beat 076** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: ROBOT_SELF_DESTRUCT_PANEL — A robot explodes beside Iron Man while Doom walks through the defenses. — framing: panel_crop — page: 20 — ON BOX: ../ep01_doom/pages/iron-man-1968-249/ROBOT_SELF_DESTRUCT_PANEL_p20.webp
@@ -605,7 +605,7 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## 98. New Avengers (2013) #6 (25 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #6
-  - **Origin Episode 8, Beat 055** (Handoff to Origin Episode 9) — new: LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria — framing: zoom — page: 9 — ON BOX: ../ep01_doom/pages/new-avengers-2013-006/LATVERIA_BLUE_PLANET_PANEL_p09.webp
+  - **Origin Episode 8, Beat 055** (Handoff to Origin Episode 9) — new: LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria — framing: zoom — page: 9 — ON BOX: ../ep01_doom/pages/new-avengers-2013-006/ANTIMATTER_DEVICE_PANEL_p06.webp
   - **Origin Episode 9, Beat 001** (Cold Open) — new: LATVERIA_BLUE_PLANET_PANEL — Large upper panel: Latverian castle beneath an enormous dark blue planet — framing: pan — page: 9 — ON BOX
   - **Origin Episode 9, Beat 002** (Cold Open) — new: BRONZE_SOLDIERS_PANEL — Large bottom panel: bronze-armored soldiers leaping over the castle walls — framing: panel_crop — page: 10 — ON BOX
   - **Origin Episode 9, Beat 003** (Cold Open) — old b104: YELLOW_STREAKS_PANEL — Middle panel: yellow streaks crossing the sky beside the dark planet — framing: panel_crop — page: 14 — ON BOX

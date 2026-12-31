@@ -225,7 +225,7 @@ Iron Man analyzed the artifact with a laboratory scanner. The relic sat under th
 [BEAT 071 | Iron Man (1968) #249 | PAGE 10 | GRUNDLING_REPORT_PANEL — Grundling hands Doom a report on the artifact. | FRAMING panel_crop | ON_BOX]
 Dr. Grundling delivered a report on the object to Doom. Doom read that the artifact refused carbon dating, so it was either immensely old or, in the usual sense, did not exist.
 
-[BEAT 072 | Iron Man (1968) #249 | PAGE 14 | RENOIR_PANEL — Doom stands before a Renoir painting and speaks with Tony Stark. | FRAMING panel_crop | ON_BOX]
+[BEAT 072 | Iron Man (1968) #249 | PAGE 14 | RENOIR_PANEL — Doom stands before a Renoir painting of a ballerina and discusses the paintings he owns. | FRAMING panel_crop | ON_BOX]
 Doom ordered his guards to make the fallen housekeeper comfortable. He identified a painting as a Renoir and said he had burned one of his own because it displeased him.
 
 [BEAT 073 | Iron Man (1968) #249 | PAGE 15 | DOOM_DEMANDS_CYLINDER_PANEL — Doom tells Tony he wants the glowing cylinder and gives him until tomorrow. | FRAMING panel_crop | ON_BOX]

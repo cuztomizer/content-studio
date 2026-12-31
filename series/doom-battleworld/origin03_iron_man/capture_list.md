@@ -8,7 +8,7 @@ Series capture list: [../capture_list.md](../capture_list.md).
 - **On box:** 129
 - **One page per beat:** Every beat uses one page from marvelcomicsapp.com.
 
-The 91 previously locked beats stay on their existing captures. The 38 expansion beats are verified in the page-read logs and still need capture. Paths are relative to this episode folder.
+All 129 beats, including the 38 expansion beats verified in the page-read logs, are now locked to on-box captures. Paths are relative to this episode folder.
 
 ## Beats
 
@@ -83,7 +83,7 @@ The 91 previously locked beats stay on their existing captures. The 38 expansion
 - **Beat 069** (Chapter 4: The Doctor's Passion — The Twin Artifacts): Iron Man (1968) #249, page 4 — DOOM_ARTIFACT_EXAM_PANEL — Doom holds the glowing relic inside his castle. — framing: zoom — ON BOX — ../ep01_doom/pages/iron-man-1968-249/LATVERIAN_RELIC_PANEL_p04.webp
 - **Beat 070** (Chapter 4: The Doctor's Passion — The Twin Artifacts): Iron Man (1968) #249, page 8 — STARK_ARTIFACT_SCAN_PANEL — Iron Man analyzes the artifact with a laboratory scanner, not a holographic display. — framing: panel_crop — ON BOX — ../ep01_doom/pages/iron-man-1968-249/STARK_ARTIFACT_SCAN_PANEL_p08.webp
 - **Beat 071** (Chapter 4: The Doctor's Passion — The Twin Artifacts): Iron Man (1968) #249, page 10 — GRUNDLING_REPORT_PANEL — Grundling hands Doom a report on the artifact. — framing: panel_crop — ON BOX: ../ep01_doom/pages/iron-man-1968-249/GRUNDLING_REPORT_PANEL_p10.webp
-- **Beat 072** (Chapter 4: The Doctor's Passion — The Twin Artifacts): Iron Man (1968) #249, page 14 — RENOIR_PANEL — Doom stands before a Renoir painting and speaks with Tony Stark. — framing: panel_crop — ON BOX: ../ep01_doom/pages/iron-man-1968-249/RENOIR_PANEL_p14.webp
+- **Beat 072** (Chapter 4: The Doctor's Passion — The Twin Artifacts): Iron Man (1968) #249, page 14 — RENOIR_PANEL — Doom stands before a Renoir painting of a ballerina and discusses the paintings he owns. — framing: panel_crop — ON BOX: ../ep01_doom/pages/iron-man-1968-249/RENOIR_PANEL_p14.webp
 - **Beat 073** (Chapter 4: The Doctor's Passion — The Twin Artifacts): Iron Man (1968) #249, page 15 — DOOM_DEMANDS_CYLINDER_PANEL — Doom tells Tony he wants the glowing cylinder and gives him until tomorrow. — framing: panel_crop — ON BOX: ../ep01_doom/pages/iron-man-1968-249/DOOM_DEMANDS_CYLINDER_PANEL_p15.webp
 - **Beat 074** (Chapter 4: The Doctor's Passion — The Twin Artifacts): Iron Man (1968) #249, page 17 — VAULT_EXPLOSIVES_PANEL — The artifact sits among explosives while Tony gives Rhodey the remote. — framing: panel_crop — ON BOX: ../ep01_doom/pages/iron-man-1968-249/VAULT_EXPLOSIVES_PANEL_p17.webp
 - **Beat 075** (Chapter 4: The Doctor's Passion — The Twin Artifacts): Iron Man (1968) #249, page 19 — STARK_DEFENSE_PANEL — Iron Man fights Doom's robots at Stark Enterprises. — framing: panel_crop — ON BOX — ../ep01_doom/pages/iron-man-1968-249/STARK_DEFENSE_PANEL_p19.webp

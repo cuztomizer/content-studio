@@ -159,7 +159,7 @@ Backstage, Beast asked Dazzler why she hesitated. She cited honor and justice, a
 [BEAT 049 | Beauty and the Beast (1984) #3 | PAGE 2 | BEAST_DAZZLER_BEACH_PANEL — Beast and Dazzler sit together on the beach and talk through their relationship. | FRAMING pan | ON_BOX]
 Beast and Dazzler sat together on the beach and talked.
 
-[BEAT 050 | Beauty and the Beast (1984) #3 | PAGE 21 | BEAUTY_AND_THE_BEAST_3_P21 — Full page: Dazzler threatens Beast under spotlights; Beast says they have both been drugged, and spectators shout and boo | FRAMING full_page | ON_BOX]
+[BEAT 050 | Beauty and the Beast (1984) #3 | PAGE 21 | BEAUTY_AND_THE_BEAST_3_P21 — Top and middle rows: Dazzler threatens Beast under spotlights; Beast says they have both been drugged, and spectators shout and boo | FRAMING panel_crop | ON_BOX]
 In Beauty and the Beast issue three, Dazzler threatens Beast under the arena spotlights, and Beast begs her to remember their love. Beast says they have both been drugged, while the spectators shout and boo.
 
 [BEAT 051 | Beauty and the Beast (1984) #4 | PAGE 2 | DOOM_ARRIVES_LA_PANEL — Doom appears alone in the dark arena beside Hugo Longride’s body. | FRAMING zoom | ON_BOX]
