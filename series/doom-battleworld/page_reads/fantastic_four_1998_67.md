@@ -67,4 +67,4 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "...I conjured a cabal of netherdemons who claimed they would make me..." (Victor)
   - Quote: "...dear Valeria. I will miss you more than any will ever imagine..." (Victor)
 - 23: Final splash page: Doom, fully armored and hooded, stands over Valeria's skull beneath a stormy sky, holding the locket to his chest; glowing red markings cover parts of his armor.
-  - Quote: "...but I will always hold your memory in heart." (Doom)
+  - Quote: "...but I will always hold you close to me." (Doom)

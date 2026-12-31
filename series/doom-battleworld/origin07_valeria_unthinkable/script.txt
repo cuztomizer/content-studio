@@ -1,5 +1,5 @@
 # Origin Episode 7 — Doctor Doom: Unthinkable & Valeria
-# Status: fully narrated | Beats: 100 | Words: 3841 | Est: 25.6 min @ 150 wpm
+# Status: fully narrated | Beats: 101 | Words: 3868 | Est: 25.8 min @ 150 wpm
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels
 
 ## Cold Open
@@ -86,7 +86,7 @@ The locket blazes with green-yellow energy, and Valeria screams as glowing symbo
 Victor reveals that demons demanded a sacrifice in exchange for greater magical power, and that he conjured a cabal of netherdemons who claimed they would make him the magician he could have been. Valeria disintegrates in the green energy until only her skeleton remains beside the smoking locket at his feet.
 
 [BEAT 026 | Fantastic Four (1998) #67 | PAGE 23 | UNTHINKABLE_ARMOR_PANEL — Full splash: armored, hooded Doom stands over Valeria's skull, holding the locket | FRAMING full_page | ON_BOX]
-Doom, fully armored and hooded, stands over Valeria's skull beneath a stormy sky, holding the locket to his chest. He says he will always hold her memory in his heart.
+Doom, fully armored and hooded, stands over Valeria's skull beneath a stormy sky, holding the locket to his chest. He says he will always hold her close to him.
 
 
 ## Chapter 3: Unthinkable
@@ -233,7 +233,7 @@ Doom blasts open a door while carrying the child and shouts for Richards, shocke
 Carrying the child, Doom plants his foot on the bound physical body of Doctor Strange. Strange begins telling Reed to find the magic words for the object, but Doom unleashes a green blast into his body, and Strange's astral form convulses and screams in front of Reed.
 
 [BEAT 072 | Fantastic Four (1998) #500 | PAGE 18 | MANHATTAN_STREET_PANEL — Doom teleports into a Manhattan street holding Valeria and summons demonic monsters | FRAMING panel_crop | NEEDS_CAPTURE]
-Doom teleports into a Manhattan street holding Valeria and sneers at the city. When a driver shouts at him, he summons green demonic monsters that send the crowd fleeing, and he tells Valeria that she is not their future, but Doom's.
+Doom teleports into a Manhattan street holding Valeria and sneers at the city. When a driver shouts at him, he summons green demonic monsters that send the crowd fleeing, and he tells Valeria that those people are not her future. Doom is.
 
 [BEAT 073 | Fantastic Four (1998) #500 | PAGE 20 | SANCTUM_DOOR_PANEL — Doom, carrying Valeria, blasts open the sanctum door and calls for Richards | FRAMING panel_crop | NEEDS_CAPTURE]
 Doom, carrying Valeria, blasts open the door of Doctor Strange's sanctum and walks in over the broken remains of the orb. He calls out for Richards, irritated that Reed is hiding, and says hide-and-seek is a children's game.
@@ -245,7 +245,7 @@ Reed confronts Doom and Valeria using the glowing magical device, having freed S
 Admitting he is in over his head, Reed blasts Doom through a wall with magic while Sue shields Valeria. Reed calls the device an exercise in humiliation, then takes Valeria and hands her to a caretaker at a nearby daycare center.
 
 [BEAT 076 | Fantastic Four (1998) #500 | PAGE 25 | INCOMPETENT_SORCERER_PANEL — Reed fires the talisman and says it works because he admits he is an incompetent sorcerer | FRAMING panel_crop | NEEDS_CAPTURE]
-Reed fires the magical talisman at Doom as bystanders flee, explaining that the device works because he admits he is an incompetent sorcerer. Sue surrounds Doom with glowing force constructs, Then Doom's face appears exposed, and he coughs.
+Reed fires the magical talisman at Doom as bystanders flee, explaining that the device works because he admits he is an incompetent sorcerer. Sue surrounds Doom with glowing force constructs, then Doom's face appears exposed, and he coughs.
 
 [BEAT 077 | Fantastic Four (1998) #500 | PAGE 31 | RUBBLE_CONFRONTATION_PANEL — The Fantastic Four confront a battered Doom in the rubble | FRAMING panel_crop | NEEDS_CAPTURE]
 The Fantastic Four confront a battered Doom in the rubble. Doom gathers green energy and insists Reed does not know his limits, and Reed argues that Doom is too arrogant to recognize them and wrongly sees himself as the center of the supernatural realm.
@@ -321,3 +321,8 @@ Doom kneels before Thor's hammer, unable to lift it, with his damaged gauntlet w
 
 [BEAT 100 | Fantastic Four (1998) #537 | PAGE 20 | LEAVES_THE_HAMMER_PANEL — Doom abandons the hammer and boards his aircraft, which flies out of the crater | FRAMING panel_crop | NEEDS_CAPTURE]
 Doom abandons the hammer and boards his aircraft, which flies out of the crater. He tells them to keep the cursed hammer, because Doom does not need it, and the exhausted Fantastic Four cannot pursue him.
+
+## Handoff to Origin Episode 8
+
+[BEAT 101 | Fantastic Four (1961) #611 | PAGE 8 | DOOMWORLD_CREATION_PANEL — Doom enthroned above his creation (handoff preview of Origin Episode 8 b001) | FRAMING panel_crop | ON_BOX]
+Next: Valeria brings a hidden Doctor Doom into the Future Foundation, and Doom goes on to build a world of his own, until it turns against him.

@@ -1,10 +1,10 @@
 # Origin Episode 7 Capture List — Doctor Doom: Unthinkable & Valeria
 
 - **Status:** fully narrated
-- **Total beats:** 100
-- **On box:** 6
+- **Total beats:** 101
+- **On box:** 7
 - **Needs capture:** 94
-- **Runtime:** 3,841 words, 25.6 min @ 150 wpm
+- **Runtime:** 3,868 words, 25.8 min @ 150 wpm
 
 Uncaptured logged pages are cited by exact reader page. They are not on the box.
 
@@ -131,3 +131,6 @@ Uncaptured logged pages are cited by exact reader page. They are not on the box.
   - **b098** (Chapter 6: The Hammer Falls) [NEEDS CAPTURE]: LIGHT_COLUMN_PANEL — Wordless: a white flash, a shocked Reed, and a column of light and lightning — framing: full_page — page: 17
   - **b099** (Chapter 6: The Hammer Falls) [NEEDS CAPTURE]: KNEELING_BEFORE_HAMMER_PANEL — Doom kneels before Thor's hammer, unable to lift it — framing: panel_crop — page: 19
   - **b100** (Chapter 6: The Hammer Falls) [NEEDS CAPTURE]: LEAVES_THE_HAMMER_PANEL — Doom abandons the hammer and boards his aircraft, which flies out of the crater — framing: panel_crop — page: 20
+
+## Handoff beat (on box)
+- **Beat 101** (Handoff to Origin Episode 8) [ON BOX]: Fantastic Four (1961) #611, page 8 — DOOMWORLD_CREATION_PANEL — handoff preview of Origin Episode 8 b001 — framing: panel_crop — ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_CREATION_PANEL_p08.webp
