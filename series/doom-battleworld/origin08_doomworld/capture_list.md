@@ -1,9 +1,9 @@
 # Origin Episode 8 Capture List — Doctor Doom & Valeria: Doomworld
 
 - **Status:** partially narrated — final chapter pending FF #600 and #611
-- **Total beats:** 64 (previously 43)
+- **Total beats:** 63 (previously 43)
 - **Needs capture:** 54
-- **On box:** 10
+- **On box:** 9
 - **One page per beat:** Every beat uses one captured page from marvelcomicsapp.com.
 
 ## Fantastic Four (1961) #611 (18 beats)
@@ -22,9 +22,9 @@
   - **Beat 054** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611): DOOMWORLD_CREATION_PANEL — Doctor Doom reshaping an empty universe into a sprawling realm of castles and magic — framing: full_page — page: TBD_PAGE_PASS
   - **Beat 056** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611): DOOMWORLD_PRIESTS_PANEL — The high priests of Doomworld imprisoning Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 057** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611): DOOM_IMPRISONED_PANEL — Doom's own high priests of science and professors of magic chaining their creator in a dark dungeon — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 059** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611): OLDER_VALERIA_PANEL — The older alternate Valeria recruiting Reed — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 060** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611): DOOM_LEGION_PANEL — The legion of alternate Dooms saving the escape — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 061** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611): VALERIA_THANKS_PANEL — Valeria asking Doom to say thank you — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 058** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611): OLDER_VALERIA_PANEL — The older alternate Valeria recruiting Reed — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 059** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611): DOOM_LEGION_PANEL — The legion of alternate Dooms saving the escape — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 060** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611): VALERIA_THANKS_PANEL — Valeria asking Doom to say thank you — framing: zoom — page: TBD_PAGE_PASS
 
 ## Fantastic Four (1998) #571 (3 beats)
   - **Beat 003** (Chapter 1: Uncle Doom Joins the Future Foundation): BOUND_DOOM_PANEL — Upper panels: a bald Reed beside a bound, green-cloaked Doom and an ornate collar — framing: panel_crop — page: 13
@@ -73,16 +73,15 @@
   - **Beat 040** (Chapter 6: The Four Reeds Prepare for War): ORCHESTRATE_A_WAR_PANEL — Three alternate Reeds regroup before a huge tower under construction; final close-up — framing: zoom — page: 22
 
 ## New Avengers (2013) #6 (1 beat)
-  - **Beat 064** (Handoff to Origin Episode 9): LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 063** (Handoff to Origin Episode 9): LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria — framing: zoom — page: TBD_PAGE_PASS
 
 ## Reused / Locked On-Box Pages
-  - **Beat 058** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) [old b098]: Fantastic Four (1961) #600, page 12 — KRISTOFF_THRONE_PANEL — Kristoff sits on the throne in Castle Doom; Nathaniel Richards stands between an alternate Reed and a blue-masked figure — framing: pan — ../ep01_doom/pages/fantastic-four-1998-600/DAMAGED_DOOM_PANEL_p12.webp
   - **Beat 019** (Chapter 3: The Backup Inside Kristoff) [old b099]: Fantastic Four (1961) #258, page 12 — BOTTOM_LEFT_PANEL — Young Kristoff in a red robe stands beside seated Doom in Doom's library — framing: panel_crop — ../ep01_doom/pages/fantastic-four-1961-258/KRISTOFF_WARD_PANEL_p12.webp
   - **Beat 049** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) [old b100]: Fantastic Four (1961) #611, page 3 — INFINITY_GAUNTLETS_PANEL — After surviving the Mad Celestials, Doom sits enthroned among alternate Dooms chanting his name; bottom panels show him examining the two Infinity Gauntlets. The Celestials themselves are not shown. — framing: zoom — ../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp
   - **Beat 052** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) [old b101]: Fantastic Four (1961) #611, page 5 — DOOMWORLD_PANEL — Doom creates a new universe in a huge burst of light; narration says he worked to make all of it. — framing: full_page — ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_PANEL_p05.webp
   - **Beat 055** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) [old b102]: Fantastic Four (1961) #611, page 15 — DOOMWORLD_REVOLT_PANEL — Doom bound in his prison after the people of Doomworld defeated him and chained him beneath the mountain. — framing: pan — ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp
-  - **Beat 062** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) [old b085]: Fantastic Four (1961) #611, page 21 — MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek — framing: panel_crop — ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
-  - **Beat 063** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) [old b103]: Fantastic Four (1961) #611, page 21 — EVEN_RICHARDS_PANEL — After his rescue, Doom greets Reed Richards while Valeria stands with Reed and kisses Doom on the cheek. — framing: panel_crop — ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
+  - **Beat 061** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) [old b085]: Fantastic Four (1961) #611, page 21 — MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek — framing: panel_crop — ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
+  - **Beat 062** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) [old b103]: Fantastic Four (1961) #611, page 21 — EVEN_RICHARDS_PANEL — After his rescue, Doom greets Reed Richards while Valeria stands with Reed and kisses Doom on the cheek. — framing: panel_crop — ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
 
 ## Distinct Pages Awaiting Capture
 
@@ -95,4 +94,4 @@
 
 ## Pending Final Chapter
 
-**Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611** — b041–b063. Do not assign unverified pages. Verify these retained beats against the Fantastic Four #600 and #611 page logs when they arrive.
+**Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611** — b041–b062. Do not assign unverified pages. Verify these retained beats against the Fantastic Four #600 and #611 page logs when they arrive.

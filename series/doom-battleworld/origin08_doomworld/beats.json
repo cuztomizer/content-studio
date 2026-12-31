@@ -7,9 +7,9 @@
   "title": "Doctor Doom & Valeria: Doomworld",
   "status": "partially narrated — final chapter pending FF #600 and #611",
   "narrator_voice": "en-US-BrianMultilingualNeural",
-  "total_beats": 64,
-  "total_words": 1985,
-  "estimated_duration_min": 13.2,
+  "total_beats": 63,
+  "total_words": 1953,
+  "estimated_duration_min": 13.0,
   "sync_qa_verified": false,
   "one_page_per_beat": true,
   "timing_basis": "Estimated at 150 words per minute, the series planning rate. Lock to recorded Brian TTS before release.",
@@ -428,9 +428,9 @@
       "chapter": "Chapter 2: An Unwelcome Guest at the Baxter Building",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Doom said that his restoration was all that mattered now. Sue warned him not to push her, or she would put damaging air bubbles in his brain, then walked away.",
-      "spoken": "Doom said that his restoration was all that mattered now. Sue warned him not to push her, or she would put damaging air bubbles in his brain, then walked away.",
-      "word_count": 30,
+      "text": "Doom said that getting back to what he had been was all that mattered now. Sue warned him not to push her, or she would put damaging air bubbles in his brain, then walked away.",
+      "spoken": "Doom said that getting back to what he had been was all that mattered now. Sue warned him not to push her, or she would put damaging air bubbles in his brain, then walked away.",
+      "word_count": 35,
       "issue": "FF (2011) #2",
       "page": 8,
       "panel_region": "SUE_WARNS_DOOM_PANEL — Sue confronts Reed and Doom before leaving; Spider-Man remains behind",
@@ -459,9 +459,9 @@
       "chapter": "Chapter 2: An Unwelcome Guest at the Baxter Building",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Reed led Doom into a circular classroom and gave the children a task: restore Doom to his former state. The children examined him, and Valeria said it was a matter of retrieving lost information.",
-      "spoken": "Reed led Doom into a circular classroom and gave the children a task: restore Doom to his former state. The children examined him, and Valeria said it was a matter of retrieving lost information.",
-      "word_count": 34,
+      "text": "Reed led Doom into a circular classroom and gave the children a task: restore Doom to his former state. The children asked whether the damage was physical or a data problem, and Valeria said it was a matter of retrieving lost information.",
+      "spoken": "Reed led Doom into a circular classroom and gave the children a task: restore Doom to his former state. The children asked whether the damage was physical or a data problem, and Valeria said it was a matter of retrieving lost information.",
+      "word_count": 42,
       "issue": "FF (2011) #2",
       "page": 9,
       "panel_region": "CLASSROOM_DIAGNOSIS_PANEL — Circular classroom: Reed brings Doom before the children; Valeria describes the damage",
@@ -1732,36 +1732,6 @@
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "At Castle Doom, Kristoff sat on the throne in a green hood and told Nathaniel Richards that he asked too much. Nathaniel stood between an alternate Reed and a blue-masked figure and told Kristoff to throw the doors open, because Victor's life depended on it.",
-      "spoken": "At Castle Doom, Kristoff sat on the throne in a green hood and told Nathaniel Richards that he asked too much. Nathaniel stood between an alternate Reed and a blue-masked figure and told Kristoff to throw the doors open, because Victor's life depended on it.",
-      "word_count": 45,
-      "issue": "Fantastic Four (1961) #600",
-      "page": 12,
-      "panel_region": "KRISTOFF_THRONE_PANEL — Kristoff sits on the throne in Castle Doom; Nathaniel Richards stands between an alternate Reed and a blue-masked figure",
-      "framing": "pan",
-      "capture_needed": false,
-      "tts_audio": "audio/beat_058.mp3",
-      "visual": {
-        "kind": "comic",
-        "issue": "Fantastic Four (1961) #600",
-        "page": 12,
-        "region": "KRISTOFF_THRONE_PANEL — Kristoff sits on the throne in Castle Doom; Nathaniel Richards stands between an alternate Reed and a blue-masked figure",
-        "panel": "KRISTOFF_THRONE_PANEL — Kristoff sits on the throne in Castle Doom; Nathaniel Richards stands between an alternate Reed and a blue-masked figure",
-        "framing": "pan",
-        "asset_path": "../ep01_doom/pages/fantastic-four-1998-600/DAMAGED_DOOM_PANEL_p12.webp",
-        "capture_needed": false
-      },
-      "asset_path": "../ep01_doom/pages/fantastic-four-1998-600/DAMAGED_DOOM_PANEL_p12.webp",
-      "source_beat": "b098",
-      "panel_hint": "Castle Doom; Kristoff, a young partially masked man in a green hood, sits on the throne. Nathaniel Richards stands between an alternate Reed and a blue-metal masked figure and tells Kristoff to throw the doors open because Victor's life depends on it.",
-      "capture_status": "CAPTURED_ON_BOX"
-    },
-    {
-      "beat": 59,
-      "beat_id": "b059",
-      "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
-      "speaker": "NARRATOR",
-      "voice": "en-US-BrianMultilingualNeural",
       "text": "An older Valeria from another reality joined forces with Reed's father, Nathaniel, and enlisted Reed to help Doom.",
       "spoken": "An older Valeria from another reality joined forces with Reed's father, Nathaniel, and enlisted Reed to help Doom.",
       "word_count": 18,
@@ -1770,7 +1740,7 @@
       "panel_region": "OLDER_VALERIA_PANEL — The older alternate Valeria recruiting Reed",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_059.mp3",
+      "tts_audio": "audio/beat_058.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1783,8 +1753,8 @@
       }
     },
     {
-      "beat": 60,
-      "beat_id": "b060",
+      "beat": 59,
+      "beat_id": "b059",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1796,7 +1766,7 @@
       "panel_region": "DOOM_LEGION_PANEL — The legion of alternate Dooms saving the escape",
       "framing": "pan",
       "capture_needed": true,
-      "tts_audio": "audio/beat_060.mp3",
+      "tts_audio": "audio/beat_059.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1809,8 +1779,8 @@
       }
     },
     {
-      "beat": 61,
-      "beat_id": "b061",
+      "beat": 60,
+      "beat_id": "b060",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1822,7 +1792,7 @@
       "panel_region": "VALERIA_THANKS_PANEL — Valeria asking Doom to say thank you",
       "framing": "zoom",
       "capture_needed": true,
-      "tts_audio": "audio/beat_061.mp3",
+      "tts_audio": "audio/beat_060.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1835,8 +1805,8 @@
       }
     },
     {
-      "beat": 62,
-      "beat_id": "b062",
+      "beat": 61,
+      "beat_id": "b061",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1848,7 +1818,7 @@
       "panel_region": "MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_062.mp3",
+      "tts_audio": "audio/beat_061.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1869,8 +1839,8 @@
       "mapping_note": "unavailable original scene; replaced with later Doom and Valeria scene from Fantastic Four (1961) #611 p. 21 (on box)"
     },
     {
-      "beat": 63,
-      "beat_id": "b063",
+      "beat": 62,
+      "beat_id": "b062",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1882,7 +1852,7 @@
       "panel_region": "EVEN_RICHARDS_PANEL — After his rescue, Doom greets Reed Richards while Valeria stands with Reed and kisses Doom on the cheek.",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_063.mp3",
+      "tts_audio": "audio/beat_062.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1901,8 +1871,8 @@
       "mapping_note": "on-box page locked from V&A capture_map.jsonl (p. 21)"
     },
     {
-      "beat": 64,
-      "beat_id": "b064",
+      "beat": 63,
+      "beat_id": "b063",
       "chapter": "Handoff to Origin Episode 9",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1914,7 +1884,7 @@
       "panel_region": "LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria",
       "framing": "zoom",
       "capture_needed": true,
-      "tts_audio": "audio/beat_064.mp3",
+      "tts_audio": "audio/beat_063.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #6",
@@ -1929,8 +1899,8 @@
   ],
   "pending_final_chapter": {
     "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
-    "first_beat": "b042",
-    "last_beat": "b063",
+    "first_beat": "b041",
+    "last_beat": "b062",
     "awaiting": [
       "Fantastic Four #600 page log",
       "Fantastic Four #611 page log"

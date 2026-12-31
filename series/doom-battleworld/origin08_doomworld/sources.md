@@ -10,13 +10,13 @@ All narration is written in original prose for Comics Lane Truth.
 - [../page_reads/ff_2011_03.md](../page_reads/ff_2011_03.md) — FF (2011) #3, pp. 3, 8–13, 15, 17, 19, and 21–22: Doom's warning and villain symposium, Valeria's encounter with the four alternate Reeds, and their plan for war.
 
 ## Retained Legacy Captures
-- Old b085 → b062: *Fantastic Four (1961) #611*, page 21. Valeria kisses Doom on the cheek. Valeria's birth remains in Origin Episode 7.
-- Old b098 → b058: *Fantastic Four (1961) #600*, page 12. Kristoff sits on the throne at Castle Doom; Nathaniel Richards, between an alternate Reed and a blue-masked figure, tells Kristoff to throw the doors open because Victor's life depends on it.
+- Old b085 → b061: *Fantastic Four (1961) #611*, page 21. Valeria kisses Doom on the cheek. Valeria's birth remains in Origin Episode 7.
+- Old b098 → dropped: *Fantastic Four (1961) #600*, page 12. Kristoff sits on the throne at Castle Doom; Nathaniel Richards, between an alternate Reed and a blue-masked figure, tells Kristoff to throw the doors open because Victor's life depends on it.
 - Old b099 → b019: *Fantastic Four (1961) #258*, page 12. Young Kristoff beside Doom in Doom's library.
 - Old b100 → b049: *Fantastic Four (1961) #611*, page 3. Doom sits enthroned among alternate Dooms and examines two Infinity Gauntlets.
 
 ## PENDING Final Chapter
-**Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611** — b041–b063, followed by the handoff to Origin Episode 9 at b064.
+**Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611** — b041–b062, followed by the handoff to Origin Episode 9 at b063.
 
 The page logs for Fantastic Four #600 and #611 have not arrived. Existing final-chapter beats are retained until those logs are available. The earlier draft's background source was `docs/research/doctor-doom/MARVEL_RECAP_PART3_CLEAN.md`, Chapter 1 ("Doom VS Valeria Richards").
 

@@ -7,7 +7,7 @@
 - **Target Length:** 25–40 min (32 min target)
 - **Current Draft:** 79 beats, 1783 words, ~11.9 min @ 150 wpm
 - **Audio:** Single Narrator Brian (`en-US-BrianMultilingualNeural`), orchestral music bed, zero SFX, zero Doom character voice.
-- **Visuals:** 100% real Marvel Comics panels (53 beats on verified on-box pages; 26 beats queued for Station 2 capture). One page per beat.
+- **Visuals:** 100% real Marvel Comics panels (79 beats locked to verified on-box pages; 0 beats queued for Station 2 capture). One page per beat.
 - **Model:** Marvel Recap: Doctor Doom, Part 3, chapter Doom VS The Beyonders (finale: Final Incursion, confronting the Beyonders and I. DOOM.), expanded to full narration.
 - **Next Episode:** Episode 11 (Side Quest): Doctor Doom & The Scarlet Witch
 
