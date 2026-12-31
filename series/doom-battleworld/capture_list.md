@@ -66,37 +66,37 @@
 
 | Old beat | New episode | New beat | Issue | Page |
 |---|---|---|---|---|
-| b003 | Origin Episode 1 | b003 | Books of Doom (2005) #6 | TBD_PAGE_PASS |
-| b004 | Origin Episode 1 | b019 | Fantastic Four Annual #2 (1964) | TBD_PAGE_PASS |
-| b005 | Origin Episode 1 | b023 | Books of Doom (2005) #1 | TBD_PAGE_PASS |
-| b006 | Origin Episode 1 | b025 | Books of Doom (2005) #1 | TBD_PAGE_PASS |
-| b007 | Origin Episode 1 | b030 | Fantastic Four Annual #2 (1964) | TBD_PAGE_PASS |
-| b008 | Origin Episode 1 | b031 | Fantastic Four Annual #2 (1964) | TBD_PAGE_PASS |
-| b009 | Origin Episode 1 | b032 | Fantastic Four Annual #2 (1964) | TBD_PAGE_PASS |
-| b010 | Origin Episode 1 | b034 | Books of Doom (2005) #1 | TBD_PAGE_PASS |
-| b011 | Origin Episode 1 | b035 | Books of Doom (2005) #1 | TBD_PAGE_PASS |
-| b012 | Origin Episode 1 | b036 | Fantastic Four Annual #2 (1964) | TBD_PAGE_PASS |
-| b013 | Origin Episode 1 | b039 | Astonishing Tales (1970) #8 | TBD_PAGE_PASS |
-| b014 | Origin Episode 1 | b043 | Books of Doom (2005) #1 | TBD_PAGE_PASS |
-| b015 | Origin Episode 1 | b045 | Fantastic Four Annual #2 (1964) | TBD_PAGE_PASS |
-| b016 | Origin Episode 1 | b047 | Fantastic Four Annual #2 (1964) | TBD_PAGE_PASS |
-| b017 | Origin Episode 1 | b050 | Books of Doom (2005) #2 | TBD_PAGE_PASS |
-| b018 | Origin Episode 1 | b052 | Fantastic Four Annual #2 (1964) | TBD_PAGE_PASS |
-| b019 | Origin Episode 1 | b053 | Books of Doom (2005) #2 | TBD_PAGE_PASS |
-| b020 | Origin Episode 1 | b055 | Fantastic Four Annual #2 (1964) | TBD_PAGE_PASS |
-| b021 | Origin Episode 1 | b059 | Fantastic Four Annual #2 (1964) | TBD_PAGE_PASS |
-| b022 | Origin Episode 1 | b063 | Fantastic Four Annual #2 (1964) | TBD_PAGE_PASS |
-| b023 | Origin Episode 1 | b070 | Fantastic Four Annual #2 (1964) | TBD_PAGE_PASS |
-| b024 | Origin Episode 1 | b074 | Fantastic Four Annual #2 (1964) | TBD_PAGE_PASS |
-| b025 | Origin Episode 1 | b075 | Fantastic Four (1961) #278 | TBD_PAGE_PASS |
-| b026 | Origin Episode 1 | b076 | Fantastic Four (1961) #278 | TBD_PAGE_PASS |
-| b027 | Origin Episode 1 | b078 | Books of Doom (2005) #5 | TBD_PAGE_PASS |
-| b028 | Origin Episode 1 | b083 | Books of Doom (2005) #6 | TBD_PAGE_PASS |
-| b029 | Origin Episode 1 | b085 | Books of Doom (2005) #6 | TBD_PAGE_PASS |
-| b030 | Origin Episode 1 | b086 | Fantastic Four (1961) #5 | TBD_PAGE_PASS |
-| b031 | Origin Episode 1 | b087 | Books of Doom (2005) #6 | TBD_PAGE_PASS |
-| b032 | Origin Episode 1 | b088 | Fantastic Four (1961) #5 | TBD_PAGE_PASS |
-| b033 | Origin Episode 1 | b091 | Fantastic Four (1961) #5 | TBD_PAGE_PASS |
+| b003 | Origin Episode 1 | b003 | Astonishing Tales (1970) #8 | 31 |
+| b004 | Origin Episode 1 | b019 | Fantastic Four Annual #2 (1964) | 3 |
+| b005 | Origin Episode 1 | b023 | Books of Doom (2005) #1 | 5 |
+| b006 | Origin Episode 1 | b025 | Books of Doom (2005) #1 | 6 |
+| b007 | Origin Episode 1 | b030 | Fantastic Four Annual #2 (1964) | 4 |
+| b008 | Origin Episode 1 | b031 | Fantastic Four Annual #2 (1964) | 5 |
+| b009 | Origin Episode 1 | b032 | Fantastic Four Annual #2 (1964) | 5 |
+| b010 | Origin Episode 1 | b034 | Books of Doom (2005) #1 | 16 |
+| b011 | Origin Episode 1 | b035 | Books of Doom (2005) #1 | 12 |
+| b012 | Origin Episode 1 | b036 | Fantastic Four Annual (1964) #2 | 6 |
+| b013 | Origin Episode 1 | b039 | Books of Doom (2005) #1 | 18 |
+| b014 | Origin Episode 1 | b043 | Books of Doom (2005) #1 | 24 |
+| b015 | Origin Episode 1 | b045 | Fantastic Four Annual #2 (1964) | 10 |
+| b016 | Origin Episode 1 | b047 | Fantastic Four Annual #2 (1964) | 10 |
+| b017 | Origin Episode 1 | b050 | Books of Doom (2005) #2 | 8 |
+| b018 | Origin Episode 1 | b052 | Fantastic Four Annual #2 (1964) | 10 |
+| b019 | Origin Episode 1 | b053 | Books of Doom (2005) #2 | 17 |
+| b020 | Origin Episode 1 | b055 | Fantastic Four Annual #2 (1964) | 11 |
+| b021 | Origin Episode 1 | b059 | Fantastic Four Annual #2 (1964) | 11 |
+| b022 | Origin Episode 1 | b063 | Fantastic Four Annual #2 (1964) | 11 |
+| b023 | Origin Episode 1 | b070 | Fantastic Four Annual #2 (1964) | 11 |
+| b024 | Origin Episode 1 | b074 | Fantastic Four Annual #2 (1964) | 11 |
+| b025 | Origin Episode 1 | b075 | Fantastic Four (1961) #278 | 12 |
+| b026 | Origin Episode 1 | b076 | Fantastic Four (1961) #278 | 13 |
+| b027 | Origin Episode 1 | b078 | Books of Doom (2005) #5 | 19 |
+| b028 | Origin Episode 1 | b083 | Books of Doom (2005) #6 | 16 |
+| b029 | Origin Episode 1 | b085 | Books of Doom (2005) #6 | 16 |
+| b030 | Origin Episode 1 | b086 | Fantastic Four (1961) #5 | 22 |
+| b031 | Origin Episode 1 | b087 | Books of Doom (2005) #6 | 18 |
+| b032 | Origin Episode 1 | b088 | Fantastic Four (1961) #5 | 9 |
+| b033 | Origin Episode 1 | b091 | Fantastic Four (1961) #5 | 10 |
 
 All 31 capture requests in sections 1–8 are preserved.
 
@@ -105,48 +105,28 @@ All 31 capture requests in sections 1–8 are preserved.
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
 - **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 960
-- **On-box verified / locked pages:** 172 (including 27/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
-- **Total beats still needing Marvel Comics App capture:** 788 (4 in sections 1–8 + 784 across 100 issue sections below)
+- **On-box verified / locked pages:** 314 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
+- **Total beats still needing Marvel Comics App capture:** 646 (0 in sections 1–8 + 646 across 80 issue sections below)
 - **Ep 1 continuity lock:** All 31 requests in sections 1–8 above remain untouched and unrenumbered.
 
 ### Capture Summary by Episode
 
 | Ep | Episode | Status | Total Beats | On Box | Needs Capture |
 |---|---|---|---|---|---|
-| 01 | Origin Episode 1 | fully narrated | 175 | 34 | 141 |
+| 01 | Origin Episode 1 | fully narrated | 175 | 175 | 0 |
 | 02 | Origin Episode 2 | fully narrated | 108 | 7 | 101 |
 | 03 | Origin Episode 3 | fully narrated | 95 | 10 | 85 |
 | 04 | Origin Episode 4 | fully narrated | 108 | 0 | 108 |
 | 05 | Origin Episode 5 | fully narrated | 82 | 12 | 70 |
 | 06 | Origin Episode 6 | fully narrated | 63 | 15 | 48 |
 | 07 | Origin Episode 7 | fully narrated | 38 | 4 | 34 |
-| 08 | Origin Episode 8 | fully narrated | 43 | 6 | 37 |
+| 08 | Origin Episode 8 | fully narrated | 43 | 7 | 36 |
 | 09 | Origin Episode 9 | fully narrated | 99 | 18 | 81 |
 | 10 | Origin Episode 10 (origin finale) | fully narrated | 79 | 53 | 26 |
 | 11 | Episode 11 (Side Quest) | fully narrated | 70 | 13 | 57 |
 
-## 9. Astonishing Tales (1970) #6 (14 beats)
-- **Search on marvelcomicsapp.com:** Astonishing Tales (1970) #6
-  - **Origin Episode 1, Beat 126** (Chapter 6: Doom vs Black Panther) — new: BLACK_PANTHER_INTRO_PANEL — T'Challa as the Black Panther — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 127** (Chapter 6: Doom vs Black Panther) — new: TCHALLA_KING_PANEL — T'Challa as king of Wakanda — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 128** (Chapter 6: Doom vs Black Panther) — new: TWO_KINGS_PANEL — Doom and Black Panther facing each other — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 135** (Chapter 6: Doom vs Black Panther) — new: VIBRANIUM_OBSESSION_PANEL — Doom studying Wakandan vibranium — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 136** (Chapter 6: Doom vs Black Panther) — new: TUNNELER_PANEL — Doom's tunneling machine boring beneath Wakanda — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 137** (Chapter 6: Doom vs Black Panther) — new: PANTHER_RETURNS_PANEL — Black Panther racing back to Wakanda — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 138** (Chapter 6: Doom vs Black Panther) — new: VOLCANO_FIGHT_PANEL — Doom blasting Black Panther in the volcano — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 139** (Chapter 6: Doom vs Black Panther) — new: DOOM_REFLECTS_PANEL — Doom regarding the fallen Black Panther — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 140** (Chapter 6: Doom vs Black Panther) — new: DOOM_WARNS_PANEL — Doom warning the captured Black Panther — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 141** (Chapter 6: Doom vs Black Panther) — new: PANTHER_FREES_HIMSELF_PANEL — Black Panther breaking free — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 142** (Chapter 6: Doom vs Black Panther) — new: ULTIMATUM_PANEL — Black Panther delivering his ultimatum to Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 143** (Chapter 6: Doom vs Black Panther) — new: TCHALLA_STANDS_FIRM_PANEL — T'Challa standing firm before Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 144** (Chapter 6: Doom vs Black Panther) — new: DOOM_RELENTS_PANEL — Doom withdrawing from Wakanda — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 145** (Chapter 6: Doom vs Black Panther) — new: DOOM_DEPARTS_PANEL — Doom departing in his machine — framing: zoom — page: TBD_PAGE_PASS
-
-## 10. Astonishing Tales (1970) #8 (9 beats)
+## 10. Astonishing Tales (1970) #8 (6 beats)
 - **Search on marvelcomicsapp.com:** Astonishing Tales (1970) #8
-  - **Origin Episode 1, Beat 010** (Chapter 1: Who Is Doctor Doom?) — new: DOOM_SORCERY_PANEL — Doom casting a spell — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 011** (Chapter 1: Who Is Doctor Doom?) — new: MAGIC_SCIENCE_PANEL — Doom combining occult ritual with machinery — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 038** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: FAILED_SUMMONING_PANEL — Victor attempting to reach his mother through magic — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 014** (Chapter 1: The Bargain of Cynthia von Doom) — new: TOP_PANEL — Doom standing inside a glowing pentagram on Midsummer's Eve — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 015** (Chapter 1: The Bargain of Cynthia von Doom) — new: MID_PANEL — A towering demon materializing inside Castle Doom's ritual chamber — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 016** (Chapter 1: The Bargain of Cynthia von Doom) — new: BOTTOM_PANEL — Doom blasted backward across the stone floor by hellfire — framing: panel_crop — page: TBD_PAGE_PASS
@@ -284,40 +264,8 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 4, Beat 069** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: DOOM_DENOUNCES_FLYNN_PANEL — Doom denouncing Alexander Flynn — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 4, Beat 070** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: DOOM_LEAVES_FLYNN_PANEL — Doom turning his back on a humiliated Alexander Flynn as Beast and Dazzler watch — framing: pan — page: TBD_PAGE_PASS
 
-## 25. Black Panther (2009) #1 (6 beats)
-- **Search on marvelcomicsapp.com:** Black Panther (2009) #1
-  - **Origin Episode 1, Beat 147** (Chapter 7: Doomwar) — new: CABAL_REFUSAL_PANEL — T'Challa refusing Namor's Cabal offer — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 148** (Chapter 7: Doomwar) — new: DORA_MILAJE_FIGHT_PANEL — T'Challa and the Dora Milaje fighting Doom's forces — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 149** (Chapter 7: Doomwar) — new: TCHALLA_WOUNDED_PANEL — T'Challa struck by Doom's blasts protecting a bodyguard — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 150** (Chapter 7: Doomwar) — new: BODYGUARD_SACRIFICE_PANEL — The explosion as Doom stands unharmed — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 151** (Chapter 7: Doomwar) — new: STORM_FINDS_TCHALLA_PANEL — Storm finding the crashed T'Challa — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 152** (Chapter 7: Doomwar) — new: SHURI_PANTHER_PANEL — Shuri taking up the Black Panther mantle — framing: panel_crop — page: TBD_PAGE_PASS
-
-## 26. Black Panther (Doom and T'Challa first meeting — issue TBD_PAGE_PASS) (6 beats)
-- **Search on marvelcomicsapp.com:** Black Panther (Doom and T'Challa first meeting — issue TBD_PAGE_PASS)
-  - **Origin Episode 1, Beat 129** (Chapter 6: Doom vs Black Panther) — new: DOOM_ON_THRONE_PANEL — Doom seated on the Wakandan throne — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 130** (Chapter 6: Doom vs Black Panther) — new: THRONE_DOOMBOT_PANEL — The throne exploding to reveal a Doombot — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 131** (Chapter 6: Doom vs Black Panther) — new: DOOM_QUESTIONS_TCHALLA_PANEL — Doom questioning T'Challa in Latveria — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 132** (Chapter 6: Doom vs Black Panther) — new: TCHALLA_ANSWERS_PANEL — T'Challa answering Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 133** (Chapter 6: Doom vs Black Panther) — new: OPPOSING_PHILOSOPHIES_PANEL — Doom and T'Challa parting — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 134** (Chapter 6: Doom vs Black Panther) — new: PARTING_PANEL — T'Challa leaving Castle Doom — framing: zoom — page: TBD_PAGE_PASS
-
-## 27. Books of Doom (2005) #1 (20 beats)
+## 27. Books of Doom (2005) #1 (6 beats)
 - **Search on marvelcomicsapp.com:** Books of Doom (2005) #1
-  - **Origin Episode 1, Beat 004** (Cold Open) — new: YOUNG_VICTOR_PARENTS_PANEL — Young Victor with his parents in the Romani camp — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 020** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: ZEFIRO_FAMILY_PANEL — Werner, Cynthia, and young Victor together in the camp — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 021** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: PARENTS_SKILLS_PANEL — Werner tending the sick while Cynthia studies her spells — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 022** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: BARON_SABBAT_PANEL — Baron Vladimir Fortunov and his soldiers looming over the Romani camp — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 024** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: CYNTHIA_ATTACK_PANEL — Cynthia unleashing demonic power on the village — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 026** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: DEMON_PRICE_PANEL — The demon claiming its price as the village burns — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 027** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: CYNTHIA_DEATH_PANEL — Cynthia dying in the woods — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 028** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: VICTOR_DEFIES_ELDERS_PANEL — Young Victor confronting the clan elders — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 029** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: VICTOR_VALERIA_CHILDHOOD_PANEL — Young Victor and young Valeria together in the camp — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 037** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: FREEZE_GRENADE_PANEL — Victor escaping the Baron's soldiers with his freeze grenade — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 040** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: VICTOR_CLAN_LEADER_PANEL — Victor leading his clan — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 041** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: VALERIA_UNEASY_PANEL — Valeria watching Victor study dark magic — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 042** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: SCHOLARSHIP_OFFER_PANEL — An American officer offering Victor a chance to study in the States — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 044** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: VICTOR_DEPARTS_PANEL — Victor leaving Latveria for America — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 004** (Chapter 1: The Bargain of Cynthia von Doom) — new: TOP_PANEL — Cynthia von Doom kneeling inside her caravan surrounded by mystic candles — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 005** (Chapter 1: The Bargain of Cynthia von Doom) — new: MID_PANEL — Mephisto's crimson silhouette towering over Cynthia in the dark — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 006** (Chapter 1: The Bargain of Cynthia von Doom) — new: BOTTOM_PANEL — Arcane fire tearing through the Baron's soldiers and the village alike — framing: pan — page: TBD_PAGE_PASS
@@ -325,91 +273,11 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 2, Beat 008** (Chapter 1: The Bargain of Cynthia von Doom) — new: TOP_PANEL — Werner von Doom hiding Cynthia's wooden trunk away from young Victor — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 010** (Chapter 1: The Bargain of Cynthia von Doom) — new: BOTTOM_PANEL — Boris guiding young Victor back to the camp after Werner's death — framing: panel_crop — page: TBD_PAGE_PASS
 
-## 28. Books of Doom (2005) #2 (7 beats)
-- **Search on marvelcomicsapp.com:** Books of Doom (2005) #2
-  - **Origin Episode 1, Beat 046** (Chapter 3: State University, Reed Richards and the Scar) — new: MILITARY_LAB_PANEL — Victor working in the lab provided for his government work — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 048** (Chapter 3: State University, Reed Richards and the Scar) — new: REFUSES_ROOMMATE_PANEL — Victor turning away from Reed Richards — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 049** (Chapter 3: State University, Reed Richards and the Scar) — new: BEN_ROOMMATE_PANEL — Ben Grimm with Reed Richards at State University — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 051** (Chapter 3: State University, Reed Richards and the Scar) — new: ROBOTS_TIME_PLATFORM_PANEL — Victor's robots and his prototype time platform — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 054** (Chapter 3: State University, Reed Richards and the Scar) — new: MEPHISTO_LAIR_PANEL — Victor glimpsing his mother in Mephisto's realm — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 056** (Chapter 3: State University, Reed Richards and the Scar) — new: HOSPITAL_PANEL — Bandaged Victor in a military hospital bed — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 060** (Chapter 3: State University, Reed Richards and the Scar) — new: ESCAPE_BASE_PANEL — Victor's robots destroying his lab as he leaves — framing: pan — page: TBD_PAGE_PASS
-
-## 29. Books of Doom (2005) #3 (6 beats)
-- **Search on marvelcomicsapp.com:** Books of Doom (2005) #3
-  - **Origin Episode 1, Beat 061** (Chapter 3: State University, Reed Richards and the Scar) — new: PRAGUE_NIGHTMARE_PANEL — Bandaged Victor haunted by nightmares in Prague — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 062** (Chapter 3: State University, Reed Richards and the Scar) — new: OTTO_FOLLOWS_PANEL — The old man Otto following the bandaged Victor — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 064** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: VALERIA_PRAGUE_PANEL — Valeria reunited with the bandaged Victor — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 065** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: KGB_ATTACK_PANEL — Soviet agents attacking Victor and Valeria — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 066** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: OTTO_REVEALS_MONKS_PANEL — The dying monk Otto telling Victor of his order — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 067** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: VICTOR_LEAVES_VALERIA_PANEL — Victor leaving Valeria behind — framing: pan — page: TBD_PAGE_PASS
-
-## 30. Books of Doom (2005) #4 (5 beats)
-- **Search on marvelcomicsapp.com:** Books of Doom (2005) #4
-  - **Origin Episode 1, Beat 068** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: AGED_GENGHIS_PANEL — Victor confronting the Aged Genghis — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 069** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: STRANGE_GENGHIS_PANEL — Stephen Strange finding the Aged Genghis — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 071** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: TV_BROADCAST_PANEL — Victor watching news of Latveria's new king — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 072** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: REED_BROADCAST_PANEL — Victor watching Reed Richards on television — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 073** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: NIGHTMARE_RESOLVE_PANEL — Victor resolving to cast off emotion — framing: panel_crop — page: TBD_PAGE_PASS
-
-## 31. Books of Doom (2005) #5 (4 beats)
-- **Search on marvelcomicsapp.com:** Books of Doom (2005) #5
-  - **Origin Episode 1, Beat 077** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: DOOM_RETURNS_BORIS_PANEL — Armored Doom reunited with Boris — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 079** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: VALERIA_RETURNS_PANEL — Valeria confronting the armored Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 080** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: VALERIA_PLEADS_PANEL — Valeria pleading with Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 081** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: REVOLT_PANEL — Doom leading rebels and robots against the king's forces — framing: pan — page: TBD_PAGE_PASS
-
-## 32. Books of Doom (2005) #6 (9 beats)
+## 32. Books of Doom (2005) #6 (3 beats)
 - **Search on marvelcomicsapp.com:** Books of Doom (2005) #6
-  - **Origin Episode 1, Beat 012** (Chapter 1: Who Is Doctor Doom?) — new: LATVERIA_CASTLE_PANEL — Castle Doom above the Latverian capital — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 013** (Chapter 1: Who Is Doctor Doom?) — new: LATVERIANS_REVERE_PANEL — Latverian citizens gathered beneath Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 016** (Chapter 1: Who Is Doctor Doom?) — new: MIDSUMMER_MEPHISTO_PANEL — Doom facing Mephisto — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 082** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: FORTUNOV_DEFEATED_PANEL — Doom confronting King Vladimir in the cathedral — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 084** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: LIBERATOR_PANEL — Latverians hailing Doom as their new ruler — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 174** (Chapter 7: Doomwar) — new: MIDSUMMER_MEPHISTO_END_PANEL — Doom facing Mephisto's forces — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 013** (Chapter 1: The Bargain of Cynthia von Doom) — new: TOP_PANEL — Newly crowned Doctor Doom in his hidden ritual chamber beneath Castle Doom — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 020** (Chapter 1: The Bargain of Cynthia von Doom) — new: MID_PANEL — Mephisto mocking Doom as the ritual fire dies out — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 021** (Chapter 1: The Bargain of Cynthia von Doom) — new: BOTTOM_PANEL — Doom staring down at his trembling gauntlets in silence — framing: zoom — page: TBD_PAGE_PASS
-
-## 33. Doomwar (2010) #1 (6 beats)
-- **Search on marvelcomicsapp.com:** Doomwar (2010) #1
-  - **Origin Episode 1, Beat 146** (Chapter 6: Doom vs Black Panther) — new: DOOMWAR_SETUP_PANEL — Doom looking toward Wakanda — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 153** (Chapter 7: Doomwar) — new: DESTURI_PANEL — The Desturi movement in Wakanda — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 154** (Chapter 7: Doomwar) — new: DOOM_PLANS_PANEL — Doom watching Wakanda through his spies — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 155** (Chapter 7: Doomwar) — new: DESTURI_COUP_PANEL — The Desturi taking control of Wakanda — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 156** (Chapter 7: Doomwar) — new: STORM_ARRESTED_PANEL — Storm arrested by the Desturi — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 157** (Chapter 7: Doomwar) — new: VAULT_LOCKS_PANEL — Doom working through the locks of the vibranium vault — framing: zoom — page: TBD_PAGE_PASS
-
-## 34. Doomwar (2010) #2 (2 beats)
-- **Search on marvelcomicsapp.com:** Doomwar (2010) #2
-  - **Origin Episode 1, Beat 158** (Chapter 7: Doomwar) — new: STORM_HOSTAGE_PANEL — Doom holding Storm hostage — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 159** (Chapter 7: Doomwar) — new: EMPTY_VAULT_PANEL — T'Challa discovering the plundered vault — framing: zoom — page: TBD_PAGE_PASS
-
-## 35. Doomwar (2010) #3 (4 beats)
-- **Search on marvelcomicsapp.com:** Doomwar (2010) #3
-  - **Origin Episode 1, Beat 160** (Chapter 7: Doomwar) — new: PURITY_ARCH_PANEL — Doom passing through the purity arch without his armor — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 161** (Chapter 7: Doomwar) — new: BAST_JUDGES_PANEL — Bast judging Doom on the ancestral plane — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 162** (Chapter 7: Doomwar) — new: DOOMWORLD_VISION_PANEL — Doom's vision of a world under his rule — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 163** (Chapter 7: Doomwar) — new: BAST_ALLOWS_PANEL — Bast allowing Doom to take the vibranium — framing: pan — page: TBD_PAGE_PASS
-
-## 36. Doomwar (2010) #4 (2 beats)
-- **Search on marvelcomicsapp.com:** Doomwar (2010) #4
-  - **Origin Episode 1, Beat 164** (Chapter 7: Doomwar) — new: HEROES_VS_DOOMBOTS_PANEL — Heroes battling Doombots in Latveria — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 165** (Chapter 7: Doomwar) — new: DEADPOOL_HIRED_PANEL — Deadpool recruited against Doom — framing: panel_crop — page: TBD_PAGE_PASS
-
-## 37. Doomwar (2010) #5 (1 beat)
-- **Search on marvelcomicsapp.com:** Doomwar (2010) #5
-  - **Origin Episode 1, Beat 166** (Chapter 7: Doomwar) — new: DEADPOOL_TELEPORT_PANEL — Deadpool teleported toward Doom — framing: pan — page: TBD_PAGE_PASS
-
-## 38. Doomwar (2010) #6 (7 beats)
-- **Search on marvelcomicsapp.com:** Doomwar (2010) #6
-  - **Origin Episode 1, Beat 167** (Chapter 7: Doomwar) — new: VIBRANIUM_ARMOR_PANEL — Doom in his vibranium-powered armor — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 168** (Chapter 7: Doomwar) — new: TCHALLA_PLEADS_PANEL — T'Challa confronting Doom in Latveria — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 169** (Chapter 7: Doomwar) — new: DOOM_REFUSES_PANEL — Doom refusing to stand down — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 170** (Chapter 7: Doomwar) — new: VIBRANIUM_INERT_PANEL — T'Challa rendering the world's vibranium inert — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 171** (Chapter 7: Doomwar) — new: SHURI_ANSWERS_PANEL — Shuri answering Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 172** (Chapter 7: Doomwar) — new: SHURI_WARNS_PANEL — Shuri warning Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 173** (Chapter 7: Doomwar) — new: WAKANDA_REBUILDS_PANEL — T'Challa and Shuri with their allies in Wakanda — framing: pan — page: TBD_PAGE_PASS
 
 ## 39. FF (2011) #1 (1 beat)
 - **Search on marvelcomicsapp.com:** FF (2011) #1
@@ -460,12 +328,6 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 5, Beat 061** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: KRISTOFF_PANEL — Doom with the young Kristoff — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 062** (Chapter 4: The Lost Throne and Kristoff Vernard) — new: KRISTOFF_TRAINING_PANEL — Young Kristoff Vernard studying beneath Doctor Doom's watchful gaze in Castle Doom — framing: panel_crop — page: TBD_PAGE_PASS
 
-## 47. Fantastic Four (1961) #278 (3 beats)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #278
-  - **Origin Episode 1, Beat 007** (Chapter 1: Who Is Doctor Doom?) — new: MASK_CLOSEUP_PANEL — Close-up of Doom's iron mask — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 057** (Chapter 3: State University, Reed Richards and the Scar) — new: SMALL_SCAR_PANEL — Victor seeing the scar on his face — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 058** (Chapter 3: State University, Reed Richards and the Scar) — new: VOW_HIDDEN_FACE_PANEL — Victor covering his face — framing: panel_crop — page: TBD_PAGE_PASS
-
 ## 48. Fantastic Four (1961) #287 (2 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #287
   - **Origin Episode 6, Beat 055** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — new: MCARTHUR_DOOM_PANEL — Doom in the body of Norm McArthur — framing: panel_crop — page: TBD_PAGE_PASS
@@ -480,17 +342,6 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 6, Beat 060** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — new: REED_PLEADS_PANEL — Reed Richards stepping between the Beyonder and Doom, arguing passionately to spare his mortal enemy — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 6, Beat 061** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — new: DOOM_RESTORED_PANEL — Doom restored to his own body — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 6, Beat 062** (Chapter 6: Secret Wars II — Reed Pleads for Doom) — new: REED_DOOM_PANEL — Reed Richards and Doom — framing: zoom — page: TBD_PAGE_PASS
-
-## 50. Fantastic Four (1961) #5 (8 beats)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #5
-  - **Origin Episode 1, Beat 005** (Chapter 1: Who Is Doctor Doom?) — new: DOOM_ENTRANCE_PANEL — Doctor Doom in full armor and green cloak — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 006** (Chapter 1: Who Is Doctor Doom?) — new: DOOM_TOWERING_PANEL — Doom towering over his enemies — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 009** (Chapter 1: Who Is Doctor Doom?) — new: TIME_PLATFORM_DOOMBOTS_PANEL — Doom beside his time platform and his robots — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 015** (Chapter 1: Who Is Doctor Doom?) — new: DOOM_REED_RIVALS_PANEL — Doom confronting Reed Richards — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 089** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: BLACKBEARD_CHEST_PANEL — The Fantastic Four seeking Blackbeard's treasure — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 090** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: EMPTY_CHEST_DOOMBOT_PANEL — The empty treasure chest and the Doombot revealed — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 092** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: REED_VOW_PANEL — Reed Richards vowing to hunt Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 093** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: DOOM_ESCAPES_PANEL — The real Doom watching from hiding — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## 51. Fantastic Four (1961) #500 (6 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #500
@@ -542,23 +393,6 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #59
   - **Origin Episode 6, Beat 013** (Chapter 2: The Barrier of Galactus) — new: EARTH_PANIC_PANEL — Military jets and world leaders watching helplessly as cosmic Doom hovers above the globe — framing: pan — page: TBD_PAGE_PASS
 
-## 59. Fantastic Four (1961) #6 (14 beats)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #6
-  - **Origin Episode 1, Beat 008** (Chapter 1: Who Is Doctor Doom?) — new: ARMOR_WEAPONS_PANEL — Doom firing energy blasts from his armor — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 014** (Chapter 1: Who Is Doctor Doom?) — new: DOOM_SCHEMING_PANEL — Doom plotting in his throne room — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 094** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — new: DOOM_SEEKS_ALLY_PANEL — Doom looking out over the sea — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 095** (Chapter 5: Doom vs Namor) — new: NAMOR_INTRO_PANEL — Namor, the Sub-Mariner — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 096** (Chapter 5: Doom vs Namor) — new: NAMOR_DOOM_PANEL — Doom and Namor face to face — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 097** (Chapter 5: Doom vs Namor) — new: TWO_MONARCHS_PANEL — Doom and Namor as rival monarchs — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 099** (Chapter 5: Doom vs Namor) — new: DOOM_PROPOSES_PANEL — Doom proposing an alliance to Namor — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 100** (Chapter 5: Doom vs Namor) — new: UNDERSEA_VILLA_PANEL — Doom and Namor in Namor's undersea home — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 101** (Chapter 5: Doom vs Namor) — old b035: NAMOR_ATTACK_PANEL — Namor attacking the Fantastic Four at the Baxter Building — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 103** (Chapter 5: Doom vs Namor) — new: DOOM_SPACESHIP_PANEL — Doom watching from his spaceship — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 105** (Chapter 5: Doom vs Namor) — new: WATER_TANK_PANEL — Namor drawing strength from the water tank — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 106** (Chapter 5: Doom vs Namor) — new: DOOM_STRANDED_PANEL — Doom stranded on a meteor — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 107** (Chapter 5: Doom vs Namor) — new: BAXTER_RETURNED_PANEL — The Baxter Building returned to Earth — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 108** (Chapter 5: Doom vs Namor) — new: OVOIDS_PANEL — The Ovoids rescuing Doom — framing: panel_crop — page: TBD_PAGE_PASS
-
 ## 60. Fantastic Four (1961) #60 (4 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #60
   - **Origin Episode 6, Beat 014** (Chapter 2: The Barrier of Galactus) — new: REED_BAIT_PANEL — Reed Richards piloting a rocket straight toward the upper atmosphere while taunting Doom — framing: panel_crop — page: TBD_PAGE_PASS
@@ -570,7 +404,7 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #600
   - **Origin Episode 7, Beat 037** (Chapter 5: The Hammer Falls — Escaping Hell) — new: YOUNG_VALERIA_PANEL — Young Valeria Richards — framing: panel_crop — page: TBD_PAGE_PASS
 
-## 62. Fantastic Four (1961) #611 (20 beats)
+## 62. Fantastic Four (1961) #611 (19 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #611
   - **Origin Episode 8, Beat 001** (Cold Open) — new: DOOMWORLD_THRONE_PANEL — Doctor Doom wielding two Infinity Gauntlets over his own created universe — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 002** (Cold Open) — new: DOOMWORLD_REBELLION_PANEL — High priests of science and magic closing in on a chained Doctor Doom — framing: pan — page: TBD_PAGE_PASS
@@ -582,7 +416,6 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 8, Beat 026** (Chapter 3: The Mad Celestials) — new: DOOM_ADMITS_PANEL — Doom facing the Celestials alone — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 027** (Chapter 3: The Mad Celestials) — new: DOOM_FALLS_PANEL — Doom struck down by the Celestials — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 028** (Chapter 3: The Mad Celestials) — new: DOOM_STRUCK_DOWN_PANEL — Blinding Celestial fire engulfing Doctor Doom as the portal seals behind Valeria — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 029** (Chapter 4: Doomworld — The Universe That Rebelled) — old b100: INFINITY_GAUNTLETS_PANEL — Doom surviving the Celestials with the Infinity Gauntlets and alternate Dooms given by Valeria — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 030** (Chapter 4: Doomworld — The Universe That Rebelled) — new: GAUNTLETS_GIFT_PANEL — Doom finding Valeria's gift of Infinity Gauntlets and alternate Dooms — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 031** (Chapter 4: Doomworld — The Universe That Rebelled) — new: PARLIAMENT_OF_DOOM_PANEL — Doctor Doom presiding over a hall of lobotomized alternate Dooms with two Infinity Gauntlets — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 8, Beat 033** (Chapter 4: Doomworld — The Universe That Rebelled) — new: DOOMWORLD_CREATED_PANEL — Doom creating Doomworld — framing: pan — page: TBD_PAGE_PASS
@@ -630,10 +463,8 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #70
   - **Origin Episode 7, Beat 023** (Chapter 3: Unthinkable — Magic Over Science) — new: TORTURE_OF_FF_PANEL — Ben Grimm, Johnny Storm, and Sue Storm pinned by demonic chains while Doom watches coldly — framing: pan — page: TBD_PAGE_PASS
 
-## 68. Fantastic Four Annual #2 (1964) (5 beats)
+## 68. Fantastic Four Annual #2 (1964) (3 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four Annual #2 (1964)
-  - **Origin Episode 1, Beat 018** (Chapter 1: Who Is Doctor Doom?) — new: ORIGIN_OPENING_PANEL — Young Victor in the Latverian countryside — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 033** (Chapter 2: The Romani Boy and Cynthia's Bargain) — new: PARENTS_POSSESSIONS_PANEL — Victor gathering his parents' belongings — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 009** (Chapter 1: The Bargain of Cynthia von Doom) — new: MID_PANEL — The Baron's soldiers dragging Werner away to treat the Baron's dying wife — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 011** (Chapter 1: The Bargain of Cynthia von Doom) — new: TOP_PANEL — Young Victor opening his mother's hidden trunk of mystical relics — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 012** (Chapter 1: The Bargain of Cynthia von Doom) — new: MID_PANEL — Teenage Victor studying science equations alongside arcane scrolls — framing: panel_crop — page: TBD_PAGE_PASS
@@ -787,9 +618,8 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 3, Beat 093** (Chapter 7: The Armor and the Ego — Why Doom Never Forgives) — new: LATVERIA_HORIZON_PANEL — Castle Doom silhouetted against storm clouds as Doom prepares his next campaign — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 3, Beat 094** (Chapter 7: The Armor and the Ego — Why Doom Never Forgives) — new: CASTLE_DOOM_SHADOWS_PANEL — Doom turning away from his monitors toward a holographic display of Earth's mutants — framing: pan — page: TBD_PAGE_PASS
 
-## 81. Marvel Graphic Novel #27: Emperor Doom (1987) (15 beats)
+## 81. Marvel Graphic Novel #27: Emperor Doom (1987) (14 beats)
 - **Search on marvelcomicsapp.com:** Marvel Graphic Novel #27: Emperor Doom (1987)
-  - **Origin Episode 1, Beat 017** (Chapter 1: Who Is Doctor Doom?) — new: EMPEROR_DOOM_PANEL — Doom enthroned as Emperor of the Earth — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 001** (Cold Open) — new: EMPEROR_DOOM_GLOBE_PANEL — Doctor Doom towering over a conquered Earth as the Avengers kneel — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 002** (Cold Open) — new: AVENGERS_KNEEL_PANEL — Captain America, Iron Man, and the Avengers bowing silently before Doctor Doom — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 064** (Chapter 5: Emperor Doom — Conquering Earth) — new: PURPLE_MAN_CAPTURED_PANEL — Zebediah Killgrave, the Purple Man, bound inside Doom's gleaming steel containment chamber — framing: panel_crop — page: TBD_PAGE_PASS
@@ -805,9 +635,8 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 5, Beat 080** (Chapter 6: The Price of a Free World) — new: AVENGERS_DOUBT_PANEL — Captain America and the Avengers staring grimly at news reports of wars and riots resuming across Earth — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 081** (Chapter 6: The Price of a Free World) — new: DOOM_ALONE_PANEL — Doom alone after the fall of his empire — framing: zoom — page: TBD_PAGE_PASS
 
-## 82. Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) (83 beats)
+## 82. Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) (82 beats)
 - **Search on marvelcomicsapp.com:** Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989)
-  - **Origin Episode 1, Beat 175** (Handoff to Origin Episode 2) — new: DOOM_STRANGE_HELL_PANEL — Doom and Doctor Strange descending toward Hell — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 001** (Cold Open) — new: TOP_PANEL — Doom seizing Doctor Strange before Mephisto's burning throne — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 002** (Cold Open) — new: MID_PANEL — Mephisto looming in flame, grinning over the broken alliance — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 2, Beat 003** (Cold Open) — new: BOTTOM_PANEL — Doom standing rigid in his armor amidst the fires of Hell — framing: pan — page: TBD_PAGE_PASS
@@ -1088,33 +917,6 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 9, Beat 028** (Chapter 4: Dinner at Castle Doom) — new: DOOM_INSISTS_PANEL — Upper panels: Doom leaning angrily over the table and demanding answers — framing: panel_crop — page: 16
   - **Origin Episode 9, Beat 029** (Chapter 4: Dinner at Castle Doom) — new: STRANGE_RED_GLOW_PANEL — Final panels: Doom silhouetted at the table, Doctor Strange glowing bright red, then Doom's masked face — framing: panel_crop — page: 16
 
-## 101. Sub-Mariner (1968) #20 (5 beats)
-- **Search on marvelcomicsapp.com:** Sub-Mariner (1968) #20
-  - **Origin Episode 1, Beat 109** (Chapter 5: Doom vs Namor) — new: EMBASSY_SANCTUARY_PANEL — Namor entering the Latverian embassy — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 110** (Chapter 5: Doom vs Namor) — new: DOOM_GREETS_NAMOR_PANEL — Doom greeting Namor in the embassy — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 111** (Chapter 5: Doom vs Namor) — new: NAMOR_REFUSES_PANEL — Namor refusing Doom's toast — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 112** (Chapter 5: Doom vs Namor) — new: HEAT_RAYS_PANEL — Doom trapping Namor with heat rays — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 113** (Chapter 5: Doom vs Namor) — new: EMBASSY_FIRE_PANEL — The Latverian embassy on fire as firefighters spray water — framing: pan — page: TBD_PAGE_PASS
-
-## 102. Super-Villain Team-Up (1975) #11 (5 beats)
-- **Search on marvelcomicsapp.com:** Super-Villain Team-Up (1975) #11
-  - **Origin Episode 1, Beat 114** (Chapter 5: Doom vs Namor) — new: ALLIANCE_REJECTED_PANEL — Doom rejecting Namor's offer of alliance — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 115** (Chapter 5: Doom vs Namor) — new: COMATOSE_ATLANTEANS_PANEL — Atlanteans lying comatose — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 116** (Chapter 5: Doom vs Namor) — new: DOOM_NAMOR_ALLIES_PANEL — Doom and Namor fighting side by side — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 117** (Chapter 5: Doom vs Namor) — new: SHRUNKEN_DOOM_PANEL — Doom shrunk to doll size — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 118** (Chapter 5: Doom vs Namor) — new: NAMOR_BARGAIN_PANEL — Namor bargaining with the shrunken Doom — framing: panel_crop — page: TBD_PAGE_PASS
-
-## 103. Super-Villain Team-Up (1975) #12 (1 beat)
-- **Search on marvelcomicsapp.com:** Super-Villain Team-Up (1975) #12
-  - **Origin Episode 1, Beat 119** (Chapter 5: Doom vs Namor) — new: RED_SKULL_MOON_PANEL — The Red Skull stranded on the moon — framing: pan — page: TBD_PAGE_PASS
-
-## 104. Super-Villain Team-Up (1975) #13 (4 beats)
-- **Search on marvelcomicsapp.com:** Super-Villain Team-Up (1975) #13
-  - **Origin Episode 1, Beat 120** (Chapter 5: Doom vs Namor) — new: KRANG_ATLANTIS_PANEL — Warlord Krang and his army in Atlantis — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 121** (Chapter 5: Doom vs Namor) — new: DOOM_WAKES_ATLANTEANS_PANEL — Doom reviving the comatose Atlanteans — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 122** (Chapter 5: Doom vs Namor) — new: NAMOR_HAILED_PANEL — The revived Atlanteans hailing Namor — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 1, Beat 123** (Chapter 5: Doom vs Namor) — new: DOOM_DEPARTS_ATLANTIS_PANEL — Doom leaving Atlantis — framing: zoom — page: TBD_PAGE_PASS
-
 ## 105. Super-Villain Team-Up (1975) #14 (11 beats)
 - **Search on marvelcomicsapp.com:** Super-Villain Team-Up (1975) #14
   - **Origin Episode 5, Beat 015** (Chapter 2: The Neuro-Gas Conquest) — new: MAGNETO_DOOM_PANEL — Magneto proposing an alliance to Doom — framing: panel_crop — page: TBD_PAGE_PASS
@@ -1211,12 +1013,16 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## Recapture Requests from Legacy Episode 1 Review
 
-- **Origin Episode 1, Beat 003** (old b003) — Books of Doom (2005) #6: MIDSUMMER_EVE_PANEL — Doom challenging Mephisto's demon hordes on Midsummer's Eve — Books of Doom (2005) #6, p. 18 shows Mephisto offering Doom one annual chance to fight for his mother. It does not show Doom fighting Mephisto's demon hordes or the repeated battles narrated here. Capture a page showing one of Doom's annual losing battles against Hell.
-- **Origin Episode 1, Beat 034** (old b010) — Books of Doom (2005) #1: YOUNG_VICTOR_VOW_PANEL — Young Victor beside Boris and young Valeria swearing revenge — Books of Doom (2005) #1, p. 12 shows young Victor with his father, Werner, and Boris as the Baron's men come for Werner; the girl in the bottom panel chases Victor. It does not show Boris taking Victor in after his father's death or being comforted by Valeria. Capture a later page showing Victor under Boris's care.
-- **Origin Episode 1, Beat 039** (old b013) — Astonishing Tales (1970) #8: SORCERY_STUDY_PANEL — Victor blending occult rituals with early scientific apparatus — Astonishing Tales (1970) #8, p. 27 shows adult, armored Doom performing a summoning ritual. Capture a page showing young Victor using inventions to raid the Baron's soldiers or receiving his scholarship to America.
-- **Origin Episode 1, Beat 085** (old b029) — Books of Doom (2005) #6: DOOMSTADT_CITIZENS_PANEL — Latverian citizens bowing as Doombots patrol the cobblestone streets — Additional low-confidence match: Books of Doom (2005) #6, p. 2 shows Doom leading armed Latverians and robots into war against the Baron. No citizens are bowing. Capture a page showing Latverian citizens bowing while Doombots patrol.
-- **Origin Episode 1, Beat 101** (old b035) — Fantastic Four (1961) #6: NAMOR_ATTACK_PANEL — Namor attacking the Fantastic Four at the Baxter Building — Fantastic Four (1961) #6, p. 13 shows Namor entering through a Baxter Building window, but not Doom persuading him, an attack by Namor, or Namor sparing Sue. Capture a page showing Namor's attack or his decision to spare Sue; verify the specific page before using it.
-- **Origin Episode 8, Beat 029** (old b100) — Fantastic Four (1961) #611: INFINITY_GAUNTLETS_PANEL — Doom surviving the Celestials with the Infinity Gauntlets and alternate Dooms given by Valeria — Fantastic Four (1961) #611, p. 4 contradicts the V&A description: it shows Doom wearing glowing Infinity Gauntlets and flying through a bridge to another universe, without Celestials or alternate Dooms. Capture a verified page showing Doom surviving the Celestials with the Infinity Gauntlets and his alternate selves.
+No outstanding recapture requests from this review.
+
+### Resolved Legacy Recaptures
+
+- **Origin Episode 1, Beat 003** (old b003) — Astonishing Tales (1970) #8, page 31 — MIDSUMMER_EVE_PANEL — Middle and bottom panels: the demon breaks through Doom's force field, says his mother's soul remains with them, and foretells their yearly struggle — ON BOX: `../ep01_doom/pages/astonishing-tales-1970-08/MIDSUMMER_EVE_PANEL_p31.webp` (relative to `origin01_doom/`)
+- **Origin Episode 1, Beat 034** (old b010) — Books of Doom (2005) #1, page 16 — YOUNG_VICTOR_VOW_PANEL — Middle and bottom panels: Boris and others attend Victor's dying father; Valeria calls to Victor afterward — ON BOX: `../ep01_doom/pages/books-of-doom-2005-01/YOUNG_VICTOR_VOW_PANEL_p16.webp` (relative to `origin01_doom/`)
+- **Origin Episode 1, Beat 039** (old b013) — Books of Doom (2005) #1, page 18 — SORCERY_STUDY_PANEL — Top panel: young Victor works on a device at his workbench while describing his attempt to combine science and magic — ON BOX: `../ep01_doom/pages/books-of-doom-2005-01/FREEZE_GRENADE_PANEL_p18.webp` (relative to `origin01_doom/`)
+- **Origin Episode 1, Beat 085** (old b029) — Books of Doom (2005) #6, page 16 — NEW_CAPITAL_MARKET_PANEL — Second row, right panel: Latverian citizens shop at a market in the new capital — ON BOX: `../ep01_doom/pages/books-of-doom-2005-06/CROWN_OF_LATVERIA_PANEL_p16.webp` (relative to `origin01_doom/`)
+- **Origin Episode 1, Beat 101** (old b035) — Fantastic Four (1961) #6, page 10 — NAMOR_ATTACK_PANEL — Top-right panel: Namor tells Doom, "I...I... I cannot harm the girl! But I will aid you in defeating the others!" Verified in the viewer. — ON BOX: `../ep01_doom/pages/fantastic-four-1961-006/NAMOR_ATTACK_PANEL_p10.webp` (relative to `origin01_doom/`)
+- **Origin Episode 8, Beat 029** (old b100) — Fantastic Four (1961) #611, page 3 — INFINITY_GAUNTLETS_PANEL — After surviving the Mad Celestials, Doom sits enthroned among alternate Dooms chanting his name; bottom panels show him examining the two Infinity Gauntlets. The Celestials themselves are not shown. — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp` (relative to `origin08_doomworld/`)
 
 ## Replacement Pages Needing Capture
 

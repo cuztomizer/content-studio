@@ -13,3 +13,4 @@ Every scene in Origin Episode 8 is verified against published Marvel Comics cont
 ## Legacy Capture Replacements
 - Old b085 → b003: original scene unavailable. Rewritten for *Fantastic Four (1961) #611*, page 21: MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek. Image checked on box. Valeria's birth remains in Origin Episode 7.
 - Old b099 → b016: original scene unavailable. Rewritten for *Fantastic Four (1961) #258*, page 12: BOTTOM_LEFT_PANEL — Young Kristoff in a red robe stands beside seated Doom in Doom's library. Image checked on box.
+- Old b100 → b029: locked to *Fantastic Four (1961) #611*, page 3. Doom sits enthroned among alternate Dooms and examines two Infinity Gauntlets. The narration is limited to these visible details; the Celestials are not pictured.

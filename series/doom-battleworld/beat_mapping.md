@@ -7,17 +7,17 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b001 | Cold Open | Secret Wars (2015) #2 | 19 | Origin Episode 1 | b001 | kept unchanged |
 | b002 | Cold Open | Secret Wars (2015) #5 | 15 | Origin Episode 1 | b002 | kept unchanged |
 | b002 | Cold Open | Secret Wars (2015) #5 | 15 | Origin Episode 10 (origin finale) | b003 | reused in Origin Ep 10 cold open (also kept in Origin Ep 1) |
-| b003 | Cold Open | Books of Doom (2005) #6 | TBD_PAGE_PASS | Origin Episode 1 | b003 | recapture needed: Books of Doom (2005) #6, p. 18 shows Mephisto offering Doom one annual chance to fight for his mother. It does not show Doom fighting Mephisto's demon hordes or the repeated battles narrated here. Capture a page showing one of Doom's annual losing battles against Hell. |
+| b003 | Cold Open | Astonishing Tales (1970) #8 | 31 | Origin Episode 1 | b003 | legacy recapture locked to Astonishing Tales (1970) #8 p. 31 |
 | b004 | Chapter 1: The Romani Boy and Cynthia's Bargain | Fantastic Four Annual #2 (1964) | 3 | Origin Episode 1 | b019 | on-box page locked from V&A capture_map.jsonl (p. 3) |
 | b005 | Chapter 1: The Romani Boy and Cynthia's Bargain | Books of Doom (2005) #1 | 5 | Origin Episode 1 | b023 | on-box page locked from V&A capture_map.jsonl (p. 5) |
 | b006 | Chapter 1: The Romani Boy and Cynthia's Bargain | Books of Doom (2005) #1 | 6 | Origin Episode 1 | b025 | on-box page locked from V&A capture_map.jsonl (p. 6) |
 | b007 | Chapter 1: The Romani Boy and Cynthia's Bargain | Fantastic Four Annual #2 (1964) | 4 | Origin Episode 1 | b030 | on-box page locked from V&A capture_map.jsonl (p. 4) |
 | b008 | Chapter 1: The Romani Boy and Cynthia's Bargain | Fantastic Four Annual #2 (1964) | 5 | Origin Episode 1 | b031 | on-box page locked from V&A capture_map.jsonl (p. 5) |
 | b009 | Chapter 1: The Romani Boy and Cynthia's Bargain | Fantastic Four Annual #2 (1964) | 5 | Origin Episode 1 | b032 | on-box page locked from V&A capture_map.jsonl (p. 5) |
-| b010 | Chapter 1: The Romani Boy and Cynthia's Bargain | Books of Doom (2005) #1 | TBD_PAGE_PASS | Origin Episode 1 | b034 | recapture needed: Books of Doom (2005) #1, p. 12 shows young Victor with his father, Werner, and Boris as the Baron's men come for Werner; the girl in the bottom panel chases Victor. It does not show Boris taking Victor in after his father's death or being comforted by Valeria. Capture a later page showing Victor under Boris's care. |
+| b010 | Chapter 1: The Romani Boy and Cynthia's Bargain | Books of Doom (2005) #1 | 16 | Origin Episode 1 | b034 | legacy recapture locked to Books of Doom (2005) #1 p. 16 |
 | b011 | Chapter 1: The Romani Boy and Cynthia's Bargain | Books of Doom (2005) #1 | 12 | Origin Episode 1 | b035 | on-box page locked from V&A capture_map.jsonl (p. 12) |
 | b012 | Chapter 1: The Romani Boy and Cynthia's Bargain | Fantastic Four Annual (1964) #2 | 6 | Origin Episode 1 | b036 | low-confidence match confirmed by viewing Fantastic Four Annual (1964) #2 p. 6; panel description corrected |
-| b013 | Chapter 1: The Romani Boy and Cynthia's Bargain | Astonishing Tales (1970) #8 | TBD_PAGE_PASS | Origin Episode 1 | b039 | recapture needed: Astonishing Tales (1970) #8, p. 27 shows adult, armored Doom performing a summoning ritual. Capture a page showing young Victor using inventions to raid the Baron's soldiers or receiving his scholarship to America. |
+| b013 | Chapter 1: The Romani Boy and Cynthia's Bargain | Books of Doom (2005) #1 | 18 | Origin Episode 1 | b039 | legacy recapture locked to Books of Doom (2005) #1 p. 18 |
 | b014 | Chapter 1: The Romani Boy and Cynthia's Bargain | Books of Doom (2005) #1 | 24 | Origin Episode 1 | b043 | on-box page locked from V&A capture_map.jsonl (p. 24) |
 | b015 | Chapter 2: State University, Reed Richards and the Scar | Fantastic Four Annual #2 (1964) | 10 | Origin Episode 1 | b045 | on-box page locked from V&A capture_map.jsonl (p. 10) |
 | b016 | Chapter 2: State University, Reed Richards and the Scar | Fantastic Four Annual #2 (1964) | 10 | Origin Episode 1 | b047 | on-box page locked from V&A capture_map.jsonl (p. 10) |
@@ -33,13 +33,13 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b026 | Chapter 3: The Iron Mask and King of Latveria | Fantastic Four (1961) #278 | 13 | Origin Episode 1 | b076 | on-box page locked from V&A capture_map.jsonl (p. 13) |
 | b027 | Chapter 3: The Iron Mask and King of Latveria | Books of Doom (2005) #5 | 19 | Origin Episode 1 | b078 | on-box page locked from V&A capture_map.jsonl (p. 19) |
 | b028 | Chapter 3: The Iron Mask and King of Latveria | Books of Doom (2005) #6 | 16 | Origin Episode 1 | b083 | on-box page locked from V&A capture_map.jsonl (p. 16) |
-| b029 | Chapter 3: The Iron Mask and King of Latveria | Books of Doom (2005) #6 | TBD_PAGE_PASS | Origin Episode 1 | b085 | recapture needed: Additional low-confidence match: Books of Doom (2005) #6, p. 2 shows Doom leading armed Latverians and robots into war against the Baron. No citizens are bowing. Capture a page showing Latverian citizens bowing while Doombots patrol. |
+| b029 | Chapter 3: The Iron Mask and King of Latveria | Books of Doom (2005) #6 | 16 | Origin Episode 1 | b085 | unavailable original scene; rewritten for Books of Doom (2005) #6 p. 16 (on box) |
 | b030 | Chapter 3: The Iron Mask and King of Latveria | Fantastic Four (1961) #5 | 22 | Origin Episode 1 | b086 | on-box page locked from V&A capture_map.jsonl (p. 22) |
 | b031 | Chapter 3: The Iron Mask and King of Latveria | Books of Doom (2005) #6 | 18 | Origin Episode 1 | b087 | on-box page locked from V&A capture_map.jsonl (p. 18) |
 | b032 | Chapter 3: The Iron Mask and King of Latveria | Fantastic Four (1961) #5 | 9 | Origin Episode 1 | b088 | on-box page locked from V&A capture_map.jsonl (p. 9) |
 | b033 | Chapter 3: The Iron Mask and King of Latveria | Fantastic Four (1961) #5 | 10 | Origin Episode 1 | b091 | on-box page locked from V&A capture_map.jsonl (p. 10) |
 | b034 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #6 | 9 | Origin Episode 1 | b098 | on-box page locked from V&A capture_map.jsonl (p. 9) |
-| b035 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #6 | TBD_PAGE_PASS | Origin Episode 1 | b101 | recapture needed: Fantastic Four (1961) #6, p. 13 shows Namor entering through a Baxter Building window, but not Doom persuading him, an attack by Namor, or Namor sparing Sue. Capture a page showing Namor's attack or his decision to spare Sue; verify the specific page before using it. |
+| b035 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #6 | 10 | Origin Episode 1 | b101 | legacy recapture locked to Fantastic Four (1961) #6 p. 10 |
 | b036 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #6 | 16 | Origin Episode 1 | b102 | on-box page locked from V&A capture_map.jsonl (p. 16) |
 | b037 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #6 | 22 | Origin Episode 1 | b104 | on-box page locked from V&A capture_map.jsonl (p. 22) |
 | b038 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #57 | 6 | Origin Episode 6 | b003 | wording fix ('Four years later' became 'In nineteen sixty-six'); on-box page locked |
@@ -104,7 +104,7 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b097 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #8 | 20 | Episode 11 (Side Quest) | b064 | on-box page locked from V&A capture_map.jsonl (p. 20) |
 | b098 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #600 | 12 | Origin Episode 8 | b005 | on-box page locked from V&A capture_map.jsonl (p. 12) |
 | b099 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #258 | 12 | Origin Episode 8 | b016 | unavailable original scene; rewritten for Fantastic Four (1961) #258 p. 12 (on box) |
-| b100 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | TBD_PAGE_PASS | Origin Episode 8 | b029 | recapture needed: Fantastic Four (1961) #611, p. 4 contradicts the V&A description: it shows Doom wearing glowing Infinity Gauntlets and flying through a bridge to another universe, without Celestials or alternate Dooms. Capture a verified page showing Doom surviving the Celestials with the Infinity Gauntlets and his alternate selves. |
+| b100 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 3 | Origin Episode 8 | b029 | legacy recapture locked to Fantastic Four (1961) #611 p. 3 |
 | b101 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 5 | Origin Episode 8 | b032 | on-box page locked from V&A capture_map.jsonl (p. 5) |
 | b102 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 15 | Origin Episode 8 | b035 | on-box page locked from V&A capture_map.jsonl (p. 15) |
 | b103 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 21 | Origin Episode 8 | b041 | on-box page locked from V&A capture_map.jsonl (p. 21) |

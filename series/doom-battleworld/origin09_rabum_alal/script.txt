@@ -1,5 +1,5 @@
 # Origin Episode 9 — Doctor Doom: The Secret of Rabum Alal
-# Status: fully narrated | Beats: 99 | Words: 2408 | Est: 16.1 min @ 150 wpm (Target: 34 min)
+# Status: fully narrated | Beats: 99 | Words: 2406 | Est: 16.0 min @ 150 wpm (Target: 34 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -11,7 +11,7 @@ A dark blue planet filled the sky above Doctor Doom's castle. Another world had 
 Then bronze-armored soldiers came pouring over the castle walls.
 
 [BEAT 003 | New Avengers (2013) #6 | PAGE 14 | YELLOW_STREAKS_PANEL — Middle panel: yellow streaks crossing the sky beside the dark planet | FRAMING panel_crop | CAPTURE_NEEDED | OLD b104]
-Yellow streaks crossed the sky beside the dark planet above Latveria. Such encounters between worlds were called Incursions.
+Yellow streaks flashed across Latveria's sky, where another world had appeared overhead. Such encounters between worlds were called Incursions.
 
 ## Chapter 1: Blue Hell over Latveria
 
@@ -28,7 +28,7 @@ Beast and Namor argued over whether the group had any choice but to carry the de
 The Illuminati and Black Swan arrived in Latveria as villagers fled. Doctor Strange flew toward a swirling blue portal beside a church.
 
 [BEAT 008 | New Avengers (2013) #6 | PAGE 9 | BLACK_SWAN_LOOKS_UP_PANEL — Bottom panel: Black Swan looking upward with glowing red eyes, with Black Panther and Doctor Strange | FRAMING panel_crop | CAPTURE_NEEDED]
-Below the huge planet, Black Swan stared upward, her red eyes glowing. Black Panther and Strange stood close behind her.
+Black Swan's red eyes glowed as she stared upward. Black Panther and Strange stood close behind her.
 
 [BEAT 009 | New Avengers (2013) #6 | PAGE 10 | NAMOR_COUNTDOWN_PANEL — Upper panels: Namor raising a glowing red countdown display near Black Swan and Reed | FRAMING panel_crop | CAPTURE_NEEDED]
 Namor held up a red countdown display. Black Swan answered that there was no time.

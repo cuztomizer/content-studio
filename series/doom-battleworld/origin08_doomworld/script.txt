@@ -1,5 +1,5 @@
 # Origin Episode 8 — Doctor Doom & Valeria: Doomworld
-# Status: fully narrated | Beats: 43 | Words: 1243 | Est: 8.3 min @ 150 wpm (Target: 30 min)
+# Status: fully narrated | Beats: 43 | Words: 1235 | Est: 8.2 min @ 150 wpm (Target: 30 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -96,8 +96,8 @@ Celestial fire swallowed Victor von Doom whole as the dimensional gate slammed s
 
 ## Chapter 4: Doomworld — The Universe That Rebelled
 
-[BEAT 029 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | INFINITY_GAUNTLETS_PANEL — Doom surviving the Celestials with the Infinity Gauntlets and alternate Dooms given by Valeria | FRAMING zoom | CAPTURE_NEEDED | OLD b100]
-Though Doom had been ready to sacrifice himself against the Celestials, he lived. Valeria had supplied him with two Infinity Gauntlets and a host of his alternate selves.
+[BEAT 029 | Fantastic Four (1961) #611 | PAGE 3 | INFINITY_GAUNTLETS_PANEL — After surviving the Mad Celestials, Doom sits enthroned among alternate Dooms chanting his name; bottom panels show him examining the two Infinity Gauntlets. The Celestials themselves are not shown. | FRAMING zoom | ON_BOX | OLD b100]
+Doom sat enthroned while his alternate selves chanted his name. He then examined the two Infinity Gauntlets in his hands.
 
 [BEAT 030 | Fantastic Four (1961) #611 | PAGE TBD_PAGE_PASS | GAUNTLETS_GIFT_PANEL — Doom finding Valeria's gift of Infinity Gauntlets and alternate Dooms | FRAMING zoom | CAPTURE_NEEDED]
 Her hidden present consisted of two Infinity Gauntlets and an army of alternate Dooms who had been lobotomized, providing everything he required to build a world under his sole rule.
