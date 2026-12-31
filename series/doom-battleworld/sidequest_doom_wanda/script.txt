@@ -7,135 +7,135 @@ Framing cues: full_page / panel_crop / pan / zoom.
 
 === COLD OPEN ===
 
-[BEAT 001 | Avengers: The Children's Crusade (2010) #7 | PAGE TBD_PAGE_PASS | MASK_FALLS_PANEL — Doom's iron mask falling as the healed Doom rises | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 001 | Avengers: The Children's Crusade (2010) #7 | PAGE 21 | MASK_FALLS_PANEL — Doom's iron mask falling as the healed Doom rises | FRAMING zoom | ON_BOX]
 Doctor Doom's iron mask fell from above. Below it stood the Scarlet Witch, the woman who had been about to marry him.
 
-[BEAT 002 | Avengers: The Children's Crusade (2010) #7 | PAGE TBD_PAGE_PASS | HEALED_DOOM_PANEL — The healed Doom holding the Life Force | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 002 | Avengers: The Children's Crusade (2010) #7 | PAGE 22 | HEALED_DOOM_PANEL — The healed Doom holding the Life Force | FRAMING panel_crop | ON_BOX]
 The power that had been hers was now inside him, and his scarred face was healed.
 
-[BEAT 003 | Avengers: The Children's Crusade (2010) #3 | PAGE TBD_PAGE_PASS | WANDA_DOOM_PANEL — Doom entering as Wanda's betrothed | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 003 | Avengers: The Children's Crusade (2010) #3 | PAGE 23 | WANDA_DOOM_PANEL — Doom entering as Wanda's betrothed | FRAMING pan | ON_BOX]
 This is the real comic story of how the Scarlet Witch ended up engaged to Doctor Doom, and what he really wanted.
 
-[BEAT 004 | Avengers: The Children's Crusade (2010) #4 | PAGE TBD_PAGE_PASS | WEDDING_DRESS_PANEL — Wanda in her wedding dress in Castle Doom | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 004 | Avengers: The Children's Crusade (2010) #4 | PAGE 6 | WEDDING_DRESS_PANEL — Wanda in her wedding dress in Castle Doom | FRAMING pan | ON_BOX]
 It happened years before the multiverse died, just before the final stand this series left Doom facing.
 
 === CHAPTER 1: THE SONS WHO WENT LOOKING ===
 
-[BEAT 005 | Avengers: The Children's Crusade (2010) #1 | PAGE TBD_PAGE_PASS | YOUNG_AVENGERS_PANEL — The Young Avengers together | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 005 | Avengers: The Children's Crusade (2010) #1 | PAGE 3 | YOUNG_AVENGERS_PANEL — The Young Avengers together | FRAMING pan | ON_BOX]
 To find out how Wanda ended up in Castle Doom, the story goes back to the sons who went looking for her.
 
-[BEAT 006 | Avengers: The Children's Crusade (2010) #1 | PAGE TBD_PAGE_PASS | WICCAN_SURGE_PANEL — Wiccan's white-flash power surge | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 006 | Avengers: The Children's Crusade (2010) #1 | PAGE 7 | WICCAN_SURGE_PANEL — Wiccan's white-flash power surge | FRAMING zoom | ON_BOX]
 The Young Avengers fought the Sons of the Serpent, and Wiccan's power surged out of control in a white flash that knocked them out.
 
-[BEAT 007 | Avengers: The Children's Crusade (2010) #1 | PAGE TBD_PAGE_PASS | AVENGERS_WARNING_PANEL — The Avengers warning about the Scarlet Witch | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 007 | Avengers: The Children's Crusade (2010) #1 | PAGE 9 | AVENGERS_WARNING_PANEL — The Avengers warning about the Scarlet Witch | FRAMING panel_crop | ON_BOX]
 The surge frightened the Avengers, who feared another Scarlet Witch. They recalled Wanda's breakdown, the attack that disassembled the team, and House of M.
 
-[BEAT 008 | Avengers: The Children's Crusade (2010) #1 | PAGE TBD_PAGE_PASS | WICCAN_DOUBTS_PANEL — Wiccan reacting to the Avengers' warning | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 008 | Avengers: The Children's Crusade (2010) #1 | PAGE 12 | WICCAN_DOUBTS_PANEL — Wiccan reacting to the Avengers' warning | FRAMING panel_crop | ON_BOX]
 Wiccan did not believe Wanda was truly to blame.
 
-[BEAT 009 | Avengers: The Children's Crusade (2010) #1 | PAGE TBD_PAGE_PASS | STATURE_SUGGESTS_PANEL — Stature suggesting they find Wanda | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 009 | Avengers: The Children's Crusade (2010) #1 | PAGE 22 | STATURE_SUGGESTS_PANEL — Stature suggesting they find Wanda | FRAMING panel_crop | ON_BOX]
 Stature suggested finding Wanda so she could undo it all, including bringing back Stature's father, Scott Lang.
 
-[BEAT 010 | Avengers: The Children's Crusade (2010) #1 | PAGE TBD_PAGE_PASS | MAGNETO_ARRIVES_PANEL — Magneto arriving to meet Wiccan and Speed | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 010 | Avengers: The Children's Crusade (2010) #1 | PAGE 23 | MAGNETO_ARRIVES_PANEL — Magneto arriving to meet Wiccan and Speed | FRAMING zoom | ON_BOX]
 Then Magneto arrived, wanting to meet his grandsons.
 
-[BEAT 011 | Avengers: The Children's Crusade (2010) #2 | PAGE TBD_PAGE_PASS | WUNDAGORE_PANEL — The search arriving at Wundagore | FRAMING pan | CAPTURE_NEEDED]
-Magneto offered to help find Wanda, and the Avengers attacked him. Wiccan teleported the team and Magneto to Wundagore, in Transia.
+[BEAT 011 | Avengers: The Children's Crusade (2010) #2 | PAGE 13 | WUNDAGORE_PANEL — Full page: the group walks along a rocky mountain trail toward a distant settlement while two villagers watch; no location is labeled | FRAMING pan | ON_BOX]
+The group walked along a rocky mountain trail while two villagers watched. They argued about the Avengers and admitted they did not know where they were.
 
-[BEAT 012 | Avengers: The Children's Crusade (2010) #2 | PAGE TBD_PAGE_PASS | STAKE_PANEL — A stake striking the woman who looks like Wanda | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 012 | Avengers: The Children's Crusade (2010) #2 | PAGE 23 | STAKE_PANEL — A stake striking the woman who looks like Wanda | FRAMING panel_crop | ON_BOX]
 There, Quicksilver confronted Magneto and threw stakes. One of them impaled a woman who looked like Wanda.
 
 [BEAT 013 | Avengers: The Children's Crusade (2010) #2 | PAGE 24 | WANDA_DOOMBOT_PANEL — Top panel: the struck Wanda is revealed to be a Doombot; large bottom panel shows Doom holding the real Wanda. | FRAMING panel_crop | ON_BOX | OLD b086]
 After House of M erased most of Earth's mutants, Scarlet Witch vanished. In Avengers: The Children's Crusade, the Young Avengers found what looked like Wanda Maximoff on Wundagore — and it turned out to be a Doombot.
 
-[BEAT 014 | Avengers: The Children's Crusade (2010) #2 | PAGE TBD_PAGE_PASS | DOOMBOT_REVEAL_PANEL — The Wanda impostor revealed as a Doombot | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 014 | Avengers: The Children's Crusade (2010) #2 | PAGE 24 | DOOMBOT_REVEAL_PANEL — The Wanda impostor revealed as a Doombot | FRAMING zoom | ON_BOX]
 If that wasn't Wanda, someone had put a robot in her place. Every lead pointed to Latveria.
 
 === CHAPTER 2: THE BRIDE IN CASTLE DOOM ===
 
-[BEAT 015 | Avengers: The Children's Crusade (2010) #3 | PAGE TBD_PAGE_PASS | MAGNETO_BLAMES_DOOM_PANEL — Magneto blaming Doom | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 015 | Avengers: The Children's Crusade (2010) #3 | PAGE 6 | MAGNETO_BLAMES_DOOM_PANEL — Magneto blaming Doom | FRAMING panel_crop | ON_BOX]
 Magneto blamed Doom and proposed storming Castle Doom, but the others refused.
 
-[BEAT 016 | Avengers: The Children's Crusade (2010) #3 | PAGE TBD_PAGE_PASS | WICCAN_DISGUISE_PANEL — Wiccan disguised as Wanda inside Castle Doom | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 016 | Avengers: The Children's Crusade (2010) #3 | PAGE 19 | WICCAN_DISGUISE_PANEL — Wiccan disguised as Wanda inside Castle Doom | FRAMING pan | ON_BOX]
 At night, Wiccan went alone. Caught by Doombots, he disguised himself as his mother so they would lead him to her room.
 
-[BEAT 017 | Avengers: The Children's Crusade (2010) #3 | PAGE TBD_PAGE_PASS | WANDA_ATTACKS_PANEL — Wanda confronting Wiccan | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 017 | Avengers: The Children's Crusade (2010) #3 | PAGE 21 | WANDA_ATTACKS_PANEL — Wanda confronting Wiccan | FRAMING zoom | ON_BOX]
 The disguise dropped, and Wanda attacked him. Wiccan told her he had come to rescue her.
 
 [BEAT 018 | Avengers: The Children's Crusade (2010) #3 | PAGE 23 | WANDA_WEDDING_DOOM_PANEL — Full-page splash: Doom enters with two Doombots and answers "To me", revealing himself as Wanda's betrothed. | FRAMING pan | ON_BOX | OLD b087]
 The trail led to Castle Doom, where Wiccan found the real Wanda with no memory of her past. She told him she was getting married the next day, and Doom walked in as her groom.
 
-[BEAT 019 | Avengers: The Children's Crusade (2010) #3 | PAGE TBD_PAGE_PASS | DOOM_BETROTHED_PANEL — Doom standing beside Wanda as her betrothed | FRAMING panel_crop | CAPTURE_NEEDED]
-Wiccan had come to rescue his mother. She was about to marry Doctor Doom.
+[BEAT 019 | Avengers: The Children's Crusade (2010) #3 | PAGE 23 | DOOM_BETROTHED_PANEL — Full page: Doom stands between two Doombots with flames around his hands, facing Wiccan in the foreground | FRAMING full_page | ON_BOX]
+Doom stood between two Doombots, flames burning around his hands, and called out as Wiccan faced him.
 
 === CHAPTER 3: THE WEDDING DRESS ===
 
-[BEAT 020 | Avengers: The Children's Crusade (2010) #4 | PAGE TBD_PAGE_PASS | WICCAN_VS_DOOM_PANEL — Wiccan fighting Doom | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 020 | Avengers: The Children's Crusade (2010) #4 | PAGE 4 | WICCAN_VS_DOOM_PANEL — Wiccan fighting Doom | FRAMING pan | ON_BOX]
 Wiccan fought Doom, who said Wanda was there of her own free will.
 
-[BEAT 021 | Avengers: The Children's Crusade (2010) #4 | PAGE TBD_PAGE_PASS | WICCAN_KNOCKED_OUT_PANEL — Doom knocking Wiccan out | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 021 | Avengers: The Children's Crusade (2010) #4 | PAGE 5 | WICCAN_KNOCKED_OUT_PANEL — Doom knocking Wiccan out | FRAMING zoom | ON_BOX]
 Wiccan tried to tell Wanda who she was, and Doom knocked him out.
 
-[BEAT 022 | Avengers: The Children's Crusade (2010) #4 | PAGE TBD_PAGE_PASS | DOOM_WANDA_MARRIAGE_PANEL — Doom speaking with Wanda about the marriage | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 022 | Avengers: The Children's Crusade (2010) #4 | PAGE 6 | DOOM_WANDA_MARRIAGE_PANEL — Doom speaking with Wanda about the marriage | FRAMING panel_crop | ON_BOX]
 Doom told Wanda it wasn't too late to reconsider their marriage.
 
-[BEAT 023 | Avengers: The Children's Crusade (2010) #4 | PAGE TBD_PAGE_PASS | DOOM_HEALS_WICCAN_PANEL — Doom healing Wiccan | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 023 | Avengers: The Children's Crusade (2010) #4 | PAGE 9 | DOOM_HEALS_WICCAN_PANEL — Doom healing Wiccan | FRAMING panel_crop | ON_BOX]
 Doom healed Wiccan and explained that Wanda was repressing her memory and powers, and that she had come to him on behalf of her people.
 
-[BEAT 024 | Avengers: The Children's Crusade (2010) #4 | PAGE TBD_PAGE_PASS | POWERS_SUPPRESSED_PANEL — Doom suppressing Wiccan's powers | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 024 | Avengers: The Children's Crusade (2010) #4 | PAGE 10 | POWERS_SUPPRESSED_PANEL — Doom suppressing Wiccan's powers | FRAMING zoom | ON_BOX]
 He took away Wiccan's powers, which later turned out to be only a suppression.
 
-[BEAT 025 | Avengers: The Children's Crusade (2010) #4 | PAGE TBD_PAGE_PASS | MAGNETO_DISTRACTION_PANEL — Magneto wrecking an aircraft outside Castle Doom | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 025 | Avengers: The Children's Crusade (2010) #4 | PAGE 11 | MAGNETO_DISTRACTION_PANEL — Magneto wrecking an aircraft outside Castle Doom | FRAMING pan | ON_BOX]
 Outside, Magneto wrecked the arriving aircraft as a distraction, and the Avengers showed up too.
 
 [BEAT 026 | Avengers: The Children's Crusade (2010) #4 | PAGE 14 | WANDA_DRESS_PANEL — Main panel: Wanda appears in her wedding dress and veil, asking Wiccan about the Scarlet Witch before she marries Doom. | FRAMING panel_crop | ON_BOX | OLD b088]
 In her wedding dress, Wanda began to doubt everything, feeling that her life with Doom was too perfect. The wedding never took place.
 
-[BEAT 027 | Avengers: The Children's Crusade (2010) #4 | PAGE TBD_PAGE_PASS | WANDA_FINDS_WICCAN_PANEL — Wanda in her wedding dress finding Wiccan | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 027 | Avengers: The Children's Crusade (2010) #4 | PAGE 14 | WANDA_FINDS_WICCAN_PANEL — Wanda in her wedding dress finding Wiccan | FRAMING panel_crop | ON_BOX]
 Wanda found Wiccan and said everything had felt too perfect until he arrived. She wanted to know about the Scarlet Witch.
 
-[BEAT 028 | Avengers: The Children's Crusade (2010) #5 | PAGE TBD_PAGE_PASS | IRON_LAD_PANEL — Iron Lad arriving | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 028 | Avengers: The Children's Crusade (2010) #5 | PAGE 4 | IRON_LAD_PANEL — Iron Lad arriving | FRAMING zoom | ON_BOX]
 The wedding never happened. And a boy from the future had a different plan: go back to the day everything broke.
 
 === CHAPTER 4: BACK TO THE DAY IT BROKE ===
 
-[BEAT 029 | Avengers: The Children's Crusade (2010) #5 | PAGE TBD_PAGE_PASS | DOOM_ATTACKS_WICCAN_PANEL — Doom attacking Wiccan as Wanda questions him | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 029 | Avengers: The Children's Crusade (2010) #5 | PAGE 7 | DOOM_ATTACKS_WICCAN_PANEL — Doom attacking Wiccan as Wanda questions him | FRAMING panel_crop | ON_BOX]
 Doom tried to kill Wiccan, and Wanda asked why Doom feared the truth.
 
-[BEAT 030 | Avengers: The Children's Crusade (2010) #5 | PAGE TBD_PAGE_PASS | MAGNETO_TACKLES_DOOM_PANEL — Magneto tackling Doom | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 030 | Avengers: The Children's Crusade (2010) #5 | PAGE 8 | MAGNETO_TACKLES_DOOM_PANEL — Magneto tackling Doom | FRAMING pan | ON_BOX]
 Magneto tackled Doom, which let Wiccan and Wanda escape.
 
-[BEAT 031 | Avengers: The Children's Crusade (2010) #5 | PAGE TBD_PAGE_PASS | TIMESTREAM_PANEL — Iron Lad taking the team into the timestream | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 031 | Avengers: The Children's Crusade (2010) #5 | PAGE 11 | TIMESTREAM_PANEL — Iron Lad taking the team into the timestream | FRAMING zoom | ON_BOX]
 As the pursuers closed in, Iron Lad took the Young Avengers and Wanda into the timestream, back to just before Wanda's breakdown.
 
-[BEAT 032 | Avengers: The Children's Crusade (2010) #5 | PAGE TBD_PAGE_PASS | CASSIE_SCOTT_PANEL — Cassie hugging her father Scott Lang | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 032 | Avengers: The Children's Crusade (2010) #5 | PAGE 15 | CASSIE_SCOTT_PANEL — Cassie hugging her father Scott Lang | FRAMING panel_crop | ON_BOX]
 Stature ran to her father, Scott Lang, who was still alive.
 
-[BEAT 033 | Avengers: The Children's Crusade (2010) #5 | PAGE TBD_PAGE_PASS | JACK_OF_HEARTS_PANEL — The undead Jack of Hearts arriving | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 033 | Avengers: The Children's Crusade (2010) #5 | PAGE 17 | JACK_OF_HEARTS_PANEL — The undead Jack of Hearts arriving | FRAMING pan | ON_BOX]
 The undead Jack of Hearts arrived. The team pulled Scott away and returned to the present with Wanda and Scott, before Jack exploded.
 
 [BEAT 034 | Avengers: The Children's Crusade (2010) #5 | PAGE 23 | WANDA_REMEMBERS_PANEL — Full-page splash: Wanda returns as the Scarlet Witch, restored in costume and powers, and answers "I did" after coming back through time. | FRAMING zoom | ON_BOX | OLD b089]
 Iron Lad took Wanda and the Young Avengers back in time to just before her breakdown. When they returned, Wanda remembered who she was.
 
-[BEAT 035 | Avengers: The Children's Crusade (2010) #5 | PAGE TBD_PAGE_PASS | DOOM_WORRIES_PANEL — Doom reacting to Wanda's time jump | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 035 | Avengers: The Children's Crusade (2010) #5 | PAGE 10 | DOOM_WORRIES_PANEL — Doom reacting to Wanda's time jump | FRAMING zoom | ON_BOX]
 Doom worried that Wanda could alter the timestream.
 
-[BEAT 036 | Avengers: The Children's Crusade (2010) #6 | PAGE TBD_PAGE_PASS | WANDA_RELAPSE_PANEL — Wanda relapsing into her earlier attack | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 036 | Avengers: The Children's Crusade (2010) #6 | PAGE 4 | WANDA_RELAPSE_PANEL — Wanda relapsing into her earlier attack | FRAMING pan | ON_BOX]
 Back in the present, Wanda briefly relapsed into her earlier attack, with Kree ships and Ultrons.
 
-[BEAT 037 | Avengers: The Children's Crusade (2010) #6 | PAGE TBD_PAGE_PASS | WICCAN_REACHES_WANDA_PANEL — Wiccan reaching his mother | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 037 | Avengers: The Children's Crusade (2010) #6 | PAGE 11 | WICCAN_REACHES_WANDA_PANEL — Wiccan reaching his mother | FRAMING panel_crop | ON_BOX]
 Wiccan, helped by Stature, reached her and told her that he and Speed were her sons reborn. Wanda stopped.
 
-[BEAT 038 | Avengers: The Children's Crusade (2010) #6 | PAGE TBD_PAGE_PASS | RICTOR_REPOWERED_PANEL — Wanda restoring Rictor's mutant powers | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 038 | Avengers: The Children's Crusade (2010) #6 | PAGE 20 | RICTOR_REPOWERED_PANEL — Wanda restoring Rictor's mutant powers | FRAMING zoom | ON_BOX]
 Scott Lang's return shocked everyone. Beast suggested Wanda undo what she had done, for volunteers, and Wanda restored the mutant Rictor's powers.
 
-[BEAT 039 | Avengers: The Children's Crusade (2010) #6 | PAGE TBD_PAGE_PASS | XMEN_ARRIVE_PANEL — The X-Men arriving | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 039 | Avengers: The Children's Crusade (2010) #6 | PAGE 22 | XMEN_ARRIVE_PANEL — The X-Men arriving | FRAMING pan | ON_BOX]
 Then the X-Men arrived.
 
-[BEAT 040 | Avengers: The Children's Crusade (2010) #7 | PAGE TBD_PAGE_PASS | AVENGERS_VS_XMEN_PANEL — The Avengers and X-Men fighting over Wanda | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 040 | Avengers: The Children's Crusade (2010) #7 | PAGE 10 | AVENGERS_VS_XMEN_PANEL — The Avengers and X-Men fighting over Wanda | FRAMING pan | ON_BOX]
 The X-Men demanded Wanda, the Avengers claimed custody, and Cyclops threatened her. The Avengers and X-Men fought.
 
-[BEAT 041 | Avengers: The Children's Crusade (2010) #7 | PAGE TBD_PAGE_PASS | WANDA_RETURNS_DOOM_PANEL — Wanda reunited with Doom in Castle Doom | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 041 | Avengers: The Children's Crusade (2010) #7 | PAGE 13 | WANDA_RETURNS_DOOM_PANEL — Wanda reunited with Doom in Castle Doom | FRAMING zoom | ON_BOX]
 Wanda put them all to sleep and took the Young Avengers back to Castle Doom, where she reunited with Doom.
 
 === CHAPTER 5: THE LIFE FORCE ===
@@ -143,19 +143,19 @@ Wanda put them all to sleep and took the Young Avengers back to Castle Doom, whe
 [BEAT 042 | Avengers: The Children's Crusade (2010) #7 | PAGE 15 | LIFE_FORCE_FLASHBACK_PANEL — Second panel: Wanda and Doom combine their magic to capture the Life Force; the top panel shows Wanda first seeking his help. | FRAMING panel_crop | ON_BOX | OLD b090]
 Then Wanda explained what had happened when her sons died. She had gone to Doom for help, and the cosmic Life Force they reached had overwhelmed her.
 
-[BEAT 043 | Avengers: The Children's Crusade (2010) #7 | PAGE TBD_PAGE_PASS | LIFE_FORCE_FLASHBACK_PANEL — Wanda and Doom channeling the Life Force | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 043 | Avengers: The Children's Crusade (2010) #7 | PAGE 15 | LIFE_FORCE_FLASHBACK_PANEL — Wanda and Doom channeling the Life Force | FRAMING pan | ON_BOX]
 Together they channeled the Life Force into her. It overwhelmed her, and that led to her breakdown and to House of M.
 
-[BEAT 044 | Avengers: The Children's Crusade (2010) #7 | PAGE TBD_PAGE_PASS | DOOM_FINDS_WANDA_PANEL — Doom finding the amnesiac Wanda in Transia | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 044 | Avengers: The Children's Crusade (2010) #7 | PAGE 15 | DOOM_FINDS_WANDA_PANEL — Doom finding the amnesiac Wanda in Transia | FRAMING panel_crop | ON_BOX]
 Later, Doom found her in Transia with no memory, and took her home.
 
 [BEAT 045 | Avengers: The Children's Crusade (2010) #7 | PAGE 16 | DOOM_CONFESSION_PANEL — Middle and bottom panels: unmasked Doom confesses to Wanda in Castle Doom and agrees to take the Life Force from her. | FRAMING pan | ON_BOX | OLD b091]
 Doom admitted that he had first wanted Wanda's lost power for himself. He also insisted that the two of them had fallen in love.
 
-[BEAT 046 | Avengers: The Children's Crusade (2010) #7 | PAGE TBD_PAGE_PASS | WANDA_PLAN_PANEL — Wanda explaining her plan | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 046 | Avengers: The Children's Crusade (2010) #7 | PAGE 16 | WANDA_PLAN_PANEL — Wanda explaining her plan | FRAMING panel_crop | ON_BOX]
 Wanda wanted to restore mutant powers, and then have Doom remove the Life Force from her.
 
-[BEAT 047 | Avengers: The Children's Crusade (2010) #7 | PAGE TBD_PAGE_PASS | DOOM_REVEALS_SUPPRESSION_PANEL — Doom revealing Wiccan's powers were only suppressed | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 047 | Avengers: The Children's Crusade (2010) #7 | PAGE 17 | DOOM_REVEALS_SUPPRESSION_PANEL — Doom revealing Wiccan's powers were only suppressed | FRAMING zoom | ON_BOX]
 Doom revealed that he had only suppressed Wiccan's powers.
 
 [BEAT 048 | Avengers: The Children's Crusade (2010) #7 | PAGE 20 | PATRIOT_ARROW_PANEL — Top panel: the arrow strikes Wanda in an explosion; Patriot admits below that he fired it and Cindy deflected it into Wanda. | FRAMING panel_crop | ON_BOX | OLD b092]
@@ -164,41 +164,41 @@ Wanda, Wiccan, and Doom joined in a spell. Patriot grabbed Kate Bishop's bow and
 [BEAT 049 | Avengers: The Children's Crusade (2010) #7 | PAGE 21 | DOOM_TAKES_LIFE_FORCE_PANEL — Second panel: Wanda loses the Life Force as Doom is transformed; below, his mask falls away as his armor sheds. | FRAMING zoom | ON_BOX | OLD b093]
 The Life Force ended up in Doom. His iron mask fell away, his face healed completely, and once again Victor von Doom held the power to reshape reality.
 
-[BEAT 050 | Avengers: The Children's Crusade (2010) #7 | PAGE TBD_PAGE_PASS | WANDA_WAKES_PANEL — Wanda waking to find the power gone | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 050 | Avengers: The Children's Crusade (2010) #7 | PAGE 21 | WANDA_WAKES_PANEL — Wanda waking to find the power gone | FRAMING zoom | ON_BOX]
 Wanda woke, and the power was gone from her. Then Doom's mask fell from above.
 
 === CHAPTER 6: DOOM'S SECOND PROPOSAL ===
 
-[BEAT 051 | Avengers: The Children's Crusade (2010) #8 | PAGE TBD_PAGE_PASS | DOOM_PROMISES_PANEL — The empowered Doom promising a perfect world | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 051 | Avengers: The Children's Crusade (2010) #8 | PAGE 3 | DOOM_PROMISES_PANEL — The empowered Doom promising a perfect world | FRAMING pan | ON_BOX]
 Empowered, Doom promised a world without war, hunger, or suffering, with Wanda as his queen.
 
-[BEAT 052 | Avengers: The Children's Crusade (2010) #8 | PAGE TBD_PAGE_PASS | DOOM_NEW_WORLD_PANEL — Doom explaining he can make a new world | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 052 | Avengers: The Children's Crusade (2010) #8 | PAGE 4 | DOOM_NEW_WORLD_PANEL — Doom explaining he can make a new world | FRAMING panel_crop | ON_BOX]
 He could not undo Wanda's spell. He could only make a new world.
 
 [BEAT 053 | Avengers: The Children's Crusade (2010) #8 | PAGE 5 | SECOND_PROPOSAL_PANEL — Third panel: healed Doom asks Wanda, "Will you marry me, Wanda?" | FRAMING panel_crop | ON_BOX | OLD b094]
 Doom proposed to Wanda a second time. She agreed only if he gave up the Life Force, and Doom refused.
 
-[BEAT 054 | Avengers: The Children's Crusade (2010) #8 | PAGE TBD_PAGE_PASS | WANDA_REFUSES_PANEL — Wanda answering Doom's second proposal | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 054 | Avengers: The Children's Crusade (2010) #8 | PAGE 5 | WANDA_REFUSES_PANEL — Wanda answering Doom's second proposal | FRAMING zoom | ON_BOX]
 Wanda had a second chance to marry him, and she turned it into a test. Doom failed it.
 
-[BEAT 055 | Avengers: The Children's Crusade (2010) #8 | PAGE TBD_PAGE_PASS | SENT_TO_MANSION_PANEL — Wanda and the Young Avengers sent to Avengers Mansion | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 055 | Avengers: The Children's Crusade (2010) #8 | PAGE 6 | SENT_TO_MANSION_PANEL — Wanda and the Young Avengers sent to Avengers Mansion | FRAMING pan | ON_BOX]
 Doom sent Wanda and the Young Avengers to Avengers Mansion.
 
-[BEAT 056 | Avengers: The Children's Crusade (2010) #8 | PAGE TBD_PAGE_PASS | EMMA_READS_PANEL — Emma Frost reading Wanda's mind | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 056 | Avengers: The Children's Crusade (2010) #8 | PAGE 8 | EMMA_READS_PANEL — Emma Frost reading Wanda's mind | FRAMING panel_crop | ON_BOX]
 Emma Frost knocked Wanda out and read her mind, and found that Wanda no longer had the power.
 
-[BEAT 057 | Avengers: The Children's Crusade (2010) #8 | PAGE TBD_PAGE_PASS | TWINS_SPEAK_PANEL — Speed and Wiccan confronting the heroes | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 057 | Avengers: The Children's Crusade (2010) #8 | PAGE 11 | TWINS_SPEAK_PANEL — Speed and Wiccan confronting the heroes | FRAMING panel_crop | ON_BOX]
 Speed and Wiccan called out the heroes' hypocrisy.
 
-[BEAT 058 | Avengers: The Children's Crusade (2010) #8 | PAGE TBD_PAGE_PASS | DOOM_MIRACLES_PANEL — Doom offering miracles to the assembled heroes | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 058 | Avengers: The Children's Crusade (2010) #8 | PAGE 12 | DOOM_MIRACLES_PANEL — Doom offering miracles to the assembled heroes | FRAMING pan | ON_BOX]
 Doom arrived and offered miracles if they accepted his rule. He briefly healed Cyclops's eyes and restored Beast's human form, and hinted at resurrecting the dead.
 
-[BEAT 059 | Avengers: The Children's Crusade (2010) #8 | PAGE TBD_PAGE_PASS | GIANT_DOOM_PANEL — Doom growing giant before the heroes | FRAMING zoom | CAPTURE_NEEDED]
-They refused. Doom grew giant, and the Avengers, X-Men, X-Factor, and Young Avengers fought him.
+[BEAT 059 | Avengers: The Children's Crusade (2010) #8 | PAGE 14 | GIANT_DOOM_PANEL — Full double-page spread: show the entire landscape image uncropped, with giant Doom at right and Iron Man, Wolverine, Captain America, and other heroes attacking | FRAMING full_page | ON_BOX]
+They refused, and a giant Doom fought back as Iron Man, Wolverine, Captain America, and other heroes attacked.
 
 === CHAPTER 7: THE POWER THAT BURNED DOOM ===
 
-[BEAT 060 | Avengers: The Children's Crusade (2010) #8 | PAGE TBD_PAGE_PASS | SCOTT_DISTRACTS_PANEL — Scott Lang distracting Doom | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 060 | Avengers: The Children's Crusade (2010) #8 | PAGE 16 | SCOTT_DISTRACTS_PANEL — Scott Lang distracting Doom | FRAMING panel_crop | ON_BOX]
 Scott Lang distracted Doom, and Scott survived.
 
 [BEAT 061 | Avengers: The Children's Crusade (2010) #8 | PAGE 17 | CASSIE_DOOM_PANEL — Top panel: Cassie Lang knocks the giant Doom down, shouting "You killed him!" | FRAMING pan | ON_BOX | OLD b095]
@@ -207,25 +207,25 @@ As Doom grew into a giant, Cassie Lang, the Young Avenger Stature, struck him an
 [BEAT 062 | Avengers: The Children's Crusade (2010) #8 | PAGE 19 | PORTAL_OVERLOAD_PANEL — Main panel: Wanda and Wiccan hold open the portal as excess Life Force overwhelms Doom and scars his face. | FRAMING panel_crop | ON_BOX | OLD b096]
 Wanda and Wiccan reopened the portal, and Doom greedily drew in even more power. The unstable energy overwhelmed him and left his face scarred again.
 
-[BEAT 063 | Avengers: The Children's Crusade (2010) #8 | PAGE TBD_PAGE_PASS | DOOM_DENIES_PANEL — Doom turning away from Wanda | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 063 | Avengers: The Children's Crusade (2010) #8 | PAGE 20 | DOOM_DENIES_PANEL — Doom turning away from Wanda | FRAMING zoom | ON_BOX]
 Before leaving, Doom claimed he had never loved Wanda at all, and he claimed responsibility for what she had done.
 
 [BEAT 064 | Avengers: The Children's Crusade (2010) #8 | PAGE 20 | DOOM_LEAVES_PANEL — Top, fourth and bottom panels: scarred Doom rejects Wanda, says she is nothing, and disappears in a burst of light. | FRAMING zoom | ON_BOX | OLD b097]
 Before leaving, Doom claimed he had never loved Wanda at all. He had lost another godlike power — and soon he would lose control of something even more important.
 
-[BEAT 065 | Avengers: The Children's Crusade (2010) #9 | PAGE TBD_PAGE_PASS | SCOTT_MOURNS_PANEL — Scott Lang holding Cassie | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 065 | Avengers: The Children's Crusade (2010) #9 | PAGE 3 | SCOTT_MOURNS_PANEL — Scott Lang holding Cassie | FRAMING panel_crop | ON_BOX]
 In the final issue, Doom does not appear. Scott mourned Cassie, and Iron Lad destroyed the Young Avengers' Vision and left through time.
 
-[BEAT 066 | Avengers: The Children's Crusade (2010) #9 | PAGE TBD_PAGE_PASS | CYCLOPS_WANDA_PANEL — Cyclops confronting Wanda | FRAMING panel_crop | CAPTURE_NEEDED]
+[BEAT 066 | Avengers: The Children's Crusade (2010) #9 | PAGE 9 | CYCLOPS_WANDA_PANEL — Cyclops confronting Wanda | FRAMING panel_crop | ON_BOX]
 Magneto said to blame Doom. Cyclops said that even if Doom told the truth, Wanda had destroyed mutantkind, but he let her live to atone.
 
-[BEAT 067 | Avengers: The Children's Crusade (2010) #9 | PAGE TBD_PAGE_PASS | WANDA_REFUSES_RETURN_PANEL — Wanda refusing to rejoin the Avengers | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 067 | Avengers: The Children's Crusade (2010) #9 | PAGE 10 | WANDA_REFUSES_RETURN_PANEL — Wanda refusing to rejoin the Avengers | FRAMING pan | ON_BOX]
 Captain America invited Wanda back, and she refused, choosing to focus on redeeming herself. She told Magneto and Quicksilver she needed time alone.
 
-[BEAT 068 | Avengers: The Children's Crusade (2010) #9 | PAGE TBD_PAGE_PASS | STATUES_PANEL — The statues honoring the Young Avengers | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 068 | Avengers: The Children's Crusade (2010) #9 | PAGE 22 | STATUES_PANEL — The statues honoring the Young Avengers | FRAMING zoom | ON_BOX]
 The Young Avengers disbanded. Months later, Captain America honored them as Avengers, with statues of Cassie, Vision, and Scott.
 
-[BEAT 069 | Avengers: The Children's Crusade (2010) #9 | PAGE TBD_PAGE_PASS | SCOTT_MOURNS_PANEL — Scott Lang mourning Cassie | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 069 | Avengers: The Children's Crusade (2010) #9 | PAGE 12 | SCOTT_MOURNS_PANEL — Scott Lang mourning Cassie | FRAMING zoom | ON_BOX]
 The wedding never happened. Wanda walked away to redeem herself, and Scott Lang was left mourning the daughter he had just gotten back.
 
 === BATTLEWORLD MAP HANDOFF ===
