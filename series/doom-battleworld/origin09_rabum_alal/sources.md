@@ -17,7 +17,7 @@ Every scene in Origin Episode 9 is verified against published Marvel Comics cont
 ## Verified Page-by-Page Marvel Comics App Reads (Dec 31, 2026)
 - [../page_reads/new_avengers_2013_06.md](../page_reads/new_avengers_2013_06.md) — New Avengers (2013) #6, pp. 5–20 and 24: the Incursion over Latveria, bronze-armored soldiers leaping over the castle walls, Kristoff surrounded by soldiers, the destruction of the other Earth, and the fallen artifact.
 - [../page_reads/new_avengers_2013_07.md](../page_reads/new_avengers_2013_07.md) — New Avengers (2013) #7, pp. 13–16: Doom's Castle Doom dinner with Reed Richards and Doctor Strange.
-- [../page_reads/new_avengers_2013_24.md](../page_reads/new_avengers_2013_24.md) — New Avengers (2013) #24, pp. 21–26, 28 and 30–35: the fall of Wakanda, Proxima Midnight's attack, T'Challa and Shuri, and Doom's laboratory. The Namor dinner remains in Origin Episode 1.
+- [../page_reads/new_avengers_2013_24.md](../page_reads/new_avengers_2013_24.md) — New Avengers (2013) #24, pp. 14, 21–26, 28 and 30–35: Doom taking his leave of Namor, the fall of Wakanda, Proxima Midnight's attack, T'Challa and Shuri, and Doom's laboratory. The Namor dinner remains in Origin Episode 1.
 - [../page_reads/new_avengers_2013_30.md](../page_reads/new_avengers_2013_30.md) — New Avengers (2013) #30, pp. 5–24: Hank Pym's account of the Beyonders destroying cosmic beings and the golden embodiment of the multiverse.
 - [../page_reads/new_avengers_2013_31.md](../page_reads/new_avengers_2013_31.md) — New Avengers (2013) #31, pp. 5–24: the Black Priests at the Library of Worlds, Strange's betrayal, his capture, Doom's confirmation that he is Rabum Alal, and the final page used for the handoff to Origin Episode 10.
 - [../page_reads/secret_wars_2015_05.md](../page_reads/secret_wars_2015_05.md) — Secret Wars (2015) #5, pp. 12–14: the Beyonders' creation of Molecule Man and Doom and Owen's campaign.
@@ -25,14 +25,14 @@ Every scene in Origin Episode 9 is verified against published Marvel Comics cont
 - **Resolved Cabal citation:** Doom's line "Doom is no man's second choice" is from *New Avengers* (2013) #24, p. 13, where Doom refuses Namor at dinner: "I THINK NOT." and "DOOM IS NO MAN'S SECOND CHOICE." See [../page_reads/new_avengers_2013_24.md](../page_reads/new_avengers_2013_24.md).
 
 ## Capture Correction
-- Old beat b112 (Origin Episode 9, b052) now uses Secret Wars (2015) #5, p. 14. Old beat b115 (Origin Episode 9, b058) now uses New Avengers (2013) #30, p. 16. Episode 9 no longer narrates New Avengers (2013) #33; those pages remain in Origin Episode 10. Doom reveals himself as Rabum Alal on New Avengers (2013) #31, pp. 22–23.
+- Old beat b112 (Origin Episode 9, b054) now uses Secret Wars (2015) #5, p. 14. Old beat b115 (Origin Episode 9, b070) uses New Avengers (2013) #30, p. 16, in the chapter on the Beyonders; the duplicate earlier beat was removed. Episode 9 no longer narrates New Avengers (2013) #33; those pages remain in Origin Episode 10. Doom reveals himself as Rabum Alal on New Avengers (2013) #31, pp. 22–23.
 
 ## Legacy Capture Replacements
 - Old b104 → b003: original scene unavailable. Rewritten for *New Avengers (2013) #6*, page 14: YELLOW_STREAKS_PANEL — Middle panel: yellow streaks crossing the sky beside the dark planet. [Page read](../page_reads/new_avengers_2013_06.md). Capture shared with Beat 014; the final collision on *Secret Wars (2015) #1*, page 35 remains in Origin Episode 10.
 
 ## Episode 9 Beat Sources — Expansion (Dec 31, 2026)
 - New Avengers (2013) #6, #7, #24, #30, and #31: beats assigned to these issues follow the corresponding page logs linked above.
-- The story cliffhanger, b098, is on New Avengers (2013) #31, p. 23, where Doom confirms that he is Rabum Alal. The handoff beat b099 uses p. 24 and leads into Origin Episode 10.
+- The story cliffhanger, b097, is on New Avengers (2013) #31, p. 23, where Doom confirms that he is Rabum Alal. The handoff beat b098 uses p. 24 and leads into Origin Episode 10.
 - Previous Episode 9 legacy destinations:
   - Old b104: previous Episode 9 b003 → b003.
   - Old b106: previous Episode 9 b045 → b045.

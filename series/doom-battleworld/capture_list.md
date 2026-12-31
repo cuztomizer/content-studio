@@ -104,9 +104,9 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
-- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 960
+- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 959
 - **On-box verified / locked pages:** 314 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
-- **Total beats still needing Marvel Comics App capture:** 646 (0 in sections 1–8 + 646 across 80 issue sections below)
+- **Total beats still needing Marvel Comics App capture:** 645 (0 in sections 1–8 + 645 across 80 issue sections below)
 - **Ep 1 continuity lock:** All 31 requests in sections 1–8 above remain untouched and unrenumbered.
 
 ### Capture Summary by Episode
@@ -121,7 +121,7 @@ All 31 capture requests in sections 1–8 are preserved.
 | 06 | Origin Episode 6 | fully narrated | 63 | 15 | 48 |
 | 07 | Origin Episode 7 | fully narrated | 38 | 4 | 34 |
 | 08 | Origin Episode 8 | fully narrated | 43 | 7 | 36 |
-| 09 | Origin Episode 9 | fully narrated | 99 | 18 | 81 |
+| 09 | Origin Episode 9 | fully narrated | 98 | 18 | 80 |
 | 10 | Origin Episode 10 (origin finale) | fully narrated | 79 | 53 | 26 |
 | 11 | Episode 11 (Side Quest) | fully narrated | 70 | 13 | 57 |
 
@@ -791,66 +791,65 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 5, Beat 035** (Chapter 3: The Venom Bomb and the Time-Trap) — new: AVENGERS_INVADE_LATVERIA_PANEL — The Mighty Avengers descending in force over Castle Doom's towers — framing: full_page — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 036** (Chapter 3: The Venom Bomb and the Time-Trap) — new: CASTLE_DOOM_BATTLE_PANEL — Ares, Ms. Marvel, and Iron Man clashing with Doom's armored guard inside the fortress — framing: panel_crop — page: TBD_PAGE_PASS
 
-## 94. New Avengers (2013) #24 (13 beats)
+## 94. New Avengers (2013) #24 (14 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #24
-  - **Origin Episode 9, Beat 030** (Chapter 5: The Fall of Wakanda) — new: FALLEN_WAKANDA_PANEL — Burning ruins beneath smoke, huge panther statues, advancing soldiers, and blue streaks exploding on the ground — framing: panel_crop — page: 21
-  - **Origin Episode 9, Beat 031** (Chapter 5: The Fall of Wakanda) — new: WAKANDA_DEFENDERS_PANEL — Drones above soldiers sheltering behind wreckage; Black Panther and armed companions approaching towering ruins — framing: panel_crop — page: 22
-  - **Origin Episode 9, Beat 032** (Chapter 5: The Fall of Wakanda) — new: ORANGE_CYLINDERS_PANEL — Room filled with glowing orange cylinders; Black Panther reaches out and shouts for a man holding a device to wait — framing: panel_crop — page: 23
-  - **Origin Episode 9, Beat 033** (Chapter 5: The Fall of Wakanda) — new: MAXIMUS_APPEARS_PANEL — Blue electrical blast, then Maximus grinning beside a cylinder in front of a glowing field — framing: panel_crop — page: 24
-  - **Origin Episode 9, Beat 034** (Chapter 5: The Fall of Wakanda) — new: PROXIMA_ATTACK_PANEL — Proxima Midnight thrusts her glowing spear while a companion urges T'Challa to escape — framing: panel_crop — page: 25
-  - **Origin Episode 9, Beat 035** (Chapter 5: The Fall of Wakanda) — new: WAKANDA_ESCAPE_PANEL — Black Panther and a companion run down a tunnel as an explosion erupts; Proxima stands amid flames — framing: panel_crop — page: 26
-  - **Origin Episode 9, Beat 036** (Chapter 6: Doom's Secret Laboratory) — new: TCHALLA_SHURI_OATH_PANEL — A tearful Shuri holds a spear while an unmasked T'Challa faces her amid smoke and ruins — framing: panel_crop — page: 28
-  - **Origin Episode 9, Beat 037** (Chapter 6: Doom's Secret Laboratory) — new: SHURI_LEAPS_PANEL — Shuri with black paint across part of her face leaps at Proxima Midnight, surrounded by drones and armored soldiers — framing: panel_crop — page: 30
-  - **Origin Episode 9, Beat 038** (Chapter 6: Doom's Secret Laboratory) — new: SECRET_LAB_DOOR_PANEL — Middle and lower panels: Doom and Kristoff descending a spiral staircase to a door with a blue mask emblem — framing: panel_crop — page: 31
-  - **Origin Episode 9, Beat 039** (Chapter 6: Doom's Secret Laboratory) — new: DOOM_LABORATORY_PANEL — Large laboratory: scientists in white coats, machinery, and an older scientist addressing Doom and Kristoff — framing: panel_crop — page: 32
-  - **Origin Episode 9, Beat 040** (Chapter 6: Doom's Secret Laboratory) — new: LAB_CYLINDER_PANEL — Hooded technicians around a glowing blue panel and small cylinder; red-tinted flashback; scientist pressing a device — framing: panel_crop — page: 33
-  - **Origin Episode 9, Beat 041** (Chapter 6: Doom's Secret Laboratory) — new: LAB_NETWORK_PANEL — Upper, middle, and final panels: network display, Kristoff questioning Doom, and both before a structure crackling with pink energy — framing: panel_crop — page: 34
-  - **Origin Episode 9, Beat 042** (Chapter 6: Doom's Secret Laboratory) — new: MOLECULE_MAN_SPHERE_PANEL — Full-page image: blond Molecule Man crouching over a purple sphere while Doom and Kristoff watch through an upper window — framing: full_page — page: 35
+  - **Origin Episode 9, Beat 030** (Chapter 5: Doom and the Fall of Wakanda) — new: DOOM_PARTS_WITH_NAMOR_PANEL — Doom pulls open a curtain and takes his leave; final panel of Namor slumped alone behind departing metal boots — framing: panel_crop — page: 14
+  - **Origin Episode 9, Beat 031** (Chapter 5: Doom and the Fall of Wakanda) — new: FALLEN_WAKANDA_PANEL — Burning ruins beneath smoke, huge panther statues, advancing soldiers, and blue streaks exploding on the ground — framing: panel_crop — page: 21
+  - **Origin Episode 9, Beat 032** (Chapter 5: Doom and the Fall of Wakanda) — new: WAKANDA_DEFENDERS_PANEL — Drones above soldiers sheltering behind wreckage; Black Panther and armed companions approaching towering ruins — framing: panel_crop — page: 22
+  - **Origin Episode 9, Beat 033** (Chapter 5: Doom and the Fall of Wakanda) — new: ORANGE_CYLINDERS_PANEL — Room filled with glowing orange cylinders; Black Panther reaches out and shouts for a man holding a device to wait — framing: panel_crop — page: 23
+  - **Origin Episode 9, Beat 034** (Chapter 5: Doom and the Fall of Wakanda) — new: MAXIMUS_APPEARS_PANEL — Blue electrical blast, then Maximus grinning beside a cylinder in front of a glowing field — framing: panel_crop — page: 24
+  - **Origin Episode 9, Beat 035** (Chapter 5: Doom and the Fall of Wakanda) — new: PROXIMA_ATTACK_PANEL — Proxima Midnight thrusts her glowing spear while a companion urges T'Challa to escape — framing: panel_crop — page: 25
+  - **Origin Episode 9, Beat 036** (Chapter 5: Doom and the Fall of Wakanda) — new: WAKANDA_ESCAPE_PANEL — Black Panther and a companion run down a tunnel as an explosion erupts; Proxima stands amid flames — framing: panel_crop — page: 26
+  - **Origin Episode 9, Beat 037** (Chapter 5: Doom and the Fall of Wakanda) — new: TCHALLA_SHURI_OATH_PANEL — A tearful Shuri holds a spear while an unmasked T'Challa faces her amid smoke and ruins — framing: panel_crop — page: 28
+  - **Origin Episode 9, Beat 038** (Chapter 5: Doom and the Fall of Wakanda) — new: SHURI_LEAPS_PANEL — Shuri with black paint across part of her face leaps at Proxima Midnight, surrounded by drones and armored soldiers — framing: panel_crop — page: 30
+  - **Origin Episode 9, Beat 039** (Chapter 6: Doom's Secret Laboratory) — new: SECRET_LAB_DOOR_PANEL — Opening panel of Namor flying away from the Latverian castle at night; Doom and Kristoff talking, then descending a spiral staircase to a door with a blue mask emblem — framing: pan — page: 31
+  - **Origin Episode 9, Beat 040** (Chapter 6: Doom's Secret Laboratory) — new: DOOM_LABORATORY_PANEL — Large laboratory: scientists in white coats, machinery, and an older scientist addressing Doom and Kristoff — framing: panel_crop — page: 32
+  - **Origin Episode 9, Beat 041** (Chapter 6: Doom's Secret Laboratory) — new: LAB_CYLINDER_PANEL — Hooded technicians around a glowing blue panel and small cylinder; red-tinted flashback; scientist pressing a device — framing: panel_crop — page: 33
+  - **Origin Episode 9, Beat 042** (Chapter 6: Doom's Secret Laboratory) — new: LAB_NETWORK_PANEL — Upper, middle, and final panels: network display, Kristoff questioning Doom, and both before a structure crackling with pink energy — framing: panel_crop — page: 34
+  - **Origin Episode 9, Beat 043** (Chapter 6: Doom's Secret Laboratory) — new: MOLECULE_MAN_SPHERE_PANEL — Full-page image: blond Molecule Man crouching over a purple sphere while Doom and Kristoff watch through an upper window — framing: full_page — page: 35
 
-## 95. New Avengers (2013) #30 (20 beats)
+## 95. New Avengers (2013) #30 (18 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #30
-  - **Origin Episode 9, Beat 058** (Chapter 8: Doom's Twenty-Five-Year Campaign) — old b115: BEYONDERS_POWER_QUESTION_PANEL — Top row of Hank Pym and T'Challa; bottom panel of orange horned creatures and silver robots in space — framing: panel_crop — page: 16
-  - **Origin Episode 9, Beat 059** (Chapter 8: Doom's Twenty-Five-Year Campaign) — new: REALITY_BOUNDARIES_PANEL — Colossal beings firing beams across space as the boundaries between realities weaken — framing: panel_crop — page: 18
-  - **Origin Episode 9, Beat 062** (Chapter 9: The Beyonders Kill the Gods) — new: PYM_RETURNS_PANEL — Three panels: Necropolis in Wakanda, Black Widow with T'Challa and Steve Rogers, and Reed kneeling beside Hank Pym — framing: panel_crop — page: 5
-  - **Origin Episode 9, Beat 063** (Chapter 9: The Beyonders Kill the Gods) — new: BEYONDERS_PROJECTION_PANEL — Upper projection of three towering pale figures; bottom panel of Hank gesturing toward a cylindrical device — framing: panel_crop — page: 6
-  - **Origin Episode 9, Beat 064** (Chapter 9: The Beyonders Kill the Gods) — new: STEVE_BEGINNING_PANEL — Upper panels of Hank holding a red cylinder and Reed opening a box; final close-up of Steve Rogers — framing: panel_crop — page: 7
-  - **Origin Episode 9, Beat 065** (Chapter 9: The Beyonders Kill the Gods) — new: PYM_WORLDS_PANEL — Four slanted flashback panels: tiny Hank before a dinosaur, armored Hank in ruins, a dark blue landscape, and a masked man — framing: panel_crop — page: 8
-  - **Origin Episode 9, Beat 066** (Chapter 9: The Beyonders Kill the Gods) — new: SPIKY_STATION_PANEL — Upper panel of a dark spiky space station surrounded by spacesuited figures; lower panel of one drifting figure — framing: panel_crop — page: 9
-  - **Origin Episode 9, Beat 067** (Chapter 9: The Beyonders Kill the Gods) — new: PYM_CONTROL_ROOM_PANEL — Corridor and control room panels: tiny Hank on a silver-armored figure, and alien creatures inside — framing: panel_crop — page: 10
-  - **Origin Episode 9, Beat 068** (Chapter 9: The Beyonders Kill the Gods) — new: BEYONDERS_ARRIVE_PANEL — Energy rings around a bald alien and the space station; final panel of three pale figures appearing through glowing openings — framing: panel_crop — page: 12
-  - **Origin Episode 9, Beat 069** (Chapter 9: The Beyonders Kill the Gods) — new: STATION_BATTLE_PANEL — Top battle panel, middle control room panel, and bottom panel of a bald alien inside a circular star map — framing: panel_crop — page: 13
-  - **Origin Episode 9, Beat 070** (Chapter 9: The Beyonders Kill the Gods) — new: ORANGE_PORTAL_FALL_PANEL — Eyepatched man, wheel-like machine, orange battlefield, and bottom panel of two figures falling through an orange portal — framing: panel_crop — page: 15
-  - **Origin Episode 9, Beat 071** (Chapter 9: The Beyonders Kill the Gods) — new: BEYONDERS_WHY_PANEL — Top panels of Hank and T'Challa; large bottom panel of orange horned creatures and silver robots before a glowing circular structure — framing: panel_crop — page: 16
-  - **Origin Episode 9, Beat 072** (Chapter 9: The Beyonders Kill the Gods) — new: KILLING_GODS_PANEL — Full-page image: huge glowing pale figure with outstretched hand amid red beams striking a metal structure in space — framing: full_page — page: 17
-  - **Origin Episode 9, Beat 073** (Chapter 9: The Beyonders Kill the Gods) — new: COSMIC_BATTLE_PANEL — Three panels: colossal dark figures firing in space, and a caped silver-armored figure amid lightning and orange bursts — framing: panel_crop — page: 18
-  - **Origin Episode 9, Beat 074** (Chapter 9: The Beyonders Kill the Gods) — new: OVERLAPPING_BATTLEFIELDS_PANEL — Three tall vertical battle panels between upper and lower strips of Hank speaking — framing: panel_crop — page: 19
-  - **Origin Episode 9, Beat 075** (Chapter 9: The Beyonders Kill the Gods) — new: COSMIC_TOLL_PANEL — Large top panel of lifeless creatures and broken robots in space; lower inset and horizontal panels — framing: panel_crop — page: 20
-  - **Origin Episode 9, Beat 076** (Chapter 9: The Beyonders Kill the Gods) — new: PYM_LOSES_SANITY_PANEL — Full-page image: colossal figures filled with galaxies and stars amid white explosions — framing: full_page — page: 21
-  - **Origin Episode 9, Beat 077** (Chapter 9: The Beyonders Kill the Gods) — new: WHAT_THEY_SAW_PANEL — Cosmic explosion with three flying figures; inset panels of a yellow-and-black hooded figure and pale beings — framing: panel_crop — page: 22
-  - **Origin Episode 9, Beat 078** (Chapter 9: The Beyonders Kill the Gods) — new: GOLDEN_MULTIVERSE_PANEL — Large upper panel of a huge golden hooded figure; three lower panels of energy striking it — framing: panel_crop — page: 23
-  - **Origin Episode 9, Beat 079** (Chapter 9: The Beyonders Kill the Gods) — new: GOLDEN_BODY_DEAD_PANEL — Upper continuous view of a motionless giant golden body on rocky ground; bottom overhead view of the heroes — framing: panel_crop — page: 24
+  - **Origin Episode 9, Beat 061** (Chapter 9: The Beyonders Kill the Gods) — new: PYM_RETURNS_PANEL — Three panels: Necropolis in Wakanda, Black Widow with T'Challa and Steve Rogers, and Reed kneeling beside Hank Pym — framing: panel_crop — page: 5
+  - **Origin Episode 9, Beat 062** (Chapter 9: The Beyonders Kill the Gods) — new: BEYONDERS_PROJECTION_PANEL — Upper projection of three towering pale figures; bottom panel of Hank gesturing toward a cylindrical device — framing: panel_crop — page: 6
+  - **Origin Episode 9, Beat 063** (Chapter 9: The Beyonders Kill the Gods) — new: STEVE_BEGINNING_PANEL — Upper panels of Hank holding a red cylinder and Reed opening a box; final close-up of Steve Rogers — framing: panel_crop — page: 7
+  - **Origin Episode 9, Beat 064** (Chapter 9: The Beyonders Kill the Gods) — new: PYM_WORLDS_PANEL — Four slanted flashback panels: tiny Hank before a dinosaur, armored Hank in ruins, a dark blue landscape, and a masked man — framing: panel_crop — page: 8
+  - **Origin Episode 9, Beat 065** (Chapter 9: The Beyonders Kill the Gods) — new: SPIKY_STATION_PANEL — Upper panel of a dark spiky space station surrounded by spacesuited figures; lower panel of one drifting figure — framing: panel_crop — page: 9
+  - **Origin Episode 9, Beat 066** (Chapter 9: The Beyonders Kill the Gods) — new: PYM_CONTROL_ROOM_PANEL — Corridor and control room panels: tiny Hank on a silver-armored figure, and alien creatures inside — framing: panel_crop — page: 10
+  - **Origin Episode 9, Beat 067** (Chapter 9: The Beyonders Kill the Gods) — new: BEYONDERS_ARRIVE_PANEL — Energy rings around a bald alien and the space station; final panel of three pale figures appearing through glowing openings — framing: panel_crop — page: 12
+  - **Origin Episode 9, Beat 068** (Chapter 9: The Beyonders Kill the Gods) — new: STATION_BATTLE_PANEL — Top battle panel, middle control room panel, and bottom panel of a bald alien inside a circular star map — framing: panel_crop — page: 13
+  - **Origin Episode 9, Beat 069** (Chapter 9: The Beyonders Kill the Gods) — new: ORANGE_PORTAL_FALL_PANEL — Eyepatched man, wheel-like machine, orange battlefield, and bottom panel of two figures falling through an orange portal — framing: panel_crop — page: 15
+  - **Origin Episode 9, Beat 070** (Chapter 9: The Beyonders Kill the Gods) — old b115: BEYONDERS_WHY_PANEL — Top panels of Hank and T'Challa; large bottom panel of orange horned creatures and silver robots before a glowing circular structure — framing: panel_crop — page: 16
+  - **Origin Episode 9, Beat 071** (Chapter 9: The Beyonders Kill the Gods) — new: KILLING_GODS_PANEL — Full-page image: huge glowing pale figure with outstretched hand amid red beams striking a metal structure in space — framing: full_page — page: 17
+  - **Origin Episode 9, Beat 072** (Chapter 9: The Beyonders Kill the Gods) — new: COSMIC_BATTLE_PANEL — Three panels: colossal dark figures firing in space, and a caped silver-armored figure amid lightning and orange bursts — framing: panel_crop — page: 18
+  - **Origin Episode 9, Beat 073** (Chapter 9: The Beyonders Kill the Gods) — new: OVERLAPPING_BATTLEFIELDS_PANEL — Three tall vertical battle panels between upper and lower strips of Hank speaking — framing: panel_crop — page: 19
+  - **Origin Episode 9, Beat 074** (Chapter 9: The Beyonders Kill the Gods) — new: COSMIC_TOLL_PANEL — Large top panel of lifeless creatures and broken robots in space; lower inset and horizontal panels — framing: panel_crop — page: 20
+  - **Origin Episode 9, Beat 075** (Chapter 9: The Beyonders Kill the Gods) — new: PYM_LOSES_SANITY_PANEL — Full-page image: colossal figures filled with galaxies and stars amid white explosions — framing: full_page — page: 21
+  - **Origin Episode 9, Beat 076** (Chapter 9: The Beyonders Kill the Gods) — new: WHAT_THEY_SAW_PANEL — Cosmic explosion with three flying figures; inset panels of a yellow-and-black hooded figure and pale beings — framing: panel_crop — page: 22
+  - **Origin Episode 9, Beat 077** (Chapter 9: The Beyonders Kill the Gods) — new: GOLDEN_MULTIVERSE_PANEL — Large upper panel of a huge golden hooded figure; three lower panels of energy striking it — framing: panel_crop — page: 23
+  - **Origin Episode 9, Beat 078** (Chapter 9: The Beyonders Kill the Gods) — new: GOLDEN_BODY_DEAD_PANEL — Upper continuous view of a motionless giant golden body on rocky ground; bottom overhead view of the heroes — framing: panel_crop — page: 24
 
 ## 96. New Avengers (2013) #31 (19 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #31
-  - **Origin Episode 9, Beat 080** (Chapter 10: The Secret of Rabum Alal) — new: LIBRARY_DOOR_PANEL — Upper panels: huge arched door framed by pink trees, three robed figures, and two watching silhouettes — framing: panel_crop — page: 5
-  - **Origin Episode 9, Beat 081** (Chapter 10: The Secret of Rabum Alal) — new: FLEEING_FIGURE_PANEL — Upper panels of a fleeing cloaked figure; lower panels of a red-eyed leader in a red cloak facing hovering aliens — framing: panel_crop — page: 6
-  - **Origin Episode 9, Beat 082** (Chapter 10: The Secret of Rabum Alal) — new: SEIZE_THE_DOOR_PANEL — Upper panels of a gold alien reporting to the leader; large bottom panel of battle before the huge door — framing: panel_crop — page: 7
-  - **Origin Episode 9, Beat 083** (Chapter 10: The Secret of Rabum Alal) — new: DOOR_DEFENSE_PANEL — Four panels: fighting amid orange light and fire, and a gold-horned figure pressing against the closing door — framing: panel_crop — page: 8
-  - **Origin Episode 9, Beat 084** (Chapter 10: The Secret of Rabum Alal) — new: GREAT_EYE_ARMS_PANEL — Upper and lower panels: gold alien examining a scarred hand and the red-eyed leader speaking to it — framing: panel_crop — page: 9
-  - **Origin Episode 9, Beat 085** (Chapter 10: The Secret of Rabum Alal) — new: GREEN_STEPS_PANEL — Top panel of figures entering a smoky hall; lower panels of the leader conjuring green magic beside green steps — framing: panel_crop — page: 10
-  - **Origin Episode 9, Beat 086** (Chapter 10: The Secret of Rabum Alal) — new: LIBRARY_INTERIOR_PANEL — Four panels: blue wall of strange objects, floating orbs and geometric structures, maze of staircases, and pale arched corridor — framing: panel_crop — page: 11
-  - **Origin Episode 9, Beat 087** (Chapter 10: The Secret of Rabum Alal) — new: LEADER_CALLS_SHURI_PANEL — Upper panels of the hooded leader and white-haired woman reading; lower panels of the leader recoiling from light — framing: panel_crop — page: 12
-  - **Origin Episode 9, Beat 088** (Chapter 10: The Secret of Rabum Alal) — new: STRANGE_UNVEILED_PANEL — Middle panels: bearded man with normal eyes and white-streaked temples opposite the white-haired woman; book page and close-ups — framing: panel_crop — page: 13
-  - **Origin Episode 9, Beat 089** (Chapter 10: The Secret of Rabum Alal) — new: STRANGE_ATTACKED_PANEL — Circular hall: Strange stumbling backward as white-robed figures watch; bottom panel of attackers firing blue and orange energy — framing: panel_crop — page: 14
-  - **Origin Episode 9, Beat 090** (Chapter 10: The Secret of Rabum Alal) — new: STRANGE_MAGIC_PANEL — Large panel of beams striking a spherical barrier; lower panels of Strange casting orange magic — framing: panel_crop — page: 15
-  - **Origin Episode 9, Beat 091** (Chapter 10: The Secret of Rabum Alal) — new: GREAT_EYE_TURNS_PANEL — Five tilted battle panels: Strange under attack and shadowy figures firing from a balcony — framing: panel_crop — page: 16
-  - **Origin Episode 9, Beat 092** (Chapter 10: The Secret of Rabum Alal) — new: FIRE_DRAGONS_PANEL — Top panel of robed figures making blue flames; middle and bottom panels of Strange surrounded by golden fire dragons — framing: panel_crop — page: 17
-  - **Origin Episode 9, Beat 093** (Chapter 10: The Secret of Rabum Alal) — new: STRANGE_FALLS_PANEL — Four slanted dragon battle panels; two lower panels of Strange falling through a bright arched doorway — framing: panel_crop — page: 18
-  - **Origin Episode 9, Beat 094** (Chapter 10: The Secret of Rabum Alal) — new: STRANGE_CAPTURED_PANEL — Upper panels of bruised, restrained Strange beneath a towering pale figure; bottom panel of a black sphere above the group — framing: panel_crop — page: 19
-  - **Origin Episode 9, Beat 095** (Chapter 10: The Secret of Rabum Alal) — new: RED_VOID_BRIDGE_PANEL — Bound Strange with gaunt white-haired beings; doorway panel; final overhead view crossing a narrow bridge over red clouds — framing: panel_crop — page: 20
-  - **Origin Episode 9, Beat 096** (Chapter 10: The Secret of Rabum Alal) — new: SHADOWY_THRONE_PANEL — Upper panels at a glowing gateway; lower panels of Strange before a huge shadowy figure on a smoky throne — framing: panel_crop — page: 21
-  - **Origin Episode 9, Beat 098** (Chapter 10: The Secret of Rabum Alal) — new: RABUM_ALAL_CONFIRMED_PANEL — Top panels of Doctor Doom facing Strange; middle panel of Doom gesturing toward figures behind him; lower panels of Molecule Man — framing: panel_crop — page: 23
-  - **Origin Episode 9, Beat 099** (Handoff to Origin Episode 10) — new: FINAL_PAGE_GODS_PANEL — Three alarmed men look upward; large final panel of two enormous gray beings with glowing orange eyes towering over them — framing: panel_crop — page: 24
+  - **Origin Episode 9, Beat 079** (Chapter 10: The Secret of Rabum Alal) — new: LIBRARY_DOOR_PANEL — Upper panels: huge arched door framed by pink trees, three robed figures, and two watching silhouettes — framing: panel_crop — page: 5
+  - **Origin Episode 9, Beat 080** (Chapter 10: The Secret of Rabum Alal) — new: FLEEING_FIGURE_PANEL — Upper panels of a fleeing cloaked figure; lower panels of a red-eyed leader in a red cloak facing hovering aliens — framing: panel_crop — page: 6
+  - **Origin Episode 9, Beat 081** (Chapter 10: The Secret of Rabum Alal) — new: SEIZE_THE_DOOR_PANEL — Upper panels of a gold alien reporting to the leader; large bottom panel of battle before the huge door — framing: panel_crop — page: 7
+  - **Origin Episode 9, Beat 082** (Chapter 10: The Secret of Rabum Alal) — new: DOOR_DEFENSE_PANEL — Four panels: fighting amid orange light and fire, and a gold-horned figure pressing against the closing door — framing: panel_crop — page: 8
+  - **Origin Episode 9, Beat 083** (Chapter 10: The Secret of Rabum Alal) — new: GREAT_EYE_ARMS_PANEL — Upper and lower panels: gold alien examining a scarred hand and the red-eyed leader speaking to it — framing: panel_crop — page: 9
+  - **Origin Episode 9, Beat 084** (Chapter 10: The Secret of Rabum Alal) — new: GREEN_STEPS_PANEL — Top panel of figures entering a smoky hall; lower panels of the leader conjuring green magic beside green steps — framing: panel_crop — page: 10
+  - **Origin Episode 9, Beat 085** (Chapter 10: The Secret of Rabum Alal) — new: LIBRARY_INTERIOR_PANEL — Four panels: blue wall of strange objects, floating orbs and geometric structures, maze of staircases, and pale arched corridor — framing: panel_crop — page: 11
+  - **Origin Episode 9, Beat 086** (Chapter 10: The Secret of Rabum Alal) — new: LEADER_CALLS_SHURI_PANEL — Upper panels of the hooded leader and white-haired woman reading; lower panels of the leader recoiling from light — framing: panel_crop — page: 12
+  - **Origin Episode 9, Beat 087** (Chapter 10: The Secret of Rabum Alal) — new: STRANGE_UNVEILED_PANEL — Middle panels: bearded man with normal eyes and white-streaked temples opposite the white-haired woman; book page and close-ups — framing: panel_crop — page: 13
+  - **Origin Episode 9, Beat 088** (Chapter 10: The Secret of Rabum Alal) — new: STRANGE_ATTACKED_PANEL — Circular hall: Strange stumbling backward as white-robed figures watch; bottom panel of attackers firing blue and orange energy — framing: panel_crop — page: 14
+  - **Origin Episode 9, Beat 089** (Chapter 10: The Secret of Rabum Alal) — new: STRANGE_MAGIC_PANEL — Large panel of beams striking a spherical barrier; lower panels of Strange casting orange magic — framing: panel_crop — page: 15
+  - **Origin Episode 9, Beat 090** (Chapter 10: The Secret of Rabum Alal) — new: GREAT_EYE_TURNS_PANEL — Five tilted battle panels: Strange under attack and shadowy figures firing from a balcony — framing: panel_crop — page: 16
+  - **Origin Episode 9, Beat 091** (Chapter 10: The Secret of Rabum Alal) — new: FIRE_DRAGONS_PANEL — Top panel of robed figures making blue flames; middle and bottom panels of Strange surrounded by golden fire dragons — framing: panel_crop — page: 17
+  - **Origin Episode 9, Beat 092** (Chapter 10: The Secret of Rabum Alal) — new: STRANGE_FALLS_PANEL — Four slanted dragon battle panels; two lower panels of Strange falling through a bright arched doorway — framing: panel_crop — page: 18
+  - **Origin Episode 9, Beat 093** (Chapter 10: The Secret of Rabum Alal) — new: STRANGE_CAPTURED_PANEL — Upper panels of bruised, restrained Strange beneath a towering pale figure; bottom panel of a black sphere above the group — framing: panel_crop — page: 19
+  - **Origin Episode 9, Beat 094** (Chapter 10: The Secret of Rabum Alal) — new: RED_VOID_BRIDGE_PANEL — Bound Strange with gaunt white-haired beings; doorway panel; final overhead view crossing a narrow bridge over red clouds — framing: panel_crop — page: 20
+  - **Origin Episode 9, Beat 095** (Chapter 10: The Secret of Rabum Alal) — new: SHADOWY_THRONE_PANEL — Upper panels at a glowing gateway; lower panels of Strange before a huge shadowy figure on a smoky throne — framing: panel_crop — page: 21
+  - **Origin Episode 9, Beat 097** (Chapter 10: The Secret of Rabum Alal) — new: RABUM_ALAL_CONFIRMED_PANEL — Top panels of Doctor Doom facing Strange; middle panel of Doom gesturing toward figures behind him; lower panels of Molecule Man — framing: panel_crop — page: 23
+  - **Origin Episode 9, Beat 098** (Handoff to Origin Episode 10) — new: FINAL_PAGE_GODS_PANEL — Three alarmed men look upward; large final panel of two enormous gray beings with glowing orange eyes towering over them — framing: panel_crop — page: 24
 
 ## 97. New Avengers (2013) #33 (26 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #33
