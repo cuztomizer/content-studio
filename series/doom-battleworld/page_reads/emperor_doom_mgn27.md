@@ -1,0 +1,143 @@
+**Marvel Graphic Novel (1982) #27 — Emperor Doom (1987)**
+URL: https://www.marvelcomicsapp.com/viewer/10411 — 64 pages total
+Page numbers are those shown by the reader; the cover is page 1.
+
+- 1: Cover (skipped). Doom's hooded face looms behind a lineup of Avengers.
+- 2: Title and credits page (skipped). Written by David Michelinie and drawn by Bob Hall; the story takes place before West Coast Avengers #1.
+- 3: Prologue in Papeete, French Polynesia. Zebediah Kilgrave, the Purple Man, lounges while mind-controlled officials serve him. A cloaked visitor, shown only as a dark silhouette, refuses to obey him.
+  - Quote: "B-BUT THAT'S IMPOSSIBLE! NO ONE CAN RESIST ME!" (Purple Man)
+- 4: Doom is absent. A tall man in a trench coat and hat walks slowly through a cold Manhattan rainstorm; the narration identifies him as a former king of the water, implying Namor.
+  - Quote: "...THAT HE WAS ONCE CALLED KING." (narration)
+- 5: Doom is absent. Namor, disguised on a mission for Atlantis, thinks contemptuously about surface dwellers. A police officer notices the wings on his feet, but Namor continues into the Four Seasons restaurant.
+  - Quote: "I DETEST SKULKING AMONGST THEM LIKE THIS, LIKE A COMMON CRIMINAL. BUT THE FATE OF MY PEOPLE COULD WELL REST UPON MY ANONYMITY." (Namor, thought)
+- 6: An unseen voice announces that Namor is his guest, and an energy blast destroys Namor's disguise. Doom is revealed seated at a restaurant table, inviting the furious Namor to join him.
+  - Quote: "THE GENTLEMAN IS MY GUEST!" (Doom, off-panel)
+  - Quote: "COME, COME, NAMOR. PUT ASIDE YOUR CHILDISH POSTURING FOR ONCE, AND ENJOY THE GRACIOUS HOSPITALITY OF-- --DOCTOR DOOM!" (Doom)
+- 7: Doom shows Namor a Psycho-Prism, a device powered by a strand of the Purple Man's hair. He reveals that he now controls the Purple Man and is building a giant version of the prism to persuade the entire planet to accept him as its ruler.
+  - Quote: "BUT NOW I CONTROL THE PURPLE MAN!" (Doom)
+  - Quote: "...I CAN CONVINCE THE PEOPLE OF THIS SAD PLANET THAT VICTOR VON DOOM IS THE ONLY LOGICAL PERSON-- --TO RULE THE ENTIRE WORLD!" (Doom)
+- 8: Doom dismisses the waiter and leaves with Namor, asking for his help in exchange for autonomous control of all undersea realms. The arriving police ignore them. Doom pulls Namor out of sight as the Vision flies overhead; Namor realizes that some beings are immune to Doom's power.
+  - Quote: "WHEN I RULE THE WORLD, THE SEAS SHALL BELONG TO YOU!" (Doom)
+  - Quote: "...THERE ARE SOME WHOM YOUR POWER DOES NOT AFFECT!" (Namor)
+- 9: Doom explains that exceptionally strong-willed people like Namor and mechanical beings like the Vision resist the Psycho-Prism. He gives Namor adhesive discs to make three mechanical heroes susceptible, and Namor, wanting peace for the undersea world, takes the discs and accepts the deal.
+  - Quote: "I MUST OVERSEE THE FINAL CONSTRUCTION OF THE LARGE PRISM, WHICH IS WHY I NEED YOU TO BRING THE THREE STRAGGLERS INTO LINE." (Doom)
+  - Quote: "THE DAY OF DOOM DRAWS NEARER." (caption)
+- 10: Doom absent. On a film set in Arizona, Simon Williams (Wonder Man) survives a stunt involving a real explosion, then thinks about an upcoming undertaking that will be even more dangerous.
+  - Quote: "BY TOMORROW, I'LL BE INVOLVED IN SOMETHING THAT WILL MAKE FACING LIVE GRENADES SEEM LIKE A WALK IN THE PARK." (Simon Williams, thought)
+- 11: Doom absent. Wonder Man arrives at the West Coast Avengers compound, where Mockingbird and Hawkeye joke over pizza while Tigra reads.
+- 12: Doom absent. Tony Stark seals a reluctant Wonder Man inside a sensory deprivation tank for a thirty-day experiment on his ionic energy.
+  - Quote: "--WHAT COULD POSSIBLY HAPPEN IN A MONTH?" (Tony Stark)
+- 13: Doom absent. At Avengers Mansion, a controlled Jarvis admits Namor, who tries to attach one of Doom's discs to the Vision. The Vision phases through the attempt and strikes Namor; Namor responds by showing that Starfox and the Scarlet Witch are under his control, and orders Starfox to put his hands around Wanda's throat.
+  - Quote: "BOTH UNDER MY COMPLETE COMMAND." (Namor)
+- 14: Doom absent, but mentioned by Namor. To save Wanda, the Vision surrenders, and Namor places Doom's disc on the Vision's forehead, noting that Doom's island base is nearly complete. The controlled Vision dances on command and agrees to erase the recording of the incident.
+  - Quote: "DOOM'S ISLAND BASE IS NEARLY COMPLETED-- --AND THERE ARE TWO OTHER MECHANICALS WHOM I MUST YET BRING UNDER THE CONTROL OF THE PSYCHO-PRISM..." (Namor)
+- 15: Doom lands on his private Caribbean island base, enjoying the fear he inspires in his guards. After passing retinal and voice scans, he strides past rows of soldiers toward the complex's inner chamber.
+  - Quote: "...AT LAST HE REACHES THE CORE OF THE INCREDIBLE COMPLEX: A ROOM THAT MAY WELL HOUSE THE FATE OF THE WORLD!" (caption)
+- 16: The Purple Man is wired inside a building-sized Psycho-Prism as its power source. Electronics block him from controlling the workers, and he threatens revenge while Doom watches, smiling beneath his mask.
+  - Quote: "YOU'LL PAY FOR THIS, DOOM! I SWEAR YOU'LL SUFFER FOR THIS INSULT!" (Purple Man)
+  - Quote: "WHILE BENEATH THE CIRCUIT-LADEN METAL OF HIS MASK, DOCTOR DOOM... ...SMILES." (caption)
+- 17: Doom absent. In California, Tigra shows the West Coast Avengers the recorded incident at Avengers Mansion, which had been copied automatically before the Vision erased the New York version. Realizing Doom controls the East Coast Avengers, the team wonders how to stop him alone.
+  - Quote: "DOOM IS APPARENTLY PLANNING SOME MAJOR OFFENSIVE AGAINST HUMANITY-- --AND HE'S GOT OUR EAST COAST COUNTERPARTS IN HIS POCKET!" (West Coast Avenger)
+- 18: Doom absent. At "Gears" Garvin's garage, Machine Man celebrates having his arm repaired. The mind-controlled Garvin secretly attaches Doom's disc to Machine Man, and Namor takes control of him.
+  - Quote: "EXCELLENT. YOU DID WELL, GARVIN, PLACING THE REFRACTORY DISC ON YOUR UNSUSPECTING COMRADE..." (Namor)
+- 19: On Doom Island, the Purple Man insists that he himself deserves to own the world. Doom dismisses his technicians and removes his mask, whose circuitry had shielded him; the Purple Man's commands still fail against Doom's own will.
+  - Quote: "I AM REMOVING MY MASK, KILGRAVE. WITHIN IT IS THE CIRCUITRY THAT SHIELDS ME FROM YOUR POWER." (Doom)
+  - Quote: "NOW, ZEBEDIAH KILGRAVE... ...WHO DESERVES TO RULE?" (Doom)
+- 20: Without Wonder Man, whom Tony Stark says cannot safely be removed from the experiment, the West Coast Avengers trace a Caribbean island purchase to Latverian money and fly there. Doom's monitors detect them, and he furiously orders his defenses activated.
+  - Quote: "DAMN THEIR EYES! HOW COULD THEY KNOW?!" (Doom)
+  - Quote: "EFFECT DEFENSIVE PROCEDURES! IMMEDIATELY!" (Doom)
+- 21: Doom absent. The West Coast Avengers land on Doom Island and destroy attacking robot sentries, only to face a line of Doom's armed soldiers.
+  - Quote: "IT LOOKS LIKE THE GENTLEMAN HAS FRIENDS!" (Avenger)
+- 22: Doom absent, but referred to as Namor's partner. At Ultron's hidden Chicago base, located through Doom's resources, Namor enrages Ultron, slaps Doom's disc onto his chest, and forces him to kneel.
+  - Quote: "NOW, ULTRON, IT IS I WHO AM THE MASTER..." (Namor)
+- 23: Doom watches the battle on monitors and is pleased by a report handed to him. Outside, waves of his soldiers hold back the Avengers without seriously hurting them, until something new catches the heroes' attention.
+  - Quote: "THEY ARE DOING WELL, THESE AVENGERS. AS I CALCULATED THEY WOULD." (Doom)
+  - Quote: "LATVERIA ISN'T A DEMOCRACY, BOBBI. ITS CITIZENS DO WHAT DOOM COMMANDS. NO QUESTIONS ASKED." (Iron Man)
+- 24: The soldiers part to let the Avengers enter the base, where Doom welcomes them as witnesses to his triumph. Before they can attack, he pulls a lever to activate his completed invention.
+  - Quote: "I WANTED YOU HERE TO WITNESS MY ULTIMATE TRIUMPH! FOR THE GREATEST INVENTION OF MY LIFE-- --IS FINALLY COMPLETE!" (Doom)
+- 25: The prism releases the Purple Man's will-sapping power into the atmosphere, directed through Doom's armor. The Avengers forget their mission and meekly leave; Doom scorns an aide who expects him to destroy the world's governments.
+  - Quote: "ALREADY IT SPANS THE CARIBBEAN LIKE A GRASPING HAND! WITHIN A DAY...IT WILL COVER THE GLOBE!" (Doom)
+  - Quote: "MR. KRANSTEIN-- --YOU HAVE NO IMAGINATION WHATSOEVER." (Doom)
+- 26: Two days later, Doom addresses the United Nations General Assembly with Namor beside him and proposes a single emperor for the planet. The delegates eagerly raise their hands for him; Doom accepts and dismisses Namor.
+  - Quote: "THE ONLY HOPE FOR GLOBAL PEACE IS THE ELECTION OF A SINGLE LEADER FOR THE ENTIRE PLANET--AN EMPEROR OF THE EARTH!" (Doom)
+  - Quote: "I ACCEPT." (Doom)
+- 27: Doom reneges on giving Namor the seas and reveals that the small Psycho-Prism Namor carries enslaves him. Namor cannot throw it away and submits; Doom asks for quarters and accepts the White House.
+  - Quote: "THE BARGAIN WAS STRUCK BECAUSE I NEEDED YOU, NAMOR. THAT NEED NO LONGER EXISTS!" (Doom)
+  - Quote: "WELL, I AM USED TO MORE OPULENT SURROUNDINGS-- --BUT I SUPPOSE SOME SACRIFICES HAVE TO BE MADE..." (Doom)
+- 28: Beneath a huge portrait of Doom, a montage shows his reign's changes: Soviet troops withdraw from Afghanistan, Ethiopia prospers, South Africa ends apartheid, the economy booms, and armies disband. Doom appears only in the portrait.
+  - Quote: "IT IS DOOM'S WILL, AND DOOM KNOWS BEST." (soldier)
+  - Quote: "ARMIES BEGIN TO DISBAND, REMAINING AT SKELETAL LEVELS TO AID IN NATURAL DISASTERS. AND ALL BECAUSE OF ONE MAN... DOOM." (narration)
+- 29: Doom does not appear. Weeks later, Simon Williams emerges from the isolation tank and finds Tony Stark busy redesigning a space shuttle for "the Emperor," leaving Simon confused.
+- 30: Doom does not appear in person; a giant statue of his boot stands in the hall. Wonder Man finds Captain America and the Wasp happily renovating the Avengers compound into the Emperor's winter home.
+- 31: Tigra mentions that the Emperor has ended crime. Wonder Man sees Doom on television at a New York ticker-tape parade and rushes to alert Captain America and the Wasp; they are bewildered, and Cap calls the White House.
+  - Quote: "DOCTOR DOOM HAS SOMEHOW TAKEN OVER NEW YORK CITY! WE'VE GOT TO STOP HIM!" (Wonder Man)
+- 32: In the White House, Doom reflects that his rule has brought peace and prosperity, yet he feels discontent. Captain America reports a complication, and Doom learns that Wonder Man is immune to the Psycho-Prism.
+  - Quote: "THIS ENTIRE PLANET IS UNDER MY ABSOLUTE CONTROL, ITS PEOPLE ARE CONTENT. AND YET, SOMEHOW-- --I FEEL DISCONTENT." (Doom)
+  - Quote: "COULD IT BE THAT THERE IS A RESISTOR TO MY RULE?" (Doom)
+- 33: Doom orders Captain America to contain Wonder Man. The Avengers attack Wonder Man, who knocks Captain America out a window, uses a piano as a shield, and flees.
+  - Quote: "CONTAIN HIM!" (Doom)
+- 34: Doom does not appear. Wonder Man knocks down Iron Man and escapes on Hawkeye's sky-cycle, which the Wasp damages during the chase.
+- 35: Doom does not appear. After a broadcast brands Wonder Man a renegade and an enemy of the Emperor, shoppers attack him in Doom's name. He breaks through the pavement and escapes into a sewer.
+  - Quote: "KILL HIM! FOR THE EMPEROR!" (mob)
+- 36: Doom does not appear. Wonder Man sneaks into a Hollywood movie studio and disguises himself with makeup as an older, mustached man so he can investigate.
+- 37: Days later, Doom walks the White House lawn with Namor while Power Man and the Hulk guard him. He reflects that ruling as an administrator is hollow without challenge, and an aide summons him to a briefing on farm subsidies.
+  - Quote: "THE FIGHT FOR VICTORY IS A NOBLE ONE. BUT OF WHAT WORTH IS VICTORY DEVOID OF CHALLENGE?" (Doom)
+  - Quote: "SOMEHOW, THE DREAM HAS GROWN HOLLOW." (Doom)
+- 38: Doom does not appear. After wandering America's back roads for weeks, the discouraged Simon Williams reaches a remote cabin, where a blind red-haired woman offers him food.
+  - Quote: "I STILL DON'T KNOW HOW, BUT DOCTOR DOOM HAS TAKEN CONTROL OF THE ENTIRE PLANET! AND WHAT'S WORSE, NO ONE SEEMS TO CARE!" (Simon Williams)
+- 39: Doom does not appear. Introducing himself as Hal Canutt, Simon eats with Ellen Barnes. When he criticizes the Emperor's supposed benevolence, Ellen defends the new order and encourages him to use his talents.
+- 40: Doom does not appear. Ellen tells Simon not to waste his talents, citing Mozart. Realizing that his awareness of Doom's control is unique, Simon resolves to try to restore freedom.
+  - Quote: "NO ONE ELSE CAN DO WHAT I CAN. AND EVEN IF I FAIL, I'VE GOT TO TRY." (Simon Williams)
+- 41: Doom does not appear (mentioned only). Wonder Man breaks into the unguarded Avengers' Pacific compound and analyzes a recorded transmission, tracing the filament in Namor's disc to the Purple Man. He concludes Doom is using the Purple Man's power to sap people's wills and decides to act.
+  - Quote: "SOMEHOW, THAT MUST BE THE WAY DOCTOR DOOM GAINED CONTROL OVER EVERYONE!" (Wonder Man)
+- 42: Doom does not appear. After making preparations, Wonder Man blocks Captain America from reaching a communications console to contact the Emperor. Captain America attacks relentlessly with his shield, which ricochets off Wonder Man's head.
+  - Quote: "MOVE OUT OF THE WAY, WONDER MAN! YOU KNOW I HAVE TO GET TO THAT COMMUNICATIONS CONSOLE AND CONTACT THE EMPEROR!" (Captain America)
+- 43: Doom does not appear. Wonder Man sends Captain America's shield back at him to force him out of position, then strikes him. Restraining the struggling captain, who calls him a traitor, Wonder Man enters a computer access code and forces him to watch.
+- 44: Doom appears in archival recordings showing him attacking the Fantastic Four, facing the Avengers, and throttling Captain America. Wonder Man urges Captain America to remember Doom's history, and the captain breaks free of the mental control, resolving to stop Doom.
+  - Quote: "DOCTOR DOOM IS A DICTATOR! A MANIAC GENIUS!" (Wonder Man)
+  - Quote: "GOT... G-GOT TO STOP... ...DOOM." (Captain America)
+- 45: Doom does not appear. Captain America chooses Hawkeye, the Wasp, and Iron Man as strong-willed allies, and vents anger by kicking something. He lures the controlled heroes by claiming that the Emperor wants them to test an accelerated-learning experiment.
+- 46: Doom appears only in rapidly flashing recorded images, interspersed with the Purple Man, shown to Hawkeye, the Wasp, and Tony Stark. The images break their imposed loyalty, and Hawkeye and the Wasp regain awareness of what happened.
+  - Quote: "WE'VE BEEN HAD!" (Hawkeye)
+  - Quote: "I FEEL LIKE I'VE BEEN LIVING IN A DREAM! AND BOY, DOES IT FEEL GREAT TO WAKE UP! THANKS..." (the Wasp)
+- 47: Doom does not appear. Tony Stark hesitates before identifying Doom as their enemy. Captain America rules out contacting Mockingbird, and the five heroes prepare to launch a surprise attack from several angles to destroy the Psycho-Prism.
+  - Quote: "WHY, THAT WAS THE EMPER-- I-I MEAN, DOCTOR DOOM. OUR ENEMY. RIGHT...?" (Tony Stark)
+- 48: Doom does not appear (mentioned only). Hawkeye tried to free his wife Mockingbird, but she contacted Doom before he knocked her out. Captain America insists the team still has a chance despite losing the element of surprise, and the Quinjet takes off.
+  - Quote: "SHE CALLED DOOM." (Hawkeye)
+- 49: In Washington, Doom welcomes the rebellion and rushes back toward Doom Island by helicopter to defend the Psycho-Prism, forbidding Namor to go near the ocean. Though he denies being happy, the challenge makes him feel alive again.
+  - Quote: "AT LAST! A CHALLENGE TO MY AUTHORITY! A REBELLION FOR ME TO SQUASH!" (Doom)
+  - Quote: "BUT WHILE I MAY NO LONGER FEEL LIKE THE MASTER OF ALL I SURVEY, BY GOD AND HEAVEN-- --I DO FEEL ALIVE!" (Doom)
+- 50: Doom does not appear. En route to Doom Island, Iron Man questions whether overthrowing Doom is right, given the peace and prosperity of his reign; the Wasp worries about children Doom has fed. Captain America and Hawkeye defend freedom, and Wonder Man privately accepts responsibility for the outcome.
+  - Quote: "WAR IS AN OBSCENITY, IRON MAN. BUT PEACE SHOULD BE A PEOPLE'S CHOICE, NOT SOME DICTATOR'S WANT. THE PEOPLE OF THE WORLD ARE NO MORE THAN CONTENTED SLAVES." (Captain America)
+- 51: Doom Island's defenses destroy the Quinjet, and Doom's subordinates cheer. Doom, displeased by their premature celebration, sends them to the ground scanners; the Avengers have landed safely and are running toward the base.
+  - Quote: "MY GREATEST FLAW. I SURROUND MYSELF WITH IDIOTS." (Doom)
+  - Quote: "USE THE GROUND SCANNERS, FOOLS! IT WAS A TRICK!" (Doom)
+- 52: Doom does not appear personally. The Avengers charge Doom's giant tanks, war machine, and soldiers. Iron Man takes a direct blast, and another hero suspects that proximity to the Purple Man is making it harder for him to resist.
+  - Quote: "IT'S AS THOUGH BEING SO CLOSE TO THE PURPLE MAN IS MAKING IT TOUGHER FOR HIM TO RESIST!" (Avenger)
+- 53: Doom does not appear personally. Wonder Man smashes through one of Doom's vehicles, and Captain America attacks the soldiers without restraint because they are robots. Hawkeye sends the Wasp off to carry out her part of the plan while he uses concussive arrows against the larger machines.
+- 54: Doom does not appear personally. Hawkeye is caught by one of his own gas arrows as a giant war machine closes in. Iron Man struggles against the lingering view of Hawkeye as an enemy of the Emperor, then recognizes him as a friend and destroys the machine. Wonder Man punches a tank while listing the forces still standing between them and the Psycho-Prism.
+- 55: Wonder Man topples one of Doom's huge tanks as the Avengers press forward. Watching their progress, Doom orders Namor to guard the Psycho-Prism.
+  - Quote: "THEIR PROGRESS IS GREATER THAN I EXPECTED, NAMOR! GO TO THE PSYCHO-PRISM-- --AND PROTECT IT WITH YOUR LIFE!" (Doom)
+- 56: A green-hooded armored figure, apparently Doom, stands in the foreground of the final panel. The Wasp infiltrates through an underwater aeration pipe and follows the faint influence of the Purple Man to the Psycho-Prism. Her bio-stings fail to break the crystal holding the Purple Man; Namor spots her and orders her destroyed, and she turns her fire on the robot guards.
+  - Quote: "--THE PURPLE GUY HIMSELF! THAT GIANT CRYSTAL MUST BE THE PSYCHO-PRISM..." (the Wasp)
+- 57: Doom absent. The Wasp shatters Namor's small control crystal, but he remains under Doom's control near the big prism and captures her as the other Avengers fight their way into the chamber.
+  - Quote: "T-TOO NEAR THE BIG PRISM! HE'S STILL UNDER DOOM'S CONTROL!" (the Wasp)
+- 58: Doom absent. Namor tells the Wasp that the Emperor has forbidden him to return to the sea; she blasts open the underwater window, flooding the chamber, and Captain America hopes the water will restore Namor's will.
+  - Quote: "I...CAN'T...THE EMPEROR HAS FORBIDDEN IT." (Namor)
+- 59: The seawater restores Namor, who proclaims himself the Avenging Son. Watching, Doom considers releasing nerve gas around the prism, but, recalling his tedious duties as Emperor, he hesitates and ultimately withdraws his hand from the button.
+  - Quote: "A PITY. STILL, TO MAINTAIN MY RULE, TO CONTINUE AS I HAVE, IT IS NECESSARY TO..." (Doom)
+  - Quote: "I HAD HOPED TO AVOID USING THE NERVE GAS CANISTERS SET AROUND THE PRISM. ALAS, NAMOR WAS SUCH AN EXEMPLARY SERVANT." (Doom)
+- 60: Doom decides to let fate decide. Namor shatters the Psycho-Prism while the trapped Purple Man cries out in alarm; both are blasted apart by the explosion.
+  - Quote: "PERHAPS IT WOULD BE WISER... ...TO LET FATE DECIDE..." (Doom)
+  - Quote: "DOCTOR DOOM HAS MADE A FOOL OF ME! OF ATLANTIS! OF THE WORLD!" (Namor)
+- 61: Doom appears only in a poster. As the prism's light fades, shocked heroes and people around the world regain their freedom and old conflicts resume: troops return toward Kabul, apartheid reasserts itself in Johannesburg, Los Angeles gang members reject Doom's orders, and a Washington officer orders missiles rearmed.
+  - Quote: "THE PURPLE LIGHT FALTERS, THEN FADES, AS SHARDS OF CRYSTAL CLATTER NOISILY TO THE GROUND." (caption)
+  - Quote: "US? TAKE ORDERS FROM DOOM?" (Los Angeles gang member)
+- 62: Doom absent. On the erupting Doom Island, the Purple Man lies apparently dead in the wreckage, and Namor says the threat of the Psycho-Prism is over. Captain America slips away from the others, hoping to surprise Doom.
+  - Quote: "--BUT AT LEAST THE THREAT OF THE PSYCHO-PRISM CAN NEVER BE REPEATED." (the Wasp)
+- 63: Doom appears on monitors to bid the Avengers farewell, then escapes in a jet shuttle as a blast knocks Captain America back. Captain America suspects Doom gave up too easily; the Avengers share a bittersweet victory, and Namor returns to the sea.
+  - Quote: "FAREWELL, AVENGERS! YOU HAVE WON...FOR NOW!" (Doom)
+  - Quote: "DOOM GAVE UP TOO EASILY. THERE MUST HAVE BEEN FACTORS WE DON'T KNOW ABOUT. AND PERHAPS... ...WE NEVER WILL." (Captain America)
+- 64: Doom absent. Flying away from the erupting island, the Avengers hear that wars and international blame have resumed and that Russia accuses the United States of masterminding Doom's takeover. Captain America values restored freedom, while Hawkeye says the Avengers must live forever with the uncertainty of whether they did humanity a great favor or great harm.
+  - Quote: "THE WORLD ISN'T PERFECT, HAWKEYE. BUT PEOPLE ARE FREE TO MAKE THEIR OWN CHOICES--AND THAT'S THE WAY IT SHOULD BE." (Captain America)
+  - Quote: "WE'VE DONE HUMANKIND THE GREATEST FAVOR IN HISTORY--OR WE'VE DONE IT THE GREATEST DAMAGE." (Hawkeye)
