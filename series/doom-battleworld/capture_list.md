@@ -104,9 +104,9 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
-- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 968
-- **On-box verified / locked pages:** 717 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
-- **Total beats still needing Marvel Comics App capture:** 251 (0 in sections 1–8 + 251 across the remaining issue sections below)
+- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 960
+- **On-box verified / locked pages:** 726 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
+- **Total beats still needing Marvel Comics App capture:** 234 (0 in sections 1–8 + 234 across the remaining issue sections below)
 - **Ep 1 continuity lock:** All 31 requests in sections 1–8 above remain untouched and unrenumbered.
 
 ### Capture Summary by Episode
@@ -120,7 +120,7 @@ All 31 capture requests in sections 1–8 are preserved.
 | 05 | Origin Episode 5 | fully narrated | 82 | 12 | 70 |
 | 06 | Origin Episode 6 | fully narrated | 51 | 51 | 0 |
 | 07 | Origin Episode 7 | fully narrated | 38 | 4 | 34 |
-| 08 | Origin Episode 8 | partially narrated | 63 | 12 | 51 |
+| 08 | Origin Episode 8 | fully narrated | 55 | 21 | 34 |
 | 09 | Origin Episode 9 | fully narrated | 98 | 98 | 0 |
 | 10 | Origin Episode 10 (origin finale) | fully narrated | 79 | 79 | 0 |
 | 11 | Episode 11 (Side Quest) | fully narrated | 70 | 13 | 57 |
@@ -334,26 +334,23 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #600
   - **Origin Episode 7, Beat 037** (Chapter 5: The Hammer Falls — Escaping Hell) — new: YOUNG_VALERIA_PANEL — Young Valeria Richards — framing: panel_crop — page: TBD_PAGE_PASS
 
-## 62. Fantastic Four (1961) #611 (18 beats)
+## 62. Fantastic Four (1961) #611 (15 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #611
   - **Origin Episode 8, Beat 001** (Cold Open) — Fantastic Four (1961) #611, page 8 — DOOMWORLD_CREATION_PANEL — Doom seated above his kingdom; a swarm of creatures attacks him below — framing: pan — ON BOX
-  - **Origin Episode 8, Beat 041** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: CELESTIALS_CONFRONT_PANEL — Doom and the Future Foundation facing the Celestials — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 042** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: CELESTIALS_BRIDGE_STAND_PANEL — Doctor Doom stepping alone toward the towering golden Mad Celestials at the threshold of the Bridge — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 043** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOM_SACRIFICE_PANEL — Doom offering to hold off the Celestials — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 044** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: VALERIA_CONFESSES_PANEL — Valeria confessing to Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 045** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: VALERIA_WHISPERS_PANEL — Valeria whispering to Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 046** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOM_ADMITS_PANEL — Doom facing the Celestials alone — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 047** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOM_FALLS_PANEL — Doom struck down by the Celestials — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 048** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOM_STRUCK_DOWN_PANEL — Blinding Celestial fire engulfing Doctor Doom as the portal seals behind Valeria — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 050** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: GAUNTLETS_GIFT_PANEL — Doom finding Valeria's gift of Infinity Gauntlets and alternate Dooms — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 051** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: PARLIAMENT_OF_DOOM_PANEL — Doctor Doom presiding over a hall of lobotomized alternate Dooms with two Infinity Gauntlets — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 053** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOMWORLD_CREATED_PANEL — Doom creating Doomworld — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 054** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOMWORLD_CREATION_PANEL — Doctor Doom reshaping an empty universe into a sprawling realm of castles and magic — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 056** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOMWORLD_PRIESTS_PANEL — The high priests of Doomworld imprisoning Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 057** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOM_IMPRISONED_PANEL — Doom's own high priests of science and professors of magic chaining their creator in a dark dungeon — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 058** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: OLDER_VALERIA_PANEL — The older alternate Valeria recruiting Reed — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 059** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: DOOM_LEGION_PANEL — The legion of alternate Dooms saving the escape — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 8, Beat 060** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611) — new: VALERIA_THANKS_PANEL — Valeria asking Doom to say thank you — framing: zoom — page: TBD_PAGE_PASS
+  - **Origin Episode 8, Beat 041** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 3 — INFINITY_GAUNTLETS_PANEL — Doom sits above the ruined chamber while the Parliament of Doom raises its fists — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp
+  - **Origin Episode 8, Beat 042** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 3 — VALERIA_WHISPERS_PANEL — Bottom-left inset: a blonde woman whispers to Doom to stay alive and mentions a secret gift — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp
+  - **Origin Episode 8, Beat 043** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 3 — GAUNTLETS_GIFT_PANEL — Bottom panels: Doom rises and holds up a gem-studded gauntlet among cheering alternate Dooms — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp
+  - **Origin Episode 8, Beat 044** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 5 — DOOMWORLD_CREATED_PANEL — Upper panel: Doom floats in a gray void with green energy glowing from his hand — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_PANEL_p05.webp
+  - **Origin Episode 8, Beat 045** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 5 — DOOMWORLD_PANEL — Lower panel: a vast explosion radiates around Doom's silhouette — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_PANEL_p05.webp
+  - **Origin Episode 8, Beat 046** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 8 — DOOMWORLD_CREATION_PANEL — Upper panel: Doom enthroned above a long staircase; lower panel: monsters swarm him — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_CREATION_PANEL_p08.webp
+  - **Origin Episode 8, Beat 047** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 11 — OLDER_VALERIA_PANEL — Reed, Sue, Valeria, and Nathaniel Richards stand before a glowing portal in the snowy ruins — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/OLDER_VALERIA_PANEL_p11.webp
+  - **Origin Episode 8, Beat 048** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 15 — DOOMWORLD_REVOLT_PANEL — Close-up of Doom's cracked mask and battered armor — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp
+  - **Origin Episode 8, Beat 049** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 15 — DOOMWORLD_PRIESTS_PANEL — Close-up of Doom's cracked mask as his captors ask if he will beg — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp
+  - **Origin Episode 8, Beat 050** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 15 — DOOM_IMPRISONED_PANEL — Sue, Nathaniel Richards, and Reed carry Doom away while the six rulers remain on the stairs — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp
+  - **Origin Episode 8, Beat 051** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 19 — DOOM_LEGION_PANEL — A crowd chanting Doom's name swarms the leviathan and saves the escaping group. — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/DOOM_LEGION_PANEL_p19.webp
+  - **Origin Episode 8, Beat 052** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 21 — VALERIA_THANKS_PANEL — Valeria leans close to Doom and tells him to say thank you. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
+  - **Origin Episode 8, Beat 053** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 21 — MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
+  - **Origin Episode 8, Beat 054** (Chapter 7: Infinity Gauntlets and Doomworld) — Fantastic Four (1961) #611, page 21 — EVEN_RICHARDS_PANEL — Bottom panels: close-up of Doom saying the debt is settled, then Reed smiling and telling Victor it is time to go home. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
 
 ## 63. Fantastic Four (1998) #54 (10 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #54
@@ -607,7 +604,7 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## 98. New Avengers (2013) #6 (25 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #6
-  - **Origin Episode 8, Beat 063** (Handoff to Origin Episode 9) — new: LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria — framing: zoom — page: TBD_PAGE_PASS
+  - **Origin Episode 8, Beat 055** (Handoff to Origin Episode 9) — new: LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 9, Beat 001** (Cold Open) — new: LATVERIA_BLUE_PLANET_PANEL — Large upper panel: Latverian castle beneath an enormous dark blue planet — framing: pan — page: 9 — ON BOX
   - **Origin Episode 9, Beat 002** (Cold Open) — new: BRONZE_SOLDIERS_PANEL — Large bottom panel: bronze-armored soldiers leaping over the castle walls — framing: panel_crop — page: 10 — ON BOX
   - **Origin Episode 9, Beat 003** (Cold Open) — old b104: YELLOW_STREAKS_PANEL — Middle panel: yellow streaks crossing the sky beside the dark planet — framing: panel_crop — page: 14 — ON BOX
@@ -760,7 +757,7 @@ No outstanding recapture requests from this review.
 - **Origin Episode 1, Beat 039** (old b013) — Books of Doom (2005) #1, page 18 — SORCERY_STUDY_PANEL — Top panel: young Victor works on a device at his workbench while describing his attempt to combine science and magic — ON BOX: `../ep01_doom/pages/books-of-doom-2005-01/FREEZE_GRENADE_PANEL_p18.webp` (relative to `origin01_doom/`)
 - **Origin Episode 1, Beat 085** (old b029) — Books of Doom (2005) #6, page 16 — NEW_CAPITAL_MARKET_PANEL — Second row, right panel: Latverian citizens shop at a market in the new capital — ON BOX: `../ep01_doom/pages/books-of-doom-2005-06/CROWN_OF_LATVERIA_PANEL_p16.webp` (relative to `origin01_doom/`)
 - **Origin Episode 1, Beat 101** (old b035) — Fantastic Four (1961) #6, page 10 — NAMOR_ATTACK_PANEL — Top-right panel: Namor tells Doom, "I...I... I cannot harm the girl! But I will aid you in defeating the others!" Verified in the viewer. — ON BOX: `../ep01_doom/pages/fantastic-four-1961-006/NAMOR_ATTACK_PANEL_p10.webp` (relative to `origin01_doom/`)
-- **Origin Episode 8, Beat 049** (old b100) — Fantastic Four (1961) #611, page 3 — INFINITY_GAUNTLETS_PANEL — After surviving the Mad Celestials, Doom sits enthroned among alternate Dooms chanting his name; bottom panels show him examining the two Infinity Gauntlets. The Celestials themselves are not shown. — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp` (relative to `origin08_doomworld/`)
+- **Origin Episode 8, Beat 041** (old b100) — Fantastic Four (1961) #611, page 3 — INFINITY_GAUNTLETS_PANEL — Doom sits above the ruined chamber while the Parliament of Doom raises its fists — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp` (relative to `origin08_doomworld/`)
 
 ## Replacement Pages Needing Capture
 
@@ -768,11 +765,11 @@ No outstanding recapture requests from this review.
 
 ## Replacement Pages Already on Box
 
-- **Origin Episode 8, Beat 061** (old b085) — Fantastic Four (1961) #611, page 21 — MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp` (relative to `origin08_doomworld/`)
+- **Origin Episode 8, Beat 053** (old b085) — Fantastic Four (1961) #611, page 21 — MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp` (relative to `origin08_doomworld/`)
 - **Origin Episode 8, Beat 019** (old b099) — Fantastic Four (1961) #258, page 12 — BOTTOM_LEFT_PANEL — Young Kristoff in a red robe stands beside seated Doom in Doom's library — ON BOX: `../ep01_doom/pages/fantastic-four-1961-258/KRISTOFF_WARD_PANEL_p12.webp` (relative to `origin08_doomworld/`)
-- **Origin Episode 8, Beat 052** (old b101) — Fantastic Four (1961) #611, page 5 — DOOMWORLD_PANEL — Doom creates a new universe in a huge burst of light — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_PANEL_p05.webp` (relative to `origin08_doomworld/`)
-- **Origin Episode 8, Beat 055** (old b102) — Fantastic Four (1961) #611, page 15 — DOOMWORLD_REVOLT_PANEL — Doom bound in his prison after the people of Doomworld defeated him — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp` (relative to `origin08_doomworld/`)
-- **Origin Episode 8, Beat 062** (old b103) — Fantastic Four (1961) #611, page 21 — EVEN_RICHARDS_PANEL — After his rescue, Doom greets Reed Richards while Valeria stands with Reed — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp` (relative to `origin08_doomworld/`)
+- **Origin Episode 8, Beat 045** (old b101) — Fantastic Four (1961) #611, page 5 — DOOMWORLD_PANEL — Doom creates a new universe in a huge burst of light — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_PANEL_p05.webp` (relative to `origin08_doomworld/`)
+- **Origin Episode 8, Beat 048** (old b102) — Fantastic Four (1961) #611, page 15 — DOOMWORLD_REVOLT_PANEL — Close-up of Doom's cracked mask and battered armor — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp` (relative to `origin08_doomworld/`)
+- **Origin Episode 8, Beat 054** (old b103) — Fantastic Four (1961) #611, page 21 — EVEN_RICHARDS_PANEL — After his rescue, Doom greets Reed Richards while Valeria stands with Reed — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp` (relative to `origin08_doomworld/`)
 
 ## Appendix: Trimmed Fallback for Origin Episode 10
 
