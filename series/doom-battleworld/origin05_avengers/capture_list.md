@@ -1,138 +1,96 @@
 # Origin Episode 5 Capture List — Doctor Doom vs the Avengers
 
 - **Status:** fully narrated
-- **Total beats:** 82 (previously 41)
-- **Needs capture:** 70 (+34 newly appended)
-- **On box:** 12
-- **One page per beat:** Every beat below needs one captured page from marvelcomicsapp.com. Existing capture requests preserved; new beats appended.
+- **Total beats:** 68
+- **On box:** 68
+- **Needs capture:** 0
+- **One page per beat:** Every beat uses one page from marvelcomicsapp.com.
+- Avengers (1999) #1 1/2 is listed on the app as Avengers (1963) #1.5.
+- Dropped old beats with no reviewed page: 007, 018-025, 037, 042, 045, 059, 081.
 
-## Marvel Graphic Novel #27: Emperor Doom (1987) (14 beats)
-  - **Beat 001** (Cold Open) [existing]: EMPEROR_DOOM_GLOBE_PANEL — Doctor Doom towering over a conquered Earth as the Avengers kneel — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 002** (Cold Open) [appended]: AVENGERS_KNEEL_PANEL — Captain America, Iron Man, and the Avengers bowing silently before Doctor Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 064** (Chapter 5: Emperor Doom — Conquering Earth) [appended]: PURPLE_MAN_CAPTURED_PANEL — Zebediah Killgrave, the Purple Man, bound inside Doom's gleaming steel containment chamber — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 066** (Chapter 5: Emperor Doom — Conquering Earth) [appended]: DOOM_RESISTS_KILLGRAVE_PANEL — Maskless Doctor Doom staring down Killgrave at point-blank range, shrugging off his mind control — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 067** (Chapter 5: Emperor Doom — Conquering Earth) [appended]: NAMOR_LIEUTENANT_PANEL — Namor standing beside Doctor Doom inside his island citadel as the Psycho-Prism hums — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 069** (Chapter 5: Emperor Doom — Conquering Earth) [appended]: PRISM_BROADCAST_PANEL — A blinding violet wave sweeping outward from Doom's island satellite across the entire Earth — framing: full_page — page: TBD_PAGE_PASS
-  - **Beat 071** (Chapter 5: Emperor Doom — Conquering Earth) [appended]: UTOPIA_UNDER_DOOM_PANEL — Peaceful cities across Earth dismantling weapons, ending famine, and raising emerald banners of Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 072** (Chapter 5: Emperor Doom — Conquering Earth) [appended]: DOOM_BORED_THRONE_PANEL — Emperor Doom slumped silently on his global throne, staring at peace reports with hollow dissatisfaction — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 074** (Chapter 6: The Price of a Free World) [appended]: WONDER_MAN_WAKES_PANEL — Simon Williams stepping out of a sealed isolation chamber into a strangely obedient world — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 075** (Chapter 6: The Price of a Free World) [appended]: WONDER_MAN_FREES_AVENGERS_PANEL — Wonder Man breaking Captain America, Wasp, and Hawkeye free from Doom's conditioning — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 076** (Chapter 6: The Price of a Free World) [appended]: NAMOR_TURNS_PANEL — Namor clashing furiously with Doom's forces after realizing Victor betrayed their terms — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 078** (Chapter 6: The Price of a Free World) [appended]: DOOM_LETS_PRISM_FALL_PANEL — Doctor Doom standing calmly with folded arms as the Psycho-Prism shatters in blinding light — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 080** (Chapter 6: The Price of a Free World) [appended]: AVENGERS_DOUBT_PANEL — Captain America and the Avengers staring grimly at news reports of wars and riots resuming across Earth — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 081** (Chapter 6: The Price of a Free World) [existing]: DOOM_ALONE_PANEL — Doom alone after the fall of his empire — framing: zoom — page: TBD_PAGE_PASS
+- **Beat 001** (Cold Open): Marvel Graphic Novel #27: Emperor Doom (1987), page 26 — EMPEROR_DOOM_GLOBE_PANEL — Doom accepts the position of Emperor of the Earth at the United Nations; no kneeling Avengers are shown. — framing: zoom — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/UN_PANEL_p26.webp
+- **Beat 002** (Cold Open): Marvel Graphic Novel #27: Emperor Doom (1987), page 25 — AVENGERS_KNEEL_PANEL — Captain America and the Avengers fall under Doom's control and docilely leave; they do not bow, and Iron Man is not shown. — framing: pan — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/AVENGERS_KNEEL_PANEL_p25.webp
+- **Beat 003** (Chapter 1: Major Bowman and the First Avengers Trap): Avengers (1963) #1.5, page 4 — AVENGERS_DEBUT_PANEL — Top-left: televised Avengers press conference. — framing: panel_crop — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/AVENGERS_DEBUT_PANEL_p04.webp
+- **Beat 004** (Chapter 1: Major Bowman and the First Avengers Trap): Avengers (1963) #1.5, page 4 — TV_DEBUT_PANEL — Doom destroys the television showing the Avengers. — framing: zoom — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/AVENGERS_DEBUT_PANEL_p04.webp
+- **Beat 005** (Chapter 1: Major Bowman and the First Avengers Trap): Avengers (1963) #1.5, page 5 — MAJOR_BOWMAN_PANEL — Major Bowman with the Avengers; he arrives to see them on page 4. — framing: panel_crop — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/MAJOR_BOWMAN_PANEL_p05.webp
+- **Beat 006** (Chapter 1: Major Bowman and the First Avengers Trap): Fantastic Four (1961) #17, page 10 — FLYING_FORTRESS_PANEL — Bottom panel: Doctor Doom's floating laboratory. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-017/FLYING_FORTRESS_PANEL_p10.webp
+- **Beat 007** (Chapter 1: Major Bowman and the First Avengers Trap): Avengers (1963) #1.5, page 11 — AVENGERS_BOARDING_PANEL — Avengers moving through the interior of the vessel. — framing: panel_crop — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/AVENGERS_BOARDING_PANEL_p11.webp
+- **Beat 008** (Chapter 1: Major Bowman and the First Avengers Trap): Avengers (1963) #1.5, page 15 — BOWMAN_REVEALED_PANEL — Top and middle: Major Bowman disguised robot reveals Doom. — framing: panel_crop — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/BOWMAN_REVEALED_PANEL_p15.webp
+- **Beat 009** (Chapter 1: Major Bowman and the First Avengers Trap): Avengers (1963) #1.5, page 15 — MAJOR_BOWMAN_UNMASK_PANEL — Top row: Doom removes the Bowman disguise, revealing his metal mask. — framing: panel_crop — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/BOWMAN_REVEALED_PANEL_p15.webp
+- **Beat 010** (Chapter 1: Major Bowman and the First Avengers Trap): Avengers (1963) #1.5, page 22 — HULK_DOOMBOT_PANEL — Hulk strikes Doom, revealing a robot. — framing: panel_crop — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/HULK_DOOMBOT_PANEL_p22.webp
+- **Beat 011** (Chapter 1: Major Bowman and the First Avengers Trap): Avengers (1963) #1.5, page 22 — HULK_SMASH_DOOMBOT_PANEL — Hulk strikes Doom and holds the severed robot head; no sparking chassis shown. — framing: panel_crop — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/HULK_DOOMBOT_PANEL_p22.webp
+- **Beat 012** (Chapter 1: Major Bowman and the First Avengers Trap): Avengers (1963) #1.5, page 24 — FORTRESS_EXPLODES_PANEL — Avengers escaping the exploding airship. — framing: pan — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/FORTRESS_EXPLODES_PANEL_p24.webp
+- **Beat 013** (Chapter 1: Major Bowman and the First Avengers Trap): Avengers (1963) #1.5, page 24 — FORTRESS_EXPLOSION_PANEL — Avengers clear of the exploding airship; heroes fill the foreground. — framing: panel_crop — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/FORTRESS_EXPLODES_PANEL_p24.webp
+- **Beat 014** (Chapter 2: The Neuro-Gas Conquest): Super-Villain Team-Up (1975) #14, page 6 — MAGNETO_CASTLE_DOOM_PANEL — Magneto and Doctor Doom talking inside Doom's castle. — framing: panel_crop — ON BOX: ../ep01_doom/pages/super-villain-team-up-1975-14/MAGNETO_CASTLE_DOOM_PANEL_p06.webp
+- **Beat 015** (Chapter 2: The Neuro-Gas Conquest): Super-Villain Team-Up (1975) #14, page 8 — MAGNETO_DOOM_PANEL — Magneto challenges Doom over his goal of global rule; Magneto first approaches him on page 6. — framing: panel_crop — ON BOX: ../ep01_doom/pages/super-villain-team-up-1975-14/MAGNETO_DOOM_PANEL_p08.webp
+- **Beat 016** (Chapter 2: The Neuro-Gas Conquest): Super-Villain Team-Up (1975) #14, page 8 — NEURO_GAS_PANEL — Doom reveals his neuro-canisters as Magneto falls under his control. — framing: zoom — ON BOX: ../ep01_doom/pages/super-villain-team-up-1975-14/MAGNETO_DOOM_PANEL_p08.webp
+- **Beat 017** (Chapter 2: The Neuro-Gas Conquest): The Champions (1975) #16, page 13 — CHAMPIONS_CHARGE_PANEL — Champions fighting Doom's controlled forces outside the White House; not the entire team charging together. — framing: pan — ON BOX: ../ep01_doom/pages/champions-1975-16/CHAMPIONS_CHARGE_PANEL_p13.webp
+- **Beat 018** (Chapter 2: The Neuro-Gas Conquest): The Champions (1975) #16, page 16 — GHOST_RIDER_PANEL — Middle row: Ghost Rider sets Doom ablaze with hellfire. — framing: panel_crop — ON BOX: ../ep01_doom/pages/champions-1975-16/GHOST_RIDER_PANEL_p16.webp
+- **Beat 019** (Chapter 2: The Neuro-Gas Conquest): The Champions (1975) #16, page 16 — GHOST_RIDER_HELLFIRE_PANEL — Middle row: Doom's mask engulfed in hellfire. — framing: panel_crop — ON BOX: ../ep01_doom/pages/champions-1975-16/GHOST_RIDER_PANEL_p16.webp
+- **Beat 020** (Chapter 2: The Neuro-Gas Conquest): The Champions (1975) #16, page 17 — DOOM_IMMOBILE_PANEL — Top-left: Doom replaces his mask after inhaling his own neuro-gas. — framing: panel_crop — ON BOX: ../ep01_doom/pages/champions-1975-16/DOOM_IMMOBILE_PANEL_p17.webp
+- **Beat 021** (Chapter 2: The Neuro-Gas Conquest): The Champions (1975) #16, page 17 — DOOM_PARALYZED_GAS_PANEL — Doom appears blank after inhaling neuro-gas; the page does not explicitly say he is waiting for his own orders. — framing: zoom — ON BOX: ../ep01_doom/pages/champions-1975-16/DOOM_IMMOBILE_PANEL_p17.webp
+- **Beat 022** (Chapter 3: The Venom Bomb and the Time-Trap): Mighty Avengers (2007) #8, page 4 — SYMBIOTE_INVASION_PANEL — Symbiote-infected people swarm a New York street. — framing: pan — ON BOX: ../ep01_doom/pages/mighty-avengers-2007-008/SYMBIOTE_INVASION_PANEL_p04.webp
+- **Beat 023** (Chapter 3: The Venom Bomb and the Time-Trap): Mighty Avengers (2007) #8, page 9 — VENOM_BOMB_MANHATTAN_PANEL — Symbiotes spread through New York City; the initial rain of symbiotes is not shown. — framing: panel_crop — ON BOX: ../ep01_doom/pages/mighty-avengers-2007-008/VENOM_BOMB_MANHATTAN_PANEL_p09.webp
+- **Beat 024** (Chapter 3: The Venom Bomb and the Time-Trap): Mighty Avengers (2007) #8, page 17 — WASP_GIANT_PANEL — Avengers battling a crowd of symbiote-infected New Yorkers. — framing: pan — ON BOX: ../ep01_doom/pages/mighty-avengers-2007-008/WASP_GIANT_PANEL_p17.webp
+- **Beat 025** (Chapter 3: The Venom Bomb and the Time-Trap): Mighty Avengers (2007) #8, page 22 — AVENGERS_INVADE_PANEL — Avengers and military aircraft head toward Latveria. — framing: pan — ON BOX: ../ep01_doom/pages/mighty-avengers-2007-008/AVENGERS_INVADE_PANEL_p22.webp
+- **Beat 026** (Chapter 3: The Venom Bomb and the Time-Trap): Mighty Avengers (2007) #9, page 7 — AVENGERS_INVADE_LATVERIA_PANEL — The Avengers and an air force approach Castle Doom. — framing: panel_crop — ON BOX: ../ep01_doom/pages/mighty-avengers-2007-009/AVENGERS_INVADE_LATVERIA_PANEL_p07.webp
+- **Beat 027** (Chapter 3: The Venom Bomb and the Time-Trap): Mighty Avengers (2007) #9, page 10 — CASTLE_DOOM_BATTLE_PANEL — Ares, Ms. Marvel, and the Avengers battle Doom's robotic army at the castle walls; not clearly inside the fortress. — framing: panel_crop — ON BOX: ../ep01_doom/pages/mighty-avengers-2007-009/CASTLE_DOOM_BATTLE_PANEL_p10.webp
+- **Beat 028** (Chapter 3: The Venom Bomb and the Time-Trap): Mighty Avengers (2007) #10, page 8 — PAST_NEW_YORK_PANEL — Iron Man and Doctor Doom realize they are in the past after the time-platform accident. — framing: pan — ON BOX: ../ep01_doom/pages/mighty-avengers-2007-010/PAST_NEW_YORK_PANEL_p08.webp
+- **Beat 029** (Chapter 3: The Venom Bomb and the Time-Trap): Mighty Avengers (2007) #10, page 17 — BAXTER_BUILDING_HEIST_PANEL — Iron Man and Doom move through the building toward the time platform. — framing: panel_crop — ON BOX: ../ep01_doom/pages/mighty-avengers-2007-010/BAXTER_BUILDING_HEIST_PANEL_p17.webp
+- **Beat 030** (Chapter 3: The Venom Bomb and the Time-Trap): Mighty Avengers (2007) #10, page 18 — BAXTER_TIME_MACHINE_PANEL — Iron Man, the Sentry, and Doom activate the time platform to return. — framing: panel_crop — ON BOX: ../ep01_doom/pages/mighty-avengers-2007-010/BAXTER_TIME_MACHINE_PANEL_p18.webp
+- **Beat 031** (Chapter 3: The Venom Bomb and the Time-Trap): Mighty Avengers (2007) #11, page 20 — DOOM_CUSTODY_PANEL — News report aboard the S.H.I.E.L.D. Helicarrier announcing Doom was taken into custody; the arrest itself is not shown. — framing: panel_crop — ON BOX: ../ep01_doom/pages/mighty-avengers-2007-011/DOOM_CUSTODY_PANEL_p20.webp
+- **Beat 032** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #200, page 2 — DOOM_CLONE_PANEL — Doom laments being forced to slay his own clone while holding its body. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1961-200/DOOM_CLONE_PANEL_p02.webp
+- **Beat 033** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #200, page 2 — CLONE_BETRAYAL_PANEL — Doom holds the remains of his clone. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-200/DOOM_CLONE_PANEL_p02.webp
+- **Beat 034** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #200, page 7 — VORTEX_PANEL — Artificial tornado sweeps through Latveria as Doom watches. — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1961-200/VORTEX_PANEL_p07.webp
+- **Beat 035** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #200, page 28 — UN_STATUE_PANEL — Doom's statue controls the United Nations delegates. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-200/UN_STATUE_PANEL_p28.webp
+- **Beat 036** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #200, page 31 — REED_VS_DOOM_FISTFIGHT_PANEL — Reed and Doom exchange blows after Doom's armor loses power. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-200/REED_VS_DOOM_FISTFIGHT_PANEL_p31.webp
+- **Beat 037** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #200, page 33 — MIRROR_ROOM_PANEL — Unmasked Doom recoils from countless reflections of his face. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1961-200/MIRROR_ROOM_PANEL_p33.webp
+- **Beat 038** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #200, page 33 — MASKLESS_DOOM_SCREAM_PANEL — Doom recoils in agony from the multiplied reflections of his scarred face. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1961-200/MIRROR_ROOM_PANEL_p33.webp
+- **Beat 039** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #200, page 35 — DOOM_DEFEATED_PANEL — Zorba takes leadership of Latveria with the Fantastic Four. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-200/DOOM_DEFEATED_PANEL_p35.webp
+- **Beat 040** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #200, page 35 — ZORBA_EPILOGUE_PANEL — Zorba announces Latveria is free and will hold elections. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-200/DOOM_DEFEATED_PANEL_p35.webp
+- **Beat 041** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #247, page 5 — KRISTOFF_MOTHER_PANEL — Kristoff and his mother kneel before Doctor Doom in the street. — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1961-247/KRISTOFF_MOTHER_PANEL_p05.webp
+- **Beat 042** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #247, page 5 — MOTHER_PLEA_PANEL — Kristoff's mother pleads with Doom and kneels before him in the street. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-247/KRISTOFF_MOTHER_PANEL_p05.webp
+- **Beat 043** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #247, page 8 — ZORBA_TYRANNY_PANEL — Poverty and hunger under Zorba, followed by martial law and robotic police. — framing: pan — ON BOX: ../ep01_doom/pages/fantastic-four-1961-247/ZORBA_TYRANNY_PANEL_p08.webp
+- **Beat 044** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #247, page 9 — MOTHER_KILLED_PANEL — Zorba's robot strikes Kristoff's mother; Doom holds her body. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-247/MOTHER_KILLED_PANEL_p09.webp
+- **Beat 045** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #247, page 9 — DOOM_RAGE_OVER_MOTHER_PANEL — Doom cradles the slain woman after the robot attack; Kristoff cries for his mother. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1961-247/MOTHER_KILLED_PANEL_p09.webp
+- **Beat 046** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #247, page 21 — ZORBA_CONFRONTATION_PANEL — Doom overpowers Zorba. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1961-247/ZORBA_CONFRONTATION_PANEL_p21.webp
+- **Beat 047** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #258, page 12 — KRISTOFF_WARD_PANEL — Young Kristoff visits Doom, his guardian, in the castle. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-258/KRISTOFF_WARD_PANEL_p12.webp
+- **Beat 048** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #258, page 12 — KRISTOFF_PANEL — Doom sits with young Kristoff and discusses his plans. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1961-258/KRISTOFF_WARD_PANEL_p12.webp
+- **Beat 049** (Chapter 4: The Lost Throne and Kristoff Vernard): Fantastic Four (1961) #258, page 12 — KRISTOFF_TRAINING_PANEL — Kristoff tells Doom he has been reading about Magneto while Doom questions him; no literal lesson is shown. — framing: panel_crop — ON BOX: ../ep01_doom/pages/fantastic-four-1961-258/KRISTOFF_WARD_PANEL_p12.webp
+- **Beat 050** (Chapter 5: Emperor Doom — Conquering Earth): Marvel Graphic Novel #27: Emperor Doom (1987), page 7 — PSYCHO_PRISM_PANEL — Doom shows Namor the Psycho-Prism. — framing: pan — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/PSYCHO_PRISM_PANEL_p07.webp
+- **Beat 051** (Chapter 5: Emperor Doom — Conquering Earth): Marvel Graphic Novel #27: Emperor Doom (1987), page 9 — NAMOR_LIEUTENANT_PANEL — Namor stands with Doom in his citadel beside a model of Earth; the main Psycho-Prism is not shown. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/NAMOR_LIEUTENANT_PANEL_p09.webp
+- **Beat 052** (Chapter 5: Emperor Doom — Conquering Earth): Marvel Graphic Novel #27: Emperor Doom (1987), page 19 — PURPLE_MAN_CAPTURED_PANEL — Purple Man is bound inside Doom's containment chamber. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/PURPLE_MAN_PANEL_p19.webp
+- **Beat 053** (Chapter 5: Emperor Doom — Conquering Earth): Marvel Graphic Novel #27: Emperor Doom (1987), page 19 — PURPLE_MAN_PANEL — Doom removes his mask before the imprisoned Purple Man. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/PURPLE_MAN_PANEL_p19.webp
+- **Beat 054** (Chapter 5: Emperor Doom — Conquering Earth): Marvel Graphic Novel #27: Emperor Doom (1987), page 19 — DOOM_RESISTS_KILLGRAVE_PANEL — Doom, with his face uncovered, resists Killgrave's commands at close range. — framing: zoom — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/PURPLE_MAN_PANEL_p19.webp
+- **Beat 055** (Chapter 5: Emperor Doom — Conquering Earth): Marvel Graphic Novel #27: Emperor Doom (1987), page 24 — ACTIVATION_PANEL — Doom activates the Psycho-Prism before the Avengers. — framing: zoom — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/ACTIVATION_PANEL_p24.webp
+- **Beat 056** (Chapter 5: Emperor Doom — Conquering Earth): Marvel Graphic Novel #27: Emperor Doom (1987), page 25 — PRISM_BROADCAST_PANEL — The Psycho-Prism erupts with purple energy that spreads across the globe as the Avengers depart. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/AVENGERS_KNEEL_PANEL_p25.webp
+- **Beat 057** (Chapter 5: Emperor Doom — Conquering Earth): Marvel Graphic Novel #27: Emperor Doom (1987), page 26 — UN_PANEL — Doom addresses the United Nations and is acclaimed Emperor of the Earth. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/UN_PANEL_p26.webp
+- **Beat 058** (Chapter 5: Emperor Doom — Conquering Earth): Marvel Graphic Novel #27: Emperor Doom (1987), page 28 — UTOPIA_UNDER_DOOM_PANEL — Soldiers surrender their weapons; people harvest food and travel peacefully under Doom. — framing: pan — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/UTOPIA_UNDER_DOOM_PANEL_p28.webp
+- **Beat 059** (Chapter 5: Emperor Doom — Conquering Earth): Marvel Graphic Novel #27: Emperor Doom (1987), page 29 — WONDER_MAN_WAKES_PANEL — Simon Williams emerges from the isolation tank and learns that an emperor now rules. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/WONDER_MAN_WAKES_PANEL_p29.webp
+- **Beat 060** (Chapter 5: Emperor Doom — Conquering Earth): Marvel Graphic Novel #27: Emperor Doom (1987), page 30 — WONDER_MAN_PANEL — Wonder Man returns to the Avengers and discovers their submission to Doom. — framing: pan — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/WONDER_MAN_PANEL_p30.webp
+- **Beat 061** (Chapter 5: Emperor Doom — Conquering Earth): Marvel Graphic Novel #27: Emperor Doom (1987), page 32 — DOOM_BORED_THRONE_PANEL — Emperor Doom sits on his throne reviewing reports of world peace and feels discontent. — framing: zoom — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/EMPEROR_DOOM_PANEL_p32.webp
+- **Beat 062** (Chapter 6: The Price of a Free World): Marvel Graphic Novel #27: Emperor Doom (1987), page 44 — WONDER_MAN_FREES_AVENGERS_PANEL — Wonder Man uses an electric shock to free Captain America from Doom's conditioning. — framing: pan — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/WONDER_MAN_FREES_AVENGERS_PANEL_p44.webp
+- **Beat 063** (Chapter 6: The Price of a Free World): Marvel Graphic Novel #27: Emperor Doom (1987), page 57 — NAMOR_TURNS_PANEL — Namor attacks Doom's guards after learning of Doom's betrayal. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/NAMOR_TURNS_PANEL_p57.webp
+- **Beat 064** (Chapter 6: The Price of a Free World): Marvel Graphic Novel #27: Emperor Doom (1987), page 60 — NAMOR_DESTROYS_PRISM_PANEL — Namor smashes the Psycho-Prism. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/NAMOR_DESTROYS_PRISM_PANEL_p60.webp
+- **Beat 065** (Chapter 6: The Price of a Free World): Marvel Graphic Novel #27: Emperor Doom (1987), page 60 — DOOM_LETS_PRISM_FALL_PANEL — Doom watches the Psycho-Prism shatter; folded arms are not clearly shown. — framing: zoom — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/NAMOR_DESTROYS_PRISM_PANEL_p60.webp
+- **Beat 066** (Chapter 6: The Price of a Free World): Marvel Graphic Novel #27: Emperor Doom (1987), page 61 — AVENGERS_DOUBT_PANEL — Conflict resumes around the world as the Psycho-Prism shatters; the Avengers are not shown watching news reports. — framing: pan — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/AVENGERS_DOUBT_PANEL_p61.webp
+- **Beat 067** (Chapter 6: The Price of a Free World): Marvel Graphic Novel #27: Emperor Doom (1987), page 62 — AVENGERS_AFTERMATH_PANEL — The Avengers discuss the world after the Psycho-Prism's destruction. — framing: panel_crop — ON BOX: ../ep01_doom/pages/marvel-graphic-novel-1982-27/AVENGERS_AFTERMATH_PANEL_p62.webp
+- **Beat 068** (Handoff to Origin Episode 6): Fantastic Four (1961) #57, page 15 — SURFER_POWER_THEFT_PANEL — Doom drains the Silver Surfer's cosmic power into himself with his machine. — framing: zoom — ON BOX: ../ep01_doom/pages/fantastic-four-1961-057/STEAL_POWER_PANEL_p15.webp
 
-## Avengers (1999) #1 1/2 (10 beats)
-  - **Beat 003** (Chapter 1: Major Bowman and the First Avengers Trap) [existing]: AVENGERS_DEBUT_PANEL — The Avengers' televised debut — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 004** (Chapter 1: Major Bowman and the First Avengers Trap) [appended]: TV_DEBUT_PANEL — Doom glaring at a television broadcast announcing the newly formed Avengers — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 005** (Chapter 1: Major Bowman and the First Avengers Trap) [existing]: MAJOR_BOWMAN_PANEL — Major Bowman calling in the Avengers — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 008** (Chapter 1: Major Bowman and the First Avengers Trap) [appended]: AVENGERS_BOARDING_PANEL — Iron Man, Thor, and Giant-Man stepping inside the cavernous metallic corridors of the fortress — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 009** (Chapter 1: Major Bowman and the First Avengers Trap) [existing]: BOWMAN_REVEALED_PANEL — Major Bowman revealed as Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 010** (Chapter 1: Major Bowman and the First Avengers Trap) [appended]: MAJOR_BOWMAN_UNMASK_PANEL — Major Bowman peeling back his disguise to reveal Doctor Doom's steel mask underneath — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 011** (Chapter 1: Major Bowman and the First Avengers Trap) [existing]: HULK_DOOMBOT_PANEL — The Hulk smashing the Doom who is revealed as a Doombot — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 012** (Chapter 1: Major Bowman and the First Avengers Trap) [appended]: HULK_SMASH_DOOMBOT_PANEL — The Hulk tearing apart the sparking robotic chassis of a Doombot — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 013** (Chapter 1: Major Bowman and the First Avengers Trap) [existing]: FORTRESS_EXPLODES_PANEL — The Avengers escaping the exploding fortress — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 014** (Chapter 1: Major Bowman and the First Avengers Trap) [appended]: FORTRESS_EXPLOSION_PANEL — The Avengers streaking clear as Doom's flying fortress erupts in a fireball against the sky — framing: full_page — page: TBD_PAGE_PASS
+## Narration lock
+- Each of the 68 beats is full story narration of the captured page: who acts, what they say in paraphrase, and the stakes.
+- Emperor Doom pages used here are the on-box captures: pages 7, 9, 19, 24, 25, 26, 28, 29, 30, 32, 44, 57, 60, 61, and 62.
+- Fantastic Four (1961) #57 page 15 is the handoff only. The Power Cosmic story stays with Origin Episode 6.
+- Secret Wars (1984) #10–12 are not used in this episode, to keep zero overlap with Origin Episode 6.
 
-## Fantastic Four (1961) #17 (2 beats)
-  - **Beat 006** (Chapter 1: Major Bowman and the First Avengers Trap) [existing]: FLYING_FORTRESS_PANEL — Doom's flying fortress — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 007** (Chapter 1: Major Bowman and the First Avengers Trap) [appended]: FLYING_FORTRESS_PANEL — Doom's abandoned airborne fortress hovering in United States military custody — framing: pan — page: TBD_PAGE_PASS
+## Still needing capture
+These original scenes were dropped because no reviewed page shows them. They are not cited as on the box.
+- Fantastic Four (1961) #17: Doom's abandoned airborne fortress in United States military custody.
+- Super-Villain Team-Up (1975) #14: neuro-gas flooding a city street; the mind-controlled Avengers; Captain America and the Avengers at attention; controlled politicians and bureaucrats; the mind-controlled Hulk; the Champions battling the controlled Avengers.
+- Mighty Avengers (2007) #10: Iron Man and Doom knocked into the time machine.
+- Mighty Avengers (2007) #11: Doctor Doom led away in S.H.I.E.L.D. restraints.
+- Fantastic Four (1961) #200: Prince Zorba leading Latverian rebels.
+- Fantastic Four (1961) #247: Latverian citizens cheering Doom on Castle Doom's balcony.
+- Marvel Graphic Novel #27: Emperor Doom alone after the fall of his empire.
 
-## Super-Villain Team-Up (1975) #14 (11 beats)
-  - **Beat 015** (Chapter 2: The Neuro-Gas Conquest) [existing]: MAGNETO_DOOM_PANEL — Magneto proposing an alliance to Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 016** (Chapter 2: The Neuro-Gas Conquest) [appended]: MAGNETO_CASTLE_DOOM_PANEL — Magneto standing beside Doctor Doom inside Castle Doom's war room — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 017** (Chapter 2: The Neuro-Gas Conquest) [existing]: NEURO_GAS_PANEL — Doom using neuro-gas on Magneto — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 018** (Chapter 2: The Neuro-Gas Conquest) [appended]: NEURO_GAS_CLOUD_PANEL — Billowing green neuro-gas flooding an American city street as citizens freeze in obedience — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 019** (Chapter 2: The Neuro-Gas Conquest) [existing]: AVENGERS_CONTROLLED_PANEL — The mind-controlled Avengers — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 020** (Chapter 2: The Neuro-Gas Conquest) [appended]: MIND_CONTROLLED_AVENGERS_PANEL — Captain America and the Avengers standing rigidly at attention under Doom's banner — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 021** (Chapter 2: The Neuro-Gas Conquest) [existing]: DOOM_GOVERNMENT_PANEL — Doom dealing with mind-controlled politicians — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 022** (Chapter 2: The Neuro-Gas Conquest) [appended]: DOOM_WHITE_HOUSE_PANEL — Doctor Doom seated behind an American desk surrounded by hypnotized bureaucrats — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 023** (Chapter 2: The Neuro-Gas Conquest) [existing]: HULK_BODYGUARD_PANEL — The mind-controlled Hulk guarding Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 024** (Chapter 2: The Neuro-Gas Conquest) [appended]: HULK_BODYGUARD_PANEL — The mind-controlled Hulk looming silently beside Doctor Doom's throne — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 025** (Chapter 2: The Neuro-Gas Conquest) [existing]: CHAMPIONS_ARRIVE_PANEL — The Champions battling the controlled Avengers — framing: pan — page: TBD_PAGE_PASS
-
-## The Champions (1975) #16 (5 beats)
-  - **Beat 026** (Chapter 2: The Neuro-Gas Conquest) [appended]: CHAMPIONS_CHARGE_PANEL — Ghost Rider, Iceman, Angel, Black Widow, and Hercules charging into Doom's compound — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 027** (Chapter 2: The Neuro-Gas Conquest) [existing]: GHOST_RIDER_PANEL — Ghost Rider setting Doom on fire — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 028** (Chapter 2: The Neuro-Gas Conquest) [appended]: GHOST_RIDER_HELLFIRE_PANEL — Ghost Rider engulfing Doctor Doom's armor in blistering hellfire — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 029** (Chapter 2: The Neuro-Gas Conquest) [existing]: DOOM_IMMOBILE_PANEL — Doom overcome by his own neuro-gas — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 030** (Chapter 2: The Neuro-Gas Conquest) [appended]: DOOM_PARALYZED_GAS_PANEL — Doctor Doom standing frozen in blank obedience, waiting for orders from himself — framing: zoom — page: TBD_PAGE_PASS
-
-## Mighty Avengers (2007) #8 (4 beats)
-  - **Beat 031** (Chapter 3: The Venom Bomb and the Time-Trap) [existing]: SYMBIOTE_INVASION_PANEL — Alien symbiotes invading the streets of New York — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 032** (Chapter 3: The Venom Bomb and the Time-Trap) [appended]: VENOM_BOMB_MANHATTAN_PANEL — Black alien symbiotes raining down across Manhattan, turning New Yorkers into Venom monsters — framing: full_page — page: TBD_PAGE_PASS
-  - **Beat 033** (Chapter 3: The Venom Bomb and the Time-Trap) [appended]: WASP_GIANT_PANEL — Wasp and the Mighty Avengers battling a tidal wave of symbiote-infected New Yorkers — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 034** (Chapter 3: The Venom Bomb and the Time-Trap) [existing]: AVENGERS_INVADE_PANEL — The Avengers invading Latveria — framing: pan — page: TBD_PAGE_PASS
-
-## Mighty Avengers (2007) #9 (2 beats)
-  - **Beat 035** (Chapter 3: The Venom Bomb and the Time-Trap) [appended]: AVENGERS_INVADE_LATVERIA_PANEL — The Mighty Avengers descending in force over Castle Doom's towers — framing: full_page — page: TBD_PAGE_PASS
-  - **Beat 036** (Chapter 3: The Venom Bomb and the Time-Trap) [appended]: CASTLE_DOOM_BATTLE_PANEL — Ares, Ms. Marvel, and Iron Man clashing with Doom's armored guard inside the fortress — framing: panel_crop — page: TBD_PAGE_PASS
-
-## Mighty Avengers (2007) #10 (4 beats)
-  - **Beat 037** (Chapter 3: The Venom Bomb and the Time-Trap) [existing]: TIME_MACHINE_COLLISION_PANEL — Iron Man and Doom knocked into the time machine — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 038** (Chapter 3: The Venom Bomb and the Time-Trap) [appended]: PAST_NEW_YORK_PANEL — Iron Man, the Sentry, and Doctor Doom tumbling out into a retro past era of Marvel history — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 039** (Chapter 3: The Venom Bomb and the Time-Trap) [existing]: BAXTER_TIME_MACHINE_PANEL — Iron Man and Doom using Reed's time machine — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 040** (Chapter 3: The Venom Bomb and the Time-Trap) [appended]: BAXTER_BUILDING_HEIST_PANEL — Iron Man and Doctor Doom sneaking through the classic Baxter Building toward Reed's time platform — framing: panel_crop — page: TBD_PAGE_PASS
-
-## Mighty Avengers (2007) #11 (2 beats)
-  - **Beat 041** (Chapter 3: The Venom Bomb and the Time-Trap) [existing]: DOOM_CUSTODY_PANEL — Doom taken into S.H.I.E.L.D. custody — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 042** (Chapter 3: The Venom Bomb and the Time-Trap) [appended]: DOOM_ARRESTED_PANEL — Doctor Doom led away in heavy S.H.I.E.L.D. restraints after the Avengers overpower him — framing: zoom — page: TBD_PAGE_PASS
-
-## Fantastic Four (1961) #200 (9 beats)
-  - **Beat 043** (Chapter 4: The Lost Throne and Kristoff Vernard) [existing]: DOOM_CLONE_PANEL — Doom lamenting over the death of his clone — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 045** (Chapter 4: The Lost Throne and Kristoff Vernard) [appended]: ZORBA_REBELLION_PANEL — Prince Zorba leading Latverian rebels through the streets of Doomstadt against Doom's rule — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 046** (Chapter 4: The Lost Throne and Kristoff Vernard) [existing]: CLONE_BETRAYAL_PANEL — Doom with the remains of his clone — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 047** (Chapter 4: The Lost Throne and Kristoff Vernard) [existing]: VORTEX_PANEL — Doom's vortex machine creating a tornado against the rebels — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 048** (Chapter 4: The Lost Throne and Kristoff Vernard) [existing]: UN_STATUE_PANEL — Doom's statue hypnotizing the United Nations — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 049** (Chapter 4: The Lost Throne and Kristoff Vernard) [appended]: REED_VS_DOOM_FISTFIGHT_PANEL — Reed Richards and Doctor Doom trading bare-knuckle blows after Doom's armor shorts out — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 050** (Chapter 4: The Lost Throne and Kristoff Vernard) [existing]: MIRROR_ROOM_PANEL — Unmasked Doom seeing his reflection in the mirrors — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 051** (Chapter 4: The Lost Throne and Kristoff Vernard) [appended]: MASKLESS_DOOM_SCREAM_PANEL — Doom recoiling in primal agony as Reed forces him to look at his own scarred reflection — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 052** (Chapter 4: The Lost Throne and Kristoff Vernard) [existing]: ZORBA_EPILOGUE_PANEL — Zorba promising democracy for Latveria — framing: panel_crop — page: TBD_PAGE_PASS
-
-## Fantastic Four (1961) #247 (4 beats)
-  - **Beat 053** (Chapter 4: The Lost Throne and Kristoff Vernard) [appended]: ZORBA_TYRANNY_PANEL — Starving Latverian citizens cowering beneath Zorba's ruthless Servo-Guards in ruined streets — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 055** (Chapter 4: The Lost Throne and Kristoff Vernard) [appended]: MOTHER_PLEA_PANEL — A desperate Latverian mother and her young son Kristoff kneeling before Doctor Doom in the street — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 057** (Chapter 4: The Lost Throne and Kristoff Vernard) [appended]: DOOM_RAGE_OVER_MOTHER_PANEL — Doctor Doom standing rigid over the slain woman while young Kristoff weeps beside her — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 059** (Chapter 4: The Lost Throne and Kristoff Vernard) [appended]: DOOM_RECLAIMS_CROWN_PANEL — Latverian citizens cheering as Doctor Doom steps back onto Castle Doom's balcony — framing: full_page — page: TBD_PAGE_PASS
-
-## Fantastic Four (1961) #258 (2 beats)
-  - **Beat 061** (Chapter 4: The Lost Throne and Kristoff Vernard) [existing]: KRISTOFF_PANEL — Doom with the young Kristoff — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 062** (Chapter 4: The Lost Throne and Kristoff Vernard) [appended]: KRISTOFF_TRAINING_PANEL — Young Kristoff Vernard studying beneath Doctor Doom's watchful gaze in Castle Doom — framing: panel_crop — page: TBD_PAGE_PASS
-
-## Fantastic Four (1961) #57 (1 beat)
-  - **Beat 082** (Handoff to Origin Episode 6) [existing]: SURFER_POWER_THEFT_PANEL — Doctor Doom draining the Power Cosmic from the Silver Surfer — framing: zoom — page: TBD_PAGE_PASS
-
-## Reused / Locked On-Box Pages
-- **Beat 044** (Chapter 4: The Lost Throne and Kristoff Vernard) [old b053]: Fantastic Four (1961) #200, page 35 — DOOM_DEFEATED_PANEL — Doom losing his throne to Zorba with the Fantastic Four — framing: panel_crop — ../ep01_doom/pages/fantastic-four-1961-200/DOOM_DEFEATED_PANEL_p35.webp
-- **Beat 054** (Chapter 4: The Lost Throne and Kristoff Vernard) [old b054]: Fantastic Four (1961) #247, page 5 — KRISTOFF_MOTHER_PANEL — Kristoff and his mother kneeling before Doom in Latveria — framing: pan — ../ep01_doom/pages/fantastic-four-1961-247/KRISTOFF_MOTHER_PANEL_p05.webp
-- **Beat 056** (Chapter 4: The Lost Throne and Kristoff Vernard) [old b055]: Fantastic Four (1961) #247, page 9 — MOTHER_KILLED_PANEL — Zorba's Servo-Mech killing Kristoff's mother as Kristoff and Doom look on — framing: panel_crop — ../ep01_doom/pages/fantastic-four-1961-247/MOTHER_KILLED_PANEL_p09.webp
-- **Beat 058** (Chapter 4: The Lost Throne and Kristoff Vernard) [old b056]: Fantastic Four (1961) #247, page 21 — ZORBA_CONFRONTATION_PANEL — Doom overpowering Prince Zorba inside Castle Doom — framing: zoom — ../ep01_doom/pages/fantastic-four-1961-247/ZORBA_CONFRONTATION_PANEL_p21.webp
-- **Beat 060** (Chapter 4: The Lost Throne and Kristoff Vernard) [old b057]: Fantastic Four (1961) #258, page 12 — KRISTOFF_WARD_PANEL — Kristoff beside Doom as Doom's ward in Latveria — framing: panel_crop — ../ep01_doom/pages/fantastic-four-1961-258/KRISTOFF_WARD_PANEL_p12.webp
-- **Beat 063** (Chapter 5: Emperor Doom — Conquering Earth) [old b067]: Marvel Graphic Novel #27: Emperor Doom (1987), page 7 — PSYCHO_PRISM_PANEL — Doom showing Namor the Psycho-Prism — framing: pan — ../ep01_doom/pages/marvel-graphic-novel-1982-27/PSYCHO_PRISM_PANEL_p07.webp
-- **Beat 065** (Chapter 5: Emperor Doom — Conquering Earth) [old b068]: Marvel Graphic Novel #27: Emperor Doom (1987), page 19 — PURPLE_MAN_PANEL — Doom unmasked before the imprisoned Purple Man — framing: panel_crop — ../ep01_doom/pages/marvel-graphic-novel-1982-27/PURPLE_MAN_PANEL_p19.webp
-- **Beat 068** (Chapter 5: Emperor Doom — Conquering Earth) [old b069]: Marvel Graphic Novel #27: Emperor Doom (1987), page 24 — ACTIVATION_PANEL — Doom activating the giant Psycho-Prism before the Avengers — framing: zoom — ../ep01_doom/pages/marvel-graphic-novel-1982-27/ACTIVATION_PANEL_p24.webp
-- **Beat 070** (Chapter 5: Emperor Doom — Conquering Earth) [old b070]: Marvel Graphic Novel #27: Emperor Doom (1987), page 26 — UN_PANEL — Doom addressing world leaders at the United Nations — framing: panel_crop — ../ep01_doom/pages/marvel-graphic-novel-1982-27/UN_PANEL_p26.webp
-- **Beat 073** (Chapter 6: The Price of a Free World) [old b071]: Marvel Graphic Novel #27: Emperor Doom (1987), page 30 — WONDER_MAN_PANEL — Wonder Man emerging to discover Doom's rule — framing: pan — ../ep01_doom/pages/marvel-graphic-novel-1982-27/WONDER_MAN_PANEL_p30.webp
-- **Beat 077** (Chapter 6: The Price of a Free World) [old b072]: Marvel Graphic Novel #27: Emperor Doom (1987), page 60 — NAMOR_DESTROYS_PRISM_PANEL — Namor destroying the Psycho-Prism — framing: panel_crop — ../ep01_doom/pages/marvel-graphic-novel-1982-27/NAMOR_DESTROYS_PRISM_PANEL_p60.webp
-- **Beat 079** (Chapter 6: The Price of a Free World) [old b073]: Marvel Graphic Novel #27: Emperor Doom (1987), page 62 — AVENGERS_AFTERMATH_PANEL — The Avengers discussing the world after Doom's Psycho-Prism is destroyed — framing: panel_crop — ../ep01_doom/pages/marvel-graphic-novel-1982-27/AVENGERS_AFTERMATH_PANEL_p62.webp
-
----
-
-## Appendix: Newly Added Pages per Issue (Full Narration Pass — Dec 31, 2026)
-
-- **Previous capture requests:** 36 (preserved; none removed)
-- **Newly appended capture pages in this pass:** 34
-
-- **Marvel Graphic Novel #27: Emperor Doom (1987):** 14 total capture pages (2 existing, 12 newly appended)
-- **Avengers (1999) #1 1/2:** 10 total capture pages (5 existing, 5 newly appended)
-- **Fantastic Four (1961) #17:** 2 total capture pages (1 existing, 1 newly appended)
-- **Super-Villain Team-Up (1975) #14:** 11 total capture pages (6 existing, 5 newly appended)
-- **The Champions (1975) #16:** 5 total capture pages (2 existing, 3 newly appended)
-- **Mighty Avengers (2007) #8:** 4 total capture pages (2 existing, 2 newly appended)
-- **Mighty Avengers (2007) #9:** 2 total capture pages (0 existing, 2 newly appended)
-- **Mighty Avengers (2007) #10:** 4 total capture pages (2 existing, 2 newly appended)
-- **Mighty Avengers (2007) #11:** 2 total capture pages (1 existing, 1 newly appended)
-- **Fantastic Four (1961) #200:** 9 total capture pages (6 existing, 3 newly appended)
-- **Fantastic Four (1961) #247:** 4 total capture pages (0 existing, 4 newly appended)
-- **Fantastic Four (1961) #258:** 2 total capture pages (1 existing, 1 newly appended)
-- **Fantastic Four (1961) #57:** 1 total capture pages (1 existing, 0 newly appended)
+Logged Emperor Doom pages that are not on the box, and are not cited by any beat: page 3 (Purple Man prologue), page 6 (Doom reveals himself to Namor), page 8 (Doom offers Namor the seas), page 59 (Doom hesitates over nerve gas), page 63 (Doom bids the Avengers farewell and escapes), and page 64 (wars resume).

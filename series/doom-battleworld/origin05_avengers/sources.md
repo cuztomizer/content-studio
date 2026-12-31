@@ -12,3 +12,11 @@ Every scene in Origin Episode 5 is verified against published Marvel Comics cont
 - **Mighty Avengers (2007) #8–11:** Marvel Database (`https://marvel.fandom.com/wiki/Mighty_Avengers_Vol_1_8` through `_11`) — Venom symbiote satellite over Manhattan, Avengers invading Latveria, Sentry & Iron Man & Doom hurled into the past, classic Baxter Building heist, Doom arrested into S.H.I.E.L.D. custody.
 - **Fantastic Four (1961) #200, #247, #258:** Comics Archeology & Marvel Database — Prince Zorba rebellion, clone successor, vortex machine, UN statue, Reed unmasking Doom in a fistfight, Zorba's Servo-Guard tyranny, Kristoff Vernard's mother slain, Doom reclaiming Latveria and adopting Kristoff.
 - **Marvel Graphic Novel #27: Emperor Doom (1987):** Marvel Database (`https://marvel.fandom.com/wiki/Emperor_Doom_Vol_1_1`) — Purple Man Psycho-Prism, Doom resisting Killgrave maskless, Namor as lieutenant, global utopia without bloodshed, Wonder Man's 30-day isolation immunity, Namor destroying the prism, Doom letting himself lose out of boredom.
+
+## Capture Lock
+- origin05_avengers/capture_map.jsonl — Visuals and Animation capture map; available on the box only.
+- 68 beats remain after dropping scenes no reviewed page shows. All 68 are locked to on-box captures.
+- Avengers (1999) #1 1/2 is cited as Avengers (1963) #1.5, the marvelcomicsapp.com listing.
+
+- Page-read logs consulted: emperor_doom_mgn27.md and fantastic_four_1961_57.md. Secret Wars (1984) #10–12 logs were checked and left to Origin Episode 6.
+- Narration was rewritten from the captured pages themselves. Logged pages that are not on the box are listed in capture_list.md and are not cited as on-box.

@@ -97,13 +97,13 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | **02** | `origin02_mephisto_torment` | `Doctor Doom vs Mephisto: Torment` | 32 | **fully narrated** | 98 | 2,935 | 19.6 min | 25–40 min (27 min) |
 | **03** | `origin03_iron_man` | `Doctor Doom vs Iron Man: Camelot` | 32 | **fully narrated** | 91 | 2,481 | 16.5 min | 25–40 min (26 min) |
 | **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 85 | 1,823 | 12.2 min | 25–40 min (28 min) |
-| **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 82 | 2,667 | 17.8 min | 25–40 min (30 min) |
+| **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 68 | 3,476 | 23.2 min | 25–40 min (30 min) |
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 51 | 1,528 | 10.2 min | 25–40 min (30 min) |
 | **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,291 | 8.6 min | 25–40 min (32 min) |
 | **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **partially narrated** | 63 | 1,962 | 13.1 min | 25–40 min (30 min) |
 | **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 98 | 2,398 | 16.0 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 79 | 1,783 | 11.9 min | 25–40 min (32 min) |
-| — | **Origin Series Total (Ep 01–10)** | — | — | **9 fully narrated; Ep 08 final chapter pending** | **860** | **22,722** | **151.5 min current** | **~296 min (~4h 56m / ~5 hrs)** |
+| — | **Origin Series Total (Ep 01–10)** | — | — | **9 fully narrated; Ep 08 final chapter pending** | **846** | **23,531** | **156.9 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
 
 ---
@@ -146,7 +146,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 05 — `Doctor Doom vs the Avengers` *(27 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin05_avengers/`
 - **ES Title:** `Doctor Doom contra los Avengers` *(31 chars)*
-- **Runtime:** Currently 82 beats, 2,667 words (17.8 min; 12 beats on box). **Target: ~30 min (~4,500 words).**
+- **Runtime:** Currently 68 beats, 3,476 words (23.2 min; 68 beats on box). **Target: ~30 min (~4,500 words).**
 - **Hook:** Without firing a single missile, Doctor Doom conquers the entire planet and forces the Avengers to kneel before his throne.
 - **Planned Chapters & Verified Issues:** Ch 1 Early Avengers Clashes (*Avengers* #1 1/2, *The Champions* #16); Ch 2 The Lost Throne & Kristoff Vernard (*Fantastic Four* #258, #278 — carries old `b053`–`b057`); Ch 3 Emperor Doom (*Marvel Graphic Novel #27: Emperor Doom* — Purple Man psycho-prism, Wonder Man, world conquest without bloodshed, Doom letting himself lose out of boredom; carries old `b067`–`b073`); Ch 4 Symbiote Bomb & Mighty Avengers (*Mighty Avengers* #8–11). See `origin05_avengers/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 06 (*The First Godhood*).
