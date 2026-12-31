@@ -1,0 +1,42 @@
+# Origin Episode 10 (origin finale) — Doctor Doom vs the Beyonders
+# Status: beat-sheeted | Beats: 11 | Words: 241 | Est: 1.6 min @ 150 wpm (Target: 25–40 min)
+# Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
+
+## Cold Open
+
+[BEAT 001 | Secret Wars (2015) #1 | PAGE 11 | FULL_PAGE_SPLASH — Warships invading Manhattan, Earth-616, as heroes rise to meet them during the Final Incursion | FRAMING full_page | ON_BOX | OLD b117]
+During the Final Incursion, warships invaded Manhattan on Earth-616. The Avengers, the Illuminati, and even Reed Richards himself had run out of time.
+
+[BEAT 002 | New Avengers (2013) #31 | PAGE TBD_PAGE_PASS | RED_SKY_PANEL — An alternate Earth looming in a red sky | FRAMING pan | CAPTURE_NEEDED]
+Across every reality, the sky had been turning red, and two Earths were about to occupy the same point in space.
+
+[BEAT 003 | Secret Wars (2015) #5 | PAGE 15 | LOWER_PANEL — Doom standing in the white void facing the Beyonders | FRAMING zoom | ON_BOX | OLD b002]
+Before this throne, the beings facing Doom were ending the multiverse.
+
+## Chapter 1: The Final Incursion
+
+[BEAT 004 | Secret Wars (2015) #1 | PAGE 35 | THIRD_PANEL — The two Earths shattering as they collide | FRAMING panel_crop | ON_BOX | OLD b118]
+Only two universes remained: Earth-616 and the Ultimate Universe, Earth-1610. Their two Earths smashed together and shattered into fragments.
+
+[BEAT 005 | Secret Wars (2015) #1 | PAGE 35 | FOURTH_PANEL — Fragments of the destroyed worlds drifting through white space | FRAMING pan | ON_BOX | OLD b119]
+Nothing remained of those two worlds but drifting fragments. Everything that Reed Richards and the heroes had tried to save was gone.
+
+[BEAT 006 | Secret Wars (2015) #5 | PAGE TBD_PAGE_PASS | DOOM_STRANGE_OWEN_PANEL — Doom, Doctor Strange, and Owen Reece setting out | FRAMING pan | CAPTURE_NEEDED]
+Seeking to stop the Beyonders, Doom set out with Doctor Strange and the Molecule Man to confront them.
+
+[BEAT 007 | Secret Wars (2015) #5 | PAGE 15 | MIDDLE_PANEL — Doom, Doctor Strange, and Molecule Man stepping into the white void before the Beyonders | FRAMING pan | ON_BOX | OLD b120]
+At that exact instant, Victor von Doom, Doctor Strange, and Owen Reece stepped straight into the white void to face the Beyonders.
+
+[BEAT 008 | Secret Wars (2015) #5 | PAGE 15 | BOTTOM_PANEL — The Beyonders looming over Doom as Doom answers with his own name | FRAMING panel_crop | ON_BOX | OLD b121]
+The Beyonders declared that they destroy all reality on a whim, and demanded to know what insect dared stand before them. Victor von Doom stared up at the killers of the multiverse.
+
+[BEAT 009 | Secret Wars (2015) #1 | PAGE 4 | BOTTOM_PANEL — Close-up of Doom's eyes behind his mask as he answers the Beyonders: I. DOOM. | FRAMING zoom | ON_BOX | OLD b122]
+Victor von Doom answered the beings destroying all reality: I. DOOM.
+
+[BEAT 010 | Secret Wars (2015) #1 | PAGE 4 | TOP_PANEL — Doom standing at the front with Doctor Strange and Owen Reece before the Beyonders | FRAMING panel_crop | ON_BOX | OLD b123]
+The Romani boy who lost both parents in Latveria had walked all the way to the edge of existence, and he still gave those destroyers only his name.
+
+## Handoff to the Side Quest
+
+[BEAT 011 | Avengers: The Children's Crusade (2010) #3 | PAGE TBD_PAGE_PASS | WANDA_DOOM_PANEL — Doom entering as Wanda's betrothed | FRAMING zoom | CAPTURE_NEEDED]
+Before that final stand, Doom had lived through one more story the world rarely tells: the year the Scarlet Witch lived in his castle, and the wedding that never happened. Next: Doom and Wanda.

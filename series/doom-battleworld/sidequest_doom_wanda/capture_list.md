@@ -96,3 +96,9 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 
 ## Reused On-Box Pages
 - **Beat 070** (Battleworld Map Handoff): Secret Wars (2015) #2, page 46 — MAP_RIGHT — Published Battleworld map, Doomstadt (19); no overlay — framing: zoom — ../../secret-wars-2015-issue02/pages/page_46.webp
+
+---
+
+## Appendix: Newly Added Pages per Issue (5-Hour Expansion Pass — Dec 31, 2026)
+
+- **Newly added pages in Episode 11 (Side Quest):** 0 (already fully narrated at 8.7 min / 1,303 words / 70 beats, inside its 8–12 min target; 1 verified on-box Battleworld Map page, 69 beats queued for capture).

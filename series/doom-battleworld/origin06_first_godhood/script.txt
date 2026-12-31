@@ -1,0 +1,133 @@
+# Origin Episode 6 — Doctor Doom: The First Godhood
+# Status: beat-sheeted | Beats: 40 | Words: 999 | Est: 6.7 min @ 150 wpm (Target: 25–40 min)
+# Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
+
+## Cold Open
+
+[BEAT 001 | Marvel Super Heroes Secret Wars (1984) #10 | PAGE TBD_PAGE_PASS | DOOM_BEYONDER_LIGHT_PANEL — Doctor Doom bathed in blinding cosmic power as he steals the Beyonder's might | FRAMING zoom | CAPTURE_NEEDED]
+Thirty years before he ever forged Battleworld as God Emperor Doom, Victor von Doom stole the power of a god for the very first time. His hunger for cosmic omnipotence began with the herald of Galactus and ended at the feet of the Beyonder.
+
+## Chapter 1: The Silver Surfer's Power Cosmic
+
+[BEAT 002 | Fantastic Four (1961) #57 | PAGE 6 | SURFER_WELCOME_PANEL — Doom welcoming the Silver Surfer to his castle | FRAMING panel_crop | ON_BOX | OLD b038]
+In nineteen sixty-six, in Fantastic Four issue fifty-seven, Doom found a far greater prize: the Silver Surfer, herald of Galactus. Doom welcomed him warmly and asked for a demonstration of cosmic power.
+
+[BEAT 003 | Fantastic Four (1961) #57 | PAGE TBD_PAGE_PASS | ROYAL_INVITATION_PANEL — The Silver Surfer arriving at Doom's castle | FRAMING pan | CAPTURE_NEEDED]
+The Silver Surfer had been exiled to Earth by his master, Galactus, and Doom lured him to Latveria with a royal invitation.
+
+[BEAT 004 | Fantastic Four (1961) #57 | PAGE TBD_PAGE_PASS | DOOM_SCHOLAR_PANEL — Doom presenting himself as a peaceful scholar | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom pretended to be a peaceful scholar.
+
+[BEAT 005 | Fantastic Four (1961) #57 | PAGE 15 | STEAL_POWER_PANEL — Doom draining the Power Cosmic from the Silver Surfer | FRAMING zoom | ON_BOX | OLD b039]
+When the Surfer refused to leave his power in dangerous hands, Doom used a device to steal it. He drained the Power Cosmic and left the Surfer weakened.
+
+[BEAT 006 | Fantastic Four (1961) #58 | PAGE 21 | DOOM_SURFBOARD_PANEL — Doom riding the Silver Surfer's board and overwhelming the Fantastic Four | FRAMING panel_crop | ON_BOX | OLD b040]
+Riding the Surfer's board, Doom overpowered the Fantastic Four one after another. He told them the fight was only meant to prove how helpless they were.
+
+[BEAT 007 | Fantastic Four (1961) #58 | PAGE TBD_PAGE_PASS | DOOM_ON_BOARD_PANEL — Doom riding the Silver Surfer's board | FRAMING pan | CAPTURE_NEEDED]
+Riding the Surfer's board, Doom flew to America and attacked the Fantastic Four.
+
+[BEAT 008 | Fantastic Four (1961) #60 | PAGE 21 | BARRIER_PANEL — Doom crashing into Galactus's barrier above the Earth | FRAMING pan | ON_BOX | OLD b041]
+Reed lured the enraged Doom upward, and Doom slammed into the barrier Galactus had placed around Earth. The Power Cosmic was torn away from him.
+
+[BEAT 009 | Fantastic Four (1961) #60 | PAGE TBD_PAGE_PASS | BARRIER_PANEL — Doom striking Galactus's barrier around Earth | FRAMING zoom | CAPTURE_NEEDED]
+Reed had tricked Doom into flying into the barrier that confined the Surfer to Earth, and the barrier stripped Doom of the stolen power.
+
+[BEAT 010 | Fantastic Four (1961) #60 | PAGE TBD_PAGE_PASS | SURFER_RESTORED_PANEL — Silver Surfer reunited with his board after Doom loses the power | FRAMING panel_crop | CAPTURE_NEEDED | OLD b042]
+The Silver Surfer was reunited with his board, and Doom's stolen power was gone. Doom still needed another way to reach his mother, so he turned to the magic of the Middle Ages.
+
+[BEAT 011 | Fantastic Four (1961) #60 | PAGE TBD_PAGE_PASS | DOOM_POWERLESS_PANEL — Doom after losing the Power Cosmic | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom had developed a taste for stealing other people's power, and an even greater temptation was coming from beyond the stars.
+
+## Chapter 2: Secret Wars — Doom Steals Godhood
+
+[BEAT 012 | Marvel Super Heroes Secret Wars (1984) #1 | PAGE TBD_PAGE_PASS | BEYONDER_SUMMON_PANEL — Heroes and villains transported to the original Battleworld as the Beyonder speaks | FRAMING pan | CAPTURE_NEEDED | OLD b058]
+In nineteen eighty-four's original Secret Wars, a cosmic entity called the Beyonder pulled Earth's greatest heroes and villains onto a patchwork planet called Battleworld and ordered them to fight.
+
+[BEAT 013 | Marvel Super Heroes Secret Wars (1984) #1 | PAGE TBD_PAGE_PASS | BEYONDER_COMMAND_PANEL — The Beyonder addressing the heroes and villains | FRAMING pan | CAPTURE_NEEDED]
+The Beyonder built a new planet, Battleworld, and told the assembled beings to slay their enemies, promising that all their desires would be theirs.
+
+[BEAT 014 | Marvel Super Heroes Secret Wars (1984) #1 | PAGE TBD_PAGE_PASS | GODS_ARE_INSECTS_PANEL — Doom halting the villains' brawl and flying out alone toward the Beyonder | FRAMING panel_crop | CAPTURE_NEEDED | OLD b059]
+While the other villains brawled over scraps, Doom stopped them cold. Why fight for trinkets, he asked, when they could reach a being to whom the gods themselves are insects? Then Doom flew out alone to confront the Beyonder.
+
+[BEAT 015 | Marvel Super Heroes Secret Wars (1984) #1 | PAGE TBD_PAGE_PASS | KANG_SHOOTS_DOOM_PANEL — Kang firing on Doom's jet and blasting it out of the sky | FRAMING zoom | CAPTURE_NEEDED | OLD b060]
+Kang the Conqueror wasn't about to let Doom steal the prize. Kang blasted Doom's jet straight out of the sky.
+
+[BEAT 016 | Marvel Super Heroes Secret Wars (1984) #2 | PAGE TBD_PAGE_PASS | CAP_HAND_REFUSED_PANEL — Captain America offering Doom a helping hand as Doom slaps it away | FRAMING panel_crop | CAPTURE_NEEDED | OLD b061]
+Doom's force field saved him. When Captain America stepped through the smoke and offered a hand up, Doom slapped it away and swore revenge on Kang.
+
+[BEAT 017 | Marvel Super Heroes Secret Wars (1984) #2 | PAGE TBD_PAGE_PASS | DOOM_VOWS_PANEL — Doom rejecting Captain America's offered hand | FRAMING zoom | CAPTURE_NEEDED]
+Doom rejected the pity he saw in Captain America's eyes and swore that everyone would regret that moment.
+
+[BEAT 018 | Marvel Super Heroes Secret Wars (1984) #4 | PAGE TBD_PAGE_PASS | ULTRON_KILLS_KANG_PANEL — Doom reprogramming Ultron and ordering him to vaporize Kang | FRAMING pan | CAPTURE_NEEDED | OLD b062]
+Doom reprogrammed Ultron and gave him one cold order: slay Kang. With Kang vaporized, Doom turned his ambition toward the two greatest powers on the planet — Galactus and the Beyonder.
+
+[BEAT 019 | Marvel Super Heroes Secret Wars (1984) #10 | PAGE TBD_PAGE_PASS | GALACTUS_POWER_PANEL — Doom absorbing the Power Cosmic from Galactus | FRAMING pan | CAPTURE_NEEDED]
+When Galactus tried to devour the energies of Battleworld, Doom used his technology to absorb the Power Cosmic from Galactus.
+
+[BEAT 020 | Marvel Super Heroes Secret Wars (1984) #10 | PAGE TBD_PAGE_PASS | DOOM_SENSES_PANEL — Doom overwhelmed by the Power Cosmic | FRAMING zoom | CAPTURE_NEEDED]
+The power surged through him, expanding his senses until he became aware of every secret desire of Battleworld's inhabitants.
+
+[BEAT 021 | Marvel Super Heroes Secret Wars (1984) #10 | PAGE TBD_PAGE_PASS | DOOM_PONDERS_PANEL — Doom considering his next move | FRAMING panel_crop | CAPTURE_NEEDED]
+The Beyonder had asked them to slay everyone on the planet, and Doom now had the power to do it. But what could the Beyonder give him that was not already within his power?
+
+[BEAT 022 | Marvel Super Heroes Secret Wars (1984) #10 | PAGE TBD_PAGE_PASS | DOOM_SEEKS_BEYONDER_PANEL — Doom setting out to confront the Beyonder | FRAMING pan | CAPTURE_NEEDED]
+So Doom set out to defeat the Beyonder and prove that no one was greater than Doom.
+
+[BEAT 023 | Marvel Super Heroes Secret Wars (1984) #10 | PAGE TBD_PAGE_PASS | STEALING_BEYONDER_POWER_PANEL — Doom siphoning Galactus's Power Cosmic and stealing the Beyonder's omnipotence | FRAMING panel_crop | CAPTURE_NEEDED | OLD b063]
+Doom siphoned the Power Cosmic from Galactus's world-ship, endured the Beyonder dissecting him alive, and stole the Beyonder's omnipotence right out from under him.
+
+[BEAT 024 | Marvel Super Heroes Secret Wars (1984) #10 | PAGE TBD_PAGE_PASS | DOOM_ATTACKS_BEYONDER_PANEL — Doom attacking the Beyonder | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom attacked the Beyonder and realized the Power Cosmic might not be enough. Even then he denied his fate, because Victor von Doom must not die.
+
+[BEAT 025 | Marvel Super Heroes Secret Wars (1984) #10 | PAGE TBD_PAGE_PASS | DOOM_RETURNS_PANEL — Doom returning and declaring himself supreme | FRAMING zoom | CAPTURE_NEEDED]
+As it seemed Doom had fallen, the Beyonder analyzed Doom's history and body. Then Doom returned to the heroes and villains, declaring that the Beyonder was dead and that the supreme being in the universe was Doom.
+
+[BEAT 026 | Marvel Super Heroes Secret Wars (1984) #11 | PAGE TBD_PAGE_PASS | GOD_DOOM_1984_PANEL — Healed-face Doom holding ultimate power and wiping out the attacking heroes | FRAMING panel_crop | CAPTURE_NEEDED | OLD b065]
+For the first time, Victor von Doom was a god. He healed his scarred face and unlocked the full powers of Owen Reece, the Molecule Man, before the heroes attacked and Doom struck them down.
+
+[BEAT 027 | Marvel Super Heroes Secret Wars (1984) #11 | PAGE TBD_PAGE_PASS | XAVIER_MOLECULE_MAN_PANEL — Professor X probing Doom as Doom helps the Molecule Man | FRAMING panel_crop | CAPTURE_NEEDED]
+Professor X used his telepathy to confirm that this Doom meant them no harm. Doom also helped the Molecule Man, removing the self-doubt and fear that blocked his full power.
+
+[BEAT 028 | Marvel Super Heroes Secret Wars (1984) #11 | PAGE TBD_PAGE_PASS | DOOM_TOWER_PANEL — Doom addressing the heroes and villains from his tower | FRAMING pan | CAPTURE_NEEDED]
+Doom summoned Earth's combatants to his tower and declared that he was all-powerful and had nothing to prove to lesser creatures.
+
+[BEAT 029 | Marvel Super Heroes Secret Wars (1984) #11 | PAGE TBD_PAGE_PASS | DOOM_RESURRECTS_KANG_PANEL — Omnipotent Doom resurrecting Kang and restoring Molecule Man's full power | FRAMING zoom | CAPTURE_NEEDED | OLD b064]
+Holding infinite power, Doom resurrected Kang just to prove he could. He told Captain America that all he had ever truly wanted was his mother free.
+
+[BEAT 030 | Marvel Super Heroes Secret Wars (1984) #11 | PAGE TBD_PAGE_PASS | HEROES_VOTE_PANEL — The heroes voting to fight Doom | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom told Captain America that he had lost all desire for conquest. Cap reported this, but the heroes still could not trust Doom, and they voted to fight him.
+
+[BEAT 031 | Marvel Super Heroes Secret Wars (1984) #12 | PAGE TBD_PAGE_PASS | KLAW_BEYONDER_PANEL — The Beyonder hidden within Klaw | FRAMING zoom | CAPTURE_NEEDED]
+Doom struck them down. But the Beyonder had survived, hiding inside the villain Klaw, and he manipulated Doom into unconsciously reviving the heroes.
+
+[BEAT 032 | Marvel Super Heroes Secret Wars (1984) #12 | PAGE TBD_PAGE_PASS | KLAW_TRICK_PANEL — The Beyonder hiding inside Klaw manipulating Doom and reclaiming his power | FRAMING pan | CAPTURE_NEEDED | OLD b066]
+Yet Doom lost godhood because he trusted no one. The Beyonder hid inside Klaw, twisted Doom's thoughts until he slipped, and took his power back — leaving Doom to find another way to rule the world.
+
+[BEAT 033 | Marvel Super Heroes Secret Wars (1984) #12 | PAGE TBD_PAGE_PASS | DOOM_SCARRED_RETURN_PANEL — Doom returned to Earth, scarred again | FRAMING zoom | CAPTURE_NEEDED]
+Doom had been a god, and he went home the same scarred man.
+
+## Chapter 3: Secret Wars II — Reed Pleads for Doom
+
+[BEAT 034 | Fantastic Four (1961) #288 | PAGE TBD_PAGE_PASS | BEYONDER_EARTH_PANEL — The Beyonder arriving on Earth | FRAMING pan | CAPTURE_NEEDED]
+In Secret Wars Two, the Beyonder came to Earth in a human body to learn more about humanity.
+
+[BEAT 035 | Fantastic Four (1961) #287 | PAGE TBD_PAGE_PASS | MCARTHUR_DOOM_PANEL — Doom in the body of Norm McArthur | FRAMING panel_crop | CAPTURE_NEEDED]
+By then, Doom was living in the borrowed body of a sporting goods salesman named Norm McArthur, after Terrax had destroyed his own body.
+
+[BEAT 036 | Fantastic Four (1961) #288 | PAGE TBD_PAGE_PASS | DOOM_SUMMONS_BEYONDER_PANEL — Doom summoning the Beyonder | FRAMING zoom | CAPTURE_NEEDED]
+Doom summoned the Beyonder with his magic, planning to use the Beyonder's power to restore his original body, but he was quickly overpowered.
+
+[BEAT 037 | Fantastic Four (1961) #288 | PAGE TBD_PAGE_PASS | REED_PLEADS_PANEL — Reed Richards pleading for Doom's life | FRAMING panel_crop | CAPTURE_NEEDED]
+Before the Beyonder could kill Doom, Reed Richards pleaded for Doom's life.
+
+[BEAT 038 | Fantastic Four (1961) #288 | PAGE TBD_PAGE_PASS | DOOM_RESTORED_PANEL — Doom restored to his own body | FRAMING pan | CAPTURE_NEEDED]
+The Beyonder created a duplicate of Doom's original body, placed his mind into it, and sent him back in time, restoring both Doom and McArthur.
+
+[BEAT 039 | Fantastic Four (1961) #288 | PAGE TBD_PAGE_PASS | REED_DOOM_PANEL — Reed Richards and Doom | FRAMING zoom | CAPTURE_NEEDED]
+Reed Richards had saved the life of the man who hated him most. Doom would soon try to rule the world another way.
+
+## Handoff to Origin Episode 7
+
+[BEAT 040 | Fantastic Four (1998) #54 | PAGE TBD_PAGE_PASS | VALERIA_BIRTH_PANEL — Doctor Doom cradling Reed and Sue's newborn daughter Valeria | FRAMING zoom | CAPTURE_NEEDED]
+Next: Reed Richards's own daughter is born by Doctor Doom's hand — right before Doom makes his darkest demonic pact in Unthinkable.
