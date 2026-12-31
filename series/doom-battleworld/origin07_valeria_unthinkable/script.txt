@@ -1,5 +1,5 @@
 # Origin Episode 7 — Doctor Doom: Unthinkable & Valeria
-# Status: fully narrated | Beats: 38 | Words: 1290 | Est: 8.6 min @ 150 wpm (Target: 32 min)
+# Status: fully narrated | Beats: 38 | Words: 1291 | Est: 8.6 min @ 150 wpm (Target: 32 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open

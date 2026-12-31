@@ -8,7 +8,7 @@
   "status": "partially narrated — final chapter pending FF #600 and #611",
   "narrator_voice": "en-US-BrianMultilingualNeural",
   "total_beats": 64,
-  "total_words": 1983,
+  "total_words": 1985,
   "estimated_duration_min": 13.2,
   "sync_qa_verified": false,
   "one_page_per_beat": true,
@@ -21,9 +21,9 @@
       "chapter": "Cold Open",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Doctor Doom sat above the creatures of the kingdom he had built. Below, a swarm of monsters attacked him, and he realized he had made a universe in his own image, and that a mistake had been made.",
-      "spoken": "Doctor Doom sat above the creatures of the kingdom he had built. Below, a swarm of monsters attacked him, and he realized he had made a universe in his own image, and that a mistake had been made.",
-      "word_count": 38,
+      "text": "High above the kingdom he had built, Doctor Doom looked down from his throne. Then a swarm of monsters turned on him, and the realm he had shaped began to come apart.",
+      "spoken": "High above the kingdom he had built, Doctor Doom looked down from his throne. Then a swarm of monsters turned on him, and the realm he had shaped began to come apart.",
+      "word_count": 32,
       "issue": "Fantastic Four (1961) #611",
       "page": 8,
       "panel_region": "DOOMWORLD_CREATION_PANEL — Doom seated above his kingdom; a swarm of creatures attacks him below",
@@ -53,30 +53,30 @@
       "chapter": "Cold Open",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Before he ever created Battleworld, Victor von Doom got a dress rehearsal for godhood — and it began when Reed Richards's young daughter brought him into the Future Foundation.",
-      "spoken": "Before he ever created Battleworld, Victor von Doom got a dress rehearsal for godhood — and it began when Reed Richards's young daughter brought him into the Future Foundation.",
-      "word_count": 29,
+      "text": "Before Battleworld, Victor von Doom had a dress rehearsal for godhood. It began when Reed Richards's young daughter stood smiling beside a towering figure hidden under a dark cape, a visitor she had brought into the Future Foundation.",
+      "spoken": "Before Battleworld, Victor von Doom had a dress rehearsal for godhood. It began when Reed Richards's young daughter stood smiling beside a towering figure hidden under a dark cape, a visitor she had brought into the Future Foundation.",
+      "word_count": 38,
       "issue": "FF (2011) #1",
-      "page": 26,
-      "panel_region": "UNCLE_DOOM_REVEAL_PANEL — Full-page splash: hooded, masked Doctor Doom stands before large windows at dusk, welcomed by Valeria",
-      "framing": "full_page",
+      "page": 25,
+      "panel_region": "SHADOWED_CAPED_FIGURE_PANEL — Valeria smiles beside a huge dark caped figure while Reed and his father face it; the figure's face stays hidden",
+      "framing": "panel_crop",
       "capture_needed": false,
       "tts_audio": "audio/beat_002.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #1",
-        "page": 26,
-        "region": "UNCLE_DOOM_REVEAL_PANEL — Full-page splash: hooded, masked Doctor Doom stands before large windows at dusk, welcomed by Valeria",
-        "panel": "UNCLE_DOOM_REVEAL_PANEL — Full-page splash: hooded, masked Doctor Doom stands before large windows at dusk, welcomed by Valeria",
-        "framing": "full_page",
-        "asset_path": "../ep01_doom/pages/ff-2011-001/UNCLE_DOOM_REVEAL_PANEL_p26.webp",
+        "page": 25,
+        "region": "SHADOWED_CAPED_FIGURE_PANEL — Valeria smiles beside a huge dark caped figure while Reed and his father face it; the figure's face stays hidden",
+        "panel": "SHADOWED_CAPED_FIGURE_PANEL — Valeria smiles beside a huge dark caped figure while Reed and his father face it; the figure's face stays hidden",
+        "framing": "panel_crop",
+        "asset_path": "../ep01_doom/pages/ff-2011-001/SHADOWED_CAPED_FIGURE_PANEL_p25.webp",
         "capture_needed": false,
-        "file": "../ep01_doom/pages/ff-2011-001/UNCLE_DOOM_REVEAL_PANEL_p26.webp"
+        "file": "../ep01_doom/pages/ff-2011-001/SHADOWED_CAPED_FIGURE_PANEL_p25.webp"
       },
-      "panel_tag": "UNCLE_DOOM_REVEAL_PANEL",
-      "panel_hint": "Full-page splash: hooded, masked Doctor Doom stands before large windows at dusk, welcomed by Valeria",
-      "asset_path": "../ep01_doom/pages/ff-2011-001/UNCLE_DOOM_REVEAL_PANEL_p26.webp",
-      "file": "../ep01_doom/pages/ff-2011-001/UNCLE_DOOM_REVEAL_PANEL_p26.webp",
+      "panel_tag": "SHADOWED_CAPED_FIGURE_PANEL",
+      "panel_hint": "Valeria smiles beside a huge dark caped figure while Reed and his father face it; the figure's face stays hidden",
+      "asset_path": "../ep01_doom/pages/ff-2011-001/SHADOWED_CAPED_FIGURE_PANEL_p25.webp",
+      "file": "../ep01_doom/pages/ff-2011-001/SHADOWED_CAPED_FIGURE_PANEL_p25.webp",
       "capture_status": "CAPTURED_ON_BOX"
     },
     {
@@ -178,36 +178,6 @@
       "chapter": "Chapter 1: Uncle Doom Joins the Future Foundation",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "At Castle Doom, Kristoff sat on the throne in a green hood and told Nathaniel Richards that he asked too much. Nathaniel stood between an alternate Reed and a blue-masked figure and told Kristoff to throw the doors open, because Victor's life depended on it.",
-      "spoken": "At Castle Doom, Kristoff sat on the throne in a green hood and told Nathaniel Richards that he asked too much. Nathaniel stood between an alternate Reed and a blue-masked figure and told Kristoff to throw the doors open, because Victor's life depended on it.",
-      "word_count": 45,
-      "issue": "Fantastic Four (1961) #600",
-      "page": 12,
-      "panel_region": "KRISTOFF_THRONE_PANEL — Kristoff sits on the throne in Castle Doom; Nathaniel Richards stands between an alternate Reed and a blue-masked figure",
-      "framing": "pan",
-      "capture_needed": false,
-      "tts_audio": "audio/beat_006.mp3",
-      "visual": {
-        "kind": "comic",
-        "issue": "Fantastic Four (1961) #600",
-        "page": 12,
-        "region": "KRISTOFF_THRONE_PANEL — Kristoff sits on the throne in Castle Doom; Nathaniel Richards stands between an alternate Reed and a blue-masked figure",
-        "panel": "KRISTOFF_THRONE_PANEL — Kristoff sits on the throne in Castle Doom; Nathaniel Richards stands between an alternate Reed and a blue-masked figure",
-        "framing": "pan",
-        "asset_path": "../ep01_doom/pages/fantastic-four-1998-600/DAMAGED_DOOM_PANEL_p12.webp",
-        "capture_needed": false
-      },
-      "asset_path": "../ep01_doom/pages/fantastic-four-1998-600/DAMAGED_DOOM_PANEL_p12.webp",
-      "source_beat": "b098",
-      "panel_hint": "Castle Doom; Kristoff, a young partially masked man in a green hood, sits on the throne. Nathaniel Richards stands between an alternate Reed and a blue-metal masked figure and tells Kristoff to throw the doors open because Victor's life depends on it.",
-      "capture_status": "CAPTURED_ON_BOX"
-    },
-    {
-      "beat": 7,
-      "beat_id": "b007",
-      "chapter": "Chapter 1: Uncle Doom Joins the Future Foundation",
-      "speaker": "NARRATOR",
-      "voice": "en-US-BrianMultilingualNeural",
       "text": "In FF issue one, Reed was shocked by news from his daughter, Valeria Richards, and from his father. As the three descended a staircase, Reed forbade Valeria to continue with her plan, but his father insisted that she was doing what she was meant to do.",
       "spoken": "In FF issue one, Reed was shocked by news from his daughter, Valeria Richards, and from his father. As the three descended a staircase, Reed forbade Valeria to continue with her plan, but his father insisted that she was doing what she was meant to do.",
       "word_count": 46,
@@ -216,7 +186,7 @@
       "panel_region": "REED_FORBIDS_VALERIA_PANEL — Reed descending a staircase with Valeria and his father, then pointing angrily at Valeria",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_007.mp3",
+      "tts_audio": "audio/beat_006.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #1",
@@ -234,8 +204,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15564"
     },
     {
-      "beat": 8,
-      "beat_id": "b008",
+      "beat": 7,
+      "beat_id": "b007",
       "chapter": "Chapter 1: Uncle Doom Joins the Future Foundation",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -247,7 +217,7 @@
       "panel_region": "SHADOWED_CAPED_FIGURE_PANEL — Valeria, Reed, and Reed's father approach a huge dark caped figure; Valeria smiles beside it",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_008.mp3",
+      "tts_audio": "audio/beat_007.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #1",
@@ -265,8 +235,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15564"
     },
     {
-      "beat": 9,
-      "beat_id": "b009",
+      "beat": 8,
+      "beat_id": "b008",
       "chapter": "Chapter 1: Uncle Doom Joins the Future Foundation",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -277,8 +247,8 @@
       "page": 26,
       "panel_region": "UNCLE_DOOM_REVEAL_PANEL — Full-page splash: hooded, masked Doctor Doom stands before large windows at dusk",
       "framing": "full_page",
-      "capture_needed": true,
-      "tts_audio": "audio/beat_009.mp3",
+      "capture_needed": false,
+      "tts_audio": "audio/beat_008.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #1",
@@ -286,18 +256,20 @@
         "region": "UNCLE_DOOM_REVEAL_PANEL — Full-page splash: hooded, masked Doctor Doom stands before large windows at dusk",
         "panel": "UNCLE_DOOM_REVEAL_PANEL — Full-page splash: hooded, masked Doctor Doom stands before large windows at dusk",
         "framing": "full_page",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-001/UNCLE_DOOM_REVEAL_PANEL_p26.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-001/UNCLE_DOOM_REVEAL_PANEL_p26.webp"
       },
       "panel_tag": "UNCLE_DOOM_REVEAL_PANEL",
       "panel_hint": "Full-page splash: hooded, masked Doctor Doom stands before large windows at dusk",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15564"
+      "asset_path": "../ep01_doom/pages/ff-2011-001/UNCLE_DOOM_REVEAL_PANEL_p26.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15564",
+      "file": "../ep01_doom/pages/ff-2011-001/UNCLE_DOOM_REVEAL_PANEL_p26.webp"
     },
     {
-      "beat": 10,
-      "beat_id": "b010",
+      "beat": 9,
+      "beat_id": "b009",
       "chapter": "Chapter 2: An Unwelcome Guest at the Baxter Building",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -309,7 +281,7 @@
       "panel_region": "BEN_SMASHES_GROUND_PANEL — Ben smashes the ground and points angrily at Reed while Valeria and an older man stand nearby",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_010.mp3",
+      "tts_audio": "audio/beat_009.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -327,8 +299,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 11,
-      "beat_id": "b011",
+      "beat": 10,
+      "beat_id": "b010",
       "chapter": "Chapter 2: An Unwelcome Guest at the Baxter Building",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -340,7 +312,7 @@
       "panel_region": "DOOM_PROVOKES_BEN_PANEL — Reed holds back a lunging Ben while Doom speaks; final close-up of Doom's mask",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_011.mp3",
+      "tts_audio": "audio/beat_010.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -358,8 +330,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 12,
-      "beat_id": "b012",
+      "beat": 11,
+      "beat_id": "b011",
       "chapter": "Chapter 2: An Unwelcome Guest at the Baxter Building",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -371,7 +343,7 @@
       "panel_region": "THROWN_CHAIR_PANEL — Doom stops a thrown chair with a blue blast; Ben charges while Reed shouts",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_012.mp3",
+      "tts_audio": "audio/beat_011.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -389,8 +361,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 13,
-      "beat_id": "b013",
+      "beat": 12,
+      "beat_id": "b012",
       "chapter": "Chapter 2: An Unwelcome Guest at the Baxter Building",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -402,7 +374,7 @@
       "panel_region": "SUE_FORCE_FIELD_PANEL — Ben frozen in Sue's glowing blue force field as Doom holds a fiery orange orb",
       "framing": "zoom",
       "capture_needed": true,
-      "tts_audio": "audio/beat_013.mp3",
+      "tts_audio": "audio/beat_012.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -420,8 +392,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 14,
-      "beat_id": "b014",
+      "beat": 13,
+      "beat_id": "b013",
       "chapter": "Chapter 2: An Unwelcome Guest at the Baxter Building",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -433,7 +405,7 @@
       "panel_region": "VALERIA_ADMITS_INVITATION_PANEL — Ben questions Reed and Sue; Valeria admits responsibility before Ben leaves",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_014.mp3",
+      "tts_audio": "audio/beat_013.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -451,20 +423,20 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 15,
-      "beat_id": "b015",
+      "beat": 14,
+      "beat_id": "b014",
       "chapter": "Chapter 2: An Unwelcome Guest at the Baxter Building",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Doom declared that restoring his mind was all that mattered now. Sue warned him to stop pushing her or she would put damaging air bubbles in his brain, then walked away.",
-      "spoken": "Doom declared that restoring his mind was all that mattered now. Sue warned him to stop pushing her or she would put damaging air bubbles in his brain, then walked away.",
-      "word_count": 31,
+      "text": "Doom said that his restoration was all that mattered now. Sue warned him not to push her, or she would put damaging air bubbles in his brain, then walked away.",
+      "spoken": "Doom said that his restoration was all that mattered now. Sue warned him not to push her, or she would put damaging air bubbles in his brain, then walked away.",
+      "word_count": 30,
       "issue": "FF (2011) #2",
       "page": 8,
       "panel_region": "SUE_WARNS_DOOM_PANEL — Sue confronts Reed and Doom before leaving; Spider-Man remains behind",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_015.mp3",
+      "tts_audio": "audio/beat_014.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -482,8 +454,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 16,
-      "beat_id": "b016",
+      "beat": 15,
+      "beat_id": "b015",
       "chapter": "Chapter 2: An Unwelcome Guest at the Baxter Building",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -495,7 +467,7 @@
       "panel_region": "CLASSROOM_DIAGNOSIS_PANEL — Circular classroom: Reed brings Doom before the children; Valeria describes the damage",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_016.mp3",
+      "tts_audio": "audio/beat_015.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -513,8 +485,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 17,
-      "beat_id": "b017",
+      "beat": 16,
+      "beat_id": "b016",
       "chapter": "Chapter 2: An Unwelcome Guest at the Baxter Building",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -526,7 +498,7 @@
       "panel_region": "BACKUP_NEEDED_PANEL — Repeated panels of Doom seated, Reed behind him, and Valeria trying to get Doom's attention",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_017.mp3",
+      "tts_audio": "audio/beat_016.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -544,8 +516,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 18,
-      "beat_id": "b018",
+      "beat": 17,
+      "beat_id": "b017",
       "chapter": "Chapter 2: An Unwelcome Guest at the Baxter Building",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -557,7 +529,7 @@
       "panel_region": "DOOM_NAMES_KRISTOFF_PANEL — Seated Doom turns toward Valeria and names Kristoff",
       "framing": "zoom",
       "capture_needed": true,
-      "tts_audio": "audio/beat_018.mp3",
+      "tts_audio": "audio/beat_017.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -575,8 +547,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 19,
-      "beat_id": "b019",
+      "beat": 18,
+      "beat_id": "b018",
       "chapter": "Chapter 3: The Backup Inside Kristoff",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -588,7 +560,7 @@
       "panel_region": "LATVERIA_ARRIVAL_PANEL — Silver craft flies over Latveria and lands; Doom and companions pass between rows of soldiers",
       "framing": "pan",
       "capture_needed": true,
-      "tts_audio": "audio/beat_019.mp3",
+      "tts_audio": "audio/beat_018.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -606,8 +578,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 20,
-      "beat_id": "b020",
+      "beat": 19,
+      "beat_id": "b019",
       "chapter": "Chapter 3: The Backup Inside Kristoff",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -619,7 +591,7 @@
       "panel_region": "BOTTOM_LEFT_PANEL — Young Kristoff in a red robe stands beside seated Doom in Doom's library",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_020.mp3",
+      "tts_audio": "audio/beat_019.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #258",
@@ -638,8 +610,8 @@
       "mapping_note": "unavailable original scene; rewritten for Fantastic Four (1961) #258 p. 12 (on box)"
     },
     {
-      "beat": 21,
-      "beat_id": "b021",
+      "beat": 20,
+      "beat_id": "b020",
       "chapter": "Chapter 3: The Backup Inside Kristoff",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -651,7 +623,7 @@
       "panel_region": "KRISTOFF_UNMASKS_PANEL — Doom leads companions across the throne room; the enthroned masked figure opens his mask and bows",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_021.mp3",
+      "tts_audio": "audio/beat_020.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -669,8 +641,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 22,
-      "beat_id": "b022",
+      "beat": 21,
+      "beat_id": "b021",
       "chapter": "Chapter 3: The Backup Inside Kristoff",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -682,7 +654,7 @@
       "panel_region": "ENGRAM_BACKUP_PANEL — Bottom panel only: Valeria beside a red, tube-covered device",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_022.mp3",
+      "tts_audio": "audio/beat_021.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -700,8 +672,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 23,
-      "beat_id": "b023",
+      "beat": 22,
+      "beat_id": "b022",
       "chapter": "Chapter 3: The Backup Inside Kristoff",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -713,7 +685,7 @@
       "panel_region": "KRISTOFF_OBJECTS_PANEL — Laboratory: Doom, Kristoff, Valeria, Reed, and Sue discuss and prepare for the transfer",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_023.mp3",
+      "tts_audio": "audio/beat_022.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -731,8 +703,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 24,
-      "beat_id": "b024",
+      "beat": 23,
+      "beat_id": "b023",
       "chapter": "Chapter 3: The Backup Inside Kristoff",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -744,7 +716,7 @@
       "panel_region": "REED_HESITATES_PANEL — Reed hesitates before a screen showing overwrite, transfer, and purge options; Franklin and Valeria nearby",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_024.mp3",
+      "tts_audio": "audio/beat_023.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -762,8 +734,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 25,
-      "beat_id": "b025",
+      "beat": 24,
+      "beat_id": "b024",
       "chapter": "Chapter 3: The Backup Inside Kristoff",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -775,7 +747,7 @@
       "panel_region": "TRANSFER_EXPLOSION_PANEL — Reed selects transfer; orange energy engulfs two figures before an explosion throws the others back",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_025.mp3",
+      "tts_audio": "audio/beat_024.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -793,8 +765,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 26,
-      "beat_id": "b026",
+      "beat": 25,
+      "beat_id": "b025",
       "chapter": "Chapter 4: Doom Is Reborn",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -806,7 +778,7 @@
       "panel_region": "DOOM_IN_FLAMES_PANEL — Full-page image: Doom kneels amid fire and rubble with a glowing blue symbol above his open palm",
       "framing": "full_page",
       "capture_needed": true,
-      "tts_audio": "audio/beat_026.mp3",
+      "tts_audio": "audio/beat_025.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -824,8 +796,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 27,
-      "beat_id": "b027",
+      "beat": 26,
+      "beat_id": "b026",
       "chapter": "Chapter 4: Doom Is Reborn",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -837,7 +809,7 @@
       "panel_region": "DOOM_REBORN_PANEL — Kristoff reaches toward kneeling Doom; close-up of Doom's mask as he refuses the throne",
       "framing": "zoom",
       "capture_needed": true,
-      "tts_audio": "audio/beat_027.mp3",
+      "tts_audio": "audio/beat_026.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -855,8 +827,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 28,
-      "beat_id": "b028",
+      "beat": 27,
+      "beat_id": "b027",
       "chapter": "Chapter 4: Doom Is Reborn",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -868,7 +840,7 @@
       "panel_region": "PROMISE_REVEALED_PANEL — Doom addresses Reed and Valeria about his promise as an off-panel speaker mentions a deal",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_028.mp3",
+      "tts_audio": "audio/beat_027.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -886,8 +858,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 29,
-      "beat_id": "b029",
+      "beat": 28,
+      "beat_id": "b028",
       "chapter": "Chapter 4: Doom Is Reborn",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -899,7 +871,7 @@
       "panel_region": "SECRET_DEAL_PANEL — Valeria and Doom face Reed; close-up of Doom revealing his side of the deal",
       "framing": "zoom",
       "capture_needed": true,
-      "tts_audio": "audio/beat_029.mp3",
+      "tts_audio": "audio/beat_028.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #2",
@@ -917,8 +889,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
-      "beat": 30,
-      "beat_id": "b030",
+      "beat": 29,
+      "beat_id": "b029",
       "chapter": "Chapter 4: Doom Is Reborn",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -930,7 +902,7 @@
       "panel_region": "BAXTER_BUILDING_WARNING_PANEL — Silver craft leave trails around the Baxter Building; close-up of Doom beside Reed at a window",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_030.mp3",
+      "tts_audio": "audio/beat_029.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #3",
@@ -948,8 +920,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
-      "beat": 31,
-      "beat_id": "b031",
+      "beat": 30,
+      "beat_id": "b030",
       "chapter": "Chapter 5: Doom's Symposium of Villains",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -961,7 +933,7 @@
       "panel_region": "WIZARD_INVITATION_PANEL — The Wizard with Bentley receives an invitation to Victor von Doom's symposium",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_031.mp3",
+      "tts_audio": "audio/beat_030.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #3",
@@ -979,8 +951,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
-      "beat": 32,
-      "beat_id": "b032",
+      "beat": 31,
+      "beat_id": "b031",
       "chapter": "Chapter 5: Doom's Symposium of Villains",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -992,7 +964,7 @@
       "panel_region": "ROUND_TABLE_SYMPOSIUM_PANEL — Doom, Reed, and invited villains around a round table; Valeria is invited to speak",
       "framing": "pan",
       "capture_needed": true,
-      "tts_audio": "audio/beat_032.mp3",
+      "tts_audio": "audio/beat_031.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #3",
@@ -1010,8 +982,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
-      "beat": 33,
-      "beat_id": "b033",
+      "beat": 32,
+      "beat_id": "b032",
       "chapter": "Chapter 5: Doom's Symposium of Villains",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1023,7 +995,7 @@
       "panel_region": "WATCHER_APPEARS_PANEL — Towering bald Watcher with glowing orange eyes looms over the group as Reed confronts Valeria",
       "framing": "zoom",
       "capture_needed": true,
-      "tts_audio": "audio/beat_033.mp3",
+      "tts_audio": "audio/beat_032.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #3",
@@ -1041,8 +1013,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
-      "beat": 34,
-      "beat_id": "b034",
+      "beat": 33,
+      "beat_id": "b033",
       "chapter": "Chapter 5: Doom's Symposium of Villains",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1054,7 +1026,7 @@
       "panel_region": "VALERIA_FINDS_COUNCIL_PANEL — Flashback: Valeria enters a blazing circular portal, crosses ruins, and faces alternate Reeds",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_034.mp3",
+      "tts_audio": "audio/beat_033.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #3",
@@ -1072,8 +1044,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
-      "beat": 35,
-      "beat_id": "b035",
+      "beat": 34,
+      "beat_id": "b034",
       "chapter": "Chapter 5: Doom's Symposium of Villains",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1085,7 +1057,7 @@
       "panel_region": "FOUR_REEDS_RETURN_PANEL — Giant armored figures tear apart a structure; Valeria stands by a sealed portal with four alternate Reeds",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_035.mp3",
+      "tts_audio": "audio/beat_034.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #3",
@@ -1103,8 +1075,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
-      "beat": 36,
-      "beat_id": "b036",
+      "beat": 35,
+      "beat_id": "b035",
       "chapter": "Chapter 5: Doom's Symposium of Villains",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1116,7 +1088,7 @@
       "panel_region": "VALERIA_LEFT_ALONE_PANEL — Alternate Reeds locate energy sources and leave; final overhead view of Valeria alone by the portal",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_036.mp3",
+      "tts_audio": "audio/beat_035.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #3",
@@ -1134,8 +1106,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
-      "beat": 37,
-      "beat_id": "b037",
+      "beat": 36,
+      "beat_id": "b036",
       "chapter": "Chapter 6: The Four Reeds Prepare for War",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1147,7 +1119,7 @@
       "panel_region": "ALIEN_MEMORY_EXTRACTED_PANEL — Old Atlantis: green energy blasts a captured alien and an alternate Reed displays a hologram",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_037.mp3",
+      "tts_audio": "audio/beat_036.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #3",
@@ -1165,8 +1137,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
-      "beat": 38,
-      "beat_id": "b038",
+      "beat": 37,
+      "beat_id": "b037",
       "chapter": "Chapter 6: The Four Reeds Prepare for War",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1178,7 +1150,7 @@
       "panel_region": "FOREVER_CITY_PANEL — An armored alternate Reed faces Mole Man and the Moloids",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_038.mp3",
+      "tts_audio": "audio/beat_037.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #3",
@@ -1196,8 +1168,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
-      "beat": 39,
-      "beat_id": "b039",
+      "beat": 38,
+      "beat_id": "b038",
       "chapter": "Chapter 6: The Four Reeds Prepare for War",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1209,7 +1181,7 @@
       "panel_region": "INHUMANS_DISCOVER_PLAN_PANEL — Blue Area of the Moon: a red monster pins down a bald alternate Reed before the Inhumans",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_039.mp3",
+      "tts_audio": "audio/beat_038.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #3",
@@ -1227,8 +1199,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
-      "beat": 40,
-      "beat_id": "b040",
+      "beat": 39,
+      "beat_id": "b039",
       "chapter": "Chapter 6: The Four Reeds Prepare for War",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1240,7 +1212,7 @@
       "panel_region": "ANNIHILUS_BARGAIN_PANEL — Negative Zone: an alternate Reed proposes a portal to the towering insectoid Annihilus",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_040.mp3",
+      "tts_audio": "audio/beat_039.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #3",
@@ -1258,8 +1230,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
-      "beat": 41,
-      "beat_id": "b041",
+      "beat": 40,
+      "beat_id": "b040",
       "chapter": "Chapter 6: The Four Reeds Prepare for War",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1271,7 +1243,7 @@
       "panel_region": "ORCHESTRATE_A_WAR_PANEL — Three alternate Reeds regroup before a huge tower under construction; final close-up",
       "framing": "zoom",
       "capture_needed": true,
-      "tts_audio": "audio/beat_041.mp3",
+      "tts_audio": "audio/beat_040.mp3",
       "visual": {
         "kind": "comic",
         "issue": "FF (2011) #3",
@@ -1289,8 +1261,8 @@
       "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
-      "beat": 42,
-      "beat_id": "b042",
+      "beat": 41,
+      "beat_id": "b041",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1302,7 +1274,7 @@
       "panel_region": "CELESTIALS_CONFRONT_PANEL — Doom and the Future Foundation facing the Celestials",
       "framing": "pan",
       "capture_needed": true,
-      "tts_audio": "audio/beat_042.mp3",
+      "tts_audio": "audio/beat_041.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1315,8 +1287,8 @@
       }
     },
     {
-      "beat": 43,
-      "beat_id": "b043",
+      "beat": 42,
+      "beat_id": "b042",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1328,7 +1300,7 @@
       "panel_region": "CELESTIALS_BRIDGE_STAND_PANEL — Doctor Doom stepping alone toward the towering golden Mad Celestials at the threshold of the Bridge",
       "framing": "full_page",
       "capture_needed": true,
-      "tts_audio": "audio/beat_043.mp3",
+      "tts_audio": "audio/beat_042.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1341,8 +1313,8 @@
       }
     },
     {
-      "beat": 44,
-      "beat_id": "b044",
+      "beat": 43,
+      "beat_id": "b043",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1354,7 +1326,7 @@
       "panel_region": "DOOM_SACRIFICE_PANEL — Doom offering to hold off the Celestials",
       "framing": "zoom",
       "capture_needed": true,
-      "tts_audio": "audio/beat_044.mp3",
+      "tts_audio": "audio/beat_043.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1367,8 +1339,8 @@
       }
     },
     {
-      "beat": 45,
-      "beat_id": "b045",
+      "beat": 44,
+      "beat_id": "b044",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1380,7 +1352,7 @@
       "panel_region": "VALERIA_CONFESSES_PANEL — Valeria confessing to Doom",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_045.mp3",
+      "tts_audio": "audio/beat_044.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1393,8 +1365,8 @@
       }
     },
     {
-      "beat": 46,
-      "beat_id": "b046",
+      "beat": 45,
+      "beat_id": "b045",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1406,7 +1378,7 @@
       "panel_region": "VALERIA_WHISPERS_PANEL — Valeria whispering to Doom",
       "framing": "zoom",
       "capture_needed": true,
-      "tts_audio": "audio/beat_046.mp3",
+      "tts_audio": "audio/beat_045.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1419,8 +1391,8 @@
       }
     },
     {
-      "beat": 47,
-      "beat_id": "b047",
+      "beat": 46,
+      "beat_id": "b046",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1432,7 +1404,7 @@
       "panel_region": "DOOM_ADMITS_PANEL — Doom facing the Celestials alone",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_047.mp3",
+      "tts_audio": "audio/beat_046.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1445,8 +1417,8 @@
       }
     },
     {
-      "beat": 48,
-      "beat_id": "b048",
+      "beat": 47,
+      "beat_id": "b047",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1458,7 +1430,7 @@
       "panel_region": "DOOM_FALLS_PANEL — Doom struck down by the Celestials",
       "framing": "pan",
       "capture_needed": true,
-      "tts_audio": "audio/beat_048.mp3",
+      "tts_audio": "audio/beat_047.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1471,8 +1443,8 @@
       }
     },
     {
-      "beat": 49,
-      "beat_id": "b049",
+      "beat": 48,
+      "beat_id": "b048",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1484,7 +1456,7 @@
       "panel_region": "DOOM_STRUCK_DOWN_PANEL — Blinding Celestial fire engulfing Doctor Doom as the portal seals behind Valeria",
       "framing": "zoom",
       "capture_needed": true,
-      "tts_audio": "audio/beat_049.mp3",
+      "tts_audio": "audio/beat_048.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1497,8 +1469,8 @@
       }
     },
     {
-      "beat": 50,
-      "beat_id": "b050",
+      "beat": 49,
+      "beat_id": "b049",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1510,7 +1482,7 @@
       "panel_region": "INFINITY_GAUNTLETS_PANEL — After surviving the Mad Celestials, Doom sits enthroned among alternate Dooms chanting his name; bottom panels show him examining the two Infinity Gauntlets. The Celestials themselves are not shown.",
       "framing": "zoom",
       "capture_needed": false,
-      "tts_audio": "audio/beat_050.mp3",
+      "tts_audio": "audio/beat_049.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1535,8 +1507,8 @@
       "review_note": "Image reviewed; narration trimmed to the visible scene."
     },
     {
-      "beat": 51,
-      "beat_id": "b051",
+      "beat": 50,
+      "beat_id": "b050",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1548,7 +1520,7 @@
       "panel_region": "GAUNTLETS_GIFT_PANEL — Doom finding Valeria's gift of Infinity Gauntlets and alternate Dooms",
       "framing": "zoom",
       "capture_needed": true,
-      "tts_audio": "audio/beat_051.mp3",
+      "tts_audio": "audio/beat_050.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1561,8 +1533,8 @@
       }
     },
     {
-      "beat": 52,
-      "beat_id": "b052",
+      "beat": 51,
+      "beat_id": "b051",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1574,7 +1546,7 @@
       "panel_region": "PARLIAMENT_OF_DOOM_PANEL — Doctor Doom presiding over a hall of lobotomized alternate Dooms with two Infinity Gauntlets",
       "framing": "pan",
       "capture_needed": true,
-      "tts_audio": "audio/beat_052.mp3",
+      "tts_audio": "audio/beat_051.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1587,8 +1559,8 @@
       }
     },
     {
-      "beat": 53,
-      "beat_id": "b053",
+      "beat": 52,
+      "beat_id": "b052",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1600,7 +1572,7 @@
       "panel_region": "DOOMWORLD_PANEL — Doom creates a new universe in a huge burst of light; narration says he worked to make all of it.",
       "framing": "full_page",
       "capture_needed": false,
-      "tts_audio": "audio/beat_053.mp3",
+      "tts_audio": "audio/beat_052.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1619,8 +1591,8 @@
       "mapping_note": "on-box page locked from V&A capture_map.jsonl (p. 5)"
     },
     {
-      "beat": 54,
-      "beat_id": "b054",
+      "beat": 53,
+      "beat_id": "b053",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1632,7 +1604,7 @@
       "panel_region": "DOOMWORLD_CREATED_PANEL — Doom creating Doomworld",
       "framing": "pan",
       "capture_needed": true,
-      "tts_audio": "audio/beat_054.mp3",
+      "tts_audio": "audio/beat_053.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1645,8 +1617,8 @@
       }
     },
     {
-      "beat": 55,
-      "beat_id": "b055",
+      "beat": 54,
+      "beat_id": "b054",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1658,7 +1630,7 @@
       "panel_region": "DOOMWORLD_CREATION_PANEL — Doctor Doom reshaping an empty universe into a sprawling realm of castles and magic",
       "framing": "full_page",
       "capture_needed": true,
-      "tts_audio": "audio/beat_055.mp3",
+      "tts_audio": "audio/beat_054.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1671,8 +1643,8 @@
       }
     },
     {
-      "beat": 56,
-      "beat_id": "b056",
+      "beat": 55,
+      "beat_id": "b055",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1684,7 +1656,7 @@
       "panel_region": "DOOMWORLD_REVOLT_PANEL — Doom bound in his prison after the people of Doomworld defeated him and chained him beneath the mountain.",
       "framing": "pan",
       "capture_needed": false,
-      "tts_audio": "audio/beat_056.mp3",
+      "tts_audio": "audio/beat_055.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1703,8 +1675,8 @@
       "mapping_note": "on-box page locked from V&A capture_map.jsonl (p. 15)"
     },
     {
-      "beat": 57,
-      "beat_id": "b057",
+      "beat": 56,
+      "beat_id": "b056",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1716,7 +1688,7 @@
       "panel_region": "DOOMWORLD_PRIESTS_PANEL — The high priests of Doomworld imprisoning Doom",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_057.mp3",
+      "tts_audio": "audio/beat_056.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1729,8 +1701,8 @@
       }
     },
     {
-      "beat": 58,
-      "beat_id": "b058",
+      "beat": 57,
+      "beat_id": "b057",
       "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1742,7 +1714,7 @@
       "panel_region": "DOOM_IMPRISONED_PANEL — Doom's own high priests of science and professors of magic chaining their creator in a dark dungeon",
       "framing": "zoom",
       "capture_needed": true,
-      "tts_audio": "audio/beat_058.mp3",
+      "tts_audio": "audio/beat_057.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
@@ -1753,6 +1725,36 @@
         "asset_path": null,
         "capture_needed": true
       }
+    },
+    {
+      "beat": 58,
+      "beat_id": "b058",
+      "chapter": "Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611",
+      "speaker": "NARRATOR",
+      "voice": "en-US-BrianMultilingualNeural",
+      "text": "At Castle Doom, Kristoff sat on the throne in a green hood and told Nathaniel Richards that he asked too much. Nathaniel stood between an alternate Reed and a blue-masked figure and told Kristoff to throw the doors open, because Victor's life depended on it.",
+      "spoken": "At Castle Doom, Kristoff sat on the throne in a green hood and told Nathaniel Richards that he asked too much. Nathaniel stood between an alternate Reed and a blue-masked figure and told Kristoff to throw the doors open, because Victor's life depended on it.",
+      "word_count": 45,
+      "issue": "Fantastic Four (1961) #600",
+      "page": 12,
+      "panel_region": "KRISTOFF_THRONE_PANEL — Kristoff sits on the throne in Castle Doom; Nathaniel Richards stands between an alternate Reed and a blue-masked figure",
+      "framing": "pan",
+      "capture_needed": false,
+      "tts_audio": "audio/beat_058.mp3",
+      "visual": {
+        "kind": "comic",
+        "issue": "Fantastic Four (1961) #600",
+        "page": 12,
+        "region": "KRISTOFF_THRONE_PANEL — Kristoff sits on the throne in Castle Doom; Nathaniel Richards stands between an alternate Reed and a blue-masked figure",
+        "panel": "KRISTOFF_THRONE_PANEL — Kristoff sits on the throne in Castle Doom; Nathaniel Richards stands between an alternate Reed and a blue-masked figure",
+        "framing": "pan",
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-600/DAMAGED_DOOM_PANEL_p12.webp",
+        "capture_needed": false
+      },
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-600/DAMAGED_DOOM_PANEL_p12.webp",
+      "source_beat": "b098",
+      "panel_hint": "Castle Doom; Kristoff, a young partially masked man in a green hood, sits on the throne. Nathaniel Richards stands between an alternate Reed and a blue-metal masked figure and tells Kristoff to throw the doors open because Victor's life depends on it.",
+      "capture_status": "CAPTURED_ON_BOX"
     },
     {
       "beat": 59,
