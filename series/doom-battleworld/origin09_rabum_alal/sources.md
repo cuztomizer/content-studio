@@ -47,3 +47,9 @@ Every scene in Origin Episode 9 is verified against published Marvel Comics cont
   - Old b114: previous Episode 9 b060 → b055.
   - Old b115: previous Episode 9 b062 → b058.
   - Old b116: previous Episode 9 b064 → b060.
+
+## Capture Lock (Dec 31, 2026)
+
+All 98 beats are locked to verified on-box pages. Several New Avengers (2013) capture filenames do not match the page shown in the file, so each beat uses the file whose art matches its page. Beat 069 no longer depends on New Avengers (2013) #30, page 15, which is not on the box; it now uses page 16, where the eyepatched man says they never even glimpsed an Ivory King and Hank presses a hand to his head. Beat 015 remains medium confidence because the blue face-like image is faint.
+
+Secret Wars (2015) #5, pages 10-15, cover the Molecule Man bomb backstory here. Origin Episode 10 uses page 15 for Doom facing the Beyonders in the white void. The scenes differ, and this episode does not narrate Battleworld being forged.

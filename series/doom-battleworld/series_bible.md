@@ -101,9 +101,9 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 63 | 1,957 | 13.0 min | 25–40 min (30 min) |
 | **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,290 | 8.6 min | 25–40 min (32 min) |
 | **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 43 | 1,235 | 8.2 min | 25–40 min (30 min) |
-| **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 98 | 2,394 | 16.0 min | 25–40 min (34 min) |
+| **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 98 | 2,398 | 16.0 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 79 | 1,783 | 11.9 min | 25–40 min (32 min) |
-| — | **Origin Series Total (Ep 01–10)** | — | — | **all 10 fully narrated** | **889** | **26,691** | **177.9 min current** | **~296 min (~4h 56m / ~5 hrs)** |
+| — | **Origin Series Total (Ep 01–10)** | — | — | **all 10 fully narrated** | **889** | **26,695** | **178.0 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
 
 ---
@@ -178,7 +178,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 09 — `Doctor Doom: The Secret of Rabum Alal` *(37 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin09_rabum_alal/`
 - **ES Title:** `Doctor Doom: El Secreto de Rabum Alal` *(37 chars)*
-- **Runtime:** Currently 98 beats, 2,394 words (16.0 min; 18 beats on box). **Target: ~34 min (~5,100 words).**
+- **Runtime:** Currently 98 beats, 2,398 words (16.0 min; 98 beats on box). **Target: ~34 min (~5,100 words).**
 - **Hook:** A dark blue planet hangs over Doom's castle in Latveria, and bronze-armored soldiers pour over the castle walls (*New Avengers* 2013 #6, pp. 9–10).
 - **Chapters & Verified Issues:** Ch 1–3 Blue Hell over Latveria, the destruction of the other world, and the fallen artifact (*New Avengers* 2013 #6, pp. 5–20, 24); Ch 4 Dinner at Castle Doom (*New Avengers* 2013 #7, pp. 13–16); Ch 5–6 Doom parts with Namor, the fall of Wakanda and Shuri's stand, and Doom's laboratory (*New Avengers* 2013 #24, pp. 14, 21–26, 28, 30–35); Ch 7 The Molecule Man Bombs (*Secret Wars* #5); Ch 8 Doom's Twenty-Five-Year Campaign (*Secret Wars* #5); Ch 9 The Beyonders Kill the Gods (*New Avengers* 2013 #30, pp. 5–24); Ch 10 The Secret of Rabum Alal (*New Avengers* 2013 #31, pp. 5–23); Handoff to Origin Episode 10 (*New Avengers* 2013 #31, p. 24). See `origin09_rabum_alal/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 10 (*Doctor Doom vs the Beyonders*), ending on *New Avengers* (2013) #31 p. 23, where Doom confirms to Strange that he is Rabum Alal; b098 uses p. 24 as the handoff to Origin Episode 10.
@@ -186,7 +186,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 10 (origin finale) — `Doctor Doom vs the Beyonders` *(28 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin10_beyonders/`
 - **ES Title:** `Doctor Doom contra los Beyonders` *(32 chars)*
-- **Runtime:** Currently 79 beats, 1,783 words (11.9 min; 53 beats on box). **Target: ~32 min (~4,800 words).**
+- **Runtime:** Currently 79 beats, 1,783 words (11.9 min; 79 beats on box). **Target: ~32 min (~4,800 words).**
 - **Hook:** During the Final Incursion, warships invade Manhattan on Earth-616 — and the Avengers, Illuminati, and Reed Richards run out of time.
 - **Planned Chapters & Verified Issues:** Cold Open (*Secret Wars* #1 pp. 6, 11; *Secret Wars* #5 p. 15 — reuses old `b002`); Ch 1–4 The Final Incursion and the Life Raft (*Secret Wars* (2015) #1 pp. 6–8, 11–35); Ch 5–7 Molecule Man's Story, the Library of Worlds, and Doctor Strange (*Secret Wars* (2015) #1 p. 2; *New Avengers* (2013) #33 pp. 5–27); Ch 8 Facing the Beyonders (*New Avengers* (2013) #33 pp. 28, 30–33; *Secret Wars* (2015) #1 pp. 2–3; *Secret Wars* (2015) #5 p. 15); Ch 9 I. DOOM. (*Secret Wars* (2015) #1 p. 4). Battleworld's creation is reserved for Episode 12. See `origin10_beyonders/sources.md`.
 - **Handoff:** Keeps the Beyonders cliffhanger ("I. DOOM."), then bridges to Episode 11 (Side Quest): *"Before that final stand, Doom had lived through one more story the world rarely tells: the year the Scarlet Witch lived in his castle, and the wedding that never happened. Next: Doom and Wanda."*

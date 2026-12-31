@@ -16,3 +16,7 @@ Every scene in Origin Episode 10 is verified against published Marvel Comics con
 - `../ep01_doom/pages/avengers-the-childrens-crusade-2010-03/WANDA_WEDDING_DOOM_PANEL_p23.webp` — Avengers: The Children's Crusade (2010) #3, p. 23, used for the bridge to the side quest.
 
 Episode 10 stops at the confrontation and Doom's answer, "I. DOOM." The creation of Battleworld remains reserved for Episode 12.
+
+## Capture Lock (Dec 31, 2026)
+
+All 79 beats are locked to verified on-box pages, all high confidence. The 26 New Avengers (2013) #33 beats that were still queued now use the captured pages. Beat 069 uses New Avengers (2013) #33, page 30, a full landscape spread showing Strange, Molecule Man, and Doom on a floating platform facing a vortex and a white rupture.
