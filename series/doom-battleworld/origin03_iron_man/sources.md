@@ -20,3 +20,8 @@ Every scene in Origin Episode 3 is verified against published Marvel Comics cont
 - `origin03_iron_man/capture_map.jsonl` — Visuals & Animation capture map; available on the box only.
 - All 91 beats are locked to existing captures. Eleven beats with no page that showed the original narration were rewritten onto captured pages: b007, b023, b027, b037, b038, b039, b046, b074, b080, b082, b091.
 - The handoff citation is X-Men (1963) #145, the name listed on marvelcomicsapp.com.
+
+## Expansion Page Reads
+- `../page_reads/iron_man_1968_149.md`, `../page_reads/iron_man_1968_150.md`, `../page_reads/iron_man_1968_249.md`, and `../page_reads/iron_man_1968_250.md` — full page logs used to add 38 verified scenes. Every previously locked beat is kept, in issue and page order, and both the cold open and the handoff to Origin Episode 4 are unchanged.
+- `../page_reads/fantastic_four_1961_288.md` — reviewed and not used. Origin Episode 6 already covers Fantastic Four (1961) #288 pages 12, 13, 15, 19, 20, and 22, and the issue is Doom and the Beyonder, not the Iron Man story.
+- New expansion beats are marked capture needed. See `capture_request_for_va.md`.
