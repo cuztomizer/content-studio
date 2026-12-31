@@ -93,7 +93,7 @@ Old source: `ep01_doom/beats.json` (124 beats). **123 of 124** old beats are car
 | b086 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #2 | 24 | Episode 11 (Side Quest) | b013 | on-box page locked from V&A capture_map.jsonl (p. 24) |
 | b087 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #3 | 23 | Episode 11 (Side Quest) | b018 | on-box page locked from V&A capture_map.jsonl (p. 23) |
 | b088 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #4 | 14 | Episode 11 (Side Quest) | b026 | on-box page locked from V&A capture_map.jsonl (p. 14) |
-| b089 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #5 | 23 | Episode 11 (Side Quest) | b034 | on-box page locked from V&A capture_map.jsonl (p. 23) |
+| b089 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #5 | 23 | Episode 11 (Side Quest) | b035 | on-box page locked from V&A capture_map.jsonl (p. 23) |
 | b090 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #7 | 15 | Episode 11 (Side Quest) | b042 | on-box page locked from V&A capture_map.jsonl (p. 15) |
 | b091 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #7 | 16 | Episode 11 (Side Quest) | b045 | on-box page locked from V&A capture_map.jsonl (p. 16) |
 | b092 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #7 | 20 | Episode 11 (Side Quest) | b048 | on-box page locked from V&A capture_map.jsonl (p. 20) |
