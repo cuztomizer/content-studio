@@ -99,7 +99,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 85 | 1,823 | 12.2 min | 25–40 min (28 min) |
 | **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 82 | 2,667 | 17.8 min | 25–40 min (30 min) |
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 63 | 1,957 | 13.0 min | 25–40 min (30 min) |
-| **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,291 | 8.6 min | 25–40 min (32 min) |
+| **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,292 | 8.6 min | 25–40 min (32 min) |
 | **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **partially narrated** | 63 | 1,962 | 13.1 min | 25–40 min (30 min) |
 | **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 98 | 2,398 | 16.0 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 79 | 1,783 | 11.9 min | 25–40 min (32 min) |
