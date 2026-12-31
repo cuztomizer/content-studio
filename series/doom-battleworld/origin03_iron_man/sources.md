@@ -17,6 +17,6 @@ Every scene in Origin Episode 3 is verified against published Marvel Comics cont
   - #4 ("Knightmare's End"): `https://marvel.fandom.com/wiki/Iron_Man:_Legacy_of_Doom_Vol_1_4` (creature of thousands of eyeballs, Mephisto's trap, combined sword and scabbard).
 
 ## Capture Lock
-- origin03_iron_man/capture_map.jsonl — Visuals & Animation capture map; available on the box only.
+- `origin03_iron_man/capture_map.jsonl` — Visuals & Animation capture map; available on the box only.
 - All 95 beats are locked to existing captures. Thirteen beats with no page that showed the original narration were rewritten onto captured pages: b007, b023, b027, b037, b038, b039, b046, b074, b080, b082, b091, b093, b094.
 - The handoff citation is X-Men (1963) #145, the name listed on marvelcomicsapp.com.
