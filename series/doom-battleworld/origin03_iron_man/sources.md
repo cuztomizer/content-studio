@@ -18,7 +18,7 @@ Every scene in Origin Episode 3 is verified against published Marvel Comics cont
 
 ## Capture Lock
 - `origin03_iron_man/capture_map.jsonl` — Visuals & Animation capture map; available on the box only.
-- All 91 beats are locked to existing captures. Eleven beats with no page that showed the original narration were rewritten onto captured pages: b007, b023, b027, b037, b038, b039, b046, b074, b080, b082, b091.
+- 91 locked beats plus 38 pending capture (129 beats total). Eleven of the locked beats had no page that showed the original narration and were rewritten onto captured pages: b011, b031, b036, b050, b051, b053, b064, b112, b118, b120, b129.
 - The handoff citation is X-Men (1963) #145, the name listed on marvelcomicsapp.com.
 
 ## Expansion Page Reads

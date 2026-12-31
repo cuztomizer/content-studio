@@ -1,5 +1,5 @@
 # Origin Episode 3 — Doctor Doom vs Iron Man: Camelot
-# Status: fully narrated | Beats: 129 | Words: 3758 | Est: 25.1 min @ 150 wpm (Target: 25–40 min)
+# Status: fully narrated | Beats: 129 | Words: 3779 | Est: 25.2 min @ 150 wpm (Target: 25–40 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -13,7 +13,6 @@ Morgan le Fay raised a glowing chip of Excalibur. Skeletal warriors rose from th
 [BEAT 003 | Iron Man (1968) #149 | PAGE 23 | BOTTOM_PANEL — The time platform in Castle Doom is shown being destroyed; not a shadowy establishing shot. | FRAMING pan | ON_BOX]
 A gloved hand threw the time platform's switch. Doom and Iron Man rose as the time cube activated, then a bright flash filled the chamber. Hauptmann smashed the machine and laughed that they were gone forever.
 
-
 ## Chapter 1: Doomquest — The Trap in Latveria
 
 [BEAT 004 | Iron Man (1968) #149 | PAGE 3 | STARK_SHIP_PANEL — Iron Man intercepts mercenaries aboard a Stark ship. | FRAMING pan | ON_BOX]
@@ -26,7 +25,7 @@ Back at headquarters, Stark confronted his plant chief, Zurrow, and discovered t
 Stark confronted Zurrow over a contract that had shipped specialized electronic components to Latveria. Zurrow protested that Latveria was on the sales list only because the country's current ruler was apparently benevolent. Stark said Iron Man had already stopped the shipment en route and that reimbursement had been made, then told Zurrow his severance check would be a generous one.
 
 [BEAT 007 | Iron Man (1968) #149 | PAGE 8 | CAGLIOSTRO_PAYMENT_PANEL — Doom pays Cagliostro a chest of treasure for sorcery lessons. | FRAMING panel_crop | NEEDS_CAPTURE]
-Several centuries in the past, Doctor Doom paid the magician Cagliostro a chest of treasure for lessons in sorcery. When Cagliostro demanded payment, Doom warned him that one does not demand of Doctor Doom.
+Several centuries in the past, the magician Cagliostro insisted that Doctor Doom compensate him for teaching sorcery. Doom retorted that people ask him for favors rather than give him orders, and then gave Cagliostro a chest of treasure.
 
 [BEAT 008 | Iron Man (1968) #149 | PAGE 9 | TIME_PORTAL_RETURN_PANEL — Doom returns through a glowing time portal while Cagliostro watches. | FRAMING panel_crop | NEEDS_CAPTURE]
 Doom warned Cagliostro not to let eternity become a burden, then returned through a glowing time portal with Hauptmann. Cagliostro wondered why a sorcerer of Doom's power wanted his spells.
@@ -35,7 +34,7 @@ Doom warned Cagliostro not to let eternity become a burden, then returned throug
 In his Latverian laboratory, Doom heard from Hauptmann that Stark International had withdrawn the electronics meant to send him farther into the past. Doom vowed to take the components he had paid for, while Hauptmann privately swore revenge for his brother's death.
 
 [BEAT 010 | Iron Man (1968) #149 | PAGE 11 | DOCKS_AMBUSH_PANEL — An amphibious vehicle with mechanical arms bursts from the water near Iron Man. | FRAMING panel_crop | NEEDS_CAPTURE]
-At dusk, Iron Man waited alone at the cleared Stark docks, expecting Doom or his men to come for the stored components. He expected an attack from the air, but an amphibious vehicle with mechanical arms burst from the water.
+As evening fell, Iron Man stood guard by himself near Stark's deserted docks, ready for whoever came to retrieve the parts for Doom. He was watching the sky and was caught off guard when a craft fitted with mechanical arms rose out of the water.
 
 [BEAT 011 | Iron Man (1968) #149 | PAGE 15 | ARMOR_LAUNCH_PANEL — Stark travels to Latveria by jet rather than launching as Iron Man. | FRAMING pan | ON_BOX]
 Tony Stark traveled to Latveria by jet, rather than launching across the Atlantic in his armor. He was going to recover the Stark International hardware himself.
@@ -62,7 +61,7 @@ Iron Man said he wanted what Doom had stolen. Doom answered that there had been 
 Doom said international law prohibited selling dangerous commodities to a power that might threaten global peace. Iron Man refused to debate with lackeys and said he would not leave until he had what he came for. Doom said he had offered his patience, and that it was at an end.
 
 [BEAT 019 | Iron Man (1968) #149 | PAGE 20 | BOULDER_TRAP_PANEL — Iron Man throws off the boulders Doom dropped on him, leaving Doom slumped over the balcony. | FRAMING panel_crop | NEEDS_CAPTURE]
-Doom used the molecule expander in his gauntlet to bury Iron Man under boulders. Iron Man reversed his armor's magnetic charge and threw the rocks off, leaving Doom slumped over the balcony.
+A device in Doom's gauntlet enlarged the rocks around Iron Man until they covered him. Iron Man switched the polarity of his suit's magnetic field and sent the pile flying, leaving Doom draped over the balcony.
 
 [BEAT 020 | Iron Man (1968) #149 | PAGE 21 | REPULSOR_CLASH_PANEL — Doom swings a mace as Iron Man fires a repulsor blast | FRAMING panel_crop | ON_BOX]
 Doom lunged at Iron Man, and Stark kicked back. Doom told him he was going to make Iron Man's death a swift one.
@@ -84,7 +83,6 @@ Hauptmann smashed the controls and shouted that no one need ever fear Doctor Doo
 
 [BEAT 026 | Iron Man (1968) #149 | PAGE 23 | TEMPORAL_VORTEX_PANEL — Doom and Iron Man disappear in a white flash; no tunnel of time is shown. | FRAMING panel_crop | ON_BOX]
 Hauptmann laughed that they were gone forever, trapped in the past.
-
 
 ## Chapter 2: King Arthur's Camelot
 
@@ -125,7 +123,7 @@ Doom blasted his way out and escaped Camelot. He left the castle behind and flew
 Arthur told Iron Man that Doom had flown off, stolen away from the castle, and left one of the guards dead. Stark asked who Morgana le Fey was.
 
 [BEAT 039 | Iron Man (1968) #150 | PAGE 14 | MORGANA_IMPRISONED_PANEL — Arthur recounts Morgana's imprisonment while Iron Man offers to fight Doom. | FRAMING panel_crop | NEEDS_CAPTURE]
-Arthur explained that Morgana had been imprisoned in her own castle by spells that would kill her if she left. He feared she might succeed by allying with Doom, and Iron Man offered to fight Doom for Arthur.
+Arthur told Iron Man about the enchantments confining Morgana inside her own castle, which would end her life if she stepped outside. He worried that Doom could help her prevail, and Iron Man volunteered to take on Doom himself.
 
 [BEAT 040 | Iron Man (1968) #150 | PAGE 15 | DOOM_APPROACHES_CASTLE_PANEL — Doom rides toward Morgana's castle and studies the open drawbridge. | FRAMING panel_crop | NEEDS_CAPTURE]
 In the Valley of Wailing Mists, Doom rode a commandeered horse toward Morgana's castle. He found the lowered drawbridge open and unguarded, and he did not trust the welcome.
@@ -150,7 +148,6 @@ Morgan agreed to help Doom for a price: the death of King Arthur. She said she w
 
 [BEAT 047 | Iron Man (1968) #150 | PAGE 20 | EXCALIBUR_SHARD_PANEL — Morgan holds up a glowing fragment of Excalibur. | FRAMING zoom | ON_BOX]
 Morgan showed a small chip she had struck from Excalibur before her brother won the sword back. The chip linked her to the souls of those who had fallen before Excalibur, and she meant to use that vengeance as her army.
-
 
 ## Chapter 3: Morgan le Fay's Undead War
 
@@ -214,11 +211,10 @@ When the device was finished, Iron Man said it should set them down in neutral t
 [BEAT 067 | Iron Man (1968) #150 | PAGE 38 | RETURN_VOW_PANEL — Back in the present, Doom warns Iron Man they will meet again. | FRAMING zoom | ON_BOX]
 Back in the present, Doom told Iron Man the adventure was finished and that he would keep his word. He said they would meet again, then walked away.
 
-
-## Chapter 4: Recurring Knightmare — The Year 2093
+## Chapter 4: The Doctor's Passion — The Twin Artifacts
 
 [BEAT 068 | Iron Man (1968) #249 | PAGE 3 | ARTIFACT_APPEARS_PANEL — A strange object materializes in yellow energy before Doom. | FRAMING panel_crop | NEEDS_CAPTURE]
-The attendant asked whether the performance had pleased Doom, and Doom's clenched fist showed that it had not. A strange object then appeared in a burst of yellow energy, and Doom said that at last something in the room interested him.
+In nineteen eighty-nine's Iron Man issue two hundred forty-nine, an attendant asked whether the music had pleased Doom, and Doom clenched his fist in displeasure. A strange object then appeared in a burst of yellow energy, and Doom said it was the only thing there that interested him.
 
 [BEAT 069 | Iron Man (1968) #249 | PAGE 4 | DOOM_ARTIFACT_EXAM_PANEL — Doom holds the glowing relic inside his castle. | FRAMING zoom | ON_BOX]
 In Castle Doom, guards reported an intruder in the castle. Doom held the glowing relic and said its power must be his.
@@ -255,6 +251,8 @@ The artifacts brought Doom and Iron Man together. Iron Man was pulled through th
 
 [BEAT 080 | Iron Man (1968) #249 | PAGE 24 | ARTIFACTS_FUSE_PANEL — The joined artifacts erupt in dark light rather than emerald and gold. | FRAMING zoom | ON_BOX]
 The joined artifacts erupted in dark light. Doom and Iron Man were caught in the burst and carried away.
+
+## Chapter 5: Recurring Knightmare — The Year 2093
 
 [BEAT 081 | Iron Man (1968) #250 | PAGE 3 | FUTURE_CAMELOT_2093_PANEL — Futuristic New Camelot in 2093. | FRAMING panel_crop | ON_BOX]
 Iron Man and Doctor Doom arrived in the year twenty ninety-three, on a terrace above a gleaming futuristic city. They faced each other there, and Doom said they had come a little farther than they meant to.
@@ -337,8 +335,7 @@ News broadcasts reported that the kidnapped people were being freed. Merlin bega
 [BEAT 107 | Iron Man (1968) #250 | PAGE 39 | MEMORY_WIPE_PANEL — Doom and Stark return to the present without remembering the future. | FRAMING pan | ON_BOX]
 Back in the present, Doom and Iron Man did not remember what had happened after the artifact. Stark said the artifact was gone, and neither of them could say how they had returned.
 
-
-## Chapter 5: Legacy of Doom — The Forgotten Circuit
+## Chapter 6: Legacy of Doom — The Forgotten Circuit
 
 [BEAT 108 | Iron Man: Legacy of Doom (2008) #1 | PAGE 3 | MARK_VIII_DISPOSAL_PANEL — Stark disposes of old armor and removes its auto-save circuit chips. | FRAMING panel_crop | ON_BOX]
 Years later, in two thousand eight's Iron Man: Legacy of Doom issue one, Tony Stark was dismantling an outdated Mark Eight suit when he discovered an encrypted auto-save circuit. Inside the file lay full visual logs of an adventure he had zero memory of: his forgotten trip to twenty ninety-three with Doctor Doom.
@@ -373,8 +370,7 @@ Iron Man said his armor could withstand bullets and artillery shells, but not a 
 [BEAT 118 | Iron Man: Legacy of Doom (2008) #2 | PAGE 24 | EXCALIBUR_ENERGY_PANEL — Doom holds Excalibur. | FRAMING panel_crop | ON_BOX]
 Doom named the blade Excalibur, Merlin-made and forged through magic, making whoever wielded it invincible, and told the Avenger to come forth so they could put their lingering dispute to an end.
 
-
-## Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap
+## Chapter 7: Legacy of Doom — Excalibur and Mephisto's Trap
 
 [BEAT 119 | Iron Man: Legacy of Doom (2008) #3 | PAGE 4 | EXCALIBUR_DOOM_VS_STARK_PANEL — Doom uses Excalibur to deflect Iron Man's repulsor beam and attacks him. | FRAMING panel_crop | ON_BOX]
 Iron Man fired at Doom. Doom blocked the blast with Excalibur, and the strike burst against the blade.
@@ -405,7 +401,6 @@ Blinding blue-white energy destroyed the demon's hold as Excalibur was separated
 
 [BEAT 128 | Iron Man: Legacy of Doom (2008) #4 | PAGE 22 | DOOM_STARK_FINAL_STARE_PANEL — Doom heads south and Iron Man heads west as they part ways. | FRAMING pan | ON_BOX]
 Merlin said he had to go and take the sword back to the Lady of the Lake. Iron Man wondered why Doom would covet that kind of power and go after Excalibur again if he remembered, and why it had been him. Doom headed south, and Iron Man turned west.
-
 
 ## Handoff to Origin Episode 4
 

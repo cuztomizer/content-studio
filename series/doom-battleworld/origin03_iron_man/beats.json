@@ -8,8 +8,8 @@
   "status": "fully narrated",
   "narrator_voice": "en-US-BrianMultilingualNeural",
   "total_beats": 129,
-  "total_words": 3758,
-  "estimated_duration_min": 25.1,
+  "total_words": 3779,
+  "estimated_duration_min": 25.2,
   "sync_qa_verified": false,
   "one_page_per_beat": true,
   "timing_basis": "Estimated at 150 words per minute, the series planning rate. Lock to recorded Brian TTS before release.",
@@ -231,9 +231,9 @@
       "chapter": "Chapter 1: Doomquest — The Trap in Latveria",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Several centuries in the past, Doctor Doom paid the magician Cagliostro a chest of treasure for lessons in sorcery. When Cagliostro demanded payment, Doom warned him that one does not demand of Doctor Doom.",
-      "spoken": "Several centuries in the past, Doctor Doom paid the magician Cagliostro a chest of treasure for lessons in sorcery. When Cagliostro demanded payment, Doom warned him that one does not demand of Doctor Doom.",
-      "word_count": 34,
+      "text": "Several centuries in the past, the magician Cagliostro insisted that Doctor Doom compensate him for teaching sorcery. Doom retorted that people ask him for favors rather than give him orders, and then gave Cagliostro a chest of treasure.",
+      "spoken": "Several centuries in the past, the magician Cagliostro insisted that Doctor Doom compensate him for teaching sorcery. Doom retorted that people ask him for favors rather than give him orders, and then gave Cagliostro a chest of treasure.",
+      "word_count": 38,
       "issue": "Iron Man (1968) #149",
       "page": 8,
       "panel_region": "CAGLIOSTRO_PAYMENT_PANEL — Doom pays Cagliostro a chest of treasure for sorcery lessons.",
@@ -336,9 +336,9 @@
       "chapter": "Chapter 1: Doomquest — The Trap in Latveria",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "At dusk, Iron Man waited alone at the cleared Stark docks, expecting Doom or his men to come for the stored components. He expected an attack from the air, but an amphibious vehicle with mechanical arms burst from the water.",
-      "spoken": "At dusk, Iron Man waited alone at the cleared Stark docks, expecting Doom or his men to come for the stored components. He expected an attack from the air, but an amphibious vehicle with mechanical arms burst from the water.",
-      "word_count": 40,
+      "text": "As evening fell, Iron Man stood guard by himself near Stark's deserted docks, ready for whoever came to retrieve the parts for Doom. He was watching the sky and was caught off guard when a craft fitted with mechanical arms rose out of the water.",
+      "spoken": "As evening fell, Iron Man stood guard by himself near Stark's deserted docks, ready for whoever came to retrieve the parts for Doom. He was watching the sky and was caught off guard when a craft fitted with mechanical arms rose out of the water.",
+      "word_count": 45,
       "issue": "Iron Man (1968) #149",
       "page": 11,
       "panel_region": "DOCKS_AMBUSH_PANEL — An amphibious vehicle with mechanical arms bursts from the water near Iron Man.",
@@ -652,9 +652,9 @@
       "chapter": "Chapter 1: Doomquest — The Trap in Latveria",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Doom used the molecule expander in his gauntlet to bury Iron Man under boulders. Iron Man reversed his armor's magnetic charge and threw the rocks off, leaving Doom slumped over the balcony.",
-      "spoken": "Doom used the molecule expander in his gauntlet to bury Iron Man under boulders. Iron Man reversed his armor's magnetic charge and threw the rocks off, leaving Doom slumped over the balcony.",
-      "word_count": 32,
+      "text": "A device in Doom's gauntlet enlarged the rocks around Iron Man until they covered him. Iron Man switched the polarity of his suit's magnetic field and sent the pile flying, leaving Doom draped over the balcony.",
+      "spoken": "A device in Doom's gauntlet enlarged the rocks around Iron Man until they covered him. Iron Man switched the polarity of his suit's magnetic field and sent the pile flying, leaving Doom draped over the balcony.",
+      "word_count": 36,
       "issue": "Iron Man (1968) #149",
       "page": 20,
       "panel_region": "BOULDER_TRAP_PANEL — Iron Man throws off the boulders Doom dropped on him, leaving Doom slumped over the balcony.",
@@ -1354,9 +1354,9 @@
       "chapter": "Chapter 2: King Arthur's Camelot",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Arthur explained that Morgana had been imprisoned in her own castle by spells that would kill her if she left. He feared she might succeed by allying with Doom, and Iron Man offered to fight Doom for Arthur.",
-      "spoken": "Arthur explained that Morgana had been imprisoned in her own castle by spells that would kill her if she left. He feared she might succeed by allying with Doom, and Iron Man offered to fight Doom for Arthur.",
-      "word_count": 38,
+      "text": "Arthur told Iron Man about the enchantments confining Morgana inside her own castle, which would end her life if she stepped outside. He worried that Doom could help her prevail, and Iron Man volunteered to take on Doom himself.",
+      "spoken": "Arthur told Iron Man about the enchantments confining Morgana inside her own castle, which would end her life if she stepped outside. He worried that Doom could help her prevail, and Iron Man volunteered to take on Doom himself.",
+      "word_count": 39,
       "issue": "Iron Man (1968) #150",
       "page": 14,
       "panel_region": "MORGANA_IMPRISONED_PANEL — Arthur recounts Morgana's imprisonment while Iron Man offers to fight Doom.",
@@ -2369,12 +2369,12 @@
     {
       "beat": 68,
       "beat_id": "b068",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 4: The Doctor's Passion — The Twin Artifacts",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "The attendant asked whether the performance had pleased Doom, and Doom's clenched fist showed that it had not. A strange object then appeared in a burst of yellow energy, and Doom said that at last something in the room interested him.",
-      "spoken": "The attendant asked whether the performance had pleased Doom, and Doom's clenched fist showed that it had not. A strange object then appeared in a burst of yellow energy, and Doom said that at last something in the room interested him.",
-      "word_count": 41,
+      "text": "In nineteen eighty-nine's Iron Man issue two hundred forty-nine, an attendant asked whether the music had pleased Doom, and Doom clenched his fist in displeasure. A strange object then appeared in a burst of yellow energy, and Doom said it was the only thing there that interested him.",
+      "spoken": "In nineteen eighty-nine's Iron Man issue two hundred forty-nine, an attendant asked whether the music had pleased Doom, and Doom clenched his fist in displeasure. A strange object then appeared in a burst of yellow energy, and Doom said it was the only thing there that interested him.",
+      "word_count": 48,
       "issue": "Iron Man (1968) #249",
       "page": 3,
       "panel_region": "ARTIFACT_APPEARS_PANEL — A strange object materializes in yellow energy before Doom.",
@@ -2404,7 +2404,7 @@
     {
       "beat": 69,
       "beat_id": "b069",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 4: The Doctor's Passion — The Twin Artifacts",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "In Castle Doom, guards reported an intruder in the castle. Doom held the glowing relic and said its power must be his.",
@@ -2439,7 +2439,7 @@
     {
       "beat": 70,
       "beat_id": "b070",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 4: The Doctor's Passion — The Twin Artifacts",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Iron Man analyzed the artifact with a laboratory scanner. The relic sat under the machine as Stark studied the readings.",
@@ -2474,7 +2474,7 @@
     {
       "beat": 71,
       "beat_id": "b071",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 4: The Doctor's Passion — The Twin Artifacts",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Dr. Grundling delivered a report on the object to Doom. Doom read that the artifact refused carbon dating, so it was either immensely old or, in the usual sense, did not exist.",
@@ -2509,7 +2509,7 @@
     {
       "beat": 72,
       "beat_id": "b072",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 4: The Doctor's Passion — The Twin Artifacts",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom ordered his guards to make the fallen housekeeper comfortable. He identified a painting as a Renoir and said he had burned one of his own because it displeased him.",
@@ -2544,7 +2544,7 @@
     {
       "beat": 73,
       "beat_id": "b073",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 4: The Doctor's Passion — The Twin Artifacts",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Tony demanded to know why Doom had come. Doom said he wanted the glowing cylinder Iron Man had brought back, offered to pay for it, and gave Tony until the next day to reconsider.",
@@ -2579,7 +2579,7 @@
     {
       "beat": 74,
       "beat_id": "b074",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 4: The Doctor's Passion — The Twin Artifacts",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Tony set explosives around the artifact in the vault so Doom could not simply take it. He gave Rhodey a remote to detonate the charges if Doom's men broke through.",
@@ -2614,7 +2614,7 @@
     {
       "beat": 75,
       "beat_id": "b075",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 4: The Doctor's Passion — The Twin Artifacts",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Iron Man fought Doom's robots at Stark Enterprises. The machines closed around him as he defended the facility.",
@@ -2649,7 +2649,7 @@
     {
       "beat": 76,
       "beat_id": "b076",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 4: The Doctor's Passion — The Twin Artifacts",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "A robot grabbed Iron Man and began to beep as its self-destruct program engaged, then exploded. Elsewhere in the complex, Doom walked through the automatic defenses behind his force field.",
@@ -2684,7 +2684,7 @@
     {
       "beat": 77,
       "beat_id": "b077",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 4: The Doctor's Passion — The Twin Artifacts",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "In Iron Man issue two hundred forty-nine, identical ancient relics appeared simultaneously in Latveria and at Stark Enterprises. Obsessed with unlocking their combined power, Doom launched an immediate assault to tear Stark's facility apart and claim both halves.",
@@ -2719,7 +2719,7 @@
     {
       "beat": 78,
       "beat_id": "b078",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 4: The Doctor's Passion — The Twin Artifacts",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Iron Man flew out through a skylight to track the stolen artifact. Doom pressed the two artifacts together, the glow stopped, and then a dark light began to gather around them.",
@@ -2754,7 +2754,7 @@
     {
       "beat": 79,
       "beat_id": "b079",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 4: The Doctor's Passion — The Twin Artifacts",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "The artifacts brought Doom and Iron Man together. Iron Man was pulled through the joined relics and into the darkness.",
@@ -2790,7 +2790,7 @@
     {
       "beat": 80,
       "beat_id": "b080",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 4: The Doctor's Passion — The Twin Artifacts",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "The joined artifacts erupted in dark light. Doom and Iron Man were caught in the burst and carried away.",
@@ -2825,7 +2825,7 @@
     {
       "beat": 81,
       "beat_id": "b081",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Iron Man and Doctor Doom arrived in the year twenty ninety-three, on a terrace above a gleaming futuristic city. They faced each other there, and Doom said they had come a little farther than they meant to.",
@@ -2860,7 +2860,7 @@
     {
       "beat": 82,
       "beat_id": "b082",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "A white-bearded wizard appeared and welcomed them to London in the year 2093. Doom recognized him as Merlin, and Merlin said he had used the artifact and a spell to bring them forward because Camelot needed a champion.",
@@ -2895,7 +2895,7 @@
     {
       "beat": 83,
       "beat_id": "b083",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom demanded to know why he had been brought, since he had fought against Camelot. Merlin turned Doom's energy blast into bunches of daisies, and a circular lift carried the three of them downward.",
@@ -2930,7 +2930,7 @@
     {
       "beat": 84,
       "beat_id": "b084",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Merlin presented the boy and said Lord Liege and Grand Master of all Camelot had arrived. The boy greeted them, and Doom asked what mirthless jest this was.",
@@ -2966,7 +2966,7 @@
     {
       "beat": 85,
       "beat_id": "b085",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Merlin said he had slept until England faced its darkest hour, and that Arthur had been reborn in human form. He told them the young king had memories of his former life.",
@@ -3001,7 +3001,7 @@
     {
       "beat": 86,
       "beat_id": "b086",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Iron Man asked what proof there was that the boy was King Arthur. The boy said Iron Man had once made Arthur's throne fly, and he named the serving maid Eleonora. Iron Man knelt and called him his liege.",
@@ -3036,7 +3036,7 @@
     {
       "beat": 87,
       "beat_id": "b087",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Arthur explained that decaying orbital platforms called Star Mass were at the heart of the trouble. Doom said he served no one and flew away.",
@@ -3071,7 +3071,7 @@
     {
       "beat": 88,
       "beat_id": "b088",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom was out in the futuristic city after leaving Merlin. He moved through the streets of twenty ninety-three on his own.",
@@ -3106,7 +3106,7 @@
     {
       "beat": 89,
       "beat_id": "b089",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "An orbital beam struck the city. The blast came down on New Camelot from above.",
@@ -3141,7 +3141,7 @@
     {
       "beat": 90,
       "beat_id": "b090",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "A bulkier armored man identified himself as Andros Stark. Iron Man realized Andros was of his own blood, and that he still had to stop him.",
@@ -3176,7 +3176,7 @@
     {
       "beat": 91,
       "beat_id": "b091",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Andros Stark struck Iron Man and sent him falling back toward Earth. Stark said his systems were shutting down.",
@@ -3211,7 +3211,7 @@
     {
       "beat": 92,
       "beat_id": "b092",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Merlin caused Doom's time device to fail. The machine Doom had built did not carry him home.",
@@ -3246,7 +3246,7 @@
     {
       "beat": 93,
       "beat_id": "b093",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Andros passed through a castle wall and faced a hooded figure in a control chair. The chair turned to reveal an ancient Doctor Doom, kept alive by machinery and spells.",
@@ -3281,7 +3281,7 @@
     {
       "beat": 94,
       "beat_id": "b094",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "The man behind the orbital attacks was Andros Stark, Tony Stark's ruthless future descendant, working in secret league with a decrepit, century-older version of Victor von Doom. That future Doom had grown frail, bitter, and willing to stoop to petty alliances with a Stark.",
@@ -3316,7 +3316,7 @@
     {
       "beat": 95,
       "beat_id": "b095",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom demanded to know what Merlin had done to time. Merlin said Doom could not return unless Iron Man returned with him, and Doom told young Arthur that he appeared to be at Arthur's service.",
@@ -3351,7 +3351,7 @@
     {
       "beat": 96,
       "beat_id": "b096",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Merlin revealed the lake beneath the parking lot while Doom watched. The sacred water lay under the concrete, and Excalibur waited there.",
@@ -3386,7 +3386,7 @@
     {
       "beat": 97,
       "beat_id": "b097",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom struggled and failed to pull Excalibur free. The sword stayed in the stone.",
@@ -3421,7 +3421,7 @@
     {
       "beat": 98,
       "beat_id": "b098",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Iron Man drew Excalibur from the stone. He said the sword had chosen him, and Doom answered that this was not the way to get on his good side.",
@@ -3457,7 +3457,7 @@
     {
       "beat": 99,
       "beat_id": "b099",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Arthur ordered Iron Man to use Excalibur against the death platforms, while Doom went after the source of the plot. Doom said he needed no directions, because he felt a pull on his soul.",
@@ -3492,7 +3492,7 @@
     {
       "beat": 100,
       "beat_id": "b100",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Iron Man used Excalibur to block the repulsor blasts. He moved through the fight and drove forward as the attack shattered around him.",
@@ -3527,7 +3527,7 @@
     {
       "beat": 101,
       "beat_id": "b101",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom flew toward the fortress, certain he could cancel its electronic protections. His future self welcomed him and said the home belonged to Doom as well.",
@@ -3562,7 +3562,7 @@
     {
       "beat": 102,
       "beat_id": "b102",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom asked how both of them could exist at once. He recoiled from the machine-kept body of his future self and called him an abomination.",
@@ -3597,7 +3597,7 @@
     {
       "beat": 103,
       "beat_id": "b103",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom broke free of the robot and its restraints. He blasted apart the control system and said his future self was unworthy to rule.",
@@ -3632,7 +3632,7 @@
     {
       "beat": 104,
       "beat_id": "b104",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Present-day Doom confronted his aged future self. The two Dooms faced each other.",
@@ -3667,7 +3667,7 @@
     {
       "beat": 105,
       "beat_id": "b105",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Present-day Doom faced his future self. He struck the aged Doom down and said the future was fluid, and by changing it he could not become that man.",
@@ -3703,7 +3703,7 @@
     {
       "beat": 106,
       "beat_id": "b106",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "News broadcasts reported that the kidnapped people were being freed. Merlin began a spell to send Iron Man and Doom home, and warned that they could take back nothing they had not brought.",
@@ -3738,7 +3738,7 @@
     {
       "beat": 107,
       "beat_id": "b107",
-      "chapter": "Chapter 4: Recurring Knightmare — The Year 2093",
+      "chapter": "Chapter 5: Recurring Knightmare — The Year 2093",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Back in the present, Doom and Iron Man did not remember what had happened after the artifact. Stark said the artifact was gone, and neither of them could say how they had returned.",
@@ -3773,7 +3773,7 @@
     {
       "beat": 108,
       "beat_id": "b108",
-      "chapter": "Chapter 5: Legacy of Doom — The Forgotten Circuit",
+      "chapter": "Chapter 6: Legacy of Doom — The Forgotten Circuit",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Years later, in two thousand eight's Iron Man: Legacy of Doom issue one, Tony Stark was dismantling an outdated Mark Eight suit when he discovered an encrypted auto-save circuit. Inside the file lay full visual logs of an adventure he had zero memory of: his forgotten trip to twenty ninety-three with Doctor Doom.",
@@ -3808,7 +3808,7 @@
     {
       "beat": 109,
       "beat_id": "b109",
-      "chapter": "Chapter 5: Legacy of Doom — The Forgotten Circuit",
+      "chapter": "Chapter 6: Legacy of Doom — The Forgotten Circuit",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Stark played back helmet footage showing Doom. The recording showed the forgotten clash with Doctor Doom.",
@@ -3843,7 +3843,7 @@
     {
       "beat": 110,
       "beat_id": "b110",
-      "chapter": "Chapter 5: Legacy of Doom — The Forgotten Circuit",
+      "chapter": "Chapter 6: Legacy of Doom — The Forgotten Circuit",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "The flashback showed Iron Man and Doom locked in mortal combat, as Iron Man championed Arthur's cause while Doom led a legion of the damned against the king's troops.",
@@ -3878,7 +3878,7 @@
     {
       "beat": 111,
       "beat_id": "b111",
-      "chapter": "Chapter 5: Legacy of Doom — The Forgotten Circuit",
+      "chapter": "Chapter 6: Legacy of Doom — The Forgotten Circuit",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "In the end Iron Man thwarted Doom's plan, and Doom was ultimately betrayed by Le Fay, which led to an even more unlikely alliance. Combining elements from each of their armors was the only way to fashion a single-use time jump.",
@@ -3913,7 +3913,7 @@
     {
       "beat": 112,
       "beat_id": "b112",
-      "chapter": "Chapter 5: Legacy of Doom — The Forgotten Circuit",
+      "chapter": "Chapter 6: Legacy of Doom — The Forgotten Circuit",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "That jump finally brought them back to their own era. They parted under an uneasy truce, with Doom swearing revenge, and Iron Man had often wondered why Doom never made good on that threat.",
@@ -3948,7 +3948,7 @@
     {
       "beat": 113,
       "beat_id": "b113",
-      "chapter": "Chapter 5: Legacy of Doom — The Forgotten Circuit",
+      "chapter": "Chapter 6: Legacy of Doom — The Forgotten Circuit",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Morgan defied Doom from inside the mystic cage he had designed. Doom reminded her of the bargain they made in her spell-guarded exile in the land of Gor, when she agreed to aid in the attack on her brother, King Arthur, in exchange for arcane knowledge.",
@@ -3983,7 +3983,7 @@
     {
       "beat": 114,
       "beat_id": "b114",
-      "chapter": "Chapter 5: Legacy of Doom — The Forgotten Circuit",
+      "chapter": "Chapter 6: Legacy of Doom — The Forgotten Circuit",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Morgan told Doom she had made the dark lord a better offer, and that Mephisto now had Iron Man while she had the shard. She said she also had Doom to help cast a spell that only one with Pendragon blood could accomplish, then asked if he expected her to help him. Doom said that if she refused, he would return her to Mephisto, not as a guest this time, but as a possession.",
@@ -4018,7 +4018,7 @@
     {
       "beat": 115,
       "beat_id": "b115",
-      "chapter": "Chapter 5: Legacy of Doom — The Forgotten Circuit",
+      "chapter": "Chapter 6: Legacy of Doom — The Forgotten Circuit",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Morgan channeled purple magic into the shard, fusing it with Doom's armor. The reforged power settled into the metal.",
@@ -4053,7 +4053,7 @@
     {
       "beat": 116,
       "beat_id": "b116",
-      "chapter": "Chapter 5: Legacy of Doom — The Forgotten Circuit",
+      "chapter": "Chapter 6: Legacy of Doom — The Forgotten Circuit",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom wielded Excalibur against Iron Man. The blade met Stark in the fight.",
@@ -4088,7 +4088,7 @@
     {
       "beat": 117,
       "beat_id": "b117",
-      "chapter": "Chapter 5: Legacy of Doom — The Forgotten Circuit",
+      "chapter": "Chapter 6: Legacy of Doom — The Forgotten Circuit",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Iron Man said his armor could withstand bullets and artillery shells, but not a breach by a blade. Doom answered that this was no ordinary weapon.",
@@ -4123,7 +4123,7 @@
     {
       "beat": 118,
       "beat_id": "b118",
-      "chapter": "Chapter 5: Legacy of Doom — The Forgotten Circuit",
+      "chapter": "Chapter 6: Legacy of Doom — The Forgotten Circuit",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom named the blade Excalibur, Merlin-made and forged through magic, making whoever wielded it invincible, and told the Avenger to come forth so they could put their lingering dispute to an end.",
@@ -4158,7 +4158,7 @@
     {
       "beat": 119,
       "beat_id": "b119",
-      "chapter": "Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap",
+      "chapter": "Chapter 7: Legacy of Doom — Excalibur and Mephisto's Trap",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Iron Man fired at Doom. Doom blocked the blast with Excalibur, and the strike burst against the blade.",
@@ -4193,7 +4193,7 @@
     {
       "beat": 120,
       "beat_id": "b120",
-      "chapter": "Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap",
+      "chapter": "Chapter 7: Legacy of Doom — Excalibur and Mephisto's Trap",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Iron Man stood filled with energy as the scabbard coursed through his armor. The mystical charge surrounded the suit.",
@@ -4228,7 +4228,7 @@
     {
       "beat": 121,
       "beat_id": "b121",
-      "chapter": "Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap",
+      "chapter": "Chapter 7: Legacy of Doom — Excalibur and Mephisto's Trap",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "With no other choice, Tony Stark accepted the magic he had spent his entire life distrusting. The mystical scabbard fused directly into Iron Man's suit, turning his high-tech armor into a living relic of Camelot.",
@@ -4263,7 +4263,7 @@
     {
       "beat": 122,
       "beat_id": "b122",
-      "chapter": "Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap",
+      "chapter": "Chapter 7: Legacy of Doom — Excalibur and Mephisto's Trap",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "In Legacy of Doom issue four, Iron Man and Doctor Doom stared up at a towering creature covered in thousands of eyes.",
@@ -4298,7 +4298,7 @@
     {
       "beat": 123,
       "beat_id": "b123",
-      "chapter": "Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap",
+      "chapter": "Chapter 7: Legacy of Doom — Excalibur and Mephisto's Trap",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom spoke disapprovingly to Iron Man about his merged armor while the eyeball demon attacked. The creature loomed over both of them.",
@@ -4333,7 +4333,7 @@
     {
       "beat": 124,
       "beat_id": "b124",
-      "chapter": "Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap",
+      "chapter": "Chapter 7: Legacy of Doom — Excalibur and Mephisto's Trap",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Iron Man's shielded armor withstood the demon's assault while Doom cut the demon's eyestalks with Excalibur. The two fought the creature together.",
@@ -4368,7 +4368,7 @@
     {
       "beat": 125,
       "beat_id": "b125",
-      "chapter": "Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap",
+      "chapter": "Chapter 7: Legacy of Doom — Excalibur and Mephisto's Trap",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Iron Man demanded that Doom talk. Doom said one does not demand of Doctor Doom, but that, like it or not, they fought together, and knowledge was strength.",
@@ -4403,7 +4403,7 @@
     {
       "beat": 126,
       "beat_id": "b126",
-      "chapter": "Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap",
+      "chapter": "Chapter 7: Legacy of Doom — Excalibur and Mephisto's Trap",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom said that in his quest to increase his mystical knowledge he had borrowed a tome from another dimension, and the previous owner, the Selesane Horror they now faced, was not pleased. To save his subjects' souls he struck a bargain with Mephisto, giving Iron Man in exchange for the means to obtain Excalibur and its scabbard.",
@@ -4438,7 +4438,7 @@
     {
       "beat": 127,
       "beat_id": "b127",
-      "chapter": "Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap",
+      "chapter": "Chapter 7: Legacy of Doom — Excalibur and Mephisto's Trap",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Blinding blue-white energy destroyed the demon's hold as Excalibur was separated. The light broke the creature's grip.",
@@ -4473,7 +4473,7 @@
     {
       "beat": 128,
       "beat_id": "b128",
-      "chapter": "Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap",
+      "chapter": "Chapter 7: Legacy of Doom — Excalibur and Mephisto's Trap",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Merlin said he had to go and take the sword back to the Lady of the Lake. Iron Man wondered why Doom would covet that kind of power and go after Excalibur again if he remembered, and why it had been him. Doom headed south, and Iron Man turned west.",
