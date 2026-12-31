@@ -21,4 +21,9 @@ Every scene in Origin Episode 7 is verified against published Marvel Comics cont
 - `page_reads/fantastic_four_1998_536.md` — viewer https://www.marvelcomicsapp.com/viewer/1024
 - `page_reads/fantastic_four_1998_537.md` — viewer https://www.marvelcomicsapp.com/viewer/1025
 
-Reader page numbers are used. Uncaptured logged pages are marked needs capture.
+- `page_reads/fantastic_four_1998_611.md` — Fantastic Four (1961) #611, page 8, viewer https://www.marvelcomicsapp.com/viewer/8065 — handoff b101 to Origin Episode 8, reusing Episode 8 b001's on-box asset.
+
+Reader page numbers are used.
+
+## Capture Lock
+- origin07_valeria_unthinkable/capture_map.jsonl — 101 beats locked on box; 0 pending capture.

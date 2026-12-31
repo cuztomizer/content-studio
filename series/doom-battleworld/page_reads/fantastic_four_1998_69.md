@@ -14,7 +14,7 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "You, smart. Controls. Me, fireproof. Hell." (Johnny)
   - Quote: "UNCA JOHNNY!" (Franklin)
 - 5: Johnny burns demons in Hell and rushes toward Franklin, who is being dragged into a fissure. A giant crocodile-like demon then blasts Johnny with green energy.
-  - Quote: "Note to self: the phrase "I'm in hell" is officially no longer cute." (Johnny)
+  - Quote: "the phrase 'I'm in hell' is officially no longer cute." (Johnny)
   - Quote: "Fight, pal! Fight! I've got--" (Johnny)
 - 6: Johnny is hurled back through the portal as it closes, and Reed cries out for Franklin. Johnny, now burned despite being fireproof, lies in pain while Ben and Sue arrive with Valeria amid green spectral shapes.
   - Quote: "NO! FRANKLINNN!" (Reed)

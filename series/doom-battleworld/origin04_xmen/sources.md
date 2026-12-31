@@ -16,5 +16,5 @@ Every scene in Origin Episode 4 is verified against published Marvel Comics cont
 ## Capture Lock
 
 - `origin04_xmen/capture_map.jsonl` — Visuals & Animation capture map; available on the box only.
-- 85 beats remain after dropping scenes no reviewed page shows. 84 are locked to on-box captures. Beat 050 is pinned to Beauty and the Beast (1984) #3, page 21, which is not on the box.
+- 85 beats remain after dropping scenes no reviewed page shows. All 85 are locked to on-box captures. Beat 050 uses Beauty and the Beast (1984) #3, page 21, captured with medium confidence; its narration describes only what that page shows.
 - The handoff beats are Avengers (1999) #1 1/2, listed on marvelcomicsapp.com as Avengers (1963) #1.5, pages 2 and 19.

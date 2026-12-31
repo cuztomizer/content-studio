@@ -8,8 +8,8 @@
   "status": "fully narrated",
   "narrator_voice": "en-US-BrianMultilingualNeural",
   "total_beats": 101,
-  "total_words": 3868,
-  "estimated_duration_min": 25.8,
+  "total_words": 3884,
+  "estimated_duration_min": 25.9,
   "sync_qa_verified": false,
   "one_page_per_beat": false,
   "timing_basis": "Estimated at 150 words per minute, the series planning rate. Lock to recorded Brian TTS before release.",
@@ -28,7 +28,7 @@
       "page": 5,
       "panel_region": "LABOR_ENERGY_PANEL — Crystal, Medusa, and Lockjaw attend Sue in difficult labor as energy bursts from her body",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_001.mp3",
       "visual": {
         "kind": "comic",
@@ -37,12 +37,16 @@
         "region": "LABOR_ENERGY_PANEL — Crystal, Medusa, and Lockjaw attend Sue in difficult labor as energy bursts from her body",
         "panel": "LABOR_ENERGY_PANEL — Crystal, Medusa, and Lockjaw attend Sue in difficult labor as energy bursts from her body",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/LABOR_ENERGY_PANEL_p05.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-054/LABOR_ENERGY_PANEL_p05.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/LABOR_ENERGY_PANEL_p05.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-054/LABOR_ENERGY_PANEL_p05.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965",
+      "match_confidence": "high"
     },
     {
       "beat": 2,
@@ -57,7 +61,7 @@
       "page": 6,
       "panel_region": "FORCE_FIELD_AND_WINE_PANEL — Sue seals herself in a force field; an armored hand holds wine before monitors",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_002.mp3",
       "visual": {
         "kind": "comic",
@@ -66,12 +70,16 @@
         "region": "FORCE_FIELD_AND_WINE_PANEL — Sue seals herself in a force field; an armored hand holds wine before monitors",
         "panel": "FORCE_FIELD_AND_WINE_PANEL — Sue seals herself in a force field; an armored hand holds wine before monitors",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/FORCE_FIELD_AND_WINE_PANEL_p06.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-054/FORCE_FIELD_AND_WINE_PANEL_p06.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/FORCE_FIELD_AND_WINE_PANEL_p06.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-054/FORCE_FIELD_AND_WINE_PANEL_p06.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965",
+      "match_confidence": "high"
     },
     {
       "beat": 3,
@@ -86,7 +94,7 @@
       "page": 7,
       "panel_region": "DOOM_WINE_AND_JOHNNY_ALERT_PANEL — Doom holds wine and speaks of sanctuary for the Inhumans; a perimeter alert shows Johnny approaching the embassy",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_003.mp3",
       "visual": {
         "kind": "comic",
@@ -95,12 +103,16 @@
         "region": "DOOM_WINE_AND_JOHNNY_ALERT_PANEL — Doom holds wine and speaks of sanctuary for the Inhumans; a perimeter alert shows Johnny approaching the embassy",
         "panel": "DOOM_WINE_AND_JOHNNY_ALERT_PANEL — Doom holds wine and speaks of sanctuary for the Inhumans; a perimeter alert shows Johnny approaching the embassy",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/DOOM_WINE_AND_JOHNNY_ALERT_PANEL_p07.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-054/DOOM_WINE_AND_JOHNNY_ALERT_PANEL_p07.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/DOOM_WINE_AND_JOHNNY_ALERT_PANEL_p07.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-054/DOOM_WINE_AND_JOHNNY_ALERT_PANEL_p07.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965",
+      "match_confidence": "high"
     },
     {
       "beat": 4,
@@ -115,7 +127,7 @@
       "page": 8,
       "panel_region": "SENTRIES_FIRE_PANEL — Doom's robotic sentries fire at Johnny, who dodges and melts them",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_004.mp3",
       "visual": {
         "kind": "comic",
@@ -124,12 +136,16 @@
         "region": "SENTRIES_FIRE_PANEL — Doom's robotic sentries fire at Johnny, who dodges and melts them",
         "panel": "SENTRIES_FIRE_PANEL — Doom's robotic sentries fire at Johnny, who dodges and melts them",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/SENTRIES_FIRE_PANEL_p08.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-054/SENTRIES_FIRE_PANEL_p08.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/SENTRIES_FIRE_PANEL_p08.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-054/SENTRIES_FIRE_PANEL_p08.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965",
+      "match_confidence": "high"
     },
     {
       "beat": 5,
@@ -144,7 +160,7 @@
       "page": 9,
       "panel_region": "DOOM_RISES_TO_JOHNNY_PANEL — Doom rises through an opening in the roof and faces the flaming Johnny",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_005.mp3",
       "visual": {
         "kind": "comic",
@@ -153,12 +169,16 @@
         "region": "DOOM_RISES_TO_JOHNNY_PANEL — Doom rises through an opening in the roof and faces the flaming Johnny",
         "panel": "DOOM_RISES_TO_JOHNNY_PANEL — Doom rises through an opening in the roof and faces the flaming Johnny",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/DOOM_RISES_TO_JOHNNY_PANEL_p09.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-054/DOOM_RISES_TO_JOHNNY_PANEL_p09.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/DOOM_RISES_TO_JOHNNY_PANEL_p09.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-054/DOOM_RISES_TO_JOHNNY_PANEL_p09.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965",
+      "match_confidence": "high"
     },
     {
       "beat": 6,
@@ -173,7 +193,7 @@
       "page": 10,
       "panel_region": "JOHNNY_BEGS_PANEL — Johnny begs Doom for help; the page ends on a silent close-up of Doom's mask",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_006.mp3",
       "visual": {
         "kind": "comic",
@@ -182,12 +202,16 @@
         "region": "JOHNNY_BEGS_PANEL — Johnny begs Doom for help; the page ends on a silent close-up of Doom's mask",
         "panel": "JOHNNY_BEGS_PANEL — Johnny begs Doom for help; the page ends on a silent close-up of Doom's mask",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/JOHNNY_BEGS_PANEL_p10.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-054/JOHNNY_BEGS_PANEL_p10.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/JOHNNY_BEGS_PANEL_p10.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-054/JOHNNY_BEGS_PANEL_p10.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965",
+      "match_confidence": "high"
     },
     {
       "beat": 7,
@@ -202,7 +226,7 @@
       "page": 13,
       "panel_region": "SANCTUARY_OFFER_PANEL — Doom stands with Medusa before a monitor showing Sue in labor and asks Black Bolt to accept sanctuary",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_007.mp3",
       "visual": {
         "kind": "comic",
@@ -211,12 +235,16 @@
         "region": "SANCTUARY_OFFER_PANEL — Doom stands with Medusa before a monitor showing Sue in labor and asks Black Bolt to accept sanctuary",
         "panel": "SANCTUARY_OFFER_PANEL — Doom stands with Medusa before a monitor showing Sue in labor and asks Black Bolt to accept sanctuary",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/SANCTUARY_OFFER_PANEL_p13.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-054/SANCTUARY_OFFER_PANEL_p13.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/SANCTUARY_OFFER_PANEL_p13.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-054/SANCTUARY_OFFER_PANEL_p13.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965",
+      "match_confidence": "high"
     },
     {
       "beat": 8,
@@ -231,7 +259,7 @@
       "page": 14,
       "panel_region": "TRUST_ME_PANEL — Johnny leads Doom to Sue inside her force field; Doom presses his hand to the field and demands her trust",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_008.mp3",
       "visual": {
         "kind": "comic",
@@ -240,12 +268,16 @@
         "region": "TRUST_ME_PANEL — Johnny leads Doom to Sue inside her force field; Doom presses his hand to the field and demands her trust",
         "panel": "TRUST_ME_PANEL — Johnny leads Doom to Sue inside her force field; Doom presses his hand to the field and demands her trust",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/TRUST_ME_PANEL_p14.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-054/TRUST_ME_PANEL_p14.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/TRUST_ME_PANEL_p14.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-054/TRUST_ME_PANEL_p14.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965",
+      "match_confidence": "high"
     },
     {
       "beat": 9,
@@ -260,7 +292,7 @@
       "page": 20,
       "panel_region": "NEWBORN_PRESENTED_PANEL — Full-page image of Doom cradling the newborn, who grasps his cloak's cord",
       "framing": "full_page",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_009.mp3",
       "visual": {
         "kind": "comic",
@@ -269,12 +301,16 @@
         "region": "NEWBORN_PRESENTED_PANEL — Full-page image of Doom cradling the newborn, who grasps his cloak's cord",
         "panel": "NEWBORN_PRESENTED_PANEL — Full-page image of Doom cradling the newborn, who grasps his cloak's cord",
         "framing": "full_page",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/NEWBORN_PRESENTED_PANEL_p20.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-054/NEWBORN_PRESENTED_PANEL_p20.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/NEWBORN_PRESENTED_PANEL_p20.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-054/NEWBORN_PRESENTED_PANEL_p20.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7965",
+      "match_confidence": "high"
     },
     {
       "beat": 10,
@@ -303,7 +339,8 @@
         "capture_needed": false
       },
       "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/VALERIA_BIRTH_PANEL_p21.webp",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-054/VALERIA_BIRTH_PANEL_p21.webp"
     },
     {
       "beat": 11,
@@ -332,7 +369,8 @@
         "capture_needed": false
       },
       "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/VALERIA_BIRTH_PANEL_p21.webp",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-054/VALERIA_BIRTH_PANEL_p21.webp"
     },
     {
       "beat": 12,
@@ -361,7 +399,8 @@
         "capture_needed": false
       },
       "asset_path": "../ep01_doom/pages/fantastic-four-1998-054/VALERIA_BIRTH_PANEL_p21.webp",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-054/VALERIA_BIRTH_PANEL_p21.webp"
     },
     {
       "beat": 13,
@@ -369,14 +408,14 @@
       "chapter": "Chapter 2: Under Her Skin",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "A man shows an open locket containing a portrait of a brown-haired woman named Valeria to a fortune teller, who examines his palm and reads his troubled lifeline. The man is then revealed as an unmasked, stern Victor, dressed in a suit and sitting among candles.",
-      "spoken": "A man shows an open locket containing a portrait of a brown-haired woman named Valeria to a fortune teller, who examines his palm and reads his troubled lifeline. The man is then revealed as an unmasked, stern Victor, dressed in a suit and sitting among candles.",
-      "word_count": 46,
+      "text": "In 2003's Fantastic Four 67, a man shows a fortune teller a locket portrait of Valeria; she examines his palm and reads his troubled lifeline. He is then revealed as an unmasked, stern Victor, in a suit among candles.",
+      "spoken": "In 2003's Fantastic Four 67, a man shows a fortune teller a locket portrait of Valeria; she examines his palm and reads his troubled lifeline. He is then revealed as an unmasked, stern Victor, in a suit among candles.",
+      "word_count": 39,
       "issue": "Fantastic Four (1998) #67",
       "page": 3,
       "panel_region": "LOCKET_AND_PALM_PANEL — A man shows a locket portrait of Valeria to a fortune teller; the bottom panel reveals unmasked Victor in a suit",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_013.mp3",
       "visual": {
         "kind": "comic",
@@ -385,12 +424,16 @@
         "region": "LOCKET_AND_PALM_PANEL — A man shows a locket portrait of Valeria to a fortune teller; the bottom panel reveals unmasked Victor in a suit",
         "panel": "LOCKET_AND_PALM_PANEL — A man shows a locket portrait of Valeria to a fortune teller; the bottom panel reveals unmasked Victor in a suit",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/LOCKET_AND_PALM_PANEL_p03.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-067/LOCKET_AND_PALM_PANEL_p03.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/LOCKET_AND_PALM_PANEL_p03.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-067/LOCKET_AND_PALM_PANEL_p03.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976",
+      "match_confidence": "high"
     },
     {
       "beat": 14,
@@ -405,7 +448,7 @@
       "page": 4,
       "panel_region": "NEW_LIFE_PANEL — Victor stands beside the fortune teller, puts on a fedora, and says he will find Valeria",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_014.mp3",
       "visual": {
         "kind": "comic",
@@ -414,12 +457,16 @@
         "region": "NEW_LIFE_PANEL — Victor stands beside the fortune teller, puts on a fedora, and says he will find Valeria",
         "panel": "NEW_LIFE_PANEL — Victor stands beside the fortune teller, puts on a fedora, and says he will find Valeria",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/NEW_LIFE_PANEL_p04.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-067/NEW_LIFE_PANEL_p04.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/NEW_LIFE_PANEL_p04.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-067/NEW_LIFE_PANEL_p04.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976",
+      "match_confidence": "high"
     },
     {
       "beat": 15,
@@ -434,7 +481,7 @@
       "page": 8,
       "panel_region": "YOUTH_UNDER_TREE_PANEL — Flashback: young Victor and young Valeria sit beneath a tree near their caravans, and they kiss",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_015.mp3",
       "visual": {
         "kind": "comic",
@@ -443,12 +490,16 @@
         "region": "YOUTH_UNDER_TREE_PANEL — Flashback: young Victor and young Valeria sit beneath a tree near their caravans, and they kiss",
         "panel": "YOUTH_UNDER_TREE_PANEL — Flashback: young Victor and young Valeria sit beneath a tree near their caravans, and they kiss",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/YOUTH_UNDER_TREE_PANEL_p08.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-067/YOUTH_UNDER_TREE_PANEL_p08.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/YOUTH_UNDER_TREE_PANEL_p08.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-067/YOUTH_UNDER_TREE_PANEL_p08.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976",
+      "match_confidence": "high"
     },
     {
       "beat": 16,
@@ -463,7 +514,7 @@
       "page": 9,
       "panel_region": "MOTHERS_HEIRLOOMS_PANEL — Valeria comforts young Victor after his father's death; he studies magic and machinery",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_016.mp3",
       "visual": {
         "kind": "comic",
@@ -472,12 +523,16 @@
         "region": "MOTHERS_HEIRLOOMS_PANEL — Valeria comforts young Victor after his father's death; he studies magic and machinery",
         "panel": "MOTHERS_HEIRLOOMS_PANEL — Valeria comforts young Victor after his father's death; he studies magic and machinery",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/MOTHERS_HEIRLOOMS_PANEL_p09.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-067/MOTHERS_HEIRLOOMS_PANEL_p09.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/MOTHERS_HEIRLOOMS_PANEL_p09.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-067/MOTHERS_HEIRLOOMS_PANEL_p09.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976",
+      "match_confidence": "high"
     },
     {
       "beat": 17,
@@ -492,7 +547,7 @@
       "page": 14,
       "panel_region": "EXPLOSION_AND_MASK_PANEL — Flashback: an explosion engulfs Victor; later he stands bandaged, then robed beside a giant iron mask",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_017.mp3",
       "visual": {
         "kind": "comic",
@@ -501,12 +556,16 @@
         "region": "EXPLOSION_AND_MASK_PANEL — Flashback: an explosion engulfs Victor; later he stands bandaged, then robed beside a giant iron mask",
         "panel": "EXPLOSION_AND_MASK_PANEL — Flashback: an explosion engulfs Victor; later he stands bandaged, then robed beside a giant iron mask",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/EXPLOSION_AND_MASK_PANEL_p14.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-067/EXPLOSION_AND_MASK_PANEL_p14.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/EXPLOSION_AND_MASK_PANEL_p14.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-067/EXPLOSION_AND_MASK_PANEL_p14.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976",
+      "match_confidence": "high"
     },
     {
       "beat": 18,
@@ -521,7 +580,7 @@
       "page": 15,
       "panel_region": "DOWN_THE_STREET_PANEL — The crystal ball shows a house; the psychic says the woman is just down the street",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_018.mp3",
       "visual": {
         "kind": "comic",
@@ -530,12 +589,16 @@
         "region": "DOWN_THE_STREET_PANEL — The crystal ball shows a house; the psychic says the woman is just down the street",
         "panel": "DOWN_THE_STREET_PANEL — The crystal ball shows a house; the psychic says the woman is just down the street",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/DOWN_THE_STREET_PANEL_p15.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-067/DOWN_THE_STREET_PANEL_p15.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/DOWN_THE_STREET_PANEL_p15.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-067/DOWN_THE_STREET_PANEL_p15.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976",
+      "match_confidence": "high"
     },
     {
       "beat": 19,
@@ -550,7 +613,7 @@
       "page": 16,
       "panel_region": "REUNION_PANEL — Victor finds an older Valeria, gives her the locket, and asks her to return to him",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_019.mp3",
       "visual": {
         "kind": "comic",
@@ -559,12 +622,16 @@
         "region": "REUNION_PANEL — Victor finds an older Valeria, gives her the locket, and asks her to return to him",
         "panel": "REUNION_PANEL — Victor finds an older Valeria, gives her the locket, and asks her to return to him",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/REUNION_PANEL_p16.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-067/REUNION_PANEL_p16.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/REUNION_PANEL_p16.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-067/REUNION_PANEL_p16.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976",
+      "match_confidence": "high"
     },
     {
       "beat": 20,
@@ -579,7 +646,7 @@
       "page": 17,
       "panel_region": "REJECTION_PANEL — Valeria condemns what Victor has become and says the love she had for him is gone",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_020.mp3",
       "visual": {
         "kind": "comic",
@@ -588,12 +655,16 @@
         "region": "REJECTION_PANEL — Valeria condemns what Victor has become and says the love she had for him is gone",
         "panel": "REJECTION_PANEL — Valeria condemns what Victor has become and says the love she had for him is gone",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/REJECTION_PANEL_p17.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-067/REJECTION_PANEL_p17.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/REJECTION_PANEL_p17.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-067/REJECTION_PANEL_p17.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976",
+      "match_confidence": "high"
     },
     {
       "beat": 21,
@@ -608,7 +679,7 @@
       "page": 18,
       "panel_region": "RENOUNCE_SCIENCE_PANEL — Victor, face blacked out except for his eyes, offers to abandon science and his armor",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_021.mp3",
       "visual": {
         "kind": "comic",
@@ -617,12 +688,16 @@
         "region": "RENOUNCE_SCIENCE_PANEL — Victor, face blacked out except for his eyes, offers to abandon science and his armor",
         "panel": "RENOUNCE_SCIENCE_PANEL — Victor, face blacked out except for his eyes, offers to abandon science and his armor",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/RENOUNCE_SCIENCE_PANEL_p18.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-067/RENOUNCE_SCIENCE_PANEL_p18.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/RENOUNCE_SCIENCE_PANEL_p18.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-067/RENOUNCE_SCIENCE_PANEL_p18.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976",
+      "match_confidence": "high"
     },
     {
       "beat": 22,
@@ -637,7 +712,7 @@
       "page": 19,
       "panel_region": "MUSIC_BOX_PANEL — Valeria looks at the open locket while Victor opens a music box",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_022.mp3",
       "visual": {
         "kind": "comic",
@@ -646,12 +721,16 @@
         "region": "MUSIC_BOX_PANEL — Valeria looks at the open locket while Victor opens a music box",
         "panel": "MUSIC_BOX_PANEL — Valeria looks at the open locket while Victor opens a music box",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/MUSIC_BOX_PANEL_p19.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-067/MUSIC_BOX_PANEL_p19.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/MUSIC_BOX_PANEL_p19.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-067/MUSIC_BOX_PANEL_p19.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976",
+      "match_confidence": "high"
     },
     {
       "beat": 23,
@@ -666,7 +745,7 @@
       "page": 20,
       "panel_region": "TAKES_HIS_HAND_PANEL — Locket portraits; Valeria says she is confused, then takes Victor's hand",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_023.mp3",
       "visual": {
         "kind": "comic",
@@ -675,12 +754,16 @@
         "region": "TAKES_HIS_HAND_PANEL — Locket portraits; Valeria says she is confused, then takes Victor's hand",
         "panel": "TAKES_HIS_HAND_PANEL — Locket portraits; Valeria says she is confused, then takes Victor's hand",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/TAKES_HIS_HAND_PANEL_p20.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-067/TAKES_HIS_HAND_PANEL_p20.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/TAKES_HIS_HAND_PANEL_p20.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-067/TAKES_HIS_HAND_PANEL_p20.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976",
+      "match_confidence": "high"
     },
     {
       "beat": 24,
@@ -695,7 +778,7 @@
       "page": 21,
       "panel_region": "LOCKET_BLAZES_PANEL — The locket blazes and glowing symbols spread over Valeria's skin as Victor stands over her",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_024.mp3",
       "visual": {
         "kind": "comic",
@@ -704,12 +787,16 @@
         "region": "LOCKET_BLAZES_PANEL — The locket blazes and glowing symbols spread over Valeria's skin as Victor stands over her",
         "panel": "LOCKET_BLAZES_PANEL — The locket blazes and glowing symbols spread over Valeria's skin as Victor stands over her",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/LOCKET_BLAZES_PANEL_p21.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-067/LOCKET_BLAZES_PANEL_p21.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/LOCKET_BLAZES_PANEL_p21.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-067/LOCKET_BLAZES_PANEL_p21.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976",
+      "match_confidence": "high"
     },
     {
       "beat": 25,
@@ -724,7 +811,7 @@
       "page": 22,
       "panel_region": "SACRIFICE_PANEL — Valeria disintegrates until only her skeleton remains beside the smoking locket",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_025.mp3",
       "visual": {
         "kind": "comic",
@@ -733,12 +820,16 @@
         "region": "SACRIFICE_PANEL — Valeria disintegrates until only her skeleton remains beside the smoking locket",
         "panel": "SACRIFICE_PANEL — Valeria disintegrates until only her skeleton remains beside the smoking locket",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/SACRIFICE_PANEL_p22.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-067/SACRIFICE_PANEL_p22.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/SACRIFICE_PANEL_p22.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-067/SACRIFICE_PANEL_p22.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7976",
+      "match_confidence": "high"
     },
     {
       "beat": 26,
@@ -767,7 +858,8 @@
         "capture_needed": false
       },
       "asset_path": "../ep01_doom/pages/fantastic-four-1998-067/UNTHINKABLE_ARMOR_PANEL_p23.webp",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-067/UNTHINKABLE_ARMOR_PANEL_p23.webp"
     },
     {
       "beat": 27,
@@ -775,14 +867,14 @@
       "chapter": "Chapter 3: Unthinkable",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Sue and Ben watch Valeria play with blocks, and Ben promises that Doom will never come near her again. The lion image on one of Valeria's blocks transforms into Doom's hooded, masked face, and he tells her to allow him to reintroduce himself as Victor von Doom, her godfather.",
-      "spoken": "Sue and Ben watch Valeria play with blocks, and Ben promises that Doom will never come near her again. The lion image on one of Valeria's blocks transforms into Doom's hooded, masked face, and he tells her to allow him to reintroduce himself as Victor von Doom, her godfather.",
-      "word_count": 49,
+      "text": "In 2003's Fantastic Four 68, Sue and Ben watch Valeria play with blocks, and Ben promises that Doom will never come near her again. The lion on one of her blocks becomes Doom's hooded, masked face, and he reintroduces himself as her godfather, Victor von Doom.",
+      "spoken": "In 2003's Fantastic Four 68, Sue and Ben watch Valeria play with blocks, and Ben promises that Doom will never come near her again. The lion on one of her blocks becomes Doom's hooded, masked face, and he reintroduces himself as her godfather, Victor von Doom.",
+      "word_count": 46,
       "issue": "Fantastic Four (1998) #68",
       "page": 14,
       "panel_region": "BLOCK_BECOMES_DOOM_PANEL — Valeria plays with blocks; the lion image on one block becomes Doom's hooded face",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_027.mp3",
       "visual": {
         "kind": "comic",
@@ -791,12 +883,16 @@
         "region": "BLOCK_BECOMES_DOOM_PANEL — Valeria plays with blocks; the lion image on one block becomes Doom's hooded face",
         "panel": "BLOCK_BECOMES_DOOM_PANEL — Valeria plays with blocks; the lion image on one block becomes Doom's hooded face",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-068/BLOCK_BECOMES_DOOM_PANEL_p14.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-068/BLOCK_BECOMES_DOOM_PANEL_p14.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7980"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-068/BLOCK_BECOMES_DOOM_PANEL_p14.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-068/BLOCK_BECOMES_DOOM_PANEL_p14.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7980",
+      "match_confidence": "high"
     },
     {
       "beat": 28,
@@ -811,7 +907,7 @@
       "page": 15,
       "panel_region": "RITUAL_CIRCLE_PANEL — Doom stands in a candlelit ritual circle before a giant green projection of Valeria's face",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_028.mp3",
       "visual": {
         "kind": "comic",
@@ -820,12 +916,16 @@
         "region": "RITUAL_CIRCLE_PANEL — Doom stands in a candlelit ritual circle before a giant green projection of Valeria's face",
         "panel": "RITUAL_CIRCLE_PANEL — Doom stands in a candlelit ritual circle before a giant green projection of Valeria's face",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-068/RITUAL_CIRCLE_PANEL_p15.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-068/RITUAL_CIRCLE_PANEL_p15.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7980"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-068/RITUAL_CIRCLE_PANEL_p15.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-068/RITUAL_CIRCLE_PANEL_p15.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7980",
+      "match_confidence": "high"
     },
     {
       "beat": 29,
@@ -840,7 +940,7 @@
       "page": 16,
       "panel_region": "FAMILIAR_PANEL — Doom presses his mask to his face and reveals that he bound Valeria as his familiar",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_029.mp3",
       "visual": {
         "kind": "comic",
@@ -849,12 +949,16 @@
         "region": "FAMILIAR_PANEL — Doom presses his mask to his face and reveals that he bound Valeria as his familiar",
         "panel": "FAMILIAR_PANEL — Doom presses his mask to his face and reveals that he bound Valeria as his familiar",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-068/FAMILIAR_PANEL_p16.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-068/FAMILIAR_PANEL_p16.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7980"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-068/FAMILIAR_PANEL_p16.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-068/FAMILIAR_PANEL_p16.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7980",
+      "match_confidence": "high"
     },
     {
       "beat": 30,
@@ -869,7 +973,7 @@
       "page": 18,
       "panel_region": "PRANK_DEVICE_BLAST_PANEL — The prank device erupts in green energy and a blast strikes Reed as Franklin screams",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_030.mp3",
       "visual": {
         "kind": "comic",
@@ -878,12 +982,16 @@
         "region": "PRANK_DEVICE_BLAST_PANEL — The prank device erupts in green energy and a blast strikes Reed as Franklin screams",
         "panel": "PRANK_DEVICE_BLAST_PANEL — The prank device erupts in green energy and a blast strikes Reed as Franklin screams",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-068/PRANK_DEVICE_BLAST_PANEL_p18.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-068/PRANK_DEVICE_BLAST_PANEL_p18.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7980"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-068/PRANK_DEVICE_BLAST_PANEL_p18.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-068/PRANK_DEVICE_BLAST_PANEL_p18.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7980",
+      "match_confidence": "high"
     },
     {
       "beat": 31,
@@ -898,7 +1006,7 @@
       "page": 20,
       "panel_region": "FIRST_WORD_PANEL — Sue holds Valeria, whose first word is Doom; Ben hears a noise",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_031.mp3",
       "visual": {
         "kind": "comic",
@@ -907,12 +1015,16 @@
         "region": "FIRST_WORD_PANEL — Sue holds Valeria, whose first word is Doom; Ben hears a noise",
         "panel": "FIRST_WORD_PANEL — Sue holds Valeria, whose first word is Doom; Ben hears a noise",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-068/FIRST_WORD_PANEL_p20.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-068/FIRST_WORD_PANEL_p20.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7980"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-068/FIRST_WORD_PANEL_p20.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-068/FIRST_WORD_PANEL_p20.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7980",
+      "match_confidence": "high"
     },
     {
       "beat": 32,
@@ -927,7 +1039,7 @@
       "page": 21,
       "panel_region": "FRANKLIN_VANISHES_PANEL — A green energy fist swats the Human Torch aside, and Franklin vanishes into a green surge",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_032.mp3",
       "visual": {
         "kind": "comic",
@@ -936,12 +1048,16 @@
         "region": "FRANKLIN_VANISHES_PANEL — A green energy fist swats the Human Torch aside, and Franklin vanishes into a green surge",
         "panel": "FRANKLIN_VANISHES_PANEL — A green energy fist swats the Human Torch aside, and Franklin vanishes into a green surge",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-068/FRANKLIN_VANISHES_PANEL_p21.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-068/FRANKLIN_VANISHES_PANEL_p21.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7980"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-068/FRANKLIN_VANISHES_PANEL_p21.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-068/FRANKLIN_VANISHES_PANEL_p21.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7980",
+      "match_confidence": "high"
     },
     {
       "beat": 33,
@@ -956,7 +1072,7 @@
       "page": 22,
       "panel_region": "DEMONS_SEIZE_FRANKLIN_PANEL — Wide final page: Franklin screams as dark horned demons seize him in a fiery landscape",
       "framing": "full_page",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_033.mp3",
       "visual": {
         "kind": "comic",
@@ -965,12 +1081,16 @@
         "region": "DEMONS_SEIZE_FRANKLIN_PANEL — Wide final page: Franklin screams as dark horned demons seize him in a fiery landscape",
         "panel": "DEMONS_SEIZE_FRANKLIN_PANEL — Wide final page: Franklin screams as dark horned demons seize him in a fiery landscape",
         "framing": "full_page",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-068/DEMONS_SEIZE_FRANKLIN_PANEL_p22.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-068/DEMONS_SEIZE_FRANKLIN_PANEL_p22.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7980"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-068/DEMONS_SEIZE_FRANKLIN_PANEL_p22.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-068/DEMONS_SEIZE_FRANKLIN_PANEL_p22.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7980",
+      "match_confidence": "high"
     },
     {
       "beat": 34,
@@ -978,14 +1098,14 @@
       "chapter": "Chapter 3: Unthinkable",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Johnny leaps into Hell in Reed's place, leaving Reed at the controls, and tells him that Reed is the smart one and Johnny is fireproof. Franklin calls to his uncle and covers his ears as Johnny tells him it is only a bad dream, while demon claws reach for the frightened boy.",
-      "spoken": "Johnny leaps into Hell in Reed's place, leaving Reed at the controls, and tells him that Reed is the smart one and Johnny is fireproof. Franklin calls to his uncle and covers his ears as Johnny tells him it is only a bad dream, while demon claws reach for the frightened boy.",
-      "word_count": 52,
+      "text": "In 2003's Fantastic Four 69, Johnny leaps into Hell in Reed's place, leaving Reed at the controls, saying Reed is the smart one and Johnny is fireproof. Franklin calls to his uncle and covers his ears as Johnny tells him it is only a bad dream, while demon claws reach for the frightened boy.",
+      "spoken": "In 2003's Fantastic Four 69, Johnny leaps into Hell in Reed's place, leaving Reed at the controls, saying Reed is the smart one and Johnny is fireproof. Franklin calls to his uncle and covers his ears as Johnny tells him it is only a bad dream, while demon claws reach for the frightened boy.",
+      "word_count": 54,
       "issue": "Fantastic Four (1998) #69",
       "page": 4,
       "panel_region": "JOHNNY_ENTERS_HELL_PANEL — Johnny leaps into Hell in Reed's place while Franklin calls to him",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_034.mp3",
       "visual": {
         "kind": "comic",
@@ -994,12 +1114,16 @@
         "region": "JOHNNY_ENTERS_HELL_PANEL — Johnny leaps into Hell in Reed's place while Franklin calls to him",
         "panel": "JOHNNY_ENTERS_HELL_PANEL — Johnny leaps into Hell in Reed's place while Franklin calls to him",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/JOHNNY_ENTERS_HELL_PANEL_p04.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-069/JOHNNY_ENTERS_HELL_PANEL_p04.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/JOHNNY_ENTERS_HELL_PANEL_p04.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-069/JOHNNY_ENTERS_HELL_PANEL_p04.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981",
+      "match_confidence": "high"
     },
     {
       "beat": 35,
@@ -1014,7 +1138,7 @@
       "page": 5,
       "panel_region": "DEMON_BLASTS_JOHNNY_PANEL — Johnny burns demons and rushes toward Franklin; a crocodile-like demon blasts him",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_035.mp3",
       "visual": {
         "kind": "comic",
@@ -1023,12 +1147,16 @@
         "region": "DEMON_BLASTS_JOHNNY_PANEL — Johnny burns demons and rushes toward Franklin; a crocodile-like demon blasts him",
         "panel": "DEMON_BLASTS_JOHNNY_PANEL — Johnny burns demons and rushes toward Franklin; a crocodile-like demon blasts him",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/DEMON_BLASTS_JOHNNY_PANEL_p05.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-069/DEMON_BLASTS_JOHNNY_PANEL_p05.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/DEMON_BLASTS_JOHNNY_PANEL_p05.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-069/DEMON_BLASTS_JOHNNY_PANEL_p05.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981",
+      "match_confidence": "high"
     },
     {
       "beat": 36,
@@ -1043,7 +1171,7 @@
       "page": 6,
       "panel_region": "JOHNNY_BURNED_PANEL — Johnny is hurled back through the closing portal, burned, while Reed cries out for Franklin",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_036.mp3",
       "visual": {
         "kind": "comic",
@@ -1052,12 +1180,16 @@
         "region": "JOHNNY_BURNED_PANEL — Johnny is hurled back through the closing portal, burned, while Reed cries out for Franklin",
         "panel": "JOHNNY_BURNED_PANEL — Johnny is hurled back through the closing portal, burned, while Reed cries out for Franklin",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/JOHNNY_BURNED_PANEL_p06.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-069/JOHNNY_BURNED_PANEL_p06.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/JOHNNY_BURNED_PANEL_p06.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-069/JOHNNY_BURNED_PANEL_p06.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981",
+      "match_confidence": "high"
     },
     {
       "beat": 37,
@@ -1072,7 +1204,7 @@
       "page": 8,
       "panel_region": "BROWN_EYES_PANEL — Reed says Franklin is trapped in Hell; Valeria says Doom, and her eyes are brown",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_037.mp3",
       "visual": {
         "kind": "comic",
@@ -1081,12 +1213,16 @@
         "region": "BROWN_EYES_PANEL — Reed says Franklin is trapped in Hell; Valeria says Doom, and her eyes are brown",
         "panel": "BROWN_EYES_PANEL — Reed says Franklin is trapped in Hell; Valeria says Doom, and her eyes are brown",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/BROWN_EYES_PANEL_p08.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-069/BROWN_EYES_PANEL_p08.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/BROWN_EYES_PANEL_p08.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-069/BROWN_EYES_PANEL_p08.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981",
+      "match_confidence": "high"
     },
     {
       "beat": 38,
@@ -1101,7 +1237,7 @@
       "page": 9,
       "panel_region": "THROUGH_VALERIAS_EYE_PANEL — Reed shouts at Victor through Valeria; the view zooms through her eye to reveal Doom",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_038.mp3",
       "visual": {
         "kind": "comic",
@@ -1110,12 +1246,16 @@
         "region": "THROUGH_VALERIAS_EYE_PANEL — Reed shouts at Victor through Valeria; the view zooms through her eye to reveal Doom",
         "panel": "THROUGH_VALERIAS_EYE_PANEL — Reed shouts at Victor through Valeria; the view zooms through her eye to reveal Doom",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/THROUGH_VALERIAS_EYE_PANEL_p09.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-069/THROUGH_VALERIAS_EYE_PANEL_p09.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/THROUGH_VALERIAS_EYE_PANEL_p09.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-069/THROUGH_VALERIAS_EYE_PANEL_p09.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981",
+      "match_confidence": "high"
     },
     {
       "beat": 39,
@@ -1130,7 +1270,7 @@
       "page": 10,
       "panel_region": "HAAZARETH_PENTAGRAM_PANEL — In Latveria, Doom stands above a fiery pentagram with the Haazareth Three",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_039.mp3",
       "visual": {
         "kind": "comic",
@@ -1139,12 +1279,16 @@
         "region": "HAAZARETH_PENTAGRAM_PANEL — In Latveria, Doom stands above a fiery pentagram with the Haazareth Three",
         "panel": "HAAZARETH_PENTAGRAM_PANEL — In Latveria, Doom stands above a fiery pentagram with the Haazareth Three",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/HAAZARETH_PENTAGRAM_PANEL_p10.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-069/HAAZARETH_PENTAGRAM_PANEL_p10.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/HAAZARETH_PENTAGRAM_PANEL_p10.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-069/HAAZARETH_PENTAGRAM_PANEL_p10.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981",
+      "match_confidence": "high"
     },
     {
       "beat": 40,
@@ -1159,7 +1303,7 @@
       "page": 11,
       "panel_region": "ALLIES_NOT_MASTERS_PANEL — Doom tells the demons he acknowledges them as allies, not masters, and views the headquarters in green energy",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_040.mp3",
       "visual": {
         "kind": "comic",
@@ -1168,12 +1312,16 @@
         "region": "ALLIES_NOT_MASTERS_PANEL — Doom tells the demons he acknowledges them as allies, not masters, and views the headquarters in green energy",
         "panel": "ALLIES_NOT_MASTERS_PANEL — Doom tells the demons he acknowledges them as allies, not masters, and views the headquarters in green energy",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/ALLIES_NOT_MASTERS_PANEL_p11.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-069/ALLIES_NOT_MASTERS_PANEL_p11.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/ALLIES_NOT_MASTERS_PANEL_p11.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-069/ALLIES_NOT_MASTERS_PANEL_p11.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981",
+      "match_confidence": "high"
     },
     {
       "beat": 41,
@@ -1188,7 +1336,7 @@
       "page": 13,
       "panel_region": "FRANKLIN_IN_HELL_PANEL — Franklin tumbles onto fiery ground in Hell and a many-armed demon lifts him",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_041.mp3",
       "visual": {
         "kind": "comic",
@@ -1197,12 +1345,16 @@
         "region": "FRANKLIN_IN_HELL_PANEL — Franklin tumbles onto fiery ground in Hell and a many-armed demon lifts him",
         "panel": "FRANKLIN_IN_HELL_PANEL — Franklin tumbles onto fiery ground in Hell and a many-armed demon lifts him",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/FRANKLIN_IN_HELL_PANEL_p13.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-069/FRANKLIN_IN_HELL_PANEL_p13.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/FRANKLIN_IN_HELL_PANEL_p13.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-069/FRANKLIN_IN_HELL_PANEL_p13.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981",
+      "match_confidence": "high"
     },
     {
       "beat": 42,
@@ -1217,7 +1369,7 @@
       "page": 15,
       "panel_region": "STRANGE_POSSESSED_PANEL — Ben calls Doctor Strange, who looks possessed while imps swarm his wrecked sanctum",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_042.mp3",
       "visual": {
         "kind": "comic",
@@ -1226,12 +1378,16 @@
         "region": "STRANGE_POSSESSED_PANEL — Ben calls Doctor Strange, who looks possessed while imps swarm his wrecked sanctum",
         "panel": "STRANGE_POSSESSED_PANEL — Ben calls Doctor Strange, who looks possessed while imps swarm his wrecked sanctum",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/STRANGE_POSSESSED_PANEL_p15.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-069/STRANGE_POSSESSED_PANEL_p15.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/STRANGE_POSSESSED_PANEL_p15.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-069/STRANGE_POSSESSED_PANEL_p15.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981",
+      "match_confidence": "high"
     },
     {
       "beat": 43,
@@ -1246,7 +1402,7 @@
       "page": 17,
       "panel_region": "NO_SCIENCE_ZONE_PANEL — Over Latveria the aircraft loses power, the weapons explode, and the craft crashes",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_043.mp3",
       "visual": {
         "kind": "comic",
@@ -1255,12 +1411,16 @@
         "region": "NO_SCIENCE_ZONE_PANEL — Over Latveria the aircraft loses power, the weapons explode, and the craft crashes",
         "panel": "NO_SCIENCE_ZONE_PANEL — Over Latveria the aircraft loses power, the weapons explode, and the craft crashes",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/NO_SCIENCE_ZONE_PANEL_p17.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-069/NO_SCIENCE_ZONE_PANEL_p17.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/NO_SCIENCE_ZONE_PANEL_p17.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-069/NO_SCIENCE_ZONE_PANEL_p17.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981",
+      "match_confidence": "high"
     },
     {
       "beat": 44,
@@ -1275,7 +1435,7 @@
       "page": 19,
       "panel_region": "DOOM_ON_HILL_PANEL — Wordless splash: Doom stands on a rocky hill among dead trees, energy crackling around him",
       "framing": "full_page",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_044.mp3",
       "visual": {
         "kind": "comic",
@@ -1284,12 +1444,16 @@
         "region": "DOOM_ON_HILL_PANEL — Wordless splash: Doom stands on a rocky hill among dead trees, energy crackling around him",
         "panel": "DOOM_ON_HILL_PANEL — Wordless splash: Doom stands on a rocky hill among dead trees, energy crackling around him",
         "framing": "full_page",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/DOOM_ON_HILL_PANEL_p19.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-069/DOOM_ON_HILL_PANEL_p19.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/DOOM_ON_HILL_PANEL_p19.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-069/DOOM_ON_HILL_PANEL_p19.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981",
+      "match_confidence": "high"
     },
     {
       "beat": 45,
@@ -1304,7 +1468,7 @@
       "page": 20,
       "panel_region": "WHERE_IS_MY_SON_PANEL — Sue, holding Valeria, demands her son and blasts past Doom; Doom's armor looks stitched",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_045.mp3",
       "visual": {
         "kind": "comic",
@@ -1313,12 +1477,16 @@
         "region": "WHERE_IS_MY_SON_PANEL — Sue, holding Valeria, demands her son and blasts past Doom; Doom's armor looks stitched",
         "panel": "WHERE_IS_MY_SON_PANEL — Sue, holding Valeria, demands her son and blasts past Doom; Doom's armor looks stitched",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/WHERE_IS_MY_SON_PANEL_p20.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-069/WHERE_IS_MY_SON_PANEL_p20.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/WHERE_IS_MY_SON_PANEL_p20.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-069/WHERE_IS_MY_SON_PANEL_p20.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981",
+      "match_confidence": "high"
     },
     {
       "beat": 46,
@@ -1333,7 +1501,7 @@
       "page": 22,
       "panel_region": "BEN_STRIKES_REED_PANEL — Ben strikes a cloaked figure that turns out to be Reed",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_046.mp3",
       "visual": {
         "kind": "comic",
@@ -1342,12 +1510,16 @@
         "region": "BEN_STRIKES_REED_PANEL — Ben strikes a cloaked figure that turns out to be Reed",
         "panel": "BEN_STRIKES_REED_PANEL — Ben strikes a cloaked figure that turns out to be Reed",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/BEN_STRIKES_REED_PANEL_p22.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-069/BEN_STRIKES_REED_PANEL_p22.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/BEN_STRIKES_REED_PANEL_p22.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-069/BEN_STRIKES_REED_PANEL_p22.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981",
+      "match_confidence": "high"
     },
     {
       "beat": 47,
@@ -1362,7 +1534,7 @@
       "page": 23,
       "panel_region": "DO_YOUR_WORST_PANEL — Doom withstands Sue's blast and Johnny's fire and taunts Reed to use his science",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_047.mp3",
       "visual": {
         "kind": "comic",
@@ -1371,12 +1543,16 @@
         "region": "DO_YOUR_WORST_PANEL — Doom withstands Sue's blast and Johnny's fire and taunts Reed to use his science",
         "panel": "DO_YOUR_WORST_PANEL — Doom withstands Sue's blast and Johnny's fire and taunts Reed to use his science",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/DO_YOUR_WORST_PANEL_p23.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-069/DO_YOUR_WORST_PANEL_p23.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-069/DO_YOUR_WORST_PANEL_p23.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-069/DO_YOUR_WORST_PANEL_p23.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7981",
+      "match_confidence": "high"
     },
     {
       "beat": 48,
@@ -1384,14 +1560,14 @@
       "chapter": "Chapter 4: The Price of Surrender",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Doom endures the team's blasts as Reed reasons that the magic must come from somewhere. Reed rewires a weapon to produce an electromagnetic pulse, and Ben carries Valeria away while Reed fires.",
-      "spoken": "Doom endures the team's blasts as Reed reasons that the magic must come from somewhere. Reed rewires a weapon to produce an electromagnetic pulse, and Ben carries Valeria away while Reed fires.",
-      "word_count": 32,
+      "text": "In 2003's Fantastic Four 70, Doom endures the team's blasts as Reed reasons that the magic must come from somewhere. Reed rewires a weapon to produce an electromagnetic pulse, and Ben carries Valeria away while Reed fires.",
+      "spoken": "In 2003's Fantastic Four 70, Doom endures the team's blasts as Reed reasons that the magic must come from somewhere. Reed rewires a weapon to produce an electromagnetic pulse, and Ben carries Valeria away while Reed fires.",
+      "word_count": 37,
       "issue": "Fantastic Four (1998) #70",
       "page": 4,
       "panel_region": "PULSE_WEAPON_PANEL — Reed rewires a weapon to produce an electromagnetic pulse while Ben carries Valeria away",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_048.mp3",
       "visual": {
         "kind": "comic",
@@ -1400,12 +1576,16 @@
         "region": "PULSE_WEAPON_PANEL — Reed rewires a weapon to produce an electromagnetic pulse while Ben carries Valeria away",
         "panel": "PULSE_WEAPON_PANEL — Reed rewires a weapon to produce an electromagnetic pulse while Ben carries Valeria away",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/PULSE_WEAPON_PANEL_p04.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/PULSE_WEAPON_PANEL_p04.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/PULSE_WEAPON_PANEL_p04.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/PULSE_WEAPON_PANEL_p04.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 49,
@@ -1420,7 +1600,7 @@
       "page": 5,
       "panel_region": "DOOM_KNEELS_PANEL — Reed's pulse blasts Doom into the air, and Doom falls to his knees amid blue energy",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_049.mp3",
       "visual": {
         "kind": "comic",
@@ -1429,12 +1609,16 @@
         "region": "DOOM_KNEELS_PANEL — Reed's pulse blasts Doom into the air, and Doom falls to his knees amid blue energy",
         "panel": "DOOM_KNEELS_PANEL — Reed's pulse blasts Doom into the air, and Doom falls to his knees amid blue energy",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/DOOM_KNEELS_PANEL_p05.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/DOOM_KNEELS_PANEL_p05.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/DOOM_KNEELS_PANEL_p05.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/DOOM_KNEELS_PANEL_p05.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 50,
@@ -1449,7 +1633,7 @@
       "page": 7,
       "panel_region": "ARMOR_REFORMS_PANEL — Doom appears as a mass of eyes and organs, then his armor reforms",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_050.mp3",
       "visual": {
         "kind": "comic",
@@ -1458,12 +1642,16 @@
         "region": "ARMOR_REFORMS_PANEL — Doom appears as a mass of eyes and organs, then his armor reforms",
         "panel": "ARMOR_REFORMS_PANEL — Doom appears as a mass of eyes and organs, then his armor reforms",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/ARMOR_REFORMS_PANEL_p07.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/ARMOR_REFORMS_PANEL_p07.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/ARMOR_REFORMS_PANEL_p07.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/ARMOR_REFORMS_PANEL_p07.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 51,
@@ -1478,7 +1666,7 @@
       "page": 8,
       "panel_region": "NEW_RULES_PANEL — Doom blasts Reed, Sue, and Johnny, leaving them marked and writhing at his feet",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_051.mp3",
       "visual": {
         "kind": "comic",
@@ -1487,12 +1675,16 @@
         "region": "NEW_RULES_PANEL — Doom blasts Reed, Sue, and Johnny, leaving them marked and writhing at his feet",
         "panel": "NEW_RULES_PANEL — Doom blasts Reed, Sue, and Johnny, leaving them marked and writhing at his feet",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/NEW_RULES_PANEL_p08.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/NEW_RULES_PANEL_p08.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/NEW_RULES_PANEL_p08.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/NEW_RULES_PANEL_p08.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 52,
@@ -1507,7 +1699,7 @@
       "page": 10,
       "panel_region": "VALERIA_TAKEN_PANEL — Green magic pulls Valeria from Ben's arms, and she rematerializes in Doom's arms",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_052.mp3",
       "visual": {
         "kind": "comic",
@@ -1516,12 +1708,16 @@
         "region": "VALERIA_TAKEN_PANEL — Green magic pulls Valeria from Ben's arms, and she rematerializes in Doom's arms",
         "panel": "VALERIA_TAKEN_PANEL — Green magic pulls Valeria from Ben's arms, and she rematerializes in Doom's arms",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/VALERIA_TAKEN_PANEL_p10.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/VALERIA_TAKEN_PANEL_p10.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/VALERIA_TAKEN_PANEL_p10.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/VALERIA_TAKEN_PANEL_p10.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 53,
@@ -1536,7 +1732,7 @@
       "page": 11,
       "panel_region": "BEN_ARMS_BREAK_PANEL — Doom snaps his fingers while holding Valeria, and Ben's arms break",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_053.mp3",
       "visual": {
         "kind": "comic",
@@ -1545,12 +1741,16 @@
         "region": "BEN_ARMS_BREAK_PANEL — Doom snaps his fingers while holding Valeria, and Ben's arms break",
         "panel": "BEN_ARMS_BREAK_PANEL — Doom snaps his fingers while holding Valeria, and Ben's arms break",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/BEN_ARMS_BREAK_PANEL_p11.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/BEN_ARMS_BREAK_PANEL_p11.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/BEN_ARMS_BREAK_PANEL_p11.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/BEN_ARMS_BREAK_PANEL_p11.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 54,
@@ -1565,7 +1765,7 @@
       "page": 12,
       "panel_region": "MINDLESS_ONES_PANEL — Stone giants rise and overwhelm Ben while Doom holds Valeria",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_054.mp3",
       "visual": {
         "kind": "comic",
@@ -1574,12 +1774,16 @@
         "region": "MINDLESS_ONES_PANEL — Stone giants rise and overwhelm Ben while Doom holds Valeria",
         "panel": "MINDLESS_ONES_PANEL — Stone giants rise and overwhelm Ben while Doom holds Valeria",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/MINDLESS_ONES_PANEL_p12.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/MINDLESS_ONES_PANEL_p12.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/MINDLESS_ONES_PANEL_p12.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/MINDLESS_ONES_PANEL_p12.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 55,
@@ -1594,7 +1798,7 @@
       "page": 13,
       "panel_region": "FRANKLIN_VISION_PANEL — Doom shows the team Franklin trapped in a fiery vision and offers to release him if Reed surrenders",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_055.mp3",
       "visual": {
         "kind": "comic",
@@ -1603,12 +1807,16 @@
         "region": "FRANKLIN_VISION_PANEL — Doom shows the team Franklin trapped in a fiery vision and offers to release him if Reed surrenders",
         "panel": "FRANKLIN_VISION_PANEL — Doom shows the team Franklin trapped in a fiery vision and offers to release him if Reed surrenders",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/FRANKLIN_VISION_PANEL_p13.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/FRANKLIN_VISION_PANEL_p13.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/FRANKLIN_VISION_PANEL_p13.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/FRANKLIN_VISION_PANEL_p13.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 56,
@@ -1623,7 +1831,7 @@
       "page": 14,
       "panel_region": "REED_SURRENDERS_PANEL — Seeing Franklin reach out from the fire, Reed drops to his knees and surrenders",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_056.mp3",
       "visual": {
         "kind": "comic",
@@ -1632,12 +1840,16 @@
         "region": "REED_SURRENDERS_PANEL — Seeing Franklin reach out from the fire, Reed drops to his knees and surrenders",
         "panel": "REED_SURRENDERS_PANEL — Seeing Franklin reach out from the fire, Reed drops to his knees and surrenders",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/REED_SURRENDERS_PANEL_p14.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/REED_SURRENDERS_PANEL_p14.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/REED_SURRENDERS_PANEL_p14.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/REED_SURRENDERS_PANEL_p14.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 57,
@@ -1652,7 +1864,7 @@
       "page": 15,
       "panel_region": "BARGAIN_UPHELD_PANEL — Doom sets Valeria down and declares the bargain upheld as Franklin screams from the portal",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_057.mp3",
       "visual": {
         "kind": "comic",
@@ -1661,12 +1873,16 @@
         "region": "BARGAIN_UPHELD_PANEL — Doom sets Valeria down and declares the bargain upheld as Franklin screams from the portal",
         "panel": "BARGAIN_UPHELD_PANEL — Doom sets Valeria down and declares the bargain upheld as Franklin screams from the portal",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/BARGAIN_UPHELD_PANEL_p15.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/BARGAIN_UPHELD_PANEL_p15.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/BARGAIN_UPHELD_PANEL_p15.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/BARGAIN_UPHELD_PANEL_p15.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 58,
@@ -1681,7 +1897,7 @@
       "page": 17,
       "panel_region": "DUNGEON_TORTURE_PANEL — Doom carries Valeria through the dungeon past the bound Reed, Johnny, and Sue",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_058.mp3",
       "visual": {
         "kind": "comic",
@@ -1690,12 +1906,16 @@
         "region": "DUNGEON_TORTURE_PANEL — Doom carries Valeria through the dungeon past the bound Reed, Johnny, and Sue",
         "panel": "DUNGEON_TORTURE_PANEL — Doom carries Valeria through the dungeon past the bound Reed, Johnny, and Sue",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/DUNGEON_TORTURE_PANEL_p17.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/DUNGEON_TORTURE_PANEL_p17.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/DUNGEON_TORTURE_PANEL_p17.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/DUNGEON_TORTURE_PANEL_p17.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 59,
@@ -1710,7 +1930,7 @@
       "page": 18,
       "panel_region": "BETTER_MAN_PANEL — Doom brings Valeria to Reed's cell; Reed begs him to stop hurting the family",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_059.mp3",
       "visual": {
         "kind": "comic",
@@ -1719,12 +1939,16 @@
         "region": "BETTER_MAN_PANEL — Doom brings Valeria to Reed's cell; Reed begs him to stop hurting the family",
         "panel": "BETTER_MAN_PANEL — Doom brings Valeria to Reed's cell; Reed begs him to stop hurting the family",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/BETTER_MAN_PANEL_p18.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/BETTER_MAN_PANEL_p18.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/BETTER_MAN_PANEL_p18.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/BETTER_MAN_PANEL_p18.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 60,
@@ -1739,7 +1963,7 @@
       "page": 19,
       "panel_region": "ONE_CHANCE_PANEL — Doom tells Reed the room holds everything needed to learn magic, then closes the shutter",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_060.mp3",
       "visual": {
         "kind": "comic",
@@ -1748,12 +1972,16 @@
         "region": "ONE_CHANCE_PANEL — Doom tells Reed the room holds everything needed to learn magic, then closes the shutter",
         "panel": "ONE_CHANCE_PANEL — Doom tells Reed the room holds everything needed to learn magic, then closes the shutter",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/ONE_CHANCE_PANEL_p19.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/ONE_CHANCE_PANEL_p19.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/ONE_CHANCE_PANEL_p19.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/ONE_CHANCE_PANEL_p19.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 61,
@@ -1768,7 +1996,7 @@
       "page": 20,
       "panel_region": "SKULL_LIBRARY_PANEL — Reed stands in a vast torchlit library lined with books and stacks of skulls",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_061.mp3",
       "visual": {
         "kind": "comic",
@@ -1777,12 +2005,16 @@
         "region": "SKULL_LIBRARY_PANEL — Reed stands in a vast torchlit library lined with books and stacks of skulls",
         "panel": "SKULL_LIBRARY_PANEL — Reed stands in a vast torchlit library lined with books and stacks of skulls",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/SKULL_LIBRARY_PANEL_p20.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/SKULL_LIBRARY_PANEL_p20.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/SKULL_LIBRARY_PANEL_p20.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/SKULL_LIBRARY_PANEL_p20.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 62,
@@ -1797,7 +2029,7 @@
       "page": 21,
       "panel_region": "HE_KNOWS_PANEL — Reed studies books and a scroll by candlelight and realizes Doom knows",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_062.mp3",
       "visual": {
         "kind": "comic",
@@ -1806,12 +2038,16 @@
         "region": "HE_KNOWS_PANEL — Reed studies books and a scroll by candlelight and realizes Doom knows",
         "panel": "HE_KNOWS_PANEL — Reed studies books and a scroll by candlelight and realizes Doom knows",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/HE_KNOWS_PANEL_p21.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/HE_KNOWS_PANEL_p21.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/HE_KNOWS_PANEL_p21.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/HE_KNOWS_PANEL_p21.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 63,
@@ -1826,7 +2062,7 @@
       "page": 22,
       "panel_region": "FIERY_MESSAGE_PANEL — Reed hurls the books away; fire forms the message Knowledge Isn't Everything",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_063.mp3",
       "visual": {
         "kind": "comic",
@@ -1835,12 +2071,16 @@
         "region": "FIERY_MESSAGE_PANEL — Reed hurls the books away; fire forms the message Knowledge Isn't Everything",
         "panel": "FIERY_MESSAGE_PANEL — Reed hurls the books away; fire forms the message Knowledge Isn't Everything",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/FIERY_MESSAGE_PANEL_p22.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-070/FIERY_MESSAGE_PANEL_p22.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-070/FIERY_MESSAGE_PANEL_p22.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-070/FIERY_MESSAGE_PANEL_p22.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7978",
+      "match_confidence": "high"
     },
     {
       "beat": 64,
@@ -1848,14 +2088,14 @@
       "chapter": "Chapter 5: Reed Learns Magic",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Reed recognizes Doctor Strange and reads the incantation, allowing Strange's astral form into the chamber. Strange explains that this form cannot physically communicate or manipulate magic, and he congratulates Reed on his first spell.",
-      "spoken": "Reed recognizes Doctor Strange and reads the incantation, allowing Strange's astral form into the chamber. Strange explains that this form cannot physically communicate or manipulate magic, and he congratulates Reed on his first spell.",
-      "word_count": 34,
+      "text": "In 2003's Fantastic Four 500, Reed recognizes Doctor Strange and reads the incantation, allowing Strange's astral form into the chamber. Strange explains that this form cannot physically communicate or manipulate magic, and he congratulates Reed on his first spell.",
+      "spoken": "In 2003's Fantastic Four 500, Reed recognizes Doctor Strange and reads the incantation, allowing Strange's astral form into the chamber. Strange explains that this form cannot physically communicate or manipulate magic, and he congratulates Reed on his first spell.",
+      "word_count": 39,
       "issue": "Fantastic Four (1998) #500",
       "page": 5,
       "panel_region": "FIRST_SPELL_PANEL — Reed reads the incantation and lets Strange's astral form into the chamber",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_064.mp3",
       "visual": {
         "kind": "comic",
@@ -1864,12 +2104,16 @@
         "region": "FIRST_SPELL_PANEL — Reed reads the incantation and lets Strange's astral form into the chamber",
         "panel": "FIRST_SPELL_PANEL — Reed reads the incantation and lets Strange's astral form into the chamber",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/FIRST_SPELL_PANEL_p05.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/FIRST_SPELL_PANEL_p05.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/FIRST_SPELL_PANEL_p05.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/FIRST_SPELL_PANEL_p05.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 65,
@@ -1884,7 +2128,7 @@
       "page": 6,
       "panel_region": "TEACH_ME_PANEL — Strange explains Doom captured his body; a cutaway shows Strange bound and tormented by demons",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_065.mp3",
       "visual": {
         "kind": "comic",
@@ -1893,12 +2137,16 @@
         "region": "TEACH_ME_PANEL — Strange explains Doom captured his body; a cutaway shows Strange bound and tormented by demons",
         "panel": "TEACH_ME_PANEL — Strange explains Doom captured his body; a cutaway shows Strange bound and tormented by demons",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/TEACH_ME_PANEL_p06.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/TEACH_ME_PANEL_p06.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/TEACH_ME_PANEL_p06.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/TEACH_ME_PANEL_p06.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 66,
@@ -1913,7 +2161,7 @@
       "page": 7,
       "panel_region": "CASTLE_ROOF_PANEL — Doom, holding Valeria, torments the captive Fantastic Four on the castle roof",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_066.mp3",
       "visual": {
         "kind": "comic",
@@ -1922,12 +2170,16 @@
         "region": "CASTLE_ROOF_PANEL — Doom, holding Valeria, torments the captive Fantastic Four on the castle roof",
         "panel": "CASTLE_ROOF_PANEL — Doom, holding Valeria, torments the captive Fantastic Four on the castle roof",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/CASTLE_ROOF_PANEL_p07.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/CASTLE_ROOF_PANEL_p07.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/CASTLE_ROOF_PANEL_p07.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/CASTLE_ROOF_PANEL_p07.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 67,
@@ -1942,7 +2194,7 @@
       "page": 12,
       "panel_region": "ORB_OF_AGAMOTTO_PANEL — In the Orb of Agamotto, Franklin is tormented in Hell by the Haazareth",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_067.mp3",
       "visual": {
         "kind": "comic",
@@ -1951,12 +2203,16 @@
         "region": "ORB_OF_AGAMOTTO_PANEL — In the Orb of Agamotto, Franklin is tormented in Hell by the Haazareth",
         "panel": "ORB_OF_AGAMOTTO_PANEL — In the Orb of Agamotto, Franklin is tormented in Hell by the Haazareth",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/ORB_OF_AGAMOTTO_PANEL_p12.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/ORB_OF_AGAMOTTO_PANEL_p12.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/ORB_OF_AGAMOTTO_PANEL_p12.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/ORB_OF_AGAMOTTO_PANEL_p12.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 68,
@@ -1971,7 +2227,7 @@
       "page": 13,
       "panel_region": "FAILED_PENTAGRAM_PANEL — Doom holds a child; Reed's pentagram spell fails and causes the captives pain",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_068.mp3",
       "visual": {
         "kind": "comic",
@@ -1980,12 +2236,16 @@
         "region": "FAILED_PENTAGRAM_PANEL — Doom holds a child; Reed's pentagram spell fails and causes the captives pain",
         "panel": "FAILED_PENTAGRAM_PANEL — Doom holds a child; Reed's pentagram spell fails and causes the captives pain",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/FAILED_PENTAGRAM_PANEL_p13.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/FAILED_PENTAGRAM_PANEL_p13.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/FAILED_PENTAGRAM_PANEL_p13.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/FAILED_PENTAGRAM_PANEL_p13.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 69,
@@ -2000,7 +2260,7 @@
       "page": 14,
       "panel_region": "SET_ASIDE_EGO_PANEL — Doom realizes Reed is responsible; Strange tells Reed to set aside his ego",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_069.mp3",
       "visual": {
         "kind": "comic",
@@ -2009,12 +2269,16 @@
         "region": "SET_ASIDE_EGO_PANEL — Doom realizes Reed is responsible; Strange tells Reed to set aside his ego",
         "panel": "SET_ASIDE_EGO_PANEL — Doom realizes Reed is responsible; Strange tells Reed to set aside his ego",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/SET_ASIDE_EGO_PANEL_p14.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/SET_ASIDE_EGO_PANEL_p14.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/SET_ASIDE_EGO_PANEL_p14.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/SET_ASIDE_EGO_PANEL_p14.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 70,
@@ -2029,7 +2293,7 @@
       "page": 15,
       "panel_region": "DOOM_FINDS_ESCAPE_PANEL — Doom blasts open a door while carrying the child, shocked that Reed escaped",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_070.mp3",
       "visual": {
         "kind": "comic",
@@ -2038,12 +2302,16 @@
         "region": "DOOM_FINDS_ESCAPE_PANEL — Doom blasts open a door while carrying the child, shocked that Reed escaped",
         "panel": "DOOM_FINDS_ESCAPE_PANEL — Doom blasts open a door while carrying the child, shocked that Reed escaped",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/DOOM_FINDS_ESCAPE_PANEL_p15.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/DOOM_FINDS_ESCAPE_PANEL_p15.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/DOOM_FINDS_ESCAPE_PANEL_p15.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/DOOM_FINDS_ESCAPE_PANEL_p15.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 71,
@@ -2058,7 +2326,7 @@
       "page": 16,
       "panel_region": "STRANGE_TORMENTED_PANEL — Doom plants his foot on Strange's bound body and blasts it; Strange's astral form screams",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_071.mp3",
       "visual": {
         "kind": "comic",
@@ -2067,12 +2335,16 @@
         "region": "STRANGE_TORMENTED_PANEL — Doom plants his foot on Strange's bound body and blasts it; Strange's astral form screams",
         "panel": "STRANGE_TORMENTED_PANEL — Doom plants his foot on Strange's bound body and blasts it; Strange's astral form screams",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/STRANGE_TORMENTED_PANEL_p16.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/STRANGE_TORMENTED_PANEL_p16.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/STRANGE_TORMENTED_PANEL_p16.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/STRANGE_TORMENTED_PANEL_p16.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 72,
@@ -2087,7 +2359,7 @@
       "page": 18,
       "panel_region": "MANHATTAN_STREET_PANEL — Doom teleports into a Manhattan street holding Valeria and summons demonic monsters",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_072.mp3",
       "visual": {
         "kind": "comic",
@@ -2096,12 +2368,16 @@
         "region": "MANHATTAN_STREET_PANEL — Doom teleports into a Manhattan street holding Valeria and summons demonic monsters",
         "panel": "MANHATTAN_STREET_PANEL — Doom teleports into a Manhattan street holding Valeria and summons demonic monsters",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/MANHATTAN_STREET_PANEL_p18.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/MANHATTAN_STREET_PANEL_p18.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/MANHATTAN_STREET_PANEL_p18.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/MANHATTAN_STREET_PANEL_p18.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 73,
@@ -2116,7 +2392,7 @@
       "page": 20,
       "panel_region": "SANCTUM_DOOR_PANEL — Doom, carrying Valeria, blasts open the sanctum door and calls for Richards",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_073.mp3",
       "visual": {
         "kind": "comic",
@@ -2125,12 +2401,16 @@
         "region": "SANCTUM_DOOR_PANEL — Doom, carrying Valeria, blasts open the sanctum door and calls for Richards",
         "panel": "SANCTUM_DOOR_PANEL — Doom, carrying Valeria, blasts open the sanctum door and calls for Richards",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/SANCTUM_DOOR_PANEL_p20.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/SANCTUM_DOOR_PANEL_p20.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/SANCTUM_DOOR_PANEL_p20.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/SANCTUM_DOOR_PANEL_p20.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 74,
@@ -2145,7 +2425,7 @@
       "page": 21,
       "panel_region": "WITH_MY_FAMILY_PANEL — Splash: Reed confronts Doom and Valeria, having freed Sue, Johnny, and Ben",
       "framing": "full_page",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_074.mp3",
       "visual": {
         "kind": "comic",
@@ -2154,12 +2434,16 @@
         "region": "WITH_MY_FAMILY_PANEL — Splash: Reed confronts Doom and Valeria, having freed Sue, Johnny, and Ben",
         "panel": "WITH_MY_FAMILY_PANEL — Splash: Reed confronts Doom and Valeria, having freed Sue, Johnny, and Ben",
         "framing": "full_page",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/WITH_MY_FAMILY_PANEL_p21.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/WITH_MY_FAMILY_PANEL_p21.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/WITH_MY_FAMILY_PANEL_p21.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/WITH_MY_FAMILY_PANEL_p21.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 75,
@@ -2174,7 +2458,7 @@
       "page": 22,
       "panel_region": "OVER_MY_HEAD_PANEL — Reed blasts Doom through a wall and hands Valeria to a caretaker",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_075.mp3",
       "visual": {
         "kind": "comic",
@@ -2183,12 +2467,16 @@
         "region": "OVER_MY_HEAD_PANEL — Reed blasts Doom through a wall and hands Valeria to a caretaker",
         "panel": "OVER_MY_HEAD_PANEL — Reed blasts Doom through a wall and hands Valeria to a caretaker",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/OVER_MY_HEAD_PANEL_p22.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/OVER_MY_HEAD_PANEL_p22.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/OVER_MY_HEAD_PANEL_p22.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/OVER_MY_HEAD_PANEL_p22.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 76,
@@ -2203,7 +2491,7 @@
       "page": 25,
       "panel_region": "INCOMPETENT_SORCERER_PANEL — Reed fires the talisman and says it works because he admits he is an incompetent sorcerer",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_076.mp3",
       "visual": {
         "kind": "comic",
@@ -2212,12 +2500,16 @@
         "region": "INCOMPETENT_SORCERER_PANEL — Reed fires the talisman and says it works because he admits he is an incompetent sorcerer",
         "panel": "INCOMPETENT_SORCERER_PANEL — Reed fires the talisman and says it works because he admits he is an incompetent sorcerer",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/INCOMPETENT_SORCERER_PANEL_p25.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/INCOMPETENT_SORCERER_PANEL_p25.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/INCOMPETENT_SORCERER_PANEL_p25.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/INCOMPETENT_SORCERER_PANEL_p25.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 77,
@@ -2232,7 +2524,7 @@
       "page": 31,
       "panel_region": "RUBBLE_CONFRONTATION_PANEL — The Fantastic Four confront a battered Doom in the rubble",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_077.mp3",
       "visual": {
         "kind": "comic",
@@ -2241,12 +2533,16 @@
         "region": "RUBBLE_CONFRONTATION_PANEL — The Fantastic Four confront a battered Doom in the rubble",
         "panel": "RUBBLE_CONFRONTATION_PANEL — The Fantastic Four confront a battered Doom in the rubble",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/RUBBLE_CONFRONTATION_PANEL_p31.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/RUBBLE_CONFRONTATION_PANEL_p31.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/RUBBLE_CONFRONTATION_PANEL_p31.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/RUBBLE_CONFRONTATION_PANEL_p31.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 78,
@@ -2261,7 +2557,7 @@
       "page": 32,
       "panel_region": "DEBT_DENIED_PANEL — Doom denies owing anything; an orange demon emerges from a portal behind him",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_078.mp3",
       "visual": {
         "kind": "comic",
@@ -2270,12 +2566,16 @@
         "region": "DEBT_DENIED_PANEL — Doom denies owing anything; an orange demon emerges from a portal behind him",
         "panel": "DEBT_DENIED_PANEL — Doom denies owing anything; an orange demon emerges from a portal behind him",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/DEBT_DENIED_PANEL_p32.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/DEBT_DENIED_PANEL_p32.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/DEBT_DENIED_PANEL_p32.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/DEBT_DENIED_PANEL_p32.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 79,
@@ -2290,7 +2590,7 @@
       "page": 33,
       "panel_region": "DEMONS_SEIZE_DOOM_PANEL — Demons seize Doom and drag him away as the team rushes through the portal",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_079.mp3",
       "visual": {
         "kind": "comic",
@@ -2299,12 +2599,16 @@
         "region": "DEMONS_SEIZE_DOOM_PANEL — Demons seize Doom and drag him away as the team rushes through the portal",
         "panel": "DEMONS_SEIZE_DOOM_PANEL — Demons seize Doom and drag him away as the team rushes through the portal",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/DEMONS_SEIZE_DOOM_PANEL_p33.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/DEMONS_SEIZE_DOOM_PANEL_p33.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/DEMONS_SEIZE_DOOM_PANEL_p33.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/DEMONS_SEIZE_DOOM_PANEL_p33.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 80,
@@ -2319,7 +2623,7 @@
       "page": 34,
       "panel_region": "FRANKLIN_RESCUED_PANEL — Reed and Sue reach Franklin in the fiery realm and embrace him",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_080.mp3",
       "visual": {
         "kind": "comic",
@@ -2328,12 +2632,16 @@
         "region": "FRANKLIN_RESCUED_PANEL — Reed and Sue reach Franklin in the fiery realm and embrace him",
         "panel": "FRANKLIN_RESCUED_PANEL — Reed and Sue reach Franklin in the fiery realm and embrace him",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/FRANKLIN_RESCUED_PANEL_p34.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/FRANKLIN_RESCUED_PANEL_p34.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/FRANKLIN_RESCUED_PANEL_p34.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/FRANKLIN_RESCUED_PANEL_p34.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 81,
@@ -2362,7 +2670,8 @@
         "capture_needed": false
       },
       "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/UNTHINKABLE_DEFEAT_PANEL_p35.webp",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/UNTHINKABLE_DEFEAT_PANEL_p35.webp"
     },
     {
       "beat": 82,
@@ -2377,7 +2686,7 @@
       "page": 36,
       "panel_region": "LAST_SPELL_PANEL — Doom casts green magic into Reed's face while dangling over the demons",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_082.mp3",
       "visual": {
         "kind": "comic",
@@ -2386,12 +2695,16 @@
         "region": "LAST_SPELL_PANEL — Doom casts green magic into Reed's face while dangling over the demons",
         "panel": "LAST_SPELL_PANEL — Doom casts green magic into Reed's face while dangling over the demons",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/LAST_SPELL_PANEL_p36.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-500/LAST_SPELL_PANEL_p36.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/LAST_SPELL_PANEL_p36.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/LAST_SPELL_PANEL_p36.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/7979",
+      "match_confidence": "high"
     },
     {
       "beat": 83,
@@ -2420,7 +2733,8 @@
         "capture_needed": false
       },
       "asset_path": "../ep01_doom/pages/fantastic-four-1998-500/REED_SCARRED_PANEL_p38.webp",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-500/REED_SCARRED_PANEL_p38.webp"
     },
     {
       "beat": 84,
@@ -2428,14 +2742,14 @@
       "chapter": "Chapter 6: The Hammer Falls",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "In the command center, officers scramble to protect the dome from invaders they cannot stop. The intruders are a large force of Doombots, all wearing Doom's armor and green hoods, chanting for the glory of Doom.",
-      "spoken": "In the command center, officers scramble to protect the dome from invaders they cannot stop. The intruders are a large force of Doombots, all wearing Doom's armor and green hoods, chanting for the glory of Doom.",
-      "word_count": 36,
+      "text": "In 2006's Fantastic Four 536, after Doom escaped Hell, officers in the command center scramble to protect the dome from invaders they cannot stop. The intruders are a large force of Doombots, all wearing Doom's armor and green hoods, chanting for the glory of Doom.",
+      "spoken": "In 2006's Fantastic Four 536, after Doom escaped Hell, officers in the command center scramble to protect the dome from invaders they cannot stop. The intruders are a large force of Doombots, all wearing Doom's armor and green hoods, chanting for the glory of Doom.",
+      "word_count": 45,
       "issue": "Fantastic Four (1998) #536",
       "page": 10,
       "panel_region": "DOOMBOT_ASSAULT_PANEL — Officers face a large force of Doombots in Doom's armor and green hoods",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_084.mp3",
       "visual": {
         "kind": "comic",
@@ -2444,12 +2758,16 @@
         "region": "DOOMBOT_ASSAULT_PANEL — Officers face a large force of Doombots in Doom's armor and green hoods",
         "panel": "DOOMBOT_ASSAULT_PANEL — Officers face a large force of Doombots in Doom's armor and green hoods",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-536/DOOMBOT_ASSAULT_PANEL_p10.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-536/DOOMBOT_ASSAULT_PANEL_p10.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1024"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-536/DOOMBOT_ASSAULT_PANEL_p10.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-536/DOOMBOT_ASSAULT_PANEL_p10.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1024",
+      "match_confidence": "high"
     },
     {
       "beat": 85,
@@ -2464,7 +2782,7 @@
       "page": 22,
       "panel_region": "DOOM_RETURNS_PANEL — Doom appears behind Reed, surrounded by Doombots, and claims the fallen object",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_085.mp3",
       "visual": {
         "kind": "comic",
@@ -2473,12 +2791,16 @@
         "region": "DOOM_RETURNS_PANEL — Doom appears behind Reed, surrounded by Doombots, and claims the fallen object",
         "panel": "DOOM_RETURNS_PANEL — Doom appears behind Reed, surrounded by Doombots, and claims the fallen object",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-536/DOOM_RETURNS_PANEL_p22.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-536/DOOM_RETURNS_PANEL_p22.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1024"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-536/DOOM_RETURNS_PANEL_p22.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-536/DOOM_RETURNS_PANEL_p22.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1024",
+      "match_confidence": "high"
     },
     {
       "beat": 86,
@@ -2493,7 +2815,7 @@
       "page": 23,
       "panel_region": "MJOLNIR_REVEAL_PANEL — Full-page reveal that the object in the crater is Thor's hammer",
       "framing": "full_page",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_086.mp3",
       "visual": {
         "kind": "comic",
@@ -2502,12 +2824,16 @@
         "region": "MJOLNIR_REVEAL_PANEL — Full-page reveal that the object in the crater is Thor's hammer",
         "panel": "MJOLNIR_REVEAL_PANEL — Full-page reveal that the object in the crater is Thor's hammer",
         "framing": "full_page",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-536/MJOLNIR_REVEAL_PANEL_p23.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-536/MJOLNIR_REVEAL_PANEL_p23.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1024"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-536/MJOLNIR_REVEAL_PANEL_p23.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-536/MJOLNIR_REVEAL_PANEL_p23.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1024",
+      "match_confidence": "high"
     },
     {
       "beat": 87,
@@ -2515,14 +2841,14 @@
       "chapter": "Chapter 6: The Hammer Falls",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Reed and Sue confront Doom in the ruins and say they left him in Hell with no way out. Doom repeats the question of how he got out.",
-      "spoken": "Reed and Sue confront Doom in the ruins and say they left him in Hell with no way out. Doom repeats the question of how he got out.",
-      "word_count": 28,
+      "text": "In 2006's Fantastic Four 537, Reed and Sue confront Doom in the ruins and say they left him in Hell with no way out. Doom repeats the question of how he got out.",
+      "spoken": "In 2006's Fantastic Four 537, Reed and Sue confront Doom in the ruins and say they left him in Hell with no way out. Doom repeats the question of how he got out.",
+      "word_count": 33,
       "issue": "Fantastic Four (1998) #537",
       "page": 2,
       "panel_region": "HOW_DID_I_GET_OUT_PANEL — Reed and Sue confront Doom in the ruins and ask how he got out of Hell",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_087.mp3",
       "visual": {
         "kind": "comic",
@@ -2531,12 +2857,16 @@
         "region": "HOW_DID_I_GET_OUT_PANEL — Reed and Sue confront Doom in the ruins and ask how he got out of Hell",
         "panel": "HOW_DID_I_GET_OUT_PANEL — Reed and Sue confront Doom in the ruins and ask how he got out of Hell",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/HOW_DID_I_GET_OUT_PANEL_p02.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-537/HOW_DID_I_GET_OUT_PANEL_p02.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/HOW_DID_I_GET_OUT_PANEL_p02.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-537/HOW_DID_I_GET_OUT_PANEL_p02.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025",
+      "match_confidence": "high"
     },
     {
       "beat": 88,
@@ -2551,7 +2881,7 @@
       "page": 3,
       "panel_region": "HELL_FLASHBACK_PANEL — Unmasked Doom in Hell, cloak sweeping over a lava chasm, faces a swarm of demons",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_088.mp3",
       "visual": {
         "kind": "comic",
@@ -2560,12 +2890,16 @@
         "region": "HELL_FLASHBACK_PANEL — Unmasked Doom in Hell, cloak sweeping over a lava chasm, faces a swarm of demons",
         "panel": "HELL_FLASHBACK_PANEL — Unmasked Doom in Hell, cloak sweeping over a lava chasm, faces a swarm of demons",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/HELL_FLASHBACK_PANEL_p03.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-537/HELL_FLASHBACK_PANEL_p03.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/HELL_FLASHBACK_PANEL_p03.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-537/HELL_FLASHBACK_PANEL_p03.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025",
+      "match_confidence": "high"
     },
     {
       "beat": 89,
@@ -2580,7 +2914,7 @@
       "page": 4,
       "panel_region": "UNBOWED_PANEL — Unmasked Doom declares he will not hide, tremble, or beg as demons swarm him",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_089.mp3",
       "visual": {
         "kind": "comic",
@@ -2589,12 +2923,16 @@
         "region": "UNBOWED_PANEL — Unmasked Doom declares he will not hide, tremble, or beg as demons swarm him",
         "panel": "UNBOWED_PANEL — Unmasked Doom declares he will not hide, tremble, or beg as demons swarm him",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/UNBOWED_PANEL_p04.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-537/UNBOWED_PANEL_p04.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/UNBOWED_PANEL_p04.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-537/UNBOWED_PANEL_p04.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025",
+      "match_confidence": "high"
     },
     {
       "beat": 90,
@@ -2609,7 +2947,7 @@
       "page": 7,
       "panel_region": "RAGNAROK_TEARS_PANEL — Doom sees the battle tearing Hell and leaps into the blinding energy",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_090.mp3",
       "visual": {
         "kind": "comic",
@@ -2618,12 +2956,16 @@
         "region": "RAGNAROK_TEARS_PANEL — Doom sees the battle tearing Hell and leaps into the blinding energy",
         "panel": "RAGNAROK_TEARS_PANEL — Doom sees the battle tearing Hell and leaps into the blinding energy",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/RAGNAROK_TEARS_PANEL_p07.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-537/RAGNAROK_TEARS_PANEL_p07.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/RAGNAROK_TEARS_PANEL_p07.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-537/RAGNAROK_TEARS_PANEL_p07.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025",
+      "match_confidence": "high"
     },
     {
       "beat": 91,
@@ -2638,7 +2980,7 @@
       "page": 8,
       "panel_region": "HAMMER_IN_THE_RIFT_PANEL — Doom rides the energy and discovers the object is Thor's hammer",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_091.mp3",
       "visual": {
         "kind": "comic",
@@ -2647,12 +2989,16 @@
         "region": "HAMMER_IN_THE_RIFT_PANEL — Doom rides the energy and discovers the object is Thor's hammer",
         "panel": "HAMMER_IN_THE_RIFT_PANEL — Doom rides the energy and discovers the object is Thor's hammer",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/HAMMER_IN_THE_RIFT_PANEL_p08.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-537/HAMMER_IN_THE_RIFT_PANEL_p08.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/HAMMER_IN_THE_RIFT_PANEL_p08.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-537/HAMMER_IN_THE_RIFT_PANEL_p08.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025",
+      "match_confidence": "high"
     },
     {
       "beat": 92,
@@ -2667,7 +3013,7 @@
       "page": 9,
       "panel_region": "FALL_TO_SHORE_PANEL — Doom falls from the night sky and lands unmasked on a rocky shore",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_092.mp3",
       "visual": {
         "kind": "comic",
@@ -2676,12 +3022,16 @@
         "region": "FALL_TO_SHORE_PANEL — Doom falls from the night sky and lands unmasked on a rocky shore",
         "panel": "FALL_TO_SHORE_PANEL — Doom falls from the night sky and lands unmasked on a rocky shore",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/FALL_TO_SHORE_PANEL_p09.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-537/FALL_TO_SHORE_PANEL_p09.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/FALL_TO_SHORE_PANEL_p09.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-537/FALL_TO_SHORE_PANEL_p09.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025",
+      "match_confidence": "high"
     },
     {
       "beat": 93,
@@ -2696,7 +3046,7 @@
       "page": 10,
       "panel_region": "USURPER_THRONE_PANEL — A usurper sits on Doom's throne; battered Doom appears behind him and seizes him",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_093.mp3",
       "visual": {
         "kind": "comic",
@@ -2705,12 +3055,16 @@
         "region": "USURPER_THRONE_PANEL — A usurper sits on Doom's throne; battered Doom appears behind him and seizes him",
         "panel": "USURPER_THRONE_PANEL — A usurper sits on Doom's throne; battered Doom appears behind him and seizes him",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/USURPER_THRONE_PANEL_p10.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-537/USURPER_THRONE_PANEL_p10.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/USURPER_THRONE_PANEL_p10.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-537/USURPER_THRONE_PANEL_p10.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025",
+      "match_confidence": "high"
     },
     {
       "beat": 94,
@@ -2725,7 +3079,7 @@
       "page": 11,
       "panel_region": "NEW_PRIME_MINISTER_PANEL — Doom kills the usurper and orders his officials to locate the fallen object",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_094.mp3",
       "visual": {
         "kind": "comic",
@@ -2734,12 +3088,16 @@
         "region": "NEW_PRIME_MINISTER_PANEL — Doom kills the usurper and orders his officials to locate the fallen object",
         "panel": "NEW_PRIME_MINISTER_PANEL — Doom kills the usurper and orders his officials to locate the fallen object",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/NEW_PRIME_MINISTER_PANEL_p11.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-537/NEW_PRIME_MINISTER_PANEL_p11.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/NEW_PRIME_MINISTER_PANEL_p11.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-537/NEW_PRIME_MINISTER_PANEL_p11.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025",
+      "match_confidence": "high"
     },
     {
       "beat": 95,
@@ -2754,7 +3112,7 @@
       "page": 12,
       "panel_region": "CLAIM_THE_HAMMER_PANEL — Masked Doom refuses to explain his escape and descends toward the hammer",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_095.mp3",
       "visual": {
         "kind": "comic",
@@ -2763,12 +3121,16 @@
         "region": "CLAIM_THE_HAMMER_PANEL — Masked Doom refuses to explain his escape and descends toward the hammer",
         "panel": "CLAIM_THE_HAMMER_PANEL — Masked Doom refuses to explain his escape and descends toward the hammer",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/CLAIM_THE_HAMMER_PANEL_p12.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-537/CLAIM_THE_HAMMER_PANEL_p12.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/CLAIM_THE_HAMMER_PANEL_p12.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-537/CLAIM_THE_HAMMER_PANEL_p12.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025",
+      "match_confidence": "high"
     },
     {
       "beat": 96,
@@ -2783,7 +3145,7 @@
       "page": 14,
       "panel_region": "HAMMER_TIME_PANEL — Full page: Doom blocks Ben's punch with blue-white energy; the hammer lies behind them",
       "framing": "full_page",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_096.mp3",
       "visual": {
         "kind": "comic",
@@ -2792,12 +3154,16 @@
         "region": "HAMMER_TIME_PANEL — Full page: Doom blocks Ben's punch with blue-white energy; the hammer lies behind them",
         "panel": "HAMMER_TIME_PANEL — Full page: Doom blocks Ben's punch with blue-white energy; the hammer lies behind them",
         "framing": "full_page",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/HAMMER_TIME_PANEL_p14.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-537/HAMMER_TIME_PANEL_p14.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/HAMMER_TIME_PANEL_p14.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-537/HAMMER_TIME_PANEL_p14.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025",
+      "match_confidence": "high"
     },
     {
       "beat": 97,
@@ -2812,7 +3178,7 @@
       "page": 16,
       "panel_region": "BLINDING_FLASH_PANEL — Doom's cracked mask releases a blinding flash; he runs past Ben toward the hammer",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_097.mp3",
       "visual": {
         "kind": "comic",
@@ -2821,12 +3187,16 @@
         "region": "BLINDING_FLASH_PANEL — Doom's cracked mask releases a blinding flash; he runs past Ben toward the hammer",
         "panel": "BLINDING_FLASH_PANEL — Doom's cracked mask releases a blinding flash; he runs past Ben toward the hammer",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/BLINDING_FLASH_PANEL_p16.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-537/BLINDING_FLASH_PANEL_p16.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/BLINDING_FLASH_PANEL_p16.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-537/BLINDING_FLASH_PANEL_p16.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025",
+      "match_confidence": "high"
     },
     {
       "beat": 98,
@@ -2840,8 +3210,8 @@
       "issue": "Fantastic Four (1998) #537",
       "page": 17,
       "panel_region": "LIGHT_COLUMN_PANEL — Wordless: a white flash, a shocked Reed, and a column of light and lightning",
-      "framing": "full_page",
-      "capture_needed": true,
+      "framing": "pan",
+      "capture_needed": false,
       "tts_audio": "audio/beat_098.mp3",
       "visual": {
         "kind": "comic",
@@ -2849,13 +3219,17 @@
         "page": 17,
         "region": "LIGHT_COLUMN_PANEL — Wordless: a white flash, a shocked Reed, and a column of light and lightning",
         "panel": "LIGHT_COLUMN_PANEL — Wordless: a white flash, a shocked Reed, and a column of light and lightning",
-        "framing": "full_page",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "framing": "pan",
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/LIGHT_COLUMN_PANEL_p17.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-537/LIGHT_COLUMN_PANEL_p17.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/LIGHT_COLUMN_PANEL_p17.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-537/LIGHT_COLUMN_PANEL_p17.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025",
+      "match_confidence": "high"
     },
     {
       "beat": 99,
@@ -2870,7 +3244,7 @@
       "page": 19,
       "panel_region": "KNEELING_BEFORE_HAMMER_PANEL — Doom kneels before Thor's hammer, unable to lift it",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_099.mp3",
       "visual": {
         "kind": "comic",
@@ -2879,12 +3253,16 @@
         "region": "KNEELING_BEFORE_HAMMER_PANEL — Doom kneels before Thor's hammer, unable to lift it",
         "panel": "KNEELING_BEFORE_HAMMER_PANEL — Doom kneels before Thor's hammer, unable to lift it",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/KNEELING_BEFORE_HAMMER_PANEL_p19.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-537/KNEELING_BEFORE_HAMMER_PANEL_p19.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/KNEELING_BEFORE_HAMMER_PANEL_p19.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-537/KNEELING_BEFORE_HAMMER_PANEL_p19.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025",
+      "match_confidence": "high"
     },
     {
       "beat": 100,
@@ -2899,7 +3277,7 @@
       "page": 20,
       "panel_region": "LEAVES_THE_HAMMER_PANEL — Doom abandons the hammer and boards his aircraft, which flies out of the crater",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_100.mp3",
       "visual": {
         "kind": "comic",
@@ -2908,12 +3286,16 @@
         "region": "LEAVES_THE_HAMMER_PANEL — Doom abandons the hammer and boards his aircraft, which flies out of the crater",
         "panel": "LEAVES_THE_HAMMER_PANEL — Doom abandons the hammer and boards his aircraft, which flies out of the crater",
         "framing": "panel_crop",
-        "asset_path": null,
-        "file": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/LEAVES_THE_HAMMER_PANEL_p20.webp",
+        "file": "../ep01_doom/pages/fantastic-four-1998-537/LEAVES_THE_HAMMER_PANEL_p20.webp",
+        "capture_needed": false,
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025"
       },
-      "asset_path": null,
-      "capture_status": "NEEDS_CAPTURE"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-537/LEAVES_THE_HAMMER_PANEL_p20.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/fantastic-four-1998-537/LEAVES_THE_HAMMER_PANEL_p20.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/1025",
+      "match_confidence": "high"
     },
     {
       "beat": 101,

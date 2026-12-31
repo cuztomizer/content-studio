@@ -2,8 +2,8 @@
 
 - **Status:** fully narrated
 - **Total beats:** 85
-- **On box:** 84
-- **Needs capture:** 1
+- **On box:** 85
+- **Needs capture:** 0
 - **One page per beat:** Every beat uses one page from marvelcomicsapp.com.
 - Avengers (1999) #1 1/2 is listed on the app as Avengers (1963) #1.5.
 
@@ -56,7 +56,7 @@
 - **Beat 047** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #2, page 18 — FLYNN_ARMY_PANEL — A group of Flynn’s armed mutant fighters rushes into the arena. — framing: pan — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/DAZZLER_TRAPPED_PANEL_p18.webp
 - **Beat 048** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #2, page 23 — FLYNN_SPEECH_PANEL — Backstage, Beast asks a hesitant Dazzler why she holds back; her thought bubble notes her glow returning. — framing: panel_crop — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/FLYNN_SPEECH_PANEL_p23.webp
 - **Beat 049** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #3, page 2 — BEAST_DAZZLER_BEACH_PANEL — Beast and Dazzler sit together on the beach and talk through their relationship. — framing: pan — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-03/BEAST_DAZZLER_BEACH_PANEL_p02.webp
-- **Beat 050** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #3, page 21 — BEAUTY_AND_THE_BEAST_3_P21 — pending capture — framing: panel_crop — CAPTURE NEEDED
+- **Beat 050** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #3, page 21 — BEAUTY_AND_THE_BEAST_3_P21 — Top and middle rows: Dazzler threatens Beast under spotlights; Beast says they have both been drugged, and spectators shout and boo — framing: panel_crop — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-03/BEAUTY_AND_THE_BEAST_3_P21_p21.webp
 - **Beat 051** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #4, page 2 — DOOM_ARRIVES_LA_PANEL — Doom appears alone in the dark arena beside Hugo Longride’s body. — framing: zoom — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/DOOM_ARRIVES_LA_PANEL_p02.webp
 - **Beat 052** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #4, page 2 — DOOM_HUGO_ROBOT_PANEL — Doom lifts Hugo Longride’s severed head, with wires hanging from it. — framing: zoom — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/DOOM_ARRIVES_LA_PANEL_p02.webp
 - **Beat 053** (Chapter 4: The Man Who Claimed to Be Doom's Son): Beauty and the Beast (1984) #4, page 2 — HUGO_MONITOR_REVEAL_PANEL — Doom mourns Hugo, revealing him as one of his sophisticated robots. — framing: panel_crop — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/DOOM_ARRIVES_LA_PANEL_p02.webp

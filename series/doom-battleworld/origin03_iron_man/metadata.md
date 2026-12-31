@@ -7,7 +7,7 @@
 - **Target Length:** 25–40 min
 - **Current Draft:** 129 beats, 3779 words, ~25.2 min @ 150 wpm
 - **Audio:** Single Narrator Brian (`en-US-BrianMultilingualNeural`), orchestral music bed, zero SFX, zero Doom character voice.
-- **Visuals:** 100% real Marvel Comics panels (91 locked beats remain on verified on-box pages; 38 new beats are queued for Station 2 capture). One page per beat.
+- **Visuals:** 100% real Marvel Comics panels (all 129 beats locked to verified on-box pages; 0 beats need capture). One page per beat.
 - **Model:** Marvel Recap: Doctor Doom, Part 2, chapter Doom VS Iron Man, expanded across the full Camelot trilogy (Iron Man #149–150, #249–250, Legacy of Doom #1–4; narration rewritten).
 - **Next Episode:** Origin Episode 4: Doctor Doom vs the X-Men
 

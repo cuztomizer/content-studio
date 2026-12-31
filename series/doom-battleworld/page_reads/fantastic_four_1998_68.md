@@ -17,7 +17,7 @@ Page numbers are those shown by the reader; the cover is page 1.
   - Quote: "Some genius. How come you never figure this kind of thing out..." (Sue)
 - 7: Reed deciphers the aliens' speech and holds up flattened fingers to them, realizing they speak trinary code. He carries Sue onward while trying to introduce himself.
   - Quote: "Oh. Sorry. Turns out they speak trinary code." (Reed)
-  - Quote: "So I said, \"I am Dr. Reed Richards of the Fantastic Four, and I--\"" (Reed)
+  - Quote: "I am Dr. Reed Richards of the Fantastic Four..." (Reed)
 - 8: Inside Sue's force field, Reed shows her the photonuclear crystals he collected to advance solar power. Sue suggests his overwork is compensation for failing to solve the attack in Val's nursery and begins offering a theory, which Reed declines to hear again.
   - Quote: "Absolutely. This dimension is rife with photonuclear crystals--\"photon batteries,\" if you will." (Reed)
   - Quote: "I have a theory. Wanna hear it? Again?" (Sue)
@@ -29,7 +29,7 @@ Page numbers are those shown by the reader; the cover is page 1.
 - 11: Reed and Sue arrive through a portal in New Attilan to collect the children from Crystal and Medusa; a large gray hound with a head marking rests nearby (note: the creature in the foreground on page 10 is likely the same gray dog, not green Lockjaw). Sue thanks Crystal, then takes Valeria to feed her, while Reed invites an eager Franklin to help in the lab.
   - Quote: "Hello, smart guy! Want to help me in the lab?" (Reed)
 - 12: A soaked Johnny searches Reed's lab for an "Anti-Ben Ray," fearing Ben's revenge; Reed restrains him and lectures him on Newton's third law in front of Franklin. Reed then helps Johnny devise a surprise for Ben and sends Johnny and Franklin to fetch various items.
-  - Quote: "\"For every action, there is an equal and opposite reaction.\" What did you do to Ben to provoke this?" (Reed)
+  - Quote: "What did you do to Ben to provoke this?" (Reed)
 - 13: In the kitchen, Ben borrows money from Sue and tries to get Valeria to say "Unca Benjy." When Ben jokes about the doctor who delivered Valeria, Sue becomes distressed that Victor von Doom brought her daughter into the world; Ben comforts her.
   - Quote: "...see Val into this world...for it to have been Victor...makes me nauseous..." (Sue)
   - Quote: "...None of us was happy about it. But look at her." (Ben)

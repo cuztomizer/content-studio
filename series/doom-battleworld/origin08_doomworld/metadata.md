@@ -7,7 +7,7 @@
 - **Target Length:** 25–40 min (30 min target)
 - **Current Draft:** 55 beats, 1,707 words, ~11.4 min @ 150 wpm
 - **Audio:** Single Narrator Brian (`en-US-BrianMultilingualNeural`), orchestral music bed, zero SFX, zero Doom character voice.
-- **Visuals:** 100% real Marvel Comics panels (21 beats on verified on-box pages; 34 beats queued for Station 2 capture). One page per beat.
+- **Visuals:** 100% real Marvel Comics panels (all 55 beats locked to verified on-box pages; 0 beats need capture). One page per beat.
 - **Model:** Marvel Recap: Doctor Doom, Part 3, chapter Doom VS Valeria Richards (second half: Intelligencia, Council of Reeds, Future Foundation, Mad Celestials, Parliament of Doom, and Doomworld), expanded to full narration.
 - **Next Episode:** Origin Episode 9: Doctor Doom: The Secret of Rabum Alal
 

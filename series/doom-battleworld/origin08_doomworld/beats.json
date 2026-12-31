@@ -92,7 +92,7 @@
       "page": 13,
       "panel_region": "BOUND_DOOM_PANEL — Upper panels: a bald Reed beside a bound, green-cloaked Doom and an ornate collar",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_003.mp3",
       "visual": {
         "kind": "comic",
@@ -101,14 +101,19 @@
         "region": "BOUND_DOOM_PANEL — Upper panels: a bald Reed beside a bound, green-cloaked Doom and an ornate collar",
         "panel": "BOUND_DOOM_PANEL — Upper panels: a bald Reed beside a bound, green-cloaked Doom and an ornate collar",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-571/BOUND_DOOM_PANEL_p13.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/fantastic-four-1998-571/BOUND_DOOM_PANEL_p13.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/8012"
       },
       "panel_tag": "BOUND_DOOM_PANEL",
       "panel_hint": "Upper panels: a bald Reed beside a bound, green-cloaked Doom and an ornate collar",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/8012"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-571/BOUND_DOOM_PANEL_p13.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/8012",
+      "file": "../ep01_doom/pages/fantastic-four-1998-571/BOUND_DOOM_PANEL_p13.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/8012"
     },
     {
       "beat": 4,
@@ -123,7 +128,7 @@
       "page": 13,
       "panel_region": "COLLARED_DOOM_PANEL — Later panels: a flash as the collar is fitted, followed by Doom kneeling and repeating his name",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_004.mp3",
       "visual": {
         "kind": "comic",
@@ -132,14 +137,19 @@
         "region": "COLLARED_DOOM_PANEL — Later panels: a flash as the collar is fitted, followed by Doom kneeling and repeating his name",
         "panel": "COLLARED_DOOM_PANEL — Later panels: a flash as the collar is fitted, followed by Doom kneeling and repeating his name",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-571/BOUND_DOOM_PANEL_p13.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/fantastic-four-1998-571/BOUND_DOOM_PANEL_p13.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/8012"
       },
       "panel_tag": "COLLARED_DOOM_PANEL",
       "panel_hint": "Later panels: a flash as the collar is fitted, followed by Doom kneeling and repeating his name",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/8012"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-571/BOUND_DOOM_PANEL_p13.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/8012",
+      "file": "../ep01_doom/pages/fantastic-four-1998-571/BOUND_DOOM_PANEL_p13.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/8012"
     },
     {
       "beat": 5,
@@ -154,7 +164,7 @@
       "page": 14,
       "panel_region": "THE_HOLE_PANEL — Upper panels show the entrance opening; wide middle panel shows the Hole beneath the Council chamber, filled with identical bald captives",
       "framing": "pan",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_005.mp3",
       "visual": {
         "kind": "comic",
@@ -163,14 +173,19 @@
         "region": "THE_HOLE_PANEL — Upper panels show the entrance opening; wide middle panel shows the Hole beneath the Council chamber, filled with identical bald captives",
         "panel": "THE_HOLE_PANEL — Upper panels show the entrance opening; wide middle panel shows the Hole beneath the Council chamber, filled with identical bald captives",
         "framing": "pan",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1998-571/THE_HOLE_PANEL_p14.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/fantastic-four-1998-571/THE_HOLE_PANEL_p14.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/8012"
       },
       "panel_tag": "THE_HOLE_PANEL",
       "panel_hint": "Upper panels show the entrance opening; wide middle panel shows the Hole beneath the Council chamber, filled with identical bald captives",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/8012"
+      "asset_path": "../ep01_doom/pages/fantastic-four-1998-571/THE_HOLE_PANEL_p14.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/8012",
+      "file": "../ep01_doom/pages/fantastic-four-1998-571/THE_HOLE_PANEL_p14.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/8012"
     },
     {
       "beat": 6,
@@ -185,7 +200,7 @@
       "page": 24,
       "panel_region": "REED_FORBIDS_VALERIA_PANEL — Reed descending a staircase with Valeria and his father, then pointing angrily at Valeria",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_006.mp3",
       "visual": {
         "kind": "comic",
@@ -194,14 +209,19 @@
         "region": "REED_FORBIDS_VALERIA_PANEL — Reed descending a staircase with Valeria and his father, then pointing angrily at Valeria",
         "panel": "REED_FORBIDS_VALERIA_PANEL — Reed descending a staircase with Valeria and his father, then pointing angrily at Valeria",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-001/REED_FORBIDS_VALERIA_PANEL_p24.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-001/REED_FORBIDS_VALERIA_PANEL_p24.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15564"
       },
       "panel_tag": "REED_FORBIDS_VALERIA_PANEL",
       "panel_hint": "Reed descending a staircase with Valeria and his father, then pointing angrily at Valeria",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15564"
+      "asset_path": "../ep01_doom/pages/ff-2011-001/REED_FORBIDS_VALERIA_PANEL_p24.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15564",
+      "file": "../ep01_doom/pages/ff-2011-001/REED_FORBIDS_VALERIA_PANEL_p24.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15564"
     },
     {
       "beat": 7,
@@ -216,7 +236,7 @@
       "page": 25,
       "panel_region": "SHADOWED_CAPED_FIGURE_PANEL — Valeria, Reed, and Reed's father approach a huge dark caped figure; Valeria smiles beside it",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_007.mp3",
       "visual": {
         "kind": "comic",
@@ -225,14 +245,19 @@
         "region": "SHADOWED_CAPED_FIGURE_PANEL — Valeria, Reed, and Reed's father approach a huge dark caped figure; Valeria smiles beside it",
         "panel": "SHADOWED_CAPED_FIGURE_PANEL — Valeria, Reed, and Reed's father approach a huge dark caped figure; Valeria smiles beside it",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-001/SHADOWED_CAPED_FIGURE_PANEL_p25.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-001/SHADOWED_CAPED_FIGURE_PANEL_p25.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15564"
       },
       "panel_tag": "SHADOWED_CAPED_FIGURE_PANEL",
       "panel_hint": "Valeria, Reed, and Reed's father approach a huge dark caped figure; Valeria smiles beside it",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15564"
+      "asset_path": "../ep01_doom/pages/ff-2011-001/SHADOWED_CAPED_FIGURE_PANEL_p25.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15564",
+      "file": "../ep01_doom/pages/ff-2011-001/SHADOWED_CAPED_FIGURE_PANEL_p25.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15564"
     },
     {
       "beat": 8,
@@ -280,7 +305,7 @@
       "page": 3,
       "panel_region": "BEN_SMASHES_GROUND_PANEL — Ben smashes the ground and points angrily at Reed while Valeria and an older man stand nearby",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_009.mp3",
       "visual": {
         "kind": "comic",
@@ -289,14 +314,19 @@
         "region": "BEN_SMASHES_GROUND_PANEL — Ben smashes the ground and points angrily at Reed while Valeria and an older man stand nearby",
         "panel": "BEN_SMASHES_GROUND_PANEL — Ben smashes the ground and points angrily at Reed while Valeria and an older man stand nearby",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/BEN_SMASHES_GROUND_PANEL_p03.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/BEN_SMASHES_GROUND_PANEL_p03.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "BEN_SMASHES_GROUND_PANEL",
       "panel_hint": "Ben smashes the ground and points angrily at Reed while Valeria and an older man stand nearby",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/BEN_SMASHES_GROUND_PANEL_p03.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/BEN_SMASHES_GROUND_PANEL_p03.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 10,
@@ -311,7 +341,7 @@
       "page": 4,
       "panel_region": "DOOM_PROVOKES_BEN_PANEL — Reed holds back a lunging Ben while Doom speaks; final close-up of Doom's mask",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_010.mp3",
       "visual": {
         "kind": "comic",
@@ -320,14 +350,19 @@
         "region": "DOOM_PROVOKES_BEN_PANEL — Reed holds back a lunging Ben while Doom speaks; final close-up of Doom's mask",
         "panel": "DOOM_PROVOKES_BEN_PANEL — Reed holds back a lunging Ben while Doom speaks; final close-up of Doom's mask",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/DOOM_PROVOKES_BEN_PANEL_p04.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/DOOM_PROVOKES_BEN_PANEL_p04.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "DOOM_PROVOKES_BEN_PANEL",
       "panel_hint": "Reed holds back a lunging Ben while Doom speaks; final close-up of Doom's mask",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/DOOM_PROVOKES_BEN_PANEL_p04.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/DOOM_PROVOKES_BEN_PANEL_p04.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 11,
@@ -342,7 +377,7 @@
       "page": 5,
       "panel_region": "THROWN_CHAIR_PANEL — Doom stops a thrown chair with a blue blast; Ben charges while Reed shouts",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_011.mp3",
       "visual": {
         "kind": "comic",
@@ -351,14 +386,19 @@
         "region": "THROWN_CHAIR_PANEL — Doom stops a thrown chair with a blue blast; Ben charges while Reed shouts",
         "panel": "THROWN_CHAIR_PANEL — Doom stops a thrown chair with a blue blast; Ben charges while Reed shouts",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/THROWN_CHAIR_PANEL_p05.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/THROWN_CHAIR_PANEL_p05.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "THROWN_CHAIR_PANEL",
       "panel_hint": "Doom stops a thrown chair with a blue blast; Ben charges while Reed shouts",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/THROWN_CHAIR_PANEL_p05.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/THROWN_CHAIR_PANEL_p05.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 12,
@@ -373,7 +413,7 @@
       "page": 6,
       "panel_region": "SUE_FORCE_FIELD_PANEL — Ben frozen in Sue's glowing blue force field as Doom holds a fiery orange orb",
       "framing": "zoom",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_012.mp3",
       "visual": {
         "kind": "comic",
@@ -382,14 +422,19 @@
         "region": "SUE_FORCE_FIELD_PANEL — Ben frozen in Sue's glowing blue force field as Doom holds a fiery orange orb",
         "panel": "SUE_FORCE_FIELD_PANEL — Ben frozen in Sue's glowing blue force field as Doom holds a fiery orange orb",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/SUE_FORCE_FIELD_PANEL_p06.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/SUE_FORCE_FIELD_PANEL_p06.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "SUE_FORCE_FIELD_PANEL",
       "panel_hint": "Ben frozen in Sue's glowing blue force field as Doom holds a fiery orange orb",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/SUE_FORCE_FIELD_PANEL_p06.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/SUE_FORCE_FIELD_PANEL_p06.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 13,
@@ -404,7 +449,7 @@
       "page": 7,
       "panel_region": "VALERIA_ADMITS_INVITATION_PANEL — Ben questions Reed and Sue; Valeria admits responsibility before Ben leaves",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_013.mp3",
       "visual": {
         "kind": "comic",
@@ -413,14 +458,19 @@
         "region": "VALERIA_ADMITS_INVITATION_PANEL — Ben questions Reed and Sue; Valeria admits responsibility before Ben leaves",
         "panel": "VALERIA_ADMITS_INVITATION_PANEL — Ben questions Reed and Sue; Valeria admits responsibility before Ben leaves",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/VALERIA_ADMITS_INVITATION_PANEL_p07.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/VALERIA_ADMITS_INVITATION_PANEL_p07.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "VALERIA_ADMITS_INVITATION_PANEL",
       "panel_hint": "Ben questions Reed and Sue; Valeria admits responsibility before Ben leaves",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/VALERIA_ADMITS_INVITATION_PANEL_p07.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/VALERIA_ADMITS_INVITATION_PANEL_p07.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 14,
@@ -501,7 +551,7 @@
       "page": 10,
       "panel_region": "BACKUP_NEEDED_PANEL — Repeated panels of Doom seated, Reed behind him, and Valeria trying to get Doom's attention",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_016.mp3",
       "visual": {
         "kind": "comic",
@@ -510,14 +560,19 @@
         "region": "BACKUP_NEEDED_PANEL — Repeated panels of Doom seated, Reed behind him, and Valeria trying to get Doom's attention",
         "panel": "BACKUP_NEEDED_PANEL — Repeated panels of Doom seated, Reed behind him, and Valeria trying to get Doom's attention",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/BACKUP_NEEDED_PANEL_p10.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/BACKUP_NEEDED_PANEL_p10.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "BACKUP_NEEDED_PANEL",
       "panel_hint": "Repeated panels of Doom seated, Reed behind him, and Valeria trying to get Doom's attention",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/BACKUP_NEEDED_PANEL_p10.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/BACKUP_NEEDED_PANEL_p10.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 17,
@@ -532,7 +587,7 @@
       "page": 11,
       "panel_region": "DOOM_NAMES_KRISTOFF_PANEL — Seated Doom turns toward Valeria and names Kristoff",
       "framing": "zoom",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_017.mp3",
       "visual": {
         "kind": "comic",
@@ -541,14 +596,19 @@
         "region": "DOOM_NAMES_KRISTOFF_PANEL — Seated Doom turns toward Valeria and names Kristoff",
         "panel": "DOOM_NAMES_KRISTOFF_PANEL — Seated Doom turns toward Valeria and names Kristoff",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/DOOM_NAMES_KRISTOFF_PANEL_p11.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/DOOM_NAMES_KRISTOFF_PANEL_p11.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "DOOM_NAMES_KRISTOFF_PANEL",
       "panel_hint": "Seated Doom turns toward Valeria and names Kristoff",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/DOOM_NAMES_KRISTOFF_PANEL_p11.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/DOOM_NAMES_KRISTOFF_PANEL_p11.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 18,
@@ -563,7 +623,7 @@
       "page": 14,
       "panel_region": "LATVERIA_ARRIVAL_PANEL — Silver craft flies over Latveria and lands; Doom and companions pass between rows of soldiers",
       "framing": "pan",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_018.mp3",
       "visual": {
         "kind": "comic",
@@ -572,14 +632,19 @@
         "region": "LATVERIA_ARRIVAL_PANEL — Silver craft flies over Latveria and lands; Doom and companions pass between rows of soldiers",
         "panel": "LATVERIA_ARRIVAL_PANEL — Silver craft flies over Latveria and lands; Doom and companions pass between rows of soldiers",
         "framing": "pan",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/LATVERIA_ARRIVAL_PANEL_p14.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/LATVERIA_ARRIVAL_PANEL_p14.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "LATVERIA_ARRIVAL_PANEL",
       "panel_hint": "Silver craft flies over Latveria and lands; Doom and companions pass between rows of soldiers",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/LATVERIA_ARRIVAL_PANEL_p14.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/LATVERIA_ARRIVAL_PANEL_p14.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 19,
@@ -628,7 +693,7 @@
       "page": 15,
       "panel_region": "KRISTOFF_UNMASKS_PANEL — Doom leads companions across the throne room; the enthroned masked figure opens his mask and bows",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_020.mp3",
       "visual": {
         "kind": "comic",
@@ -637,14 +702,19 @@
         "region": "KRISTOFF_UNMASKS_PANEL — Doom leads companions across the throne room; the enthroned masked figure opens his mask and bows",
         "panel": "KRISTOFF_UNMASKS_PANEL — Doom leads companions across the throne room; the enthroned masked figure opens his mask and bows",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/KRISTOFF_UNMASKS_PANEL_p15.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/KRISTOFF_UNMASKS_PANEL_p15.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "KRISTOFF_UNMASKS_PANEL",
       "panel_hint": "Doom leads companions across the throne room; the enthroned masked figure opens his mask and bows",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/KRISTOFF_UNMASKS_PANEL_p15.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/KRISTOFF_UNMASKS_PANEL_p15.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 21,
@@ -659,7 +729,7 @@
       "page": 16,
       "panel_region": "ENGRAM_BACKUP_PANEL — Bottom panel only: Valeria beside a red, tube-covered device",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_021.mp3",
       "visual": {
         "kind": "comic",
@@ -668,14 +738,19 @@
         "region": "ENGRAM_BACKUP_PANEL — Bottom panel only: Valeria beside a red, tube-covered device",
         "panel": "ENGRAM_BACKUP_PANEL — Bottom panel only: Valeria beside a red, tube-covered device",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/ENGRAM_BACKUP_PANEL_p16.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/ENGRAM_BACKUP_PANEL_p16.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "ENGRAM_BACKUP_PANEL",
       "panel_hint": "Bottom panel only: Valeria beside a red, tube-covered device",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/ENGRAM_BACKUP_PANEL_p16.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/ENGRAM_BACKUP_PANEL_p16.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 22,
@@ -723,7 +798,7 @@
       "page": 18,
       "panel_region": "REED_HESITATES_PANEL — Reed hesitates before a screen showing overwrite, transfer, and purge options; Franklin and Valeria nearby",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_023.mp3",
       "visual": {
         "kind": "comic",
@@ -732,14 +807,19 @@
         "region": "REED_HESITATES_PANEL — Reed hesitates before a screen showing overwrite, transfer, and purge options; Franklin and Valeria nearby",
         "panel": "REED_HESITATES_PANEL — Reed hesitates before a screen showing overwrite, transfer, and purge options; Franklin and Valeria nearby",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/REED_HESITATES_PANEL_p18.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/REED_HESITATES_PANEL_p18.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "REED_HESITATES_PANEL",
       "panel_hint": "Reed hesitates before a screen showing overwrite, transfer, and purge options; Franklin and Valeria nearby",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/REED_HESITATES_PANEL_p18.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/REED_HESITATES_PANEL_p18.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 24,
@@ -754,7 +834,7 @@
       "page": 19,
       "panel_region": "TRANSFER_EXPLOSION_PANEL — Reed selects transfer; orange energy engulfs two figures before an explosion throws the others back",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_024.mp3",
       "visual": {
         "kind": "comic",
@@ -763,14 +843,19 @@
         "region": "TRANSFER_EXPLOSION_PANEL — Reed selects transfer; orange energy engulfs two figures before an explosion throws the others back",
         "panel": "TRANSFER_EXPLOSION_PANEL — Reed selects transfer; orange energy engulfs two figures before an explosion throws the others back",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/TRANSFER_EXPLOSION_PANEL_p19.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/TRANSFER_EXPLOSION_PANEL_p19.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "TRANSFER_EXPLOSION_PANEL",
       "panel_hint": "Reed selects transfer; orange energy engulfs two figures before an explosion throws the others back",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/TRANSFER_EXPLOSION_PANEL_p19.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/TRANSFER_EXPLOSION_PANEL_p19.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 25,
@@ -785,7 +870,7 @@
       "page": 20,
       "panel_region": "DOOM_IN_FLAMES_PANEL — Full-page image: Doom kneels amid fire and rubble with a glowing blue symbol above his open palm",
       "framing": "full_page",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_025.mp3",
       "visual": {
         "kind": "comic",
@@ -794,14 +879,19 @@
         "region": "DOOM_IN_FLAMES_PANEL — Full-page image: Doom kneels amid fire and rubble with a glowing blue symbol above his open palm",
         "panel": "DOOM_IN_FLAMES_PANEL — Full-page image: Doom kneels amid fire and rubble with a glowing blue symbol above his open palm",
         "framing": "full_page",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/DOOM_IN_FLAMES_PANEL_p20.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/DOOM_IN_FLAMES_PANEL_p20.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "DOOM_IN_FLAMES_PANEL",
       "panel_hint": "Full-page image: Doom kneels amid fire and rubble with a glowing blue symbol above his open palm",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/DOOM_IN_FLAMES_PANEL_p20.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/DOOM_IN_FLAMES_PANEL_p20.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 26,
@@ -816,7 +906,7 @@
       "page": 21,
       "panel_region": "DOOM_REBORN_PANEL — Kristoff reaches toward kneeling Doom; close-up of Doom's mask as he refuses the throne",
       "framing": "zoom",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_026.mp3",
       "visual": {
         "kind": "comic",
@@ -825,14 +915,19 @@
         "region": "DOOM_REBORN_PANEL — Kristoff reaches toward kneeling Doom; close-up of Doom's mask as he refuses the throne",
         "panel": "DOOM_REBORN_PANEL — Kristoff reaches toward kneeling Doom; close-up of Doom's mask as he refuses the throne",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/DOOM_REBORN_PANEL_p21.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/DOOM_REBORN_PANEL_p21.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "DOOM_REBORN_PANEL",
       "panel_hint": "Kristoff reaches toward kneeling Doom; close-up of Doom's mask as he refuses the throne",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/DOOM_REBORN_PANEL_p21.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/DOOM_REBORN_PANEL_p21.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 27,
@@ -847,7 +942,7 @@
       "page": 21,
       "panel_region": "PROMISE_REVEALED_PANEL — Doom addresses Reed and Valeria about his promise as an off-panel speaker mentions a deal",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_027.mp3",
       "visual": {
         "kind": "comic",
@@ -856,14 +951,19 @@
         "region": "PROMISE_REVEALED_PANEL — Doom addresses Reed and Valeria about his promise as an off-panel speaker mentions a deal",
         "panel": "PROMISE_REVEALED_PANEL — Doom addresses Reed and Valeria about his promise as an off-panel speaker mentions a deal",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/DOOM_REBORN_PANEL_p21.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/DOOM_REBORN_PANEL_p21.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "PROMISE_REVEALED_PANEL",
       "panel_hint": "Doom addresses Reed and Valeria about his promise as an off-panel speaker mentions a deal",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/DOOM_REBORN_PANEL_p21.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/DOOM_REBORN_PANEL_p21.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 28,
@@ -878,7 +978,7 @@
       "page": 22,
       "panel_region": "SECRET_DEAL_PANEL — Valeria and Doom face Reed; close-up of Doom revealing his side of the deal",
       "framing": "zoom",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_028.mp3",
       "visual": {
         "kind": "comic",
@@ -887,14 +987,19 @@
         "region": "SECRET_DEAL_PANEL — Valeria and Doom face Reed; close-up of Doom revealing his side of the deal",
         "panel": "SECRET_DEAL_PANEL — Valeria and Doom face Reed; close-up of Doom revealing his side of the deal",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-002/SECRET_DEAL_PANEL_p22.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-002/SECRET_DEAL_PANEL_p22.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
       },
       "panel_tag": "SECRET_DEAL_PANEL",
       "panel_hint": "Valeria and Doom face Reed; close-up of Doom revealing his side of the deal",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565"
+      "asset_path": "../ep01_doom/pages/ff-2011-002/SECRET_DEAL_PANEL_p22.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15565",
+      "file": "../ep01_doom/pages/ff-2011-002/SECRET_DEAL_PANEL_p22.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15565"
     },
     {
       "beat": 29,
@@ -909,7 +1014,7 @@
       "page": 3,
       "panel_region": "BAXTER_BUILDING_WARNING_PANEL — Silver craft leave trails around the Baxter Building; close-up of Doom beside Reed at a window",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_029.mp3",
       "visual": {
         "kind": "comic",
@@ -918,14 +1023,19 @@
         "region": "BAXTER_BUILDING_WARNING_PANEL — Silver craft leave trails around the Baxter Building; close-up of Doom beside Reed at a window",
         "panel": "BAXTER_BUILDING_WARNING_PANEL — Silver craft leave trails around the Baxter Building; close-up of Doom beside Reed at a window",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-003/BAXTER_BUILDING_WARNING_PANEL_p03.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-003/BAXTER_BUILDING_WARNING_PANEL_p03.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
       },
       "panel_tag": "BAXTER_BUILDING_WARNING_PANEL",
       "panel_hint": "Silver craft leave trails around the Baxter Building; close-up of Doom beside Reed at a window",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
+      "asset_path": "../ep01_doom/pages/ff-2011-003/BAXTER_BUILDING_WARNING_PANEL_p03.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567",
+      "file": "../ep01_doom/pages/ff-2011-003/BAXTER_BUILDING_WARNING_PANEL_p03.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
       "beat": 30,
@@ -940,7 +1050,7 @@
       "page": 8,
       "panel_region": "WIZARD_INVITATION_PANEL — The Wizard with Bentley receives an invitation to Victor von Doom's symposium",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_030.mp3",
       "visual": {
         "kind": "comic",
@@ -949,14 +1059,19 @@
         "region": "WIZARD_INVITATION_PANEL — The Wizard with Bentley receives an invitation to Victor von Doom's symposium",
         "panel": "WIZARD_INVITATION_PANEL — The Wizard with Bentley receives an invitation to Victor von Doom's symposium",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-003/WIZARD_INVITATION_PANEL_p08.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-003/WIZARD_INVITATION_PANEL_p08.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
       },
       "panel_tag": "WIZARD_INVITATION_PANEL",
       "panel_hint": "The Wizard with Bentley receives an invitation to Victor von Doom's symposium",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
+      "asset_path": "../ep01_doom/pages/ff-2011-003/WIZARD_INVITATION_PANEL_p08.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567",
+      "file": "../ep01_doom/pages/ff-2011-003/WIZARD_INVITATION_PANEL_p08.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
       "beat": 31,
@@ -971,7 +1086,7 @@
       "page": 9,
       "panel_region": "ROUND_TABLE_SYMPOSIUM_PANEL — Doom, Reed, and invited villains around a round table; Valeria is invited to speak",
       "framing": "pan",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_031.mp3",
       "visual": {
         "kind": "comic",
@@ -980,14 +1095,19 @@
         "region": "ROUND_TABLE_SYMPOSIUM_PANEL — Doom, Reed, and invited villains around a round table; Valeria is invited to speak",
         "panel": "ROUND_TABLE_SYMPOSIUM_PANEL — Doom, Reed, and invited villains around a round table; Valeria is invited to speak",
         "framing": "pan",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-003/ROUND_TABLE_SYMPOSIUM_PANEL_p09.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-003/ROUND_TABLE_SYMPOSIUM_PANEL_p09.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
       },
       "panel_tag": "ROUND_TABLE_SYMPOSIUM_PANEL",
       "panel_hint": "Doom, Reed, and invited villains around a round table; Valeria is invited to speak",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
+      "asset_path": "../ep01_doom/pages/ff-2011-003/ROUND_TABLE_SYMPOSIUM_PANEL_p09.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567",
+      "file": "../ep01_doom/pages/ff-2011-003/ROUND_TABLE_SYMPOSIUM_PANEL_p09.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
       "beat": 32,
@@ -1002,7 +1122,7 @@
       "page": 10,
       "panel_region": "WATCHER_APPEARS_PANEL — Towering bald Watcher with glowing orange eyes looms over the group as Reed confronts Valeria",
       "framing": "zoom",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_032.mp3",
       "visual": {
         "kind": "comic",
@@ -1011,14 +1131,19 @@
         "region": "WATCHER_APPEARS_PANEL — Towering bald Watcher with glowing orange eyes looms over the group as Reed confronts Valeria",
         "panel": "WATCHER_APPEARS_PANEL — Towering bald Watcher with glowing orange eyes looms over the group as Reed confronts Valeria",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-003/WATCHER_APPEARS_PANEL_p10.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-003/WATCHER_APPEARS_PANEL_p10.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
       },
       "panel_tag": "WATCHER_APPEARS_PANEL",
       "panel_hint": "Towering bald Watcher with glowing orange eyes looms over the group as Reed confronts Valeria",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
+      "asset_path": "../ep01_doom/pages/ff-2011-003/WATCHER_APPEARS_PANEL_p10.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567",
+      "file": "../ep01_doom/pages/ff-2011-003/WATCHER_APPEARS_PANEL_p10.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
       "beat": 33,
@@ -1033,7 +1158,7 @@
       "page": 11,
       "panel_region": "VALERIA_FINDS_COUNCIL_PANEL — Flashback: Valeria enters a blazing circular portal, crosses ruins, and faces alternate Reeds",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_033.mp3",
       "visual": {
         "kind": "comic",
@@ -1042,14 +1167,19 @@
         "region": "VALERIA_FINDS_COUNCIL_PANEL — Flashback: Valeria enters a blazing circular portal, crosses ruins, and faces alternate Reeds",
         "panel": "VALERIA_FINDS_COUNCIL_PANEL — Flashback: Valeria enters a blazing circular portal, crosses ruins, and faces alternate Reeds",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-003/VALERIA_FINDS_COUNCIL_PANEL_p11.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-003/VALERIA_FINDS_COUNCIL_PANEL_p11.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
       },
       "panel_tag": "VALERIA_FINDS_COUNCIL_PANEL",
       "panel_hint": "Flashback: Valeria enters a blazing circular portal, crosses ruins, and faces alternate Reeds",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
+      "asset_path": "../ep01_doom/pages/ff-2011-003/VALERIA_FINDS_COUNCIL_PANEL_p11.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567",
+      "file": "../ep01_doom/pages/ff-2011-003/VALERIA_FINDS_COUNCIL_PANEL_p11.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
       "beat": 34,
@@ -1064,7 +1194,7 @@
       "page": 12,
       "panel_region": "FOUR_REEDS_RETURN_PANEL — Giant armored figures tear apart a structure; Valeria stands by a sealed portal with four alternate Reeds",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_034.mp3",
       "visual": {
         "kind": "comic",
@@ -1073,14 +1203,19 @@
         "region": "FOUR_REEDS_RETURN_PANEL — Giant armored figures tear apart a structure; Valeria stands by a sealed portal with four alternate Reeds",
         "panel": "FOUR_REEDS_RETURN_PANEL — Giant armored figures tear apart a structure; Valeria stands by a sealed portal with four alternate Reeds",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-003/FOUR_REEDS_RETURN_PANEL_p12.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-003/FOUR_REEDS_RETURN_PANEL_p12.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
       },
       "panel_tag": "FOUR_REEDS_RETURN_PANEL",
       "panel_hint": "Giant armored figures tear apart a structure; Valeria stands by a sealed portal with four alternate Reeds",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
+      "asset_path": "../ep01_doom/pages/ff-2011-003/FOUR_REEDS_RETURN_PANEL_p12.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567",
+      "file": "../ep01_doom/pages/ff-2011-003/FOUR_REEDS_RETURN_PANEL_p12.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
       "beat": 35,
@@ -1095,7 +1230,7 @@
       "page": 13,
       "panel_region": "VALERIA_LEFT_ALONE_PANEL — Alternate Reeds locate energy sources and leave; final overhead view of Valeria alone by the portal",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_035.mp3",
       "visual": {
         "kind": "comic",
@@ -1104,14 +1239,19 @@
         "region": "VALERIA_LEFT_ALONE_PANEL — Alternate Reeds locate energy sources and leave; final overhead view of Valeria alone by the portal",
         "panel": "VALERIA_LEFT_ALONE_PANEL — Alternate Reeds locate energy sources and leave; final overhead view of Valeria alone by the portal",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-003/VALERIA_LEFT_ALONE_PANEL_p13.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-003/VALERIA_LEFT_ALONE_PANEL_p13.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
       },
       "panel_tag": "VALERIA_LEFT_ALONE_PANEL",
       "panel_hint": "Alternate Reeds locate energy sources and leave; final overhead view of Valeria alone by the portal",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
+      "asset_path": "../ep01_doom/pages/ff-2011-003/VALERIA_LEFT_ALONE_PANEL_p13.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567",
+      "file": "../ep01_doom/pages/ff-2011-003/VALERIA_LEFT_ALONE_PANEL_p13.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
       "beat": 36,
@@ -1126,7 +1266,7 @@
       "page": 15,
       "panel_region": "ALIEN_MEMORY_EXTRACTED_PANEL — Old Atlantis: green energy blasts a captured alien and an alternate Reed displays a hologram",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_036.mp3",
       "visual": {
         "kind": "comic",
@@ -1135,14 +1275,19 @@
         "region": "ALIEN_MEMORY_EXTRACTED_PANEL — Old Atlantis: green energy blasts a captured alien and an alternate Reed displays a hologram",
         "panel": "ALIEN_MEMORY_EXTRACTED_PANEL — Old Atlantis: green energy blasts a captured alien and an alternate Reed displays a hologram",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-003/ALIEN_MEMORY_EXTRACTED_PANEL_p15.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-003/ALIEN_MEMORY_EXTRACTED_PANEL_p15.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
       },
       "panel_tag": "ALIEN_MEMORY_EXTRACTED_PANEL",
       "panel_hint": "Old Atlantis: green energy blasts a captured alien and an alternate Reed displays a hologram",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
+      "asset_path": "../ep01_doom/pages/ff-2011-003/ALIEN_MEMORY_EXTRACTED_PANEL_p15.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567",
+      "file": "../ep01_doom/pages/ff-2011-003/ALIEN_MEMORY_EXTRACTED_PANEL_p15.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
       "beat": 37,
@@ -1157,7 +1302,7 @@
       "page": 17,
       "panel_region": "FOREVER_CITY_PANEL — An armored alternate Reed faces Mole Man and the Moloids",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_037.mp3",
       "visual": {
         "kind": "comic",
@@ -1166,14 +1311,19 @@
         "region": "FOREVER_CITY_PANEL — An armored alternate Reed faces Mole Man and the Moloids",
         "panel": "FOREVER_CITY_PANEL — An armored alternate Reed faces Mole Man and the Moloids",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-003/FOREVER_CITY_PANEL_p17.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-003/FOREVER_CITY_PANEL_p17.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
       },
       "panel_tag": "FOREVER_CITY_PANEL",
       "panel_hint": "An armored alternate Reed faces Mole Man and the Moloids",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
+      "asset_path": "../ep01_doom/pages/ff-2011-003/FOREVER_CITY_PANEL_p17.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567",
+      "file": "../ep01_doom/pages/ff-2011-003/FOREVER_CITY_PANEL_p17.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
       "beat": 38,
@@ -1188,7 +1338,7 @@
       "page": 19,
       "panel_region": "INHUMANS_DISCOVER_PLAN_PANEL — Blue Area of the Moon: a red monster pins down a bald alternate Reed before the Inhumans",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_038.mp3",
       "visual": {
         "kind": "comic",
@@ -1197,14 +1347,19 @@
         "region": "INHUMANS_DISCOVER_PLAN_PANEL — Blue Area of the Moon: a red monster pins down a bald alternate Reed before the Inhumans",
         "panel": "INHUMANS_DISCOVER_PLAN_PANEL — Blue Area of the Moon: a red monster pins down a bald alternate Reed before the Inhumans",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-003/INHUMANS_DISCOVER_PLAN_PANEL_p19.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-003/INHUMANS_DISCOVER_PLAN_PANEL_p19.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
       },
       "panel_tag": "INHUMANS_DISCOVER_PLAN_PANEL",
       "panel_hint": "Blue Area of the Moon: a red monster pins down a bald alternate Reed before the Inhumans",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
+      "asset_path": "../ep01_doom/pages/ff-2011-003/INHUMANS_DISCOVER_PLAN_PANEL_p19.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567",
+      "file": "../ep01_doom/pages/ff-2011-003/INHUMANS_DISCOVER_PLAN_PANEL_p19.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
       "beat": 39,
@@ -1219,7 +1374,7 @@
       "page": 21,
       "panel_region": "ANNIHILUS_BARGAIN_PANEL — Negative Zone: an alternate Reed proposes a portal to the towering insectoid Annihilus",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_039.mp3",
       "visual": {
         "kind": "comic",
@@ -1228,14 +1383,19 @@
         "region": "ANNIHILUS_BARGAIN_PANEL — Negative Zone: an alternate Reed proposes a portal to the towering insectoid Annihilus",
         "panel": "ANNIHILUS_BARGAIN_PANEL — Negative Zone: an alternate Reed proposes a portal to the towering insectoid Annihilus",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-003/ANNIHILUS_BARGAIN_PANEL_p21.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-003/ANNIHILUS_BARGAIN_PANEL_p21.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
       },
       "panel_tag": "ANNIHILUS_BARGAIN_PANEL",
       "panel_hint": "Negative Zone: an alternate Reed proposes a portal to the towering insectoid Annihilus",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
+      "asset_path": "../ep01_doom/pages/ff-2011-003/ANNIHILUS_BARGAIN_PANEL_p21.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567",
+      "file": "../ep01_doom/pages/ff-2011-003/ANNIHILUS_BARGAIN_PANEL_p21.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
       "beat": 40,
@@ -1250,7 +1410,7 @@
       "page": 22,
       "panel_region": "ORCHESTRATE_A_WAR_PANEL — Three alternate Reeds regroup before a huge tower under construction; final close-up",
       "framing": "zoom",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_040.mp3",
       "visual": {
         "kind": "comic",
@@ -1259,14 +1419,19 @@
         "region": "ORCHESTRATE_A_WAR_PANEL — Three alternate Reeds regroup before a huge tower under construction; final close-up",
         "panel": "ORCHESTRATE_A_WAR_PANEL — Three alternate Reeds regroup before a huge tower under construction; final close-up",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/ff-2011-003/ORCHESTRATE_A_WAR_PANEL_p22.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/ff-2011-003/ORCHESTRATE_A_WAR_PANEL_p22.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
       },
       "panel_tag": "ORCHESTRATE_A_WAR_PANEL",
       "panel_hint": "Three alternate Reeds regroup before a huge tower under construction; final close-up",
-      "asset_path": null,
-      "capture_status": "CAPTURE_NEEDED",
-      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567"
+      "asset_path": "../ep01_doom/pages/ff-2011-003/ORCHESTRATE_A_WAR_PANEL_p22.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "source_log_url": "https://www.marvelcomicsapp.com/viewer/15567",
+      "file": "../ep01_doom/pages/ff-2011-003/ORCHESTRATE_A_WAR_PANEL_p22.webp",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15567"
     },
     {
       "beat": 41,
@@ -1364,7 +1529,8 @@
       },
       "capture_status": "CAPTURED_ON_BOX",
       "asset_path": "../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp",
-      "file": "../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp"
+      "file": "../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp",
+      "match_confidence": "medium"
     },
     {
       "beat": 44,
@@ -1488,7 +1654,8 @@
       },
       "capture_status": "CAPTURED_ON_BOX",
       "asset_path": "../ep01_doom/pages/fantastic-four-1998-611/OLDER_VALERIA_PANEL_p11.webp",
-      "file": "../ep01_doom/pages/fantastic-four-1998-611/OLDER_VALERIA_PANEL_p11.webp"
+      "file": "../ep01_doom/pages/fantastic-four-1998-611/OLDER_VALERIA_PANEL_p11.webp",
+      "match_confidence": "medium"
     },
     {
       "beat": 48,
@@ -1552,7 +1719,8 @@
       },
       "capture_status": "CAPTURED_ON_BOX",
       "asset_path": "../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp",
-      "file": "../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp"
+      "file": "../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp",
+      "match_confidence": "low"
     },
     {
       "beat": 50,
@@ -1565,7 +1733,7 @@
       "word_count": 23,
       "issue": "Fantastic Four (1961) #611",
       "page": 15,
-      "panel_region": "DOOM_IMPRISONED_PANEL — Sue, Nathaniel Richards, and Reed carry Doom away while the six rulers remain on the stairs",
+      "panel_region": "DOOM_CARRIED_AWAY_PANEL — Sue, Nathaniel Richards, and Reed carry Doom away while the six rulers remain on the stairs",
       "framing": "zoom",
       "capture_needed": false,
       "tts_audio": "audio/beat_050.mp3",
@@ -1573,8 +1741,8 @@
         "kind": "comic",
         "issue": "Fantastic Four (1961) #611",
         "page": 15,
-        "region": "DOOM_IMPRISONED_PANEL — Sue, Nathaniel Richards, and Reed carry Doom away while the six rulers remain on the stairs",
-        "panel": "DOOM_IMPRISONED_PANEL — Sue, Nathaniel Richards, and Reed carry Doom away while the six rulers remain on the stairs",
+        "region": "DOOM_CARRIED_AWAY_PANEL — Sue, Nathaniel Richards, and Reed carry Doom away while the six rulers remain on the stairs",
+        "panel": "DOOM_CARRIED_AWAY_PANEL — Sue, Nathaniel Richards, and Reed carry Doom away while the six rulers remain on the stairs",
         "framing": "zoom",
         "asset_path": "../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp",
         "capture_needed": false,
@@ -1582,7 +1750,9 @@
       },
       "capture_status": "CAPTURED_ON_BOX",
       "asset_path": "../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp",
-      "file": "../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp"
+      "file": "../ep01_doom/pages/fantastic-four-1998-611/DOOMWORLD_REVOLT_PANEL_p15.webp",
+      "match_confidence": "low",
+      "panel_tag": "DOOM_CARRIED_AWAY_PANEL"
     },
     {
       "beat": 51,
@@ -1724,21 +1894,28 @@
       "spoken": "Next: a dead Earth hangs in the sky above Latveria, and Victor von Doom uncovers the secret behind the dying multiverse: Rabum Alal.",
       "word_count": 23,
       "issue": "New Avengers (2013) #6",
-      "page": "TBD_PAGE_PASS",
+      "page": 9,
       "panel_region": "LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria",
       "framing": "zoom",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_055.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #6",
-        "page": "TBD_PAGE_PASS",
+        "page": 9,
         "region": "LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria",
         "panel": "LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
-      }
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-006/ANTIMATTER_DEVICE_PANEL_p06.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-006/ANTIMATTER_DEVICE_PANEL_p06.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/17031"
+      },
+      "file": "../ep01_doom/pages/new-avengers-2013-006/ANTIMATTER_DEVICE_PANEL_p06.webp",
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-006/ANTIMATTER_DEVICE_PANEL_p06.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "match_confidence": "high",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/17031"
     }
   ]
 }

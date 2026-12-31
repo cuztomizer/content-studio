@@ -1,5 +1,5 @@
 # Origin Episode 4 — Doctor Doom vs the X-Men
-# Status: fully narrated | Beats: 85 | Words: 1823 | Est: 12.2 min @ 150 wpm (Target: 25–40 min)
+# Status: fully narrated | Beats: 85 | Words: 1841 | Est: 12.3 min @ 150 wpm (Target: 25–40 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -159,8 +159,8 @@ Backstage, Beast asked Dazzler why she hesitated. She cited honor and justice, a
 [BEAT 049 | Beauty and the Beast (1984) #3 | PAGE 2 | BEAST_DAZZLER_BEACH_PANEL — Beast and Dazzler sit together on the beach and talk through their relationship. | FRAMING pan | ON_BOX]
 Beast and Dazzler sat together on the beach and talked.
 
-[BEAT 050 | Beauty and the Beast (1984) #3 | PAGE 21 | BEAUTY_AND_THE_BEAST_3_P21 — pending capture | FRAMING panel_crop | CAPTURE_NEEDED]
-In Beauty and the Beast issue three, Beast and Dazzler faced the underground arena where mutants fought.
+[BEAT 050 | Beauty and the Beast (1984) #3 | PAGE 21 | BEAUTY_AND_THE_BEAST_3_P21 — Top and middle rows: Dazzler threatens Beast under spotlights; Beast says they have both been drugged, and spectators shout and boo | FRAMING panel_crop | ON_BOX]
+In Beauty and the Beast issue three, Dazzler threatens Beast under the arena spotlights, and Beast begs her to remember their love. Beast says they have both been drugged, while the spectators shout and boo.
 
 [BEAT 051 | Beauty and the Beast (1984) #4 | PAGE 2 | DOOM_ARRIVES_LA_PANEL — Doom appears alone in the dark arena beside Hugo Longride’s body. | FRAMING zoom | ON_BOX]
 Just as the dust settled over the wrecked arena, emerald cloak and cold steel emerged from the shadows. Victor von Doom had crossed an ocean personally to inspect the young man who had dared borrow his name.
