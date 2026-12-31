@@ -47,16 +47,16 @@ Old source: `ep01_doom/beats.json` (124 beats). **123 of 124** old beats are car
 | b040 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #58 | 21 | Origin Episode 6 | b010 | on-box page locked from V&A capture_map.jsonl (p. 21) |
 | b041 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #60 | 21 | Origin Episode 6 | b015 | on-box page locked from V&A capture_map.jsonl (p. 21) |
 | b042 | Chapter 4: Namor and the Stolen Power Cosmic | Fantastic Four (1961) #60 | 21 | Origin Episode 6 | b018 | unavailable original scene; rewritten for Fantastic Four (1961) #60 p. 21 (on box) |
-| b043 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #149 | 19 | Origin Episode 3 | b008 | on-box page locked from V&A capture_map.jsonl (p. 19) |
-| b044 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #149 | 23 | Origin Episode 3 | b016 | on-box page locked from V&A capture_map.jsonl (p. 23) |
+| b043 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #149 | 19 | Origin Episode 3 | b011 | on-box page locked from V&A capture_map.jsonl (p. 19) |
+| b044 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #149 | 23 | Origin Episode 3 | b017 | on-box page locked from V&A capture_map.jsonl (p. 23) |
 | b045 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 7 | Origin Episode 3 | b025 | on-box page locked from V&A capture_map.jsonl (p. 7) |
-| b046 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 20 | Origin Episode 3 | b030 | on-box page locked from V&A capture_map.jsonl (p. 20) |
-| b047 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 25 | Origin Episode 3 | b041 | on-box page locked from V&A capture_map.jsonl (p. 25) |
-| b048 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 21 | Origin Episode 3 | b042 | on-box page locked from V&A capture_map.jsonl (p. 21) |
-| b049 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #249 | 24 | Origin Episode 3 | b049 | on-box page locked from V&A capture_map.jsonl (p. 24) |
-| b050 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 7 | Origin Episode 3 | b055 | on-box page locked from V&A capture_map.jsonl (p. 7) |
-| b051 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 28 | Origin Episode 3 | b062 | on-box page locked from V&A capture_map.jsonl (p. 28) |
-| b052 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 36 | Origin Episode 3 | b066 | on-box page locked from V&A capture_map.jsonl (p. 36) |
+| b046 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 20 | Origin Episode 3 | b032 | on-box page locked from V&A capture_map.jsonl (p. 20) |
+| b047 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 25 | Origin Episode 3 | b042 | on-box page locked from V&A capture_map.jsonl (p. 25) |
+| b048 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #150 | 21 | Origin Episode 3 | b035 | on-box page locked from V&A capture_map.jsonl (p. 21) |
+| b049 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #249 | 24 | Origin Episode 3 | b053 | on-box page locked from V&A capture_map.jsonl (p. 24) |
+| b050 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 7 | Origin Episode 3 | b056 | on-box page locked from V&A capture_map.jsonl (p. 7) |
+| b051 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 28 | Origin Episode 3 | b065 | on-box page locked from V&A capture_map.jsonl (p. 28) |
+| b052 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 36 | Origin Episode 3 | b068 | on-box page locked from V&A capture_map.jsonl (p. 36) |
 | b053 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #200 | 35 | Origin Episode 5 | b044 | on-box page locked from V&A capture_map.jsonl (p. 35) |
 | b054 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 5 | Origin Episode 5 | b054 | on-box page locked from V&A capture_map.jsonl (p. 5) |
 | b055 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 9 | Origin Episode 5 | b056 | on-box page locked from V&A capture_map.jsonl (p. 9) |
