@@ -12,3 +12,9 @@ Every scene in Origin Episode 4 is verified against published Marvel Comics cont
 - **Beauty and the Beast (1984) #1–4:** Marvel Database (`https://marvel.fandom.com/wiki/Beauty_and_the_Beast_Vol_1_1` through `_4`) — #1 Doom admiring sculptures and learning of Alexander Flynn; #2 Heartbreak Hotel & Underground Mutant Theater; #3 Beast & Dazzler returning to the arena; #4 "Checkmate", Hugo Longride revealed as a Doom robot monitoring Flynn, Doom disowning Flynn.
 - **Fantastic Four vs. the X-Men (1987) #1–4:** Marvel Database (`https://marvel.fandom.com/wiki/Fantastic_Four_vs._the_X-Men_Vol_1_1` through `_4`) — #1 Franklin's nightmare & Kitty fading after the Mutant Massacre; #2 Reed's forged journal & refusal to risk the molecular bonder; #3 X-Men in Latveria, Doom healing Storm's burns; #4 "A Matter of Faith", Kitty's 15th birthday despair, courtyard brawl, Franklin & Lockheed, Doom's plot exposed, Reed saving Kitty, Sue confronting Doom.
 - **X-Men (2021) #28 (published November 1, 2023):** Marvel ([official issue page](https://www.marvel.com/comics/issue/109816/x-men_2021_28)) and Marvel Recap Part 2 reference — Doom rescuing Latverian mutants and rejecting Xavier's dream as not going far enough.
+
+## Capture Lock
+
+- `origin04_xmen/capture_map.jsonl` — Visuals & Animation capture map; available on the box only.
+- 85 beats remain after dropping scenes no reviewed page shows. 84 are locked to on-box captures. Beat 050 is pinned to Beauty and the Beast (1984) #3, page 21, which is not on the box.
+- The handoff beats are Avengers (1999) #1 1/2, listed on marvelcomicsapp.com as Avengers (1963) #1.5, pages 2 and 19.

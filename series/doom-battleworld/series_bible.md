@@ -96,14 +96,14 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | **01** | `origin01_doom` | `Doctor Doom: Origin of the King` | 31 | **fully narrated** | 175 | 3,854 | 25.7 min | 25–40 min (27 min) |
 | **02** | `origin02_mephisto_torment` | `Doctor Doom vs Mephisto: Torment` | 32 | **fully narrated** | 98 | 2,935 | 19.6 min | 25–40 min (27 min) |
 | **03** | `origin03_iron_man` | `Doctor Doom vs Iron Man: Camelot` | 32 | **fully narrated** | 95 | 3,796 | 25.3 min | 25–40 min (26 min) |
-| **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 108 | 3,702 | 24.7 min | 25–40 min (28 min) |
+| **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 85 | 1,750 | 11.7 min | 25–40 min (28 min) |
 | **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 82 | 2,667 | 17.8 min | 25–40 min (30 min) |
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 63 | 1,957 | 13.0 min | 25–40 min (30 min) |
 | **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,290 | 8.6 min | 25–40 min (32 min) |
 | **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 43 | 1,235 | 8.2 min | 25–40 min (30 min) |
 | **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 98 | 2,398 | 16.0 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 79 | 1,783 | 11.9 min | 25–40 min (32 min) |
-| — | **Origin Series Total (Ep 01–10)** | — | — | **all 10 fully narrated** | **879** | **25,617** | **170.8 min current** | **~296 min (~4h 56m / ~5 hrs)** |
+| — | **Origin Series Total (Ep 01–10)** | — | — | **all 10 fully narrated** | **856** | **23,665** | **157.8 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
 
 ---
