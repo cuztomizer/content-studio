@@ -104,9 +104,9 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
-- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 942
-- **On-box verified / locked pages:** 681 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
-- **Total beats still needing Marvel Comics App capture:** 261 (0 in sections 1–8 + 261 across the remaining issue sections below)
+- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 1004
+- **On-box verified / locked pages:** 683 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
+- **Total beats still needing Marvel Comics App capture:** 321 (0 in sections 1–8 + 321 across the remaining issue sections below)
 - **Ep 1 continuity lock:** All 31 requests in sections 1–8 above remain untouched and unrenumbered.
 
 ### Capture Summary by Episode
@@ -119,7 +119,7 @@ All 31 capture requests in sections 1–8 are preserved.
 | 04 | Origin Episode 4 | fully narrated | 85 | 84 | 1 |
 | 05 | Origin Episode 5 | fully narrated | 82 | 12 | 70 |
 | 06 | Origin Episode 6 | fully narrated | 63 | 15 | 48 |
-| 07 | Origin Episode 7 | fully narrated | 38 | 6 | 32 |
+| 07 | Origin Episode 7 | fully narrated | 100 | 6 | 94 |
 | 08 | Origin Episode 8 | partially narrated | 63 | 12 | 51 |
 | 09 | Origin Episode 9 | fully narrated | 98 | 98 | 0 |
 | 10 | Origin Episode 10 (origin finale) | fully narrated | 79 | 79 | 0 |
