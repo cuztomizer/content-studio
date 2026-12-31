@@ -1,9 +1,11 @@
-# Capture Request for Visuals & Animation — Origin Episode 3
+# Capture Request for Visuals & Animation — Origin Episode 3 — Fulfilled
 
-Pending expansion beats only. Page numbers are the marvelcomicsapp.com reader pages from the page-read logs, where the cover is page 1.
+**Status: Fulfilled.** Visuals & Animation completed these captures. All 129 beats are locked to on-box pages; no capture is pending.
 
-- **Pending beats:** 38
-- **On-box beats:** 91
+- **Pending beats:** 0
+- **On-box beats:** 129
+
+Fulfilled request (retained for reference):
 
 | Beat | Issue | Viewer URL | Page | Panel description |
 |---|---|---|---:|---|

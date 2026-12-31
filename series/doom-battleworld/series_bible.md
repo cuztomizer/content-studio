@@ -96,14 +96,14 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | **01** | `origin01_doom` | `Doctor Doom: Origin of the King` | 31 | **fully narrated** | 175 | 3,854 | 25.7 min | 25–40 min (27 min) |
 | **02** | `origin02_mephisto_torment` | `Doctor Doom vs Mephisto: Torment` | 32 | **fully narrated** | 98 | 2,935 | 19.6 min | 25–40 min (27 min) |
 | **03** | `origin03_iron_man` | `Doctor Doom vs Iron Man: Camelot` | 32 | **fully narrated** | 129 | 3,779 | 25.2 min | 25–40 min (26 min) |
-| **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 85 | 1,823 | 12.2 min | 25–40 min (28 min) |
+| **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 85 | 1,841 | 12.3 min | 25–40 min (28 min) |
 | **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 61 | 2,703 | 18.0 min | 25–40 min (30 min) |
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 51 | 1,528 | 10.2 min | 25–40 min (30 min) |
 | **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,291 | 8.6 min | 25–40 min (32 min) |
 | **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 55 | 1,707 | 11.4 min | 25–40 min (30 min) |
 | **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 98 | 2,398 | 16.0 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 79 | 1,783 | 11.9 min | 25–40 min (32 min) |
-| — | **Origin Series Total (Ep 01–10)** | — | — | **fully narrated** | **869** | **23,801** | **158.7 min current** | **~296 min (~4h 56m / ~5 hrs)** |
+| — | **Origin Series Total (Ep 01–10)** | — | — | **fully narrated** | **869** | **23,819** | **158.8 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
 
 ---
@@ -129,16 +129,16 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 03 — `Doctor Doom vs Iron Man: Camelot` *(32 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin03_iron_man/` (`script.txt`, `beats.json`, `metadata.md`, `capture_list.md`, `sources.md`)
 - **ES Title:** `Doctor Doom contra Iron Man: Camelot` *(36 chars)*
-- **Runtime:** 129 beats, 3,779 words, **25.2 min** @ 150 wpm (Target: 25–40 min). The 91 previously locked beats stay on box; 38 expansion beats need capture.
+- **Runtime:** 129 beats, 3,779 words, **25.2 min** @ 150 wpm (Target: 25–40 min). All 129 beats are locked to on-box captures.
 - **Hook:** Stranded fourteen centuries before electricity existed, Iron Man blasts Doctor Doom over King Arthur's Camelot while an undead army storms the gates.
 - **Chapters & Verified Issues:** Cold Open; Ch 1 Doomquest — The Trap in Latveria (*Iron Man* #149: Zurrow, Hauptmann smashing the time platform); Ch 2 King Arthur's Camelot (*Iron Man* #150: Arthur's court, Morgan's bargain for Cynthia, Excalibur chip); Ch 3 Morgan le Fay's Undead War (*Iron Man* #150: undead legion, smithy truce); Ch 4 The Doctor's Passion — The Twin Artifacts (*Iron Man* #249: twin relics and Doom's assault on Stark Enterprises); Ch 5 Recurring Knightmare — 2093 (*Iron Man* #250: Merlin, boy King Arthur, Excalibur beneath the parking lot, aged future Doom & Andros Stark, memory wipe); Ch 6 Legacy of Doom — The Forgotten Circuit (*Iron Man: Legacy of Doom* #1–2: Mark VIII auto-save circuit, Morgan's Pendragon ritual); Ch 7 Legacy of Doom — Excalibur and Mephisto's Trap (*Iron Man: Legacy of Doom* #3–4: Merlin fusing Excalibur's scabbard into Stark's suit, thousand-eyed demon & Mephisto's trap). See `origin03_iron_man/sources.md`.
-- **Capture:** 91 beats locked on box; 38 expansion beats queued.
+- **Capture:** 129 beats locked on box; 0 beats queued.
 - **Handoff:** Story handoff to Origin Episode 04 (*Doctor Doom vs the X-Men*).
 
 ### Origin Episode 04 — `Doctor Doom vs the X-Men` *(24 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin04_xmen/`
 - **ES Title:** `Doctor Doom contra los X-Men` *(28 chars)*
-- **Runtime:** 85 beats, 1,823 words, **12.2 min** @ 150 wpm (84 beats on box; 1 beat queued). **Target: ~28 min (~4,200 words).**
+- **Runtime:** 85 beats, 1,841 words, **12.3 min** @ 150 wpm (85 beats on box; 0 beats queued). **Target: ~28 min (~4,200 words).**
 - **Hook:** The X-Men wake trapped inside Castle Doom's custom death traps while Storm sits across Victor's dinner table.
 - **Planned Chapters & Verified Issues:** Ch 1 Murderworld & Castle Doom (*Uncanny X-Men* #145–147 — Arcade, chrome Storm, Rogue Storm); Ch 2 The Man Who Claimed to Be Doom's Son (*Beauty and the Beast* #1–4 resolved — Alexander Flynn, Underground Mutant Theater, Hugo Longride robot); Ch 3 Kitty Pryde and the Trap for Reed (*Fantastic Four vs. the X-Men* #1–4 resolved — Franklin's nightmare, Reed's journal, Doom healing Kitty out of pride); Ch 4 Modern Mutant Clash (*X-Men* (2021) #28, published November 2023). See `origin04_xmen/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 05 (*Doctor Doom vs the Avengers*).
@@ -170,7 +170,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 08 — `Doctor Doom & Valeria: Doomworld` *(32 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin08_doomworld/`
 - **ES Title:** `Doctor Doom y Valeria: Doomworld` *(32 chars)*
-- **Runtime:** Currently 55 beats, 1,707 words (11.4 min; 21 beats on box). **Target: ~30 min (~4,500 words).**
+- **Runtime:** Currently 55 beats, 1,707 words (11.4 min; 55 beats on box, 0 need capture). **Target: ~30 min (~4,500 words).**
 - **Hook:** High above the kingdom he built, Doctor Doom watches a swarm of monsters turn on him — a dress rehearsal for godhood that began beside a shadowed visitor Valeria brought into the Future Foundation.
 - **Planned Chapters & Verified Issues:** Ch 1 Uncle Doom Joins the Future Foundation (*Fantastic Four* (1998) #571, pp. 13–14; *FF* (2011) #1, pp. 24–26); Ch 2–4 Doom at the Baxter Building, Kristoff's backup, and Doom's restoration and deal with Valeria (*FF* (2011) #2, pp. 3–11, 14–22; *Fantastic Four* (1961) #258, p. 12; *FF* (2011) #3, p. 3, used by b029 at the end of Chapter 4); Ch 5–6 Doom's symposium and the four alternate Reeds (*FF* (2011) #3, pp. 8–13, 15, 17, 19, 21–22); Ch 7 **Infinity Gauntlets and Doomworld**: locked to *Fantastic Four* (1998) #611. The Celestial confrontation and sacrifice beats were cut because those scenes are not in #600 or #611. *Fantastic Four* (1998) #572 was reviewed and omitted because its Doom and Valeria connection does not add a necessary scene. See `origin08_doomworld/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 09 (*The Secret of Rabum Alal*).

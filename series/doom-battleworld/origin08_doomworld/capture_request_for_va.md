@@ -1,9 +1,11 @@
-# Capture Request for Visuals & Animation — Origin Episode 8
+# Capture Request for Visuals & Animation — Origin Episode 8 — Fulfilled
 
-Pending beats only. Page numbers are the marvelcomicsapp.com reader pages from the page-read logs, where the cover is page 1.
+**Status: Fulfilled.** Visuals & Animation completed these captures. All 55 beats are locked to on-box pages; no capture is pending.
 
-- **Pending beats:** 34
-- **On-box beats:** 21
+- **Pending beats:** 0
+- **On-box beats:** 55
+
+Fulfilled request (retained for reference):
 
 | Beat | Issue | Viewer URL | Page | Panel description |
 |---|---|---|---:|---|
@@ -40,4 +42,4 @@ Pending beats only. Page numbers are the marvelcomicsapp.com reader pages from t
 | b038 | FF (2011) #3 | https://www.marvelcomicsapp.com/viewer/15567 | 19 | INHUMANS_DISCOVER_PLAN_PANEL — Blue Area of the Moon: a red monster pins down a bald alternate Reed before the Inhumans |
 | b039 | FF (2011) #3 | https://www.marvelcomicsapp.com/viewer/15567 | 21 | ANNIHILUS_BARGAIN_PANEL — Negative Zone: an alternate Reed proposes a portal to the towering insectoid Annihilus |
 | b040 | FF (2011) #3 | https://www.marvelcomicsapp.com/viewer/15567 | 22 | ORCHESTRATE_A_WAR_PANEL — Three alternate Reeds regroup before a huge tower under construction; final close-up |
-| b055 | New Avengers (2013) #6 | https://www.marvelcomicsapp.com/viewer/17031 | TBD_PAGE_PASS | LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria |
+| b055 | New Avengers (2013) #6 | https://www.marvelcomicsapp.com/viewer/17031 | 9 | LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria |

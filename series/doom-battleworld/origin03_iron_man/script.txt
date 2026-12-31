@@ -24,22 +24,22 @@ Back at headquarters, Stark confronted his plant chief, Zurrow, and discovered t
 [BEAT 006 | Iron Man (1968) #149 | PAGE 7 | ZURROW_FIRING_PANEL — Tony Stark confronts Zurrow over the Latverian shipments. | FRAMING panel_crop | ON_BOX]
 Stark confronted Zurrow over a contract that had shipped specialized electronic components to Latveria. Zurrow protested that Latveria was on the sales list only because the country's current ruler was apparently benevolent. Stark said Iron Man had already stopped the shipment en route and that reimbursement had been made, then told Zurrow his severance check would be a generous one.
 
-[BEAT 007 | Iron Man (1968) #149 | PAGE 8 | CAGLIOSTRO_PAYMENT_PANEL — Doom pays Cagliostro a chest of treasure for sorcery lessons. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 007 | Iron Man (1968) #149 | PAGE 8 | CAGLIOSTRO_PAYMENT_PANEL — Doom pays Cagliostro a chest of treasure for sorcery lessons. | FRAMING panel_crop | ON_BOX]
 Several centuries in the past, the magician Cagliostro insisted that Doctor Doom compensate him for teaching sorcery. Doom retorted that people ask him for favors rather than give him orders, and then gave Cagliostro a chest of treasure.
 
-[BEAT 008 | Iron Man (1968) #149 | PAGE 9 | TIME_PORTAL_RETURN_PANEL — Doom returns through a glowing time portal while Cagliostro watches. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 008 | Iron Man (1968) #149 | PAGE 9 | TIME_PORTAL_RETURN_PANEL — Doom returns through a glowing time portal while Cagliostro watches. | FRAMING panel_crop | ON_BOX]
 Doom warned Cagliostro not to let eternity become a burden, then returned through a glowing time portal with Hauptmann. Cagliostro wondered why a sorcerer of Doom's power wanted his spells.
 
-[BEAT 009 | Iron Man (1968) #149 | PAGE 10 | HAUPTMANN_REPORT_PANEL — Hauptmann reports the withdrawn Stark electronics to Doom in the laboratory. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 009 | Iron Man (1968) #149 | PAGE 10 | HAUPTMANN_REPORT_PANEL — Hauptmann reports the withdrawn Stark electronics to Doom in the laboratory. | FRAMING panel_crop | ON_BOX]
 In his Latverian laboratory, Doom heard from Hauptmann that Stark International had withdrawn the electronics meant to send him farther into the past. Doom vowed to take the components he had paid for, while Hauptmann privately swore revenge for his brother's death.
 
-[BEAT 010 | Iron Man (1968) #149 | PAGE 11 | DOCKS_AMBUSH_PANEL — An amphibious vehicle with mechanical arms bursts from the water near Iron Man. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 010 | Iron Man (1968) #149 | PAGE 11 | DOCKS_AMBUSH_PANEL — An amphibious vehicle with mechanical arms bursts from the water near Iron Man. | FRAMING panel_crop | ON_BOX]
 As evening fell, Iron Man stood guard by himself near Stark's deserted docks, ready for whoever came to retrieve the parts for Doom. He was watching the sky and was caught off guard when a craft fitted with mechanical arms rose out of the water.
 
 [BEAT 011 | Iron Man (1968) #149 | PAGE 15 | ARMOR_LAUNCH_PANEL — Stark travels to Latveria by jet rather than launching as Iron Man. | FRAMING pan | ON_BOX]
 Tony Stark traveled to Latveria by jet, rather than launching across the Atlantic in his armor. He was going to recover the Stark International hardware himself.
 
-[BEAT 012 | Iron Man (1968) #149 | PAGE 16 | GENERAL_KRAIG_PANEL — General Kraig directs Tony Stark toward the castle of Victor von Doom. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 012 | Iron Man (1968) #149 | PAGE 16 | GENERAL_KRAIG_PANEL — General Kraig directs Tony Stark toward the castle of Victor von Doom. | FRAMING panel_crop | ON_BOX]
 General Kraig surprised Tony by directing him to the castle of the deposed monarch Victor von Doom. King Zorba hoped Iron Man would interfere with Doom's expected bid to regain the throne, and Tony declined an escort so he could change into his armor alone.
 
 [BEAT 013 | Iron Man (1968) #149 | PAGE 17 | CASTLE_INFILTRATION_PANEL — Iron Man enters Castle Doom by passing through its defense field. | FRAMING pan | ON_BOX]
@@ -60,13 +60,13 @@ Iron Man said he wanted what Doom had stolen. Doom answered that there had been 
 [BEAT 018 | Iron Man (1968) #149 | PAGE 19 | DOOM_LAB_PANEL — Great hall: Doom faces Iron Man beside a guard; Iron Man says the components belong to him | FRAMING panel_crop | ON_BOX]
 Doom said international law prohibited selling dangerous commodities to a power that might threaten global peace. Iron Man refused to debate with lackeys and said he would not leave until he had what he came for. Doom said he had offered his patience, and that it was at an end.
 
-[BEAT 019 | Iron Man (1968) #149 | PAGE 20 | BOULDER_TRAP_PANEL — Iron Man throws off the boulders Doom dropped on him, leaving Doom slumped over the balcony. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 019 | Iron Man (1968) #149 | PAGE 20 | BOULDER_TRAP_PANEL — Iron Man throws off the boulders Doom dropped on him, leaving Doom slumped over the balcony. | FRAMING panel_crop | ON_BOX]
 A device in Doom's gauntlet enlarged the rocks around Iron Man until they covered him. Iron Man switched the polarity of his suit's magnetic field and sent the pile flying, leaving Doom draped over the balcony.
 
 [BEAT 020 | Iron Man (1968) #149 | PAGE 21 | REPULSOR_CLASH_PANEL — Doom swings a mace as Iron Man fires a repulsor blast | FRAMING panel_crop | ON_BOX]
 Doom lunged at Iron Man, and Stark kicked back. Doom told him he was going to make Iron Man's death a swift one.
 
-[BEAT 021 | Iron Man (1968) #149 | PAGE 22 | HAND_TO_HAND_PANEL — Doom and Iron Man fight hand to hand and are engulfed in energy. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 021 | Iron Man (1968) #149 | PAGE 22 | HAND_TO_HAND_PANEL — Doom and Iron Man fight hand to hand and are engulfed in energy. | FRAMING panel_crop | ON_BOX]
 Doom and Iron Man fought hand to hand. Doom drove electricity through Iron Man's armor, Iron Man answered with an equal charge, and both men were engulfed in energy.
 
 [BEAT 022 | Iron Man (1968) #149 | PAGE 23 | HAUPTMANN_PANEL — An unseen hand activates the time machine's controls. | FRAMING zoom | ON_BOX]
@@ -95,7 +95,7 @@ In Iron Man issue one hundred fifty, knights confronted Iron Man and Doom outdoo
 [BEAT 029 | Iron Man (1968) #150 | PAGE 5 | MEDIEVAL_SKIRMISH_PANEL — Doom breaks a knight's weapon during the skirmish. | FRAMING panel_crop | ON_BOX]
 During the skirmish, Doom broke a knight's weapon. The medieval patrol pressed the two armored men, and Doom struck back.
 
-[BEAT 030 | Iron Man (1968) #150 | PAGE 6 | TRUCE_WITH_KNIGHTS_PANEL — Iron Man stops Doom, and the two walk with the knights toward Camelot. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 030 | Iron Man (1968) #150 | PAGE 6 | TRUCE_WITH_KNIGHTS_PANEL — Iron Man stops Doom, and the two walk with the knights toward Camelot. | FRAMING panel_crop | ON_BOX]
 Iron Man landed and shouted for Doom to stop shocking the knights. He proposed a temporary truce, Doom agreed for now, and the wary pair walked with the knights toward Camelot.
 
 [BEAT 031 | Iron Man (1968) #150 | PAGE 7 | CAMELOT_COURT_PANEL — Iron Man and Doom stand before Arthur's court. | FRAMING zoom | ON_BOX]
@@ -107,7 +107,7 @@ Arthur rose and told Sir Gareth he trusted this interruption of his kingly dutie
 [BEAT 033 | Iron Man (1968) #150 | PAGE 7 | CAMELOT_THRONE_PANEL — Previously saved on-box page designated for this beat in the capture list. | FRAMING panel_crop | ON_BOX]
 Sir Gareth said he feared the two armored strangers were assassins sent by the evil queen, Morgana le Fey, and Arthur asked Iron Man whether he had an answer to those accusations.
 
-[BEAT 034 | Iron Man (1968) #150 | PAGE 8 | THRONE_DEMONSTRATION_PANEL — Iron Man lifts Arthur's throne with a reverse magnetic field. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 034 | Iron Man (1968) #150 | PAGE 8 | THRONE_DEMONSTRATION_PANEL — Iron Man lifts Arthur's throne with a reverse magnetic field. | FRAMING panel_crop | ON_BOX]
 Iron Man told Arthur he was the champion of a far-off ruler and had come seeking Doctor Doom. He used a reverse magnetic field to lift Arthur's throne and set it down gently, and the frightened crowd cried that this was sorcery.
 
 [BEAT 035 | Iron Man (1968) #150 | PAGE 9 | ARTHUR_COURT_PANEL — King Arthur studies the two armored strangers. | FRAMING pan | ON_BOX]
@@ -122,13 +122,13 @@ Doom blasted his way out and escaped Camelot. He left the castle behind and flew
 [BEAT 038 | Iron Man (1968) #150 | PAGE 13 | ARTHUR_DINNER_PANEL — Arthur tells Iron Man that Doom flew off and left a guard dead; Stark asks who Morgana le Fey is | FRAMING panel_crop | ON_BOX]
 Arthur told Iron Man that Doom had flown off, stolen away from the castle, and left one of the guards dead. Stark asked who Morgana le Fey was.
 
-[BEAT 039 | Iron Man (1968) #150 | PAGE 14 | MORGANA_IMPRISONED_PANEL — Arthur recounts Morgana's imprisonment while Iron Man offers to fight Doom. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 039 | Iron Man (1968) #150 | PAGE 14 | MORGANA_IMPRISONED_PANEL — Arthur recounts Morgana's imprisonment while Iron Man offers to fight Doom. | FRAMING panel_crop | ON_BOX]
 Arthur told Iron Man about the enchantments confining Morgana inside her own castle, which would end her life if she stepped outside. He worried that Doom could help her prevail, and Iron Man volunteered to take on Doom himself.
 
-[BEAT 040 | Iron Man (1968) #150 | PAGE 15 | DOOM_APPROACHES_CASTLE_PANEL — Doom rides toward Morgana's castle and studies the open drawbridge. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 040 | Iron Man (1968) #150 | PAGE 15 | DOOM_APPROACHES_CASTLE_PANEL — Doom rides toward Morgana's castle and studies the open drawbridge. | FRAMING panel_crop | ON_BOX]
 In the Valley of Wailing Mists, Doom rode a commandeered horse toward Morgana's castle. He found the lowered drawbridge open and unguarded, and he did not trust the welcome.
 
-[BEAT 041 | Iron Man (1968) #150 | PAGE 16 | ILLUSORY_DRAWBRIDGE_PANEL — The object falls through the illusory drawbridge into the steaming moat. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 041 | Iron Man (1968) #150 | PAGE 16 | ILLUSORY_DRAWBRIDGE_PANEL — The object falls through the illusory drawbridge into the steaming moat. | FRAMING panel_crop | ON_BOX]
 Doom tossed a small object toward the drawbridge, and it fell straight through. The bridge was an illusion, and the moat beneath it held a corrosive liquid.
 
 [BEAT 042 | Iron Man (1968) #150 | PAGE 17 | MORGAN_CASTLE_PANEL — Doom enters Morgan's sorcerous chamber. | FRAMING pan | ON_BOX]
@@ -137,7 +137,7 @@ Doom struck down a knight outside and flew toward Morgan le Fay's castle. Inside
 [BEAT 043 | Iron Man (1968) #150 | PAGE 18 | MORGAN_TOME_PANEL — Morgan stands beside an open spellbook with Doom present. | FRAMING panel_crop | ON_BOX]
 Morgan stood beside an open spellbook, with Doom present. The open tome lay between them in her chamber.
 
-[BEAT 044 | Iron Man (1968) #150 | PAGE 19 | DOOM_MOTHER_STORY_PANEL — Doom tells Morgan about his mother and his yearly battle with the demons of Hell. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 044 | Iron Man (1968) #150 | PAGE 19 | DOOM_MOTHER_STORY_PANEL — Doom tells Morgan about his mother and his yearly battle with the demons of Hell. | FRAMING panel_crop | ON_BOX]
 Doom told Morgan that his mother had been a great sorceress, and that she died unconfessed and was cursed to eternal damnation. He said he fought the demons of Hell every midsummer's eve to free her, and that he had used his time cube to seek the master mages of history.
 
 [BEAT 045 | Iron Man (1968) #150 | PAGE 20 | MORGAN_BARGAIN_PANEL — Previously saved on-box page designated for this beat in the capture list. | FRAMING zoom | ON_BOX]
@@ -163,7 +163,7 @@ Arthur said his gravest apprehensions had been realized, and pointed to Lord Doo
 [BEAT 051 | Iron Man (1968) #150 | PAGE 22 | CAMELOT_NIGHT_WATCH_PANEL — A guard raises the alarm; no horn or mist is shown. | FRAMING pan | ON_BOX]
 A guard raised the alarm as Doom's undead army came into view. The warning went up while the dead advanced.
 
-[BEAT 052 | Iron Man (1968) #150 | PAGE 23 | ARTHUR_ASKS_IRON_MAN_PANEL — Arthur asks Iron Man to fight beside him, and Iron Man confronts Doom above the armies. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 052 | Iron Man (1968) #150 | PAGE 23 | ARTHUR_ASKS_IRON_MAN_PANEL — Arthur asks Iron Man to fight beside him, and Iron Man confronts Doom above the armies. | FRAMING panel_crop | ON_BOX]
 Arthur asked Iron Man to fight at his side, and Iron Man agreed. Above the armies, Iron Man told Doom this was not their war, and Doom answered that there was no other way.
 
 [BEAT 053 | Iron Man (1968) #150 | PAGE 24 | SIEGE_OF_CAMELOT_PANEL — Iron Man and Arthur's knights battle undead riders in open country, not on the battlements. | FRAMING pan | ON_BOX]
@@ -178,22 +178,22 @@ Iron Man and Doctor Doom fought above the battle, trading blows among the undead
 [BEAT 056 | Iron Man (1968) #150 | PAGE 25 | DOOM_VS_STARK_CAMELOT_PANEL — Previously saved on-box page designated for this beat in the capture list. | FRAMING panel_crop | ON_BOX]
 King Arthur shouted for the devil to die before the holy might of Excalibur. Iron Man and Doctor Doom fought above the fallen warriors, and Doom said a repulsor blast could not hit him.
 
-[BEAT 057 | Iron Man (1968) #150 | PAGE 26 | IRON_MAN_PUNCHES_DOOM_PANEL — Iron Man punches Doom and flies away toward Morgan's castle. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 057 | Iron Man (1968) #150 | PAGE 26 | IRON_MAN_PUNCHES_DOOM_PANEL — Iron Man punches Doom and flies away toward Morgan's castle. | FRAMING panel_crop | ON_BOX]
 Iron Man realized Doom could not raise the dead and was only leading them. He punched Doom, then flew away, hoping the blow had bought time to reach Doom's partner first.
 
 [BEAT 058 | Iron Man (1968) #150 | PAGE 27 | STARK_DIVE_PANEL — Iron Man flies through Morgan's magical projectiles. | FRAMING pan | ON_BOX]
 Iron Man flew through Morgan's magical projectiles. The blasts crossed the air around him as he drove forward.
 
-[BEAT 059 | Iron Man (1968) #150 | PAGE 28 | BLACK_LIGHT_PANEL — Iron Man breaks free of black-light tendrils with a burst of white light. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 059 | Iron Man (1968) #150 | PAGE 28 | BLACK_LIGHT_PANEL — Iron Man breaks free of black-light tendrils with a burst of white light. | FRAMING panel_crop | ON_BOX]
 Black-light tendrils wrapped around Iron Man and held him fast. He answered the black light with a wide burst of white light from his chest lens, and the crystals shattered.
 
 [BEAT 060 | Iron Man (1968) #150 | PAGE 32 | MORGAN_FLEES_PANEL — Morgan vanishes in white smoke. | FRAMING zoom | ON_BOX]
 Morgan vanished in white smoke. The sorceress disappeared from the battlefield, leaving the fight behind her.
 
-[BEAT 061 | Iron Man (1968) #150 | PAGE 33 | DOOM_SMASHES_WALL_PANEL — Doom smashes through the castle wall and demands to know where Morgana is. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 061 | Iron Man (1968) #150 | PAGE 33 | DOOM_SMASHES_WALL_PANEL — Doom smashes through the castle wall and demands to know where Morgana is. | FRAMING panel_crop | ON_BOX]
 Doom realized Iron Man had left the battle as a strategy and had defeated Morgana. He flew across Gorre, smashed through the castle wall, and demanded to know where Morgana was.
 
-[BEAT 062 | Iron Man (1968) #150 | PAGE 34 | DOOM_PROPOSES_ALLIANCE_PANEL — Doom confronts Iron Man, then proposes combining their armor components to return home. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 062 | Iron Man (1968) #150 | PAGE 34 | DOOM_PROPOSES_ALLIANCE_PANEL — Doom confronts Iron Man, then proposes combining their armor components to return home. | FRAMING panel_crop | ON_BOX]
 Doom demanded to know where Iron Man had taken Morgana. Iron Man said she had vanished by a spell, and Doom swore on his mother's grave that he would see Iron Man dead someday. Then Doom proposed that they combine the components of their armors and build a way home.
 
 [BEAT 063 | Iron Man (1968) #150 | PAGE 35 | TENSE_SMITHY_PANEL — Doom and Iron Man expose circuitry while watching each other warily. | FRAMING panel_crop | ON_BOX]
@@ -205,7 +205,7 @@ Resigned, the two truce-bound enemies pooled their knowledge and the cannibalize
 [BEAT 065 | Iron Man (1968) #150 | PAGE 36 | FORGE_TRUCE_PANEL — Doom and Iron Man work together on armor in Morgana's castle. | FRAMING pan | ON_BOX]
 Throughout the night they welded, tested, and redesigned, and each gained a grudging respect for the other. Doom thought that if Stark's underlings were this clever, Stark himself must be a genius.
 
-[BEAT 066 | Iron Man (1968) #150 | PAGE 37 | WARP_DEVICE_PANEL — Iron Man and Doom activate the makeshift warp device as time rips open. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 066 | Iron Man (1968) #150 | PAGE 37 | WARP_DEVICE_PANEL — Iron Man and Doom activate the makeshift warp device as time rips open. | FRAMING panel_crop | ON_BOX]
 When the device was finished, Iron Man said it should set them down in neutral territory. He proposed a twenty-four-hour truce, Doom accepted, and the two activated the warp device as time ripped open.
 
 [BEAT 067 | Iron Man (1968) #150 | PAGE 38 | RETURN_VOW_PANEL — Back in the present, Doom warns Iron Man they will meet again. | FRAMING zoom | ON_BOX]
@@ -213,7 +213,7 @@ Back in the present, Doom told Iron Man the adventure was finished and that he w
 
 ## Chapter 4: The Doctor's Passion — The Twin Artifacts
 
-[BEAT 068 | Iron Man (1968) #249 | PAGE 3 | ARTIFACT_APPEARS_PANEL — A strange object materializes in yellow energy before Doom. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 068 | Iron Man (1968) #249 | PAGE 3 | ARTIFACT_APPEARS_PANEL — A strange object materializes in yellow energy before Doom. | FRAMING panel_crop | ON_BOX]
 In nineteen eighty-nine's Iron Man issue two hundred forty-nine, an attendant asked whether the music had pleased Doom, and Doom clenched his fist in displeasure. A strange object then appeared in a burst of yellow energy, and Doom said it was the only thing there that interested him.
 
 [BEAT 069 | Iron Man (1968) #249 | PAGE 4 | DOOM_ARTIFACT_EXAM_PANEL — Doom holds the glowing relic inside his castle. | FRAMING zoom | ON_BOX]
@@ -222,28 +222,28 @@ In Castle Doom, guards reported an intruder in the castle. Doom held the glowing
 [BEAT 070 | Iron Man (1968) #249 | PAGE 8 | STARK_ARTIFACT_SCAN_PANEL — Iron Man analyzes the artifact with a laboratory scanner, not a holographic display. | FRAMING panel_crop | ON_BOX]
 Iron Man analyzed the artifact with a laboratory scanner. The relic sat under the machine as Stark studied the readings.
 
-[BEAT 071 | Iron Man (1968) #249 | PAGE 10 | GRUNDLING_REPORT_PANEL — Grundling hands Doom a report on the artifact. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 071 | Iron Man (1968) #249 | PAGE 10 | GRUNDLING_REPORT_PANEL — Grundling hands Doom a report on the artifact. | FRAMING panel_crop | ON_BOX]
 Dr. Grundling delivered a report on the object to Doom. Doom read that the artifact refused carbon dating, so it was either immensely old or, in the usual sense, did not exist.
 
-[BEAT 072 | Iron Man (1968) #249 | PAGE 14 | RENOIR_PANEL — Doom stands before a Renoir painting and speaks with Tony Stark. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 072 | Iron Man (1968) #249 | PAGE 14 | RENOIR_PANEL — Doom stands before a Renoir painting and speaks with Tony Stark. | FRAMING panel_crop | ON_BOX]
 Doom ordered his guards to make the fallen housekeeper comfortable. He identified a painting as a Renoir and said he had burned one of his own because it displeased him.
 
-[BEAT 073 | Iron Man (1968) #249 | PAGE 15 | DOOM_DEMANDS_CYLINDER_PANEL — Doom tells Tony he wants the glowing cylinder and gives him until tomorrow. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 073 | Iron Man (1968) #249 | PAGE 15 | DOOM_DEMANDS_CYLINDER_PANEL — Doom tells Tony he wants the glowing cylinder and gives him until tomorrow. | FRAMING panel_crop | ON_BOX]
 Tony demanded to know why Doom had come. Doom said he wanted the glowing cylinder Iron Man had brought back, offered to pay for it, and gave Tony until the next day to reconsider.
 
-[BEAT 074 | Iron Man (1968) #249 | PAGE 17 | VAULT_EXPLOSIVES_PANEL — The artifact sits among explosives while Tony gives Rhodey the remote. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 074 | Iron Man (1968) #249 | PAGE 17 | VAULT_EXPLOSIVES_PANEL — The artifact sits among explosives while Tony gives Rhodey the remote. | FRAMING panel_crop | ON_BOX]
 Tony set explosives around the artifact in the vault so Doom could not simply take it. He gave Rhodey a remote to detonate the charges if Doom's men broke through.
 
 [BEAT 075 | Iron Man (1968) #249 | PAGE 19 | STARK_DEFENSE_PANEL — Iron Man fights Doom's robots at Stark Enterprises. | FRAMING panel_crop | ON_BOX]
 Iron Man fought Doom's robots at Stark Enterprises. The machines closed around him as he defended the facility.
 
-[BEAT 076 | Iron Man (1968) #249 | PAGE 20 | ROBOT_SELF_DESTRUCT_PANEL — A robot explodes beside Iron Man while Doom walks through the defenses. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 076 | Iron Man (1968) #249 | PAGE 20 | ROBOT_SELF_DESTRUCT_PANEL — A robot explodes beside Iron Man while Doom walks through the defenses. | FRAMING panel_crop | ON_BOX]
 A robot grabbed Iron Man and began to beep as its self-destruct program engaged, then exploded. Elsewhere in the complex, Doom walked through the automatic defenses behind his force field.
 
 [BEAT 077 | Iron Man (1968) #249 | PAGE 21 | STARK_LAB_RAID_PANEL — Doom raids Stark's facility for the second artifact. | FRAMING pan | ON_BOX]
 In Iron Man issue two hundred forty-nine, identical ancient relics appeared simultaneously in Latveria and at Stark Enterprises. Obsessed with unlocking their combined power, Doom launched an immediate assault to tear Stark's facility apart and claim both halves.
 
-[BEAT 078 | Iron Man (1968) #249 | PAGE 23 | ARTIFACTS_JOINED_PANEL — Doom presses the two artifacts together as dark light gathers. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 078 | Iron Man (1968) #249 | PAGE 23 | ARTIFACTS_JOINED_PANEL — Doom presses the two artifacts together as dark light gathers. | FRAMING panel_crop | ON_BOX]
 Iron Man flew out through a skylight to track the stolen artifact. Doom pressed the two artifacts together, the glow stopped, and then a dark light began to gather around them.
 
 [BEAT 079 | Iron Man (1968) #249 | PAGE 24 | MYSTIC_ARTIFACTS_PANEL — Previously saved on-box page designated for this beat in the capture list. | FRAMING panel_crop | ON_BOX]
@@ -257,10 +257,10 @@ The joined artifacts erupted in dark light. Doom and Iron Man were caught in the
 [BEAT 081 | Iron Man (1968) #250 | PAGE 3 | FUTURE_CAMELOT_2093_PANEL — Futuristic New Camelot in 2093. | FRAMING panel_crop | ON_BOX]
 Iron Man and Doctor Doom arrived in the year twenty ninety-three, on a terrace above a gleaming futuristic city. They faced each other there, and Doom said they had come a little farther than they meant to.
 
-[BEAT 082 | Iron Man (1968) #250 | PAGE 4 | MERLIN_WELCOMES_PANEL — Merlin appears and welcomes Doom and Iron Man to London in 2093. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 082 | Iron Man (1968) #250 | PAGE 4 | MERLIN_WELCOMES_PANEL — Merlin appears and welcomes Doom and Iron Man to London in 2093. | FRAMING panel_crop | ON_BOX]
 A white-bearded wizard appeared and welcomed them to London in the year 2093. Doom recognized him as Merlin, and Merlin said he had used the artifact and a spell to bring them forward because Camelot needed a champion.
 
-[BEAT 083 | Iron Man (1968) #250 | PAGE 5 | DAISIES_PANEL — Merlin turns Doom's energy blast into daisies. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 083 | Iron Man (1968) #250 | PAGE 5 | DAISIES_PANEL — Merlin turns Doom's energy blast into daisies. | FRAMING panel_crop | ON_BOX]
 Doom demanded to know why he had been brought, since he had fought against Camelot. Merlin turned Doom's energy blast into bunches of daisies, and a circular lift carried the three of them downward.
 
 [BEAT 084 | Iron Man (1968) #250 | PAGE 7 | MERLIN_BOY_ARTHUR_PANEL — Previously saved on-box page designated for this beat in the capture list. | FRAMING panel_crop | ON_BOX]
@@ -269,10 +269,10 @@ Merlin presented the boy and said Lord Liege and Grand Master of all Camelot had
 [BEAT 085 | Iron Man (1968) #250 | PAGE 7 | MERLIN_EXPLAINS_PANEL — Merlin with the young Arthur, as Iron Man and Doom look on. | FRAMING panel_crop | ON_BOX]
 Merlin said he had slept until England faced its darkest hour, and that Arthur had been reborn in human form. He told them the young king had memories of his former life.
 
-[BEAT 086 | Iron Man (1968) #250 | PAGE 8 | ARTHUR_PROOF_PANEL — Young Arthur recalls the flying throne, and Iron Man kneels before him. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 086 | Iron Man (1968) #250 | PAGE 8 | ARTHUR_PROOF_PANEL — Young Arthur recalls the flying throne, and Iron Man kneels before him. | FRAMING panel_crop | ON_BOX]
 Iron Man asked what proof there was that the boy was King Arthur. The boy said Iron Man had once made Arthur's throne fly, and he named the serving maid Eleonora. Iron Man knelt and called him his liege.
 
-[BEAT 087 | Iron Man (1968) #250 | PAGE 9 | STAR_MASS_PANEL — Arthur explains the Star Mass platforms, and Doom flies away. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 087 | Iron Man (1968) #250 | PAGE 9 | STAR_MASS_PANEL — Arthur explains the Star Mass platforms, and Doom flies away. | FRAMING panel_crop | ON_BOX]
 Arthur explained that decaying orbital platforms called Star Mass were at the heart of the trouble. Doom said he served no one and flew away.
 
 [BEAT 088 | Iron Man (1968) #250 | PAGE 10 | DOOM_WALKS_OUT_PANEL — Doom is out in the futuristic city after leaving Merlin. | FRAMING panel_crop | ON_BOX]
@@ -281,7 +281,7 @@ Doom was out in the futuristic city after leaving Merlin. He moved through the s
 [BEAT 089 | Iron Man (1968) #250 | PAGE 15 | ORBITAL_STRIKE_PANEL — An orbital beam strikes the city; the beam is not crimson. | FRAMING pan | ON_BOX]
 An orbital beam struck the city. The blast came down on New Camelot from above.
 
-[BEAT 090 | Iron Man (1968) #250 | PAGE 17 | ANDROS_REVEAL_PANEL — Andros Stark identifies himself to Iron Man. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 090 | Iron Man (1968) #250 | PAGE 17 | ANDROS_REVEAL_PANEL — Andros Stark identifies himself to Iron Man. | FRAMING panel_crop | ON_BOX]
 A bulkier armored man identified himself as Andros Stark. Iron Man realized Andros was of his own blood, and that he still had to stop him.
 
 [BEAT 091 | Iron Man (1968) #250 | PAGE 21 | ANDROS_STARK_ATTACK_PANEL — Andros Stark attacks Tony Stark. | FRAMING panel_crop | ON_BOX]
@@ -290,13 +290,13 @@ Andros Stark struck Iron Man and sent him falling back toward Earth. Stark said 
 [BEAT 092 | Iron Man (1968) #250 | PAGE 23 | FAILED_TIME_MACHINE_PANEL — Merlin causes Doom's time device to fail; Doom does not smash a circuit. | FRAMING panel_crop | ON_BOX]
 Merlin caused Doom's time device to fail. The machine Doom had built did not carry him home.
 
-[BEAT 093 | Iron Man (1968) #250 | PAGE 24 | FUTURE_DOOM_REVEAL_PANEL — The chair turns to reveal an ancient Doctor Doom. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 093 | Iron Man (1968) #250 | PAGE 24 | FUTURE_DOOM_REVEAL_PANEL — The chair turns to reveal an ancient Doctor Doom. | FRAMING panel_crop | ON_BOX]
 Andros passed through a castle wall and faced a hooded figure in a control chair. The chair turned to reveal an ancient Doctor Doom, kept alive by machinery and spells.
 
 [BEAT 094 | Iron Man (1968) #250 | PAGE 25 | OLD_DOOM_ANDROS_PANEL — Elderly Doom speaks with Andros Stark. | FRAMING panel_crop | ON_BOX]
 The man behind the orbital attacks was Andros Stark, Tony Stark's ruthless future descendant, working in secret league with a decrepit, century-older version of Victor von Doom. That future Doom had grown frail, bitter, and willing to stoop to petty alliances with a Stark.
 
-[BEAT 095 | Iron Man (1968) #250 | PAGE 26 | DOOM_CONFRONTS_MERLIN_PANEL — Doom confronts Merlin, then offers his service to young Arthur. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 095 | Iron Man (1968) #250 | PAGE 26 | DOOM_CONFRONTS_MERLIN_PANEL — Doom confronts Merlin, then offers his service to young Arthur. | FRAMING panel_crop | ON_BOX]
 Doom demanded to know what Merlin had done to time. Merlin said Doom could not return unless Iron Man returned with him, and Doom told young Arthur that he appeared to be at Arthur's service.
 
 [BEAT 096 | Iron Man (1968) #250 | PAGE 27 | UNDERGROUND_LAKE_PANEL — Merlin reveals the lake beneath the parking lot while Doom watches. | FRAMING pan | ON_BOX]
@@ -308,19 +308,19 @@ Doom struggled and failed to pull Excalibur free. The sword stayed in the stone.
 [BEAT 098 | Iron Man (1968) #250 | PAGE 28 | PARKING_LOT_EXCALIBUR_PANEL — Previously saved on-box page designated for this beat in the capture list. | FRAMING zoom | ON_BOX]
 Iron Man drew Excalibur from the stone. He said the sword had chosen him, and Doom answered that this was not the way to get on his good side.
 
-[BEAT 099 | Iron Man (1968) #250 | PAGE 29 | ARTHUR_ORDERS_PANEL — Arthur sends Iron Man against the platforms and Doom after the plot. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 099 | Iron Man (1968) #250 | PAGE 29 | ARTHUR_ORDERS_PANEL — Arthur sends Iron Man against the platforms and Doom after the plot. | FRAMING panel_crop | ON_BOX]
 Arthur ordered Iron Man to use Excalibur against the death platforms, while Doom went after the source of the plot. Doom said he needed no directions, because he felt a pull on his soul.
 
 [BEAT 100 | Iron Man (1968) #250 | PAGE 31 | EXCALIBUR_IRON_MAN_PANEL — Iron Man blocks Andros Stark's blasts with Excalibur. | FRAMING panel_crop | ON_BOX]
 Iron Man used Excalibur to block the repulsor blasts. He moved through the fight and drove forward as the attack shattered around him.
 
-[BEAT 101 | Iron Man (1968) #250 | PAGE 32 | DOOM_APPROACHES_FORTRESS_PANEL — Doom flies toward the fortress and is welcomed by his future self. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 101 | Iron Man (1968) #250 | PAGE 32 | DOOM_APPROACHES_FORTRESS_PANEL — Doom flies toward the fortress and is welcomed by his future self. | FRAMING panel_crop | ON_BOX]
 Doom flew toward the fortress, certain he could cancel its electronic protections. His future self welcomed him and said the home belonged to Doom as well.
 
-[BEAT 102 | Iron Man (1968) #250 | PAGE 33 | TWO_DOOMS_PANEL — Present-day Doom recoils from his machine-kept future self. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 102 | Iron Man (1968) #250 | PAGE 33 | TWO_DOOMS_PANEL — Present-day Doom recoils from his machine-kept future self. | FRAMING panel_crop | ON_BOX]
 Doom asked how both of them could exist at once. He recoiled from the machine-kept body of his future self and called him an abomination.
 
-[BEAT 103 | Iron Man (1968) #250 | PAGE 35 | DOOM_BREAKS_RESTRAINTS_PANEL — Doom breaks free of the robot and blasts the control system. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 103 | Iron Man (1968) #250 | PAGE 35 | DOOM_BREAKS_RESTRAINTS_PANEL — Doom breaks free of the robot and blasts the control system. | FRAMING panel_crop | ON_BOX]
 Doom broke free of the robot and its restraints. He blasted apart the control system and said his future self was unworthy to rule.
 
 [BEAT 104 | Iron Man (1968) #250 | PAGE 36 | TWO_DOOMS_FACEOFF_PANEL — Present-day Doom confronts his aged future self. | FRAMING zoom | ON_BOX]
@@ -329,7 +329,7 @@ Present-day Doom confronted his aged future self. The two Dooms faced each other
 [BEAT 105 | Iron Man (1968) #250 | PAGE 36 | DOOM_KILLS_FUTURE_SELF_PANEL — Previously saved on-box page designated for this beat in the capture list. | FRAMING zoom | ON_BOX]
 Present-day Doom faced his future self. He struck the aged Doom down and said the future was fluid, and by changing it he could not become that man.
 
-[BEAT 106 | Iron Man (1968) #250 | PAGE 37 | RETURN_SPELL_PANEL — Merlin begins the spell that sends Iron Man and Doom home. | FRAMING panel_crop | NEEDS_CAPTURE]
+[BEAT 106 | Iron Man (1968) #250 | PAGE 37 | RETURN_SPELL_PANEL — Merlin begins the spell that sends Iron Man and Doom home. | FRAMING panel_crop | ON_BOX]
 News broadcasts reported that the kidnapped people were being freed. Merlin began a spell to send Iron Man and Doom home, and warned that they could take back nothing they had not brought.
 
 [BEAT 107 | Iron Man (1968) #250 | PAGE 39 | MEMORY_WIPE_PANEL — Doom and Stark return to the present without remembering the future. | FRAMING pan | ON_BOX]
