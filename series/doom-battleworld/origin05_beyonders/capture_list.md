@@ -9,9 +9,9 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 
 ## New Avengers (2013) #31 (4 beats)
   - **Beat 002** (Cold Open): RED_SKY_PANEL — An alternate Earth looming in a red sky — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 004** (Chapter 1: The Molecule Man Bombs) — old b104: `INCURSION_SKIES_PANEL — Two alternate Earths hanging in the same sky during an Incursion` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 004** (Chapter 1: The Molecule Man Bombs) — old b104: `INCURSION_SKIES_PANEL — Two alternate Earths hanging in the same sky during an Incursion` — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 005** (Chapter 1: The Molecule Man Bombs): INCURSION_PANEL — Two Earths closing in on each other — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 014** (Chapter 2: Rabum Alal) — old b105: `RABUM_ALAL_PANEL — Doctor Strange brought before Rabum Alal, revealed as Doom` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 014** (Chapter 2: Rabum Alal) — old b105: `RABUM_ALAL_PANEL — Doctor Strange brought before Rabum Alal, revealed as Doom` — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## Fantastic Four (1961) #20 (1 beat)
   - **Beat 006** (Chapter 1: The Molecule Man Bombs): MOLECULE_MAN_ORIGIN_PANEL — The accident that created the Molecule Man — framing: panel_crop — page: TBD_PAGE_PASS
@@ -22,9 +22,9 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 027** (Chapter 3: The Final Incursion): DOOM_STRANGE_OWEN_PANEL — Doom, Doctor Strange, and Owen Reece setting out — framing: pan — page: TBD_PAGE_PASS
 
 ## New Avengers (2013) #33 (4 beats)
-  - **Beat 015** (Chapter 2: Rabum Alal) — old b112: `RABUM_ALAL_REVEAL_PANEL — Doom masked as Rabum Alal, the Great Destroyer, standing over a dead Molecule Man` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 015** (Chapter 2: Rabum Alal) — old b112: `RABUM_ALAL_REVEAL_PANEL — Doom masked as Rabum Alal, the Great Destroyer, standing over a dead Molecule Man` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 016** (Chapter 2: Rabum Alal): DOOM_OWEN_TRAVEL_PANEL — Doom and Owen Reece traveling between realities — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 022** (Chapter 2: Rabum Alal) — old b115: `STRANGE_HEARS_PLAN_PANEL — Doom explaining his plan to Doctor Strange beside Owen Reece` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 022** (Chapter 2: Rabum Alal) — old b115: `STRANGE_HEARS_PLAN_PANEL — Doom explaining his plan to Doctor Strange beside Owen Reece` — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 023** (Chapter 2: Rabum Alal): DOOM_REALIZES_PANEL — Doom realizing the cost of his plan — framing: zoom — page: TBD_PAGE_PASS
 
 ## New Avengers (2013) #6 (issue TBD_PAGE_PASS) (2 beats)

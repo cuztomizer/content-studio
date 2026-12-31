@@ -26,14 +26,14 @@
 5. **Monetization Retention Spine:** Something goes wrong in the first 10 seconds (cold open), Quest #1 launches immediately after the hook, micro-payoffs stack inside every chapter, every chapter ends on a cliffhanger, biggest reveal/climax is held past 70% of runtime, and the episode delivers the exact title/thumbnail promise.
 6. **Zero Overlap Lock (Origin finale → Side quest → How Doom Built It):** The origin series covers Doctor Doom's pre-Battleworld comic story, and its finale (Origin Episode 5) ends on the **Final Incursion / Doom facing the Beyonders** cliffhanger, then bridges to the Wanda side quest. The side quest ends on the published map framed on Doomstadt (19). Battleworld: How Doom Built It opens on that exact map frame, then begins with Doom detonating the Molecule Man bomb, seizing the Beyonders' power, and forging Battleworld.
 7. **Recurring Series Device — The Battleworld Map:** The side quest and every Battleworld episode end on the published **Battleworld Map** from *Secret Wars* (2015) #2, **p. 46** (verified on-box spread: numbered domain list on the left, oval map on the right). Pan or zoom only within the published artwork to frame the next episode's numbered domain, keeping the printed number visible. **No added glow, crowns, labels, arrows, color effects, or other overlay art.** The next episode begins on that exact final frame for about 1–2 seconds, then cuts to its crisis so the crisis still lands within the first 10 seconds. Save the outgoing frame and reuse it unchanged.
-8. **Release Gating:** **Every episode,** is held until all *Secret Wars* (2015) issues it spoils have aired on Comics Lane Truth.
+8. **Release Gating:** **Every episode** is held until all *Secret Wars* (2015) issues it spoils have aired on Comics Lane Truth.
    - **Origin Episodes 1–5 and the side quest:** after *Secret Wars* #5 (throne teaser and map from #2, Beyonders flashback from #5).
    - **Battleworld: How Doom Built It (Ep 07):** after *Secret Wars* #6.
    - **Domain episodes (Ep 08 onward):** after *Secret Wars* #9, retaining the existing stricter gate for domain episodes.
 9. **Titles & Hashtags:** Every YouTube title is **≤ 40 characters** with **zero hashtags**. Place **3–5 hashtags** at the bottom of the description only.
 
 ### Canon Verification Flag — Greenland / Red Hulk Note
-> **Important Canon Check:** In *Secret Wars* (2015) published continuity, **Greenland** (*Planet Hulk* #1–5) is ruled by **the Red King** (a red-skinned, gamma-mutated Baron), with **Steve Rogers**, **Devil Dinosaur**, and **Doc Green** fighting through a gamma-irradiated continent of Hulks. Neighboring **Dystopia** (*Future Imperfect* #1–5) is ruled by **Maestro** (an older evil Hulk). **Red Hulk (Thaddeus Ross) does not rule or star in Greenland in 2015 Battleworld comic canon** (the Red Hulk + dinosaur association comes from *Avengers: Doomsday* movie buzz). Per Gabriel's strict-canon rule, Greenland and Dystopia are split into **Ep 4 (Greenland)** and **Ep 5 (Dystopia)** and narrated strictly from published comic canon with zero fabricated Red Hulk beats.
+> **Important Canon Check:** In *Secret Wars* (2015) published continuity, **Greenland** (*Planet Hulk* #1–5) is ruled by **the Red King** (a red-skinned, gamma-mutated Baron), with **Steve Rogers**, **Devil Dinosaur**, and **Doc Green** fighting through a gamma-irradiated continent of Hulks. Neighboring **Dystopia** (*Future Imperfect* #1–5) is ruled by **Maestro** (an older evil Hulk). **Red Hulk (Thaddeus Ross) does not rule or star in Greenland in 2015 Battleworld comic canon** (the Red Hulk + dinosaur association comes from *Avengers: Doomsday* movie buzz). Per Gabriel's strict-canon rule, Greenland and Dystopia are split into **Ep 09 (Greenland)** and **Ep 10 (Dystopia)** and narrated strictly from published comic canon with zero fabricated Red Hulk beats.
 >
 > **Closest canon fits (Battleworld Lore, PR #56):** There is no Red Hulk domain and no Red Hulk appearance was found on Battleworld. Other versions of Thaddeus Ross appear:
 > - **The Thing in Dystopia:** an orange, rock-bodied Ross who leads the rebels against Maestro (*Future Imperfect* #1–5).
@@ -51,20 +51,20 @@
 References: [Secret Wars 2015 full story](https://www.youtube.com/watch?v=tQ-kClO560I) for the Battleworld episodes (Episodes 07–20), and [Dr. Doom: The complete comic history](https://www.youtube.com/watch?v=Gq0HsTbV2uE) specifically for Episode 1. Studies: [`docs/reference/comics_explained_sw2015_format_study.md`](../../docs/reference/comics_explained_sw2015_format_study.md) and [`docs/reference/comics_explained_doom_history_format_study.md`](../../docs/reference/comics_explained_doom_history_format_study.md). Use the format only; write original narration and use only our own comic captures.
 
 - **Observed format:** Both are long, nearly continuous single-host narrations at about 200–207 words per minute. Secret Wars follows the issues in order, recaps briefly at new issues, and mainly uses wide panel crops with slow pans and zooms. The Doom video follows publication history and names the comics behind each era.
-- **Our adaptation:** Keep the standing rules in Section 2. Narrate in Brian's voice at a planned 150 wpm over orchestral music. Open immediately on a crisis, start Quest #1 right after the hook, and keep each Episode 1 chapter at or under 3 minutes.
-- **Storytelling:** Follow issue order and explain cause and effect. Name the issue or era when starting a new one, and introduce each character in one plain sentence. From the Battleworld episodes, allow one short orientation sentence after the opening crisis. Episode 1 and Episode 2 retain zero story overlap.
+- **Our adaptation:** Keep the standing rules in Section 2. Narrate in Brian's voice at a planned 150 wpm over orchestral music. Open immediately on a crisis, start Quest #1 right after the hook, and keep each origin-episode chapter at or under roughly 6 minutes (longer episodes need longer chapters; the earlier 3-minute cap applied only to the single-episode Ep 1 draft).
+- **Storytelling:** Follow issue order and explain cause and effect. Name the issue or era when starting a new one, and introduce each character in one plain sentence. From the Battleworld episodes, allow one short orientation sentence after the opening crisis. Origin Episodes 1–5, the Side Quest (Ep 06), and Battleworld: How Doom Built It (Ep 07) retain zero story overlap.
 - **Chapter endings:** End each chapter on an unresolved moment from the comics. Cut directly to the next chapter's first panel; no black cards or host commentary. Put chapter markers in the description.
 - **Framing:** Every beat carries `framing`, one of `full_page`, `panel_crop`, `pan`, or `zoom`. Prefer `panel_crop` for dialogue and action, `pan` for wide scenes and the map, and `zoom` for revelations. Use `full_page` only for real establishing splash pages of comic art, never for text-only pages, credits or recap pages, or title pages. Keep faces uncropped and narrate only what the tagged visual shows.
 - **Ending:** Close on the story's own final moment, then use the published Battleworld Map handoff.
 
-**Dependency on unmerged PR #56:** The following content depends on [PR #56](https://github.com/cuztomizer/content-studio/pull/56), which has not been merged. Recheck it if that PR changes:
+**Source dependency (PR #56 — merged):** The following content draws from [PR #56](https://github.com/cuztomizer/content-studio/pull/56), which is merged:
 - Section 2, the Red Hulk and Doc Green canon notes under **Canon Verification Flag — Greenland / Red Hulk Note**.
 - Episode 07 (Battleworld: How Doom Built It), Chapters 1–7, for the Battleworld creation, laws, survivors, and the rise of the Shield.
-- Episodes 3–6, all cold opens, chapter outlines, and continuity notes for the Wastelands, Greenland, Dystopia, and the 2015 Age of Apocalypse.
-- Episode 4 continuity note on Ross as War Machine, and Episode 7 optional detail on Commander Ross.
+- Episodes 08–11, all cold opens, chapter outlines, and continuity notes for the Wastelands, Greenland, Dystopia, and the 2015 Age of Apocalypse.
+- Episode 09 continuity note on Ross as War Machine, and Episode 12 optional detail on Commander Ross.
 - The correction that the Shield rises in *Secret Wars* #6 (Episode 07, Chapter 7, and Episode 16, Chapter 5) and the name **Molecule Man statue** (Episode 07, Chapter 6).
 
-**Battleworld domain source (unmerged PR #56):** Episodes 07–11 use the Battleworld Lore notes in PR #56, `docs/battleworld/` (00 Doom Builds Battleworld, 01 Wastelands, 02 Greenland, 03 Age of Apocalypse, 04 Dystopia, and README). Those notes cite issues only. Every visual taken from them remains **page TBD_PAGE_PASS / capture_needed** until the Marvel Comics App page pass, except the map and other pages independently verified on the box.
+**Battleworld domain source (PR #56 — merged):** Episodes 07–11 use the Battleworld Lore notes in PR #56, `docs/battleworld/` (00 Doom Builds Battleworld, 01 Wastelands, 02 Greenland, 03 Age of Apocalypse, 04 Dystopia, and README). Those notes cite issues only. Every visual taken from them remains **page TBD_PAGE_PASS / capture_needed** until the Marvel Comics App page pass, except the map and other pages independently verified on the box.
 
 ---
 
@@ -80,6 +80,15 @@ Gabriel's re-plan splits the previous Episode 1, Doctor Doom: The Complete Story
 Children's Crusade (2010–12) comes before Secret Wars (2015), so placing the side quest before Battleworld keeps the playlist in order. The side quest is framed as the story of what Doom did years before that final stand.
 
 **Handoff choice:** The origin finale keeps the Beyonders cliffhanger, because that is the moment the Battleworld story continues from. Changing it to a Children's Crusade cliffhanger would break the origin's own ending. Instead, the finale adds one bridge line that frames the side quest as an earlier chapter of Doom's life. The side quest then ends on the Battleworld Map framed on Doomstadt (19), which is the frame Battleworld: How Doom Built It already opens on. The old map handoff beat (old b124) moves from the end of old Ep 1 to the end of the side quest. Nothing about building Battleworld is retold in the origin finale or the side quest.
+
+
+**Runtime target source & interim status (Dec 31, 2026):** Runtime targets come directly from Gabriel in Content Creation Lead's chat on Dec 31, 2026:
+- 1:01 AM: *"Multi episode 20 min or 30min long"*
+- *"I am thinking we can do 2 hours total or 3 hours"*
+- *"it can be longer"*
+- 1:28 AM: *"5 hours long"*
+
+This PR (#62) locks the interim 20–30 min / short-episode split and playlist handoffs so Visuals & Animation can capture Origin Episode 1 immediately. It is superseded by the ~5-hour, 25–40 min/episode expansion in the stacked follow-up PR (`feat/doom-origin-expansion`).
 
 **Runtime status:** Origin Episode 1 meets the 20–30 minute target. Origin Episodes 2–5 have full narration from the verified sources on hand, but they run short of 20 minutes (see each episode). Reaching 20–30 minutes each, and 2–3 hours for the origin series, needs an expansion pass after a Marvel Comics App page read. No scenes were invented to pad runtime.
 

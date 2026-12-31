@@ -8,15 +8,15 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 - **On box:** 2
 
 ## Books of Doom (2005) #6 (10 beats)
-  - **Beat 003** (Cold Open) — old b003 — sections 1–8 request, preserved: `MIDSUMMER_EVE_PANEL — Doom challenging Mephisto's demon hordes on Midsummer's Eve` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 003** (Cold Open) — old b003 — sections 1–8 request, preserved: `MIDSUMMER_EVE_PANEL — Doom challenging Mephisto's demon hordes on Midsummer's Eve` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 012** (Chapter 1: Who Is Doctor Doom?): LATVERIA_CASTLE_PANEL — Castle Doom above the Latverian capital — framing: pan — page: TBD_PAGE_PASS
   - **Beat 013** (Chapter 1: Who Is Doctor Doom?): LATVERIANS_REVERE_PANEL — Latverian citizens gathered beneath Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 016** (Chapter 1: Who Is Doctor Doom?): MIDSUMMER_MEPHISTO_PANEL — Doom facing Mephisto — framing: pan — page: TBD_PAGE_PASS
   - **Beat 082** (Chapter 4: The Monks, the Iron Mask and the King of Latveria): FORTUNOV_DEFEATED_PANEL — Doom confronting King Vladimir in the cathedral — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 083** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b028 — sections 1–8 request, preserved: `CROWN_OF_LATVERIA_PANEL — Doom claiming the throne of Latveria as absolute monarch` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 083** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b028 — sections 1–8 request, preserved: `CROWN_OF_LATVERIA_PANEL — Doom claiming the throne of Latveria as absolute monarch` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 084** (Chapter 4: The Monks, the Iron Mask and the King of Latveria): LIBERATOR_PANEL — Latverians hailing Doom as their new ruler — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 085** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b029 — sections 1–8 request, preserved: `DOOMSTADT_CITIZENS_PANEL — Latverian citizens bowing as Doombots patrol the cobblestone streets` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 087** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b031 — sections 1–8 request, preserved: `MIDSUMMER_BARGAIN_PANEL — Doom striking the annual Midsummer's Eve challenge against Mephisto` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 085** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b029 — sections 1–8 request, preserved: `DOOMSTADT_CITIZENS_PANEL — Latverian citizens bowing as Doombots patrol the cobblestone streets` — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 087** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b031 — sections 1–8 request, preserved: `MIDSUMMER_BARGAIN_PANEL — Doom striking the annual Midsummer's Eve challenge against Mephisto` — framing: pan — page: TBD_PAGE_PASS
   - **Beat 174** (Chapter 7: Doomwar): MIDSUMMER_MEPHISTO_END_PANEL — Doom facing Mephisto's forces — framing: zoom — page: TBD_PAGE_PASS
 
 ## Books of Doom (2005) #1 (19 beats)
@@ -24,20 +24,20 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 020** (Chapter 2: The Romani Boy and Cynthia's Bargain): ZEFIRO_FAMILY_PANEL — Werner, Cynthia, and young Victor together in the camp — framing: pan — page: TBD_PAGE_PASS
   - **Beat 021** (Chapter 2: The Romani Boy and Cynthia's Bargain): PARENTS_SKILLS_PANEL — Werner tending the sick while Cynthia studies her spells — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 022** (Chapter 2: The Romani Boy and Cynthia's Bargain): BARON_SABBAT_PANEL — Baron Vladimir Fortunov and his soldiers looming over the Romani camp — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 023** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b005 — sections 1–8 request, preserved: `CYNTHIA_BARGAIN_PANEL — Cynthia von Doom channeling dark power after her devil's bargain` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 023** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b005 — sections 1–8 request, preserved: `CYNTHIA_BARGAIN_PANEL — Cynthia von Doom channeling dark power after her devil's bargain` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 024** (Chapter 2: The Romani Boy and Cynthia's Bargain): CYNTHIA_ATTACK_PANEL — Cynthia unleashing demonic power on the village — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 025** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b006 — sections 1–8 request, preserved: `CYNTHIA_FALL_PANEL — Cynthia horrified by the slaughter, renouncing the power as she dies` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 025** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b006 — sections 1–8 request, preserved: `CYNTHIA_FALL_PANEL — Cynthia horrified by the slaughter, renouncing the power as she dies` — framing: pan — page: TBD_PAGE_PASS
   - **Beat 026** (Chapter 2: The Romani Boy and Cynthia's Bargain): DEMON_PRICE_PANEL — The demon claiming its price as the village burns — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 027** (Chapter 2: The Romani Boy and Cynthia's Bargain): CYNTHIA_DEATH_PANEL — Cynthia dying in the woods — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 028** (Chapter 2: The Romani Boy and Cynthia's Bargain): VICTOR_DEFIES_ELDERS_PANEL — Young Victor confronting the clan elders — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 029** (Chapter 2: The Romani Boy and Cynthia's Bargain): VICTOR_VALERIA_CHILDHOOD_PANEL — Young Victor and young Valeria together in the camp — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 034** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b010 — sections 1–8 request, preserved: `YOUNG_VICTOR_VOW_PANEL — Young Victor beside Boris and young Valeria swearing revenge` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 035** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b011 — sections 1–8 request, preserved: `CLAN_PERSECUTION_PANEL — The Baron's soldiers harassing the Romani camp while Victor watches in cold fury` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 034** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b010 — sections 1–8 request, preserved: `YOUNG_VICTOR_VOW_PANEL — Young Victor beside Boris and young Valeria swearing revenge` — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 035** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b011 — sections 1–8 request, preserved: `CLAN_PERSECUTION_PANEL — The Baron's soldiers harassing the Romani camp while Victor watches in cold fury` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 037** (Chapter 2: The Romani Boy and Cynthia's Bargain): FREEZE_GRENADE_PANEL — Victor escaping the Baron's soldiers with his freeze grenade — framing: pan — page: TBD_PAGE_PASS
   - **Beat 040** (Chapter 2: The Romani Boy and Cynthia's Bargain): VICTOR_CLAN_LEADER_PANEL — Victor leading his clan — framing: pan — page: TBD_PAGE_PASS
   - **Beat 041** (Chapter 2: The Romani Boy and Cynthia's Bargain): VALERIA_UNEASY_PANEL — Valeria watching Victor study dark magic — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 042** (Chapter 2: The Romani Boy and Cynthia's Bargain): SCHOLARSHIP_OFFER_PANEL — An American officer offering Victor a chance to study in the States — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 043** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b014 — sections 1–8 request, preserved: `LEAVING_LATVERIA_PANEL — Victor leaving Valeria and Latveria behind for State University` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 043** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b014 — sections 1–8 request, preserved: `LEAVING_LATVERIA_PANEL — Victor leaving Valeria and Latveria behind for State University` — framing: pan — page: TBD_PAGE_PASS
   - **Beat 044** (Chapter 2: The Romani Boy and Cynthia's Bargain): VICTOR_DEPARTS_PANEL — Victor leaving Latveria for America — framing: pan — page: TBD_PAGE_PASS
 
 ## Fantastic Four (1961) #5 (11 beats)
@@ -45,11 +45,11 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 006** (Chapter 1: Who Is Doctor Doom?): DOOM_TOWERING_PANEL — Doom towering over his enemies — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 009** (Chapter 1: Who Is Doctor Doom?): TIME_PLATFORM_DOOMBOTS_PANEL — Doom beside his time platform and his robots — framing: pan — page: TBD_PAGE_PASS
   - **Beat 015** (Chapter 1: Who Is Doctor Doom?): DOOM_REED_RIVALS_PANEL — Doom confronting Reed Richards — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 086** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b030 — sections 1–8 request, preserved: `DOOM_VS_REED_FIRST_PANEL — Doom trapping Reed Richards inside Castle Doom's iron chambers` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 088** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b032 — sections 1–8 request, preserved: `FF5_DEBUT_PANEL — Doctor Doom towering over the Fantastic Four in his classic debut` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 086** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b030 — sections 1–8 request, preserved: `DOOM_VS_REED_FIRST_PANEL — Doom trapping Reed Richards inside Castle Doom's iron chambers` — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 088** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b032 — sections 1–8 request, preserved: `FF5_DEBUT_PANEL — Doctor Doom towering over the Fantastic Four in his classic debut` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 089** (Chapter 4: The Monks, the Iron Mask and the King of Latveria): BLACKBEARD_CHEST_PANEL — The Fantastic Four seeking Blackbeard's treasure — framing: pan — page: TBD_PAGE_PASS
   - **Beat 090** (Chapter 4: The Monks, the Iron Mask and the King of Latveria): EMPTY_CHEST_DOOMBOT_PANEL — The empty treasure chest and the Doombot revealed — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 091** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b033 — sections 1–8 request, preserved: `TIME_PLATFORM_PANEL — Doom's time platform crackling with energy inside Castle Doom` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 091** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b033 — sections 1–8 request, preserved: `TIME_PLATFORM_PANEL — Doom's time platform crackling with energy inside Castle Doom` — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 092** (Chapter 4: The Monks, the Iron Mask and the King of Latveria): REED_VOW_PANEL — Reed Richards vowing to hunt Doom — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 093** (Chapter 4: The Monks, the Iron Mask and the King of Latveria): DOOM_ESCAPES_PANEL — The real Doom watching from hiding — framing: panel_crop — page: TBD_PAGE_PASS
 
@@ -57,8 +57,8 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 007** (Chapter 1: Who Is Doctor Doom?): MASK_CLOSEUP_PANEL — Close-up of Doom's iron mask — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 057** (Chapter 3: State University, Reed Richards and the Scar): SMALL_SCAR_PANEL — Victor seeing the scar on his face — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 058** (Chapter 3: State University, Reed Richards and the Scar): VOW_HIDDEN_FACE_PANEL — Victor covering his face — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 075** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b025 — sections 1–8 request, preserved: `HOT_MASK_PANEL — Victor grabbing the glowing white-hot iron mask and pressing it to his face` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 076** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b026 — sections 1–8 request, preserved: `DOOM_REBORN_PANEL — Steam rising from the seared iron mask as Doctor Doom rises` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 075** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b025 — sections 1–8 request, preserved: `HOT_MASK_PANEL — Victor grabbing the glowing white-hot iron mask and pressing it to his face` — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 076** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b026 — sections 1–8 request, preserved: `DOOM_REBORN_PANEL — Steam rising from the seared iron mask as Doctor Doom rises` — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## Fantastic Four (1961) #6 (17 beats)
   - **Beat 008** (Chapter 1: Who Is Doctor Doom?): ARMOR_WEAPONS_PANEL — Doom firing energy blasts from his armor — framing: panel_crop — page: TBD_PAGE_PASS
@@ -67,13 +67,13 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 095** (Chapter 5: Doom vs Namor): NAMOR_INTRO_PANEL — Namor, the Sub-Mariner — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 096** (Chapter 5: Doom vs Namor): NAMOR_DOOM_PANEL — Doom and Namor face to face — framing: pan — page: TBD_PAGE_PASS
   - **Beat 097** (Chapter 5: Doom vs Namor): TWO_MONARCHS_PANEL — Doom and Namor as rival monarchs — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 098** (Chapter 5: Doom vs Namor) — old b034: `NAMOR_ALLIANCE_PANEL — Doom persuading Namor to attack the surface world` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 098** (Chapter 5: Doom vs Namor) — old b034: `NAMOR_ALLIANCE_PANEL — Doom persuading Namor to attack the surface world` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 099** (Chapter 5: Doom vs Namor): DOOM_PROPOSES_PANEL — Doom proposing an alliance to Namor — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 100** (Chapter 5: Doom vs Namor): UNDERSEA_VILLA_PANEL — Doom and Namor in Namor's undersea home — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 101** (Chapter 5: Doom vs Namor) — old b035: `NAMOR_ATTACK_PANEL — Namor attacking the Fantastic Four at the Baxter Building` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 102** (Chapter 5: Doom vs Namor) — old b036: `BAXTER_LAUNCH_PANEL — Baxter Building launched into space as Doom reveals his betrayal` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 101** (Chapter 5: Doom vs Namor) — old b035: `NAMOR_ATTACK_PANEL — Namor attacking the Fantastic Four at the Baxter Building` — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 102** (Chapter 5: Doom vs Namor) — old b036: `BAXTER_LAUNCH_PANEL — Baxter Building launched into space as Doom reveals his betrayal` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 103** (Chapter 5: Doom vs Namor): DOOM_SPACESHIP_PANEL — Doom watching from his spaceship — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 104** (Chapter 5: Doom vs Namor) — old b037: `NAMOR_THROUGH_SPACE_PANEL — Namor leaping through space toward Doom's ship` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 104** (Chapter 5: Doom vs Namor) — old b037: `NAMOR_THROUGH_SPACE_PANEL — Namor leaping through space toward Doom's ship` — framing: pan — page: TBD_PAGE_PASS
   - **Beat 105** (Chapter 5: Doom vs Namor): WATER_TANK_PANEL — Namor drawing strength from the water tank — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 106** (Chapter 5: Doom vs Namor): DOOM_STRANDED_PANEL — Doom stranded on a meteor — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 107** (Chapter 5: Doom vs Namor): BAXTER_RETURNED_PANEL — The Baxter Building returned to Earth — framing: pan — page: TBD_PAGE_PASS
@@ -83,35 +83,35 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 010** (Chapter 1: Who Is Doctor Doom?): DOOM_SORCERY_PANEL — Doom casting a spell — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 011** (Chapter 1: Who Is Doctor Doom?): MAGIC_SCIENCE_PANEL — Doom combining occult ritual with machinery — framing: pan — page: TBD_PAGE_PASS
   - **Beat 038** (Chapter 2: The Romani Boy and Cynthia's Bargain): FAILED_SUMMONING_PANEL — Victor attempting to reach his mother through magic — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 039** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b013 — sections 1–8 request, preserved: `SORCERY_STUDY_PANEL — Victor blending occult rituals with early scientific apparatus` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 039** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b013 — sections 1–8 request, preserved: `SORCERY_STUDY_PANEL — Victor blending occult rituals with early scientific apparatus` — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## Marvel Graphic Novel #27: Emperor Doom (1987) (1 beat)
   - **Beat 017** (Chapter 1: Who Is Doctor Doom?): EMPEROR_DOOM_PANEL — Doom enthroned as Emperor of the Earth — framing: zoom — page: TBD_PAGE_PASS
 
 ## Fantastic Four Annual #2 (1964) (15 beats)
   - **Beat 018** (Chapter 1: Who Is Doctor Doom?): ORIGIN_OPENING_PANEL — Young Victor in the Latverian countryside — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 019** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b004 — sections 1–8 request, preserved: `OPENING_GRAVE_PANEL — Boris leading Doom to a windswept grave in Latveria` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 030** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b007 — sections 1–8 request, preserved: `WERNER_HEALER_PANEL — Werner von Doom summoned by the Baron's soldiers to heal the Baron's wife` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 031** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b008 — sections 1–8 request, preserved: `WERNER_FLIGHT_PANEL — Werner fleeing into the snowy mountains clutching young Victor` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 032** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b009 — sections 1–8 request, preserved: `WERNER_DEATH_PANEL — Werner giving his coat to Victor and freezing to death in the snow` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 019** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b004 — sections 1–8 request, preserved: `OPENING_GRAVE_PANEL — Boris leading Doom to a windswept grave in Latveria` — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 030** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b007 — sections 1–8 request, preserved: `WERNER_HEALER_PANEL — Werner von Doom summoned by the Baron's soldiers to heal the Baron's wife` — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 031** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b008 — sections 1–8 request, preserved: `WERNER_FLIGHT_PANEL — Werner fleeing into the snowy mountains clutching young Victor` — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 032** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b009 — sections 1–8 request, preserved: `WERNER_DEATH_PANEL — Werner giving his coat to Victor and freezing to death in the snow` — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 033** (Chapter 2: The Romani Boy and Cynthia's Bargain): PARENTS_POSSESSIONS_PANEL — Victor gathering his parents' belongings — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 036** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b012 — sections 1–8 request, preserved: `MYSTIC_CHEST_PANEL — Victor opening his mother's hidden chest of occult relics and tomes` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 045** (Chapter 3: State University, Reed Richards and the Scar) — old b015 — sections 1–8 request, preserved: `STATE_U_ARRIVAL_PANEL — Victor von Doom arriving at State University in America` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 047** (Chapter 3: State University, Reed Richards and the Scar) — old b016 — sections 1–8 request, preserved: `MEETING_REED_PANEL — Young Reed Richards offering friendship and examining Victor's notes` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 052** (Chapter 3: State University, Reed Richards and the Scar) — old b018 — sections 1–8 request, preserved: `REED_WARNING_PANEL — Reed pointing out a flaw in Victor's equations while Victor snaps at him` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 055** (Chapter 3: State University, Reed Richards and the Scar) — old b020 — sections 1–8 request, preserved: `LAB_EXPLOSION_PANEL — The machine exploding violently into Victor's face` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 059** (Chapter 3: State University, Reed Richards and the Scar) — old b021 — sections 1–8 request, preserved: `BANDAGED_VICTOR_PANEL — Bandaged Victor expelled from State University, blaming Reed` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 063** (Chapter 3: State University, Reed Richards and the Scar) — old b022 — sections 1–8 request, preserved: `WANDERING_WORLD_PANEL — Victor wandering into the snowy peaks of Tibet` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 070** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b023 — sections 1–8 request, preserved: `TIBET_MONKS_PANEL — Tibetan monks carrying Victor into their mountain monastery` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 074** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b024 — sections 1–8 request, preserved: `FORGING_ARMOR_PANEL — Monks hammering plates of steel armor over blazing coals` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 036** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b012 — sections 1–8 request, preserved: `MYSTIC_CHEST_PANEL — Victor opening his mother's hidden chest of occult relics and tomes` — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 045** (Chapter 3: State University, Reed Richards and the Scar) — old b015 — sections 1–8 request, preserved: `STATE_U_ARRIVAL_PANEL — Victor von Doom arriving at State University in America` — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 047** (Chapter 3: State University, Reed Richards and the Scar) — old b016 — sections 1–8 request, preserved: `MEETING_REED_PANEL — Young Reed Richards offering friendship and examining Victor's notes` — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 052** (Chapter 3: State University, Reed Richards and the Scar) — old b018 — sections 1–8 request, preserved: `REED_WARNING_PANEL — Reed pointing out a flaw in Victor's equations while Victor snaps at him` — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 055** (Chapter 3: State University, Reed Richards and the Scar) — old b020 — sections 1–8 request, preserved: `LAB_EXPLOSION_PANEL — The machine exploding violently into Victor's face` — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 059** (Chapter 3: State University, Reed Richards and the Scar) — old b021 — sections 1–8 request, preserved: `BANDAGED_VICTOR_PANEL — Bandaged Victor expelled from State University, blaming Reed` — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 063** (Chapter 3: State University, Reed Richards and the Scar) — old b022 — sections 1–8 request, preserved: `WANDERING_WORLD_PANEL — Victor wandering into the snowy peaks of Tibet` — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 070** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b023 — sections 1–8 request, preserved: `TIBET_MONKS_PANEL — Tibetan monks carrying Victor into their mountain monastery` — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 074** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b024 — sections 1–8 request, preserved: `FORGING_ARMOR_PANEL — Monks hammering plates of steel armor over blazing coals` — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## Books of Doom (2005) #2 (9 beats)
   - **Beat 046** (Chapter 3: State University, Reed Richards and the Scar): MILITARY_LAB_PANEL — Victor working in the lab provided for his government work — framing: pan — page: TBD_PAGE_PASS
   - **Beat 048** (Chapter 3: State University, Reed Richards and the Scar): REFUSES_ROOMMATE_PANEL — Victor turning away from Reed Richards — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 049** (Chapter 3: State University, Reed Richards and the Scar): BEN_ROOMMATE_PANEL — Ben Grimm with Reed Richards at State University — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 050** (Chapter 3: State University, Reed Richards and the Scar) — old b017 — sections 1–8 request, preserved: `HELL_DEVICE_PANEL — Victor constructing the dimensional transceiver in his dorm room` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 050** (Chapter 3: State University, Reed Richards and the Scar) — old b017 — sections 1–8 request, preserved: `HELL_DEVICE_PANEL — Victor constructing the dimensional transceiver in his dorm room` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 051** (Chapter 3: State University, Reed Richards and the Scar): ROBOTS_TIME_PLATFORM_PANEL — Victor's robots and his prototype time platform — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 053** (Chapter 3: State University, Reed Richards and the Scar) — old b019 — sections 1–8 request, preserved: `MEPHISTO_GLIMPSE_PANEL — The portal opening briefly to Hell as Mephisto notices Victor` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 053** (Chapter 3: State University, Reed Richards and the Scar) — old b019 — sections 1–8 request, preserved: `MEPHISTO_GLIMPSE_PANEL — The portal opening briefly to Hell as Mephisto notices Victor` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 054** (Chapter 3: State University, Reed Richards and the Scar): MEPHISTO_LAIR_PANEL — Victor glimpsing his mother in Mephisto's realm — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 056** (Chapter 3: State University, Reed Richards and the Scar): HOSPITAL_PANEL — Bandaged Victor in a military hospital bed — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 060** (Chapter 3: State University, Reed Richards and the Scar): ESCAPE_BASE_PANEL — Victor's robots destroying his lab as he leaves — framing: pan — page: TBD_PAGE_PASS
@@ -133,7 +133,7 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 
 ## Books of Doom (2005) #5 (5 beats)
   - **Beat 077** (Chapter 4: The Monks, the Iron Mask and the King of Latveria): DOOM_RETURNS_BORIS_PANEL — Armored Doom reunited with Boris — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 078** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b027 — sections 1–8 request, preserved: `LATVERIA_COUP_PANEL — Doom storming Castle Doom and confronting Baron Vladimir Fortunov` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 078** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b027 — sections 1–8 request, preserved: `LATVERIA_COUP_PANEL — Doom storming Castle Doom and confronting Baron Vladimir Fortunov` — framing: pan — page: TBD_PAGE_PASS
   - **Beat 079** (Chapter 4: The Monks, the Iron Mask and the King of Latveria): VALERIA_RETURNS_PANEL — Valeria confronting the armored Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 080** (Chapter 4: The Monks, the Iron Mask and the King of Latveria): VALERIA_PLEADS_PANEL — Valeria pleading with Doom — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 081** (Chapter 4: The Monks, the Iron Mask and the King of Latveria): REVOLT_PANEL — Doom leading rebels and robots against the king's forces — framing: pan — page: TBD_PAGE_PASS

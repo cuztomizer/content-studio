@@ -84,7 +84,7 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 
 ## Fantastic Four (1961) #200 (7 beats)
   - **Beat 058** (Chapter 4: Doom vs the Avengers): DOOM_CLONE_PANEL — Doom lamenting over the death of his clone — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 059** (Chapter 5: The Lost Throne and Kristoff) — old b053: `DOOM_DEFEATED_PANEL — Doom losing his throne to Zorba with the Fantastic Four` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 059** (Chapter 5: The Lost Throne and Kristoff) — old b053: `DOOM_DEFEATED_PANEL — Doom losing his throne to Zorba with the Fantastic Four` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 060** (Chapter 5: The Lost Throne and Kristoff): CLONE_BETRAYAL_PANEL — Doom with the remains of his clone — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 061** (Chapter 5: The Lost Throne and Kristoff): VORTEX_PANEL — Doom's vortex machine creating a tornado against the rebels — framing: pan — page: TBD_PAGE_PASS
   - **Beat 062** (Chapter 5: The Lost Throne and Kristoff): UN_STATUE_PANEL — Doom's statue hypnotizing the United Nations — framing: panel_crop — page: TBD_PAGE_PASS
@@ -92,46 +92,46 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 064** (Chapter 5: The Lost Throne and Kristoff): ZORBA_EPILOGUE_PANEL — Zorba promising democracy for Latveria — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## Fantastic Four (1961) #247 (3 beats)
-  - **Beat 065** (Chapter 5: The Lost Throne and Kristoff) — old b054: `KRISTOFF_MOTHER_PANEL — Kristoff and his mother kneeling before Doom in Latveria` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 066** (Chapter 5: The Lost Throne and Kristoff) — old b055: `MOTHER_KILLED_PANEL — Zorba's Servo-Mech killing Kristoff's mother as Kristoff and Doom look on` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 067** (Chapter 5: The Lost Throne and Kristoff) — old b056: `ZORBA_CONFRONTATION_PANEL — Doom overpowering Prince Zorba inside Castle Doom` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 065** (Chapter 5: The Lost Throne and Kristoff) — old b054: `KRISTOFF_MOTHER_PANEL — Kristoff and his mother kneeling before Doom in Latveria` — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 066** (Chapter 5: The Lost Throne and Kristoff) — old b055: `MOTHER_KILLED_PANEL — Zorba's Servo-Mech killing Kristoff's mother as Kristoff and Doom look on` — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 067** (Chapter 5: The Lost Throne and Kristoff) — old b056: `ZORBA_CONFRONTATION_PANEL — Doom overpowering Prince Zorba inside Castle Doom` — framing: zoom — page: TBD_PAGE_PASS
 
 ## Fantastic Four (1961) #258 (2 beats)
-  - **Beat 068** (Chapter 5: The Lost Throne and Kristoff) — old b057: `KRISTOFF_WARD_PANEL — Kristoff beside Doom as Doom's ward in Latveria` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 068** (Chapter 5: The Lost Throne and Kristoff) — old b057: `KRISTOFF_WARD_PANEL — Kristoff beside Doom as Doom's ward in Latveria` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 069** (Chapter 5: The Lost Throne and Kristoff): KRISTOFF_PANEL — Doom with the young Kristoff — framing: zoom — page: TBD_PAGE_PASS
 
 ## Marvel Super Heroes Secret Wars (1984) #1 (4 beats)
-  - **Beat 070** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b058: `BEYONDER_SUMMON_PANEL — Heroes and villains transported to the original Battleworld as the Beyonder speaks` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 070** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b058: `BEYONDER_SUMMON_PANEL — Heroes and villains transported to the original Battleworld as the Beyonder speaks` — framing: pan — page: TBD_PAGE_PASS
   - **Beat 071** (Chapter 6: Secret Wars — Doom Steals Godhood): BEYONDER_COMMAND_PANEL — The Beyonder addressing the heroes and villains — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 072** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b059: `GODS_ARE_INSECTS_PANEL — Doom halting the villains' brawl and flying out alone toward the Beyonder` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 073** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b060: `KANG_SHOOTS_DOOM_PANEL — Kang firing on Doom's jet and blasting it out of the sky` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 072** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b059: `GODS_ARE_INSECTS_PANEL — Doom halting the villains' brawl and flying out alone toward the Beyonder` — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 073** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b060: `KANG_SHOOTS_DOOM_PANEL — Kang firing on Doom's jet and blasting it out of the sky` — framing: zoom — page: TBD_PAGE_PASS
 
 ## Marvel Super Heroes Secret Wars (1984) #2 (2 beats)
-  - **Beat 074** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b061: `CAP_HAND_REFUSED_PANEL — Captain America offering Doom a helping hand as Doom slaps it away` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 074** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b061: `CAP_HAND_REFUSED_PANEL — Captain America offering Doom a helping hand as Doom slaps it away` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 075** (Chapter 6: Secret Wars — Doom Steals Godhood): DOOM_VOWS_PANEL — Doom rejecting Captain America's offered hand — framing: zoom — page: TBD_PAGE_PASS
 
 ## Marvel Super Heroes Secret Wars (1984) #4 (1 beat)
-  - **Beat 076** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b062: `ULTRON_KILLS_KANG_PANEL — Doom reprogramming Ultron and ordering him to vaporize Kang` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 076** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b062: `ULTRON_KILLS_KANG_PANEL — Doom reprogramming Ultron and ordering him to vaporize Kang` — framing: pan — page: TBD_PAGE_PASS
 
 ## Marvel Super Heroes Secret Wars (1984) #10 (7 beats)
   - **Beat 077** (Chapter 6: Secret Wars — Doom Steals Godhood): GALACTUS_POWER_PANEL — Doom absorbing the Power Cosmic from Galactus — framing: pan — page: TBD_PAGE_PASS
   - **Beat 078** (Chapter 6: Secret Wars — Doom Steals Godhood): DOOM_SENSES_PANEL — Doom overwhelmed by the Power Cosmic — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 079** (Chapter 6: Secret Wars — Doom Steals Godhood): DOOM_PONDERS_PANEL — Doom considering his next move — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 080** (Chapter 6: Secret Wars — Doom Steals Godhood): DOOM_SEEKS_BEYONDER_PANEL — Doom setting out to confront the Beyonder — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 081** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b063: `STEALING_BEYONDER_POWER_PANEL — Doom siphoning Galactus's Power Cosmic and stealing the Beyonder's omnipotence` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 081** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b063: `STEALING_BEYONDER_POWER_PANEL — Doom siphoning Galactus's Power Cosmic and stealing the Beyonder's omnipotence` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 082** (Chapter 6: Secret Wars — Doom Steals Godhood): DOOM_ATTACKS_BEYONDER_PANEL — Doom attacking the Beyonder — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 083** (Chapter 6: Secret Wars — Doom Steals Godhood): DOOM_RETURNS_PANEL — Doom returning and declaring himself supreme — framing: zoom — page: TBD_PAGE_PASS
 
 ## Marvel Super Heroes Secret Wars (1984) #11 (5 beats)
-  - **Beat 084** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b065: `GOD_DOOM_1984_PANEL — Healed-face Doom holding ultimate power and wiping out the attacking heroes` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 084** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b065: `GOD_DOOM_1984_PANEL — Healed-face Doom holding ultimate power and wiping out the attacking heroes` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 085** (Chapter 6: Secret Wars — Doom Steals Godhood): XAVIER_MOLECULE_MAN_PANEL — Professor X probing Doom as Doom helps the Molecule Man — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 086** (Chapter 6: Secret Wars — Doom Steals Godhood): DOOM_TOWER_PANEL — Doom addressing the heroes and villains from his tower — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 087** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b064: `DOOM_RESURRECTS_KANG_PANEL — Omnipotent Doom resurrecting Kang and restoring Molecule Man's full power` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 087** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b064: `DOOM_RESURRECTS_KANG_PANEL — Omnipotent Doom resurrecting Kang and restoring Molecule Man's full power` — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 088** (Chapter 6: Secret Wars — Doom Steals Godhood): HEROES_VOTE_PANEL — The heroes voting to fight Doom — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## Marvel Super Heroes Secret Wars (1984) #12 (3 beats)
   - **Beat 089** (Chapter 6: Secret Wars — Doom Steals Godhood): KLAW_BEYONDER_PANEL — The Beyonder hidden within Klaw — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 090** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b066: `KLAW_TRICK_PANEL — The Beyonder hiding inside Klaw manipulating Doom and reclaiming his power` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 090** (Chapter 6: Secret Wars — Doom Steals Godhood) — old b066: `KLAW_TRICK_PANEL — The Beyonder hiding inside Klaw manipulating Doom and reclaiming his power` — framing: pan — page: TBD_PAGE_PASS
   - **Beat 091** (Chapter 6: Secret Wars — Doom Steals Godhood): DOOM_SCARRED_RETURN_PANEL — Doom returned to Earth, scarred again — framing: zoom — page: TBD_PAGE_PASS
 
 ## Fantastic Four (1961) #288 (5 beats)
@@ -145,13 +145,13 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 093** (Chapter 7: Secret Wars II — Reed Pleads for Doom): MCARTHUR_DOOM_PANEL — Doom in the body of Norm McArthur — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## Marvel Graphic Novel #27: Emperor Doom (1987) (8 beats)
-  - **Beat 098** (Chapter 8: Emperor Doom) — old b067: `PSYCHO_PRISM_PANEL — Doom showing Namor the Psycho-Prism` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 099** (Chapter 8: Emperor Doom) — old b068: `PURPLE_MAN_PANEL — Doom unmasked before the imprisoned Purple Man` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 100** (Chapter 8: Emperor Doom) — old b069: `ACTIVATION_PANEL — Doom activating the giant Psycho-Prism before the Avengers` — framing: zoom — page: TBD_PAGE_PASS — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 101** (Chapter 8: Emperor Doom) — old b070: `UN_PANEL — Doom addressing world leaders at the United Nations` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 102** (Chapter 8: Emperor Doom) — old b071: `WONDER_MAN_PANEL — Wonder Man emerging to discover Doom's rule` — framing: pan — page: TBD_PAGE_PASS — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 103** (Chapter 8: Emperor Doom) — old b072: `NAMOR_DESTROYS_PRISM_PANEL — Namor destroying the Psycho-Prism` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 104** (Chapter 8: Emperor Doom) — old b073: `AVENGERS_AFTERMATH_PANEL — The Avengers discussing the world after Doom's Psycho-Prism is destroyed` — framing: panel_crop — page: TBD_PAGE_PASS — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 098** (Chapter 8: Emperor Doom) — old b067: `PSYCHO_PRISM_PANEL — Doom showing Namor the Psycho-Prism` — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 099** (Chapter 8: Emperor Doom) — old b068: `PURPLE_MAN_PANEL — Doom unmasked before the imprisoned Purple Man` — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 100** (Chapter 8: Emperor Doom) — old b069: `ACTIVATION_PANEL — Doom activating the giant Psycho-Prism before the Avengers` — framing: zoom — page: TBD_PAGE_PASS
+  - **Beat 101** (Chapter 8: Emperor Doom) — old b070: `UN_PANEL — Doom addressing world leaders at the United Nations` — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 102** (Chapter 8: Emperor Doom) — old b071: `WONDER_MAN_PANEL — Wonder Man emerging to discover Doom's rule` — framing: pan — page: TBD_PAGE_PASS
+  - **Beat 103** (Chapter 8: Emperor Doom) — old b072: `NAMOR_DESTROYS_PRISM_PANEL — Namor destroying the Psycho-Prism` — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Beat 104** (Chapter 8: Emperor Doom) — old b073: `AVENGERS_AFTERMATH_PANEL — The Avengers discussing the world after Doom's Psycho-Prism is destroyed` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 105** (Chapter 8: Emperor Doom): DOOM_ALONE_PANEL — Doom alone after the fall of his empire — framing: zoom — page: TBD_PAGE_PASS
 
 ## Fantastic Four (1998) #54 (1 beat)

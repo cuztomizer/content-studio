@@ -39,7 +39,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 0.0,
+      "start_sec": 0,
       "end_sec": 7.2,
       "source_beat": null
     },
@@ -69,7 +69,7 @@
         "capture_needed": true
       },
       "start_sec": 7.2,
-      "end_sec": 16.0,
+      "end_sec": 16,
       "source_beat": null
     },
     {
@@ -97,7 +97,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 16.0,
+      "start_sec": 16,
       "end_sec": 20.8,
       "source_beat": null
     },
@@ -214,7 +214,7 @@
         "capture_needed": true
       },
       "start_sec": 61.2,
-      "end_sec": 66.0,
+      "end_sec": 66,
       "source_beat": null
     },
     {
@@ -242,8 +242,8 @@
         "capture_needed": true
       },
       "framing": "panel_crop",
-      "start_sec": 66.0,
-      "end_sec": 78.0,
+      "start_sec": 66,
+      "end_sec": 78,
       "source_beat": "b082"
     },
     {
@@ -271,8 +271,8 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 78.0,
-      "end_sec": 82.0,
+      "start_sec": 78,
+      "end_sec": 82,
       "source_beat": null
     },
     {
@@ -300,7 +300,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 82.0,
+      "start_sec": 82,
       "end_sec": 86.4,
       "source_beat": null
     },
@@ -533,7 +533,7 @@
       },
       "framing": "panel_crop",
       "start_sec": 150.4,
-      "end_sec": 166.0,
+      "end_sec": 166,
       "source_beat": "b085"
     },
     {
@@ -561,7 +561,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 166.0,
+      "start_sec": 166,
       "end_sec": 174.4,
       "source_beat": null
     },
@@ -707,7 +707,7 @@
         "capture_needed": true
       },
       "start_sec": 213.6,
-      "end_sec": 224.0,
+      "end_sec": 224,
       "source_beat": null
     },
     {
@@ -735,7 +735,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 224.0,
+      "start_sec": 224,
       "end_sec": 235.2,
       "source_beat": null
     },
@@ -881,7 +881,7 @@
         "capture_needed": true
       },
       "start_sec": 272.4,
-      "end_sec": 280.0,
+      "end_sec": 280,
       "source_beat": null
     },
     {
@@ -909,7 +909,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 280.0,
+      "start_sec": 280,
       "end_sec": 291.2,
       "source_beat": null
     },
@@ -1084,7 +1084,7 @@
       },
       "framing": "zoom",
       "start_sec": 338.8,
-      "end_sec": 350.0,
+      "end_sec": 350,
       "source_beat": "b100"
     },
     {
@@ -1112,7 +1112,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 350.0,
+      "start_sec": 350,
       "end_sec": 361.2,
       "source_beat": null
     },
@@ -1316,7 +1316,7 @@
         "capture_needed": true
       },
       "start_sec": 417.6,
-      "end_sec": 424.0,
+      "end_sec": 424,
       "source_beat": null
     },
     {
@@ -1344,8 +1344,8 @@
         "capture_needed": true
       },
       "framing": "panel_crop",
-      "start_sec": 424.0,
-      "end_sec": 436.0,
+      "start_sec": 424,
+      "end_sec": 436,
       "source_beat": "b103"
     },
     {
@@ -1373,7 +1373,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 436.0,
+      "start_sec": 436,
       "end_sec": 448.8,
       "source_beat": null
     },
@@ -1382,7 +1382,7 @@
       "chapter": "Chapter 5: The Silver Surfer's Power Cosmic",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Four years later, in Fantastic Four issue fifty-seven, Doom found a far greater prize: the Silver Surfer, herald of Galactus. Doom welcomed him warmly and asked for a demonstration of cosmic power.",
+      "text": "In nineteen sixty-six, in Fantastic Four issue fifty-seven, Doom found a far greater prize: the Silver Surfer, herald of Galactus. Doom welcomed him warmly and asked for a demonstration of cosmic power.",
       "word_count": 32,
       "issue": "Fantastic Four (1961) #57",
       "page": "TBD_PAGE_PASS",
@@ -1390,7 +1390,7 @@
       "asset_path": null,
       "capture_needed": true,
       "beat_id": "b048",
-      "spoken": "Four years later, in Fantastic Four issue fifty-seven, Doom found a far greater prize: the Silver Surfer, herald of Galactus. Doom welcomed him warmly and asked for a demonstration of cosmic power.",
+      "spoken": "In nineteen sixty-six, in Fantastic Four issue fifty-seven, Doom found a far greater prize: the Silver Surfer, herald of Galactus. Doom welcomed him warmly and asked for a demonstration of cosmic power.",
       "tts_audio": "audio/beat_048.mp3",
       "visual": {
         "kind": "comic_panel",
@@ -1548,7 +1548,7 @@
         "capture_needed": true
       },
       "start_sec": 494.8,
-      "end_sec": 500.0,
+      "end_sec": 500,
       "source_beat": null
     },
     {
@@ -1576,8 +1576,8 @@
         "capture_needed": true
       },
       "framing": "pan",
-      "start_sec": 500.0,
-      "end_sec": 510.0,
+      "start_sec": 500,
+      "end_sec": 510,
       "source_beat": "b041"
     },
     {
@@ -1605,7 +1605,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 510.0,
+      "start_sec": 510,
       "end_sec": 519.6,
       "source_beat": null
     },
