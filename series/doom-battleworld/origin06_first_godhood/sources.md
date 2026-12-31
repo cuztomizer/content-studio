@@ -12,11 +12,11 @@ Every scene in Origin Episode 6 is verified against published Marvel Comics cont
 - **Fantastic Four (1961) #287–288 (Secret Wars II):** Marvel Database — Norman McArthur body-swap, Doom summoning the Beyonder, Reed Richards pleading for Doom's life, Beyonder restoring Doom's original body.
 
 ## Legacy Capture Replacements
-- Old b042 → b018: original scene unavailable. Rewritten for *Fantastic Four (1961) #60*, page 21: BOTTOM_MIDDLE_AND_BOTTOM_RIGHT_PANELS — Middle-right panel shows the Thing falling free; bottom panels show the Fantastic Four watching the empty surfboard return toward the castle. Image checked on box.
-- Old b061 → b027: original scene unavailable. Rewritten for *Marvel Super Heroes Secret Wars (1984) #1*, page 21: MIDDLE_PANEL — Captain America leads the heroes as they react to the downed ship and set off to inspect the debris. Image checked on box.
+- Old b042 → b015: original scene unavailable. Rewritten for *Fantastic Four (1961) #60*, page 21: BOTTOM_MIDDLE_AND_BOTTOM_RIGHT_PANELS — Middle-right panel shows the Thing falling free; bottom panels show the Fantastic Four watching the empty surfboard return toward the castle. Image checked on box.
+- Old b061 → b023: original scene unavailable. Rewritten for *Marvel Super Heroes Secret Wars (1984) #1*, page 21: MIDDLE_PANEL — Captain America leads the heroes as they react to the downed ship and set off to inspect the debris. Image checked on box.
 
 ## Capture Lock
-- Captured pages are listed in capture_list.md. The box capture map had no page or file for old beats 026, 029, and 033; old b026 and old b033 were cut as duplicates, and old b029 is locked to Secret Wars (1984) #4, page 13.
+- Captured pages are listed in capture_list.md. The box capture map had no page or file for old beats 026, 029, and 033; old b025 and old b033 were cut as duplicates, and old b029 is locked to Secret Wars (1984) #4, page 13.
 - Page-read logs copied into series/doom-battleworld/page_reads/: Secret Wars (1984) #10–12 and Fantastic Four (1961) #57–60 and #287–288.
 - The Fantastic Four (1961) #60 page log is now on the box.
 - The unsupported Secret Wars (1984) #7 beat was cut.
