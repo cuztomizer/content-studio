@@ -105,8 +105,8 @@ All 31 capture requests in sections 1–8 are preserved.
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
 - **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 959
-- **On-box verified / locked pages:** 314 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
-- **Total beats still needing Marvel Comics App capture:** 645 (0 in sections 1–8 + 645 across 80 issue sections below)
+- **On-box verified / locked pages:** 399 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
+- **Total beats still needing Marvel Comics App capture:** 560 (0 in sections 1–8 + 560 across remaining issue sections below)
 - **Ep 1 continuity lock:** All 31 requests in sections 1–8 above remain untouched and unrenumbered.
 
 ### Capture Summary by Episode
@@ -115,7 +115,7 @@ All 31 capture requests in sections 1–8 are preserved.
 |---|---|---|---|---|---|
 | 01 | Origin Episode 1 | fully narrated | 175 | 175 | 0 |
 | 02 | Origin Episode 2 | fully narrated | 108 | 7 | 101 |
-| 03 | Origin Episode 3 | fully narrated | 95 | 10 | 85 |
+| 03 | Origin Episode 3 | fully narrated | 95 | 95 | 0 |
 | 04 | Origin Episode 4 | fully narrated | 108 | 0 | 108 |
 | 05 | Origin Episode 5 | fully narrated | 82 | 12 | 70 |
 | 06 | Origin Episode 6 | fully narrated | 63 | 15 | 48 |
@@ -512,111 +512,6 @@ All 31 capture requests in sections 1–8 are preserved.
 ## 73. Iron Man (1968) #149 (16 beats)
 - **Search on marvelcomicsapp.com:** Iron Man (1968) #149
   - **Origin Episode 2, Beat 108** (Handoff to Origin Episode 3) — new: TIME_PLATFORM_CAMELOT_PANEL — Doctor Doom and Iron Man hurled backward through time toward Camelot — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 003** (Cold Open) — new: BOTTOM_PANEL — Doom's time platform sparking in the shadows of Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 004** (Chapter 1: Doomquest — The Trap in Latveria) — new: STARK_SHIP_PANEL — Iron Man intercepting mercenaries on a Stark International cargo ship — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 005** (Chapter 1: Doomquest — The Trap in Latveria) — new: BOARDROOM_PANEL — Tony Stark confronting plant chief Zurrow in a Stark International boardroom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 006** (Chapter 1: Doomquest — The Trap in Latveria) — new: ARMOR_LAUNCH_PANEL — Iron Man launching over the Atlantic toward Eastern Europe — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 007** (Chapter 1: Doomquest — The Trap in Latveria) — new: DOOMSTADT_OUTSKIRTS_PANEL — Latverian villagers watching Iron Man streak above Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 009** (Chapter 1: Doomquest — The Trap in Latveria) — new: CASTLE_INFILTRATION_PANEL — Iron Man breaching Castle Doom's automated defenses — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 010** (Chapter 1: Doomquest — The Trap in Latveria) — new: DOOMBOT_SENTRY_PANEL — Iron Man smashing through Castle Doom's laser turrets and armored sentries — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 011** (Chapter 1: Doomquest — The Trap in Latveria) — new: DOOM_MONOLOGUE_PANEL — Doom turning slowly from his console with cold disdain — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 012** (Chapter 1: Doomquest — The Trap in Latveria) — new: DOOM_LAB_PANEL — Doctor Doom calibrating his time platform as Iron Man lands behind him — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 013** (Chapter 1: Doomquest — The Trap in Latveria) — new: REPULSOR_CLASH_PANEL — Iron Man and Doctor Doom trading repulsor and gauntlet blasts across the lab — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 014** (Chapter 1: Doomquest — The Trap in Latveria) — new: HAUPTMANN_PANEL — Doom's lieutenant Hauptmann stepping secretly toward the time platform controls — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 015** (Chapter 1: Doomquest — The Trap in Latveria) — new: HAUPTMANN_FLASHBACK_PANEL — Hauptmann gripping the heavy lever with bitter hatred in his eyes — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 017** (Chapter 1: Doomquest — The Trap in Latveria) — new: SMASHED_CONTROLS_PANEL — Hauptmann laughing over the burning ruins of the time platform — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 018** (Chapter 1: Doomquest — The Trap in Latveria) — new: TEMPORAL_VORTEX_PANEL — Iron Man and Doctor Doom spinning helplessly through a blinding tunnel of fractured time — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 019** (Chapter 1: Doomquest — The Trap in Latveria) — new: ZURROW_FIRING_PANEL — Tony Stark confronting Zurrow with the shipping logs to Latveria — framing: panel_crop — page: TBD_PAGE_PASS
-
-## 74. Iron Man (1968) #150 (29 beats)
-- **Search on marvelcomicsapp.com:** Iron Man (1968) #150
-  - **Origin Episode 3, Beat 001** (Cold Open) — new: TOP_PANEL — Doctor Doom and Iron Man clashing in armored flight above medieval Camelot — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 002** (Cold Open) — new: MID_PANEL — Morgan le Fay raising a glowing shard of Excalibur over skeletal warriors — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 020** (Chapter 2: King Arthur's Camelot) — new: KNIGHTS_AMBUSH_PANEL — Knights of the Round Table surrounding Iron Man and Doctor Doom in a misty forest — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 021** (Chapter 2: King Arthur's Camelot) — new: MEDIEVAL_SKIRMISH_PANEL — Doom firing a warning blast that knocks a charging knight's lance aside — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 022** (Chapter 2: King Arthur's Camelot) — new: CAMELOT_APPROACH_PANEL — The stone towers of Camelot rising above green rolling hills — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 023** (Chapter 2: King Arthur's Camelot) — new: ARMOR_POWER_GAUGE_PANEL — Inside Iron Man's helmet display showing power cells dropping with no way to recharge — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 024** (Chapter 2: King Arthur's Camelot) — new: GUINEVERE_COURT_PANEL — Queen Guinevere and the lords of Camelot whispering as Doom towers in the hall — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 026** (Chapter 2: King Arthur's Camelot) — new: ARTHUR_COURT_PANEL — King Arthur studying the two metal-clad strangers in his great hall — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 027** (Chapter 2: King Arthur's Camelot) — new: STARK_WORKSHOP_PANEL — Tony Stark inspecting medieval iron tools inside Camelot's courtyard — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 028** (Chapter 2: King Arthur's Camelot) — new: ARTHUR_DINNER_PANEL — King Arthur questioning Stark about the green-cloaked stranger who vanished — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 029** (Chapter 2: King Arthur's Camelot) — new: DOOM_SLIPS_AWAY_PANEL — Doctor Doom vanishing from Camelot's courtyard under cover of night — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 031** (Chapter 2: King Arthur's Camelot) — new: MORGAN_TOME_PANEL — Morgan le Fay displaying an ancient grimoire of necromancy to Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 032** (Chapter 2: King Arthur's Camelot) — new: MORGAN_CASTLE_PANEL — Doom striding into Morgan le Fay's candlelit hall of dark sorcery — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 033** (Chapter 2: King Arthur's Camelot) — new: MORGAN_SMILE_PANEL — Morgan le Fay smiling coldly as emerald light dances across her palms — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 034** (Chapter 2: King Arthur's Camelot) — new: EXCALIBUR_SHARD_PANEL — Morgan le Fay holding up a glowing metallic sliver broken from Excalibur — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 035** (Chapter 3: Morgan le Fay's Undead War) — new: UNDEAD_ARMY_RISING_PANEL — Skeletal warriors climbing from the mist behind Doctor Doom — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 036** (Chapter 3: Morgan le Fay's Undead War) — new: SIEGE_OF_CAMELOT_PANEL — Iron Man and King Arthur's knights defending the battlements against undead riders — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 037** (Chapter 3: Morgan le Fay's Undead War) — new: SKELETON_HORDE_PANEL — Undead warriors climbing over Camelot's stone ramparts — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 038** (Chapter 3: Morgan le Fay's Undead War) — new: STARK_SCAN_PANEL — Iron Man's helmet sensors locking onto the mystic energy radiating from Doom's cloak — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 039** (Chapter 3: Morgan le Fay's Undead War) — new: DOOM_ARTHUR_DUEL_PANEL — Doctor Doom firing an emerald energy arc that clashes against Arthur's Excalibur — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 040** (Chapter 3: Morgan le Fay's Undead War) — new: STARK_DIVE_PANEL — Iron Man diving through skeletal arrows toward Morgan's dark focus — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 043** (Chapter 3: Morgan le Fay's Undead War) — new: MORGAN_FLEES_PANEL — Morgan le Fay vanishing into astral smoke as her fortress shakes — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 044** (Chapter 3: Morgan le Fay's Undead War) — new: FORGE_TRUCE_PANEL — Doom and Tony Stark working side by side in Camelot's smithy with glowing armor circuits — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 045** (Chapter 3: Morgan le Fay's Undead War) — new: TENSE_SMITHY_PANEL — Doom and Iron Man wiring glowing conduits together while watching each other warily — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 046** (Chapter 3: Morgan le Fay's Undead War) — new: ARTHUR_FAREWELL_PANEL — King Arthur raising Excalibur in salute as the temporal flash engulfs both armored men — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 047** (Chapter 3: Morgan le Fay's Undead War) — new: RETURN_VOW_PANEL — Doom glaring at Iron Man back in the present day, swearing future vengeance — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 048** (Chapter 3: Morgan le Fay's Undead War) — new: CAMELOT_NIGHT_WATCH_PANEL — King Arthur's guards sounding the horn as mist rolls across the valley — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 091** (Chapter 7: The Armor and the Ego — Why Doom Never Forgives) — new: DOOM_THRONE_REFLECTION_PANEL — Doom seated alone in Castle Doom examining his scarred gauntlets — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 092** (Chapter 7: The Armor and the Ego — Why Doom Never Forgives) — new: DOOM_MASK_REFLECTION_PANEL — Close-up of Doctor Doom's iron mask reflecting Castle Doom's torchlight — framing: zoom — page: TBD_PAGE_PASS
-
-## 75. Iron Man (1968) #249 (5 beats)
-- **Search on marvelcomicsapp.com:** Iron Man (1968) #249
-  - **Origin Episode 3, Beat 050** (Chapter 4: Recurring Knightmare — The Year 2093) — new: STARK_LAB_RAID_PANEL — Doctor Doom storming Stark's facility to seize the second artifact — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 051** (Chapter 4: Recurring Knightmare — The Year 2093) — new: DOOM_ARTIFACT_EXAM_PANEL — Doom holding the glowing metallic relic in Castle Doom's laboratory — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 052** (Chapter 4: Recurring Knightmare — The Year 2093) — new: STARK_DEFENSE_PANEL — Iron Man intercepting Doom's assault force outside Stark Enterprises — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 053** (Chapter 4: Recurring Knightmare — The Year 2093) — new: ARTIFACTS_FUSE_PANEL — Both relics colliding in a blinding vortex of emerald and gold light — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 069** (Chapter 4: Recurring Knightmare — The Year 2093) — new: STARK_ARTIFACT_SCAN_PANEL — Tony Stark running holographic diagnostics on the glowing Arthurian artifact — framing: panel_crop — page: TBD_PAGE_PASS
-
-## 76. Iron Man (1968) #250 (12 beats)
-- **Search on marvelcomicsapp.com:** Iron Man (1968) #250
-  - **Origin Episode 3, Beat 054** (Chapter 4: Recurring Knightmare — The Year 2093) — new: FUTURE_CAMELOT_2093_PANEL — Towering futuristic spires rising over a high-tech New Camelot in 2093 — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 056** (Chapter 4: Recurring Knightmare — The Year 2093) — new: MERLIN_EXPLAINS_PANEL — Merlin gesturing toward the boy king as Iron Man listens and Doom turns away — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 057** (Chapter 4: Recurring Knightmare — The Year 2093) — new: ORBITAL_STRIKE_PANEL — Crimson energy beams lancing down from orbit onto New Camelot's towers — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 058** (Chapter 4: Recurring Knightmare — The Year 2093) — new: DOOM_WALKS_OUT_PANEL — Doom turning his emerald cloak on Merlin and striding out into the futuristic city — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 059** (Chapter 4: Recurring Knightmare — The Year 2093) — new: FAILED_TIME_MACHINE_PANEL — Doom smashing a smoking future time circuit in frustration — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 060** (Chapter 4: Recurring Knightmare — The Year 2093) — new: UNDERGROUND_LAKE_PANEL — Doom descending beneath concrete pillars into the dark subterranean pool of the Lady of the Lake — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 061** (Chapter 4: Recurring Knightmare — The Year 2093) — new: DOOM_UNWORTHY_PANEL — Doom's armored fingers straining in fury as Excalibur refuses to budge — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 063** (Chapter 4: Recurring Knightmare — The Year 2093) — new: OLD_DOOM_ANDROS_PANEL — An elderly, withered Doctor Doom conferring with armored Andros Stark — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 064** (Chapter 4: Recurring Knightmare — The Year 2093) — new: TWO_DOOMS_FACEOFF_PANEL — Present-day Doom towering over his hunched, bitter future counterpart — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 065** (Chapter 4: Recurring Knightmare — The Year 2093) — new: ANDROS_STARK_ATTACK_PANEL — Future Iron Man Andros Stark firing heavy plasma cannons at Tony Stark — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 067** (Chapter 4: Recurring Knightmare — The Year 2093) — new: EXCALIBUR_IRON_MAN_PANEL — Iron Man deflecting Andros Stark's lethal blast with the blazing blade of Excalibur — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 068** (Chapter 4: Recurring Knightmare — The Year 2093) — new: MEMORY_WIPE_PANEL — Doom and Tony Stark waking back in the present with no recollection of 2093 — framing: pan — page: TBD_PAGE_PASS
-
-## 77. Iron Man: Legacy of Doom (2008) #1 (5 beats)
-- **Search on marvelcomicsapp.com:** Iron Man: Legacy of Doom (2008) #1
-  - **Origin Episode 3, Beat 070** (Chapter 5: Legacy of Doom — The Forgotten Circuit) — new: MARK_VIII_DISPOSAL_PANEL — Tony Stark inspecting an outdated Mark VIII armor and finding an auto-save circuit — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 071** (Chapter 5: Legacy of Doom — The Forgotten Circuit) — new: FLASHBACK_DOOM_BATTLE_PANEL — Holographic playback showing Iron Man and Doom battling in the forgotten mission — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 072** (Chapter 5: Legacy of Doom — The Forgotten Circuit) — new: STARK_PLAYBACK_PANEL — Tony Stark staring grimly at holographic footage of New Camelot and Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 073** (Chapter 5: Legacy of Doom — The Forgotten Circuit) — new: DOOM_FLASHBACK_PANEL — Flashback panel of Iron Man and Doctor Doom clashing in an earlier lost skirmish — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 074** (Chapter 5: Legacy of Doom — The Forgotten Circuit) — new: DOOM_CASTLE_RESEARCH_PANEL — Doctor Doom studying Arthurian manuscripts inside Castle Doom — framing: panel_crop — page: TBD_PAGE_PASS
-
-## 78. Iron Man: Legacy of Doom (2008) #2 (6 beats)
-- **Search on marvelcomicsapp.com:** Iron Man: Legacy of Doom (2008) #2
-  - **Origin Episode 3, Beat 075** (Chapter 5: Legacy of Doom — The Forgotten Circuit) — new: MORGAN_DEFIANT_PANEL — Morgan le Fay glaring at Doom from behind her mystical restraints — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 076** (Chapter 5: Legacy of Doom — The Forgotten Circuit) — new: MORGAN_PRISON_PANEL — Doctor Doom confronting an imprisoned Morgan le Fay with a glowing shard of Excalibur — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 077** (Chapter 5: Legacy of Doom — The Forgotten Circuit) — new: PENDRAGON_RITUAL_PANEL — Morgan le Fay forced to channel emerald fire into the broken metal shard — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 078** (Chapter 5: Legacy of Doom — The Forgotten Circuit) — new: DOOM_CLAIMS_EXCALIBUR_PANEL — Doctor Doom raising the blazing mystical blade overhead — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 079** (Chapter 5: Legacy of Doom — The Forgotten Circuit) — new: EXCALIBUR_ENERGY_PANEL — Emerald and golden lightning crackling along the reforged blade in Doom's grip — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 080** (Chapter 5: Legacy of Doom — The Forgotten Circuit) — new: SCABBARD_HUNT_PANEL — Doom consulting glowing mystic charts to locate Excalibur's lost scabbard — framing: panel_crop — page: TBD_PAGE_PASS
-
-## 79. Iron Man: Legacy of Doom (2008) #3 (3 beats)
-- **Search on marvelcomicsapp.com:** Iron Man: Legacy of Doom (2008) #3
-  - **Origin Episode 3, Beat 081** (Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap) — new: EXCALIBUR_DOOM_VS_STARK_PANEL — Excalibur-empowered Doom slicing through Iron Man's repulsor shields — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 082** (Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap) — new: MERLIN_HOLOGRAM_PANEL — A spectral projection of Merlin appearing before Tony Stark as his armor recharges — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 083** (Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap) — new: SCABBARD_FUSION_PANEL — Mystical light fusing Excalibur's scabbard directly into Iron Man's armor — framing: pan — page: TBD_PAGE_PASS
-
-## 80. Iron Man: Legacy of Doom (2008) #4 (9 beats)
-- **Search on marvelcomicsapp.com:** Iron Man: Legacy of Doom (2008) #4
-  - **Origin Episode 3, Beat 084** (Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap) — new: EYEBALL_MONSTER_PANEL — Iron Man and Doctor Doom confronting a colossal demonic creature of thousands of eyes — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 085** (Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap) — new: DOOM_FURIOUS_SCABBARD_PANEL — Doom glaring at Iron Man's magically fused armor as the demon closes in — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 086** (Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap) — new: MEPHISTO_REVEAL_PANEL — Mephisto looming over the collapsing hellscape as Doom's scheme unravels — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 087** (Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap) — new: HELL_ALLIANCE_PANEL — Doom slashing with Excalibur while Iron Man shields him from the eyeball demon's beams — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 088** (Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap) — new: EXCALIBUR_SHATTERED_PANEL — Blinding golden light breaking Mephisto's hold as Excalibur vanishes from Doom's hand — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 089** (Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap) — new: DOOM_STARK_FINAL_STARE_PANEL — Doctor Doom and Iron Man parting ways in cold silence after escaping the trap — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 090** (Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap) — new: MEPHISTO_DEAL_PANEL — Mephisto leaning close to Doom in Hell, offering power in exchange for Stark's soul — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 093** (Chapter 7: The Armor and the Ego — Why Doom Never Forgives) — new: LATVERIA_HORIZON_PANEL — Castle Doom silhouetted against storm clouds as Doom prepares his next campaign — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 3, Beat 094** (Chapter 7: The Armor and the Ego — Why Doom Never Forgives) — new: CASTLE_DOOM_SHADOWS_PANEL — Doom turning away from his monitors toward a holographic display of Earth's mutants — framing: pan — page: TBD_PAGE_PASS
 
 ## 81. Marvel Graphic Novel #27: Emperor Doom (1987) (14 beats)
 - **Search on marvelcomicsapp.com:** Marvel Graphic Novel #27: Emperor Doom (1987)
@@ -938,9 +833,8 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 5, Beat 029** (Chapter 2: The Neuro-Gas Conquest) — new: DOOM_IMMOBILE_PANEL — Doom overcome by his own neuro-gas — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 030** (Chapter 2: The Neuro-Gas Conquest) — new: DOOM_PARALYZED_GAS_PANEL — Doctor Doom standing frozen in blank obedience, waiting for orders from himself — framing: zoom — page: TBD_PAGE_PASS
 
-## 107. Uncanny X-Men (1963) #145 (20 beats)
-- **Search on marvelcomicsapp.com:** Uncanny X-Men (1963) #145
-  - **Origin Episode 3, Beat 095** (Handoff to Origin Episode 4) — new: XMEN_CASTLE_DOOM_PANEL — The X-Men trapped inside Castle Doom's death traps — framing: zoom — page: TBD_PAGE_PASS
+## 107. X-Men (1963) #145 (20 beats)
+- **Search on marvelcomicsapp.com:** X-Men (1963) #145
   - **Origin Episode 4, Beat 002** (Cold Open) — new: STORM_SHELL_PANEL — Storm sealed inside a metal shell — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 4, Beat 003** (Cold Open) — new: DOOM_HOST_PANEL — Doom receiving the X-Men in his castle — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 4, Beat 004** (Chapter 1: Kidnapped at the Ballet) — new: DOOM_THRONE_PANEL — Doom seated on his throne — framing: panel_crop — page: TBD_PAGE_PASS

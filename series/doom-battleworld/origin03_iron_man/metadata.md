@@ -5,9 +5,9 @@
 - **YouTube Title (EN):** Doctor Doom vs Iron Man: Camelot *(32 chars — ≤ 40 lock, zero hashtags)*
 - **YouTube Title (ES — Multiverso):** Doctor Doom contra Iron Man: Camelot *(36 chars — ≤ 40 lock, zero hashtags)*
 - **Target Length:** 25–40 min
-- **Current Draft:** 95 beats, 3796 words, ~25.3 min @ 150 wpm
+- **Current Draft:** 95 beats, 2589 words, ~17.3 min @ 150 wpm
 - **Audio:** Single Narrator Brian (`en-US-BrianMultilingualNeural`), orchestral music bed, zero SFX, zero Doom character voice.
-- **Visuals:** 100% real Marvel Comics panels (10 beats on verified on-box pages; 85 beats queued for Station 2 capture). One page per beat.
+- **Visuals:** 100% real Marvel Comics panels (95 beats locked to verified on-box pages; 0 beats queued for Station 2 capture). One page per beat.
 - **Model:** Marvel Recap: Doctor Doom, Part 2, chapter Doom VS Iron Man, expanded across the full Camelot trilogy (Iron Man #149–150, #249–250, Legacy of Doom #1–4; narration rewritten).
 - **Next Episode:** Origin Episode 4: Doctor Doom vs the X-Men
 
