@@ -1,5 +1,5 @@
 # Origin Episode 2 — Doctor Doom vs Mephisto: Torment
-# Status: fully narrated | Beats: 98 | Words: 2930 | Est: 19.5 min @ 150 wpm (Target: 25–40 min)
+# Status: fully narrated | Beats: 98 | Words: 2935 | Est: 19.6 min @ 150 wpm (Target: 25–40 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -16,7 +16,7 @@ Yet that betrayal was only the climax of a war Victor had been fighting since ch
 ## Chapter 1: The Bargain of Cynthia von Doom
 
 [BEAT 004 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 38 | BURIAL_PANEL — Upper-left panel: mourners at Cynthia's unmarked grave | FRAMING panel_crop | ON_BOX]
-Cynthia was buried in an unmarked grave, and Werner fled with young Victor before dawn.
+After Cynthia was laid in an unmarked grave, Werner took young Victor and left before dawn.
 
 [BEAT 005 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 38 | WHOLE_PAGE — Whole-page flashback: Cynthia's burial and Werner's attempts to dispose of and hide her trunk of arcana | FRAMING panel_crop | ON_BOX]
 Werner tried to throw Cynthia's trunk of magical objects from a tall bridge. The trunk returned to his wagon, and when he could not destroy it by fire or force, he hid it among his own belongings to keep it from Victor.
@@ -45,7 +45,7 @@ Doom sat exhausted on the dungeon floor after Kagrok broke through his force fie
 ## Chapter 2: The Contest of the Aged Genghis
 
 [BEAT 013 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 8 | TOP_PANEL — Aged Genghis rises in mystic light as the Vishanti restore his mind. | FRAMING panel_crop | ON_BOX]
-Once every hundred years, the immortal mystic known as the Aged Genghis wakes for a single lucid day. Empowered by the Vishanti, he calls the strongest sorcerers on Earth to a remote temple to test who deserves the mantle of Sorcerer Supreme.
+In Triumph and Torment, once every hundred years, the immortal mystic known as the Aged Genghis wakes for a single lucid day. Empowered by the Vishanti, he calls the strongest sorcerers on Earth to a remote temple to test who deserves the mantle of Sorcerer Supreme.
 
 [BEAT 014 | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | PAGE 9 | MID_PANEL — A rival mystic receives the summons and begins preparing magic at a temple; Tareva, Wai Chee Yee, and Manuel Diego are not all shown together. | FRAMING panel_crop | ON_BOX]
 At another temple, a rival mystic received the summons to the contest and began preparing magic. Doctor Strange was far from the only sorcerer the Vishanti had called.

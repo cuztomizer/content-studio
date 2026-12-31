@@ -110,9 +110,9 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b103 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 21 | Origin Episode 8 | b041 | on-box page locked from V&A capture_map.jsonl (p. 21) |
 | b104 | Chapter 11: Doomworld and the Incursions | New Avengers (2013) #6 | 14 | Origin Episode 9 | b003 | unavailable original scene; replaced with earlier Incursion from New Avengers (2013) #6 p. 14 (capture needed) |
 | b105 | Chapter 11: Doomworld and the Incursions | New Avengers (2013) #31 | 22 | Origin Episode 9 | b096 | New Avengers (2013) #31 p. 22 full-page reveal; existing on-box capture retained |
-| b106 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 10 | Origin Episode 9 | b046 | kept unchanged |
-| b107 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 11 | Origin Episode 9 | b047 | kept unchanged |
-| b108 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 12 | Origin Episode 9 | b048 | kept unchanged |
+| b106 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 10 | Origin Episode 9 | b044 | kept unchanged |
+| b107 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 11 | Origin Episode 9 | b045 | kept unchanged |
+| b108 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 12 | Origin Episode 9 | b047 | kept unchanged |
 | b109 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b049 | kept unchanged |
 | b110 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b050 | kept unchanged |
 | b111 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b051 | kept unchanged |
