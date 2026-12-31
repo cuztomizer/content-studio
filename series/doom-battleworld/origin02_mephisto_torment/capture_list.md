@@ -2,15 +2,14 @@
 
 - **Status:** fully narrated
 - **Total beats:** 108
-- **Needs capture:** 108
-- **On box:** 0
+- **Needs capture:** 101
+- **On box:** 7
 - **One page per beat:** Every beat below needs one captured page from marvelcomicsapp.com.
 
-## Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) (89 beats)
+## Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) (82 beats)
   - **Beat 001** (Cold Open): TOP_PANEL — Doom seizing Doctor Strange before Mephisto's burning throne — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 002** (Cold Open): MID_PANEL — Mephisto looming in flame, grinning over the broken alliance — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 003** (Cold Open): BOTTOM_PANEL — Doom standing rigid in his armor amidst the fires of Hell — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 022** (Chapter 2: The Contest of the Aged Genghis) [old b074]: VISHANTI_TRIAL_PANEL — Earth's greatest sorcerers competing in the Vishanti's Sorcerer Supreme trial — framing: pan — page: TBD_PAGE_PASS
   - **Beat 023** (Chapter 2: The Contest of the Aged Genghis): TOP_PANEL — The Aged Genghis awakening in his Himalayan temple surrounded by cosmic light — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 024** (Chapter 2: The Contest of the Aged Genghis): TOP_PANEL — The hidden Himalayan temple of the Aged Genghis shrouded in snow and mist — framing: pan — page: TBD_PAGE_PASS
   - **Beat 025** (Chapter 2: The Contest of the Aged Genghis): MID_PANEL — Rival mystics Tareva, Wai Chee Yee, and Manuel Diego preparing their spells — framing: panel_crop — page: TBD_PAGE_PASS
@@ -29,9 +28,7 @@
   - **Beat 038** (Chapter 2: The Contest of the Aged Genghis): BOTTOM_PANEL — Strange and Doom channeling twin streams of light into the fractured crystal — framing: pan — page: TBD_PAGE_PASS
   - **Beat 039** (Chapter 2: The Contest of the Aged Genghis): MID_PANEL — Strange and Doom standing as the last two sorcerers before the crystal — framing: pan — page: TBD_PAGE_PASS
   - **Beat 040** (Chapter 2: The Contest of the Aged Genghis): BOTTOM_PANEL — Strange reaching the core of the crystal a fraction of a second ahead of Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 041** (Chapter 2: The Contest of the Aged Genghis) [old b075]: DOOM_BOON_PANEL — Doctor Strange winning the trial and bound by law to grant runner-up Doom one boon — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 042** (Chapter 2: The Contest of the Aged Genghis): TOP_PANEL — The Aged Genghis sealing the mystic oath between Strange and Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 043** (Chapter 3: The Unbreakable Boon) [old b076]: CASTLE_DOOM_DEMAND_PANEL — Doom demanding Strange help him rescue Cynthia von Doom from Mephisto — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 044** (Chapter 3: The Unbreakable Boon): MID_PANEL — Strange stunned as Doom speaks of Cynthia von Doom — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 045** (Chapter 3: The Unbreakable Boon): BOTTOM_PANEL — Strange agreeing to honor the boon and travel to Latveria — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 046** (Chapter 3: The Unbreakable Boon): FULL_PAGE — Castle Doom towering over the snowy peaks of Doomstadt at dusk — framing: full_page — page: TBD_PAGE_PASS
@@ -49,7 +46,6 @@
   - **Beat 058** (Chapter 3: The Unbreakable Boon): TOP_PANEL — Strange guiding Doom through a meditative mystic ritual — framing: pan — page: TBD_PAGE_PASS
   - **Beat 059** (Chapter 3: The Unbreakable Boon): MID_PANEL — Doom secretly calibrating a small device hidden inside his armor — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 060** (Chapter 3: The Unbreakable Boon): BOTTOM_PANEL — Strange opening a blazing crimson portal on the stone floor of Castle Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 061** (Chapter 4: Into the Pits of Mephisto) [old b077]: HELL_DESCENT_PANEL — Doctor Strange and Doctor Doom marching into Mephisto's burning realm — framing: pan — page: TBD_PAGE_PASS
   - **Beat 062** (Chapter 4: Into the Pits of Mephisto): FULL_PAGE — A vast surreal wasteland of jagged spires, rivers of fire, and tormented souls — framing: full_page — page: TBD_PAGE_PASS
   - **Beat 063** (Chapter 4: Into the Pits of Mephisto): TOP_PANEL — Screaming winged demons swarming down from the red clouds — framing: pan — page: TBD_PAGE_PASS
   - **Beat 064** (Chapter 4: Into the Pits of Mephisto): MID_PANEL — Strange unleashing the Winds of Watoomb while Doom fires mystic-laced blasts — framing: panel_crop — page: TBD_PAGE_PASS
@@ -68,7 +64,6 @@
   - **Beat 077** (Chapter 4: Into the Pits of Mephisto): TOP_PANEL — Doom's eyes narrowing behind the narrow slits of his iron mask — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 078** (Chapter 4: Into the Pits of Mephisto): MID_PANEL — Mephisto unleashing a colossal wave of hellfire that engulfs both Strange and Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 079** (Chapter 4: Into the Pits of Mephisto): BOTTOM_PANEL — Strange on one knee, struggling to hold back the crushing weight of Hell — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 080** (Chapter 5: The Betrayal in Hell) [old b078]: DOOM_BETRAYAL_PANEL — Doom seemingly offering Doctor Strange's soul to Mephisto in exchange for Cynthia — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 081** (Chapter 5: The Betrayal in Hell): TOP_PANEL — Doom firing a blinding bolt directly into Doctor Strange's back — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 082** (Chapter 5: The Betrayal in Hell): MID_PANEL — Doom kneeling before Mephisto and presenting the bound Sorcerer Supreme — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 083** (Chapter 5: The Betrayal in Hell): TOP_PANEL — Doom speaking coldly over Strange's paralyzed body as smoke curls around them — framing: zoom — page: TBD_PAGE_PASS
@@ -81,7 +76,6 @@
   - **Beat 090** (Chapter 6: Cynthia's Renunciation and Ascension): TOP_PANEL — Cynthia realizing what Victor has traded to buy her release — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 091** (Chapter 6: Cynthia's Renunciation and Ascension): MID_PANEL — Cynthia stepping back from Doom's outstretched gauntlet in tears — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 092** (Chapter 6: Cynthia's Renunciation and Ascension): TOP_PANEL — Cynthia pointing at the chained Sorcerer Supreme and condemning the trade — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 093** (Chapter 6: Cynthia's Renunciation and Ascension) [old b079]: CYNTHIA_ASCENSION_PANEL — Cynthia horrified by Victor's cruelty, rejecting him as pure light lifts her out of Hell — framing: full_page — page: TBD_PAGE_PASS
   - **Beat 094** (Chapter 6: Cynthia's Renunciation and Ascension): TOP_PANEL — Blinding white light erupting from Cynthia and burning Mephisto's claws — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 095** (Chapter 6: Cynthia's Renunciation and Ascension): MID_PANEL — Hellfire recoiling from Cynthia's glowing silhouette like water off hot steel — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 096** (Chapter 6: Cynthia's Renunciation and Ascension): BOTTOM_PANEL — Doom standing motionless beneath the beam of golden light as Cynthia vanishes — framing: panel_crop — page: TBD_PAGE_PASS
@@ -91,7 +85,6 @@
   - **Beat 100** (Chapter 6: Cynthia's Renunciation and Ascension): MID_PANEL — Strange and Doom blasting Mephisto back into his collapsing throne — framing: pan — page: TBD_PAGE_PASS
   - **Beat 101** (Chapter 7: Triumph and Torment): TOP_PANEL — Strange and Doom emerging back inside Castle Doom's silent stone chamber — framing: pan — page: TBD_PAGE_PASS
   - **Beat 102** (Chapter 7: Triumph and Torment): MID_PANEL — Strange staring at Doom's back as Victor walks away without a word — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 103** (Chapter 7: Triumph and Torment) [old b080]: DOOM_TEARS_PANEL — Strange wondering whether Doom planned the gambit as Doom stands alone behind his mask — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 104** (Chapter 7: Triumph and Torment): BOTTOM_PANEL — Close-up of a single tear sliding behind the cold metal of Doom's mask — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 105** (Chapter 7: Triumph and Torment): TOP_PANEL — Doctor Strange departing Latveria into the night sky — framing: pan — page: TBD_PAGE_PASS
   - **Beat 106** (Chapter 7: Triumph and Torment): MID_PANEL — Doom returning to his iron throne, hardened once more — framing: panel_crop — page: TBD_PAGE_PASS
@@ -126,6 +119,15 @@
 ## Iron Man (1968) #149 (1 beat)
   - **Beat 108** (Handoff to Origin Episode 3): TIME_PLATFORM_CAMELOT_PANEL — Doctor Doom and Iron Man hurled backward through time toward Camelot — framing: zoom — page: TBD_PAGE_PASS
 
+## Reused / Locked On-Box Pages
+- **Beat 022** (Chapter 2: The Contest of the Aged Genghis) [old b074]: Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989), page 21 — VISHANTI_TRIAL_PANEL — Whole page: sorcerers compete in the Vishanti trial; the middle panel shows the crystal scattering their spells as they strike at it. — framing: pan — ../ep01_doom/pages/marvel-graphic-novel-1982-49/VISHANTI_TRIAL_PANEL_p21.webp
+- **Beat 041** (Chapter 2: The Contest of the Aged Genghis) [old b075]: Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989), page 28 — DOOM_BOON_PANEL — Top row and lower-left panel: runner-up Doom claims a boon, and Doctor Strange is told that as Sorcerer Supreme he is duty-bound to fulfill Doom's wishes; it is the way of the Vishanti. — framing: panel_crop — ../ep01_doom/pages/marvel-graphic-novel-1982-49/DOOM_BOON_PANEL_p28.webp
+- **Beat 043** (Chapter 3: The Unbreakable Boon) [old b076]: Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989), page 29 — CASTLE_DOOM_DEMAND_PANEL — Top panel: Doom tells Doctor Strange his mother's soul is captive in an infernal netherworld and demands help to free her. This occurs at the temple after the trial, before they travel to Castle Doom. — framing: panel_crop — ../ep01_doom/pages/marvel-graphic-novel-1982-49/CASTLE_DOOM_DEMAND_PANEL_p29.webp
+- **Beat 061** (Chapter 4: Into the Pits of Mephisto) [old b077]: Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989), page 45 — HELL_DESCENT_PANEL — Large bottom panel: Doctor Doom and Doctor Strange wade together through the burning infernal realm while demons block their way. — framing: pan — ../ep01_doom/pages/marvel-graphic-novel-1982-49/HELL_DESCENT_PANEL_p45.webp
+- **Beat 080** (Chapter 5: The Betrayal in Hell) [old b078]: Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989), page 64 — DOOM_BETRAYAL_PANEL — Bottom panels: Doom strikes Doctor Strange down and tells the demons, by the terms of his bargain, he delivers the Sorcerer Supreme to their master. — framing: panel_crop — ../ep01_doom/pages/marvel-graphic-novel-1982-49/DOOM_BETRAYAL_PANEL_p64.webp
+- **Beat 093** (Chapter 6: Cynthia's Renunciation and Ascension) [old b079]: Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989), page 77 — CYNTHIA_ASCENSION_PANEL — Bottom-right panel: Cynthia ascends in blinding sanctified light after rejecting Doom's apparent treachery. — framing: panel_crop — ../ep01_doom/pages/marvel-graphic-novel-1982-49/CYNTHIA_ASCENSION_PANEL_p77.webp
+- **Beat 103** (Chapter 7: Triumph and Torment) [old b080]: Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989), page 80 — DOOM_TEARS_PANEL — Top panels: Strange wonders whether Doom planned it all; large bottom panel shows masked Doom standing alone. — framing: zoom — ../ep01_doom/pages/marvel-graphic-novel-1982-49/DOOM_TEARS_PANEL_p80.webp
+
 ---
 
 ## Appendix: Newly Added Pages per Issue (5-Hour Expansion Pass — Dec 31, 2026)
@@ -138,3 +140,8 @@ Split out from interim Ep 2 (`origin02_mephisto_iron_man`) and expanded to full 
 - **Books of Doom (2005) #6:** 3 total capture pages (3 newly added, 0 carried from old Ep 1)
 - **Astonishing Tales (1970) #8:** 6 total capture pages (6 newly added, 0 carried from old Ep 1)
 - **Iron Man (1968) #149:** 1 total capture pages (1 newly added, 0 carried from old Ep 1)
+
+## Appendix: Legacy Episode 1 Capture Review (Dec 31, 2026)
+
+- **Beats locked on box in this pass:** 7 (b022, b041, b043, b061, b080, b093, b103).
+- **New capture pages required in this pass:** 0.

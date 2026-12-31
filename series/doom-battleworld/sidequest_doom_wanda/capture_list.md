@@ -4,33 +4,28 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 **Rules:** Untouched full-resolution real comic panels from the Marvel Comics App. One page per beat. Face-safe framing.
 
 - **Total beats:** 70
-- **Needs capture:** 69
-- **On box:** 1
+- **Needs capture:** 57
+- **On box:** 13
 
-## Avengers: The Children's Crusade (2010) #7 (13 beats)
+## Avengers: The Children's Crusade (2010) #7 (9 beats)
   - **Beat 001** (Cold Open): MASK_FALLS_PANEL — Doom's iron mask falling as the healed Doom rises — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 002** (Cold Open): HEALED_DOOM_PANEL — The healed Doom holding the Life Force — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 040** (Chapter 4: Back to the Day It Broke): AVENGERS_VS_XMEN_PANEL — The Avengers and X-Men fighting over Wanda — framing: pan — page: TBD_PAGE_PASS
   - **Beat 041** (Chapter 4: Back to the Day It Broke): WANDA_RETURNS_DOOM_PANEL — Wanda reunited with Doom in Castle Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 042** (Chapter 5: The Life Force) — old b090: `LIFE_FORCE_FLASHBACK_PANEL — Flashback of Wanda seeking Doom's help with the Life Force` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 043** (Chapter 5: The Life Force): LIFE_FORCE_FLASHBACK_PANEL — Wanda and Doom channeling the Life Force — framing: pan — page: TBD_PAGE_PASS
   - **Beat 044** (Chapter 5: The Life Force): DOOM_FINDS_WANDA_PANEL — Doom finding the amnesiac Wanda in Transia — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 045** (Chapter 5: The Life Force) — old b091: `DOOM_CONFESSION_PANEL — Doom speaking to Wanda in Castle Doom` — framing: pan — page: TBD_PAGE_PASS
   - **Beat 046** (Chapter 5: The Life Force): WANDA_PLAN_PANEL — Wanda explaining her plan — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 047** (Chapter 5: The Life Force): DOOM_REVEALS_SUPPRESSION_PANEL — Doom revealing Wiccan's powers were only suppressed — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 048** (Chapter 5: The Life Force) — old b092: `PATRIOT_ARROW_PANEL — Patriot firing Kate Bishop's bow as the arrow strikes Wanda` — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 049** (Chapter 5: The Life Force) — old b093: `DOOM_TAKES_LIFE_FORCE_PANEL — Doom seizing the Life Force as his mask falls and his face heals` — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 050** (Chapter 5: The Life Force): WANDA_WAKES_PANEL — Wanda waking to find the power gone — framing: zoom — page: TBD_PAGE_PASS
 
-## Avengers: The Children's Crusade (2010) #3 (6 beats)
+## Avengers: The Children's Crusade (2010) #3 (5 beats)
   - **Beat 003** (Cold Open): WANDA_DOOM_PANEL — Doom entering as Wanda's betrothed — framing: pan — page: TBD_PAGE_PASS
   - **Beat 015** (Chapter 2: The Bride in Castle Doom): MAGNETO_BLAMES_DOOM_PANEL — Magneto blaming Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 016** (Chapter 2: The Bride in Castle Doom): WICCAN_DISGUISE_PANEL — Wiccan disguised as Wanda inside Castle Doom — framing: pan — page: TBD_PAGE_PASS
   - **Beat 017** (Chapter 2: The Bride in Castle Doom): WANDA_ATTACKS_PANEL — Wanda confronting Wiccan — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 018** (Chapter 2: The Bride in Castle Doom) — old b087: `WANDA_WEDDING_DOOM_PANEL — Amnesiac Wanda at Castle Doom as Doom enters as her betrothed` — framing: pan — page: TBD_PAGE_PASS
   - **Beat 019** (Chapter 2: The Bride in Castle Doom): DOOM_BETROTHED_PANEL — Doom standing beside Wanda as her betrothed — framing: panel_crop — page: TBD_PAGE_PASS
 
-## Avengers: The Children's Crusade (2010) #4 (9 beats)
+## Avengers: The Children's Crusade (2010) #4 (8 beats)
   - **Beat 004** (Cold Open): WEDDING_DRESS_PANEL — Wanda in her wedding dress in Castle Doom — framing: pan — page: TBD_PAGE_PASS
   - **Beat 020** (Chapter 3: The Wedding Dress): WICCAN_VS_DOOM_PANEL — Wiccan fighting Doom — framing: pan — page: TBD_PAGE_PASS
   - **Beat 021** (Chapter 3: The Wedding Dress): WICCAN_KNOCKED_OUT_PANEL — Doom knocking Wiccan out — framing: zoom — page: TBD_PAGE_PASS
@@ -38,7 +33,6 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 023** (Chapter 3: The Wedding Dress): DOOM_HEALS_WICCAN_PANEL — Doom healing Wiccan — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 024** (Chapter 3: The Wedding Dress): POWERS_SUPPRESSED_PANEL — Doom suppressing Wiccan's powers — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 025** (Chapter 3: The Wedding Dress): MAGNETO_DISTRACTION_PANEL — Magneto wrecking an aircraft outside Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 026** (Chapter 3: The Wedding Dress) — old b088: `WANDA_DRESS_PANEL — Wanda in her wedding dress talking with Wiccan` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 027** (Chapter 3: The Wedding Dress): WANDA_FINDS_WICCAN_PANEL — Wanda in her wedding dress finding Wiccan — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## Avengers: The Children's Crusade (2010) #1 (6 beats)
@@ -49,20 +43,18 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 009** (Chapter 1: The Sons Who Went Looking): STATURE_SUGGESTS_PANEL — Stature suggesting they find Wanda — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 010** (Chapter 1: The Sons Who Went Looking): MAGNETO_ARRIVES_PANEL — Magneto arriving to meet Wiccan and Speed — framing: zoom — page: TBD_PAGE_PASS
 
-## Avengers: The Children's Crusade (2010) #2 (4 beats)
+## Avengers: The Children's Crusade (2010) #2 (3 beats)
   - **Beat 011** (Chapter 1: The Sons Who Went Looking): WUNDAGORE_PANEL — The search arriving at Wundagore — framing: pan — page: TBD_PAGE_PASS
   - **Beat 012** (Chapter 1: The Sons Who Went Looking): STAKE_PANEL — A stake striking the woman who looks like Wanda — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 013** (Chapter 1: The Sons Who Went Looking) — old b086: `WANDA_DOOMBOT_PANEL — Young Avengers discovering the Wanda at Wundagore is a Doombot` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 014** (Chapter 1: The Sons Who Went Looking): DOOMBOT_REVEAL_PANEL — The Wanda impostor revealed as a Doombot — framing: zoom — page: TBD_PAGE_PASS
 
-## Avengers: The Children's Crusade (2010) #5 (8 beats)
+## Avengers: The Children's Crusade (2010) #5 (7 beats)
   - **Beat 028** (Chapter 3: The Wedding Dress): IRON_LAD_PANEL — Iron Lad arriving — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 029** (Chapter 4: Back to the Day It Broke): DOOM_ATTACKS_WICCAN_PANEL — Doom attacking Wiccan as Wanda questions him — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 030** (Chapter 4: Back to the Day It Broke): MAGNETO_TACKLES_DOOM_PANEL — Magneto tackling Doom — framing: pan — page: TBD_PAGE_PASS
   - **Beat 031** (Chapter 4: Back to the Day It Broke): TIMESTREAM_PANEL — Iron Lad taking the team into the timestream — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 032** (Chapter 4: Back to the Day It Broke): CASSIE_SCOTT_PANEL — Cassie hugging her father Scott Lang — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 033** (Chapter 4: Back to the Day It Broke): JACK_OF_HEARTS_PANEL — The undead Jack of Hearts arriving — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 034** (Chapter 4: Back to the Day It Broke) — old b089: `WANDA_REMEMBERS_PANEL — Wanda remembering who she is after returning through time` — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 035** (Chapter 4: Back to the Day It Broke): DOOM_WORRIES_PANEL — Doom reacting to Wanda's time jump — framing: zoom — page: TBD_PAGE_PASS
 
 ## Avengers: The Children's Crusade (2010) #6 (4 beats)
@@ -71,10 +63,9 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 038** (Chapter 4: Back to the Day It Broke): RICTOR_REPOWERED_PANEL — Wanda restoring Rictor's mutant powers — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 039** (Chapter 4: Back to the Day It Broke): XMEN_ARRIVE_PANEL — The X-Men arriving — framing: pan — page: TBD_PAGE_PASS
 
-## Avengers: The Children's Crusade (2010) #8 (14 beats)
+## Avengers: The Children's Crusade (2010) #8 (10 beats)
   - **Beat 051** (Chapter 6: Doom's Second Proposal): DOOM_PROMISES_PANEL — The empowered Doom promising a perfect world — framing: pan — page: TBD_PAGE_PASS
   - **Beat 052** (Chapter 6: Doom's Second Proposal): DOOM_NEW_WORLD_PANEL — Doom explaining he can make a new world — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 053** (Chapter 6: Doom's Second Proposal) — old b094: `SECOND_PROPOSAL_PANEL — Empowered, healed Doom proposing again to Wanda` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 054** (Chapter 6: Doom's Second Proposal): WANDA_REFUSES_PANEL — Wanda answering Doom's second proposal — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 055** (Chapter 6: Doom's Second Proposal): SENT_TO_MANSION_PANEL — Wanda and the Young Avengers sent to Avengers Mansion — framing: pan — page: TBD_PAGE_PASS
   - **Beat 056** (Chapter 6: Doom's Second Proposal): EMMA_READS_PANEL — Emma Frost reading Wanda's mind — framing: panel_crop — page: TBD_PAGE_PASS
@@ -82,10 +73,7 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 058** (Chapter 6: Doom's Second Proposal): DOOM_MIRACLES_PANEL — Doom offering miracles to the assembled heroes — framing: pan — page: TBD_PAGE_PASS
   - **Beat 059** (Chapter 6: Doom's Second Proposal): GIANT_DOOM_PANEL — Doom growing giant before the heroes — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 060** (Chapter 7: The Power That Burned Doom): SCOTT_DISTRACTS_PANEL — Scott Lang distracting Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 061** (Chapter 7: The Power That Burned Doom) — old b095: `CASSIE_DOOM_PANEL — Cassie Lang striking the giant Doom` — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 062** (Chapter 7: The Power That Burned Doom) — old b096: `PORTAL_OVERLOAD_PANEL — Wanda and Wiccan reopening the portal as excess Life Force overwhelms Doom` — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 063** (Chapter 7: The Power That Burned Doom): DOOM_DENIES_PANEL — Doom turning away from Wanda — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 064** (Chapter 7: The Power That Burned Doom) — old b097: `DOOM_LEAVES_PANEL — Scarred Doom leaving after telling Wanda he never loved her` — framing: zoom — page: TBD_PAGE_PASS
 
 ## Avengers: The Children's Crusade (2010) #9 (5 beats)
   - **Beat 065** (Chapter 7: The Power That Burned Doom): SCOTT_MOURNS_PANEL — Scott Lang holding Cassie — framing: panel_crop — page: TBD_PAGE_PASS
@@ -96,9 +84,26 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 
 ## Reused On-Box Pages
 - **Beat 070** (Battleworld Map Handoff): Secret Wars (2015) #2, page 46 — MAP_RIGHT — Published Battleworld map, Doomstadt (19); no overlay — framing: zoom — ../../secret-wars-2015-issue02/pages/page_46.webp
+- **Beat 013** (Chapter 1: The Sons Who Went Looking) [old b086]: Avengers: The Children's Crusade (2010) #2, page 24 — WANDA_DOOMBOT_PANEL — Top panel: the struck Wanda is revealed to be a Doombot; large bottom panel shows Doom holding the real Wanda. — framing: panel_crop — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-02/WANDA_DOOMBOT_PANEL_p24.webp
+- **Beat 018** (Chapter 2: The Bride in Castle Doom) [old b087]: Avengers: The Children's Crusade (2010) #3, page 23 — WANDA_WEDDING_DOOM_PANEL — Full-page splash: Doom enters with two Doombots and answers "To me", revealing himself as Wanda's betrothed. — framing: pan — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-03/WANDA_WEDDING_DOOM_PANEL_p23.webp
+- **Beat 026** (Chapter 3: The Wedding Dress) [old b088]: Avengers: The Children's Crusade (2010) #4, page 14 — WANDA_DRESS_PANEL — Main panel: Wanda appears in her wedding dress and veil, asking Wiccan about the Scarlet Witch before she marries Doom. — framing: panel_crop — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-04/WANDA_DRESS_PANEL_p14.webp
+- **Beat 034** (Chapter 4: Back to the Day It Broke) [old b089]: Avengers: The Children's Crusade (2010) #5, page 23 — WANDA_REMEMBERS_PANEL — Full-page splash: Wanda returns as the Scarlet Witch, restored in costume and powers, and answers "I did" after coming back through time. — framing: zoom — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-05/WANDA_REMEMBERS_PANEL_p23.webp
+- **Beat 042** (Chapter 5: The Life Force) [old b090]: Avengers: The Children's Crusade (2010) #7, page 15 — LIFE_FORCE_FLASHBACK_PANEL — Second panel: Wanda and Doom combine their magic to capture the Life Force; the top panel shows Wanda first seeking his help. — framing: panel_crop — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-07/LIFE_FORCE_FLASHBACK_PANEL_p15.webp
+- **Beat 045** (Chapter 5: The Life Force) [old b091]: Avengers: The Children's Crusade (2010) #7, page 16 — DOOM_CONFESSION_PANEL — Middle and bottom panels: unmasked Doom confesses to Wanda in Castle Doom and agrees to take the Life Force from her. — framing: pan — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-07/DOOM_CONFESSION_PANEL_p16.webp
+- **Beat 048** (Chapter 5: The Life Force) [old b092]: Avengers: The Children's Crusade (2010) #7, page 20 — PATRIOT_ARROW_PANEL — Top panel: the arrow strikes Wanda in an explosion; Patriot admits below that he fired it and Cindy deflected it into Wanda. — framing: panel_crop — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-07/PATRIOT_ARROW_PANEL_p20.webp
+- **Beat 049** (Chapter 5: The Life Force) [old b093]: Avengers: The Children's Crusade (2010) #7, page 21 — DOOM_TAKES_LIFE_FORCE_PANEL — Second panel: Wanda loses the Life Force as Doom is transformed; below, his mask falls away as his armor sheds. — framing: zoom — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-07/DOOM_TAKES_LIFE_FORCE_PANEL_p21.webp
+- **Beat 053** (Chapter 6: Doom's Second Proposal) [old b094]: Avengers: The Children's Crusade (2010) #8, page 5 — SECOND_PROPOSAL_PANEL — Third panel: healed Doom asks Wanda, "Will you marry me, Wanda?" — framing: panel_crop — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-08/SECOND_PROPOSAL_PANEL_p05.webp
+- **Beat 061** (Chapter 7: The Power That Burned Doom) [old b095]: Avengers: The Children's Crusade (2010) #8, page 17 — CASSIE_DOOM_PANEL — Top panel: Cassie Lang knocks the giant Doom down, shouting "You killed him!" — framing: pan — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-08/CASSIE_DOOM_PANEL_p17.webp
+- **Beat 062** (Chapter 7: The Power That Burned Doom) [old b096]: Avengers: The Children's Crusade (2010) #8, page 19 — PORTAL_OVERLOAD_PANEL — Main panel: Wanda and Wiccan hold open the portal as excess Life Force overwhelms Doom and scars his face. — framing: panel_crop — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-08/PORTAL_OVERLOAD_PANEL_p19.webp
+- **Beat 064** (Chapter 7: The Power That Burned Doom) [old b097]: Avengers: The Children's Crusade (2010) #8, page 20 — DOOM_LEAVES_PANEL — Top, fourth and bottom panels: scarred Doom rejects Wanda, says she is nothing, and disappears in a burst of light. — framing: zoom — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-08/DOOM_LEAVES_PANEL_p20.webp
 
 ---
 
 ## Appendix: Newly Added Pages per Issue (5-Hour Expansion Pass — Dec 31, 2026)
 
-- **Newly added pages in Episode 11 (Side Quest):** 0 (already fully narrated at 8.7 min / 1,303 words / 70 beats, inside its 8–12 min target; 1 verified on-box Battleworld Map page, 69 beats queued for capture).
+- **Newly added pages in Episode 11 (Side Quest):** 0 (already fully narrated at 8.7 min / 1,303 words / 70 beats, inside its 8–12 min target; 13 beats on box, including the Battleworld Map, 57 beats queued for capture).
+
+## Appendix: Legacy Episode 1 Capture Review (Dec 31, 2026)
+
+- **Beats locked on box in this pass:** 12 (b013, b018, b026, b034, b042, b045, b048, b049, b053, b061, b062, b064).
+- **New capture pages required in this pass:** 0.

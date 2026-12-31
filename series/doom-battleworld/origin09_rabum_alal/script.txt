@@ -1,5 +1,5 @@
 # Origin Episode 9 — Doctor Doom: The Secret of Rabum Alal
-# Status: fully narrated | Beats: 33 | Words: 1014 | Est: 6.8 min @ 150 wpm (Target: 34 min)
+# Status: fully narrated | Beats: 33 | Words: 1002 | Est: 6.7 min @ 150 wpm (Target: 34 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -12,8 +12,8 @@ The Black Priests called him the Great Destroyer. The Black Swans worshipped him
 
 ## Chapter 1: Blue Hell and the Illuminati
 
-[BEAT 003 | New Avengers (2013) #31 | PAGE TBD_PAGE_PASS | INCURSION_SKIES_PANEL — Two alternate Earths hanging in the same sky during an Incursion | FRAMING zoom | CAPTURE_NEEDED | OLD b104]
-Across every reality, the sky began turning red. Two alternate Earths would occupy the exact same point in space — an Incursion — and if they collided, both universes died.
+[BEAT 003 | New Avengers (2013) #6 | PAGE 9 | LATVERIA_INCURSION_PANEL — Large panel of the Latverian castle beneath an enormous dark blue planet | FRAMING panel_crop | CAPTURE_NEEDED | OLD b104]
+An enormous dark blue planet hung over Doom's castle in Latveria. This was an earlier Incursion, one of the events that brought two worlds together.
 
 [BEAT 004 | New Avengers (2013) #31 | PAGE TBD_PAGE_PASS | INCURSION_PANEL — Two Earths closing in on each other | FRAMING zoom | CAPTURE_NEEDED]
 If two alternate Earths collided in an Incursion, both universes died.
@@ -72,8 +72,8 @@ Back on Earth-616, Namor had shattered the Illuminati and forged a ruthless Caba
 
 ## Chapter 4: Twenty-Five Years as Rabum Alal
 
-[BEAT 021 | New Avengers (2013) #31 | PAGE TBD_PAGE_PASS | RABUM_ALAL_PANEL — Doctor Strange brought before Rabum Alal, revealed as Doom | FRAMING panel_crop | CAPTURE_NEEDED | OLD b105]
-Doctor Strange traveled with the Black Priests to meet a mysterious figure called Rabum Alal, who stood beside Owen Reece. That figure was Victor von Doom, and he already knew who was destroying the multiverse.
+[BEAT 021 | New Avengers (2013) #31 | PAGE 22 | RABUM_ALAL_PANEL — Rabum Alal is revealed as Doctor Doom, greeting Doctor Strange. | FRAMING panel_crop | ON_BOX | OLD b105]
+Doctor Strange traveled with the Black Priests to meet the mysterious Rabum Alal. Rabum Alal was Victor von Doom, who emerged from purple smoke and greeted Stephen by name.
 
 [BEAT 022 | New Avengers (2013) #31 | PAGE TBD_PAGE_PASS | DOOM_UNMASKED_RABUM_ALAL_PANEL — Victor von Doom rising from his white throne before a stunned Doctor Strange in the Library of Worlds | FRAMING full_page | CAPTURE_NEEDED]
 In New Avengers issue thirty-one, Doctor Strange and the Black Priests breached the Library of Worlds and came face to face with the Great Destroyer himself — Victor von Doom, wearing white robes, flanked by Molecule Man.
@@ -96,8 +96,8 @@ Doom created the Black Swans, a fanatic religion devoted to his goal, and hunted
 [BEAT 028 | Secret Wars (2015) #5 | PAGE TBD_PAGE_PASS | INCURSIONS_SPREAD_PANEL — Universes collapsing as Incursions spread | FRAMING pan | CAPTURE_NEEDED]
 Each early death still destroyed a universe, and the shrinking multiverse pushed alternate Earths into each other. Those collisions were the Incursions.
 
-[BEAT 029 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | STRANGE_HEARS_PLAN_PANEL — Doom explaining his plan to Doctor Strange beside Owen Reece | FRAMING zoom | CAPTURE_NEEDED | OLD b115]
-Killing Molecule Men had only made the collapse worse. Doom explained to Doctor Strange that he and Owen had changed their plan and begun capturing the remaining Molecule Men instead.
+[BEAT 029 | New Avengers (2013) #33 | PAGE 25 | STRANGE_HEARS_PLAN_PANEL — Doom stands beside Owen Reece and Doctor Strange and explains his plan for the assembled Molecule Men. | FRAMING zoom | ON_BOX | OLD b115]
+With Owen beside them, Doom said he had acted out of necessity, and explained that traveling back in time had made him question whether his enemy was truly omnipotent.
 
 [BEAT 030 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_REALIZES_PANEL — Doom realizing the cost of his plan | FRAMING zoom | CAPTURE_NEEDED]
 Before long, Doom realized that his travels and killings were themselves triggering the Incursions and endangering every universe.

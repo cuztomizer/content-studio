@@ -4,22 +4,20 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 **Rules:** Untouched full-resolution real comic panels from the Marvel Comics App. One page per beat. Face-safe framing.
 
 - **Total beats:** 175
-- **Needs capture:** 138
-- **On box:** 37
+- **Needs capture:** 141
+- **On box:** 34
 
-## Books of Doom (2005) #6 (10 beats)
-  - **Beat 003** (Cold Open) — old b003 — sections 1–8 request, preserved: `MIDSUMMER_EVE_PANEL — Doom challenging Mephisto's demon hordes on Midsummer's Eve` — framing: panel_crop — page: 18 [CAPTURED ON BOX — ../ep01_doom/pages/books-of-doom-2005-06/MIDSUMMER_BARGAIN_PANEL_p18.webp]
+## Books of Doom (2005) #6 (8 beats)
   - **Beat 012** (Chapter 1: Who Is Doctor Doom?): LATVERIA_CASTLE_PANEL — Castle Doom above the Latverian capital — framing: pan — page: TBD_PAGE_PASS
   - **Beat 013** (Chapter 1: Who Is Doctor Doom?): LATVERIANS_REVERE_PANEL — Latverian citizens gathered beneath Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 016** (Chapter 1: Who Is Doctor Doom?): MIDSUMMER_MEPHISTO_PANEL — Doom facing Mephisto — framing: pan — page: TBD_PAGE_PASS
   - **Beat 082** (Chapter 4: The Monks, the Iron Mask and the King of Latveria): FORTUNOV_DEFEATED_PANEL — Doom confronting King Vladimir in the cathedral — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 083** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b028 — sections 1–8 request, preserved: `CROWN_OF_LATVERIA_PANEL — Doom claiming the throne of Latveria as absolute monarch` — framing: panel_crop — page: 16 [CAPTURED ON BOX — ../ep01_doom/pages/books-of-doom-2005-06/CROWN_OF_LATVERIA_PANEL_p16.webp]
   - **Beat 084** (Chapter 4: The Monks, the Iron Mask and the King of Latveria): LIBERATOR_PANEL — Latverians hailing Doom as their new ruler — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 085** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b029 — sections 1–8 request, preserved: `DOOMSTADT_CITIZENS_PANEL — Latverian citizens bowing as Doombots patrol the cobblestone streets` — framing: zoom — page: 2 [CAPTURED ON BOX — ../ep01_doom/pages/books-of-doom-2005-06/DOOMSTADT_CITIZENS_PANEL_p02.webp]
   - **Beat 087** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b031 — sections 1–8 request, preserved: `MIDSUMMER_BARGAIN_PANEL — Doom striking the annual Midsummer's Eve challenge against Mephisto` — framing: pan — page: 18 [CAPTURED ON BOX — ../ep01_doom/pages/books-of-doom-2005-06/MIDSUMMER_BARGAIN_PANEL_p18.webp]
   - **Beat 174** (Chapter 7: Doomwar): MIDSUMMER_MEPHISTO_END_PANEL — Doom facing Mephisto's forces — framing: zoom — page: TBD_PAGE_PASS
 
-## Books of Doom (2005) #1 (19 beats)
+## Books of Doom (2005) #1 (18 beats)
   - **Beat 004** (Cold Open): YOUNG_VICTOR_PARENTS_PANEL — Young Victor with his parents in the Romani camp — framing: pan — page: TBD_PAGE_PASS
   - **Beat 020** (Chapter 2: The Romani Boy and Cynthia's Bargain): ZEFIRO_FAMILY_PANEL — Werner, Cynthia, and young Victor together in the camp — framing: pan — page: TBD_PAGE_PASS
   - **Beat 021** (Chapter 2: The Romani Boy and Cynthia's Bargain): PARENTS_SKILLS_PANEL — Werner tending the sick while Cynthia studies her spells — framing: panel_crop — page: TBD_PAGE_PASS
@@ -31,7 +29,6 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 027** (Chapter 2: The Romani Boy and Cynthia's Bargain): CYNTHIA_DEATH_PANEL — Cynthia dying in the woods — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 028** (Chapter 2: The Romani Boy and Cynthia's Bargain): VICTOR_DEFIES_ELDERS_PANEL — Young Victor confronting the clan elders — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 029** (Chapter 2: The Romani Boy and Cynthia's Bargain): VICTOR_VALERIA_CHILDHOOD_PANEL — Young Victor and young Valeria together in the camp — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 034** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b010 — sections 1–8 request, preserved: `YOUNG_VICTOR_VOW_PANEL — Young Victor beside Boris and young Valeria swearing revenge` — framing: pan — page: 12 [CAPTURED ON BOX — ../ep01_doom/pages/books-of-doom-2005-01/CLAN_PERSECUTION_PANEL_p12.webp]
   - **Beat 035** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b011 — sections 1–8 request, preserved: `CLAN_PERSECUTION_PANEL — The Baron's soldiers harassing the Romani camp while Victor watches in cold fury` — framing: panel_crop — page: 12 [CAPTURED ON BOX — ../ep01_doom/pages/books-of-doom-2005-01/CLAN_PERSECUTION_PANEL_p12.webp]
   - **Beat 037** (Chapter 2: The Romani Boy and Cynthia's Bargain): FREEZE_GRENADE_PANEL — Victor escaping the Baron's soldiers with his freeze grenade — framing: pan — page: TBD_PAGE_PASS
   - **Beat 040** (Chapter 2: The Romani Boy and Cynthia's Bargain): VICTOR_CLAN_LEADER_PANEL — Victor leading his clan — framing: pan — page: TBD_PAGE_PASS
@@ -60,7 +57,7 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 075** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b025 — sections 1–8 request, preserved: `HOT_MASK_PANEL — Victor grabbing the glowing white-hot iron mask and pressing it to his face` — framing: zoom — page: 12 [CAPTURED ON BOX — ../ep01_doom/pages/fantastic-four-1961-278/HOT_MASK_PANEL_p12.webp]
   - **Beat 076** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) — old b026 — sections 1–8 request, preserved: `DOOM_REBORN_PANEL — Steam rising from the seared iron mask as Doctor Doom rises` — framing: panel_crop — page: 13 [CAPTURED ON BOX — ../ep01_doom/pages/fantastic-four-1961-278/DOOM_REBORN_PANEL_p13.webp]
 
-## Fantastic Four (1961) #6 (17 beats)
+## Fantastic Four (1961) #6 (16 beats)
   - **Beat 008** (Chapter 1: Who Is Doctor Doom?): ARMOR_WEAPONS_PANEL — Doom firing energy blasts from his armor — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 014** (Chapter 1: Who Is Doctor Doom?): DOOM_SCHEMING_PANEL — Doom plotting in his throne room — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 094** (Chapter 4: The Monks, the Iron Mask and the King of Latveria): DOOM_SEEKS_ALLY_PANEL — Doom looking out over the sea — framing: pan — page: TBD_PAGE_PASS
@@ -70,7 +67,6 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 098** (Chapter 5: Doom vs Namor) — old b034: `NAMOR_ALLIANCE_PANEL — Doom persuading Namor to attack the surface world` — framing: panel_crop — page: 9 [CAPTURED ON BOX — ../ep01_doom/pages/fantastic-four-1961-006/NAMOR_ALLIANCE_PANEL_p09.webp]
   - **Beat 099** (Chapter 5: Doom vs Namor): DOOM_PROPOSES_PANEL — Doom proposing an alliance to Namor — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 100** (Chapter 5: Doom vs Namor): UNDERSEA_VILLA_PANEL — Doom and Namor in Namor's undersea home — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 101** (Chapter 5: Doom vs Namor) — old b035: `NAMOR_ATTACK_PANEL — Namor attacking the Fantastic Four at the Baxter Building` — framing: zoom — page: 13 [CAPTURED ON BOX — ../ep01_doom/pages/fantastic-four-1961-006/NAMOR_ATTACK_PANEL_p13.webp]
   - **Beat 102** (Chapter 5: Doom vs Namor) — old b036: `BAXTER_LAUNCH_PANEL — Baxter Building launched into space as Doom reveals his betrayal` — framing: panel_crop — page: 16 [CAPTURED ON BOX — ../ep01_doom/pages/fantastic-four-1961-006/BAXTER_LAUNCH_PANEL_p16.webp]
   - **Beat 103** (Chapter 5: Doom vs Namor): DOOM_SPACESHIP_PANEL — Doom watching from his spaceship — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 104** (Chapter 5: Doom vs Namor) — old b037: `NAMOR_THROUGH_SPACE_PANEL — Namor leaping through space toward Doom's ship` — framing: pan — page: 22 [CAPTURED ON BOX — ../ep01_doom/pages/fantastic-four-1961-006/NAMOR_THROUGH_SPACE_PANEL_p22.webp]
@@ -79,23 +75,21 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 107** (Chapter 5: Doom vs Namor): BAXTER_RETURNED_PANEL — The Baxter Building returned to Earth — framing: pan — page: TBD_PAGE_PASS
   - **Beat 108** (Chapter 5: Doom vs Namor): OVOIDS_PANEL — The Ovoids rescuing Doom — framing: panel_crop — page: TBD_PAGE_PASS
 
-## Astonishing Tales (1970) #8 (4 beats)
+## Astonishing Tales (1970) #8 (3 beats)
   - **Beat 010** (Chapter 1: Who Is Doctor Doom?): DOOM_SORCERY_PANEL — Doom casting a spell — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 011** (Chapter 1: Who Is Doctor Doom?): MAGIC_SCIENCE_PANEL — Doom combining occult ritual with machinery — framing: pan — page: TBD_PAGE_PASS
   - **Beat 038** (Chapter 2: The Romani Boy and Cynthia's Bargain): FAILED_SUMMONING_PANEL — Victor attempting to reach his mother through magic — framing: zoom — page: TBD_PAGE_PASS
-  - **Beat 039** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b013 — sections 1–8 request, preserved: `SORCERY_STUDY_PANEL — Victor blending occult rituals with early scientific apparatus` — framing: panel_crop — page: 27 [CAPTURED ON BOX — ../ep01_doom/pages/astonishing-tales-1970-08/SORCERY_STUDY_PANEL_p27.webp]
 
 ## Marvel Graphic Novel #27: Emperor Doom (1987) (1 beat)
   - **Beat 017** (Chapter 1: Who Is Doctor Doom?): EMPEROR_DOOM_PANEL — Doom enthroned as Emperor of the Earth — framing: zoom — page: TBD_PAGE_PASS
 
-## Fantastic Four Annual #2 (1964) (15 beats)
+## Fantastic Four Annual #2 (1964) (14 beats)
   - **Beat 018** (Chapter 1: Who Is Doctor Doom?): ORIGIN_OPENING_PANEL — Young Victor in the Latverian countryside — framing: pan — page: TBD_PAGE_PASS
   - **Beat 019** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b004 — sections 1–8 request, preserved: `OPENING_GRAVE_PANEL — Boris leading Doom to a windswept grave in Latveria` — framing: zoom — page: 3 [CAPTURED ON BOX — ../ep01_doom/pages/fantastic-four-annual-1964-02/OPENING_GRAVE_PANEL_p03.webp]
   - **Beat 030** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b007 — sections 1–8 request, preserved: `WERNER_HEALER_PANEL — Werner von Doom summoned by the Baron's soldiers to heal the Baron's wife` — framing: panel_crop — page: 4 [CAPTURED ON BOX — ../ep01_doom/pages/fantastic-four-annual-1964-02/WERNER_HEALER_PANEL_p04.webp]
   - **Beat 031** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b008 — sections 1–8 request, preserved: `WERNER_FLIGHT_PANEL — Werner fleeing into the snowy mountains clutching young Victor` — framing: zoom — page: 5 [CAPTURED ON BOX — ../ep01_doom/pages/fantastic-four-annual-1964-02/WERNER_FLIGHT_PANEL_p05.webp]
   - **Beat 032** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b009 — sections 1–8 request, preserved: `WERNER_DEATH_PANEL — Werner giving his coat to Victor and freezing to death in the snow` — framing: zoom — page: 5 [CAPTURED ON BOX — ../ep01_doom/pages/fantastic-four-annual-1964-02/WERNER_FLIGHT_PANEL_p05.webp]
   - **Beat 033** (Chapter 2: The Romani Boy and Cynthia's Bargain): PARENTS_POSSESSIONS_PANEL — Victor gathering his parents' belongings — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 036** (Chapter 2: The Romani Boy and Cynthia's Bargain) — old b012 — sections 1–8 request, preserved: `MYSTIC_CHEST_PANEL — Victor opening his mother's hidden chest of occult relics and tomes` — framing: zoom — page: 6 [CAPTURED ON BOX — ../ep01_doom/pages/fantastic-four-annual-1964-02/MYSTIC_CHEST_PANEL_p06.webp]
   - **Beat 045** (Chapter 3: State University, Reed Richards and the Scar) — old b015 — sections 1–8 request, preserved: `STATE_U_ARRIVAL_PANEL — Victor von Doom arriving at State University in America` — framing: pan — page: 10 [CAPTURED ON BOX — ../ep01_doom/pages/fantastic-four-annual-1964-02/REED_WARNING_PANEL_p10.webp]
   - **Beat 047** (Chapter 3: State University, Reed Richards and the Scar) — old b016 — sections 1–8 request, preserved: `MEETING_REED_PANEL — Young Reed Richards offering friendship and examining Victor's notes` — framing: pan — page: 10 [CAPTURED ON BOX — ../ep01_doom/pages/fantastic-four-annual-1964-02/REED_WARNING_PANEL_p10.webp]
   - **Beat 052** (Chapter 3: State University, Reed Richards and the Scar) — old b018 — sections 1–8 request, preserved: `REED_WARNING_PANEL — Reed pointing out a flaw in Victor's equations while Victor snaps at him` — framing: zoom — page: 10 [CAPTURED ON BOX — ../ep01_doom/pages/fantastic-four-annual-1964-02/REED_WARNING_PANEL_p10.webp]
@@ -158,10 +152,6 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 121** (Chapter 5: Doom vs Namor): DOOM_WAKES_ATLANTEANS_PANEL — Doom reviving the comatose Atlanteans — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 122** (Chapter 5: Doom vs Namor): NAMOR_HAILED_PANEL — The revived Atlanteans hailing Namor — framing: pan — page: TBD_PAGE_PASS
   - **Beat 123** (Chapter 5: Doom vs Namor): DOOM_DEPARTS_ATLANTIS_PANEL — Doom leaving Atlantis — framing: zoom — page: TBD_PAGE_PASS
-
-## Dark Reign / Cabal (2009) (issue TBD_PAGE_PASS) (2 beats)
-  - **Beat 124** (Chapter 5: Doom vs Namor): CABAL_PANEL — Doom and Namor among the Cabal — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 125** (Chapter 5: Doom vs Namor): DOOM_INSULTED_PANEL — Doom reacting with cold fury — framing: zoom — page: TBD_PAGE_PASS
 
 ## Astonishing Tales (1970) #6 (14 beats)
   - **Beat 126** (Chapter 6: Doom vs Black Panther): BLACK_PANTHER_INTRO_PANEL — T'Challa as the Black Panther — framing: panel_crop — page: TBD_PAGE_PASS
@@ -237,6 +227,7 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 ## Reused On-Box Pages
 - **Beat 001** (Cold Open): Secret Wars (2015) #2, page 19 — BOTTOM_PANEL — God Emperor Doom seated on his throne woven into Yggdrasil — framing: zoom — ../../secret-wars-2015-issue02/pages/page_19.webp
 - **Beat 002** (Cold Open): Secret Wars (2015) #5, page 15 — LOWER_PANEL — Doom standing in the white void facing the Beyonders — framing: zoom — ../../secret-wars-2015-issue05/pages/page_15.webp
+- **Beat 036** (Chapter 2: The Romani Boy and Cynthia's Bargain) [old b012]: Fantastic Four Annual (1964) #2, page 6 — MYSTIC_CHEST_PANEL — Middle-center and middle-right panels: Victor discovers and opens his mother's hidden chest, finding magic potions and scientific secrets — framing: zoom — ../ep01_doom/pages/fantastic-four-annual-1964-02/MYSTIC_CHEST_PANEL_p06.webp
 
 ---
 
@@ -246,4 +237,22 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 - **Newly added pages in Origin Ep 1:** 0 (Origin Ep 1 already meets the 25–40 minute target at 27.0 min / 4,045 words / 175 beats).
 - **On-box pages locked from V&A `ep01_doom/capture_map.jsonl`:** 35 beats locked to verified on-box `.webp` captures (pages annotated inline above; original capture entries preserved for V&A continuity).
 - **Canon issue refs resolved in-place:** `Super-Villain Team-Up (1975) #11–12` (shrunken Doom/Cap & Moon duel), `Doomwar (2010) #2, #3, #4, #5`.
-- **Still flagged:** Doom & Black Panther first meeting issue; Dark Reign / Cabal "no man's second choice" exact issue.
+- **Still flagged:** Doom & Black Panther first meeting issue.
+- **Resolved:** The exact source of "Doom is no man's second choice" is New Avengers (2013) #24, p. 13 (../page_reads/new_avengers_2013_24.md). Both beats now use the existing capture of that page.
+
+## Appendix: Legacy Episode 1 Capture Review (Dec 31, 2026)
+
+- **Beats locked on box in this pass:** 1 (b036).
+- **Recapture requests:** 5.
+  - **Beat 003** (Cold Open) [old b003]: RECAPTURE NEEDED: MIDSUMMER_EVE_PANEL — Doom challenging Mephisto's demon hordes on Midsummer's Eve — framing: panel_crop — page: TBD_PAGE_PASS — note: Books of Doom (2005) #6, p. 18 shows Mephisto offering Doom one annual chance to fight for his mother. It does not show Doom fighting Mephisto's demon hordes or the repeated battles narrated here. Capture a page showing one of Doom's annual losing battles against Hell. — **issue:** Books of Doom (2005) #6
+  - **Beat 034** (Chapter 2: The Romani Boy and Cynthia's Bargain) [old b010]: RECAPTURE NEEDED: YOUNG_VICTOR_VOW_PANEL — Young Victor beside Boris and young Valeria swearing revenge — framing: pan — page: TBD_PAGE_PASS — note: Books of Doom (2005) #1, p. 12 shows young Victor with his father, Werner, and Boris as the Baron's men come for Werner; the girl in the bottom panel chases Victor. It does not show Boris taking Victor in after his father's death or being comforted by Valeria. Capture a later page showing Victor under Boris's care. — **issue:** Books of Doom (2005) #1
+  - **Beat 039** (Chapter 2: The Romani Boy and Cynthia's Bargain) [old b013]: RECAPTURE NEEDED: SORCERY_STUDY_PANEL — Victor blending occult rituals with early scientific apparatus — framing: panel_crop — page: TBD_PAGE_PASS — note: Astonishing Tales (1970) #8, p. 27 shows adult, armored Doom performing a summoning ritual. Capture a page showing young Victor using inventions to raid the Baron's soldiers or receiving his scholarship to America. — **issue:** Astonishing Tales (1970) #8
+  - **Beat 085** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) [old b029]: RECAPTURE NEEDED: DOOMSTADT_CITIZENS_PANEL — Latverian citizens bowing as Doombots patrol the cobblestone streets — framing: zoom — page: TBD_PAGE_PASS — note: Additional low-confidence match: Books of Doom (2005) #6, p. 2 shows Doom leading armed Latverians and robots into war against the Baron. No citizens are bowing. Capture a page showing Latverian citizens bowing while Doombots patrol. — **issue:** Books of Doom (2005) #6
+  - **Beat 101** (Chapter 5: Doom vs Namor) [old b035]: RECAPTURE NEEDED: NAMOR_ATTACK_PANEL — Namor attacking the Fantastic Four at the Baxter Building — framing: zoom — page: TBD_PAGE_PASS — note: Fantastic Four (1961) #6, p. 13 shows Namor entering through a Baxter Building window, but not Doom persuading him, an attack by Namor, or Namor sparing Sue. Capture a page showing Namor's attack or his decision to spare Sue; verify the specific page before using it. — **issue:** Fantastic Four (1961) #6
+
+## Appendix: Resolved Cabal Citation
+
+Beats 124 and 125 had no locked capture. Both now use the existing Visuals & Animation capture of New Avengers (2013) #24, page 13.
+
+- **Beat 124** (Chapter 5: Doom vs Namor): New Avengers (2013) #24, page 13 — CABAL_PANEL — Middle panel: seated Doom tells Namor that Namor should have come to him first — framing: panel_crop — ../ep01_doom/pages/new-avengers-2013-024/DOOM_INSULTED_PANEL_p13.webp
+- **Beat 125** (Chapter 5: Doom vs Namor): New Avengers (2013) #24, page 13 — DOOM_INSULTED_PANEL — Final wide panel: Doom stands at the end of the dining table and refuses to be anyone's second choice — framing: zoom — ../ep01_doom/pages/new-avengers-2013-024/DOOM_INSULTED_PANEL_p13.webp

@@ -1,5 +1,5 @@
 # Origin Episode 6 — Doctor Doom: The First Godhood
-# Status: fully narrated | Beats: 63 | Words: 1960 | Est: 13.1 min @ 150 wpm (Target: 30 min)
+# Status: fully narrated | Beats: 63 | Words: 1957 | Est: 13.0 min @ 150 wpm (Target: 30 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -54,13 +54,13 @@ In issue sixty, Reed Richards realized brute force would never stop the Power Co
 Reed lured the enraged Doom upward, and Doom slammed into the barrier Galactus had placed around Earth. The Power Cosmic was torn away from him.
 
 [BEAT 016 | Fantastic Four (1961) #60 | PAGE TBD_PAGE_PASS | BARRIER_PANEL — Doom striking Galactus's barrier around Earth | FRAMING zoom | CAPTURE_NEEDED]
-Reed had tricked Doom into flying into the barrier that confined the Surfer to Earth, and the barrier stripped Doom of the stolen power.
+Doom followed Reed's trap straight into the barrier that kept the Silver Surfer on Earth. The impact cost him the power he had stolen.
 
 [BEAT 017 | Fantastic Four (1961) #60 | PAGE TBD_PAGE_PASS | BARRIER_COLLISION_PANEL — Doctor Doom slamming violently into Galactus's invisible cosmic barrier high above Earth | FRAMING full_page | CAPTURE_NEEDED]
 Galactus had placed an invisible cosmic barrier around Earth specifically tuned to trap the Power Cosmic inside the atmosphere. Slamming headlong into that impenetrable wall at supersonic speed knocked Doom straight off the board and ripped the stolen power out of his grasp.
 
-[BEAT 018 | Fantastic Four (1961) #60 | PAGE TBD_PAGE_PASS | SURFER_RESTORED_PANEL — Silver Surfer reunited with his board after Doom loses the power | FRAMING panel_crop | CAPTURE_NEEDED | OLD b042]
-The Silver Surfer was reunited with his board, and Doom's stolen power was gone. Doom still needed another way to reach his mother, so he turned to the magic of the Middle Ages.
+[BEAT 018 | Fantastic Four (1961) #60 | PAGE 21 | BOTTOM_MIDDLE_AND_BOTTOM_RIGHT_PANELS — Middle-right panel shows the Thing falling free; bottom panels show the Fantastic Four watching the empty surfboard return toward the castle | FRAMING panel_crop | ON_BOX | OLD b042]
+The force holding the Thing in the air vanished, proving that Doom's stolen power was gone. The Fantastic Four then watched the empty board return toward the castle where the Silver Surfer was imprisoned.
 
 [BEAT 019 | Fantastic Four (1961) #60 | PAGE TBD_PAGE_PASS | DOOM_POWERLESS_PANEL — Doom after losing the Power Cosmic | FRAMING panel_crop | CAPTURE_NEEDED]
 Stealing power from others had become a craving for Doom, and a far greater prize was approaching from outer space.
@@ -88,11 +88,11 @@ Kang the Conqueror wasn't about to let Doom steal the prize. Kang blasted Doom's
 [BEAT 026 | Marvel Super Heroes Secret Wars (1984) #2 | PAGE TBD_PAGE_PASS | DOOM_CRASH_PANEL — Doctor Doom's burning jet slamming into the alien rocks of Battleworld | FRAMING panel_crop | CAPTURE_NEEDED]
 Kang's ambush blew Doom's craft out of the sky in a shower of flaming debris. Yet even battered and stranded in the dust, Victor von Doom refused to bow — especially to a hero.
 
-[BEAT 027 | Marvel Super Heroes Secret Wars (1984) #2 | PAGE TBD_PAGE_PASS | CAP_HAND_REFUSED_PANEL — Captain America offering Doom a helping hand as Doom slaps it away | FRAMING panel_crop | CAPTURE_NEEDED | OLD b061]
-Doom's force field saved him. When Captain America stepped through the smoke and offered a hand up, Doom slapped it away and swore revenge on Kang.
+[BEAT 027 | Marvel Super Heroes Secret Wars (1984) #1 | PAGE 21 | MIDDLE_PANEL — Captain America leads the heroes as they react to the downed ship and set off to inspect the debris | FRAMING panel_crop | ON_BOX | OLD b061]
+Captain America heard the blast that destroyed Doom's ship. He led the other heroes off to investigate the large piece of debris that had fallen nearby.
 
-[BEAT 028 | Marvel Super Heroes Secret Wars (1984) #2 | PAGE TBD_PAGE_PASS | DOOM_VOWS_PANEL — Doom rejecting Captain America's offered hand | FRAMING zoom | CAPTURE_NEEDED]
-Doom rejected the pity he saw in Captain America's eyes and swore that everyone would regret that moment.
+[BEAT 028 | Marvel Super Heroes Secret Wars (1984) #1 | PAGE 21 | STORM_CARRIES_HEROES_PANEL — Bottom panel: Storm carries Captain America and the other heroes on the wind toward the wreckage | FRAMING zoom | ON_BOX]
+Storm carried Captain America and the other heroes toward the wreckage on the wind.
 
 [BEAT 029 | Marvel Super Heroes Secret Wars (1984) #4 | PAGE TBD_PAGE_PASS | ULTRON_REPROGRAMMED_PANEL — Doctor Doom wiring glowing control circuits directly into Ultron's adamantium skull | FRAMING panel_crop | CAPTURE_NEEDED]
 Returning quietly to the villains' base, Doom wasted zero time on speeches. Using his unmatched engineering skill, he rewired the lifeless shell of Ultron into a loyal executioner answerable strictly to Victor von Doom.

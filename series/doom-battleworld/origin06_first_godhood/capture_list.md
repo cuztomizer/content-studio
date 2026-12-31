@@ -2,8 +2,8 @@
 
 - **Status:** fully narrated
 - **Total beats:** 63 (previously 40)
-- **Needs capture:** 51 (+15 newly appended)
-- **On box:** 12
+- **Needs capture:** 48
+- **On box:** 15
 - **One page per beat:** Every beat below needs one captured page from marvelcomicsapp.com. Existing capture requests preserved; new beats appended.
 
 ## Marvel Super Heroes Secret Wars (1984) #10 (11 beats)
@@ -33,11 +33,10 @@
 ## Fantastic Four (1961) #59 (1 beat)
   - **Beat 013** (Chapter 2: The Barrier of Galactus) [appended]: EARTH_PANIC_PANEL — Military jets and world leaders watching helplessly as cosmic Doom hovers above the globe — framing: pan — page: TBD_PAGE_PASS
 
-## Fantastic Four (1961) #60 (5 beats)
+## Fantastic Four (1961) #60 (4 beats)
   - **Beat 014** (Chapter 2: The Barrier of Galactus) [appended]: REED_BAIT_PANEL — Reed Richards piloting a rocket straight toward the upper atmosphere while taunting Doom — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 016** (Chapter 2: The Barrier of Galactus) [existing]: BARRIER_PANEL — Doom striking Galactus's barrier around Earth — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 017** (Chapter 2: The Barrier of Galactus) [appended]: BARRIER_COLLISION_PANEL — Doctor Doom slamming violently into Galactus's invisible cosmic barrier high above Earth — framing: full_page — page: TBD_PAGE_PASS
-  - **Beat 018** (Chapter 2: The Barrier of Galactus) [old b042]: SURFER_RESTORED_PANEL — Silver Surfer reunited with his board after Doom loses the power — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 019** (Chapter 2: The Barrier of Galactus) [existing]: DOOM_POWERLESS_PANEL — Doom after losing the Power Cosmic — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## Marvel Super Heroes Secret Wars (1984) #1 (3 beats)
@@ -45,10 +44,8 @@
   - **Beat 022** (Chapter 3: Battleworld 1984 and the Fall of Kang) [appended]: VILLAINS_BRAWL_PANEL — Ultron, Absorbing Man, Wrecking Crew, and Kang arguing violently inside the villains' base — framing: pan — page: TBD_PAGE_PASS
   - **Beat 024** (Chapter 3: Battleworld 1984 and the Fall of Kang) [appended]: DOOM_EYES_BEYONDER_PANEL — Close-up of Doom's visor staring straight up into the rift where the Beyonder watches — framing: zoom — page: TBD_PAGE_PASS
 
-## Marvel Super Heroes Secret Wars (1984) #2 (3 beats)
+## Marvel Super Heroes Secret Wars (1984) #2 (1 beat)
   - **Beat 026** (Chapter 3: Battleworld 1984 and the Fall of Kang) [appended]: DOOM_CRASH_PANEL — Doctor Doom's burning jet slamming into the alien rocks of Battleworld — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 027** (Chapter 3: Battleworld 1984 and the Fall of Kang) [old b061]: CAP_HAND_REFUSED_PANEL — Captain America offering Doom a helping hand as Doom slaps it away — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 028** (Chapter 3: Battleworld 1984 and the Fall of Kang) [existing]: DOOM_VOWS_PANEL — Doom rejecting Captain America's offered hand — framing: zoom — page: TBD_PAGE_PASS
 
 ## Marvel Super Heroes Secret Wars (1984) #4 (1 beat)
   - **Beat 029** (Chapter 3: Battleworld 1984 and the Fall of Kang) [appended]: ULTRON_REPROGRAMMED_PANEL — Doctor Doom wiring glowing control circuits directly into Ultron's adamantium skull — framing: panel_crop — page: TBD_PAGE_PASS
@@ -98,6 +95,9 @@
 - **Beat 042** (Chapter 5: The First Godhood and Klaw's Whisper) [old b065]: Marvel Super Heroes Secret Wars (1984) #11, page 27 — GOD_DOOM_1984_PANEL — Healed-face Doom holding ultimate power and wiping out the attacking heroes — framing: panel_crop — ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-11/GOD_DOOM_1984_PANEL_p27.webp
 - **Beat 046** (Chapter 5: The First Godhood and Klaw's Whisper) [old b064]: Marvel Super Heroes Secret Wars (1984) #11, page 19 — DOOM_RESURRECTS_KANG_PANEL — Omnipotent Doom resurrecting Kang and restoring Molecule Man's full power — framing: zoom — ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-11/DOOM_RESURRECTS_KANG_PANEL_p19.webp
 - **Beat 051** (Chapter 5: The First Godhood and Klaw's Whisper) [old b066]: Marvel Super Heroes Secret Wars (1984) #12, page 33 — KLAW_TRICK_PANEL — The Beyonder hiding inside Klaw manipulating Doom and reclaiming his power — framing: pan — ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-12/KLAW_TRICK_PANEL_p33.webp
+- **Beat 018** (Chapter 2: The Barrier of Galactus) [old b042]: Fantastic Four (1961) #60, page 21 — BOTTOM_MIDDLE_AND_BOTTOM_RIGHT_PANELS — Middle-right panel shows the Thing falling free; bottom panels show the Fantastic Four watching the empty surfboard return toward the castle — framing: panel_crop — ../ep01_doom/pages/fantastic-four-1961-060/BARRIER_PANEL_p21.webp
+- **Beat 027** (Chapter 3: Battleworld 1984 and the Fall of Kang) [old b061]: Marvel Super Heroes Secret Wars (1984) #1, page 21 — MIDDLE_PANEL — Captain America leads the heroes as they react to the downed ship and set off to inspect the debris — framing: panel_crop — ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-01/KANG_SHOOTS_DOOM_PANEL_p21.webp
+- **Beat 028** (Chapter 3: Battleworld 1984 and the Fall of Kang): Marvel Super Heroes Secret Wars (1984) #1, page 21 — STORM_CARRIES_HEROES_PANEL — Bottom panel: Storm carries Captain America and the other heroes on the wind toward the wreckage — framing: zoom — ../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-01/KANG_SHOOTS_DOOM_PANEL_p21.webp
 
 ---
 
@@ -120,3 +120,8 @@
 - **Fantastic Four (1961) #288:** 7 total capture pages (5 existing, 2 newly appended)
 - **Fantastic Four (1961) #287:** 2 total capture pages (1 existing, 1 newly appended)
 - **Fantastic Four (1998) #54:** 1 total capture pages (1 existing, 0 newly appended)
+
+## Appendix: Legacy Episode 1 Capture Review (Dec 31, 2026)
+
+- **Beats locked on box in this pass:** 3 (b018, b027, b028).
+- **New capture pages required in this pass:** 0.
