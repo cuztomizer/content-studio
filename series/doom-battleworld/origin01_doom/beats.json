@@ -8,7 +8,7 @@
   "narrator_voice": "en-US-BrianMultilingualNeural",
   "total_beats": 175,
   "total_words": 4045,
-  "estimated_duration_min": 27.0,
+  "estimated_duration_min": 27,
   "sync_qa_verified": false,
   "one_page_per_beat": true,
   "timing_basis": "Estimated at 150 words per minute, the series planning rate. Lock to recorded Brian TTS before release.",
@@ -39,7 +39,7 @@
         "capture_needed": false
       },
       "framing": "zoom",
-      "start_sec": 0.0,
+      "start_sec": 0,
       "end_sec": 2.8,
       "source_beat": "b001"
     },
@@ -80,10 +80,10 @@
       "text": "Every year, Doom fought this same losing war against Hell.",
       "word_count": 10,
       "issue": "Books of Doom (2005) #6",
-      "page": "TBD_PAGE_PASS",
+      "page": 18,
       "panel_region": "MIDSUMMER_EVE_PANEL — Doom challenging Mephisto's demon hordes on Midsummer's Eve",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/books-of-doom-2005-06/MIDSUMMER_BARGAIN_PANEL_p18.webp",
+      "capture_needed": false,
       "beat_id": "b003",
       "spoken": "Every year, Doom fought this same losing war against Hell.",
       "tts_audio": "audio/beat_003.mp3",
@@ -99,7 +99,9 @@
       "framing": "panel_crop",
       "start_sec": 7.2,
       "end_sec": 11.2,
-      "source_beat": "b003"
+      "source_beat": "b003",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "top half, Doom confronting Mephisto"
     },
     {
       "chapter": "Cold Open",
@@ -185,7 +187,7 @@
         "capture_needed": true
       },
       "start_sec": 25.6,
-      "end_sec": 36.0,
+      "end_sec": 36,
       "source_beat": null
     },
     {
@@ -213,8 +215,8 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 36.0,
-      "end_sec": 42.0,
+      "start_sec": 36,
+      "end_sec": 42,
       "source_beat": null
     },
     {
@@ -242,7 +244,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 42.0,
+      "start_sec": 42,
       "end_sec": 50.4,
       "source_beat": null
     },
@@ -388,7 +390,7 @@
         "capture_needed": true
       },
       "start_sec": 83.2,
-      "end_sec": 90.0,
+      "end_sec": 90,
       "source_beat": null
     },
     {
@@ -416,8 +418,8 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 90.0,
-      "end_sec": 100.0,
+      "start_sec": 90,
+      "end_sec": 100,
       "source_beat": null
     },
     {
@@ -445,7 +447,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 100.0,
+      "start_sec": 100,
       "end_sec": 112.8,
       "source_beat": null
     },
@@ -533,7 +535,7 @@
         "capture_needed": true
       },
       "start_sec": 134.4,
-      "end_sec": 142.0,
+      "end_sec": 142,
       "source_beat": null
     },
     {
@@ -544,10 +546,10 @@
       "text": "This grave in Latveria leads back to Victor von Doom's childhood. He was born into a Romani clan persecuted by the country's cruel Baron.",
       "word_count": 24,
       "issue": "Fantastic Four Annual #2 (1964)",
-      "page": "TBD_PAGE_PASS",
+      "page": 3,
       "panel_region": "OPENING_GRAVE_PANEL — Boris leading Doom to a windswept grave in Latveria",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/OPENING_GRAVE_PANEL_p03.webp",
+      "capture_needed": false,
       "beat_id": "b019",
       "spoken": "This grave in Latveria leads back to Victor von Doom's childhood. He was born into a Romani clan persecuted by the country's cruel Baron.",
       "tts_audio": "audio/beat_019.mp3",
@@ -561,9 +563,11 @@
         "capture_needed": true
       },
       "framing": "zoom",
-      "start_sec": 142.0,
+      "start_sec": 142,
       "end_sec": 151.6,
-      "source_beat": "b004"
+      "source_beat": "b004",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "middle-left panel, Doom visiting the grave"
     },
     {
       "chapter": "Chapter 2: The Romani Boy and Cynthia's Bargain",
@@ -620,7 +624,7 @@
         "capture_needed": true
       },
       "start_sec": 159.6,
-      "end_sec": 170.0,
+      "end_sec": 170,
       "source_beat": null
     },
     {
@@ -648,7 +652,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 170.0,
+      "start_sec": 170,
       "end_sec": 176.4,
       "source_beat": null
     },
@@ -660,10 +664,10 @@
       "text": "His mother, Cynthia von Doom, was a mystic who made a desperate bargain with Mephisto for the power to protect her people from the Baron's soldiers.",
       "word_count": 26,
       "issue": "Books of Doom (2005) #1",
-      "page": "TBD_PAGE_PASS",
+      "page": 5,
       "panel_region": "CYNTHIA_BARGAIN_PANEL — Cynthia von Doom channeling dark power after her devil's bargain",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/books-of-doom-2005-01/CYNTHIA_BARGAIN_PANEL_p05.webp",
+      "capture_needed": false,
       "beat_id": "b023",
       "spoken": "His mother, Cynthia von Doom, was a mystic who made a desperate bargain with Mephisto for the power to protect her people from the Baron's soldiers.",
       "tts_audio": "audio/beat_023.mp3",
@@ -679,7 +683,9 @@
       "framing": "panel_crop",
       "start_sec": 176.4,
       "end_sec": 186.8,
-      "source_beat": "b005"
+      "source_beat": "b005",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "full page, especially bottom panel of Cynthia overlooking the town"
     },
     {
       "chapter": "Chapter 2: The Romani Boy and Cynthia's Bargain",
@@ -707,7 +713,7 @@
         "capture_needed": true
       },
       "start_sec": 186.8,
-      "end_sec": 196.0,
+      "end_sec": 196,
       "source_beat": null
     },
     {
@@ -718,10 +724,10 @@
       "text": "Mephisto twisted the deal. Cynthia's power drove her into a bloody rampage, and when she realized innocent children had died, she gave up the magic and died — surrendering her soul straight to Hell.",
       "word_count": 34,
       "issue": "Books of Doom (2005) #1",
-      "page": "TBD_PAGE_PASS",
+      "page": 6,
       "panel_region": "CYNTHIA_FALL_PANEL — Cynthia horrified by the slaughter, renouncing the power as she dies",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/books-of-doom-2005-01/CYNTHIA_FALL_PANEL_p06.webp",
+      "capture_needed": false,
       "beat_id": "b025",
       "spoken": "Mephisto twisted the deal. Cynthia's power drove her into a bloody rampage, and when she realized innocent children had died, she gave up the magic and died — surrendering her soul straight to Hell.",
       "tts_audio": "audio/beat_025.mp3",
@@ -735,9 +741,11 @@
         "capture_needed": true
       },
       "framing": "pan",
-      "start_sec": 196.0,
+      "start_sec": 196,
       "end_sec": 209.6,
-      "source_beat": "b006"
+      "source_beat": "b006",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "right side, top-right panel and bottom-right panel"
     },
     {
       "chapter": "Chapter 2: The Romani Boy and Cynthia's Bargain",
@@ -765,7 +773,7 @@
         "capture_needed": true
       },
       "start_sec": 209.6,
-      "end_sec": 218.0,
+      "end_sec": 218,
       "source_beat": null
     },
     {
@@ -793,7 +801,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 218.0,
+      "start_sec": 218,
       "end_sec": 225.2,
       "source_beat": null
     },
@@ -863,10 +871,10 @@
       "text": "Victor's father, Werner von Doom, was a gifted medicine man. One winter, the Baron's soldiers dragged Werner to the castle to cure the Baron's dying wife.",
       "word_count": 26,
       "issue": "Fantastic Four Annual #2 (1964)",
-      "page": "TBD_PAGE_PASS",
+      "page": 4,
       "panel_region": "WERNER_HEALER_PANEL — Werner von Doom summoned by the Baron's soldiers to heal the Baron's wife",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/WERNER_HEALER_PANEL_p04.webp",
+      "capture_needed": false,
       "beat_id": "b030",
       "spoken": "Victor's father, Werner von Doom, was a gifted medicine man. One winter, the Baron's soldiers dragged Werner to the castle to cure the Baron's dying wife.",
       "tts_audio": "audio/beat_030.mp3",
@@ -882,7 +890,9 @@
       "framing": "panel_crop",
       "start_sec": 248.8,
       "end_sec": 259.2,
-      "source_beat": "b007"
+      "source_beat": "b007",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "top-right panel, soldiers summoning Werner"
     },
     {
       "beat": 31,
@@ -892,10 +902,10 @@
       "text": "Her illness was incurable. When she died, the Baron blamed Werner and ordered his execution, forcing Werner to grab young Victor and flee into a freezing blizzard.",
       "word_count": 27,
       "issue": "Fantastic Four Annual #2 (1964)",
-      "page": "TBD_PAGE_PASS",
+      "page": 5,
       "panel_region": "WERNER_FLIGHT_PANEL — Werner fleeing into the snowy mountains clutching young Victor",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/WERNER_FLIGHT_PANEL_p05.webp",
+      "capture_needed": false,
       "beat_id": "b031",
       "spoken": "Her illness was incurable. When she died, the Baron blamed Werner and ordered his execution, forcing Werner to grab young Victor and flee into a freezing blizzard.",
       "tts_audio": "audio/beat_031.mp3",
@@ -910,8 +920,10 @@
       },
       "framing": "zoom",
       "start_sec": 259.2,
-      "end_sec": 270.0,
-      "source_beat": "b008"
+      "end_sec": 270,
+      "source_beat": "b008",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "bottom-left and bottom-center panels"
     },
     {
       "beat": 32,
@@ -921,10 +933,10 @@
       "text": "The nineteen sixty-four Fantastic Four Annual tells it this way: Werner gave his coat to Victor, and by morning his father had frozen to death in the snow.",
       "word_count": 28,
       "issue": "Fantastic Four Annual #2 (1964)",
-      "page": "TBD_PAGE_PASS",
+      "page": 5,
       "panel_region": "WERNER_DEATH_PANEL — Werner giving his coat to Victor and freezing to death in the snow",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/WERNER_FLIGHT_PANEL_p05.webp",
+      "capture_needed": false,
       "beat_id": "b032",
       "spoken": "The nineteen sixty-four Fantastic Four Annual tells it this way: Werner gave his coat to Victor, and by morning his father had frozen to death in the snow.",
       "tts_audio": "audio/beat_032.mp3",
@@ -938,9 +950,11 @@
         "capture_needed": true
       },
       "framing": "zoom",
-      "start_sec": 270.0,
+      "start_sec": 270,
       "end_sec": 281.2,
-      "source_beat": "b009"
+      "source_beat": "b009",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "bottom-center and bottom-right panels"
     },
     {
       "chapter": "Chapter 2: The Romani Boy and Cynthia's Bargain",
@@ -968,7 +982,7 @@
         "capture_needed": true
       },
       "start_sec": 281.2,
-      "end_sec": 288.0,
+      "end_sec": 288,
       "source_beat": null
     },
     {
@@ -979,10 +993,10 @@
       "text": "Taken in by Boris and comforted by Valeria, the girl he would one day love, Victor grew up determined that no ruler would ever hold such power over him again.",
       "word_count": 30,
       "issue": "Books of Doom (2005) #1",
-      "page": "TBD_PAGE_PASS",
+      "page": 12,
       "panel_region": "YOUNG_VICTOR_VOW_PANEL — Young Victor beside Boris and young Valeria swearing revenge",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/books-of-doom-2005-01/CLAN_PERSECUTION_PANEL_p12.webp",
+      "capture_needed": false,
       "beat_id": "b034",
       "spoken": "Taken in by Boris and comforted by Valeria, the girl he would one day love, Victor grew up determined that no ruler would ever hold such power over him again.",
       "tts_audio": "audio/beat_034.mp3",
@@ -996,9 +1010,11 @@
         "capture_needed": true
       },
       "framing": "pan",
-      "start_sec": 288.0,
-      "end_sec": 300.0,
-      "source_beat": "b010"
+      "start_sec": 288,
+      "end_sec": 300,
+      "source_beat": "b010",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "lower-middle panel, Boris, Victor and Valeria together"
     },
     {
       "beat": 35,
@@ -1008,10 +1024,10 @@
       "text": "Every raid by the Baron's troops taught Victor the same brutal lesson: compassion without absolute power was just another way to die in the snow.",
       "word_count": 25,
       "issue": "Books of Doom (2005) #1",
-      "page": "TBD_PAGE_PASS",
+      "page": 12,
       "panel_region": "CLAN_PERSECUTION_PANEL — The Baron's soldiers harassing the Romani camp while Victor watches in cold fury",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/books-of-doom-2005-01/CLAN_PERSECUTION_PANEL_p12.webp",
+      "capture_needed": false,
       "beat_id": "b035",
       "spoken": "Every raid by the Baron's troops taught Victor the same brutal lesson: compassion without absolute power was just another way to die in the snow.",
       "tts_audio": "audio/beat_035.mp3",
@@ -1025,9 +1041,11 @@
         "capture_needed": true
       },
       "framing": "panel_crop",
-      "start_sec": 300.0,
-      "end_sec": 310.0,
-      "source_beat": "b011"
+      "start_sec": 300,
+      "end_sec": 310,
+      "source_beat": "b011",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "top panel, soldiers arriving, and upper-middle panel, furious Victor"
     },
     {
       "beat": 36,
@@ -1037,10 +1055,10 @@
       "text": "Then Victor discovered his mother's hidden trunk of mystic books and instruments. He did not choose between magic and science — he mastered both.",
       "word_count": 24,
       "issue": "Fantastic Four Annual #2 (1964)",
-      "page": "TBD_PAGE_PASS",
+      "page": 6,
       "panel_region": "MYSTIC_CHEST_PANEL — Victor opening his mother's hidden chest of occult relics and tomes",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/MYSTIC_CHEST_PANEL_p06.webp",
+      "capture_needed": false,
       "beat_id": "b036",
       "spoken": "Then Victor discovered his mother's hidden trunk of mystic books and instruments. He did not choose between magic and science — he mastered both.",
       "tts_audio": "audio/beat_036.mp3",
@@ -1054,9 +1072,11 @@
         "capture_needed": true
       },
       "framing": "zoom",
-      "start_sec": 310.0,
+      "start_sec": 310,
       "end_sec": 319.6,
-      "source_beat": "b012"
+      "source_beat": "b012",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "middle-center and middle-right panels; Victor is tied up while another character opens the chest"
     },
     {
       "chapter": "Chapter 2: The Romani Boy and Cynthia's Bargain",
@@ -1124,10 +1144,10 @@
       "text": "Using his inventions, he began raiding the Baron's soldiers to protect his clan, until word of the boy genius crossed the Atlantic and earned him a scholarship to America.",
       "word_count": 29,
       "issue": "Astonishing Tales (1970) #8",
-      "page": "TBD_PAGE_PASS",
+      "page": 27,
       "panel_region": "SORCERY_STUDY_PANEL — Victor blending occult rituals with early scientific apparatus",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/astonishing-tales-1970-08/SORCERY_STUDY_PANEL_p27.webp",
+      "capture_needed": false,
       "beat_id": "b039",
       "spoken": "Using his inventions, he began raiding the Baron's soldiers to protect his clan, until word of the boy genius crossed the Atlantic and earned him a scholarship to America.",
       "tts_audio": "audio/beat_039.mp3",
@@ -1143,7 +1163,9 @@
       "framing": "panel_crop",
       "start_sec": 339.2,
       "end_sec": 350.8,
-      "source_beat": "b013"
+      "source_beat": "b013",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "Top-left panel: adult armored Doom performing a summoning ritual amid yellow energy; not young Victor or scientific apparatus."
     },
     {
       "chapter": "Chapter 2: The Romani Boy and Cynthia's Bargain",
@@ -1171,7 +1193,7 @@
         "capture_needed": true
       },
       "start_sec": 350.8,
-      "end_sec": 358.0,
+      "end_sec": 358,
       "source_beat": null
     },
     {
@@ -1199,7 +1221,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 358.0,
+      "start_sec": 358,
       "end_sec": 368.8,
       "source_beat": null
     },
@@ -1229,7 +1251,7 @@
         "capture_needed": true
       },
       "start_sec": 368.8,
-      "end_sec": 382.0,
+      "end_sec": 382,
       "source_beat": null
     },
     {
@@ -1240,10 +1262,10 @@
       "text": "Victor left Valeria and Latveria behind for one reason: American labs had the equipment he needed to tear open Hell and pull his mother out. He had no idea his new classmate was about to ruin everything.",
       "word_count": 37,
       "issue": "Books of Doom (2005) #1",
-      "page": "TBD_PAGE_PASS",
+      "page": 24,
       "panel_region": "LEAVING_LATVERIA_PANEL — Victor leaving Valeria and Latveria behind for State University",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/books-of-doom-2005-01/LEAVING_LATVERIA_PANEL_p24.webp",
+      "capture_needed": false,
       "beat_id": "b043",
       "spoken": "Victor left Valeria and Latveria behind for one reason: American labs had the equipment he needed to tear open Hell and pull his mother out. He had no idea his new classmate was about to ruin everything.",
       "tts_audio": "audio/beat_043.mp3",
@@ -1257,9 +1279,11 @@
         "capture_needed": true
       },
       "framing": "pan",
-      "start_sec": 382.0,
+      "start_sec": 382,
       "end_sec": 396.8,
-      "source_beat": "b014"
+      "source_beat": "b014",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "lower-left handshake panel with Boris and Valeria, and bottom panel"
     },
     {
       "chapter": "Chapter 2: The Romani Boy and Cynthia's Bargain",
@@ -1298,10 +1322,10 @@
       "text": "At State University in New York, Victor von Doom was brilliant, isolated, and completely intolerant of anyone questioning his genius.",
       "word_count": 20,
       "issue": "Fantastic Four Annual #2 (1964)",
-      "page": "TBD_PAGE_PASS",
+      "page": 10,
       "panel_region": "STATE_U_ARRIVAL_PANEL — Victor von Doom arriving at State University in America",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/REED_WARNING_PANEL_p10.webp",
+      "capture_needed": false,
       "beat_id": "b045",
       "spoken": "At State University in New York, Victor von Doom was brilliant, isolated, and completely intolerant of anyone questioning his genius.",
       "tts_audio": "audio/beat_045.mp3",
@@ -1317,7 +1341,9 @@
       "framing": "pan",
       "start_sec": 403.6,
       "end_sec": 411.6,
-      "source_beat": "b015"
+      "source_beat": "b015",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "top-left panel, Victor arriving on campus with luggage"
     },
     {
       "chapter": "Chapter 3: State University, Reed Richards and the Scar",
@@ -1356,10 +1382,10 @@
       "text": "There he met the one mind on campus who could keep up with him: Reed Richards. Reed tried to be his friend, and Victor hated him on sight.",
       "word_count": 28,
       "issue": "Fantastic Four Annual #2 (1964)",
-      "page": "TBD_PAGE_PASS",
+      "page": 10,
       "panel_region": "MEETING_REED_PANEL — Young Reed Richards offering friendship and examining Victor's notes",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/REED_WARNING_PANEL_p10.webp",
+      "capture_needed": false,
       "beat_id": "b047",
       "spoken": "There he met the one mind on campus who could keep up with him: Reed Richards. Reed tried to be his friend, and Victor hated him on sight.",
       "tts_audio": "audio/beat_047.mp3",
@@ -1375,7 +1401,9 @@
       "framing": "pan",
       "start_sec": 416.4,
       "end_sec": 427.6,
-      "source_beat": "b016"
+      "source_beat": "b016",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "top-left panel shows Victor refusing Reed; middle-right panel shows Reed examining Victor's notes"
     },
     {
       "chapter": "Chapter 3: State University, Reed Richards and the Scar",
@@ -1443,10 +1471,10 @@
       "text": "Locked inside his dorm room, Victor built a dimensional machine designed to pierce the barrier between Earth and the netherworld so he could speak to Cynthia von Doom.",
       "word_count": 28,
       "issue": "Books of Doom (2005) #2",
-      "page": "TBD_PAGE_PASS",
+      "page": 8,
       "panel_region": "HELL_DEVICE_PANEL — Victor constructing the dimensional transceiver in his dorm room",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/books-of-doom-2005-02/HELL_DEVICE_PANEL_p08.webp",
+      "capture_needed": false,
       "beat_id": "b050",
       "spoken": "Locked inside his dorm room, Victor built a dimensional machine designed to pierce the barrier between Earth and the netherworld so he could speak to Cynthia von Doom.",
       "tts_audio": "audio/beat_050.mp3",
@@ -1462,7 +1490,9 @@
       "framing": "panel_crop",
       "start_sec": 444.4,
       "end_sec": 455.6,
-      "source_beat": "b017"
+      "source_beat": "b017",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "Bottom panel: Victor stands in the doorway looking at the dimensional machine in his private laboratory."
     },
     {
       "chapter": "Chapter 3: State University, Reed Richards and the Scar",
@@ -1501,10 +1531,10 @@
       "text": "Reed glanced at Victor's equations and spotted a flaw in the calculations. He warned Victor that the machine was unstable, and Victor threw him out of the room.",
       "word_count": 28,
       "issue": "Fantastic Four Annual #2 (1964)",
-      "page": "TBD_PAGE_PASS",
+      "page": 10,
       "panel_region": "REED_WARNING_PANEL — Reed pointing out a flaw in Victor's equations while Victor snaps at him",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/REED_WARNING_PANEL_p10.webp",
+      "capture_needed": false,
       "beat_id": "b052",
       "spoken": "Reed glanced at Victor's equations and spotted a flaw in the calculations. He warned Victor that the machine was unstable, and Victor threw him out of the room.",
       "tts_audio": "audio/beat_052.mp3",
@@ -1519,8 +1549,10 @@
       },
       "framing": "zoom",
       "start_sec": 466.8,
-      "end_sec": 478.0,
-      "source_beat": "b018"
+      "end_sec": 478,
+      "source_beat": "b018",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "middle-right and bottom-left panels"
     },
     {
       "beat": 53,
@@ -1530,10 +1562,10 @@
       "text": "Refusing to believe Reed Richards could ever correct him, Victor threw the switch anyway. For one terrifying second, the portal tore open to Hell — and Mephisto stared right back.",
       "word_count": 30,
       "issue": "Books of Doom (2005) #2",
-      "page": "TBD_PAGE_PASS",
+      "page": 17,
       "panel_region": "MEPHISTO_GLIMPSE_PANEL — The portal opening briefly to Hell as Mephisto notices Victor",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/books-of-doom-2005-02/MEPHISTO_GLIMPSE_PANEL_p17.webp",
+      "capture_needed": false,
       "beat_id": "b053",
       "spoken": "Refusing to believe Reed Richards could ever correct him, Victor threw the switch anyway. For one terrifying second, the portal tore open to Hell — and Mephisto stared right back.",
       "tts_audio": "audio/beat_053.mp3",
@@ -1547,9 +1579,11 @@
         "capture_needed": true
       },
       "framing": "panel_crop",
-      "start_sec": 478.0,
-      "end_sec": 490.0,
-      "source_beat": "b019"
+      "start_sec": 478,
+      "end_sec": 490,
+      "source_beat": "b019",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "Lower half of the spread: huge red Mephisto in Hell reaches toward Victor, who stands at lower left."
     },
     {
       "chapter": "Chapter 3: State University, Reed Richards and the Scar",
@@ -1576,7 +1610,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 490.0,
+      "start_sec": 490,
       "end_sec": 498.8,
       "source_beat": null
     },
@@ -1588,10 +1622,10 @@
       "text": "Then the machine overloaded and exploded straight into Victor's face.",
       "word_count": 10,
       "issue": "Fantastic Four Annual #2 (1964)",
-      "page": "TBD_PAGE_PASS",
+      "page": 11,
       "panel_region": "LAB_EXPLOSION_PANEL — The machine exploding violently into Victor's face",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/LAB_EXPLOSION_PANEL_p11.webp",
+      "capture_needed": false,
       "beat_id": "b055",
       "spoken": "Then the machine overloaded and exploded straight into Victor's face.",
       "tts_audio": "audio/beat_055.mp3",
@@ -1607,7 +1641,9 @@
       "framing": "zoom",
       "start_sec": 498.8,
       "end_sec": 502.8,
-      "source_beat": "b020"
+      "source_beat": "b020",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "top-left and top-center panels"
     },
     {
       "chapter": "Chapter 3: State University, Reed Richards and the Scar",
@@ -1704,10 +1740,10 @@
       "text": "The university expelled him for conducting forbidden experiments. Lying in bandages, Victor refused to accept that his own pride had caused the blast — he convinced himself Reed Richards had sabotaged his work.",
       "word_count": 33,
       "issue": "Fantastic Four Annual #2 (1964)",
-      "page": "TBD_PAGE_PASS",
+      "page": 11,
       "panel_region": "BANDAGED_VICTOR_PANEL — Bandaged Victor expelled from State University, blaming Reed",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/LAB_EXPLOSION_PANEL_p11.webp",
+      "capture_needed": false,
       "beat_id": "b059",
       "spoken": "The university expelled him for conducting forbidden experiments. Lying in bandages, Victor refused to accept that his own pride had caused the blast — he convinced himself Reed Richards had sabotaged his work.",
       "tts_audio": "audio/beat_059.mp3",
@@ -1723,7 +1759,9 @@
       "framing": "panel_crop",
       "start_sec": 526.4,
       "end_sec": 539.6,
-      "source_beat": "b021"
+      "source_beat": "b021",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "top-right panel"
     },
     {
       "chapter": "Chapter 3: State University, Reed Richards and the Scar",
@@ -1751,7 +1789,7 @@
         "capture_needed": true
       },
       "start_sec": 539.6,
-      "end_sec": 548.0,
+      "end_sec": 548,
       "source_beat": null
     },
     {
@@ -1779,7 +1817,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 548.0,
+      "start_sec": 548,
       "end_sec": 555.6,
       "source_beat": null
     },
@@ -1809,7 +1847,7 @@
         "capture_needed": true
       },
       "start_sec": 555.6,
-      "end_sec": 564.0,
+      "end_sec": 564,
       "source_beat": null
     },
     {
@@ -1820,10 +1858,10 @@
       "text": "Humiliated and expelled, Victor crossed the world searching for ancient secrets, until he reached the frozen mountains of Tibet and a hidden order of monks.",
       "word_count": 25,
       "issue": "Fantastic Four Annual #2 (1964)",
-      "page": "TBD_PAGE_PASS",
+      "page": 11,
       "panel_region": "WANDERING_WORLD_PANEL — Victor wandering into the snowy peaks of Tibet",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/LAB_EXPLOSION_PANEL_p11.webp",
+      "capture_needed": false,
       "beat_id": "b063",
       "spoken": "Humiliated and expelled, Victor crossed the world searching for ancient secrets, until he reached the frozen mountains of Tibet and a hidden order of monks.",
       "tts_audio": "audio/beat_063.mp3",
@@ -1837,9 +1875,11 @@
         "capture_needed": true
       },
       "framing": "pan",
-      "start_sec": 564.0,
-      "end_sec": 574.0,
-      "source_beat": "b022"
+      "start_sec": 564,
+      "end_sec": 574,
+      "source_beat": "b022",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "middle-center panel"
     },
     {
       "chapter": "Chapter 4: The Monks, the Iron Mask and the King of Latveria",
@@ -1866,7 +1906,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 574.0,
+      "start_sec": 574,
       "end_sec": 578.4,
       "source_beat": null
     },
@@ -2023,10 +2063,10 @@
       "text": "An ancient order of Tibetan monks rescued Victor from the snow and taught him their forgotten disciplines. Within months, the student had become their master.",
       "word_count": 25,
       "issue": "Fantastic Four Annual #2 (1964)",
-      "page": "TBD_PAGE_PASS",
+      "page": 11,
       "panel_region": "TIBET_MONKS_PANEL — Tibetan monks carrying Victor into their mountain monastery",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/LAB_EXPLOSION_PANEL_p11.webp",
+      "capture_needed": false,
       "beat_id": "b070",
       "spoken": "An ancient order of Tibetan monks rescued Victor from the snow and taught him their forgotten disciplines. Within months, the student had become their master.",
       "tts_audio": "audio/beat_070.mp3",
@@ -2042,7 +2082,9 @@
       "framing": "pan",
       "start_sec": 630.8,
       "end_sec": 640.8,
-      "source_beat": "b023"
+      "source_beat": "b023",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "middle-right panel"
     },
     {
       "chapter": "Chapter 4: The Monks, the Iron Mask and the King of Latveria",
@@ -2139,10 +2181,10 @@
       "text": "Victor ordered the monks to forge a suit of iron armor that blended medieval steel with advanced weaponry — and a mask to hide his imperfect face from the world forever.",
       "word_count": 31,
       "issue": "Fantastic Four Annual #2 (1964)",
-      "page": "TBD_PAGE_PASS",
+      "page": 11,
       "panel_region": "FORGING_ARMOR_PANEL — Monks hammering plates of steel armor over blazing coals",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/LAB_EXPLOSION_PANEL_p11.webp",
+      "capture_needed": false,
       "beat_id": "b074",
       "spoken": "Victor ordered the monks to forge a suit of iron armor that blended medieval steel with advanced weaponry — and a mask to hide his imperfect face from the world forever.",
       "tts_audio": "audio/beat_074.mp3",
@@ -2158,7 +2200,9 @@
       "framing": "panel_crop",
       "start_sec": 676.4,
       "end_sec": 688.8,
-      "source_beat": "b024"
+      "source_beat": "b024",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "bottom-left and bottom-right panels"
     },
     {
       "beat": 75,
@@ -2168,10 +2212,10 @@
       "text": "In Fantastic Four issue two hundred seventy-eight, the truth of that scar is revealed. The college blast had only left a small mark on Victor's cheek, but in his vanity and impatience, he seized the iron mask while it was still white-hot from the forge and pressed it onto his own flesh.",
       "word_count": 52,
       "issue": "Fantastic Four (1961) #278",
-      "page": "TBD_PAGE_PASS",
+      "page": 12,
       "panel_region": "HOT_MASK_PANEL — Victor grabbing the glowing white-hot iron mask and pressing it to his face",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-1961-278/HOT_MASK_PANEL_p12.webp",
+      "capture_needed": false,
       "beat_id": "b075",
       "spoken": "In Fantastic Four issue two hundred seventy-eight, the truth of that scar is revealed. The college blast had only left a small mark on Victor's cheek, but in his vanity and impatience, he seized the iron mask while it was still white-hot from the forge and pressed it onto his own flesh.",
       "tts_audio": "audio/beat_075.mp3",
@@ -2187,7 +2231,9 @@
       "framing": "zoom",
       "start_sec": 688.8,
       "end_sec": 709.6,
-      "source_beat": "b025"
+      "source_beat": "b025",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "Middle row: Victor pulls the red-hot iron mask onto his face, declaring himself Doctor Doom."
     },
     {
       "beat": 76,
@@ -2197,10 +2243,10 @@
       "text": "The searing metal burned Doom's face behind the iron. From that moment on, the man beneath the mask hid himself behind the name Doctor Doom.",
       "word_count": 25,
       "issue": "Fantastic Four (1961) #278",
-      "page": "TBD_PAGE_PASS",
+      "page": 13,
       "panel_region": "DOOM_REBORN_PANEL — Steam rising from the seared iron mask as Doctor Doom rises",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-1961-278/DOOM_REBORN_PANEL_p13.webp",
+      "capture_needed": false,
       "beat_id": "b076",
       "spoken": "The searing metal burned Doom's face behind the iron. From that moment on, the man beneath the mask hid himself behind the name Doctor Doom.",
       "tts_audio": "audio/beat_076.mp3",
@@ -2216,7 +2262,9 @@
       "framing": "panel_crop",
       "start_sec": 709.6,
       "end_sec": 719.6,
-      "source_beat": "b026"
+      "source_beat": "b026",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "Top-left panel: masked Doom clutches his smoking mask; bottom-right panel: Doom rises with arms raised in his green cloak."
     },
     {
       "chapter": "Chapter 4: The Monks, the Iron Mask and the King of Latveria",
@@ -2244,7 +2292,7 @@
         "capture_needed": true
       },
       "start_sec": 719.6,
-      "end_sec": 728.0,
+      "end_sec": 728,
       "source_beat": null
     },
     {
@@ -2255,10 +2303,10 @@
       "text": "Clad in iron and backed by his first Doombots, Doom returned to Latveria, marched straight into the Baron's castle, and overthrew the regime that had murdered his parents.",
       "word_count": 28,
       "issue": "Books of Doom (2005) #5",
-      "page": "TBD_PAGE_PASS",
+      "page": 19,
       "panel_region": "LATVERIA_COUP_PANEL — Doom storming Castle Doom and confronting Baron Vladimir Fortunov",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/books-of-doom-2005-05/LATVERIA_COUP_PANEL_p19.webp",
+      "capture_needed": false,
       "beat_id": "b078",
       "spoken": "Clad in iron and backed by his first Doombots, Doom returned to Latveria, marched straight into the Baron's castle, and overthrew the regime that had murdered his parents.",
       "tts_audio": "audio/beat_078.mp3",
@@ -2272,9 +2320,11 @@
         "capture_needed": true
       },
       "framing": "pan",
-      "start_sec": 728.0,
+      "start_sec": 728,
       "end_sec": 739.2,
-      "source_beat": "b027"
+      "source_beat": "b027",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "Top and middle panels: Doom confronts Baron Vladimir Fortunov via a communication screen and demands he surrender. The issue ends before Doom storms the king's citadel."
     },
     {
       "chapter": "Chapter 4: The Monks, the Iron Mask and the King of Latveria",
@@ -2400,10 +2450,10 @@
       "text": "He crowned himself King of Latveria, rebuilt the nation into a technological fortress, and gave his people prosperity — on one condition: absolute obedience.",
       "word_count": 24,
       "issue": "Books of Doom (2005) #6",
-      "page": "TBD_PAGE_PASS",
+      "page": 16,
       "panel_region": "CROWN_OF_LATVERIA_PANEL — Doom claiming the throne of Latveria as absolute monarch",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/books-of-doom-2005-06/CROWN_OF_LATVERIA_PANEL_p16.webp",
+      "capture_needed": false,
       "beat_id": "b083",
       "spoken": "He crowned himself King of Latveria, rebuilt the nation into a technological fortress, and gave his people prosperity — on one condition: absolute obedience.",
       "tts_audio": "audio/beat_083.mp3",
@@ -2419,7 +2469,9 @@
       "framing": "panel_crop",
       "start_sec": 773.6,
       "end_sec": 783.2,
-      "source_beat": "b028"
+      "source_beat": "b028",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "lower-right panels, coronation of Doom"
     },
     {
       "chapter": "Chapter 4: The Monks, the Iron Mask and the King of Latveria",
@@ -2458,10 +2510,10 @@
       "text": "Inside Latveria's borders, citizens bowed as Doombots patrolled the streets. To his people, Doom was both savior and jailer, and anyone who crossed him vanished.",
       "word_count": 25,
       "issue": "Books of Doom (2005) #6",
-      "page": "TBD_PAGE_PASS",
+      "page": 2,
       "panel_region": "DOOMSTADT_CITIZENS_PANEL — Latverian citizens bowing as Doombots patrol the cobblestone streets",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/books-of-doom-2005-06/DOOMSTADT_CITIZENS_PANEL_p02.webp",
+      "capture_needed": false,
       "beat_id": "b085",
       "spoken": "Inside Latveria's borders, citizens bowed as Doombots patrolled the streets. To his people, Doom was both savior and jailer, and anyone who crossed him vanished.",
       "tts_audio": "audio/beat_085.mp3",
@@ -2477,7 +2529,9 @@
       "framing": "zoom",
       "start_sec": 790.4,
       "end_sec": 800.4,
-      "source_beat": "b029"
+      "source_beat": "b029",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "full-page opening splash"
     },
     {
       "beat": 86,
@@ -2487,10 +2541,10 @@
       "text": "Yet every victory felt incomplete to Doom. Reed Richards was still alive, and Cynthia was still trapped in Mephisto's Hell.",
       "word_count": 20,
       "issue": "Fantastic Four (1961) #5",
-      "page": "TBD_PAGE_PASS",
+      "page": 22,
       "panel_region": "DOOM_VS_REED_FIRST_PANEL — Doom trapping Reed Richards inside Castle Doom's iron chambers",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-1961-005/DOOM_VS_REED_FIRST_PANEL_p22.webp",
+      "capture_needed": false,
       "beat_id": "b086",
       "spoken": "Yet every victory felt incomplete to Doom. Reed Richards was still alive, and Cynthia was still trapped in Mephisto's Hell.",
       "tts_audio": "audio/beat_086.mp3",
@@ -2506,7 +2560,9 @@
       "framing": "panel_crop",
       "start_sec": 800.4,
       "end_sec": 808.4,
-      "source_beat": "b030"
+      "source_beat": "b030",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "Top-left panel: Doom tells the trapped Reed and team there are four minutes left without oxygen. Middle and bottom panels: Reed collapses inside the air-tight chamber."
     },
     {
       "beat": 87,
@@ -2516,10 +2572,10 @@
       "text": "With a throne behind him, Doom began his annual Midsummer's Eve war against Mephisto. Once every year, he challenged the demon lord for his mother's soul — and every single year, Doom lost.",
       "word_count": 33,
       "issue": "Books of Doom (2005) #6",
-      "page": "TBD_PAGE_PASS",
+      "page": 18,
       "panel_region": "MIDSUMMER_BARGAIN_PANEL — Doom striking the annual Midsummer's Eve challenge against Mephisto",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/books-of-doom-2005-06/MIDSUMMER_BARGAIN_PANEL_p18.webp",
+      "capture_needed": false,
       "beat_id": "b087",
       "spoken": "With a throne behind him, Doom began his annual Midsummer's Eve war against Mephisto. Once every year, he challenged the demon lord for his mother's soul — and every single year, Doom lost.",
       "tts_audio": "audio/beat_087.mp3",
@@ -2535,7 +2591,9 @@
       "framing": "pan",
       "start_sec": 808.4,
       "end_sec": 821.6,
-      "source_beat": "b031"
+      "source_beat": "b031",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "full page, especially top panel and bottom panel where Doom accepts the deal"
     },
     {
       "beat": 88,
@@ -2545,10 +2603,10 @@
       "text": "Meanwhile, Reed Richards had become Mister Fantastic. In Fantastic Four issue five, Doom captured Sue Storm and sent Reed, Johnny, and Ben back in time to steal Blackbeard's treasure, igniting the greatest rivalry in Marvel history.",
       "word_count": 36,
       "issue": "Fantastic Four (1961) #5",
-      "page": "TBD_PAGE_PASS",
+      "page": 9,
       "panel_region": "FF5_DEBUT_PANEL — Doctor Doom towering over the Fantastic Four in his classic debut",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-1961-005/FF5_DEBUT_PANEL_p09.webp",
+      "capture_needed": false,
       "beat_id": "b088",
       "spoken": "Meanwhile, Reed Richards had become Mister Fantastic. In Fantastic Four issue five, Doom captured Sue Storm and sent Reed, Johnny, and Ben back in time to steal Blackbeard's treasure, igniting the greatest rivalry in Marvel history.",
       "tts_audio": "audio/beat_088.mp3",
@@ -2563,8 +2621,10 @@
       },
       "framing": "panel_crop",
       "start_sec": 821.6,
-      "end_sec": 836.0,
-      "source_beat": "b032"
+      "end_sec": 836,
+      "source_beat": "b032",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "Top-left panel: Doctor Doom seated on his throne facing the Fantastic Four in his castle. Top-right: close-up of Doom beside Sue."
     },
     {
       "chapter": "Chapter 4: The Monks, the Iron Mask and the King of Latveria",
@@ -2591,7 +2651,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 836.0,
+      "start_sec": 836,
       "end_sec": 842.4,
       "source_beat": null
     },
@@ -2632,10 +2692,10 @@
       "text": "The Fantastic Four escaped Doom's trap, but the time platform that had sent them into the past remained in his hands. Soon Doom would turn to allies and powers far greater than his armor.",
       "word_count": 34,
       "issue": "Fantastic Four (1961) #5",
-      "page": "TBD_PAGE_PASS",
+      "page": 10,
       "panel_region": "TIME_PLATFORM_PANEL — Doom's time platform crackling with energy inside Castle Doom",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-1961-005/TIME_PLATFORM_PANEL_p10.webp",
+      "capture_needed": false,
       "beat_id": "b091",
       "spoken": "The Fantastic Four escaped Doom's trap, but the time platform that had sent them into the past remained in his hands. Soon Doom would turn to allies and powers far greater than his armor.",
       "tts_audio": "audio/beat_091.mp3",
@@ -2651,7 +2711,9 @@
       "framing": "zoom",
       "start_sec": 851.2,
       "end_sec": 864.8,
-      "source_beat": "b033"
+      "source_beat": "b033",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "Top row: the yellow time platform crackling with energy as Reed, Johnny and the Thing are sent into the past."
     },
     {
       "chapter": "Chapter 4: The Monks, the Iron Mask and the King of Latveria",
@@ -2708,7 +2770,7 @@
         "capture_needed": true
       },
       "start_sec": 872.4,
-      "end_sec": 880.0,
+      "end_sec": 880,
       "source_beat": null
     },
     {
@@ -2736,7 +2798,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 880.0,
+      "start_sec": 880,
       "end_sec": 888.8,
       "source_beat": null
     },
@@ -2835,10 +2897,10 @@
       "text": "In Fantastic Four issue six, just after his first battle with Reed Richards, Doom went looking for an ally. He found Namor, the Sub-Mariner, king of Atlantis, who believed the surface world had destroyed his home.",
       "word_count": 36,
       "issue": "Fantastic Four (1961) #6",
-      "page": "TBD_PAGE_PASS",
+      "page": 9,
       "panel_region": "NAMOR_ALLIANCE_PANEL — Doom persuading Namor to attack the surface world",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-1961-006/NAMOR_ALLIANCE_PANEL_p09.webp",
+      "capture_needed": false,
       "beat_id": "b098",
       "spoken": "In Fantastic Four issue six, just after his first battle with Reed Richards, Doom went looking for an ally. He found Namor, the Sub-Mariner, king of Atlantis, who believed the surface world had destroyed his home.",
       "tts_audio": "audio/beat_098.mp3",
@@ -2854,7 +2916,9 @@
       "framing": "panel_crop",
       "start_sec": 920.4,
       "end_sec": 934.8,
-      "source_beat": "b034"
+      "source_beat": "b034",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "Top panel and middle-center panel: Doom urges Namor to renew his war on the surface world and reminds him of his lost civilization."
     },
     {
       "chapter": "Chapter 5: Doom vs Namor",
@@ -2922,10 +2986,10 @@
       "text": "Doom talked Namor into attacking the Fantastic Four. Namor struck at the Baxter Building, but he spared Sue Storm.",
       "word_count": 19,
       "issue": "Fantastic Four (1961) #6",
-      "page": "TBD_PAGE_PASS",
+      "page": 13,
       "panel_region": "NAMOR_ATTACK_PANEL — Namor attacking the Fantastic Four at the Baxter Building",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-1961-006/NAMOR_ATTACK_PANEL_p13.webp",
+      "capture_needed": false,
       "beat_id": "b101",
       "spoken": "Doom talked Namor into attacking the Fantastic Four. Namor struck at the Baxter Building, but he spared Sue Storm.",
       "tts_audio": "audio/beat_101.mp3",
@@ -2941,7 +3005,9 @@
       "framing": "zoom",
       "start_sec": 953.2,
       "end_sec": 960.8,
-      "source_beat": "b035"
+      "source_beat": "b035",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "Bottom-right panel: Namor enters through a Baxter Building window as the Fantastic Four confront him. Namor initially pretends to seek peace; the attack occurs through the sabotaged launch on page 16."
     },
     {
       "beat": 102,
@@ -2951,10 +3017,10 @@
       "text": "Then Doom betrayed his new ally. He launched the entire Baxter Building into space and made clear that Namor stood in his way too.",
       "word_count": 24,
       "issue": "Fantastic Four (1961) #6",
-      "page": "TBD_PAGE_PASS",
+      "page": 16,
       "panel_region": "BAXTER_LAUNCH_PANEL — Baxter Building launched into space as Doom reveals his betrayal",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-1961-006/BAXTER_LAUNCH_PANEL_p16.webp",
+      "capture_needed": false,
       "beat_id": "b102",
       "spoken": "Then Doom betrayed his new ally. He launched the entire Baxter Building into space and made clear that Namor stood in his way too.",
       "tts_audio": "audio/beat_102.mp3",
@@ -2970,7 +3036,9 @@
       "framing": "panel_crop",
       "start_sec": 960.8,
       "end_sec": 970.4,
-      "source_beat": "b036"
+      "source_beat": "b036",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "Bottom row: the Baxter Building rises into the air; Namor says the trap was triggered by Doctor Doom."
     },
     {
       "chapter": "Chapter 5: Doom vs Namor",
@@ -3009,10 +3077,10 @@
       "text": "Namor leaped through space toward Doom's ship. Doom fled the ship, and Namor survived the betrayal.",
       "word_count": 16,
       "issue": "Fantastic Four (1961) #6",
-      "page": "TBD_PAGE_PASS",
+      "page": 22,
       "panel_region": "NAMOR_THROUGH_SPACE_PANEL — Namor leaping through space toward Doom's ship",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../ep01_doom/pages/fantastic-four-1961-006/NAMOR_THROUGH_SPACE_PANEL_p22.webp",
+      "capture_needed": false,
       "beat_id": "b104",
       "spoken": "Namor leaped through space toward Doom's ship. Doom fled the ship, and Namor survived the betrayal.",
       "tts_audio": "audio/beat_104.mp3",
@@ -3027,8 +3095,10 @@
       },
       "framing": "pan",
       "start_sec": 979.6,
-      "end_sec": 986.0,
-      "source_beat": "b037"
+      "end_sec": 986,
+      "source_beat": "b037",
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_hint": "Large top panel: Namor leaps from meteors through space onto Doctor Doom's rocket ship."
     },
     {
       "chapter": "Chapter 5: Doom vs Namor",
@@ -3055,7 +3125,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 986.0,
+      "start_sec": 986,
       "end_sec": 994.4,
       "source_beat": null
     },
@@ -3172,7 +3242,7 @@
         "capture_needed": true
       },
       "start_sec": 1018.4,
-      "end_sec": 1028.0,
+      "end_sec": 1028,
       "source_beat": null
     },
     {
@@ -3200,7 +3270,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 1028.0,
+      "start_sec": 1028,
       "end_sec": 1033.6,
       "source_beat": null
     },
@@ -3259,7 +3329,7 @@
         "capture_needed": true
       },
       "start_sec": 1042.8,
-      "end_sec": 1054.0,
+      "end_sec": 1054,
       "source_beat": null
     },
     {
@@ -3287,7 +3357,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 1054.0,
+      "start_sec": 1054,
       "end_sec": 1066.4,
       "source_beat": null
     },
@@ -3296,7 +3366,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "The next time they met, Namor proposed a new alliance, and Doom rejected it, convinced that one of them would betray the other.",
-      "issue": "Super-Villain Team-Up (1975) #11–13 (issue TBD_PAGE_PASS)",
+      "issue": "Super-Villain Team-Up (1975) #11",
       "page": "TBD_PAGE_PASS",
       "panel_region": "ALLIANCE_REJECTED_PANEL — Doom rejecting Namor's offer of alliance",
       "asset_path": null,
@@ -3325,7 +3395,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "But Doom had another solution: blackmail. Namor was hiding a secret from the world, because much of Atlantis lay comatose after nerve gas was accidentally released from a sunken ship.",
-      "issue": "Super-Villain Team-Up (1975) #11–13 (issue TBD_PAGE_PASS)",
+      "issue": "Super-Villain Team-Up (1975) #11",
       "page": "TBD_PAGE_PASS",
       "panel_region": "COMATOSE_ATLANTEANS_PANEL — Atlanteans lying comatose",
       "asset_path": null,
@@ -3354,7 +3424,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "To keep the world from learning that Atlantis was vulnerable, Namor agreed to help Doom. Together they battled the Atlantean warlord Attuma, the Fantastic Four, and Iron Man.",
-      "issue": "Super-Villain Team-Up (1975) #11–13 (issue TBD_PAGE_PASS)",
+      "issue": "Super-Villain Team-Up (1975) #11",
       "page": "TBD_PAGE_PASS",
       "panel_region": "DOOM_NAMOR_ALLIES_PANEL — Doom and Namor fighting side by side",
       "asset_path": null,
@@ -3383,7 +3453,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Then the tables turned. The Red Skull invaded Latveria, and Doom was shrunk to the size of a doll.",
-      "issue": "Super-Villain Team-Up (1975) #11–13 (issue TBD_PAGE_PASS)",
+      "issue": "Super-Villain Team-Up (1975) #11",
       "page": "TBD_PAGE_PASS",
       "panel_region": "SHRUNKEN_DOOM_PANEL — Doom shrunk to doll size",
       "asset_path": null,
@@ -3412,7 +3482,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Namor agreed to help Doom only if Doom would help wake his people, and Doom accepted.",
-      "issue": "Super-Villain Team-Up (1975) #11–13 (issue TBD_PAGE_PASS)",
+      "issue": "Super-Villain Team-Up (1975) #11",
       "page": "TBD_PAGE_PASS",
       "panel_region": "NAMOR_BARGAIN_PANEL — Namor bargaining with the shrunken Doom",
       "asset_path": null,
@@ -3441,7 +3511,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "With Namor's aid, Doom fought the Red Skull in space, destroyed his space-bike, and left him stranded on the moon.",
-      "issue": "Super-Villain Team-Up (1975) #11–13 (issue TBD_PAGE_PASS)",
+      "issue": "Super-Villain Team-Up (1975) #12",
       "page": "TBD_PAGE_PASS",
       "panel_region": "RED_SKULL_MOON_PANEL — The Red Skull stranded on the moon",
       "asset_path": null,
@@ -3520,7 +3590,7 @@
         "capture_needed": true
       },
       "start_sec": 1125.6,
-      "end_sec": 1132.0,
+      "end_sec": 1132,
       "source_beat": null
     },
     {
@@ -3548,7 +3618,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 1132.0,
+      "start_sec": 1132,
       "end_sec": 1143.2,
       "source_beat": null
     },
@@ -3586,7 +3656,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Later, both served in the villainous group called the Cabal. When Namor left to form his own Cabal, Doom was insulted that Namor had not asked him first.",
-      "issue": "Dark Reign / Cabal (2009) (issue TBD_PAGE_PASS)",
+      "issue": "Dark Reign: The Cabal (2009) (issue TBD_PAGE_PASS)",
       "page": "TBD_PAGE_PASS",
       "panel_region": "CABAL_PANEL — Doom and Namor among the Cabal",
       "asset_path": null,
@@ -3615,7 +3685,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom is no man's second choice, he declared. And another king was about to test him: T'Challa, the Black Panther.",
-      "issue": "Dark Reign / Cabal (2009) (issue TBD_PAGE_PASS)",
+      "issue": "Dark Reign: The Cabal (2009) (issue TBD_PAGE_PASS)",
       "page": "TBD_PAGE_PASS",
       "panel_region": "DOOM_INSULTED_PANEL — Doom reacting with cold fury",
       "asset_path": null,
@@ -3723,7 +3793,7 @@
         "capture_needed": true
       },
       "start_sec": 1192.8,
-      "end_sec": 1202.0,
+      "end_sec": 1202,
       "source_beat": null
     },
     {
@@ -3751,8 +3821,8 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 1202.0,
-      "end_sec": 1210.0,
+      "start_sec": 1202,
+      "end_sec": 1210,
       "source_beat": null
     },
     {
@@ -3780,7 +3850,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 1210.0,
+      "start_sec": 1210,
       "end_sec": 1216.4,
       "source_beat": null
     },
@@ -3984,7 +4054,7 @@
         "capture_needed": true
       },
       "start_sec": 1277.2,
-      "end_sec": 1286.0,
+      "end_sec": 1286,
       "source_beat": null
     },
     {
@@ -4012,7 +4082,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 1286.0,
+      "start_sec": 1286,
       "end_sec": 1295.2,
       "source_beat": null
     },
@@ -4245,7 +4315,7 @@
         "capture_needed": true
       },
       "start_sec": 1373.6,
-      "end_sec": 1384.0,
+      "end_sec": 1384,
       "source_beat": null
     },
     {
@@ -4273,8 +4343,8 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 1384.0,
-      "end_sec": 1394.0,
+      "start_sec": 1384,
+      "end_sec": 1394,
       "source_beat": null
     },
     {
@@ -4302,7 +4372,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 1394.0,
+      "start_sec": 1394,
       "end_sec": 1404.8,
       "source_beat": null
     },
@@ -4477,7 +4547,7 @@
         "capture_needed": true
       },
       "start_sec": 1441.2,
-      "end_sec": 1450.0,
+      "end_sec": 1450,
       "source_beat": null
     },
     {
@@ -4505,7 +4575,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 1450.0,
+      "start_sec": 1450,
       "end_sec": 1458.4,
       "source_beat": null
     },
@@ -4564,7 +4634,7 @@
         "capture_needed": true
       },
       "start_sec": 1467.6,
-      "end_sec": 1476.0,
+      "end_sec": 1476,
       "source_beat": null
     },
     {
@@ -4572,7 +4642,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "As Shuri returned with the Fantastic Four and the X-Men, Doom held Ororo hostage and demanded that T'Challa hand over the vibranium. T'Challa refused, but Doom released her anyway.",
-      "issue": "Doomwar (2010) #2 (issue TBD_PAGE_PASS)",
+      "issue": "Doomwar (2010) #2",
       "page": "TBD_PAGE_PASS",
       "panel_region": "STORM_HOSTAGE_PANEL — Doom holding Storm hostage",
       "asset_path": null,
@@ -4592,7 +4662,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 1476.0,
+      "start_sec": 1476,
       "end_sec": 1487.6,
       "source_beat": null
     },
@@ -4601,7 +4671,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Then T'Challa discovered that Doom had already raided the vault and plundered Wakanda's vibranium.",
-      "issue": "Doomwar (2010) #2 (issue TBD_PAGE_PASS)",
+      "issue": "Doomwar (2010) #2",
       "page": "TBD_PAGE_PASS",
       "panel_region": "EMPTY_VAULT_PANEL — T'Challa discovering the plundered vault",
       "asset_path": null,
@@ -4659,7 +4729,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom revealed that he sought the vibranium because he had been receiving visions of the end of the world.",
-      "issue": "Doomwar (2010) #3 (issue TBD_PAGE_PASS)",
+      "issue": "Doomwar (2010) #3",
       "page": "TBD_PAGE_PASS",
       "panel_region": "BAST_JUDGES_PANEL — Bast judging Doom on the ancestral plane",
       "asset_path": null,
@@ -4688,7 +4758,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "The only vision in which the world survived was one that Doom dominated, a world he called Doomworld.",
-      "issue": "Doomwar (2010) #3 (issue TBD_PAGE_PASS)",
+      "issue": "Doomwar (2010) #3",
       "page": "TBD_PAGE_PASS",
       "panel_region": "DOOMWORLD_VISION_PANEL — Doom's vision of a world under his rule",
       "asset_path": null,
@@ -4709,7 +4779,7 @@
         "capture_needed": true
       },
       "start_sec": 1512.8,
-      "end_sec": 1520.0,
+      "end_sec": 1520,
       "source_beat": null
     },
     {
@@ -4717,7 +4787,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Bast judged him truthful, and allowed Doom to carry the vibranium back to Latveria.",
-      "issue": "Doomwar (2010) #3 (issue TBD_PAGE_PASS)",
+      "issue": "Doomwar (2010) #3",
       "page": "TBD_PAGE_PASS",
       "panel_region": "BAST_ALLOWS_PANEL — Bast allowing Doom to take the vibranium",
       "asset_path": null,
@@ -4737,7 +4807,7 @@
         "asset_path": null,
         "capture_needed": true
       },
-      "start_sec": 1520.0,
+      "start_sec": 1520,
       "end_sec": 1525.6,
       "source_beat": null
     },
@@ -4746,7 +4816,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "T'Challa sent the assembled heroes to Latveria, where they had to fight through Doom's army of Doombots.",
-      "issue": "Doomwar (2010) #4 (issue TBD_PAGE_PASS)",
+      "issue": "Doomwar (2010) #4",
       "page": "TBD_PAGE_PASS",
       "panel_region": "HEROES_VS_DOOMBOTS_PANEL — Heroes battling Doombots in Latveria",
       "asset_path": null,
@@ -4775,7 +4845,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Unable to outthink Doom, T'Challa turned to a plan he considered crazy: hiring the unpredictable mercenary Deadpool to take down Doom.",
-      "issue": "Doomwar (2010) #4 (issue TBD_PAGE_PASS)",
+      "issue": "Doomwar (2010) #4",
       "page": "TBD_PAGE_PASS",
       "panel_region": "DEADPOOL_HIRED_PANEL — Deadpool recruited against Doom",
       "asset_path": null,
@@ -4804,7 +4874,7 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Deadpool could not get into Doom's lab, so T'Challa found a way to use shadow physics to teleport him through the vibranium to Doom.",
-      "issue": "Doomwar (2010) #5 (issue TBD_PAGE_PASS)",
+      "issue": "Doomwar (2010) #5",
       "page": "TBD_PAGE_PASS",
       "panel_region": "DEADPOOL_TELEPORT_PANEL — Deadpool teleported toward Doom",
       "asset_path": null,
@@ -5086,7 +5156,7 @@
         "capture_needed": true
       },
       "start_sec": 1611.2,
-      "end_sec": 1618.0,
+      "end_sec": 1618,
       "source_beat": null
     }
   ]

@@ -1,0 +1,262 @@
+# Origin Episode 10 — Doctor Doom vs. The Beyonders
+# Status: fully narrated | Beats: 79 | Words: 1787 | Est: 11.9 min @ 150 wpm (Target: 32 min)
+# Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
+
+## Cold Open
+
+[BEAT 001 | Secret Wars (2015) #1 | PAGE 11 | FULL_PAGE_SPLASH — Warships invading Manhattan, Earth-616, as heroes rise to meet them during the Final Incursion | FRAMING full_page | ON_BOX | OLD b117]
+During the Final Incursion, warships invaded Manhattan on Earth-616. The Avengers, the Illuminati, and even Reed Richards himself had run out of time.
+
+[BEAT 002 | Secret Wars (2015) #1 | PAGE 6 | FINAL_WORLD_ABOVE_MANHATTAN_PANEL — Giant pale purple planet looming over Manhattan on Earth-1610, with a carrier below | FRAMING panel_crop | ON_BOX]
+Above Manhattan in the Ultimate Universe, another Earth loomed across the sky.
+
+[BEAT 003 | Secret Wars (2015) #5 | PAGE 15 | LOWER_PANEL — Doom standing in the white void facing the Beyonders | FRAMING zoom | ON_BOX | OLD b002]
+Before this throne, the beings facing Doom were ending the multiverse.
+
+## Chapter 1: The Ultimate Universe Strikes First
+
+[BEAT 004 | Secret Wars (2015) #1 | PAGE 6 | FURY_ASKS_TIME_PANEL — Inset of Nick Fury speaking, with a red-costumed man in an orange visor behind him | FRAMING panel_crop | ON_BOX]
+In Secret Wars issue one, this Ultimate Universe's Nick Fury asked Richards how much time remained before the two Earths met.
+
+[BEAT 005 | Secret Wars (2015) #1 | PAGE 7 | FURY_DISTRUSTS_MAKER_PANEL — The Maker appearing on a screen before Hawkeye and seated Nick Fury; Fury grimacing | FRAMING panel_crop | ON_BOX]
+The masked Maker appeared on a screen and demanded that they save their world one last time. Fury was far from certain that this version of Reed Richards could be trusted.
+
+[BEAT 006 | Secret Wars (2015) #1 | PAGE 8 | TOP_PANEL — Large ships launching from the Triskelion | FRAMING panel_crop | ON_BOX]
+Fury nevertheless ordered every available force out. One large ship after another lifted away from the Triskelion.
+
+[BEAT 007 | Secret Wars (2015) #1 | PAGE 8 | THANOS_CABAL_PANEL — Bottom-right panel, Thanos with the Cabal, including Black Swan, Namor, and a green five-eyed figure | FRAMING panel_crop | ON_BOX]
+Elsewhere on that same world, Thanos gathered with the Cabal. Black Swan and Namor stood among them as the Ultimate Universe sent its fleet into battle.
+
+[BEAT 008 | Secret Wars (2015) #1 | PAGE 11 | NAMOR_FOREGROUND_PANEL — Namor in the foreground, Spider-Man swinging, heroes and carriers in orange-pink sky over Earth-616 Manhattan | FRAMING full_page | ON_BOX]
+The invasion reached the Manhattan of Earth-616, directly beneath the point where the two worlds would collide. Namor faced the city while Spider-Man swung beneath the approaching carriers.
+
+## Chapter 2: The Heroes Defend Manhattan
+
+[BEAT 009 | Secret Wars (2015) #1 | PAGE 12 | SPIDERMAN_EVACUATES_PANEL — Spider-Man directing civilians as an explosion erupts near the Baxter Building | FRAMING panel_crop | ON_BOX]
+Spider-Man tried to clear civilians from the streets as an explosion burst near the Baxter Building.
+
+[BEAT 010 | Secret Wars (2015) #1 | PAGE 12 | FF_LOADS_SHIP_PANEL — Human Torch by a window while Thing carries a crate and Reed and Sue load a ship | FRAMING panel_crop | ON_BOX]
+Inside, the Thing carried supplies for Reed and Sue, who were loading a ship. Johnny Storm watched the worsening battle from a window.
+
+[BEAT 011 | Secret Wars (2015) #1 | PAGE 13 | BLACK_WIDOW_ROUTE_PANEL — Black Widow piloting past debris with passengers aboard | FRAMING panel_crop | ON_BOX]
+Black Widow piloted another craft through the falling debris, taking a longer route around the worst of the explosions.
+
+[BEAT 012 | Secret Wars (2015) #1 | PAGE 13 | TCHALLA_COUNTDOWN_PANEL — Black Panther beside a white-armored figure at circular displays | FRAMING panel_crop | ON_BOX]
+At a set of circular displays stood Black Panther, T'Challa. The order went out to begin the launch countdown.
+
+[BEAT 013 | Secret Wars (2015) #1 | PAGE 14 | IRONMAN_CYLINDER_PANEL — Iron Man pushing a huge falling red cylinder above an explosion | FRAMING panel_crop | ON_BOX]
+High above the city, Iron Man shoved against a massive falling red cylinder while an explosion tore through the area below.
+
+[BEAT 014 | Secret Wars (2015) #1 | PAGE 14 | SPIDERMAN_SHIELDS_BOY_PANEL — Civilians fleeing as Spider-Man shields a boy behind a car | FRAMING panel_crop | ON_BOX]
+On the ground, people ran for their lives. Spider-Man covered a young boy behind a car.
+
+[BEAT 015 | Secret Wars (2015) #1 | PAGE 15 | LUKE_CAGE_RESCUE_PANEL — Luke Cage lifting debris and Iron Fist helping civilians | FRAMING panel_crop | ON_BOX]
+Luke Cage lifted wreckage off the street, and Iron Fist helped more civilians escape.
+
+[BEAT 016 | Secret Wars (2015) #1 | PAGE 15 | MUTANTS_BATTLE_PANEL — Star-Lord pointing upward beside Drax and Rocket; giant robot ship exploding; inset mutants fighting | FRAMING panel_crop | ON_BOX]
+Star-Lord pointed upward beside Drax and Rocket as a giant robotic ship exploded. Storm, Colossus, Cyclops, and Iceman were fighting battles of their own.
+
+[BEAT 017 | Secret Wars (2015) #1 | PAGE 16 | CAP_HOLDS_WIDOW_PANEL — Captain America holding Black Widow in midair beside Captain Marvel | FRAMING panel_crop | ON_BOX]
+Captain America caught Black Widow in midair beside Captain Marvel. The defenders were being told to hold out as long as they possibly could.
+
+## Chapter 3: Another Army Arrives
+
+[BEAT 018 | Secret Wars (2015) #1 | PAGE 17 | HULK_LEAPS_PANEL — Hulk leaping forward with Wolverine running beneath him | FRAMING panel_crop | ON_BOX]
+The Hulk sprang forward as Wolverine charged beneath him, with She-Hulk, Nightcrawler, and Colossus still in the fight.
+
+[BEAT 019 | Secret Wars (2015) #1 | PAGE 17 | TRISKELION_BEAM_PANEL — Green beam striking the Triskelion; Fury and Hawkeye reacting | FRAMING panel_crop | ON_BOX]
+Then a green beam struck the Triskelion. Fury and Hawkeye were caught off guard by the blast.
+
+[BEAT 020 | Secret Wars (2015) #1 | PAGE 18 | TRISKELION_MISSILE_PANEL — Missile striking the burning Triskelion with Hulk nearby | FRAMING panel_crop | ON_BOX]
+A missile followed, hitting the already burning tower near the Hulk. Yet the Triskelion was still standing.
+
+[BEAT 021 | Secret Wars (2015) #1 | PAGE 18 | MAKER_HOLOGRAM_PANEL — Fury and Hawkeye amid flames; the Maker over a holographic display | FRAMING panel_crop | ON_BOX]
+While Fury and Hawkeye stood surrounded by flames, the Maker continued working over a holographic display.
+
+[BEAT 022 | Secret Wars (2015) #1 | PAGE 19 | FLEET_BURNS_PANEL — Large ship erupting in flames over the waterfront as onlookers watch from a ledge | FRAMING panel_crop | ON_BOX]
+The invasion was failing. A large ship burst into flames along the waterfront, and Fury told the Maker to finish what he had started.
+
+[BEAT 023 | Secret Wars (2015) #1 | PAGE 20 | PINK_PLANET_CRACKS_PANEL — Nightcrawler and two large figures looking across the river at a giant cracking pink planet | FRAMING panel_crop | ON_BOX]
+Across the river, Nightcrawler pointed at a gigantic pink planet in the sky. Its surface was cracking open.
+
+[BEAT 024 | Secret Wars (2015) #1 | PAGE 21 | NEW_FLEET_RISES_PANEL — Overhead view of many ships rising from a huge circular launch structure | FRAMING panel_crop | ON_BOX]
+A fresh armada rose from an enormous circular launch structure, sent to demonstrate the future its enemies would never have.
+
+[BEAT 025 | Secret Wars (2015) #1 | PAGE 21 | MILES_PEERS_PANEL — Three small panels of Miles Morales approaching and looking over an edge | FRAMING panel_crop | ON_BOX]
+Miles Morales edged forward and stared down at the sight, unable to make sense of it.
+
+[BEAT 026 | Secret Wars (2015) #1 | PAGE 22 | BLACK_PANTHER_FIRES_PANEL — Ships over a burning city; Black Panther firing in midair; Medusa reaching upward | FRAMING panel_crop | ON_BOX]
+The newcomers flew over the burning city. Black Panther fired back from the air, and Medusa reached upward as the defenders braced for another wave.
+
+[BEAT 027 | Secret Wars (2015) #1 | PAGE 23 | SHIPS_COLLIDE_PANEL — Ships colliding and exploding | FRAMING panel_crop | ON_BOX]
+Ships crashed into one another and exploded overhead.
+
+[BEAT 028 | Secret Wars (2015) #1 | PAGE 23 | VILLAINS_BAR_PANEL — Villains in a bar watching Wilson Fisk on screen; a masked woman and a gun-wielding fighter | FRAMING panel_crop | ON_BOX]
+In a bar, a group of villains watched Wilson Fisk appear on a screen. Outside, the battle for both worlds continued.
+
+[BEAT 029 | Secret Wars (2015) #1 | PAGE 24 | WIDOW_TRANSPORT_FIRE_PANEL — Black Widow shouting from her burning transport; Sue staring at a massive explosion | FRAMING panel_crop | ON_BOX]
+Black Widow radioed that her burning transport was under fire. Sue Storm could only stare at a massive explosion.
+
+[BEAT 030 | Secret Wars (2015) #1 | PAGE 25 | CYCLOPS_POD_PANEL — Beams radiating from a circular machine and the top of a building; Cyclops on a cracked pod raising a rock | FRAMING panel_crop | ON_BOX]
+Energy beams spread from a circular machine and out from the top of a building. Nearby, Cyclops stood atop a cracked pod and lifted a rock over a second, glowing one.
+
+[BEAT 031 | Secret Wars (2015) #1 | PAGE 26 | PHOENIX_FIGURE_PANEL — Glowing humanoid with Phoenix-like wings surrounded by orange light | FRAMING panel_crop | ON_BOX]
+A radiant humanoid with fiery wings emerged in a blaze of orange light.
+
+[BEAT 032 | Secret Wars (2015) #1 | PAGE 26 | DRAX_ROCKET_PANEL — Drax and Rocket firing; Rocket fallen and later held by Drax | FRAMING panel_crop | ON_BOX]
+Drax and Rocket opened fire, but Rocket went down. Drax was left holding his fallen companion.
+
+[BEAT 033 | Secret Wars (2015) #1 | PAGE 27 | NO_TIME_LEFT_PANEL — Thor beside startled Storm; Miles hurled through debris; bearded man and Black Panther aboard a ship | FRAMING panel_crop | ON_BOX]
+Thor and Storm were still fighting, and Miles Morales was thrown through debris. Inside a ship, T'Challa and his companions realized they had to leave immediately.
+
+## Chapter 4: The Life Raft Breaks Apart
+
+[BEAT 034 | Secret Wars (2015) #1 | PAGE 28 | LIFE_RAFT_LIFTOFF_PANEL — Round white life raft lifting off a rooftop | FRAMING panel_crop | ON_BOX]
+The round white life raft rose from the rooftop. Reed's escape vessel was finally away.
+
+[BEAT 035 | Secret Wars (2015) #1 | PAGE 28 | THANOS_WATCHES_RAFT_PANEL — Thanos looking on with a blue insect-like figure behind him; explosion over the burning city | FRAMING panel_crop | ON_BOX]
+Thanos watched from below as another ship fell in flames over the city.
+
+[BEAT 036 | Secret Wars (2015) #1 | PAGE 29 | CYCLOPS_ON_RAFT_PANEL — Cyclops inside the ship with fists raised, surrounded by Spider-Man, Thor, Thing, and the Richards children | FRAMING panel_crop | ON_BOX]
+Aboard the raft, Cyclops appeared with his fists raised among Spider-Man, Thor, the Thing, and the Richards children.
+
+[BEAT 037 | Secret Wars (2015) #1 | PAGE 30 | REED_ORDERS_STRAP_IN_PANEL — Crowded spacecraft with Reed, Thing, Sue, children, Groot, Gamora, and Black Panther; the ship shaking | FRAMING panel_crop | ON_BOX]
+Reed told everyone aboard to strap in. The crowded raft carried Sue and their children, the Thing, Groot, Gamora, and Black Panther, and nobody knew whether it would survive.
+
+[BEAT 038 | Secret Wars (2015) #1 | PAGE 31 | RAFT_HULL_BREACH_PANEL — Ring-shaped craft flying through orange debris and lightning; inset of Black Panther and another figure at a hull breach | FRAMING panel_crop | ON_BOX]
+The ring-shaped raft flew through orange debris as lightning struck it. Something hit the vessel, tearing a breach in its hull.
+
+[BEAT 039 | Secret Wars (2015) #1 | PAGE 32 | SUE_FORCE_FIELD_PANEL — Sue and the Human Torch inside a blue force field; Reed pointing toward it beside Black Panther | FRAMING panel_crop | ON_BOX]
+Reed explained that the raft still had its shields, but the carrier section was lost. Sue held a blue force field around herself and her brother as they drifted away.
+
+[BEAT 040 | Secret Wars (2015) #1 | PAGE 33 | SUE_FIELD_CRACKS_PANEL — Sue screaming as debris and the shield around her and the others begin to break apart | FRAMING panel_crop | ON_BOX]
+Debris swirled around Sue, the Thing, Cyclops, Johnny, and one of her children. Sue screamed as her protection began to crack, while Reed urged her to hold on.
+
+[BEAT 041 | Secret Wars (2015) #1 | PAGE 34 | REED_REACHES_PANEL — Reed reaching toward the bursting force field; a blonde woman in a red cape holding him back | FRAMING panel_crop | ON_BOX]
+The force field burst. Reed stretched his arm toward it, but a blonde woman in a red cape pulled him back as a glowing barrier closed between them.
+
+[BEAT 042 | Secret Wars (2015) #1 | PAGE 35 | THIRD_PANEL — The two Earths shattering as they collide | FRAMING panel_crop | ON_BOX | OLD b118]
+Only two universes remained: Earth-616 and the Ultimate Universe, Earth-1610. Their two Earths smashed together and shattered into fragments.
+
+[BEAT 043 | Secret Wars (2015) #1 | PAGE 35 | FOURTH_PANEL — Fragments of the destroyed worlds drifting through white space | FRAMING pan | ON_BOX | OLD b119]
+Nothing remained of those two worlds but drifting fragments. Everything that Reed Richards and the heroes had tried to save was gone.
+
+## Chapter 5: Molecule Man's Story
+
+[BEAT 044 | Secret Wars (2015) #1 | PAGE 2 | THREE_WALK_FORWARD_PANEL — Doom walking forward between Molecule Man and Doctor Strange through dark blue haze | FRAMING panel_crop | ON_BOX]
+Before the final answer, Doctor Doom, Owen Reece, and Doctor Strange had made their own journey toward the beings responsible. Doom walked between the other two through a dark blue haze.
+
+[BEAT 045 | New Avengers (2013) #33 | PAGE 5 | DOOM_OWEN_MACHINE_PANEL — Doom and Molecule Man beneath a huge circular machine; Doom falling | FRAMING panel_crop | ON_BOX]
+In New Avengers issue thirty-three, Doom had opened a passage for Owen beneath a gigantic circular machine. Owen told him the way led downward, and Doom began to fall.
+
+[BEAT 046 | New Avengers (2013) #33 | PAGE 6 | JOURNEY_TO_BEGINNING_PANEL — Doom and Molecule Man on a flying platform; blue swirl, volcano, prehistoric forest, and space | FRAMING panel_crop | CAPTURE_NEEDED]
+Riding a flying platform, the pair traveled back toward the very beginning. They passed a blue swirl, an erupting volcano, and a prehistoric forest filled with dinosaurs, then emerged into space.
+
+[BEAT 047 | New Avengers (2013) #33 | PAGE 7 | OWEN_TELLS_DOOM_PANEL — Doom and Molecule Man talking against a mottled pink background | FRAMING panel_crop | CAPTURE_NEEDED]
+Owen continued his story as Doom listened with his head lowered.
+
+[BEAT 048 | New Avengers (2013) #33 | PAGE 8 | OWEN_DEMONSTRATES_PANEL — Molecule Man raising his arms in a dark teal machine room and releasing pink-white energy | FRAMING panel_crop | CAPTURE_NEEDED]
+In a dark machine room, Owen raised his arms and told Doom to watch. A burst of pink and white energy followed.
+
+[BEAT 049 | New Avengers (2013) #33 | PAGE 9 | ALTERNATE_OWEN_DISPERSES_PANEL — Shirtless bandaged Molecule Man dispersing into pink particles as Doom watches | FRAMING panel_crop | CAPTURE_NEEDED]
+They came across another version of Owen, his body wrapped in bandages and his eyes glowing. As Doom looked on, that man broke apart into pink particles.
+
+[BEAT 050 | New Avengers (2013) #33 | PAGE 10 | OWEN_SENDS_MESSAGE_PANEL — Molecule Man kneeling beside another version of himself, then holding a red-white glow | FRAMING panel_crop | CAPTURE_NEEDED]
+Owen knelt beside yet another of his doubles. When Doom asked what he was doing, Owen answered that he was sending a message, and rose holding a red and white light.
+
+[BEAT 051 | New Avengers (2013) #33 | PAGE 11 | FOUR_FIGURES_CIRCLE_PANEL — Pink explosion, Molecule Man reaching toward blue-white light, and four figures around a circular floor marking | FRAMING panel_crop | CAPTURE_NEEDED]
+Pink energy flared between the men. Later, Owen stretched his arms toward a blue-white glow, and four figures gathered around a circle marked on the floor.
+
+## Chapter 6: The Library of Worlds
+
+[BEAT 052 | New Avengers (2013) #33 | PAGE 12 | LIBRARY_DOORWAY_PANEL — Doom and Molecule Man before a red arched doorway; long dark hall; lineup of large armored machines | FRAMING panel_crop | CAPTURE_NEEDED]
+The pair reached a red arched doorway set into rock. Beyond it lay the Library of Worlds, and Owen showed Doom a lineup of enormous armored beings.
+
+[BEAT 053 | New Avengers (2013) #33 | PAGE 13 | MANY_DOOMS_AND_OWENS_PANEL — Four different armored Dooms in separate landscapes; four versions of Molecule Man below | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom saw different versions of himself living in different worlds, alongside the corresponding versions of Molecule Man. Owen revealed that he had been constructed.
+
+[BEAT 054 | New Avengers (2013) #33 | PAGE 14 | OWEN_POINTS_AT_DOOM_PANEL — Doom and Molecule Man walking toward pink light; black silhouettes; Molecule Man pointing at Doom | FRAMING panel_crop | CAPTURE_NEEDED]
+Owen explained that things had not gone as expected: Doom had died, and nothing happened. He pointed at Victor and told him he needed to start a new Big Bang.
+
+[BEAT 055 | New Avengers (2013) #33 | PAGE 15 | DOOM_THE_KNIFE_PANEL — Doom becoming a glowing white silhouette; a white hand holding a large knife; Doom inside orange interlocking rings | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom's body turned into brilliant white light. A glowing hand held a large knife, and Owen drew an orange symbol of interlocking rings around Victor, who understood that he was to become the knife.
+
+[BEAT 056 | New Avengers (2013) #33 | PAGE 16 | OWEN_STRUGGLE_PANEL — Glowing white figure struggling with Molecule Man amid red energy and on rocky ground | FRAMING panel_crop | CAPTURE_NEEDED]
+The glowing figure and Owen then fought, grappling through red energy and struggling across rocky ground.
+
+[BEAT 057 | New Avengers (2013) #33 | PAGE 17 | EARTH_129061_PANEL — Early humans in a desert with three large carved figures; a huge red planet above them | FRAMING panel_crop | CAPTURE_NEEDED]
+The story shifted to an early age on another world, Earth-129061. People looked up from beside three immense stone figures as a huge red planet filled the sky.
+
+[BEAT 058 | New Avengers (2013) #33 | PAGE 18 | HOODED_FIGURE_CHILD_PANEL — Glowing hooded figure meeting a frightened child in the woods and touching the child's head | FRAMING panel_crop | CAPTURE_NEEDED]
+In a forest near a bloodstain, a frightened child confronted a glowing hooded figure. The figure touched the child's head as the child knelt before it.
+
+[BEAT 059 | New Avengers (2013) #33 | PAGE 19 | BLACK_SWANS_GATHER_PANEL — Women in pale bodysuits, the Black Swans, gathering in a great hall; Doom grappling | FRAMING panel_crop | CAPTURE_NEEDED]
+In a great hall, dozens of Black Swans, women dressed in pale bodysuits, assembled. Another scene showed Doom grappling in the midst of red streaks.
+
+[BEAT 060 | New Avengers (2013) #33 | PAGE 20 | DARK_FIGURE_PANEL — Dark armored figure with glowing red eyes; towering dark figure with a spiky headdress above a hooded figure | FRAMING panel_crop | CAPTURE_NEEDED]
+Red and white energy cracked around a dark armored figure with burning red eyes. Below a far larger spiky figure, a hooded person stretched out an arm.
+
+## Chapter 7: Strange Questions Doom
+
+[BEAT 061 | New Avengers (2013) #33 | PAGE 21 | STRANGE_WAITS_PANEL — Doom, concerned Doctor Strange, and Molecule Man in a dark chamber | FRAMING panel_crop | CAPTURE_NEEDED]
+Doctor Strange now stood with Doom and Owen in a dark chamber. Strange looked worried; Doom was ready to act, but Strange told him to wait.
+
+[BEAT 062 | New Avengers (2013) #33 | PAGE 22 | DOOM_KEEPS_SECRETS_PANEL — Doom's mask; hunched and wrapped figures among ruins; women facing white light | FRAMING panel_crop | CAPTURE_NEEDED]
+Doom addressed Stephen as they looked upon scenes of ruin and a group of women facing a white light. He warned that certain secrets could be entrusted to no one.
+
+[BEAT 063 | New Avengers (2013) #33 | PAGE 23 | STRANGE_ASKS_WHAT_HAPPENED_PANEL — Monstrous red-eyed figures in a line; white-haired woman lying on red; Strange questioning Doom | FRAMING panel_crop | CAPTURE_NEEDED]
+Strange saw monstrous figures with red eyes and a white-haired woman lying on a red surface. He turned to Victor and asked what had happened.
+
+[BEAT 064 | New Avengers (2013) #33 | PAGE 24 | THREE_LOOK_DOWN_SHAFT_PANEL — Doom facing Strange; Doom and Molecule Man walking through purple smoke; all three looking down a shaft | FRAMING panel_crop | CAPTURE_NEEDED]
+Strange pressed him further. Doom and Owen passed through purple smoke, and soon all three were peering down into a dark shaft.
+
+[BEAT 065 | New Avengers (2013) #33 | PAGE 25 | DOOM_ANSWERS_STRANGE_PANEL — Angry Strange, Doom answering, Molecule Man; all three on a flying platform | FRAMING panel_crop | ON_BOX]
+Strange grew angry and demanded to know what Victor had done. Doom replied that he had followed the road ahead of him, and the three departed together on a flying platform.
+
+[BEAT 066 | New Avengers (2013) #33 | PAGE 26 | STRUCTURE_SPLITS_PANEL — Flying platform approaching a dark structure in a pink-purple vortex; structure splitting around white light | FRAMING panel_crop | CAPTURE_NEEDED]
+Their platform approached a dark rectangular structure rising from a purple vortex. The structure split apart around a brilliant white center.
+
+[BEAT 067 | New Avengers (2013) #33 | PAGE 27 | STRANGE_FALLS_PANEL — Mjolnir among floating rocks; Strange falling from a pillar beside Molecule Man and Doom; Strange engulfed in light | FRAMING panel_crop | CAPTURE_NEEDED]
+Thor's hammer drifted among rocks in space. Strange toppled from the edge of a tall pillar and was swallowed by white and pink light beside Doom, who closed his eyes.
+
+## Chapter 8: Facing the Beyonders
+
+[BEAT 068 | New Avengers (2013) #33 | PAGE 28 | BEYONDERS_LIGHT_PANEL — Tiny red silhouette facing a towering burst of white and blue light; Doom's close-up below | FRAMING panel_crop | CAPTURE_NEEDED]
+A tiny red silhouette stood before a towering blaze of white and blue. From beyond that light came the Beyonders' challenge, and Doom answered with his name.
+
+[BEAT 069 | New Avengers (2013) #33 | PAGE 30 | THREE_BEFORE_VORTEX_PANEL — Strange, Molecule Man, and Doom on a floating platform facing a vortex and a bright white rupture | FRAMING panel_crop | CAPTURE_NEEDED]
+Strange, Owen, and Doom remained on a floating platform. Across from them, a vortex churned beside a brilliant white rupture.
+
+[BEAT 070 | New Avengers (2013) #33 | PAGE 31 | DAMN_THE_GODS_PANEL — Purple vortex pushing a rectangular structure into a white burst; three dark figures with glowing eyes | FRAMING panel_crop | CAPTURE_NEEDED]
+The vortex drove the rectangular structure toward the white burst. The Beyonders accused the intruders of daring to test them, and the reply was a curse against the gods.
+
+[BEAT 071 | New Avengers (2013) #33 | PAGE 32 | FINAL_EXPLOSION_PANEL — Strange, Molecule Man, and Doom leaning forward wide-eyed; huge pink, white, and purple explosion | FRAMING panel_crop | CAPTURE_NEEDED]
+Strange, Owen, and Doom stared wide-eyed as a tremendous explosion of pink, white, and purple swallowed the scene.
+
+[BEAT 072 | New Avengers (2013) #33 | PAGE 33 | AFTER_EXPLOSION_WHITE_PANEL — Strange shielding himself from light; Molecule Man staring; Doom's eyes; blank white final panel | FRAMING panel_crop | CAPTURE_NEEDED]
+Strange raised a hand against the glare, and Owen stared with his mouth open. Only Doom's eyes remained visible through his mask before everything turned white.
+
+[BEAT 073 | Secret Wars (2015) #1 | PAGE 2 | WHITE_LIGHT_ENGULFS_PANEL — White light engulfing Doom, Molecule Man, and Doctor Strange; close-up of Doom shielding his face | FRAMING panel_crop | ON_BOX]
+Secret Wars opens on this same blinding moment, with Doom reaching upward as the white light engulfed all three.
+
+[BEAT 074 | Secret Wars (2015) #1 | PAGE 3 | PLATFORM_UNDER_LIGHT_PANEL — Three small figures on a flying platform beneath a huge dark blue sky with glowing white and purple clouds | FRAMING panel_crop | ON_BOX]
+Three small figures rode a flying platform beneath immense glowing clouds, toward a brilliance that dwarfed them all.
+
+[BEAT 075 | Secret Wars (2015) #5 | PAGE 15 | MIDDLE_PANEL — Doom, Doctor Strange, and Molecule Man stepping into the white void before the Beyonders | FRAMING pan | ON_BOX | OLD b120]
+At that exact instant, Victor von Doom, Doctor Strange, and Owen Reece stepped straight into the white void to face the Beyonders.
+
+[BEAT 076 | Secret Wars (2015) #5 | PAGE 15 | BOTTOM_PANEL — The Beyonders looming over Doom as Doom answers with his own name | FRAMING panel_crop | ON_BOX | OLD b121]
+The Beyonders declared that they destroy all reality on a whim, and demanded to know what insect dared stand before them. Victor von Doom stared up at the killers of the multiverse.
+
+## Chapter 9: I. DOOM.
+
+[BEAT 077 | Secret Wars (2015) #1 | PAGE 4 | BOTTOM_PANEL — Close-up of Doom's eyes behind his mask as he answers the Beyonders: I. DOOM. | FRAMING zoom | ON_BOX | OLD b122]
+Victor von Doom answered the beings destroying all reality: I. DOOM.
+
+[BEAT 078 | Secret Wars (2015) #1 | PAGE 4 | TOP_PANEL — Doom standing at the front with Doctor Strange and Owen Reece before the Beyonders | FRAMING panel_crop | ON_BOX | OLD b123]
+The Romani boy who lost both parents in Latveria had walked all the way to the edge of existence, and he still gave those destroyers only his name.
+
+## Handoff to the Side Quest
+
+[BEAT 079 | Avengers: The Children's Crusade (2010) #3 | PAGE 23 | WANDA_WEDDING_DOOM_PANEL — Doom entering with two Doombots, revealing himself as Wanda's betrothed | FRAMING full_page | ON_BOX]
+Before that final stand, Doom had lived through one more story the world rarely tells: the year the Scarlet Witch lived in his castle, and the wedding that never happened. Next: Doom and Wanda.
