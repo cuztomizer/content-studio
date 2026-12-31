@@ -79,11 +79,11 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 065** (Chapter 7: The Power That Burned Doom): SCOTT_MOURNS_PANEL — Scott Lang holding Cassie — framing: panel_crop — page: 3 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-09/SCOTT_MOURNS_PANEL_p03.webp
   - **Beat 066** (Chapter 7: The Power That Burned Doom): CYCLOPS_WANDA_PANEL — Cyclops confronting Wanda — framing: panel_crop — page: 9 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-09/CYCLOPS_WANDA_PANEL_p09.webp
   - **Beat 067** (Chapter 7: The Power That Burned Doom): WANDA_REFUSES_RETURN_PANEL — Wanda refusing to rejoin the Avengers — framing: pan — page: 10 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-09/WANDA_REFUSES_RETURN_PANEL_p10.webp
-  - **Beat 068** (Chapter 7: The Power That Burned Doom): SCOTT_MOURNS_PANEL — Large lower panel: Wanda holds the grieving Scott Lang beside Cassie's body, while other heroes stand gathered around them. — framing: full_page — page: 12 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-09/SCOTT_MOURNS_PANEL_p12.webp
+  - **Beat 068** (Chapter 7: The Power That Burned Doom): SCOTT_MOURNS_PANEL — Large lower panel: Wanda holds the grieving Scott Lang beside Cassie's body, while other heroes stand gathered around them. — framing: panel_crop — page: 12 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-09/SCOTT_MOURNS_PANEL_p12.webp
   - **Beat 069** (Chapter 7: The Power That Burned Doom): STATUES_PANEL — The statues honoring the Young Avengers — framing: zoom — page: 22 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-09/STATUES_PANEL_p22.webp
 
 ## Reused On-Box Pages
-- **Beat 013** (Chapter 1: The Sons Who Went Looking) [old b086]: Avengers: The Children's Crusade (2010) #2, page 24 — WANDA_DOOMBOT_PANEL — Top panel: the struck Wanda is revealed to be a Doombot; large bottom panel shows Doom holding the real Wanda. — framing: full_page — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-02/WANDA_DOOMBOT_PANEL_p24.webp
+- **Beat 013** (Chapter 1: The Sons Who Went Looking) [old b086]: Avengers: The Children's Crusade (2010) #2, page 24 — WANDA_DOOMBOT_PANEL — Top panel: the struck Wanda is revealed to be a Doombot; large bottom panel shows Doom holding the real Wanda. — framing: panel_crop — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-02/WANDA_DOOMBOT_PANEL_p24.webp
 - **Beat 018** (Chapter 2: The Bride in Castle Doom) [old b087]: Avengers: The Children's Crusade (2010) #3, page 23 — WANDA_WEDDING_DOOM_PANEL — Full-page splash: Doom stands before Wiccan with two Doombots behind him and says "To me". — framing: full_page — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-03/WANDA_WEDDING_DOOM_PANEL_p23.webp
 - **Beat 026** (Chapter 3: The Wedding Dress) [old b088]: Avengers: The Children's Crusade (2010) #4, page 14 — WANDA_DRESS_PANEL — Main panel: Wanda appears in her wedding dress and veil, asking Wiccan about the Scarlet Witch before she marries Doom. — framing: panel_crop — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-04/WANDA_DRESS_PANEL_p14.webp
 - **Beat 035** (Chapter 4: Back to the Day It Broke) [old b089]: Avengers: The Children's Crusade (2010) #5, page 23 — WANDA_REMEMBERS_PANEL — Full-page splash: Wanda returns as the Scarlet Witch, restored in costume and powers, and answers "I did" after coming back through time. — framing: zoom — ../ep01_doom/pages/avengers-the-childrens-crusade-2010-05/WANDA_REMEMBERS_PANEL_p23.webp
@@ -101,7 +101,7 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 
 ## Appendix: Newly Added Pages per Issue (5-Hour Expansion Pass — Dec 31, 2026)
 
-- **Newly added pages in Episode 11 (Side Quest):** 0 (already fully narrated at 8.3 min / 1,246 words / 70 beats, inside its 8–12 min target; 70 beats on box, including the Battleworld Map, 0 beats queued for capture).
+- **Newly added pages in Episode 11 (Side Quest):** 0 (already fully narrated at 8.2 min / 1,232 words / 70 beats, inside its 8–12 min target; 70 beats on box, including the Battleworld Map, 0 beats queued for capture).
 
 ## Appendix: Legacy Episode 1 Capture Review (Dec 31, 2026)
 

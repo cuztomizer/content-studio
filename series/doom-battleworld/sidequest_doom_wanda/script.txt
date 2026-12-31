@@ -45,7 +45,7 @@ The group walked along a rocky mountain trail while two villagers watched. They 
 [BEAT 012 | Avengers: The Children's Crusade (2010) #2 | PAGE 23 | STAKE_PANEL — A stake striking the woman who looks like Wanda | FRAMING panel_crop | ON_BOX]
 There, Quicksilver confronted Magneto and threw stakes. One of them impaled a woman who looked like Wanda.
 
-[BEAT 013 | Avengers: The Children's Crusade (2010) #2 | PAGE 24 | WANDA_DOOMBOT_PANEL — Top panel: the struck Wanda is revealed to be a Doombot; large bottom panel shows Doom holding the real Wanda. | FRAMING full_page | ON_BOX | OLD b086]
+[BEAT 013 | Avengers: The Children's Crusade (2010) #2 | PAGE 24 | WANDA_DOOMBOT_PANEL — Top panel: the struck Wanda is revealed to be a Doombot; large bottom panel shows Doom holding the real Wanda. | FRAMING panel_crop | ON_BOX | OLD b086]
 The woman who had been struck was revealed to be a Doombot. Doom held the real Wanda in his arms.
 
 [BEAT 014 | Avengers: The Children's Crusade (2010) #2 | PAGE 24 | DOOMBOT_REVEAL_PANEL — The Wanda impostor revealed as a Doombot | FRAMING zoom | ON_BOX]
@@ -83,7 +83,7 @@ Doom told Wanda it wasn't too late to reconsider their marriage.
 Doom healed Wiccan and explained that Wanda was repressing her memory and powers, and that she had come to him on behalf of her people.
 
 [BEAT 024 | Avengers: The Children's Crusade (2010) #4 | PAGE 10 | POWERS_SUPPRESSED_PANEL — Doom suppressing Wiccan's powers | FRAMING zoom | ON_BOX]
-He took away Wiccan's powers, which later turned out to be only a suppression.
+He took away Wiccan's powers.
 
 [BEAT 025 | Avengers: The Children's Crusade (2010) #4 | PAGE 11 | MAGNETO_DISTRACTION_PANEL — Magneto wrecking an aircraft outside Castle Doom | FRAMING pan | ON_BOX]
 Outside, Magneto wrecked the arriving aircraft as a distraction, and the Avengers showed up too.
@@ -95,7 +95,7 @@ In her wedding dress, Wanda began to doubt everything, feeling that her life wit
 Wanda found Wiccan and said everything had felt too perfect until he arrived. She wanted to know about the Scarlet Witch.
 
 [BEAT 028 | Avengers: The Children's Crusade (2010) #5 | PAGE 4 | IRON_LAD_PANEL — Iron Lad arriving | FRAMING zoom | ON_BOX]
-The wedding never happened. And a boy from the future had a different plan: go back to the day everything broke.
+A boy from the future had a different plan: go back to the day everything broke.
 
 === CHAPTER 4: BACK TO THE DAY IT BROKE ===
 
@@ -222,7 +222,7 @@ Magneto said to blame Doom. Cyclops said that even if Doom told the truth, Wanda
 [BEAT 067 | Avengers: The Children's Crusade (2010) #9 | PAGE 10 | WANDA_REFUSES_RETURN_PANEL — Wanda refusing to rejoin the Avengers | FRAMING pan | ON_BOX]
 Captain America invited Wanda back, and she refused, choosing to focus on redeeming herself. She told Magneto and Quicksilver she needed time alone.
 
-[BEAT 068 | Avengers: The Children's Crusade (2010) #9 | PAGE 12 | SCOTT_MOURNS_PANEL — Large lower panel: Wanda holds the grieving Scott Lang beside Cassie's body, while other heroes stand gathered around them. | FRAMING full_page | ON_BOX]
+[BEAT 068 | Avengers: The Children's Crusade (2010) #9 | PAGE 12 | SCOTT_MOURNS_PANEL — Large lower panel: Wanda holds the grieving Scott Lang beside Cassie's body, while other heroes stand gathered around them. | FRAMING panel_crop | ON_BOX]
 Scott Lang mourned beside Cassie's body as Wanda held him, and the other heroes gathered around them.
 
 [BEAT 069 | Avengers: The Children's Crusade (2010) #9 | PAGE 22 | STATUES_PANEL — The statues honoring the Young Avengers | FRAMING zoom | ON_BOX]

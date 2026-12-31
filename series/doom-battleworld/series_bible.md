@@ -104,7 +104,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 98 | 2,398 | 16.0 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 79 | 1,783 | 11.9 min | 25–40 min (32 min) |
 | — | **Origin Series Total (Ep 01–10)** | — | — | **fully narrated** | **932** | **26,412** | **176.1 min current** | **~296 min (~4h 56m / ~5 hrs)** |
-| **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,246 | 8.3 min | 8–12 min |
+| **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,232 | 8.2 min | 8–12 min |
 
 ---
 
@@ -194,7 +194,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Episode 11 (Side Quest) — `Doom & Wanda: The Wedding` *(25 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/sidequest_doom_wanda/` (`script.txt`, `beats.json`, `metadata.md`, `capture_list.md`, `sources.md`)
 - **ES Title:** `Doom y Wanda: La Boda` *(21 chars)*
-- **Runtime:** 70 beats, 1,246 words, **8.3 min** @ 150 wpm (Target: 8–12 min).
+- **Runtime:** 70 beats, 1,232 words, **8.2 min** @ 150 wpm (Target: 8–12 min).
 - **Hook:** Doctor Doom's iron mask falls from above — and below it stands the Scarlet Witch, the woman who had been about to marry him.
 - **Chapters & Verified Issues:** *Avengers: The Children's Crusade* (2010–12) #1–9 (Life Force flashback in #7, second proposal in #8 after Doom takes power, Patriot's arrow hitting Wanda, Doom leaving at the end of #8 and absent in #9; carries old `b086`–`b097` and `b124`). Zero hypotheticals. See `sidequest_doom_wanda/sources.md`.
 - **Capture:** 70 beats on box, including `b070` Battleworld Map (*Secret Wars* #2 p. 46); 0 beats queued.
