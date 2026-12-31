@@ -1,5 +1,5 @@
 # Origin Episode 4 — Doctor Doom vs the X-Men
-# Status: fully narrated | Beats: 85 | Words: 1750 | Est: 11.7 min @ 150 wpm (Target: 25–40 min, 28 min target)
+# Status: fully narrated | Beats: 85 | Words: 1823 | Est: 12.2 min @ 150 wpm (Target: 25–40 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -22,16 +22,16 @@ The trap did not begin in Latveria at all; it began inside the quiet elegance of
 Miss Locke, the devoted assistant to the assassin Arcade, brushed against both women and infected them with a lethal contact poison. Only Miss Locke held the antidote, and she made her price painfully simple: the X-Men had to rescue Arcade from Doctor Doom's fortress before the toxin killed them.
 
 [BEAT 006 | Uncanny X-Men (1963) #145 | PAGE 5 | ARCADE_CAPTURED_PANEL — Miss Locke explains and depicts Arcade chained as Doom’s prisoner. | FRAMING pan | ON_BOX]
-They first crossed paths in X-Men issue one hundred forty-five, in nineteen eighty-one, after Doom captured the supervillain Arcade.
+Doctor Doom and Arcade first crossed paths in Uncanny X-Men issue one hundred forty-five, in nineteen eighty-one, when Doom captured Arcade.
 
 [BEAT 007 | Uncanny X-Men (1963) #145 | PAGE 5 | MISS_LOCKE_PANEL — Miss Locke asks Storm for the X-Men’s help rescuing Arcade. | FRAMING panel_crop | ON_BOX]
 Miss Locke asked Storm for the X-Men's help rescuing Arcade.
 
 [BEAT 008 | Uncanny X-Men (1963) #145 | PAGE 5 | ARCADE_TRUCK_PANEL — Miss Locke recounts Doom kidnapping Arcade after Arcade angered him. | FRAMING panel_crop | ON_BOX]
-Arcade had made the fatal mistake of targeting Victor von Doom like any ordinary rich mark, trying to drag Latveria's ruler into one of his carnival death traps. Doom had dismantled Arcade's schemes effortlessly and hauled the assassin back to Castle Doom in chains.
+As a consequence of business dealings Arcade had with a mutant known as the Toad, Arcade incurred the enmity of Victor von Doom. Doom kidnapped Arcade.
 
-[BEAT 009 | Uncanny X-Men (1963) #145 | PAGE 5 | ARCADE_CELL_PANEL — Arcade is shown chained in a dungeon beside an image of Doom. | FRAMING panel_crop | ON_BOX]
-Arcade was shown chained in a dungeon, beside an image of Doom.
+[BEAT 009 | Uncanny X-Men (1963) #145 | PAGE 5 | ARCADE_CELL_PANEL — Arcade hangs chained in a dungeon beside an image of Doom. | FRAMING panel_crop | ON_BOX]
+Arcade hung chained in a dungeon, with an image of Doctor Doom beside him.
 
 [BEAT 010 | Uncanny X-Men (1963) #145 | PAGE 16 | DOOM_THRONE_PANEL — Doom seated on his throne. | FRAMING panel_crop | ON_BOX]
 Doom sat on his throne in Castle Doom.
@@ -80,8 +80,8 @@ Arcade reacted with surprise as Doom revealed the transformed Storm.
 [BEAT 024 | Uncanny X-Men (1963) #146 | PAGE 7 | STORM_CHROME_STATUE_PANEL — Doom reveals Storm transformed into a full-body organic chrome statue. | FRAMING zoom | ON_BOX]
 Doom revealed Storm transformed into a full-body organic chrome statue.
 
-[BEAT 025 | Uncanny X-Men (1963) #146 | PAGE 8 | STORM_SHELL_WEATHER_PANEL — Chrome Storm’s transformation is described while violent weather spreads from Castle Doom. | FRAMING zoom | ON_BOX]
-Chrome Storm's transformation was described while violent weather spread from Castle Doom.
+[BEAT 025 | Uncanny X-Men (1963) #146 | PAGE 8 | STORM_SHELL_WEATHER_PANEL — Chrome Storm's transformation, while violent weather spreads from Castle Doom. | FRAMING zoom | ON_BOX]
+Storm's body had become chrome, and violent weather spread from Castle Doom, turning the night to day over the mountains and the sea.
 
 [BEAT 026 | Uncanny X-Men (1963) #146 | PAGE 8 | STORM_PANIC_PANEL — Top panels recall young Storm being buried alive and show her distressed eye. | FRAMING panel_crop | ON_BOX]
 As a child in Cairo, Storm had survived buried alive beneath collapsed masonry beside her dead mother, leaving her with crippling claustrophobia. Sealed inside Doom's chrome shell, her terror spiraled wildly — and her mutant connection to Earth's atmosphere began reacting to her panic.
@@ -144,8 +144,8 @@ The rumor stirred a cold memory Victor had buried decades earlier. Years before,
 [BEAT 044 | Beauty and the Beast (1984) #2 | PAGE 2 | HEARTBREAK_HOTEL_PANEL — Beast sits with Dazzler at the Heartbreak Hotel. | FRAMING pan | ON_BOX]
 In Beauty and the Beast issue two, Hank McCoy — the X-Man known as Beast — tracked his fellow mutant Dazzler to a Los Angeles refuge for runaways called the Heartbreak Hotel. There, Dazzler confessed how she had been lured into Alexander Flynn's Underground Mutant Theater.
 
-[BEAT 045 | Beauty and the Beast (1984) #2 | PAGE 13 | GLADIATOR_ARENA_PANEL — Beast watches mutants fighting in the underground arena beneath a Hollywood movie lot. | FRAMING panel_crop | ON_BOX]
-Beast watched mutants fighting in the underground arena beneath a Hollywood movie lot.
+[BEAT 045 | Beauty and the Beast (1984) #2 | PAGE 13 | GLADIATOR_ARENA_PANEL — The wealthy audience watches mutants fighting in the underground arena; Beast is not shown watching. | FRAMING panel_crop | ON_BOX]
+The wealthy audience watched mutants fighting in the underground arena beneath a Hollywood movie lot. Beast was there for different reasons, looking for Dazzler, and he was not watching the fight.
 
 [BEAT 046 | Beauty and the Beast (1984) #2 | PAGE 18 | DAZZLER_TRAPPED_PANEL — Dazzler uses her light powers against a red-clad opponent as the arena crowd cheers. | FRAMING panel_crop | ON_BOX]
 Forced into Flynn's underground arena, Dazzler had to fight fellow mutants just to survive until Beast uncovered the theater's hidden location. Every match fed Flynn's ego — and convinced him he was ready to challenge Doctor Doom himself.
@@ -153,8 +153,8 @@ Forced into Flynn's underground arena, Dazzler had to fight fellow mutants just 
 [BEAT 047 | Beauty and the Beast (1984) #2 | PAGE 18 | FLYNN_ARMY_PANEL — A group of Flynn’s armed mutant fighters rushes into the arena. | FRAMING pan | ON_BOX]
 A group of Flynn's armed mutant fighters rushed into the arena.
 
-[BEAT 048 | Beauty and the Beast (1984) #2 | PAGE 23 | FLYNN_SPEECH_PANEL — Flynn speaks with Dazzler and Beast among other mutants backstage; he is not shown addressing an arena. | FRAMING panel_crop | ON_BOX]
-Flynn spoke with Dazzler and Beast among other mutants backstage.
+[BEAT 048 | Beauty and the Beast (1984) #2 | PAGE 23 | FLYNN_SPEECH_PANEL — Backstage, Beast speaks with Dazzler among other mutants; Flynn is not identifiable on the page. | FRAMING panel_crop | ON_BOX]
+Backstage, Beast told Dazzler there were reasons for his hesitation: honor and justice. Dazzler said the glow had returned.
 
 [BEAT 049 | Beauty and the Beast (1984) #3 | PAGE 2 | BEAST_DAZZLER_BEACH_PANEL — Beast and Dazzler sit together on the beach and talk through their relationship. | FRAMING pan | ON_BOX]
 Beast and Dazzler sat together on the beach and talked.
@@ -175,7 +175,7 @@ Hugo Longride had never been human at all: he was a lifelike Doom construct plan
 Beast and Dazzler fought Doom while Flynn's mutants turned against him.
 
 [BEAT 055 | Beauty and the Beast (1984) #4 | PAGE 22 | DOOM_DENOUNCES_FLYNN_PANEL — Doom denounces Flynn as a misbegotten miscreant and rejects his claim to Doom’s bloodline. | FRAMING zoom | ON_BOX]
-Doom himself then arrived and disowned any connection to Flynn, dismissing him as a wretched disgrace.
+Doom disowned any connection to Flynn, dismissing him as a wretched disgrace.
 
 [BEAT 056 | Beauty and the Beast (1984) #4 | PAGE 22 | DOOM_LEAVES_FLYNN_PANEL — Doom walks away from the kneeling Flynn as Beast and Dazzler look on. | FRAMING pan | ON_BOX]
 Doom walked away from the kneeling Flynn as Beast and Dazzler looked on.
@@ -209,8 +209,8 @@ Storm showed Havok her completely healed arm beside Doom.
 [BEAT 065 | Fantastic Four vs. the X-Men (1987) #3 | PAGE 7 | DOOM_LAB_KITTY_PANEL — Kitty Pryde floats inside a life support cell in a tower of Castle Doom. | FRAMING panel_crop | ON_BOX]
 Kitty Pryde floated inside a life-support cell in a tower of Castle Doom.
 
-[BEAT 066 | Fantastic Four vs. the X-Men (1987) #3 | PAGE 11 | WOLVERINE_SUSPICION_PANEL — Wolverine and the X-Men watch Doom promise to restore Kitty Pryde. | FRAMING panel_crop | ON_BOX]
-Wolverine and the X-Men watched Doom promise to restore Kitty Pryde.
+[BEAT 066 | Fantastic Four vs. the X-Men (1987) #3 | PAGE 11 | WOLVERINE_SUSPICION_PANEL — Behind a curtain, Doom vows to succeed where Reed failed; Franklin is there. | FRAMING panel_crop | ON_BOX]
+Behind a curtain, Doom vowed that he would succeed where Reed Richards failed, and that by tomorrow Ms. Pryde would be restored to perfect health. Franklin was there.
 
 ## Chapter 6: A Matter of Faith & Latveria's Mutants
 
@@ -265,10 +265,10 @@ Doom and his mutant team stood together.
 [BEAT 083 | X-Men (2021) #28 | PAGE 23 | DOOM_RESOLVED_PANEL — Doom standing in front of his mutant team. | FRAMING panel_crop | ON_BOX]
 Doom stood in front of his mutant team.
 
-[BEAT 084 | Avengers (1963) #1.5 | PAGE 2 | AVENGERS_INTRO_PANEL — Title page showing the early Avengers. [App lists this issue as Avengers (1963) #1.5, Dec 1, 1999.] | FRAMING pan | ON_BOX]
-The title page showed the early Avengers.
+[BEAT 084 | Avengers (1963) #1.5 | PAGE 2 | AVENGERS_INTRO_PANEL — The early Avengers stand together. [App lists this issue as Avengers (1963) #1.5, Dec 1, 1999.] | FRAMING pan | ON_BOX]
+The early Avengers stood together: Iron Man, the Hulk, Thor, the Wasp, and Ant-Man, newly announced as a team.
 
 ## Handoff to Origin Episode 5
 
-[BEAT 085 | Avengers (1963) #1.5 | PAGE 19 | AVENGERS_DOOM_CLASH_PANEL — Doom facing the Avengers inside the vessel. [App lists this issue as Avengers (1963) #1.5, Dec 1, 1999.] | FRAMING zoom | ON_BOX]
-Next: Doctor Doom faces the Avengers inside the vessel.
+[BEAT 085 | Avengers (1963) #1.5 | PAGE 19 | AVENGERS_DOOM_CLASH_PANEL — The Avengers fight each other and a robot, while Doom, in the communications room, gloats about broadcasting the Wasp helpless in his hands. [App lists this issue as Avengers (1963) #1.5, Dec 1, 1999.] | FRAMING zoom | ON_BOX]
+Next: the Avengers fight each other and a robot, while Doom, in the craft's central communications room, gloats that the first image the world will see is the Wasp, helpless in his hands.

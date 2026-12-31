@@ -127,8 +127,8 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## 11. Avengers (1999) #1 1/2 (12 beats)
 - **Search on marvelcomicsapp.com:** Avengers (1999) #1 1/2
-  - **Origin Episode 4, Beat 107** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: AVENGERS_INTRO_PANEL — The early Avengers — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 108** (Handoff to Origin Episode 5) — new: AVENGERS_DOOM_CLASH_PANEL — Doctor Doom facing the full Avengers roster — framing: zoom — page: TBD_PAGE_PASS
+  - **Origin Episode 4, Beat 084** (Chapter 6: A Matter of Faith & Latveria's Mutants) — AVENGERS_INTRO_PANEL — The early Avengers stand together. [App lists this issue as Avengers (1963) #1.5, Dec 1, 1999.] — framing: pan — page: 2 — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/AVENGERS_INTRO_PANEL_p02.webp
+  - **Origin Episode 4, Beat 085** (Handoff to Origin Episode 5) — AVENGERS_DOOM_CLASH_PANEL — The Avengers fight each other and a robot, while Doom, in the communications room, gloats about broadcasting the Wasp helpless in his hands. [App lists this issue as Avengers (1963) #1.5, Dec 1, 1999.] — framing: zoom — page: 19 — ON BOX: ../ep01_doom/pages/avengers-1999-01-half/AVENGERS_DOOM_CLASH_PANEL_p19.webp
   - **Origin Episode 5, Beat 003** (Chapter 1: Major Bowman and the First Avengers Trap) — new: AVENGERS_DEBUT_PANEL — The Avengers' televised debut — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 004** (Chapter 1: Major Bowman and the First Avengers Trap) — new: TV_DEBUT_PANEL — Doom glaring at a television broadcast announcing the newly formed Avengers — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 005** (Chapter 1: Major Bowman and the First Avengers Trap) — new: MAJOR_BOWMAN_PANEL — Major Bowman calling in the Avengers — framing: panel_crop — page: TBD_PAGE_PASS
@@ -224,36 +224,32 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Episode 11 (Side Quest), Beat 068** (Chapter 7: The Power That Burned Doom) — new: STATUES_PANEL — The statues honoring the Young Avengers — framing: zoom — page: TBD_PAGE_PASS
   - **Episode 11 (Side Quest), Beat 069** (Chapter 7: The Power That Burned Doom) — new: SCOTT_MOURNS_PANEL — Scott Lang mourning Cassie — framing: zoom — page: TBD_PAGE_PASS
 
-## 21. Beauty and the Beast (1984) #1 (3 beats)
+## 21. Beauty and the Beast (1984) #1 (2 beats)
 - **Search on marvelcomicsapp.com:** Beauty and the Beast (1984) #1
-  - **Origin Episode 4, Beat 053** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: DOOM_SCULPTURES_PANEL — Doctor Doom admiring classical marble sculptures inside Castle Doom as his butler enters — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 054** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: DOOM_MEMORY_PANEL — Flashback silhouette of a woman years earlier claiming Doom had fathered her boy — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 056** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: FLYNN_PANEL — Alexander Flynn presiding over the fighting ring — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Origin Episode 4, Beat 042** (Chapter 4: The Man Who Claimed to Be Doom's Son) — DOOM_SCULPTURES_PANEL — Doom admires sculptures in his gallery as a servant interrupts him with news of the man claiming to be his son. — framing: panel_crop — page: 3 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-01/DOOM_SCULPTURES_PANEL_p03.webp
+  - **Origin Episode 4, Beat 043** (Chapter 4: The Man Who Claimed to Be Doom's Son) — DOOM_MEMORY_PANEL — Sepia flashback of a woman telling Doom that her crying child is his son. — framing: zoom — page: 3 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-01/DOOM_SCULPTURES_PANEL_p03.webp
 
-## 22. Beauty and the Beast (1984) #2 (7 beats)
+## 22. Beauty and the Beast (1984) #2 (5 beats)
 - **Search on marvelcomicsapp.com:** Beauty and the Beast (1984) #2
-  - **Origin Episode 4, Beat 052** (Chapter 3: Rogue Storm) — new: DOOM_XMEN_PANEL — Doom confronting the X-Men — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 055** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: FIGHTING_RING_PANEL — Beast and Dazzler forced to fight in the mutant ring — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 057** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: HEARTBREAK_HOTEL_PANEL — Beast tracking Dazzler to the neon-lit Heartbreak Hotel in Los Angeles — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 058** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: GLADIATOR_ARENA_PANEL — Mutants forced to fight inside Flynn's hidden underground arena — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 059** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: FLYNN_SPEECH_PANEL — Alexander Flynn addressing captive mutants beneath bright arena floodlights — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 060** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: DAZZLER_TRAPPED_PANEL — Dazzler firing blinding light beams inside the gladiatorial pit as crowds cheer — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 061** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: FLYNN_ARMY_PANEL — Flynn with his assembled mutant army — framing: pan — page: TBD_PAGE_PASS
+  - **Origin Episode 4, Beat 044** (Chapter 4: The Man Who Claimed to Be Doom's Son) — HEARTBREAK_HOTEL_PANEL — Beast sits with Dazzler at the Heartbreak Hotel. — framing: pan — page: 2 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/HEARTBREAK_HOTEL_PANEL_p02.webp
+  - **Origin Episode 4, Beat 045** (Chapter 4: The Man Who Claimed to Be Doom's Son) — GLADIATOR_ARENA_PANEL — The wealthy audience watches mutants fighting in the underground arena; Beast is not shown watching. — framing: panel_crop — page: 13 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/GLADIATOR_ARENA_PANEL_p13.webp
+  - **Origin Episode 4, Beat 046** (Chapter 4: The Man Who Claimed to Be Doom's Son) — DAZZLER_TRAPPED_PANEL — Dazzler uses her light powers against a red-clad opponent as the arena crowd cheers. — framing: panel_crop — page: 18 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/DAZZLER_TRAPPED_PANEL_p18.webp
+  - **Origin Episode 4, Beat 047** (Chapter 4: The Man Who Claimed to Be Doom's Son) — FLYNN_ARMY_PANEL — A group of Flynn’s armed mutant fighters rushes into the arena. — framing: pan — page: 18 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/DAZZLER_TRAPPED_PANEL_p18.webp
+  - **Origin Episode 4, Beat 048** (Chapter 4: The Man Who Claimed to Be Doom's Son) — FLYNN_SPEECH_PANEL — Backstage, Beast speaks with Dazzler among other mutants; Flynn is not identifiable on the page. — framing: panel_crop — page: 23 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/FLYNN_SPEECH_PANEL_p23.webp
 
 ## 23. Beauty and the Beast (1984) #3 (2 beats)
 - **Search on marvelcomicsapp.com:** Beauty and the Beast (1984) #3
-  - **Origin Episode 4, Beat 062** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: BEAST_DAZZLER_BEACH_PANEL — Beast and Dazzler walking along the California coast before deciding to strike back — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 063** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: ARENA_REVOLT_PANEL — Beast leaping across the rafters while Dazzler shatters the arena's sound rig — framing: pan — page: TBD_PAGE_PASS
+  - **Origin Episode 4, Beat 049** (Chapter 4: The Man Who Claimed to Be Doom's Son) — BEAST_DAZZLER_BEACH_PANEL — Beast and Dazzler sit together on the beach and talk through their relationship. — framing: pan — page: 2 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-03/BEAST_DAZZLER_BEACH_PANEL_p02.webp
+  - **Origin Episode 4, Beat 050** (Chapter 4: The Man Who Claimed to Be Doom's Son) — BEAUTY_AND_THE_BEAST_3_P21 — pending capture — framing: panel_crop — page: 21 — NEEDS CAPTURE: 
 
-## 24. Beauty and the Beast (1984) #4 (7 beats)
+## 24. Beauty and the Beast (1984) #4 (6 beats)
 - **Search on marvelcomicsapp.com:** Beauty and the Beast (1984) #4
-  - **Origin Episode 4, Beat 064** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: DOOM_ARRIVES_LA_PANEL — Doctor Doom stepping out of the shadows into the ruined Los Angeles theater — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 065** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: FLYNN_DEFEATED_PANEL — Beast and Dazzler defeating Flynn's forces — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 066** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: DOOM_HUGO_ROBOT_PANEL — Doctor Doom lifting the severed head of Hugo Longride, revealing robotic wiring inside — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 067** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: HUGO_MONITOR_REVEAL_PANEL — Doom standing over the robotic remains, mourning the loss of his loyal construct — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 068** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: FLYNN_SHATTERED_PANEL — Alexander Flynn staring in disbelief as Doom holds up Hugo's sparking mechanical head — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 069** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: DOOM_DENOUNCES_FLYNN_PANEL — Doom denouncing Alexander Flynn — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 070** (Chapter 4: The Man Who Claimed to Be Doom's Son) — new: DOOM_LEAVES_FLYNN_PANEL — Doom turning his back on a humiliated Alexander Flynn as Beast and Dazzler watch — framing: pan — page: TBD_PAGE_PASS
+  - **Origin Episode 4, Beat 051** (Chapter 4: The Man Who Claimed to Be Doom's Son) — DOOM_ARRIVES_LA_PANEL — Doom appears alone in the dark arena beside Hugo Longride’s body. — framing: zoom — page: 2 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/DOOM_ARRIVES_LA_PANEL_p02.webp
+  - **Origin Episode 4, Beat 052** (Chapter 4: The Man Who Claimed to Be Doom's Son) — DOOM_HUGO_ROBOT_PANEL — Doom lifts Hugo Longride’s severed head, with wires hanging from it. — framing: zoom — page: 2 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/DOOM_ARRIVES_LA_PANEL_p02.webp
+  - **Origin Episode 4, Beat 053** (Chapter 4: The Man Who Claimed to Be Doom's Son) — HUGO_MONITOR_REVEAL_PANEL — Doom mourns Hugo, revealing him as one of his sophisticated robots. — framing: panel_crop — page: 2 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/DOOM_ARRIVES_LA_PANEL_p02.webp
+  - **Origin Episode 4, Beat 054** (Chapter 4: The Man Who Claimed to Be Doom's Son) — FLYNN_DEFEATED_PANEL — Beast and Dazzler fight Doom while Flynn’s mutants turn against him. — framing: panel_crop — page: 20 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/FLYNN_DEFEATED_PANEL_p20.webp
+  - **Origin Episode 4, Beat 055** (Chapter 4: The Man Who Claimed to Be Doom's Son) — DOOM_DENOUNCES_FLYNN_PANEL — Doom denounces Flynn as a misbegotten miscreant and rejects his claim to Doom’s bloodline. — framing: zoom — page: 22 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/DOOM_DENOUNCES_FLYNN_PANEL_p22.webp
+  - **Origin Episode 4, Beat 056** (Chapter 4: The Man Who Claimed to Be Doom's Son) — DOOM_LEAVES_FLYNN_PANEL — Doom walks away from the kneeling Flynn as Beast and Dazzler look on. — framing: pan — page: 22 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-04/DOOM_DENOUNCES_FLYNN_PANEL_p22.webp
 
 ## 39. FF (2011) #1 (4 beats)
 - **Search on marvelcomicsapp.com:** FF (2011) #1
@@ -432,45 +428,39 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #70
   - **Origin Episode 7, Beat 023** (Chapter 3: Unthinkable — Magic Over Science) — new: TORTURE_OF_FF_PANEL — Ben Grimm, Johnny Storm, and Sue Storm pinned by demonic chains while Doom watches coldly — framing: pan — page: TBD_PAGE_PASS
 
-## 69. Fantastic Four vs. the X-Men (1987) #1 (4 beats)
+## 69. Fantastic Four vs. the X-Men (1987) #1 (3 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four vs. the X-Men (1987) #1
-  - **Origin Episode 4, Beat 071** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: FRANKLIN_NIGHTMARE_PANEL — Young Franklin Richards screaming awake from a nightmare of Reed Richards standing over the fallen FF — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 072** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: DOOM_OFFERS_PANEL — Doom offering to help the X-Men — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 073** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: KITTY_INTANGIBLE_PANEL — Kitty Pryde trapped in her intangible form — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 074** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: KITTY_FADING_PANEL — Shadowcat growing ghostly and translucent inside a containment pod as her molecules drift apart — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Origin Episode 4, Beat 057** (Chapter 5: Kitty Pryde and Reed's Doubt) — FRANKLIN_NIGHTMARE_PANEL — Franklin’s nightmare shows Reed holding Sue among the fallen Fantastic Four; Franklin wakes on page 6. — framing: zoom — page: 3 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-01/FRANKLIN_NIGHTMARE_PANEL_p03.webp
+  - **Origin Episode 4, Beat 058** (Chapter 5: Kitty Pryde and Reed's Doubt) — KITTY_INTANGIBLE_PANEL — Shadowcat is locked in phasing mode inside a life-support module. — framing: zoom — page: 11 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-01/KITTY_INTANGIBLE_PANEL_p11.webp
+  - **Origin Episode 4, Beat 059** (Chapter 5: Kitty Pryde and Reed's Doubt) — KITTY_FADING_PANEL — Ghostly Shadowcat inside the life-support module; the atoms of her body are drifting apart. — framing: panel_crop — page: 11 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-01/KITTY_INTANGIBLE_PANEL_p11.webp
 
-## 70. Fantastic Four vs. the X-Men (1987) #2 (5 beats)
+## 70. Fantastic Four vs. the X-Men (1987) #2 (4 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four vs. the X-Men (1987) #2
-  - **Origin Episode 4, Beat 075** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: REED_JOURNAL_PANEL — Reed Richards staring in horror at an old handwritten journal inside his Baxter Building lab — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 076** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: REED_REFUSES_XMEN_PANEL — Reed Richards lowering his head and refusing to risk Kitty's life on the untested machine — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 077** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: SUE_CONFRONTS_REED_PANEL — Sue Storm pleading with a shaken Reed Richards inside the Baxter Building — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 078** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: XMEN_WALK_OUT_PANEL — Storm and Wolverine storming out of Four Freedoms Plaza with Kitty's stasis pod — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 079** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: XMEN_ACCEPT_PANEL — The X-Men accepting Doom's offer — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Origin Episode 4, Beat 060** (Chapter 5: Kitty Pryde and Reed's Doubt) — XMEN_WALK_OUT_PANEL — The injured X-Men and Reed part after Doom’s offer; they are not shown leaving Four Freedoms Plaza with Kitty’s pod. — framing: pan — page: 14 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-02/XMEN_WALK_OUT_PANEL_p14.webp
+  - **Origin Episode 4, Beat 061** (Chapter 5: Kitty Pryde and Reed's Doubt) — REED_REFUSES_XMEN_PANEL — Reed hesitates over the molecular reintegrator for Shadowcat; the confrontation that follows is with Ben Grimm. — framing: panel_crop — page: 16 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-02/REED_REFUSES_XMEN_PANEL_p16.webp
+  - **Origin Episode 4, Beat 062** (Chapter 5: Kitty Pryde and Reed's Doubt) — REED_JOURNAL_PANEL — Sue confronts the team with Reed Richards’ personal journal as Reed holds it and reads it. — framing: zoom — page: 17 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-02/REED_JOURNAL_PANEL_p17.webp
+  - **Origin Episode 4, Beat 063** (Chapter 5: Kitty Pryde and Reed's Doubt) — SUE_CONFRONTS_REED_PANEL — Sue and a shaken Reed stand apart after the discovery of his journal. — framing: panel_crop — page: 23 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-02/SUE_CONFRONTS_REED_PANEL_p23.webp
 
-## 71. Fantastic Four vs. the X-Men (1987) #3 (6 beats)
+## 71. Fantastic Four vs. the X-Men (1987) #3 (3 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four vs. the X-Men (1987) #3
-  - **Origin Episode 4, Beat 080** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: DOOM_HEALS_STORM_PANEL — Inside Castle Doom, Victor's glowing medical scanner effortlessly healing the burns on Storm's arm — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 081** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: DOOM_LAB_KITTY_PANEL — Kitty Pryde floating inside Doom's gleaming Latverian stabilization chamber — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 082** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: REED_DISCOVERS_LATVERIA_PANEL — Reed Richards staring grimly at telemetry showing the X-Men entering Latveria — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 083** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: WOLVERINE_SUSPICION_PANEL — Wolverine gripping his fists in Castle Doom's lab while watching Doom calibrate his machines — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 084** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: FF_ARRIVE_PANEL — The Fantastic Four arriving in Latveria — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 085** (Chapter 5: Kitty Pryde and Reed's Doubt) — new: FF_ARRIVES_LATVERIA_PANEL — The Fantasticar streaking over Latveria's mountains toward Castle Doom's gates — framing: pan — page: TBD_PAGE_PASS
+  - **Origin Episode 4, Beat 064** (Chapter 5: Kitty Pryde and Reed's Doubt) — DOOM_HEALS_STORM_PANEL — Storm shows Havok her completely healed arm beside Doom; Doom examines her burned arm on page 2. — framing: panel_crop — page: 6 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-03/DOOM_HEALS_STORM_PANEL_p06.webp
+  - **Origin Episode 4, Beat 065** (Chapter 5: Kitty Pryde and Reed's Doubt) — DOOM_LAB_KITTY_PANEL — Kitty Pryde floats inside a life support cell in a tower of Castle Doom. — framing: panel_crop — page: 7 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-03/DOOM_LAB_KITTY_PANEL_p07.webp
+  - **Origin Episode 4, Beat 066** (Chapter 5: Kitty Pryde and Reed's Doubt) — WOLVERINE_SUSPICION_PANEL — Behind a curtain, Doom vows to succeed where Reed failed; Franklin is there. — framing: panel_crop — page: 11 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-03/WOLVERINE_SUSPICION_PANEL_p11.webp
 
-## 72. Fantastic Four vs. the X-Men (1987) #4 (13 beats)
+## 72. Fantastic Four vs. the X-Men (1987) #4 (12 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four vs. the X-Men (1987) #4
-  - **Origin Episode 4, Beat 086** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: KITTY_BIRTHDAY_DESPAIR_PANEL — Translucent Kitty Pryde sitting alone on the eve of her fifteenth birthday, accepting death — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 087** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: DOOM_ORDERS_PANEL — Doom ordering the X-Men to stop the Fantastic Four — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 088** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: TEAMS_BRAWL_PANEL — The Fantastic Four and the X-Men fighting outside Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 089** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: HERO_VS_HERO_BRAWL_PANEL — Human Torch, Thing, Colossus, and Storm trading devastating blows across Castle Doom's courtyard — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 090** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: FRANKLIN_LOCKHEED_PANEL — Franklin Richards riding Lockheed between the two teams — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 091** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: FRANKLIN_SAVES_KITTY_SPIRIT_PANEL — Franklin Richards's dream-self reaching out to pull Kitty back from despair — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 092** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: DOOM_WATCHES_PANEL — Doom watching the battle from above — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 093** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: REED_DOUBTS_PANEL — Reed Richards doubting himself — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 094** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: FORGED_JOURNAL_REVEAL_PANEL — Doom's holographic schematic revealing how he planted the fake journal to shatter Reed's confidence — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 095** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: REED_BREAKTHROUGH_PANEL — Reed Richards stepping up to the controls with renewed resolve as his family stands beside him — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 096** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: DOOM_STUNG_BY_SUE_PANEL — Sue Storm standing inches from Doom's iron mask as he stands silent — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 097** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: REED_SAVES_KITTY_PANEL — Reed Richards saving Kitty Pryde — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 098** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: SUE_CONFRONTS_DOOM_PANEL — Sue Richards confronting Doom — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Origin Episode 4, Beat 067** (Chapter 6: A Matter of Faith & Latveria's Mutants) — KITTY_BIRTHDAY_DESPAIR_PANEL — Translucent Kitty Pryde thinks about her approaching fifteenth birthday and expects to die. — framing: zoom — page: 2 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/KITTY_BIRTHDAY_DESPAIR_PANEL_p02.webp
+  - **Origin Episode 4, Beat 068** (Chapter 6: A Matter of Faith & Latveria's Mutants) — FRANKLIN_SAVES_KITTY_SPIRIT_PANEL — Franklin comforts a despairing Kitty Pryde in her chamber. — framing: panel_crop — page: 14 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/FRANKLIN_SAVES_KITTY_SPIRIT_PANEL_p14.webp
+  - **Origin Episode 4, Beat 069** (Chapter 6: A Matter of Faith & Latveria's Mutants) — DOOM_ORDERS_PANEL — Doom urges Magneto to stop the conflict as the Fantastic Four interfere with Shadowcat’s treatment. — framing: panel_crop — page: 18 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/DOOM_ORDERS_PANEL_p18.webp
+  - **Origin Episode 4, Beat 070** (Chapter 6: A Matter of Faith & Latveria's Mutants) — HERO_VS_HERO_BRAWL_PANEL — The Thing, Human Torch, Rogue and Wolverine battle outside Castle Doom. — framing: panel_crop — page: 20 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/HERO_VS_HERO_BRAWL_PANEL_p20.webp
+  - **Origin Episode 4, Beat 071** (Chapter 6: A Matter of Faith & Latveria's Mutants) — TEAMS_BRAWL_PANEL — The Thing knocks out Wolverine while the Fantastic Four and X-Men fight in the snow. — framing: pan — page: 21 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/TEAMS_BRAWL_PANEL_p21.webp
+  - **Origin Episode 4, Beat 072** (Chapter 6: A Matter of Faith & Latveria's Mutants) — FRANKLIN_LOCKHEED_PANEL — Franklin Richards rides Lockheed above the two fighting teams. — framing: zoom — page: 24 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/FRANKLIN_LOCKHEED_PANEL_p24.webp
+  - **Origin Episode 4, Beat 073** (Chapter 6: A Matter of Faith & Latveria's Mutants) — DOOM_WATCHES_PANEL — Doom watches the heroes below and considers whether to save Kitty or let her death be blamed on the others. — framing: panel_crop — page: 26 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/DOOM_WATCHES_PANEL_p26.webp
+  - **Origin Episode 4, Beat 074** (Chapter 6: A Matter of Faith & Latveria's Mutants) — REED_DOUBTS_PANEL — Reed Richards doubts his own memories and judgment beside Shadowcat’s chamber. — framing: zoom — page: 29 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/REED_DOUBTS_PANEL_p29.webp
+  - **Origin Episode 4, Beat 075** (Chapter 6: A Matter of Faith & Latveria's Mutants) — REED_BREAKTHROUGH_PANEL — Sue and Franklin encourage Reed, after which Kitty’s molecular structure is restored. — framing: zoom — page: 30 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/REED_BREAKTHROUGH_PANEL_p30.webp
+  - **Origin Episode 4, Beat 076** (Chapter 6: A Matter of Faith & Latveria's Mutants) — REED_SAVES_KITTY_PANEL — Kitty’s disintegration is reversed after Sue and Franklin restore Reed’s confidence. — framing: panel_crop — page: 30 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/REED_BREAKTHROUGH_PANEL_p30.webp
+  - **Origin Episode 4, Beat 077** (Chapter 6: A Matter of Faith & Latveria's Mutants) — DOOM_STUNG_BY_SUE_PANEL — Sue stands facing Doom and accuses him of creating the forged diary and trapping Reed. — framing: panel_crop — page: 32 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/DOOM_STUNG_BY_SUE_PANEL_p32.webp
+  - **Origin Episode 4, Beat 078** (Chapter 6: A Matter of Faith & Latveria's Mutants) — SUE_CONFRONTS_DOOM_PANEL — Sue confronts Doom about the forgery; Doom dismisses her accusations and asks for proof. — framing: panel_crop — page: 32 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/DOOM_STUNG_BY_SUE_PANEL_p32.webp
 
 ## 73. Iron Man (1968) #149 (15 beats)
 - **Search on marvelcomicsapp.com:** Iron Man (1968) #149
@@ -816,77 +806,64 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 5, Beat 029** (Chapter 2: The Neuro-Gas Conquest) — new: DOOM_IMMOBILE_PANEL — Doom overcome by his own neuro-gas — framing: panel_crop — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 030** (Chapter 2: The Neuro-Gas Conquest) — new: DOOM_PARALYZED_GAS_PANEL — Doctor Doom standing frozen in blank obedience, waiting for orders from himself — framing: zoom — page: TBD_PAGE_PASS
 
-## 107. Uncanny X-Men (1963) #145 (20 beats)
+## 107. Uncanny X-Men (1963) #145 (15 beats)
 - **Search on marvelcomicsapp.com:** Uncanny X-Men (1963) #145
   - **Origin Episode 3, Beat 095** (Handoff to Origin Episode 4) — new: XMEN_CASTLE_DOOM_PANEL — The X-Men trapped inside Castle Doom's death traps — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 002** (Cold Open) — new: STORM_SHELL_PANEL — Storm sealed inside a metal shell — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 003** (Cold Open) — new: DOOM_HOST_PANEL — Doom receiving the X-Men in his castle — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 004** (Chapter 1: Kidnapped at the Ballet) — new: DOOM_THRONE_PANEL — Doom seated on his throne — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 005** (Chapter 1: Kidnapped at the Ballet) — new: DOOM_STORM_PANEL — Doom speaking with Storm — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 006** (Chapter 1: Kidnapped at the Ballet) — new: ARCADE_CAPTURED_PANEL — Arcade held prisoner by Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 007** (Chapter 1: Kidnapped at the Ballet) — new: ROYAL_BALLET_BOX_PANEL — Ororo Munroe and Stevie Hunter seated in a velvet theater box watching Britain's Royal Ballet — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 008** (Chapter 1: Kidnapped at the Ballet) — new: MISS_LOCKE_POISON_PANEL — Miss Locke pressing a gloved hand against Ororo and Stevie with a lethal contact toxin — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 009** (Chapter 1: Kidnapped at the Ballet) — new: MISS_LOCKE_PANEL — Miss Locke pleading with the X-Men — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 010** (Chapter 1: Kidnapped at the Ballet) — new: ARCADE_TRUCK_PANEL — Arcade captured by Doom's forces after trying to play a deadly game with Latveria's monarch — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 011** (Chapter 1: Kidnapped at the Ballet) — new: ARCADE_CELL_PANEL — Arcade shivering in a stone cell beneath Castle Doom as Doom looks down on him — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 012** (Chapter 1: Kidnapped at the Ballet) — new: CYCLOPS_BRIEFING_PANEL — Cyclops and the X-Men grimly preparing aboard the Blackbird as Stevie lies poisoned — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 013** (Chapter 1: Kidnapped at the Ballet) — new: XMEN_LATVERIA_FLIGHT_PANEL — The X-Men approaching Castle Doom's jagged mountain towers in the Blackbird — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 014** (Chapter 1: Kidnapped at the Ballet) — new: PRIVATE_DINNER_PANEL — Doom hosting Storm at a private dinner — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 015** (Chapter 1: Kidnapped at the Ballet) — new: DOOM_STORM_DINNER_PANEL — Doctor Doom seated across a candlelit banquet table from Storm, offering courtly charm — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 016** (Chapter 1: Kidnapped at the Ballet) — new: STORM_WARY_PANEL — Storm watching Doom's iron mask across the table, sensing danger beneath the politeness — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 017** (Chapter 1: Kidnapped at the Ballet) — new: DOOM_PHILOSOPHY_PANEL — Doom raising a silver goblet across the table while debating order and freedom with Storm — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 018** (Chapter 1: Kidnapped at the Ballet) — new: DOOM_RISES_PANEL — Doctor Doom rising slowly from the banquet table as concealed shutters lock the room — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 019** (Chapter 1: Kidnapped at the Ballet) — new: XMEN_INFILTRATION_PANEL — Wolverine, Nightcrawler, and Colossus creeping through Castle Doom's stone corridors — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 021** (Chapter 1: Kidnapped at the Ballet) — new: TRAP_SPRUNG_PANEL — Steel shutters slamming down over the X-Men as knockout gas floods the hall — framing: zoom — page: TBD_PAGE_PASS
+  - **Origin Episode 4, Beat 002** (Cold Open) — STORM_SHELL_PANEL — Storm’s body turns completely into chrome. — framing: zoom — page: 22 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/STORM_SHELL_PANEL_p22.webp
+  - **Origin Episode 4, Beat 003** (Cold Open) — DOOM_HOST_PANEL — Storm meets Doom in his castle and demands Arcade’s release. — framing: panel_crop — page: 16 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/DOOM_HOST_PANEL_p16.webp
+  - **Origin Episode 4, Beat 004** (Chapter 1: Kidnapped at the Ballet) — ROYAL_BALLET_BOX_PANEL — Ororo and Stevie watch the ballet from Xavier’s private theater box. — framing: pan — page: 3 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/ROYAL_BALLET_BOX_PANEL_p03.webp
+  - **Origin Episode 4, Beat 005** (Chapter 1: Kidnapped at the Ballet) — MISS_LOCKE_POISON_PANEL — Miss Locke touches Ororo and Stevie with a deadly touch. — framing: zoom — page: 3 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/ROYAL_BALLET_BOX_PANEL_p03.webp
+  - **Origin Episode 4, Beat 006** (Chapter 1: Kidnapped at the Ballet) — ARCADE_CAPTURED_PANEL — Miss Locke explains and depicts Arcade chained as Doom’s prisoner. — framing: pan — page: 5 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/ARCADE_CAPTURED_PANEL_p05.webp
+  - **Origin Episode 4, Beat 007** (Chapter 1: Kidnapped at the Ballet) — MISS_LOCKE_PANEL — Miss Locke asks Storm for the X-Men’s help rescuing Arcade. — framing: panel_crop — page: 5 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/ARCADE_CAPTURED_PANEL_p05.webp
+  - **Origin Episode 4, Beat 008** (Chapter 1: Kidnapped at the Ballet) — ARCADE_TRUCK_PANEL — Miss Locke recounts Doom kidnapping Arcade after Arcade angered him. — framing: panel_crop — page: 5 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/ARCADE_CAPTURED_PANEL_p05.webp
+  - **Origin Episode 4, Beat 009** (Chapter 1: Kidnapped at the Ballet) — ARCADE_CELL_PANEL — Arcade hangs chained in a dungeon beside an image of Doom. — framing: panel_crop — page: 5 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/ARCADE_CAPTURED_PANEL_p05.webp
+  - **Origin Episode 4, Beat 010** (Chapter 1: Kidnapped at the Ballet) — DOOM_THRONE_PANEL — Doom seated on his throne. — framing: panel_crop — page: 16 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/DOOM_HOST_PANEL_p16.webp
+  - **Origin Episode 4, Beat 011** (Chapter 1: Kidnapped at the Ballet) — DOOM_STORM_PANEL — Doom speaks with Storm and invites her to dinner. — framing: panel_crop — page: 16 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/DOOM_HOST_PANEL_p16.webp
+  - **Origin Episode 4, Beat 012** (Chapter 1: Kidnapped at the Ballet) — XMEN_INFILTRATION_PANEL — The X-Men sneak through Castle Doom’s stone corridors. — framing: pan — page: 17 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/XMEN_INFILTRATION_PANEL_p17.webp
+  - **Origin Episode 4, Beat 013** (Chapter 1: Kidnapped at the Ballet) — PRIVATE_DINNER_PANEL — Doom serves Storm dinner at a table. — framing: pan — page: 19 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/XMEN_CASTLE_DOOM_PANEL_p19.webp
+  - **Origin Episode 4, Beat 014** (Chapter 1: Kidnapped at the Ballet) — DOOM_STORM_DINNER_PANEL — Doom and Storm converse during a candlelit dinner. — framing: panel_crop — page: 19 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/XMEN_CASTLE_DOOM_PANEL_p19.webp
+  - **Origin Episode 4, Beat 015** (Chapter 1: Kidnapped at the Ballet) — STORM_WARY_PANEL — Storm watches Doom across the dinner table while enjoying his company; no particular wariness is shown. — framing: zoom — page: 19 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-145/XMEN_CASTLE_DOOM_PANEL_p19.webp
 
-## 108. Uncanny X-Men (1963) #146 (15 beats)
+## 108. Uncanny X-Men (1963) #146 (14 beats)
 - **Search on marvelcomicsapp.com:** Uncanny X-Men (1963) #146
-  - **Origin Episode 4, Beat 001** (Cold Open) — new: XMEN_TRAPS_PANEL — The X-Men caught in Doom's death traps — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 020** (Chapter 1: Kidnapped at the Ballet) — new: XMEN_CAPTURED_PANEL — The X-Men captured inside Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 022** (Chapter 2: Murderworld Inside Castle Doom) — new: DOOM_ARCADE_BARGAIN_PANEL — Doctor Doom looking down at his captured X-Men inside custom-built chambers — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 023** (Chapter 2: Murderworld Inside Castle Doom) — new: NIGHTCRAWLER_BOX_PANEL — Nightcrawler trapped inside a smooth, featureless dark cube with no landmarks — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 024** (Chapter 2: Murderworld Inside Castle Doom) — new: COLOSSUS_PEAK_PANEL — Colossus standing on a tiny mountain peak above a rising whirlpool as lasers lock onto his metal skin — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 025** (Chapter 2: Murderworld Inside Castle Doom) — new: WOLVERINE_TRAP_PANEL — Wolverine snarling inside a lethal mechanical chamber designed to shred him — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 026** (Chapter 2: Murderworld Inside Castle Doom) — new: NIGHTCRAWLER_PANIC_PANEL — Nightcrawler pressing his blue hands against the seamless dark walls, unable to judge distance — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 027** (Chapter 2: Murderworld Inside Castle Doom) — new: COLOSSUS_WATER_PANEL — Freezing water churning up to Piotr Rasputin's chest as red laser sights trace his shoulders — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 028** (Chapter 2: Murderworld Inside Castle Doom) — new: ARCADE_WATCHING_PANEL — Arcade staring nervously at Castle Doom's monitors, stunned by Doom's cold precision — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 029** (Chapter 2: Murderworld Inside Castle Doom) — new: STORM_SHELL_WEATHER_PANEL — Storm trapped in the metal shell amid violent weather — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 030** (Chapter 2: Murderworld Inside Castle Doom) — new: STORM_CHROME_STATUE_PANEL — Storm frozen from head to toe inside a gleaming silver chrome shell — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 031** (Chapter 2: Murderworld Inside Castle Doom) — new: STORM_PANIC_PANEL — Inside Storm's mind, memories of buried rubble triggering raw claustrophobic terror — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 032** (Chapter 2: Murderworld Inside Castle Doom) — new: STORM_CLOUDS_GATHER_PANEL — Black storm clouds violently twisting above Castle Doom's spires — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 033** (Chapter 2: Murderworld Inside Castle Doom) — new: DOOM_MONITORS_PANEL — Doom watching the barometric gauges spike across Castle Doom's control room — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 034** (Chapter 2: Murderworld Inside Castle Doom) — new: CHROME_HEARTBEAT_PANEL — Extreme close-up of Storm's terrified eyes frozen beneath gleaming metal — framing: zoom — page: TBD_PAGE_PASS
+  - **Origin Episode 4, Beat 001** (Cold Open) — XMEN_TRAPS_PANEL — Doom and Arcade observe Nightcrawler and Colossus in Doom’s test chambers. — framing: pan — page: 4 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/XMEN_TRAPS_PANEL_p04.webp
+  - **Origin Episode 4, Beat 016** (Chapter 1: Kidnapped at the Ballet) — XMEN_CAPTURED_PANEL — Doom shows Arcade the captured X-Men on his display screen. — framing: pan — page: 4 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/XMEN_TRAPS_PANEL_p04.webp
+  - **Origin Episode 4, Beat 017** (Chapter 2: Murderworld Inside Castle Doom) — DOOM_ARCADE_BARGAIN_PANEL — Doom shows Arcade Nightcrawler and Colossus trapped in custom chambers. — framing: panel_crop — page: 4 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/XMEN_TRAPS_PANEL_p04.webp
+  - **Origin Episode 4, Beat 018** (Chapter 2: Murderworld Inside Castle Doom) — NIGHTCRAWLER_BOX_PANEL — Nightcrawler in a featureless cube; the cube is brightly lit rather than dark. — framing: panel_crop — page: 4 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/XMEN_TRAPS_PANEL_p04.webp
+  - **Origin Episode 4, Beat 019** (Chapter 2: Murderworld Inside Castle Doom) — COLOSSUS_PEAK_PANEL — Bottom panel: Colossus stands on a rock surrounded by a rising whirlpool. — framing: pan — page: 4 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/XMEN_TRAPS_PANEL_p04.webp
+  - **Origin Episode 4, Beat 020** (Chapter 2: Murderworld Inside Castle Doom) — NIGHTCRAWLER_PANIC_PANEL — Nightcrawler touches the seamless cube wall while uncertain of his surroundings; the wall is light. — framing: zoom — page: 4 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/XMEN_TRAPS_PANEL_p04.webp
+  - **Origin Episode 4, Beat 021** (Chapter 2: Murderworld Inside Castle Doom) — WOLVERINE_TRAP_PANEL — Wolverine reacts inside Doom’s zero-gravity chamber; the chamber is optical and disorienting, not a shredding machine. — framing: panel_crop — page: 5 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/WOLVERINE_TRAP_PANEL_p05.webp
+  - **Origin Episode 4, Beat 022** (Chapter 2: Murderworld Inside Castle Doom) — COLOSSUS_WATER_PANEL — Colossus clings to the eroding rock as whirlpool water rises and energy blasters fire; water is not at his chest. — framing: panel_crop — page: 5 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/WOLVERINE_TRAP_PANEL_p05.webp
+  - **Origin Episode 4, Beat 023** (Chapter 2: Murderworld Inside Castle Doom) — ARCADE_WATCHING_PANEL — Arcade reacts with surprise as Doom reveals the transformed Storm. — framing: panel_crop — page: 7 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/ARCADE_WATCHING_PANEL_p07.webp
+  - **Origin Episode 4, Beat 024** (Chapter 2: Murderworld Inside Castle Doom) — STORM_CHROME_STATUE_PANEL — Doom reveals Storm transformed into a full-body organic chrome statue. — framing: zoom — page: 7 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/ARCADE_WATCHING_PANEL_p07.webp
+  - **Origin Episode 4, Beat 025** (Chapter 2: Murderworld Inside Castle Doom) — STORM_SHELL_WEATHER_PANEL — Chrome Storm's transformation, while violent weather spreads from Castle Doom. — framing: zoom — page: 8 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/STORM_PANIC_PANEL_p08.webp
+  - **Origin Episode 4, Beat 026** (Chapter 2: Murderworld Inside Castle Doom) — STORM_PANIC_PANEL — Top panels recall young Storm being buried alive and show her distressed eye. — framing: panel_crop — page: 8 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/STORM_PANIC_PANEL_p08.webp
+  - **Origin Episode 4, Beat 027** (Chapter 2: Murderworld Inside Castle Doom) — STORM_CLOUDS_GATHER_PANEL — Right panel: dark swirling clouds and lightning above Castle Doom. — framing: pan — page: 8 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/STORM_PANIC_PANEL_p08.webp
+  - **Origin Episode 4, Beat 028** (Chapter 2: Murderworld Inside Castle Doom) — CHROME_HEARTBEAT_PANEL — Close-ups of Storm’s frightened eye as her metal form confines her. — framing: zoom — page: 8 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-146/STORM_PANIC_PANEL_p08.webp
 
-## 109. Uncanny X-Men (1963) #147 (17 beats)
+## 109. Uncanny X-Men (1963) #147 (13 beats)
 - **Search on marvelcomicsapp.com:** Uncanny X-Men (1963) #147
-  - **Origin Episode 4, Beat 035** (Chapter 3: Rogue Storm) — new: NIGHTCRAWLER_BLIND_BAMF_PANEL — Nightcrawler materializing high in the open sky above Castle Doom — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 036** (Chapter 3: Rogue Storm) — new: NIGHTCRAWLER_SKYDIVE_PANEL — Nightcrawler plummeting through storm clouds toward Castle Doom's lake — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 037** (Chapter 3: Rogue Storm) — new: XMEN_BREAKOUT_PANEL — Colossus shattering his laser trap while Wolverine slices through Castle Doom's bulkheads — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 038** (Chapter 3: Rogue Storm) — new: NIGHTCRAWLER_CONSOLE_PANEL — Soaking wet Nightcrawler teleporting into Castle Doom's auxiliary power room — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 039** (Chapter 3: Rogue Storm) — new: DOOMBOTS_SHREDDED_PANEL — Hurricane winds hurling armed Doombots against Castle Doom's outer walls — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 040** (Chapter 3: Rogue Storm) — new: WOLVERINE_FREES_STORM_PANEL — Wolverine freeing Storm from the shell — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 041** (Chapter 3: Rogue Storm) — new: CHROME_SHATTER_PANEL — Wolverine slicing open Storm's chrome shell as lightning erupts from her eyes — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 042** (Chapter 3: Rogue Storm) — new: STORM_HURRICANE_PANEL — Storm calling down hurricane winds over Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 043** (Chapter 3: Rogue Storm) — new: HURRICANE_LATVERIA_PANEL — Roaring hurricane winds and jagged lightning tearing roofs off Doomstadt — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 044** (Chapter 3: Rogue Storm) — new: DOOM_FACES_STORM_PANEL — Doctor Doom stepping out onto the wind-whipped balcony to confront Storm — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 045** (Chapter 3: Rogue Storm) — new: ARCADE_RELEASED_PANEL — Doom releasing Arcade to the X-Men — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 046** (Chapter 3: Rogue Storm) — new: ARCADE_HANDOVER_PANEL — Doom's guards delivering a bruised, terrified Arcade to the X-Men — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 047** (Chapter 3: Rogue Storm) — new: DOOM_DROPS_SHIELD_PANEL — Doctor Doom lowering his personal force field in the pouring rain to speak directly to Storm — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 048** (Chapter 3: Rogue Storm) — new: STORM_CALMS_SKY_PANEL — Storm raising her arms as the black funnel clouds slowly break apart into sunlight — framing: full_page — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 049** (Chapter 3: Rogue Storm) — new: DOOM_ASKS_STORM_PANEL — Doom asking Storm to start over — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 050** (Chapter 3: Rogue Storm) — new: STORM_CLEAN_SLATE_PANEL — Storm answering Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 051** (Chapter 3: Rogue Storm) — new: XMEN_DEPART_DOOM_WATCHES_PANEL — Doom watching the Blackbird rise into the clearing sky from his parapet — framing: pan — page: TBD_PAGE_PASS
+  - **Origin Episode 4, Beat 029** (Chapter 3: Rogue Storm) — NIGHTCRAWLER_BLIND_BAMF_PANEL — Nightcrawler appears high in the storm after teleporting two miles straight up. — framing: panel_crop — page: 3 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/NIGHTCRAWLER_BLIND_BAMF_PANEL_p03.webp
+  - **Origin Episode 4, Beat 030** (Chapter 3: Rogue Storm) — NIGHTCRAWLER_SKYDIVE_PANEL — Nightcrawler falls through the storm and spots the lake below. — framing: pan — page: 3 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/NIGHTCRAWLER_BLIND_BAMF_PANEL_p03.webp
+  - **Origin Episode 4, Beat 031** (Chapter 3: Rogue Storm) — XMEN_BREAKOUT_PANEL — Colossus works out how to escape the whirlpool and its energy blasters. — framing: panel_crop — page: 9 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/XMEN_BREAKOUT_PANEL_p09.webp
+  - **Origin Episode 4, Beat 032** (Chapter 3: Rogue Storm) — WOLVERINE_FREES_STORM_PANEL — Wolverine forces Doom to release Storm as Nightcrawler uses the reversing orb. — framing: panel_crop — page: 16 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/WOLVERINE_FREES_STORM_PANEL_p16.webp
+  - **Origin Episode 4, Beat 033** (Chapter 3: Rogue Storm) — CHROME_SHATTER_PANEL — Storm emerges freed from chrome in an eruption of lightning. — framing: zoom — page: 17 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/CHROME_SHATTER_PANEL_p17.webp
+  - **Origin Episode 4, Beat 034** (Chapter 3: Rogue Storm) — STORM_HURRICANE_PANEL — Storm hovers amid lightning and declares herself a goddess while winds tear at the castle. — framing: pan — page: 20 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/STORM_HURRICANE_PANEL_p20.webp
+  - **Origin Episode 4, Beat 035** (Chapter 3: Rogue Storm) — HURRICANE_LATVERIA_PANEL — Storm winds and lightning batter the castle and its armored troops. — framing: panel_crop — page: 20 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/STORM_HURRICANE_PANEL_p20.webp
+  - **Origin Episode 4, Beat 036** (Chapter 3: Rogue Storm) — DOOM_FACES_STORM_PANEL — Doom and the X-Men stand amid the storm beneath the hovering Storm. — framing: panel_crop — page: 20 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/STORM_HURRICANE_PANEL_p20.webp
+  - **Origin Episode 4, Beat 037** (Chapter 3: Rogue Storm) — STORM_CALMS_SKY_PANEL — Storm struggles to control the storm and finally triumphs over it. — framing: panel_crop — page: 21 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/STORM_CALMS_SKY_PANEL_p21.webp
+  - **Origin Episode 4, Beat 038** (Chapter 3: Rogue Storm) — ARCADE_RELEASED_PANEL — Doom stands with the X-Men, who restrain Arcade, and Storm demands his release. — framing: panel_crop — page: 22 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/ARCADE_RELEASED_PANEL_p22.webp
+  - **Origin Episode 4, Beat 039** (Chapter 3: Rogue Storm) — ARCADE_HANDOVER_PANEL — The X-Men hold Arcade in chains while facing Doom. — framing: panel_crop — page: 22 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/ARCADE_RELEASED_PANEL_p22.webp
+  - **Origin Episode 4, Beat 040** (Chapter 3: Rogue Storm) — DOOM_ASKS_STORM_PANEL — Doom proposes that he and Storm begin anew. — framing: zoom — page: 22 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/ARCADE_RELEASED_PANEL_p22.webp
+  - **Origin Episode 4, Beat 041** (Chapter 3: Rogue Storm) — STORM_CLEAN_SLATE_PANEL — Storm replies that their slate is clean and the next move is Doom’s. — framing: panel_crop — page: 22 — ON BOX: ../ep01_doom/pages/uncanny-x-men-1963-147/ARCADE_RELEASED_PANEL_p22.webp
 
-## 110. X-Men (2021) #28 (8 beats)
+## 110. X-Men (2021) #28 (5 beats)
 - **Search on marvelcomicsapp.com:** X-Men (2021) #28
-  - **Origin Episode 4, Beat 099** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: LATVERIAN_MUTANTS_PANEL — Doom with his team of Latverian mutants — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 100** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: DOOM_RESCUES_MUTANTS_PANEL — Doom rescuing Latverian mutants — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 101** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: LATVERIAN_MUTANTS_PANEL — Latverian mutants training inside Castle Doom's halls under Victor's green banner — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 102** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: DOOM_XAVIER_IDEOLOGY_PANEL — Doctor Doom standing tall before his mutant squad, rejecting Xavier's assimilation — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 103** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: LATVERIA_BANNER_PANEL — Doom standing beside his loyal Latverian mutants beneath Castle Doom's emerald banner — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 104** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: DOOM_XAVIER_PANEL — Doom speaking about Charles Xavier — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 105** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: LATVERIAN_MUTANTS_SAFE_PANEL — Doom's mutant team together — framing: zoom — page: TBD_PAGE_PASS
-  - **Origin Episode 4, Beat 106** (Chapter 6: A Matter of Faith & Latveria's Mutants) — new: DOOM_RESOLVED_PANEL — Doom standing with his mutant team — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Origin Episode 4, Beat 079** (Chapter 6: A Matter of Faith & Latveria's Mutants) — DOOM_RESCUES_MUTANTS_PANEL — Orchis discusses the mutants Doom shelters; no rescue is shown. — framing: pan — page: 7 — ON BOX: ../ep01_doom/pages/x-men-2021-028/DOOM_RESCUES_MUTANTS_PANEL_p07.webp
+  - **Origin Episode 4, Beat 080** (Chapter 6: A Matter of Faith & Latveria's Mutants) — LATVERIAN_MUTANTS_PANEL — Full page: Doom leading his mutant group in Latveria. — framing: pan — page: 23 — ON BOX: ../ep01_doom/pages/x-men-2021-028/LATVERIAN_MUTANTS_PANEL_p23.webp
+  - **Origin Episode 4, Beat 081** (Chapter 6: A Matter of Faith & Latveria's Mutants) — LATVERIA_BANNER_PANEL — Doom with his mutants in the forest; no Castle Doom banner. — framing: pan — page: 23 — ON BOX: ../ep01_doom/pages/x-men-2021-028/LATVERIAN_MUTANTS_PANEL_p23.webp
+  - **Origin Episode 4, Beat 082** (Chapter 6: A Matter of Faith & Latveria's Mutants) — LATVERIAN_MUTANTS_SAFE_PANEL — Doom and his mutant team together. — framing: zoom — page: 23 — ON BOX: ../ep01_doom/pages/x-men-2021-028/LATVERIAN_MUTANTS_PANEL_p23.webp
+  - **Origin Episode 4, Beat 083** (Chapter 6: A Matter of Faith & Latveria's Mutants) — DOOM_RESOLVED_PANEL — Doom standing in front of his mutant team. — framing: panel_crop — page: 23 — ON BOX: ../ep01_doom/pages/x-men-2021-028/LATVERIAN_MUTANTS_PANEL_p23.webp
 
 ## 111. Fantastic Four (1998) #571 (3 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1998) #571
