@@ -99,11 +99,11 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 | **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 108 | 3,714 | 24.8 min | 25–40 min (28 min) |
 | **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 82 | 2,644 | 17.6 min | 25–40 min (30 min) |
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 63 | 1,949 | 13.0 min | 25–40 min (30 min) |
-| **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **beat-sheeted** | 18 | 399 | 2.7 min | 25–40 min (32 min) |
+| **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,278 | 8.5 min | 25–40 min (32 min) |
 | **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **beat-sheeted** | 32 | 803 | 5.4 min | 25–40 min (30 min) |
 | **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **beat-sheeted** | 23 | 619 | 4.1 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs the Beyonders` | 28 | **beat-sheeted** | 11 | 241 | 1.6 min | 25–40 min (32 min) |
-| — | **Origin Series Total (Ep 01–10)** | — | — | **6 full / 4 beat-sheeted** | **715** | **22,223** | **148.3 min current** | **~296 min (~4h 56m / ~5 hrs)** |
+| — | **Origin Series Total (Ep 01–10)** | — | — | **7 full / 3 beat-sheeted** | **735** | **23,102** | **154.1 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
 
 ---
@@ -159,7 +159,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 - **Planned Chapters & Verified Issues:** Ch 1 The Silver Surfer's Power Cosmic (*Fantastic Four* #57–60 — carries old `b038`–`b042`, standalone 1966 time ref fixed, 4 on-box pages locked); Ch 2 Secret Wars (1984): Doom Steals the Beyonder's Power (*Marvel Super Heroes Secret Wars* #1–12 — Galactus siphon, Beyonder theft, Klaw, Doom undone by his own subconscious doubt; carries old `b058`–`b066`); Ch 3 Secret Wars II & Aftermath (*Fantastic Four* #200, #287–288). See `origin06_first_godhood/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 07 (*Unthinkable & Valeria*).
 
-### Origin Episode 07 — `Doctor Doom: Unthinkable & Valeria` *(34 chars)* · **Status: `beat-sheeted`**
+### Origin Episode 07 — `Doctor Doom: Unthinkable & Valeria` *(34 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin07_valeria_unthinkable/`
 - **ES Title:** `Doctor Doom: Impensable y Valeria` *(33 chars)*
 - **Runtime:** Currently 18 beats, 399 words (2.7 min beat sheet). **Target: ~32 min (~4,800 words).**
@@ -212,7 +212,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 | **04** | `Doctor Doom vs the X-Men` | 24 | Origin: Murderworld, Beauty & the Beast, FF vs X-Men | fully narrated | **25–40 min** |
 | **05** | `Doctor Doom vs the Avengers` | 27 | Origin: Avengers, Kristoff Vernard, Emperor Doom | fully narrated | **25–40 min** |
 | **06** | `Doctor Doom: The First Godhood` | 30 | Origin: Silver Surfer Power Cosmic, 1984 Secret Wars | fully narrated | **25–40 min** |
-| **07** | `Doctor Doom: Unthinkable & Valeria` | 34 | Origin: Valeria's birth, Unthinkable, escaping Hell via Mjolnir | beat-sheeted | **25–40 min** |
+| **07** | `Doctor Doom: Unthinkable & Valeria` | 34 | Origin: Valeria's birth, Unthinkable, escaping Hell via Mjolnir | fully narrated | **25–40 min** |
 | **08** | `Doctor Doom & Valeria: Doomworld` | 32 | Origin: Council of Reeds, Future Foundation, Mad Celestials, Doomworld | beat-sheeted | **25–40 min** |
 | **09** | `Doctor Doom: The Secret of Rabum Alal` | 37 | Origin: Latveria Incursion, Black Swans, Rabum Alal, Ivory Kings | beat-sheeted | **25–40 min** |
 | **10** | `Doctor Doom vs the Beyonders` | 28 | Origin finale: Final Incursion, Beyonders cliffhanger + Side Quest bridge | beat-sheeted | **25–40 min** |

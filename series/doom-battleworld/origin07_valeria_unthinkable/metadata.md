@@ -1,24 +1,27 @@
 # Origin Episode 7 Metadata — Doctor Doom: Unthinkable & Valeria
 
 - **Series:** Doom & Battleworld: The Complete Saga
-- **Status:** beat-sheeted
+- **Status:** fully narrated
 - **YouTube Title (EN):** Doctor Doom: Unthinkable & Valeria *(34 chars — ≤ 40 lock, zero hashtags)*
 - **YouTube Title (ES — Multiverso):** Doctor Doom: Impensable y Valeria *(33 chars — ≤ 40 lock, zero hashtags)*
-- **Target Length:** 25–40 min
-- **Current Draft:** 18 beats, 399 words, ~2.7 min @ 150 wpm
+- **Target Length:** 25–40 min (32 min target)
+- **Current Draft:** 38 beats, 1278 words, ~8.5 min @ 150 wpm
 - **Audio:** Single Narrator Brian (`en-US-BrianMultilingualNeural`), orchestral music bed, zero SFX, zero Doom character voice.
-- **Visuals:** 100% real Marvel Comics panels (0 beats on verified on-box pages; 18 beats queued for Station 2 capture). One page per beat.
-- **Model:** Marvel Recap: Doctor Doom, Part 3, chapter Doom VS Valeria Richards (first half: Valeria's birth, Unthinkable, and escaping Hell via Mjolnir). Status: beat-sheeted; needs follow-up narration expansion pass to reach 25–40 min.
+- **Visuals:** 100% real Marvel Comics panels (4 beats on verified on-box pages; 34 beats queued for Station 2 capture). One page per beat.
+- **Model:** Marvel Recap: Doctor Doom, Part 3, chapter Doom VS Valeria Richards (first half: Valeria's birth, Under Her Skin, Unthinkable, and The Hammer Falls Hell escape), expanded to full narration.
 - **Next Episode:** Origin Episode 8: Doctor Doom & Valeria: Doomworld
 
 ## Description (EN)
 
-Doctor Doom saves Sue Storm's unborn child and names her Valeria — then makes his darkest demonic bargain in Unthinkable, sacrifices his first love to the Haazareth Three, gets dragged to Hell, and claws his way back through a rift torn open by Thor's hammer.
+Doctor Doom saves Sue Storm's unborn daughter and claims the right to name her Valeria — then descends into his darkest evil in Unthinkable, sacrificing his first love to the Haazareth Three, banishing Franklin Richards to Hell, scarring Reed Richards's face, and clawing his way out of Hell behind Thor's hammer Mjolnir.
 
 ### Chapters (Estimated @ 150 wpm)
-- `00:00` Cold Open
-- `00:21` Chapter 1: The Godfather
-- `01:06` Chapter 2: Unthinkable
-- `02:30` Handoff to Origin Episode 8
+- `00:00` Cold Open *(0.3 min)*
+- `00:21` Chapter 1: The Godfather *(1.7 min)*
+- `02:02` Chapter 2: Under Her Skin *(1.7 min)*
+- `03:42` Chapter 3: Unthinkable — Magic Over Science *(1.5 min)*
+- `05:10` Chapter 4: Reed's Scar and Doom in Hell *(1.7 min)*
+- `06:50` Chapter 5: The Hammer Falls — Escaping Hell *(1.5 min)*
+- `08:22` Handoff to Origin Episode 8 *(0.2 min)*
 
 #DoctorDoom #FantasticFour #Unthinkable #MarvelComics #ComicsLaneTruth

@@ -85,10 +85,10 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b078 | Chapter 8: Triumph and Torment — The Descent Into Hell | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | TBD_PAGE_PASS | Origin Episode 2 | b080 | kept unchanged |
 | b079 | Chapter 8: Triumph and Torment — The Descent Into Hell | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | TBD_PAGE_PASS | Origin Episode 2 | b093 | kept unchanged |
 | b080 | Chapter 8: Triumph and Torment — The Descent Into Hell | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | TBD_PAGE_PASS | Origin Episode 2 | b103 | canon fix: softened to reflect that the comic leaves Doom's intent open |
-| b081 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1998) #54 | TBD_PAGE_PASS | Origin Episode 7 | b005 | kept unchanged |
-| b082 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1998) #67 | TBD_PAGE_PASS | Origin Episode 7 | b008 | kept unchanged |
-| b083 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #500 | TBD_PAGE_PASS | Origin Episode 7 | b012 | kept unchanged |
-| b084 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #500 | TBD_PAGE_PASS | Origin Episode 7 | b015 | kept unchanged |
+| b081 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1998) #54 | 21 | Origin Episode 7 | b005 | on-box page locked from V&A capture_map.jsonl (p. 21) |
+| b082 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1998) #67 | 23 | Origin Episode 7 | b013 | on-box page locked from V&A capture_map.jsonl (p. 23) |
+| b083 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #500 | 35 | Origin Episode 7 | b024 | on-box page locked from V&A capture_map.jsonl (p. 35) |
+| b084 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #500 | 38 | Origin Episode 7 | b030 | on-box page locked from V&A capture_map.jsonl (p. 38) |
 | b085 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #600 | TBD_PAGE_PASS | Origin Episode 8 | b002 | kept unchanged |
 | b086 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #2 | TBD_PAGE_PASS | Episode 11 (Side Quest) | b013 | kept unchanged |
 | b087 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #3 | TBD_PAGE_PASS | Episode 11 (Side Quest) | b018 | kept unchanged |
