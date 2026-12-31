@@ -85,7 +85,15 @@ def sample_all_caps_secret() -> str:
 
 
 def init_temp_repo(root: Path) -> None:
+    # Name the first branch explicitly: git's default (master or main) depends on
+    # the machine's init.defaultBranch, and Xcode's git on macOS sets it to main.
     subprocess.run(["git", "init"], cwd=root, check=True, capture_output=True)
+    subprocess.run(
+        ["git", "symbolic-ref", "HEAD", "refs/heads/master"],
+        cwd=root,
+        check=True,
+        capture_output=True,
+    )
     subprocess.run(["git", "config", "user.email", "reviewer@example.com"], cwd=root, check=True)
     subprocess.run(["git", "config", "user.name", "Privacy Fixture"], cwd=root, check=True)
     (root / "README.md").write_text("clean fixture repo\n", encoding="utf-8")
@@ -381,8 +389,6 @@ class CheckPrivacyTests(unittest.TestCase):
             subprocess.run(["git", "commit", "-m", "leak"], cwd=root, check=True, capture_output=True)
 
             findings = check_privacy.scan_diff(root, "master")
-            if not findings:
-                findings = check_privacy.scan_diff(root, "main")
             self.assertTrue(findings)
             self.assertEqual(findings[0].kind, "private_email")
 

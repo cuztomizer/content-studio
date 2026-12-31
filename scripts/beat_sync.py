@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import shutil
 import struct
@@ -26,6 +27,9 @@ SHEET_SIDECAR_NAME = "sync_qa_sheet.json"
 BEATS_NAME = "beats.json"
 MAX_SENTENCES_PER_BEAT = 3
 PNG_TEXT_KEYWORD = "SpokenBeats"
+# QA writes these into beats.json after looking at the sheet, so they are left out
+# of the hash that ties the sheet to beats.json.
+SIGNOFF_KEYS = ("sync_qa_verified", "sync_qa_signed_by", "sync_qa_signed_at")
 CLIP_KINDS = {"clip", "movie_clip", "animated_clip", "mcu_clip", "trailer_clip"}
 COMIC_KINDS = {"comic_panel", "comic", "panel"}
 BLANK_KINDS = {
@@ -65,11 +69,24 @@ FREEZE_HOLD_KEYS = {
     "reuse_previous_visual_for_closer",
 }
 SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?])\s+")
+# Beat timing. Beat-level start_sec/end_sec place a beat on the final video's timeline.
+# Neighbouring beats may touch but never overlap, and every beat has a length, as in PR #34's --timeline check.
+FIT_TOLERANCE_SEC = 0.15  # a beat's end past the video end, or TTS past its beat (as PR #34's duration check)
 VIDEO_CANDIDATES = ("final.mp4", "video.mp4", "export.mp4", "master.mp4")
+FONT_ENV = "BEAT_SYNC_FONT"
 FONT_CANDIDATES = (
+    # Linux (CI and the bots' runners)
     Path("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"),
     Path("/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"),
     Path("/usr/share/fonts/truetype/freefont/FreeSans.ttf"),
+    # macOS
+    Path("/System/Library/Fonts/Supplemental/Arial.ttf"),
+    Path("/Library/Fonts/Arial Unicode.ttf"),
+)
+DRAWTEXT_MISSING = (
+    "this ffmpeg has no drawtext filter (it needs libfreetype), so "
+    "sync_qa_sheet.png cannot show the spoken sentences. Homebrew's ffmpeg 8.1 "
+    "lacks it. Put an ffmpeg built with libfreetype first on PATH."
 )
 
 
@@ -92,6 +109,14 @@ def sha256_file(path: Path) -> str:
         for chunk in iter(lambda: handle.read(1024 * 1024), b""):
             digest.update(chunk)
     return digest.hexdigest()
+
+
+def beats_content_sha256(data: Any) -> str:
+    """Hash of beats.json content, ignoring QA sign-off keys and JSON formatting."""
+    if isinstance(data, dict):
+        data = {key: value for key, value in data.items() if key not in SIGNOFF_KEYS}
+    canonical = json.dumps(data, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+    return hashlib.sha256(canonical.encode("utf-8")).hexdigest()
 
 
 def normalize(text: Any) -> str:
@@ -264,6 +289,108 @@ def present(value: Any) -> bool:
     return True
 
 
+def timeline_window(beat: dict[str, Any]) -> tuple[float | None, float | None] | None:
+    """A beat's (start, end) on the final video's timeline, from beat-level keys.
+
+    Returns None for a flattened clip beat (no visual object, clip_path on the beat):
+    there start_sec/end_sec are the clip's source times, not the timeline.
+    """
+    if not isinstance(beat.get("visual"), dict) and clip_path_value(beat):
+        return None
+    return numeric(beat.get("start_sec")), numeric(beat.get("end_sec"))
+
+
+def beat_timing_errors(beats: list[dict[str, Any]]) -> list[str]:
+    """Timed beats must all be timed, start at 0 or later, have a length, and run in order without overlap."""
+    errors: list[str] = []
+    windows: list[tuple[str, float | None, float | None]] = []
+    for index, beat in enumerate(beats, start=1):
+        window = timeline_window(beat)
+        if window is None:
+            continue
+        label = beat_label(beat, index)
+        start, end = window
+        if (start is None) != (end is None):
+            errors.append(
+                f"BEAT TIMING CHECK FAILED: {label} has only one of start_sec/end_sec. "
+                "Give both, or neither."
+            )
+            continue
+        windows.append((label, start, end))
+
+    timed = [(label, start, end) for label, start, end in windows if start is not None]
+    untimed = [label for label, start, _end in windows if start is None]
+    if timed and untimed:
+        errors.append(
+            f"BEAT TIMING CHECK FAILED: {', '.join(untimed)} "
+            f"{'has' if len(untimed) == 1 else 'have'} no start_sec/end_sec while other "
+            "beats do. Time every beat on the video timeline, or none."
+        )
+
+    previous: tuple[str, float, float] | None = None
+    for label, start, end in timed:
+        assert start is not None and end is not None
+        if start < 0:
+            errors.append(f"BEAT TIMING CHECK FAILED: {label} starts before 0 s ({start:.2f} s).")
+        if end <= start:
+            errors.append(
+                f"BEAT TIMING CHECK FAILED: {label} ends at {end:.2f} s, not after its start "
+                f"at {start:.2f} s. Every beat needs a length."
+            )
+        if previous is not None and start < previous[2]:
+            errors.append(
+                f"BEAT TIMING CHECK FAILED: {label} starts at {start:.2f} s, before "
+                f"{previous[0]} ends at {previous[2]:.2f} s. Beats must run in order "
+                "without overlapping."
+            )
+        previous = (label, start, end)
+    return errors
+
+
+def beats_fit_video_errors(data: Any, duration: float) -> list[str]:
+    """Every timed beat must sit inside the video."""
+    errors: list[str] = []
+    if not isinstance(data, dict) or duration <= 0:
+        return errors
+    for index, beat in enumerate(iter_beats(data), start=1):
+        window = timeline_window(beat)
+        if window is None or window[0] is None or window[1] is None:
+            continue
+        start, end = window
+        if start >= duration or end > duration + FIT_TOLERANCE_SEC:
+            errors.append(
+                f"BEAT TIMING CHECK FAILED: {beat_label(beat, index)} runs "
+                f"{start:.2f}-{end:.2f} s, past the end of the {duration:.2f} s video. "
+                "Its sheet frame would be the video's last frame, not its own picture."
+            )
+    return errors
+
+
+def media_duration(path: Path) -> float:
+    if shutil.which("ffprobe") is None:
+        raise BeatSyncError("ffprobe is required to measure per-beat TTS audio length.")
+    return video_duration(path)
+
+
+def tts_fit_errors(beat: dict[str, Any], label: str, audio: str, audio_file: Path) -> list[str]:
+    """A timed beat's TTS file must fit inside the beat, or the voice runs over the next picture."""
+    window = timeline_window(beat)
+    if window is None or window[0] is None or window[1] is None or window[1] <= window[0]:
+        return []
+    start, end = window
+    try:
+        length = media_duration(audio_file)
+    except BeatSyncError as exc:
+        return [f"BEAT TIMING CHECK FAILED: cannot measure {label} TTS audio {audio}: {exc}"]
+    if length > (end - start) + FIT_TOLERANCE_SEC:
+        return [
+            f"BEAT TIMING CHECK FAILED: {label} TTS audio {audio} runs {length:.2f} s, "
+            f"longer than its {end - start:.2f} s beat ({start:.2f}-{end:.2f} s). The voice "
+            "would run over the next beat's picture."
+        ]
+    return []
+
+
 def validate_beats_document(
     data: Any,
     *,
@@ -341,6 +468,8 @@ def validate_beats_document(
                     errors.append(
                         f"BEAT SYNC CHECK FAILED: {label} TTS audio is missing: {audio}."
                     )
+                else:
+                    errors.extend(tts_fit_errors(raw, label, audio, audio_file))
 
         visual = visual_block(raw)
         if not visual:
@@ -444,6 +573,8 @@ def validate_beats_document(
                 f"BEAT SYNC CHECK FAILED: {label} end_sec must be greater than start_sec."
             )
 
+    errors.extend(beat_timing_errors(iter_beats(data)))
+
     closer_text = ""
     closer = data.get("closer")
     if isinstance(closer, dict):
@@ -513,7 +644,7 @@ def find_video(build_dir: Path, explicit: str | None = None) -> Path | None:
         path = Path(explicit)
         if not path.is_absolute():
             path = build_dir / path
-        return path if path.exists() else path
+        return path
     for name in VIDEO_CANDIDATES:
         candidate = build_dir / name
         if candidate.exists():
@@ -522,10 +653,35 @@ def find_video(build_dir: Path, explicit: str | None = None) -> Path | None:
 
 
 def find_font() -> Path:
+    override = os.environ.get(FONT_ENV, "").strip()
+    if override:
+        path = Path(override).expanduser()
+        if path.is_file():
+            return path
+        raise BeatSyncError(
+            f"{FONT_ENV} is set to {override}, but no font file is there."
+        )
     for candidate in FONT_CANDIDATES:
-        if candidate.exists():
+        if candidate.is_file():
             return candidate
-    raise BeatSyncError("No TrueType font found for sync_qa_sheet.png captions.")
+    raise BeatSyncError(
+        "No TrueType font found for sync_qa_sheet.png captions. "
+        f"Set {FONT_ENV} to the path of a .ttf font."
+    )
+
+
+def ffmpeg_has_drawtext() -> bool:
+    """True when the ffmpeg on PATH lists the drawtext filter."""
+    if shutil.which("ffmpeg") is None:
+        return False
+    result = run_cmd(["ffmpeg", "-hide_banner", "-filters"])
+    if result.returncode != 0:
+        return False
+    for line in result.stdout.splitlines():
+        fields = line.split()
+        if len(fields) >= 2 and fields[1] == "drawtext":
+            return True
+    return False
 
 
 def run_cmd(cmd: list[str]) -> subprocess.CompletedProcess[str]:
@@ -567,8 +723,7 @@ def video_size(path: Path) -> tuple[int, int]:
 
 
 def beat_timestamp(beat: dict[str, Any], duration: float, index: int, total: int) -> float:
-    start = numeric(beat.get("start_sec"))
-    end = numeric(beat.get("end_sec"))
+    start, end = timeline_window(beat) or (None, None)
     if start is not None and end is not None and end > start:
         stamp = (start + end) / 2.0
     elif start is not None:
@@ -582,17 +737,24 @@ def beat_timestamp(beat: dict[str, Any], duration: float, index: int, total: int
     return round(stamp, 3)
 
 
-def escape_drawtext(text: str) -> str:
-    return (
-        str(text)
-        .replace("\\", "\\\\")
-        .replace(":", "\\:")
-        .replace("'", "\\'")
-        .replace("%", "\\%")
-    )
+def filter_value(value: str) -> str:
+    """Escape one option value for an ffmpeg filtergraph.
+
+    ffmpeg unescapes twice: once when it splits the graph into filters (special:
+    backslash, quote, brackets, comma, semicolon) and once when it splits a filter's
+    options (special: backslash, quote, colon). Escape for the inner level first,
+    then the outer one. Used for file paths; caption text never goes into the graph.
+    """
+    inner = "".join("\\" + ch if ch in "\\':" else ch for ch in str(value))
+    return "".join("\\" + ch if ch in "\\'[],;" else ch for ch in inner)
 
 
-def wrap_caption(text: str, width: int = 34) -> list[str]:
+def caption_chars(tile_w: int) -> int:
+    """Characters per caption line that fit a tile at the 14 px caption size."""
+    return max(16, (tile_w - 16) // 8)
+
+
+def wrap_caption(text: str, width: int = 28) -> list[str]:
     words = str(text).split()
     if not words:
         return [""]
@@ -644,25 +806,37 @@ def render_tile(
     tile_h: int,
     font: Path,
 ) -> None:
-    caption_lines = wrap_caption(spoken)
+    """Draw one tile: the frame, its timestamp, and the spoken line under it.
+
+    The stamp and every caption line are written to text files and drawn with
+    drawtext's textfile option and expansion=none, so apostrophes, colons, commas,
+    brackets and percent signs in a script line are drawn as typed.
+    """
+    caption_lines = wrap_caption(spoken, caption_chars(tile_w))
     caption_h = 28 + (22 * len(caption_lines))
-    stamp = f"{timestamp:.2f}s"
+    text_dir = dest.parent
+    text_dir.mkdir(parents=True, exist_ok=True)
+
+    def text_file(suffix: str, text: str) -> str:
+        path = text_dir / f"{dest.stem}_{suffix}.txt"
+        path.write_text(text, encoding="utf-8")
+        return filter_value(str(path))
+
+    font_value = filter_value(str(font))
     filters = [
         f"scale={tile_w}:{tile_h}:force_original_aspect_ratio=decrease",
         f"pad={tile_w}:{tile_h}:(ow-iw)/2:(oh-ih)/2:black",
         f"pad={tile_w}:{tile_h + caption_h}:0:0:black",
         (
-            "drawtext="
-            f"fontfile={font}:text='{escape_drawtext(stamp)}':"
-            "x=8:y=8:fontsize=16:fontcolor=white:box=1:boxcolor=black@0.6"
+            f"drawtext=fontfile={font_value}:textfile={text_file('stamp', f'{timestamp:.2f}s')}:"
+            "expansion=none:x=8:y=8:fontsize=16:fontcolor=white:box=1:boxcolor=black@0.6"
         ),
     ]
     y = tile_h + 6
-    for line in caption_lines:
+    for number, line in enumerate(caption_lines):
         filters.append(
-            "drawtext="
-            f"fontfile={font}:text='{escape_drawtext(line)}':"
-            f"x=8:y={y}:fontsize=14:fontcolor=white"
+            f"drawtext=fontfile={font_value}:textfile={text_file(f'line{number}', line)}:"
+            f"expansion=none:x=8:y={y}:fontsize=14:fontcolor=white"
         )
         y += 20
     result = run_cmd(
@@ -684,21 +858,39 @@ def render_tile(
 
 
 def tile_sheet(tile_paths: list[Path], dest: Path, columns: int) -> None:
+    """Lay the tiles out left to right, top to bottom, one beat per cell.
+
+    Tiles differ in height (captions wrap to more or fewer lines), so every tile is
+    padded to the tallest one and placed at pixel offsets. Empty cells in the last
+    row stay black; no beat is repeated.
+    """
     if not tile_paths:
         raise BeatSyncError("Cannot build a contact sheet with zero beats.")
     columns = max(1, min(columns, len(tile_paths)))
-    rows = (len(tile_paths) + columns - 1) // columns
-    padded = list(tile_paths)
-    while len(padded) < columns * rows:
-        padded.append(tile_paths[-1])
+    sizes = [video_size(path) for path in tile_paths]
+    cell_w = max(width for width, _height in sizes)
+    cell_h = max(height for _width, height in sizes)
+    if cell_w <= 0 or cell_h <= 0:
+        raise BeatSyncError("ffprobe could not read the size of a QA tile.")
     inputs: list[str] = []
-    for path in padded:
+    graph: list[str] = []
+    labels: list[str] = []
+    positions: list[str] = []
+    for index, path in enumerate(tile_paths):
         inputs.extend(["-i", str(path)])
-    positions = []
-    for index in range(len(padded)):
+        graph.append(f"[{index}:v]pad={cell_w}:{cell_h}:0:0:black[t{index}]")
+        labels.append(f"[t{index}]")
         col = index % columns
         row = index // columns
-        positions.append(f"{col}*w0_{row}*h0")
+        positions.append(f"{col * cell_w}_{row * cell_h}")
+    if len(tile_paths) == 1:
+        # xstack needs at least two inputs; one padded tile is the whole sheet.
+        graph[0] = f"[0:v]pad={cell_w}:{cell_h}:0:0:black"
+    else:
+        graph.append(
+            "".join(labels)
+            + f"xstack=inputs={len(tile_paths)}:layout={'|'.join(positions)}:fill=black"
+        )
     result = run_cmd(
         [
             "ffmpeg",
@@ -708,7 +900,9 @@ def tile_sheet(tile_paths: list[Path], dest: Path, columns: int) -> None:
             "-y",
             *inputs,
             "-filter_complex",
-            f"xstack=inputs={len(padded)}:layout={'|'.join(positions)}:fill=black",
+            ";".join(graph),
+            "-frames:v",
+            "1",
             str(dest),
         ]
     )
@@ -753,6 +947,24 @@ def read_png_text(path: Path, keyword: str) -> str | None:
     return None
 
 
+def sheet_spoken_lines(path: Path) -> list[str] | None:
+    """The spoken lines embedded in a sheet, one per beat.
+
+    Sheets store a JSON list, so a line break inside a spoken line survives.
+    Sheets made before that stored the lines joined with newlines.
+    """
+    embedded = read_png_text(path, PNG_TEXT_KEYWORD)
+    if embedded is None:
+        return None
+    try:
+        parsed = json.loads(embedded)
+    except json.JSONDecodeError:
+        parsed = None
+    if isinstance(parsed, list) and all(isinstance(item, str) for item in parsed):
+        return parsed
+    return embedded.split("\n")
+
+
 def generate_sync_qa_sheet(
     *,
     beats_path: Path,
@@ -768,13 +980,21 @@ def generate_sync_qa_sheet(
         raise BeatSyncError(f"Video file not found: {video_path}")
     if shutil.which("ffmpeg") is None or shutil.which("ffprobe") is None:
         raise BeatSyncError("ffmpeg and ffprobe are required to generate sync_qa_sheet.png.")
+    if not ffmpeg_has_drawtext():
+        raise BeatSyncError(DRAWTEXT_MISSING[0].upper() + DRAWTEXT_MISSING[1:])
+    font = find_font()
 
     beats = iter_beats(data)
     duration = video_duration(video_path)
+    fit_errors = beats_fit_video_errors(data, duration)
+    if fit_errors:
+        raise BeatSyncError(
+            "Cannot generate sync_qa_sheet.png until beats fit the video:\n- "
+            + "\n- ".join(fit_errors)
+        )
     width, height = video_size(video_path)
     portrait = height >= width
     tile_w, tile_h = (240, 426) if portrait else (320, 180)
-    font = find_font()
     scratch = work_dir or (output_path.parent / ".sync_qa_work")
     if scratch.exists():
         shutil.rmtree(scratch)
@@ -810,7 +1030,7 @@ def generate_sync_qa_sheet(
             spoken_lines.append(spoken)
         output_path.parent.mkdir(parents=True, exist_ok=True)
         tile_sheet(tiles, output_path, columns=min(4, len(tiles)))
-        embed_png_text(output_path, PNG_TEXT_KEYWORD, "\n".join(spoken_lines))
+        embed_png_text(output_path, PNG_TEXT_KEYWORD, json.dumps(spoken_lines, ensure_ascii=True))
     finally:
         shutil.rmtree(scratch, ignore_errors=True)
 
@@ -818,6 +1038,7 @@ def generate_sync_qa_sheet(
         "sheet": output_path.name,
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "beats_sha256": sha256_file(beats_path),
+        "beats_content_sha256": beats_content_sha256(data),
         "video_sha256": sha256_file(video_path),
         "video": video_path.name,
         "beats": sidecar_beats,
@@ -852,15 +1073,8 @@ def validate_sync_qa_sheet(
     if sheet_path.stat().st_size < 32:
         errors.append("SYNC QA SHEET CHECK FAILED: sync_qa_sheet.png is empty or truncated.")
 
-    if beats_path.exists() and sheet_path.stat().st_mtime < beats_path.stat().st_mtime:
-        errors.append(
-            "SYNC QA SHEET CHECK FAILED: sync_qa_sheet.png is out of date versus beats.json."
-        )
-    if video_path is not None and video_path.exists():
-        if sheet_path.stat().st_mtime < video_path.stat().st_mtime:
-            errors.append(
-                "SYNC QA SHEET CHECK FAILED: sync_qa_sheet.png is out of date versus the video."
-            )
+    # Freshness is judged by the hashes in the sidecar, not file times: QA signs off
+    # in beats.json after looking at the sheet, and copies change file times.
 
     if not sidecar_path.exists():
         errors.append(
@@ -875,14 +1089,13 @@ def validate_sync_qa_sheet(
             sidecar = None
 
     expected_spoken = [spoken_text(beat) for beat in iter_beats(beats_data)]
-    embedded = read_png_text(sheet_path, PNG_TEXT_KEYWORD)
-    if embedded is None:
+    embedded_lines = sheet_spoken_lines(sheet_path)
+    if embedded_lines is None:
         errors.append(
             "SYNC QA SHEET CHECK FAILED: sync_qa_sheet.png is missing the exact spoken "
             "sentences under each timestamped frame."
         )
     else:
-        embedded_lines = [line for line in embedded.split("\n")]
         if embedded_lines != expected_spoken:
             errors.append(
                 "SYNC QA SHEET CHECK FAILED: sync_qa_sheet.png spoken sentences do not "
@@ -890,7 +1103,11 @@ def validate_sync_qa_sheet(
             )
 
     if isinstance(sidecar, dict):
-        if beats_path.exists() and sidecar.get("beats_sha256") != sha256_file(beats_path):
+        if "beats_content_sha256" in sidecar:
+            beats_stale = sidecar.get("beats_content_sha256") != beats_content_sha256(beats_data)
+        else:  # sheet made before sign-off keys were left out of the hash
+            beats_stale = beats_path.exists() and sidecar.get("beats_sha256") != sha256_file(beats_path)
+        if beats_stale:
             errors.append(
                 "SYNC QA SHEET CHECK FAILED: sync_qa_sheet.png is out of date versus beats.json."
             )
@@ -951,6 +1168,13 @@ def validate_build(
             errors.append(
                 "ASSEMBLY SYNC CHECK FAILED: video build is missing the assembled video file."
             )
+        elif shutil.which("ffprobe") is not None:
+            # The sheet step already refuses beats past the video's end; this repeats it
+            # for sheets made before that check. Without ffprobe the sheet's hashes cover it.
+            try:
+                errors.extend(beats_fit_video_errors(data, video_duration(video)))
+            except BeatSyncError as exc:
+                errors.append(f"BEAT TIMING CHECK FAILED: {exc}")
         if isinstance(data, dict):
             errors.extend(
                 validate_sync_qa_sheet(

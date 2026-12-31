@@ -58,11 +58,13 @@
         },
         "start_sec": {
           "type": "number",
-          "minimum": 0
+          "minimum": 0,
+          "description": "Where this beat starts on the final video's timeline. Time every beat or none; beats run in order, may touch but never overlap, and sit inside the video."
         },
         "end_sec": {
           "type": "number",
-          "minimum": 0
+          "minimum": 0,
+          "description": "Where this beat ends on the final video's timeline, after start_sec. Its per-beat TTS must fit between start_sec and end_sec."
         },
         "is_closer": {
           "type": "boolean"
@@ -85,9 +87,13 @@
           "type": "string",
           "enum": [
             "comic_panel",
+            "comic",
+            "panel",
             "clip",
             "movie_clip",
             "animated_clip",
+            "mcu_clip",
+            "trailer_clip",
             "blank",
             "text_only",
             "memorial",
@@ -96,7 +102,8 @@
             "void_card",
             "section_title",
             "title_card",
-            "white_card"
+            "white_card",
+            "white_section_title"
           ]
         },
         "page": {
@@ -114,11 +121,13 @@
         },
         "start_sec": {
           "type": "number",
-          "minimum": 0
+          "minimum": 0,
+          "description": "Clip visuals: where the shot starts in the source clip."
         },
         "end_sec": {
           "type": "number",
-          "minimum": 0
+          "minimum": 0,
+          "description": "Clip visuals: where the shot ends in the source clip."
         },
         "visual_subject": {
           "type": "string",
