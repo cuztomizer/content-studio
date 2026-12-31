@@ -1,5 +1,5 @@
 # Origin Episode 8 — Doctor Doom & Valeria: Doomworld
-# Status: fully narrated | Beats: 55 | Words: 1739 | Est: 11.6 min @ 150 wpm
+# Status: fully narrated | Beats: 55 | Words: 1707 | Est: 11.4 min @ 150 wpm
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -143,10 +143,10 @@ Another of the Reeds went to Annihilus, a ruler in the Negative Zone, seeking a 
 Three of the alternate Reeds regrouped beside a huge tower still under construction. One announced that they would sacrifice this world and orchestrate a war.
 
 
-## Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld
+## Chapter 7: Infinity Gauntlets and Doomworld
 
 [BEAT 041 | Fantastic Four (1961) #611 | PAGE 3 | INFINITY_GAUNTLETS_PANEL — Doom sits above the ruined chamber while the Parliament of Doom raises its fists | FRAMING zoom | ON_BOX]
-In the ruined chamber, Doom sits above the Parliament of Doom while the crowd below raises its fists and shouts his name. They call on Uncle Doom to find a way, and the hall waits on him.
+In the ruined chamber, Doom sits above the Parliament of Doom while the crowd below raises its fists and shouts his name. A caption calls on Uncle Doom to find a way, and the hall waits on him.
 
 [BEAT 042 | Fantastic Four (1961) #611 | PAGE 3 | VALERIA_WHISPERS_PANEL — Bottom-left inset: a blonde woman whispers to Doom to stay alive and mentions a secret gift | FRAMING zoom | ON_BOX]
 A blonde woman leans close to Doom and urges him to stay alive. She tells him she has a secret gift meant for him.
@@ -164,22 +164,22 @@ Doom utters a single word, and a vast orange-and-white explosion spreads around 
 Doom sits enthroned at the top of a long staircase while creatures bow below and perch on the surrounding towers. A swarm of monsters then attacks him, and on the seventh day he sees that the universe he shaped resembles himself.
 
 [BEAT 047 | Fantastic Four (1961) #611 | PAGE 11 | OLDER_VALERIA_PANEL — Reed, Sue, Valeria, and Nathaniel Richards stand before a glowing portal in the snowy ruins | FRAMING panel_crop | ON_BOX]
-In the snowy ruins, Reed, Sue, Valeria, and Nathaniel Richards stand before a glowing portal. Sue asks how they know Doom is alive, and Nathaniel says Doom sacrificed himself to save them, then says Val knows. Reed tells them to go, and all four walk toward the portal.
+Reed, Sue, Valeria, and Nathaniel Richards meet at a glowing portal in the snow. Sue wants proof that Doom survived, and Nathaniel says he gave himself up for them and that Valeria understands why. Reed tells the group to move, and they head for the portal.
 
-[BEAT 048 | Fantastic Four (1961) #611 | PAGE 15 | DOOMWORLD_REVOLT_PANEL — Close-up of Doom's cracked mask and battered armor; below, Sue, Nathaniel Richards, and Reed carry him away | FRAMING pan | ON_BOX]
-A close-up shows Doom's cracked mask and battered armor. Below, Sue, Nathaniel Richards, and Reed carry him away while the six rulers remain on the stairs.
+[BEAT 048 | Fantastic Four (1961) #611 | PAGE 15 | Close-up of Doom's cracked mask and battered armor | FRAMING pan | ON_BOX]
+A close view shows Doom's cracked mask and battered armor after his defeat.
 
 [BEAT 049 | Fantastic Four (1961) #611 | PAGE 15 | DOOMWORLD_PRIESTS_PANEL — Close-up of Doom's cracked mask as his captors ask if he will beg | FRAMING panel_crop | ON_BOX]
 Doom's captors ask whether he will beg for his life. He gives no answer, and his cracked mask fills the panel.
 
 [BEAT 050 | Fantastic Four (1961) #611 | PAGE 15 | DOOM_IMPRISONED_PANEL — Sue, Nathaniel Richards, and Reed carry Doom away while the six rulers remain on the stairs | FRAMING zoom | ON_BOX]
-Five of the six rulers choose mercy, reasoning that killing the one they call their father would make them the same. Sue, Nathaniel Richards, and Reed carry the defeated Doom away and fly back toward the bridge.
+Five of the six rulers spare him, deciding that killing the man they call their father would make them no different from him.
 
 [BEAT 051 | Fantastic Four (1961) #611 | PAGE 19 | DOOM_LEGION_PANEL — A crowd chanting Doom's name swarms the leviathan and saves the escaping group. | FRAMING pan | ON_BOX]
 The leviathan's tongue holds Doom and the struggling rescuers while a crowd runs along the bridge, shouting Doom's name. The crowd swarms the creature, the tongue recoils, and Reed catches the freed group and tells Valeria to close the bridge.
 
 [BEAT 052 | Fantastic Four (1961) #611 | PAGE 21 | VALERIA_THANKS_PANEL — Valeria leans close to Doom and tells him to say thank you. | FRAMING zoom | ON_BOX]
-Valeria leans in close to Doom and presses him to thank the people who brought him back. The others wait in silence for his answer.
+Valeria leans in close to Doom and tells him to say thank you. The others wait in silence for his answer.
 
 [BEAT 053 | Fantastic Four (1961) #611 | PAGE 21 | MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek | FRAMING panel_crop | ON_BOX]
 Valeria Richards leans in and kisses Doctor Doom on the cheek, a gesture of affection she offers freely.

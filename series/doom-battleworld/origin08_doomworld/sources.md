@@ -16,7 +16,7 @@ All narration is written in original prose for Comics Lane Truth.
 - Old b100 → b041: *Fantastic Four (1961) #611*, page 3. Doom sits enthroned among alternate Dooms and examines two Infinity Gauntlets.
 
 ## Chapter 7
-**Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld** — now b041–b054, followed by the handoff to Origin Episode 9 at b055.
+**Chapter 7: Infinity Gauntlets and Doomworld** — now b041–b054, followed by the handoff to Origin Episode 9 at b055.
 
 The page logs for Fantastic Four #600 and #611 are in series/doom-battleworld/page_reads/. Chapter 7 is locked to Fantastic Four #611 pages that show the Parliament of Doom, the creation of Doomworld, the rescue, and the return. The Celestial confrontation and sacrifice beats were cut because those scenes are not in #600 or #611. The earlier draft's background source was `docs/research/doctor-doom/MARVEL_RECAP_PART3_CLEAN.md`, Chapter 1 ("Doom VS Valeria Richards").
 
