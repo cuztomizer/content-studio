@@ -101,7 +101,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 63 | 1,957 | 13.0 min | 25–40 min (30 min) |
 | **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,290 | 8.6 min | 25–40 min (32 min) |
 | **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 43 | 1,243 | 8.3 min | 25–40 min (30 min) |
-| **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 37 | **fully narrated** | 99 | 2,408 | 16.1 min |
+| **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 99 | 2,408 | 16.1 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 79 | 1,783 | 11.9 min | 25–40 min (32 min) |
 | — | **Origin Series Total (Ep 01–10)** | — | — | **all 10 fully narrated** | **890** | **26,997** | **180.0 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
