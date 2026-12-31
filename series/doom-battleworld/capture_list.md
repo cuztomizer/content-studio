@@ -104,10 +104,10 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
-- **Beats needing capture here:** 482 across 84 issues
+- **Beats needing capture here:** 481 across 83 issues
 - **Beats needing capture in sections 1–8:** 31
-- **Total beats needing Marvel Comics App capture:** 513
-- **Beats reusing verified on-box Secret Wars (2015) pages:** 20
+- **Total beats needing Marvel Comics App capture:** 512
+- **Beats reusing verified on-box Secret Wars (2015) pages:** 21
 - **Pages:** Every capture still needs a Marvel Comics App page pass (TBD_PAGE_PASS). Confirm the described panel is visible before locking narration. Where an issue number itself is unconfirmed, the issue field says so.
 
 ## 9. Books of Doom (2005) #1 (16 beats)
@@ -840,10 +840,6 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Side Quest, Beat 068** (Chapter 7: The Power That Burned Doom) — new: STATUES_PANEL — The statues honoring the Young Avengers — framing: zoom — page: TBD_PAGE_PASS
   - **Side Quest, Beat 069** (Chapter 7: The Power That Burned Doom) — new: SCOTT_MOURNS_PANEL — Scott Lang mourning Cassie — framing: zoom — page: TBD_PAGE_PASS
 
-## 92. Secret Wars (2015) #2 (1 beat)
-- **Search on marvelcomicsapp.com:** Secret Wars (2015) #2
-  - **Side Quest, Beat 070** (Battleworld Map Handoff) — new: MAP_RIGHT — Published Battleworld map, Doomstadt (19); no overlay — framing: zoom — page: TBD_PAGE_PASS
-
 ## Reused On-Box Pages
 - **Origin Episode 1, Beat 001** (Cold Open) — old b001: Secret Wars (2015) #2, page 19 — BOTTOM_PANEL — God Emperor Doom seated on his throne woven into Yggdrasil — framing: zoom — ../../secret-wars-2015-issue02/pages/page_19.webp
 - **Origin Episode 1, Beat 002** (Cold Open) — old b002: Secret Wars (2015) #5, page 15 — LOWER_PANEL — Doom standing in the white void facing the Beyonders — framing: zoom — ../../secret-wars-2015-issue05/pages/page_15.webp
@@ -865,3 +861,4 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Origin Episode 5 (origin finale), Beat 029** (Chapter 3: The Final Incursion) — old b121: Secret Wars (2015) #5, page 15 — BOTTOM_PANEL — The Beyonders looming over Doom as Doom answers with his own name — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_15.webp
 - **Origin Episode 5 (origin finale), Beat 030** (Chapter 3: The Final Incursion) — old b122: Secret Wars (2015) #1, page 4 — BOTTOM_PANEL — Close-up of Doom's eyes behind his mask as he answers the Beyonders: I. DOOM. — framing: zoom — ../../secret-wars-2015-issue01/panels/raw_pages/page_04.png
 - **Origin Episode 5 (origin finale), Beat 031** (Chapter 3: The Final Incursion) — old b123: Secret Wars (2015) #1, page 4 — TOP_PANEL — Doom standing at the front with Doctor Strange and Owen Reece before the Beyonders — framing: panel_crop — ../../secret-wars-2015-issue01/panels/raw_pages/page_04.png
+- **Side Quest, Beat 070** (Battleworld Map Handoff) — old b124: Secret Wars (2015) #2, page 46 — MAP_RIGHT — Published Battleworld map, Doomstadt (19); no overlay — framing: zoom — ../../secret-wars-2015-issue02/pages/page_46.webp

@@ -2021,10 +2021,10 @@
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Years later, the multiverse died, and Doom stood before the Beyonders. Next, Victor von Doom takes their power and builds Battleworld, starting here in Doomstadt, domain nineteen.",
       "issue": "Secret Wars (2015) #2",
-      "page": "TBD_PAGE_PASS",
+      "page": 46,
       "panel_region": "MAP_RIGHT — Published Battleworld map, Doomstadt (19); no overlay",
-      "asset_path": null,
-      "capture_needed": true,
+      "asset_path": "../../secret-wars-2015-issue02/pages/page_46.webp",
+      "capture_needed": false,
       "framing": "zoom",
       "beat": 70,
       "beat_id": "b070",
@@ -2034,15 +2034,15 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Secret Wars (2015) #2",
-        "page": "TBD_PAGE_PASS",
+        "page": 46,
         "region": "MAP_RIGHT — Published Battleworld map, Doomstadt (19); no overlay",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../../secret-wars-2015-issue02/pages/page_46.webp",
+        "capture_needed": false
       },
       "start_sec": 510.4,
       "end_sec": 521.2,
-      "source_beat": null
+      "source_beat": "b124"
     }
   ]
 }

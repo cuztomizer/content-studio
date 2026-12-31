@@ -4,8 +4,8 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 **Rules:** Untouched full-resolution real comic panels from the Marvel Comics App. One page per beat. Face-safe framing.
 
 - **Total beats:** 70
-- **Needs capture:** 70
-- **On box:** 0
+- **Needs capture:** 69
+- **On box:** 1
 
 ## Avengers: The Children's Crusade (2010) #7 (13 beats)
   - **Beat 001** (Cold Open): MASK_FALLS_PANEL — Doom's iron mask falling as the healed Doom rises — framing: zoom — page: TBD_PAGE_PASS
@@ -96,3 +96,6 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 
 ## Secret Wars (2015) #2 (1 beat)
   - **Beat 070** (Battleworld Map Handoff): MAP_RIGHT — Published Battleworld map, Doomstadt (19); no overlay — framing: zoom — page: TBD_PAGE_PASS
+
+## Reused On-Box Pages
+- **Beat 070** (Battleworld Map Handoff): Secret Wars (2015) #2, page 46 — MAP_RIGHT — Published Battleworld map, Doomstadt (19); no overlay — framing: zoom — ../../secret-wars-2015-issue02/pages/page_46.webp
