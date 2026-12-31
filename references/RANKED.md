@@ -15,6 +15,7 @@ YouTube is ranked by views per day. Instagram shows no play count to a signed-ou
 | 5 | [ref-2026-018](https://youtube.com/shorts/JjRRaR3rUX4) Why Would Doom Remove His Helmet Before Captain America? | Qing Tang (840) | 192,107 | 1.8 d | 106,726 | scene-breakdown | movie-clips | 2026-12-22 |
 | 6 | [ref-2026-019](https://youtu.be/2fBQYW6nw88) The Only Creature Doctor Doom Is Afraid Of (And It’s Already In The MC | CapeConix (509) | 625,134 | 18.38 d | 34,012 | longform-deep-dive | mixed-movie-and-comic | 2026-12-22 |
 | 7 | [ref-2026-021](https://youtube.com/shorts/KQXlIP-00N0) Everyone Was WRONG About the Latverian Witches in Avengers: Doomsday…  | SHADOW ARCHIVE (6,810) | 44,561 | 5.42 d | 8,222 | theory | mixed-movie-and-comic | 2026-12-22 |
+| 8 | [ref-2026-025](https://youtu.be/es3qPo490aw) The ENTIRE Story Of The Battleworld (Secret Wars) | The Explainer Comics (92,200) | 451,200 | 130.53 d | 3,457 | longform-deep-dive | comic-panels | 2026-12-29 |
 
 | # | Reference | Creator | Likes | Age | Likes/day | Format | Picture | Read on |
 |---|---|---|---|---|---|---|---|---|
@@ -36,3 +37,15 @@ YouTube is ranked by views per day. Instagram shows no play count to a signed-ou
 Not ranked (no usable public number yet):
 
 - [ref-2026-006](https://www.instagram.com/reel/DhDUNJ9Bfue/) Several Marvel characters possess extraordinary powers that could challenge or e
+
+## comedy
+
+| # | Reference | Creator (subscribers) | Views | Age | Views/day | Format | Picture | Read on |
+|---|---|---|---|---|---|---|---|---|
+| 1 | [ref-2026-023](https://youtube.com/shorts/kJt8USZ9z0Q) Doctor Doom has become Santa Claus, and Thor is ready to throw hands o | SN HEROVERS (5,800) | 18,056 | 3.04 d | 5,939 | fan-edit | ai-animation | 2026-12-29 |
+
+## other
+
+| # | Reference | Creator (subscribers) | Views | Age | Views/day | Format | Picture | Read on |
+|---|---|---|---|---|---|---|---|---|
+| 1 | [ref-2026-024](https://youtu.be/9xA23AnXgdY) AVENGERS: DOOMSDAY – Doctor Doom’s Throne Room / Dark Ambient Music (3 | Film Score Studio (4,200) | 17,000 | 7.61 d | 2,234 | other | other | 2026-12-29 |
