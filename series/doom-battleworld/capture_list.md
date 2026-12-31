@@ -105,8 +105,8 @@ All 31 capture requests in sections 1–8 are preserved.
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
 - **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 1,002
-- **On-box verified / locked pages:** 945 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
-- **Total beats still needing Marvel Comics App capture:** 57 (0 in sections 1–8 + 57 across the remaining issue sections below)
+- **On-box verified / locked pages:** 1,002 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
+- **Total beats still needing Marvel Comics App capture:** 0 (0 in sections 1–8 + 0 across the remaining issue sections below)
 - **Ep 1 continuity lock:** All 31 requests in sections 1–8 above remain untouched and unrenumbered.
 
 ### Capture Summary by Episode
@@ -123,7 +123,9 @@ All 31 capture requests in sections 1–8 are preserved.
 | 08 | Origin Episode 8 | fully narrated | 55 | 55 | 0 |
 | 09 | Origin Episode 9 | fully narrated | 98 | 98 | 0 |
 | 10 | Origin Episode 10 (origin finale) | fully narrated | 79 | 79 | 0 |
-| 11 | Episode 11 (Side Quest) | fully narrated | 70 | 13 | 57 |
+| 11 | Episode 11 (Side Quest) | fully narrated | 70 | 70 | 0 |
+
+Episode 11 (Side Quest): 13 beats were already on box and 57 beats were newly locked (70 on box, 0 need capture).
 
 ## 11. Avengers (1999) #1 1/2 (12 beats)
 - **Search on marvelcomicsapp.com:** Avengers (1999) #1 1/2
@@ -132,87 +134,87 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## 12. Avengers: The Children's Crusade (2010) #1 (6 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #1
-  - **Episode 11 (Side Quest), Beat 005** (Chapter 1: The Sons Who Went Looking) — new: YOUNG_AVENGERS_PANEL — The Young Avengers together — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 006** (Chapter 1: The Sons Who Went Looking) — new: WICCAN_SURGE_PANEL — Wiccan's white-flash power surge — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 007** (Chapter 1: The Sons Who Went Looking) — new: AVENGERS_WARNING_PANEL — The Avengers warning about the Scarlet Witch — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 008** (Chapter 1: The Sons Who Went Looking) — new: WICCAN_DOUBTS_PANEL — Wiccan reacting to the Avengers' warning — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 009** (Chapter 1: The Sons Who Went Looking) — new: STATURE_SUGGESTS_PANEL — Stature suggesting they find Wanda — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 010** (Chapter 1: The Sons Who Went Looking) — new: MAGNETO_ARRIVES_PANEL — Magneto arriving to meet Wiccan and Speed — framing: zoom — page: TBD_PAGE_PASS
+  - **Episode 11 (Side Quest), Beat 005** (Chapter 1: The Sons Who Went Looking) — new: YOUNG_AVENGERS_PANEL — The Young Avengers together — framing: pan — page: 3 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-01/YOUNG_AVENGERS_PANEL_p03.webp
+  - **Episode 11 (Side Quest), Beat 006** (Chapter 1: The Sons Who Went Looking) — new: WICCAN_SURGE_PANEL — Wiccan's white-flash power surge — framing: zoom — page: 7 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-01/WICCAN_SURGE_PANEL_p07.webp
+  - **Episode 11 (Side Quest), Beat 007** (Chapter 1: The Sons Who Went Looking) — new: AVENGERS_WARNING_PANEL — The Avengers warning about the Scarlet Witch — framing: panel_crop — page: 9 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-01/AVENGERS_WARNING_PANEL_p09.webp
+  - **Episode 11 (Side Quest), Beat 008** (Chapter 1: The Sons Who Went Looking) — new: WICCAN_DOUBTS_PANEL — Wiccan reacting to the Avengers' warning — framing: panel_crop — page: 12 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-01/WICCAN_DOUBTS_PANEL_p12.webp
+  - **Episode 11 (Side Quest), Beat 009** (Chapter 1: The Sons Who Went Looking) — new: STATURE_SUGGESTS_PANEL — Stature suggesting they find Wanda — framing: panel_crop — page: 22 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-01/STATURE_SUGGESTS_PANEL_p22.webp
+  - **Episode 11 (Side Quest), Beat 010** (Chapter 1: The Sons Who Went Looking) — new: MAGNETO_ARRIVES_PANEL — Magneto arriving to meet Wiccan and Speed — framing: zoom — page: 23 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-01/MAGNETO_ARRIVES_PANEL_p23.webp
 
 ## 13. Avengers: The Children's Crusade (2010) #2 (3 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #2
-  - **Episode 11 (Side Quest), Beat 011** (Chapter 1: The Sons Who Went Looking) — new: WUNDAGORE_PANEL — The search arriving at Wundagore — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 012** (Chapter 1: The Sons Who Went Looking) — new: STAKE_PANEL — A stake striking the woman who looks like Wanda — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 014** (Chapter 1: The Sons Who Went Looking) — new: DOOMBOT_REVEAL_PANEL — The Wanda impostor revealed as a Doombot — framing: zoom — page: TBD_PAGE_PASS
+  - **Episode 11 (Side Quest), Beat 011** (Chapter 1: The Sons Who Went Looking) — new: WUNDAGORE_PANEL — Full page: the group walks along a rocky mountain trail toward a distant settlement while two villagers watch; no location is labeled — framing: pan — page: 13 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-02/WUNDAGORE_PANEL_p13.webp
+  - **Episode 11 (Side Quest), Beat 012** (Chapter 1: The Sons Who Went Looking) — new: STAKE_PANEL — A stake striking the woman who looks like Wanda — framing: panel_crop — page: 23 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-02/STAKE_PANEL_p23.webp
+  - **Episode 11 (Side Quest), Beat 014** (Chapter 1: The Sons Who Went Looking) — new: DOOMBOT_REVEAL_PANEL — The Wanda impostor revealed as a Doombot — framing: zoom — page: 24 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-02/DOOMBOT_REVEAL_PANEL_p24.webp
 
 ## 14. Avengers: The Children's Crusade (2010) #3 (5 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #3
-  - **Episode 11 (Side Quest), Beat 003** (Cold Open) — new: WANDA_DOOM_PANEL — Doom entering as Wanda's betrothed — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 015** (Chapter 2: The Bride in Castle Doom) — new: MAGNETO_BLAMES_DOOM_PANEL — Magneto blaming Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 016** (Chapter 2: The Bride in Castle Doom) — new: WICCAN_DISGUISE_PANEL — Wiccan disguised as Wanda inside Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 017** (Chapter 2: The Bride in Castle Doom) — new: WANDA_ATTACKS_PANEL — Wanda confronting Wiccan — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 019** (Chapter 2: The Bride in Castle Doom) — new: DOOM_BETROTHED_PANEL — Doom standing beside Wanda as her betrothed — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Episode 11 (Side Quest), Beat 003** (Cold Open) — new: WANDA_DOOM_PANEL — Doom entering as Wanda's betrothed — framing: pan — page: 23 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-03/WANDA_DOOM_PANEL_p23.webp
+  - **Episode 11 (Side Quest), Beat 015** (Chapter 2: The Bride in Castle Doom) — new: MAGNETO_BLAMES_DOOM_PANEL — Magneto blaming Doom — framing: panel_crop — page: 6 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-03/MAGNETO_BLAMES_DOOM_PANEL_p06.webp
+  - **Episode 11 (Side Quest), Beat 016** (Chapter 2: The Bride in Castle Doom) — new: WICCAN_DISGUISE_PANEL — Wiccan disguised as Wanda inside Castle Doom — framing: pan — page: 19 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-03/WICCAN_DISGUISE_PANEL_p19.webp
+  - **Episode 11 (Side Quest), Beat 017** (Chapter 2: The Bride in Castle Doom) — new: WANDA_ATTACKS_PANEL — Wanda confronting Wiccan — framing: zoom — page: 21 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-03/WANDA_ATTACKS_PANEL_p21.webp
+  - **Episode 11 (Side Quest), Beat 019** (Chapter 2: The Bride in Castle Doom) — new: DOOM_BETROTHED_PANEL — Full page: Doom stands between two Doombots with flames around his hands, facing Wiccan in the foreground — framing: full_page — page: 23 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-03/DOOM_BETROTHED_PANEL_p23.webp
 
 ## 15. Avengers: The Children's Crusade (2010) #4 (8 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #4
-  - **Episode 11 (Side Quest), Beat 004** (Cold Open) — new: WEDDING_DRESS_PANEL — Wanda in her wedding dress in Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 020** (Chapter 3: The Wedding Dress) — new: WICCAN_VS_DOOM_PANEL — Wiccan fighting Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 021** (Chapter 3: The Wedding Dress) — new: WICCAN_KNOCKED_OUT_PANEL — Doom knocking Wiccan out — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 022** (Chapter 3: The Wedding Dress) — new: DOOM_WANDA_MARRIAGE_PANEL — Doom speaking with Wanda about the marriage — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 023** (Chapter 3: The Wedding Dress) — new: DOOM_HEALS_WICCAN_PANEL — Doom healing Wiccan — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 024** (Chapter 3: The Wedding Dress) — new: POWERS_SUPPRESSED_PANEL — Doom suppressing Wiccan's powers — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 025** (Chapter 3: The Wedding Dress) — new: MAGNETO_DISTRACTION_PANEL — Magneto wrecking an aircraft outside Castle Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 027** (Chapter 3: The Wedding Dress) — new: WANDA_FINDS_WICCAN_PANEL — Wanda in her wedding dress finding Wiccan — framing: panel_crop — page: TBD_PAGE_PASS
+  - **Episode 11 (Side Quest), Beat 004** (Cold Open) — new: WEDDING_DRESS_PANEL — Wanda in her wedding dress in Castle Doom — framing: pan — page: 6 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-04/WEDDING_DRESS_PANEL_p06.png
+  - **Episode 11 (Side Quest), Beat 020** (Chapter 3: The Wedding Dress) — new: WICCAN_VS_DOOM_PANEL — Wiccan fighting Doom — framing: pan — page: 4 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-04/WICCAN_VS_DOOM_PANEL_p04.webp
+  - **Episode 11 (Side Quest), Beat 021** (Chapter 3: The Wedding Dress) — new: WICCAN_KNOCKED_OUT_PANEL — Doom knocking Wiccan out — framing: zoom — page: 5 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-04/WICCAN_KNOCKED_OUT_PANEL_p05.webp
+  - **Episode 11 (Side Quest), Beat 022** (Chapter 3: The Wedding Dress) — new: DOOM_WANDA_MARRIAGE_PANEL — Doom speaking with Wanda about the marriage — framing: panel_crop — page: 6 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-04/DOOM_WANDA_MARRIAGE_PANEL_p06.png
+  - **Episode 11 (Side Quest), Beat 023** (Chapter 3: The Wedding Dress) — new: DOOM_HEALS_WICCAN_PANEL — Doom healing Wiccan — framing: panel_crop — page: 9 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-04/DOOM_HEALS_WICCAN_PANEL_p09.webp
+  - **Episode 11 (Side Quest), Beat 024** (Chapter 3: The Wedding Dress) — new: POWERS_SUPPRESSED_PANEL — Doom suppressing Wiccan's powers — framing: zoom — page: 10 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-04/POWERS_SUPPRESSED_PANEL_p10.webp
+  - **Episode 11 (Side Quest), Beat 025** (Chapter 3: The Wedding Dress) — new: MAGNETO_DISTRACTION_PANEL — Magneto wrecking an aircraft outside Castle Doom — framing: pan — page: 11 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-04/MAGNETO_DISTRACTION_PANEL_p11.webp
+  - **Episode 11 (Side Quest), Beat 027** (Chapter 3: The Wedding Dress) — new: WANDA_FINDS_WICCAN_PANEL — Wanda in her wedding dress finding Wiccan — framing: panel_crop — page: 14 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-04/WANDA_FINDS_WICCAN_PANEL_p14.webp
 
 ## 16. Avengers: The Children's Crusade (2010) #5 (7 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #5
-  - **Episode 11 (Side Quest), Beat 028** (Chapter 3: The Wedding Dress) — new: IRON_LAD_PANEL — Iron Lad arriving — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 029** (Chapter 4: Back to the Day It Broke) — new: DOOM_ATTACKS_WICCAN_PANEL — Doom attacking Wiccan as Wanda questions him — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 030** (Chapter 4: Back to the Day It Broke) — new: MAGNETO_TACKLES_DOOM_PANEL — Magneto tackling Doom — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 031** (Chapter 4: Back to the Day It Broke) — new: TIMESTREAM_PANEL — Iron Lad taking the team into the timestream — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 032** (Chapter 4: Back to the Day It Broke) — new: CASSIE_SCOTT_PANEL — Cassie hugging her father Scott Lang — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 033** (Chapter 4: Back to the Day It Broke) — new: JACK_OF_HEARTS_PANEL — The undead Jack of Hearts arriving — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 035** (Chapter 4: Back to the Day It Broke) — new: DOOM_WORRIES_PANEL — Doom reacting to Wanda's time jump — framing: zoom — page: TBD_PAGE_PASS
+  - **Episode 11 (Side Quest), Beat 028** (Chapter 3: The Wedding Dress) — new: IRON_LAD_PANEL — Iron Lad arriving — framing: zoom — page: 4 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-05/IRON_LAD_PANEL_p04.webp
+  - **Episode 11 (Side Quest), Beat 029** (Chapter 4: Back to the Day It Broke) — new: DOOM_ATTACKS_WICCAN_PANEL — Doom attacking Wiccan as Wanda questions him — framing: panel_crop — page: 7 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-05/DOOM_ATTACKS_WICCAN_PANEL_p07.webp
+  - **Episode 11 (Side Quest), Beat 030** (Chapter 4: Back to the Day It Broke) — new: MAGNETO_TACKLES_DOOM_PANEL — Magneto tackling Doom — framing: pan — page: 8 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-05/MAGNETO_TACKLES_DOOM_PANEL_p08.png
+  - **Episode 11 (Side Quest), Beat 031** (Chapter 4: Back to the Day It Broke) — new: DOOM_WORRIES_PANEL — Doom reacting to Wanda's time jump — framing: zoom — page: 10 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-05/DOOM_WORRIES_PANEL_p10.webp
+  - **Episode 11 (Side Quest), Beat 032** (Chapter 4: Back to the Day It Broke) — new: TIMESTREAM_PANEL — Iron Lad taking the team into the timestream — framing: zoom — page: 11 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-05/TIMESTREAM_PANEL_p11.png
+  - **Episode 11 (Side Quest), Beat 033** (Chapter 4: Back to the Day It Broke) — new: CASSIE_SCOTT_PANEL — Cassie hugging her father Scott Lang — framing: panel_crop — page: 15 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-05/CASSIE_SCOTT_PANEL_p15.webp
+  - **Episode 11 (Side Quest), Beat 034** (Chapter 4: Back to the Day It Broke) — new: JACK_OF_HEARTS_PANEL — The undead Jack of Hearts arriving — framing: pan — page: 17 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-05/JACK_OF_HEARTS_PANEL_p17.webp
 
 ## 17. Avengers: The Children's Crusade (2010) #6 (4 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #6
-  - **Episode 11 (Side Quest), Beat 036** (Chapter 4: Back to the Day It Broke) — new: WANDA_RELAPSE_PANEL — Wanda relapsing into her earlier attack — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 037** (Chapter 4: Back to the Day It Broke) — new: WICCAN_REACHES_WANDA_PANEL — Wiccan reaching his mother — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 038** (Chapter 4: Back to the Day It Broke) — new: RICTOR_REPOWERED_PANEL — Wanda restoring Rictor's mutant powers — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 039** (Chapter 4: Back to the Day It Broke) — new: XMEN_ARRIVE_PANEL — The X-Men arriving — framing: pan — page: TBD_PAGE_PASS
+  - **Episode 11 (Side Quest), Beat 036** (Chapter 4: Back to the Day It Broke) — new: WANDA_RELAPSE_PANEL — Wanda relapsing into her earlier attack — framing: pan — page: 4 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-06/WANDA_RELAPSE_PANEL_p04.webp
+  - **Episode 11 (Side Quest), Beat 037** (Chapter 4: Back to the Day It Broke) — new: WICCAN_REACHES_WANDA_PANEL — Wiccan reaching his mother — framing: panel_crop — page: 11 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-06/WICCAN_REACHES_WANDA_PANEL_p11.webp
+  - **Episode 11 (Side Quest), Beat 038** (Chapter 4: Back to the Day It Broke) — new: RICTOR_REPOWERED_PANEL — Wanda restoring Rictor's mutant powers — framing: zoom — page: 20 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-06/RICTOR_REPOWERED_PANEL_p20.webp
+  - **Episode 11 (Side Quest), Beat 039** (Chapter 4: Back to the Day It Broke) — new: XMEN_ARRIVE_PANEL — The X-Men arriving — framing: pan — page: 22 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-06/XMEN_ARRIVE_PANEL_p22.webp
 
 ## 18. Avengers: The Children's Crusade (2010) #7 (9 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #7
-  - **Episode 11 (Side Quest), Beat 001** (Cold Open) — new: MASK_FALLS_PANEL — Doom's iron mask falling as the healed Doom rises — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 002** (Cold Open) — new: HEALED_DOOM_PANEL — The healed Doom holding the Life Force — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 040** (Chapter 4: Back to the Day It Broke) — new: AVENGERS_VS_XMEN_PANEL — The Avengers and X-Men fighting over Wanda — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 041** (Chapter 4: Back to the Day It Broke) — new: WANDA_RETURNS_DOOM_PANEL — Wanda reunited with Doom in Castle Doom — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 043** (Chapter 5: The Life Force) — new: LIFE_FORCE_FLASHBACK_PANEL — Wanda and Doom channeling the Life Force — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 044** (Chapter 5: The Life Force) — new: DOOM_FINDS_WANDA_PANEL — Doom finding the amnesiac Wanda in Transia — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 046** (Chapter 5: The Life Force) — new: WANDA_PLAN_PANEL — Wanda explaining her plan — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 047** (Chapter 5: The Life Force) — new: DOOM_REVEALS_SUPPRESSION_PANEL — Doom revealing Wiccan's powers were only suppressed — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 050** (Chapter 5: The Life Force) — new: WANDA_WAKES_PANEL — Wanda waking to find the power gone — framing: zoom — page: TBD_PAGE_PASS
+  - **Episode 11 (Side Quest), Beat 001** (Cold Open) — new: MASK_FALLS_PANEL — Doom's iron mask falling as the healed Doom rises — framing: zoom — page: 21 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-07/MASK_FALLS_PANEL_p21.webp
+  - **Episode 11 (Side Quest), Beat 002** (Cold Open) — new: HEALED_DOOM_PANEL — The healed Doom holding the Life Force — framing: panel_crop — page: 22 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-07/HEALED_DOOM_PANEL_p22.png
+  - **Episode 11 (Side Quest), Beat 040** (Chapter 4: Back to the Day It Broke) — new: AVENGERS_VS_XMEN_PANEL — The Avengers and X-Men fighting over Wanda — framing: pan — page: 10 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-07/AVENGERS_VS_XMEN_PANEL_p10.webp
+  - **Episode 11 (Side Quest), Beat 041** (Chapter 4: Back to the Day It Broke) — new: WANDA_RETURNS_DOOM_PANEL — Wanda reunited with Doom in Castle Doom — framing: zoom — page: 13 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-07/WANDA_RETURNS_DOOM_PANEL_p13.webp
+  - **Episode 11 (Side Quest), Beat 043** (Chapter 5: The Life Force) — new: LIFE_FORCE_FLASHBACK_PANEL — Wanda and Doom channeling the Life Force — framing: pan — page: 15 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-07/LIFE_FORCE_FLASHBACK_PANEL_p15.webp
+  - **Episode 11 (Side Quest), Beat 044** (Chapter 5: The Life Force) — new: DOOM_FINDS_WANDA_PANEL — Bottom panel: Wanda falls amid debris in the Life Force flashback; the caption says Doom's scouts found her months later without her memories. — framing: panel_crop — page: 15 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-07/DOOM_FINDS_WANDA_PANEL_p15.webp
+  - **Episode 11 (Side Quest), Beat 046** (Chapter 5: The Life Force) — new: WANDA_PLAN_PANEL — Wanda explaining her plan — framing: panel_crop — page: 16 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-07/WANDA_PLAN_PANEL_p16.webp
+  - **Episode 11 (Side Quest), Beat 047** (Chapter 5: The Life Force) — new: DOOM_REVEALS_SUPPRESSION_PANEL — Doom revealing Wiccan's powers were only suppressed — framing: zoom — page: 17 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-07/DOOM_REVEALS_SUPPRESSION_PANEL_p17.webp
+  - **Episode 11 (Side Quest), Beat 050** (Chapter 5: The Life Force) — new: WANDA_WAKES_PANEL — Wanda waking to find the power gone — framing: zoom — page: 21 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-07/WANDA_WAKES_PANEL_p21.webp
 
 ## 19. Avengers: The Children's Crusade (2010) #8 (10 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #8
-  - **Episode 11 (Side Quest), Beat 051** (Chapter 6: Doom's Second Proposal) — new: DOOM_PROMISES_PANEL — The empowered Doom promising a perfect world — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 052** (Chapter 6: Doom's Second Proposal) — new: DOOM_NEW_WORLD_PANEL — Doom explaining he can make a new world — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 054** (Chapter 6: Doom's Second Proposal) — new: WANDA_REFUSES_PANEL — Wanda answering Doom's second proposal — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 055** (Chapter 6: Doom's Second Proposal) — new: SENT_TO_MANSION_PANEL — Wanda and the Young Avengers sent to Avengers Mansion — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 056** (Chapter 6: Doom's Second Proposal) — new: EMMA_READS_PANEL — Emma Frost reading Wanda's mind — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 057** (Chapter 6: Doom's Second Proposal) — new: TWINS_SPEAK_PANEL — Speed and Wiccan confronting the heroes — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 058** (Chapter 6: Doom's Second Proposal) — new: DOOM_MIRACLES_PANEL — Doom offering miracles to the assembled heroes — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 059** (Chapter 6: Doom's Second Proposal) — new: GIANT_DOOM_PANEL — Doom growing giant before the heroes — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 060** (Chapter 7: The Power That Burned Doom) — new: SCOTT_DISTRACTS_PANEL — Scott Lang distracting Doom — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 063** (Chapter 7: The Power That Burned Doom) — new: DOOM_DENIES_PANEL — Doom turning away from Wanda — framing: zoom — page: TBD_PAGE_PASS
+  - **Episode 11 (Side Quest), Beat 051** (Chapter 6: Doom's Second Proposal) — new: DOOM_PROMISES_PANEL — The empowered Doom promising a perfect world — framing: pan — page: 3 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-08/DOOM_PROMISES_PANEL_p03.webp
+  - **Episode 11 (Side Quest), Beat 052** (Chapter 6: Doom's Second Proposal) — new: DOOM_NEW_WORLD_PANEL — Doom explaining he can make a new world — framing: panel_crop — page: 4 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-08/DOOM_NEW_WORLD_PANEL_p04.webp
+  - **Episode 11 (Side Quest), Beat 054** (Chapter 6: Doom's Second Proposal) — new: WANDA_REFUSES_PANEL — Wanda answering Doom's second proposal — framing: zoom — page: 5 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-08/WANDA_REFUSES_PANEL_p05.webp
+  - **Episode 11 (Side Quest), Beat 055** (Chapter 6: Doom's Second Proposal) — new: SENT_TO_MANSION_PANEL — Wanda and the Young Avengers sent to Avengers Mansion — framing: pan — page: 6 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-08/SENT_TO_MANSION_PANEL_p06.webp
+  - **Episode 11 (Side Quest), Beat 056** (Chapter 6: Doom's Second Proposal) — new: EMMA_READS_PANEL — Emma Frost reading Wanda's mind — framing: panel_crop — page: 8 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-08/EMMA_READS_PANEL_p08.webp
+  - **Episode 11 (Side Quest), Beat 057** (Chapter 6: Doom's Second Proposal) — new: TWINS_SPEAK_PANEL — Speed and Wiccan confronting the heroes — framing: panel_crop — page: 11 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-08/TWINS_SPEAK_PANEL_p11.webp
+  - **Episode 11 (Side Quest), Beat 058** (Chapter 6: Doom's Second Proposal) — new: DOOM_MIRACLES_PANEL — Doom offering miracles to the assembled heroes — framing: pan — page: 12 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-08/DOOM_MIRACLES_PANEL_p12.webp
+  - **Episode 11 (Side Quest), Beat 059** (Chapter 6: Doom's Second Proposal) — new: GIANT_DOOM_PANEL — Full double-page spread: show the entire landscape image uncropped, with giant Doom at right and Iron Man, Wolverine, Captain America, and other heroes attacking — framing: full_page — page: 14 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-08/GIANT_DOOM_PANEL_p14.webp
+  - **Episode 11 (Side Quest), Beat 060** (Chapter 7: The Power That Burned Doom) — new: SCOTT_DISTRACTS_PANEL — Scott Lang distracting Doom — framing: panel_crop — page: 16 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-08/SCOTT_DISTRACTS_PANEL_p16.webp
+  - **Episode 11 (Side Quest), Beat 063** (Chapter 7: The Power That Burned Doom) — new: DOOM_DENIES_PANEL — Second panel: scarred Doom claims responsibility for destroying the Avengers and ridding the world of its mutants; the top panel shows him rejecting Wanda. — framing: zoom — page: 20 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-08/DOOM_DENIES_PANEL_p20.webp
 
 ## 20. Avengers: The Children's Crusade (2010) #9 (5 beats)
 - **Search on marvelcomicsapp.com:** Avengers: The Children's Crusade (2010) #9
-  - **Episode 11 (Side Quest), Beat 065** (Chapter 7: The Power That Burned Doom) — new: SCOTT_MOURNS_PANEL — Scott Lang holding Cassie — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 066** (Chapter 7: The Power That Burned Doom) — new: CYCLOPS_WANDA_PANEL — Cyclops confronting Wanda — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 067** (Chapter 7: The Power That Burned Doom) — new: WANDA_REFUSES_RETURN_PANEL — Wanda refusing to rejoin the Avengers — framing: pan — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 068** (Chapter 7: The Power That Burned Doom) — new: STATUES_PANEL — The statues honoring the Young Avengers — framing: zoom — page: TBD_PAGE_PASS
-  - **Episode 11 (Side Quest), Beat 069** (Chapter 7: The Power That Burned Doom) — new: SCOTT_MOURNS_PANEL — Scott Lang mourning Cassie — framing: zoom — page: TBD_PAGE_PASS
+  - **Episode 11 (Side Quest), Beat 065** (Chapter 7: The Power That Burned Doom) — new: SCOTT_MOURNS_PANEL — Scott Lang holding Cassie — framing: panel_crop — page: 3 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-09/SCOTT_MOURNS_PANEL_p03.webp
+  - **Episode 11 (Side Quest), Beat 066** (Chapter 7: The Power That Burned Doom) — new: CYCLOPS_WANDA_PANEL — Cyclops confronting Wanda — framing: panel_crop — page: 9 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-09/CYCLOPS_WANDA_PANEL_p09.webp
+  - **Episode 11 (Side Quest), Beat 067** (Chapter 7: The Power That Burned Doom) — new: WANDA_REFUSES_RETURN_PANEL — Wanda refusing to rejoin the Avengers — framing: pan — page: 10 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-09/WANDA_REFUSES_RETURN_PANEL_p10.webp
+  - **Episode 11 (Side Quest), Beat 068** (Chapter 7: The Power That Burned Doom) — new: SCOTT_MOURNS_PANEL — Large lower panel: Wanda holds the grieving Scott Lang beside Cassie's body, while other heroes stand gathered around them. — framing: panel_crop — page: 12 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-09/SCOTT_MOURNS_PANEL_p12.webp
+  - **Episode 11 (Side Quest), Beat 069** (Chapter 7: The Power That Burned Doom) — new: STATUES_PANEL — The statues honoring the Young Avengers — framing: zoom — page: 22 — ON BOX: ../ep01_doom/pages/avengers-the-childrens-crusade-2010-09/STATUES_PANEL_p22.webp
 
 ## 21. Beauty and the Beast (1984) #1 (2 beats)
 - **Search on marvelcomicsapp.com:** Beauty and the Beast (1984) #1
