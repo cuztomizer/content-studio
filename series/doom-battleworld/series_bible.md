@@ -97,13 +97,13 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 | **02** | `origin02_mephisto_torment` | `Doctor Doom vs Mephisto: Torment` | 32 | **fully narrated** | 108 | 4,013 | 26.8 min | 25–40 min (27 min) |
 | **03** | `origin03_iron_man` | `Doctor Doom vs Iron Man: Camelot` | 32 | **fully narrated** | 95 | 3,796 | 25.3 min | 25–40 min (26 min) |
 | **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 108 | 3,714 | 24.8 min | 25–40 min (28 min) |
-| **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **beat-sheeted** | 41 | 994 | 6.6 min | 25–40 min (30 min) |
+| **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 82 | 2,644 | 17.6 min | 25–40 min (30 min) |
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **beat-sheeted** | 40 | 999 | 6.7 min | 25–40 min (30 min) |
 | **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **beat-sheeted** | 18 | 399 | 2.7 min | 25–40 min (32 min) |
 | **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **beat-sheeted** | 32 | 803 | 5.4 min | 25–40 min (30 min) |
 | **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **beat-sheeted** | 23 | 619 | 4.1 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs the Beyonders` | 28 | **beat-sheeted** | 11 | 241 | 1.6 min | 25–40 min (32 min) |
-| — | **Origin Series Total (Ep 01–10)** | — | — | **4 full / 6 beat-sheeted** | **651** | **19,623** | **131.0 min current** | **~296 min (~4h 56m / ~5 hrs)** |
+| — | **Origin Series Total (Ep 01–10)** | — | — | **5 full / 5 beat-sheeted** | **692** | **21,273** | **142.0 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
 
 ---
@@ -143,7 +143,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 - **Planned Chapters & Verified Issues:** Ch 1 Murderworld & Castle Doom (*Uncanny X-Men* #145–147 — Arcade, chrome Storm, Rogue Storm); Ch 2 The Man Who Claimed to Be Doom's Son (*Beauty and the Beast* #1–4 resolved — Alexander Flynn, Underground Mutant Theater, Hugo Longride robot); Ch 3 Kitty Pryde and the Trap for Reed (*Fantastic Four vs. the X-Men* #1–4 resolved — Franklin's nightmare, Reed's journal, Doom healing Kitty out of pride); Ch 4 Modern Mutant Clash (*X-Men* 2024 #28). See `origin04_xmen/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 05 (*Doctor Doom vs the Avengers*).
 
-### Origin Episode 05 — `Doctor Doom vs the Avengers` *(27 chars)* · **Status: `beat-sheeted`**
+### Origin Episode 05 — `Doctor Doom vs the Avengers` *(27 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin05_avengers/`
 - **ES Title:** `Doctor Doom contra los Avengers` *(31 chars)*
 - **Runtime:** Currently 41 beats, 994 words (6.6 min beat sheet). **Target: ~30 min (~4,500 words).**
@@ -210,7 +210,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 | **02** | `Doctor Doom vs Mephisto: Torment` | 32 | Origin: Cynthia's bargain, Midsummer's Eve, Triumph and Torment | fully narrated | **26.8 min** |
 | **03** | `Doctor Doom vs Iron Man: Camelot` | 32 | Origin: Doomquest, 2093 AD, Iron Man: Legacy of Doom | fully narrated | **25.3 min** |
 | **04** | `Doctor Doom vs the X-Men` | 24 | Origin: Murderworld, Beauty & the Beast, FF vs X-Men | fully narrated | **25–40 min** |
-| **05** | `Doctor Doom vs the Avengers` | 27 | Origin: Avengers, Kristoff Vernard, Emperor Doom | beat-sheeted | **25–40 min** |
+| **05** | `Doctor Doom vs the Avengers` | 27 | Origin: Avengers, Kristoff Vernard, Emperor Doom | fully narrated | **25–40 min** |
 | **06** | `Doctor Doom: The First Godhood` | 30 | Origin: Silver Surfer Power Cosmic, 1984 Secret Wars | beat-sheeted | **25–40 min** |
 | **07** | `Doctor Doom: Unthinkable & Valeria` | 34 | Origin: Valeria's birth, Unthinkable, escaping Hell via Mjolnir | beat-sheeted | **25–40 min** |
 | **08** | `Doctor Doom & Valeria: Doomworld` | 32 | Origin: Council of Reeds, Future Foundation, Mad Celestials, Doomworld | beat-sheeted | **25–40 min** |

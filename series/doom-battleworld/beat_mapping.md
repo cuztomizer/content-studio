@@ -57,11 +57,11 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b050 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 7 | Origin Episode 3 | b055 | on-box page locked from V&A capture_map.jsonl (p. 7) |
 | b051 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 28 | Origin Episode 3 | b062 | on-box page locked from V&A capture_map.jsonl (p. 28) |
 | b052 | Chapter 5: Camelot and 2093 With Iron Man | Iron Man (1968) #250 | 36 | Origin Episode 3 | b066 | on-box page locked from V&A capture_map.jsonl (p. 36) |
-| b053 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #200 | 35 | Origin Episode 5 | b022 | on-box page locked from V&A capture_map.jsonl (p. 35) |
-| b054 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 5 | Origin Episode 5 | b028 | on-box page locked from V&A capture_map.jsonl (p. 5) |
-| b055 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 9 | Origin Episode 5 | b029 | on-box page locked from V&A capture_map.jsonl (p. 9) |
-| b056 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 21 | Origin Episode 5 | b030 | on-box page locked from V&A capture_map.jsonl (p. 21) |
-| b057 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #258 | 12 | Origin Episode 5 | b031 | on-box page locked from V&A capture_map.jsonl (p. 12) |
+| b053 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #200 | 35 | Origin Episode 5 | b044 | on-box page locked from V&A capture_map.jsonl (p. 35) |
+| b054 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 5 | Origin Episode 5 | b054 | on-box page locked from V&A capture_map.jsonl (p. 5) |
+| b055 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 9 | Origin Episode 5 | b056 | on-box page locked from V&A capture_map.jsonl (p. 9) |
+| b056 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #247 | 21 | Origin Episode 5 | b058 | on-box page locked from V&A capture_map.jsonl (p. 21) |
+| b057 | Chapter 6: Kristoff and Godhood in 1984 | Fantastic Four (1961) #258 | 12 | Origin Episode 5 | b060 | on-box page locked from V&A capture_map.jsonl (p. 12) |
 | b058 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | TBD_PAGE_PASS | Origin Episode 6 | b012 | kept unchanged |
 | b059 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | TBD_PAGE_PASS | Origin Episode 6 | b014 | kept unchanged |
 | b060 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #1 | TBD_PAGE_PASS | Origin Episode 6 | b015 | kept unchanged |
@@ -71,13 +71,13 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b064 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #11 | TBD_PAGE_PASS | Origin Episode 6 | b029 | kept unchanged |
 | b065 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #11 | TBD_PAGE_PASS | Origin Episode 6 | b026 | kept unchanged |
 | b066 | Chapter 6: Kristoff and Godhood in 1984 | Marvel Super Heroes Secret Wars (1984) #12 | TBD_PAGE_PASS | Origin Episode 6 | b032 | kept unchanged |
-| b067 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | TBD_PAGE_PASS | Origin Episode 5 | b033 | kept unchanged |
-| b068 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | TBD_PAGE_PASS | Origin Episode 5 | b034 | kept unchanged |
-| b069 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | TBD_PAGE_PASS | Origin Episode 5 | b035 | kept unchanged |
-| b070 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | TBD_PAGE_PASS | Origin Episode 5 | b036 | kept unchanged |
-| b071 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | TBD_PAGE_PASS | Origin Episode 5 | b037 | kept unchanged |
-| b072 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | TBD_PAGE_PASS | Origin Episode 5 | b038 | kept unchanged |
-| b073 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | TBD_PAGE_PASS | Origin Episode 5 | b039 | kept unchanged |
+| b067 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 7 | Origin Episode 5 | b063 | on-box page locked from V&A capture_map.jsonl (p. 7) |
+| b068 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 19 | Origin Episode 5 | b065 | on-box page locked from V&A capture_map.jsonl (p. 19) |
+| b069 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 24 | Origin Episode 5 | b068 | on-box page locked from V&A capture_map.jsonl (p. 24) |
+| b070 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 26 | Origin Episode 5 | b070 | on-box page locked from V&A capture_map.jsonl (p. 26) |
+| b071 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 30 | Origin Episode 5 | b073 | on-box page locked from V&A capture_map.jsonl (p. 30) |
+| b072 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 60 | Origin Episode 5 | b077 | on-box page locked from V&A capture_map.jsonl (p. 60) |
+| b073 | Chapter 7: Emperor Doom — The World Without a Choice | Marvel Graphic Novel #27: Emperor Doom (1987) | 62 | Origin Episode 5 | b079 | on-box page locked from V&A capture_map.jsonl (p. 62) |
 | b074 | Chapter 8: Triumph and Torment — The Descent Into Hell | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | TBD_PAGE_PASS | Origin Episode 2 | b022 | kept unchanged |
 | b075 | Chapter 8: Triumph and Torment — The Descent Into Hell | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | TBD_PAGE_PASS | Origin Episode 2 | b041 | kept unchanged |
 | b076 | Chapter 8: Triumph and Torment — The Descent Into Hell | Marvel Graphic Novel #49: Doctor Strange and Doctor Doom: Triumph and Torment (1989) | TBD_PAGE_PASS | Origin Episode 2 | b043 | kept unchanged |
