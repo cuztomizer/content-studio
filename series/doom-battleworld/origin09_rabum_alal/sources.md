@@ -24,7 +24,25 @@ Every scene in Origin Episode 9 is verified against published Marvel Comics cont
 - **Resolved Cabal citation:** Doom's line "Doom is no man's second choice" is from *New Avengers* (2013) #24, p. 13, where Doom refuses Namor at dinner: "I THINK NOT." and "DOOM IS NO MAN'S SECOND CHOICE." See [../page_reads/new_avengers_2013_24.md](../page_reads/new_avengers_2013_24.md).
 
 ## Capture Correction
-- Old beat b112 (Origin Episode 9, b023) now describes `../page_reads/new_avengers_2013_33.md`, p. 5: Doom and Molecule Man beneath a huge machine. This page is not a Rabum Alal reveal; that reveal is on New Avengers (2013) #31, p. 22.
+- Old beat b112 (Origin Episode 9, b056) now uses [../page_reads/new_avengers_2013_33.md](../page_reads/new_avengers_2013_33.md), p. 21: Doom, Doctor Strange, and Molecule Man in a dark chamber. The earlier p. 5 scene is no longer narrated in Episode 9; the Rabum Alal reveal is on New Avengers (2013) #31, p. 22.
 
 ## Legacy Capture Replacements
 - Old b104 → b003: original scene unavailable. Rewritten for *Secret Wars (2015) #1*, page 35: THIRD_PANEL — The two Earths shattering as they collide. Image checked on box.
+
+## Episode 9 Beat Sources — Expansion (Dec 31, 2026)
+- New Avengers (2013) #6, #7, and #24: every beat assigned to these issues follows the corresponding page in [../page_reads/new_avengers_2013_06.md](../page_reads/new_avengers_2013_06.md), [../page_reads/new_avengers_2013_07.md](../page_reads/new_avengers_2013_07.md), or [../page_reads/new_avengers_2013_24.md](../page_reads/new_avengers_2013_24.md).
+- Reserved expansion point: Chapter 9, beginning at b054, for the Rabum Alal reveal when the New Avengers (2013) #30 and #31 page logs arrive.
+- Legacy beat destinations after expansion:
+  - Old b104: previous Episode 9 b003 → b003.
+  - Old b106: previous Episode 9 b011 → b045.
+  - Old b107: previous Episode 9 b012 → b046.
+  - Old b108: previous Episode 9 b013 → b047.
+  - Old b109: previous Episode 9 b014 → b048.
+  - Old b110: previous Episode 9 b015 → b049.
+  - Old b111: previous Episode 9 b016 → b050.
+  - Old b105: previous Episode 9 b021 → b054.
+  - Old b112: previous Episode 9 b023 → b056.
+  - Old b113: previous Episode 9 b026 → b059.
+  - Old b114: previous Episode 9 b027 → b060.
+  - Old b115: previous Episode 9 b029 → b062.
+  - Old b116: previous Episode 9 b031 → b064.
