@@ -19,7 +19,6 @@ Every scene in Origin Episode 9 is verified against published Marvel Comics cont
 - [../page_reads/new_avengers_2013_07.md](../page_reads/new_avengers_2013_07.md) — New Avengers (2013) #7, pp. 13–16: Doom's Castle Doom dinner with Reed Richards and Doctor Strange.
 - [../page_reads/new_avengers_2013_24.md](../page_reads/new_avengers_2013_24.md) — New Avengers (2013) #24, pp. 6–14 and 31–35: Namor's dinner proposal, Doom's refusal, and Doom's laboratory.
 - [../page_reads/new_avengers_2013_33.md](../page_reads/new_avengers_2013_33.md) — New Avengers (2013) #33, pp. 5–33: Doom and Molecule Man.
-- [../page_reads/secret_wars_2015_01.md](../page_reads/secret_wars_2015_01.md) — Secret Wars (2015) #1, p. 35: the two Earths colliding.
 
 - **Resolved Cabal citation:** Doom's line "Doom is no man's second choice" is from *New Avengers* (2013) #24, p. 13, where Doom refuses Namor at dinner: "I THINK NOT." and "DOOM IS NO MAN'S SECOND CHOICE." See [../page_reads/new_avengers_2013_24.md](../page_reads/new_avengers_2013_24.md).
 
@@ -27,4 +26,4 @@ Every scene in Origin Episode 9 is verified against published Marvel Comics cont
 - Old beat b112 (Origin Episode 9, b023) now describes `../page_reads/new_avengers_2013_33.md`, p. 5: Doom and Molecule Man beneath a huge machine. This page is not a Rabum Alal reveal; that reveal is on New Avengers (2013) #31, p. 22.
 
 ## Legacy Capture Replacements
-- Old b104 → b003: original scene unavailable. Rewritten for *Secret Wars (2015) #1*, page 35: THIRD_PANEL — The two Earths shattering as they collide. Image checked on box.
+- Old b104 → b003: original scene unavailable. Rewritten for *New Avengers (2013) #6*, page 9: LATVERIA_INCURSION_PANEL — Large panel of the Latverian castle beneath an enormous dark blue planet. [Page read](../page_reads/new_avengers_2013_06.md). Capture needed; the final collision on *Secret Wars (2015) #1*, page 35 remains in Origin Episode 10.

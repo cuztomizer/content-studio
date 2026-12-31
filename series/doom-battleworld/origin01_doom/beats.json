@@ -557,11 +557,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four Annual #2 (1964)",
-        "page": "TBD_PAGE_PASS",
+        "page": 3,
         "region": "OPENING_GRAVE_PANEL — Boris leading Doom to a windswept grave in Latveria",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/OPENING_GRAVE_PANEL_p03.webp",
+        "capture_needed": false
       },
       "framing": "zoom",
       "start_sec": 142.8,
@@ -675,11 +675,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Books of Doom (2005) #1",
-        "page": "TBD_PAGE_PASS",
+        "page": 5,
         "region": "CYNTHIA_BARGAIN_PANEL — Cynthia von Doom channeling dark power after her devil's bargain",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/books-of-doom-2005-01/CYNTHIA_BARGAIN_PANEL_p05.webp",
+        "capture_needed": false
       },
       "framing": "panel_crop",
       "start_sec": 178.8,
@@ -735,11 +735,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Books of Doom (2005) #1",
-        "page": "TBD_PAGE_PASS",
+        "page": 6,
         "region": "CYNTHIA_FALL_PANEL — Cynthia horrified by the slaughter, renouncing the power as she dies",
         "framing": "pan",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/books-of-doom-2005-01/CYNTHIA_FALL_PANEL_p06.webp",
+        "capture_needed": false
       },
       "framing": "pan",
       "start_sec": 198.8,
@@ -882,11 +882,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four Annual #2 (1964)",
-        "page": "TBD_PAGE_PASS",
+        "page": 4,
         "region": "WERNER_HEALER_PANEL — Werner von Doom summoned by the Baron's soldiers to heal the Baron's wife",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/WERNER_HEALER_PANEL_p04.webp",
+        "capture_needed": false
       },
       "framing": "panel_crop",
       "start_sec": 258.0,
@@ -913,11 +913,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four Annual #2 (1964)",
-        "page": "TBD_PAGE_PASS",
+        "page": 5,
         "region": "WERNER_FLIGHT_PANEL — Werner fleeing into the snowy mountains clutching young Victor",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/WERNER_FLIGHT_PANEL_p05.webp",
+        "capture_needed": false
       },
       "framing": "zoom",
       "start_sec": 268.4,
@@ -944,11 +944,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four Annual #2 (1964)",
-        "page": "TBD_PAGE_PASS",
+        "page": 5,
         "region": "WERNER_DEATH_PANEL — Werner giving his coat to Victor and freezing to death in the snow",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/WERNER_FLIGHT_PANEL_p05.webp",
+        "capture_needed": false
       },
       "framing": "zoom",
       "start_sec": 279.2,
@@ -1036,11 +1036,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Books of Doom (2005) #1",
-        "page": "TBD_PAGE_PASS",
+        "page": 12,
         "region": "CLAN_PERSECUTION_PANEL — The Baron's soldiers harassing the Romani camp while Victor watches in cold fury",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/books-of-doom-2005-01/CLAN_PERSECUTION_PANEL_p12.webp",
+        "capture_needed": false
       },
       "framing": "panel_crop",
       "start_sec": 309.6,
@@ -1278,11 +1278,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Books of Doom (2005) #1",
-        "page": "TBD_PAGE_PASS",
+        "page": 24,
         "region": "LEAVING_LATVERIA_PANEL — Victor leaving Valeria and Latveria behind for State University",
         "framing": "pan",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/books-of-doom-2005-01/LEAVING_LATVERIA_PANEL_p24.webp",
+        "capture_needed": false
       },
       "framing": "pan",
       "start_sec": 391.6,
@@ -1338,11 +1338,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four Annual #2 (1964)",
-        "page": "TBD_PAGE_PASS",
+        "page": 10,
         "region": "STATE_U_ARRIVAL_PANEL — Victor von Doom arriving at State University in America",
         "framing": "pan",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/REED_WARNING_PANEL_p10.webp",
+        "capture_needed": false
       },
       "framing": "pan",
       "start_sec": 414.4,
@@ -1398,11 +1398,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four Annual #2 (1964)",
-        "page": "TBD_PAGE_PASS",
+        "page": 10,
         "region": "MEETING_REED_PANEL — Young Reed Richards offering friendship and examining Victor's notes",
         "framing": "pan",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/REED_WARNING_PANEL_p10.webp",
+        "capture_needed": false
       },
       "framing": "pan",
       "start_sec": 427.2,
@@ -1487,11 +1487,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Books of Doom (2005) #2",
-        "page": "TBD_PAGE_PASS",
+        "page": 8,
         "region": "HELL_DEVICE_PANEL — Victor constructing the dimensional transceiver in his dorm room",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/books-of-doom-2005-02/HELL_DEVICE_PANEL_p08.webp",
+        "capture_needed": false
       },
       "framing": "panel_crop",
       "start_sec": 455.2,
@@ -1547,11 +1547,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four Annual #2 (1964)",
-        "page": "TBD_PAGE_PASS",
+        "page": 10,
         "region": "REED_WARNING_PANEL — Reed pointing out a flaw in Victor's equations while Victor snaps at him",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/REED_WARNING_PANEL_p10.webp",
+        "capture_needed": false
       },
       "framing": "zoom",
       "start_sec": 479.6,
@@ -1578,11 +1578,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Books of Doom (2005) #2",
-        "page": "TBD_PAGE_PASS",
+        "page": 17,
         "region": "MEPHISTO_GLIMPSE_PANEL — The portal opening briefly to Hell as Mephisto notices Victor",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/books-of-doom-2005-02/MEPHISTO_GLIMPSE_PANEL_p17.webp",
+        "capture_needed": false
       },
       "framing": "panel_crop",
       "start_sec": 490.8,
@@ -1638,11 +1638,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four Annual #2 (1964)",
-        "page": "TBD_PAGE_PASS",
+        "page": 11,
         "region": "LAB_EXPLOSION_PANEL — The machine exploding violently into Victor's face",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/LAB_EXPLOSION_PANEL_p11.webp",
+        "capture_needed": false
       },
       "framing": "zoom",
       "start_sec": 510.0,
@@ -1756,11 +1756,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four Annual #2 (1964)",
-        "page": "TBD_PAGE_PASS",
+        "page": 11,
         "region": "BANDAGED_VICTOR_PANEL — Bandaged Victor expelled from State University, blaming Reed",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/LAB_EXPLOSION_PANEL_p11.webp",
+        "capture_needed": false
       },
       "framing": "panel_crop",
       "start_sec": 537.2,
@@ -1874,11 +1874,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four Annual #2 (1964)",
-        "page": "TBD_PAGE_PASS",
+        "page": 11,
         "region": "WANDERING_WORLD_PANEL — Victor wandering into the snowy peaks of Tibet",
         "framing": "pan",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/LAB_EXPLOSION_PANEL_p11.webp",
+        "capture_needed": false
       },
       "framing": "pan",
       "start_sec": 576.0,
@@ -2079,11 +2079,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four Annual #2 (1964)",
-        "page": "TBD_PAGE_PASS",
+        "page": 11,
         "region": "TIBET_MONKS_PANEL — Tibetan monks carrying Victor into their mountain monastery",
         "framing": "pan",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/LAB_EXPLOSION_PANEL_p11.webp",
+        "capture_needed": false
       },
       "framing": "pan",
       "start_sec": 641.2,
@@ -2197,11 +2197,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four Annual #2 (1964)",
-        "page": "TBD_PAGE_PASS",
+        "page": 11,
         "region": "FORGING_ARMOR_PANEL — Monks hammering plates of steel armor over blazing coals",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-annual-1964-02/LAB_EXPLOSION_PANEL_p11.webp",
+        "capture_needed": false
       },
       "framing": "panel_crop",
       "start_sec": 686.4,
@@ -2228,11 +2228,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four (1961) #278",
-        "page": "TBD_PAGE_PASS",
+        "page": 12,
         "region": "HOT_MASK_PANEL — Victor grabbing the glowing white-hot iron mask and pressing it to his face",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1961-278/HOT_MASK_PANEL_p12.webp",
+        "capture_needed": false
       },
       "framing": "zoom",
       "start_sec": 698.8,
@@ -2259,11 +2259,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four (1961) #278",
-        "page": "TBD_PAGE_PASS",
+        "page": 13,
         "region": "DOOM_REBORN_PANEL — Steam rising from the seared iron mask as Doctor Doom rises",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1961-278/DOOM_REBORN_PANEL_p13.webp",
+        "capture_needed": false
       },
       "framing": "panel_crop",
       "start_sec": 719.6,
@@ -2319,11 +2319,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Books of Doom (2005) #5",
-        "page": "TBD_PAGE_PASS",
+        "page": 19,
         "region": "LATVERIA_COUP_PANEL — Doom storming Castle Doom and confronting Baron Vladimir Fortunov",
         "framing": "pan",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/books-of-doom-2005-05/LATVERIA_COUP_PANEL_p19.webp",
+        "capture_needed": false
       },
       "framing": "pan",
       "start_sec": 736.8,
@@ -2466,11 +2466,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Books of Doom (2005) #6",
-        "page": "TBD_PAGE_PASS",
+        "page": 16,
         "region": "CROWN_OF_LATVERIA_PANEL — Doom claiming the throne of Latveria as absolute monarch",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/books-of-doom-2005-06/CROWN_OF_LATVERIA_PANEL_p16.webp",
+        "capture_needed": false
       },
       "framing": "panel_crop",
       "start_sec": 786.0,
@@ -2558,11 +2558,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four (1961) #5",
-        "page": "TBD_PAGE_PASS",
+        "page": 22,
         "region": "DOOM_VS_REED_FIRST_PANEL — Doom trapping Reed Richards inside Castle Doom's iron chambers",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1961-005/DOOM_VS_REED_FIRST_PANEL_p22.webp",
+        "capture_needed": false
       },
       "framing": "panel_crop",
       "start_sec": 812.8,
@@ -2589,11 +2589,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Books of Doom (2005) #6",
-        "page": "TBD_PAGE_PASS",
+        "page": 18,
         "region": "MIDSUMMER_BARGAIN_PANEL — Doom striking the annual Midsummer's Eve challenge against Mephisto",
         "framing": "pan",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/books-of-doom-2005-06/MIDSUMMER_BARGAIN_PANEL_p18.webp",
+        "capture_needed": false
       },
       "framing": "pan",
       "start_sec": 820.8,
@@ -2620,11 +2620,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four (1961) #5",
-        "page": "TBD_PAGE_PASS",
+        "page": 9,
         "region": "FF5_DEBUT_PANEL — Doctor Doom towering over the Fantastic Four in his classic debut",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1961-005/FF5_DEBUT_PANEL_p09.webp",
+        "capture_needed": false
       },
       "framing": "panel_crop",
       "start_sec": 834.0,
@@ -2709,11 +2709,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four (1961) #5",
-        "page": "TBD_PAGE_PASS",
+        "page": 10,
         "region": "TIME_PLATFORM_PANEL — Doom's time platform crackling with energy inside Castle Doom",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1961-005/TIME_PLATFORM_PANEL_p10.webp",
+        "capture_needed": false
       },
       "framing": "zoom",
       "start_sec": 868.4,
@@ -2914,11 +2914,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four (1961) #6",
-        "page": "TBD_PAGE_PASS",
+        "page": 9,
         "region": "NAMOR_ALLIANCE_PANEL — Doom persuading Namor to attack the surface world",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1961-006/NAMOR_ALLIANCE_PANEL_p09.webp",
+        "capture_needed": false
       },
       "framing": "panel_crop",
       "start_sec": 940.8,
@@ -3035,11 +3035,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four (1961) #6",
-        "page": "TBD_PAGE_PASS",
+        "page": 16,
         "region": "BAXTER_LAUNCH_PANEL — Baxter Building launched into space as Doom reveals his betrayal",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1961-006/BAXTER_LAUNCH_PANEL_p16.webp",
+        "capture_needed": false
       },
       "framing": "panel_crop",
       "start_sec": 980.8,
@@ -3095,11 +3095,11 @@
       "visual": {
         "kind": "comic_panel",
         "issue": "Fantastic Four (1961) #6",
-        "page": "TBD_PAGE_PASS",
+        "page": 22,
         "region": "NAMOR_THROUGH_SPACE_PANEL — Namor leaping through space toward Doom's ship",
         "framing": "pan",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/fantastic-four-1961-006/NAMOR_THROUGH_SPACE_PANEL_p22.webp",
+        "capture_needed": false
       },
       "framing": "pan",
       "start_sec": 1000.8,
@@ -3664,11 +3664,11 @@
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Years afterward, Doom and Namor both belonged to the villain alliance known as the Cabal. Namor eventually split off to create a Cabal of his own, and Doom took offense because Namor had approached others before him.",
-      "issue": "Dark Reign: The Cabal (2009) (issue TBD_PAGE_PASS)",
-      "page": "TBD_PAGE_PASS",
-      "panel_region": "CABAL_PANEL — Doom and Namor among the Cabal",
-      "asset_path": null,
-      "capture_needed": true,
+      "issue": "New Avengers (2013) #24",
+      "page": 13,
+      "panel_region": "CABAL_PANEL — Middle panel: seated Doom tells Namor that Namor should have come to him first",
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-024/DOOM_INSULTED_PANEL_p13.webp",
+      "capture_needed": false,
       "framing": "panel_crop",
       "beat": 124,
       "beat_id": "b124",
@@ -3677,27 +3677,28 @@
       "tts_audio": "audio/beat_124.mp3",
       "visual": {
         "kind": "comic_panel",
-        "issue": "Dark Reign / Cabal (2009) (issue TBD_PAGE_PASS)",
-        "page": "TBD_PAGE_PASS",
-        "region": "CABAL_PANEL — Doom and Namor among the Cabal",
+        "issue": "New Avengers (2013) #24",
+        "page": 13,
+        "region": "CABAL_PANEL — Middle panel: seated Doom tells Namor that Namor should have come to him first",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-024/DOOM_INSULTED_PANEL_p13.webp",
+        "capture_needed": false
       },
       "start_sec": 1183.2,
       "end_sec": 1198.0,
-      "source_beat": null
+      "source_beat": null,
+      "capture_status": "CAPTURED_ON_BOX"
     },
     {
       "chapter": "Chapter 5: Doom vs Namor",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Doom is no man's second choice, he declared. And another king was about to test him: T'Challa, the Black Panther.",
-      "issue": "Dark Reign: The Cabal (2009) (issue TBD_PAGE_PASS)",
-      "page": "TBD_PAGE_PASS",
-      "panel_region": "DOOM_INSULTED_PANEL — Doom reacting with cold fury",
-      "asset_path": null,
-      "capture_needed": true,
+      "issue": "New Avengers (2013) #24",
+      "page": 13,
+      "panel_region": "DOOM_INSULTED_PANEL — Final wide panel: Doom stands at the end of the dining table and refuses to be anyone's second choice",
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-024/DOOM_INSULTED_PANEL_p13.webp",
+      "capture_needed": false,
       "framing": "zoom",
       "beat": 125,
       "beat_id": "b125",
@@ -3706,16 +3707,17 @@
       "tts_audio": "audio/beat_125.mp3",
       "visual": {
         "kind": "comic_panel",
-        "issue": "Dark Reign / Cabal (2009) (issue TBD_PAGE_PASS)",
-        "page": "TBD_PAGE_PASS",
-        "region": "DOOM_INSULTED_PANEL — Doom reacting with cold fury",
+        "issue": "New Avengers (2013) #24",
+        "page": 13,
+        "region": "DOOM_INSULTED_PANEL — Final wide panel: Doom stands at the end of the dining table and refuses to be anyone's second choice",
         "framing": "zoom",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-024/DOOM_INSULTED_PANEL_p13.webp",
+        "capture_needed": false
       },
       "start_sec": 1198.0,
       "end_sec": 1206.0,
-      "source_beat": null
+      "source_beat": null,
+      "capture_status": "CAPTURED_ON_BOX"
     },
     {
       "chapter": "Chapter 6: Doom vs Black Panther",

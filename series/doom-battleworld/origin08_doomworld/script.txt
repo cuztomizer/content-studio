@@ -1,5 +1,5 @@
 # Origin Episode 8 — Doctor Doom & Valeria: Doomworld
-# Status: fully narrated | Beats: 43 | Words: 1246 | Est: 8.3 min @ 150 wpm (Target: 30 min)
+# Status: fully narrated | Beats: 43 | Words: 1243 | Est: 8.3 min @ 150 wpm (Target: 30 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -12,11 +12,11 @@ Before he ever created Battleworld, Victor von Doom got a dress rehearsal for go
 
 ## Chapter 1: The Intelligencia and the Broken Mind
 
-[BEAT 003 | Fantastic Four (1998) #54 | PAGE 21 | BOTTOM_LEFT_PANEL — Doom holds newborn Valeria and places her under his royal protection | FRAMING panel_crop | ON_BOX | OLD b085]
-Doom held the newborn Valeria in his arms. He declared her under his royal protection and warned that anyone foolish enough to attack her would answer to him.
+[BEAT 003 | Fantastic Four (1961) #611 | PAGE 21 | MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek | FRAMING panel_crop | ON_BOX | OLD b085]
+Years after her birth, Valeria Richards leaned in and kissed Doctor Doom on the cheek, a gesture of affection she offered freely.
 
 [BEAT 004 | FF (2011) #1 | PAGE TBD_PAGE_PASS | FUTURE_FOUNDATION_PANEL — Valeria with the Future Foundation | FRAMING pan | CAPTURE_NEEDED]
-Valeria belonged to the Future Foundation, which Reed had founded to educate gifted children who would help build the future.
+Long before that moment, Valeria belonged to the Future Foundation, which Reed founded to educate gifted children who would help build the future.
 
 [BEAT 005 | Fantastic Four (1961) #600 | PAGE 12 | DAMAGED_DOOM_PANEL — Doom with his mind damaged after the Intelligencia used him | FRAMING pan | ON_BOX | OLD b098]
 After the Intelligencia had used Doom's mind, Victor's own thoughts were badly damaged. The smartest man in Latveria could no longer rely on the mind that had built his empire.

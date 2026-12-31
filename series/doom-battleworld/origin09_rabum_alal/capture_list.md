@@ -2,8 +2,8 @@
 
 - **Status:** fully narrated
 - **Total beats:** 33 (previously 23)
-- **Needs capture:** 19
-- **On box:** 14
+- **Needs capture:** 20
+- **On box:** 13
 - **One page per beat:** Every beat below needs one captured page from marvelcomicsapp.com. Existing capture requests preserved; new beats appended.
 
 ## New Avengers (2013) #31 (4 beats)
@@ -12,7 +12,8 @@
   - **Beat 004** (Chapter 1: Blue Hell and the Illuminati) [existing]: INCURSION_PANEL — Two Earths closing in on each other — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 022** (Chapter 4: Twenty-Five Years as Rabum Alal) [appended]: DOOM_UNMASKED_RABUM_ALAL_PANEL — Victor von Doom rising from his white throne before a stunned Doctor Strange in the Library of Worlds — framing: full_page — page: TBD_PAGE_PASS
 
-## New Avengers (2013) #6 (3 beats)
+## New Avengers (2013) #6 (4 beats)
+  - **Beat 003** (Chapter 1: Blue Hell and the Illuminati) [old b104]: LATVERIA_INCURSION_PANEL — Large panel of the Latverian castle beneath an enormous dark blue planet — framing: panel_crop — page: 9
   - **Beat 005** (Chapter 1: Blue Hell and the Illuminati) [appended]: LATVERIA_BLUE_SKY_PANEL — An alien blue Earth looming directly above Castle Doom in Latveria — framing: full_page — page: TBD_PAGE_PASS
   - **Beat 006** (Chapter 1: Blue Hell and the Illuminati) [existing]: LATVERIA_INCURSION_PANEL — An alternate Earth filling the sky over Latveria — framing: zoom — page: TBD_PAGE_PASS
   - **Beat 007** (Chapter 1: Blue Hell and the Illuminati) [existing]: ILLUMINATI_PANEL — The Illuminati facing the Incursion — framing: panel_crop — page: TBD_PAGE_PASS
@@ -53,7 +54,6 @@
 - **Beat 027** (Chapter 4: Twenty-Five Years as Rabum Alal) [old b114]: Secret Wars (2015) #5, page 14 — TOP_AND_MIDDLE_PANELS — Doom and Owen Reece building the Black Swans religion to hunt Molecule Men — framing: pan — ../../secret-wars-2015-issue05/pages/page_14.webp
 - **Beat 031** (Chapter 4: Twenty-Five Years as Rabum Alal) [old b116]: Secret Wars (2015) #5, page 15 — TOP_PANEL — Doom revealing the mass of collected Molecule Men weaponized as a bomb — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_15.webp
 - **Beat 033** (Handoff to Origin Episode 10): Secret Wars (2015) #5, page 15 — BEYONDERS_VOID_PANEL — Doctor Doom, Doctor Strange, and Molecule Man stepping into the blinding white void — framing: zoom — ../../secret-wars-2015-issue05/pages/page_15.webp
-- **Beat 003** (Chapter 1: Blue Hell and the Illuminati) [old b104]: Secret Wars (2015) #1, page 35 — THIRD_PANEL — The two Earths shattering as they collide — framing: panel_crop — ../../secret-wars-2015-issue01/panels/raw_pages/page_35.png
 - **Beat 021** (Chapter 4: Twenty-Five Years as Rabum Alal) [old b105]: New Avengers (2013) #31, page 22 — RABUM_ALAL_PANEL — Rabum Alal is revealed as Doctor Doom, greeting Doctor Strange. — framing: panel_crop — ../ep01_doom/pages/new-avengers-2013-031/RABUM_ALAL_PANEL_p22.webp
 - **Beat 029** (Chapter 4: Twenty-Five Years as Rabum Alal) [old b115]: New Avengers (2013) #33, page 25 — STRANGE_HEARS_PLAN_PANEL — Doom stands beside Owen Reece and Doctor Strange and explains his plan for the assembled Molecule Men. — framing: zoom — ../ep01_doom/pages/new-avengers-2013-033/STRANGE_HEARS_PLAN_PANEL_p25.webp
 
@@ -75,5 +75,5 @@
 
 ## Appendix: Legacy Episode 1 Capture Review (Dec 31, 2026)
 
-- **Beats locked on box in this pass:** 3 (b003, b021, b029).
-- **New capture pages required in this pass:** 0.
+- **Beats locked on box in this pass:** 2 (b021, b029).
+- **New capture pages required in this pass:** 1 (New Avengers (2013) #6, p. 9, for b003).
