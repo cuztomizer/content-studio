@@ -38,10 +38,17 @@
         "panel": "FULL_PAGE_SPLASH — Warships invading Manhattan, Earth-616, as heroes rise to meet them during the Final Incursion",
         "framing": "full_page",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_11.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_11.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_11.png",
-      "source_beat": "b117"
+      "source_beat": "b117",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_11.png",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "FULL_PAGE_SPLASH"
     },
     {
       "beat": 2,
@@ -66,10 +73,16 @@
         "panel": "FINAL_WORLD_ABOVE_MANHATTAN_PANEL — Giant pale purple planet looming over Manhattan on Earth-1610, with a carrier below",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_06.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_06.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_06.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_06.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "FINAL_WORLD_ABOVE_MANHATTAN_PANEL"
     },
     {
       "beat": 3,
@@ -94,10 +107,17 @@
         "panel": "LOWER_PANEL — Doom standing in the white void facing the Beyonders",
         "framing": "zoom",
         "asset_path": "../../secret-wars-2015-issue05/pages/page_15.webp",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue05/pages/page_15.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12482"
       },
       "asset_path": "../../secret-wars-2015-issue05/pages/page_15.webp",
-      "source_beat": "b002"
+      "source_beat": "b002",
+      "file": "../../secret-wars-2015-issue05/pages/page_15.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12482",
+      "match_confidence": "high",
+      "panel_tag": "LOWER_PANEL"
     },
     {
       "beat": 4,
@@ -122,10 +142,16 @@
         "panel": "FURY_ASKS_TIME_PANEL — Inset of Nick Fury speaking, with a red-costumed man in an orange visor behind him",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_06.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_06.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_06.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_06.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "FURY_ASKS_TIME_PANEL"
     },
     {
       "beat": 5,
@@ -150,10 +176,16 @@
         "panel": "FURY_DISTRUSTS_MAKER_PANEL — The Maker appearing on a screen before Hawkeye and seated Nick Fury; Fury grimacing",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_07.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_07.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_07.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_07.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "FURY_DISTRUSTS_MAKER_PANEL"
     },
     {
       "beat": 6,
@@ -178,10 +210,16 @@
         "panel": "TOP_PANEL — Large ships launching from the Triskelion",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_08.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_08.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_08.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_08.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "TOP_PANEL"
     },
     {
       "beat": 7,
@@ -206,10 +244,16 @@
         "panel": "THANOS_CABAL_PANEL — Bottom-right panel, Thanos with the Cabal, including Black Swan, Namor, and a green five-eyed figure",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_08.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_08.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_08.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_08.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "THANOS_CABAL_PANEL"
     },
     {
       "beat": 8,
@@ -234,10 +278,16 @@
         "panel": "NAMOR_FOREGROUND_PANEL — Lower half, from Namor in the lower-left foreground and Spider-Man swinging above him across to the other heroes over Earth-616 Manhattan",
         "framing": "pan",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_11.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_11.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_11.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_11.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "NAMOR_FOREGROUND_PANEL"
     },
     {
       "beat": 9,
@@ -262,10 +312,16 @@
         "panel": "SPIDERMAN_EVACUATES_PANEL — Spider-Man directing civilians as an explosion erupts near the Baxter Building",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_12.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_12.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_12.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_12.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "SPIDERMAN_EVACUATES_PANEL"
     },
     {
       "beat": 10,
@@ -290,10 +346,16 @@
         "panel": "FF_LOADS_SHIP_PANEL — Human Torch by a window while Thing carries a crate and Reed and Sue load a ship",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_12.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_12.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_12.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_12.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "FF_LOADS_SHIP_PANEL"
     },
     {
       "beat": 11,
@@ -318,10 +380,16 @@
         "panel": "BLACK_WIDOW_ROUTE_PANEL — Black Widow piloting past debris with passengers aboard",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_13.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_13.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_13.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_13.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "BLACK_WIDOW_ROUTE_PANEL"
     },
     {
       "beat": 12,
@@ -346,10 +414,16 @@
         "panel": "TCHALLA_COUNTDOWN_PANEL — Black Panther beside a white-armored figure at circular displays",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_13.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_13.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_13.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_13.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "TCHALLA_COUNTDOWN_PANEL"
     },
     {
       "beat": 13,
@@ -374,10 +448,16 @@
         "panel": "IRONMAN_CYLINDER_PANEL — Iron Man pushing a huge falling red cylinder above an explosion",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_14.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_14.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_14.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_14.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "IRONMAN_CYLINDER_PANEL"
     },
     {
       "beat": 14,
@@ -402,10 +482,16 @@
         "panel": "SPIDERMAN_SHIELDS_BOY_PANEL — Civilians fleeing as Spider-Man shields a boy behind a car",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_14.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_14.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_14.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_14.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "SPIDERMAN_SHIELDS_BOY_PANEL"
     },
     {
       "beat": 15,
@@ -430,10 +516,16 @@
         "panel": "LUKE_CAGE_RESCUE_PANEL — Luke Cage lifting debris and Iron Fist helping civilians",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_15.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_15.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_15.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_15.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "LUKE_CAGE_RESCUE_PANEL"
     },
     {
       "beat": 16,
@@ -458,10 +550,16 @@
         "panel": "MUTANTS_BATTLE_PANEL — Star-Lord pointing upward beside Drax and Rocket; giant robot ship exploding; inset mutants fighting",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_15.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_15.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_15.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_15.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "MUTANTS_BATTLE_PANEL"
     },
     {
       "beat": 17,
@@ -486,10 +584,16 @@
         "panel": "CAP_HOLDS_WIDOW_PANEL — Captain America holding Black Widow in midair beside Captain Marvel",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_16.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_16.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_16.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_16.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "CAP_HOLDS_WIDOW_PANEL"
     },
     {
       "beat": 18,
@@ -514,10 +618,16 @@
         "panel": "HULK_LEAPS_PANEL — Hulk leaping forward with Wolverine running beneath him",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_17.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_17.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_17.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_17.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "HULK_LEAPS_PANEL"
     },
     {
       "beat": 19,
@@ -542,10 +652,16 @@
         "panel": "TRISKELION_BEAM_PANEL — Green beam striking the Triskelion; Fury and Hawkeye reacting",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_17.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_17.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_17.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_17.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "TRISKELION_BEAM_PANEL"
     },
     {
       "beat": 20,
@@ -570,10 +686,16 @@
         "panel": "TRISKELION_MISSILE_PANEL — Missile striking the burning Triskelion with Hulk nearby",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_18.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_18.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_18.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_18.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "TRISKELION_MISSILE_PANEL"
     },
     {
       "beat": 21,
@@ -598,10 +720,16 @@
         "panel": "MAKER_HOLOGRAM_PANEL — Fury and Hawkeye amid flames; the Maker over a holographic display",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_18.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_18.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_18.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_18.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "MAKER_HOLOGRAM_PANEL"
     },
     {
       "beat": 22,
@@ -626,10 +754,16 @@
         "panel": "FLEET_BURNS_PANEL — Large ship erupting in flames over the waterfront as onlookers watch from a ledge",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_19.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_19.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_19.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_19.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "FLEET_BURNS_PANEL"
     },
     {
       "beat": 23,
@@ -654,10 +788,16 @@
         "panel": "PINK_PLANET_CRACKS_PANEL — Nightcrawler and two large figures looking across the river at a giant cracking pink planet",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_20.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_20.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_20.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_20.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "PINK_PLANET_CRACKS_PANEL"
     },
     {
       "beat": 24,
@@ -682,10 +822,16 @@
         "panel": "NEW_FLEET_RISES_PANEL — Overhead view of many ships rising from a huge circular launch structure",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_21.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_21.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_21.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_21.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "NEW_FLEET_RISES_PANEL"
     },
     {
       "beat": 25,
@@ -710,10 +856,16 @@
         "panel": "MILES_PEERS_PANEL — Three small panels of Miles Morales approaching and looking over an edge",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_21.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_21.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_21.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_21.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "MILES_PEERS_PANEL"
     },
     {
       "beat": 26,
@@ -738,10 +890,16 @@
         "panel": "BLACK_PANTHER_FIRES_PANEL — Ships over a burning city; Black Panther firing in midair; Medusa reaching upward",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_22.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_22.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_22.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_22.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "BLACK_PANTHER_FIRES_PANEL"
     },
     {
       "beat": 27,
@@ -766,10 +924,16 @@
         "panel": "SHIPS_COLLIDE_PANEL — Ships colliding and exploding",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_23.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_23.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_23.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_23.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "SHIPS_COLLIDE_PANEL"
     },
     {
       "beat": 28,
@@ -794,10 +958,16 @@
         "panel": "VILLAINS_BAR_PANEL — Villains in a bar watching Wilson Fisk on screen; a masked woman and a gun-wielding fighter",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_23.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_23.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_23.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_23.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "VILLAINS_BAR_PANEL"
     },
     {
       "beat": 29,
@@ -822,10 +992,16 @@
         "panel": "WIDOW_TRANSPORT_FIRE_PANEL — Black Widow shouting from her burning transport; Sue staring at a massive explosion",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_24.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_24.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_24.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_24.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "WIDOW_TRANSPORT_FIRE_PANEL"
     },
     {
       "beat": 30,
@@ -850,10 +1026,16 @@
         "panel": "CYCLOPS_POD_PANEL — Beams radiating from a circular machine and the top of a building; Cyclops on a cracked pod raising a rock",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_25.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_25.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_25.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_25.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "CYCLOPS_POD_PANEL"
     },
     {
       "beat": 31,
@@ -878,10 +1060,16 @@
         "panel": "PHOENIX_FIGURE_PANEL — Glowing humanoid with Phoenix-like wings surrounded by orange light",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_26.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_26.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_26.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_26.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "PHOENIX_FIGURE_PANEL"
     },
     {
       "beat": 32,
@@ -906,10 +1094,16 @@
         "panel": "DRAX_ROCKET_PANEL — Drax and Rocket firing; Rocket fallen and later held by Drax",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_26.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_26.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_26.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_26.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "DRAX_ROCKET_PANEL"
     },
     {
       "beat": 33,
@@ -934,10 +1128,16 @@
         "panel": "NO_TIME_LEFT_PANEL — Thor beside startled Storm; Miles hurled through debris; bearded man and Black Panther aboard a ship",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_27.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_27.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_27.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_27.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "NO_TIME_LEFT_PANEL"
     },
     {
       "beat": 34,
@@ -962,10 +1162,16 @@
         "panel": "LIFE_RAFT_LIFTOFF_PANEL — Round white life raft lifting off a rooftop",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_28.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_28.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_28.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_28.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "LIFE_RAFT_LIFTOFF_PANEL"
     },
     {
       "beat": 35,
@@ -990,10 +1196,16 @@
         "panel": "THANOS_WATCHES_RAFT_PANEL — Thanos looking on with a blue insect-like figure behind him; explosion over the burning city",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_28.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_28.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_28.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_28.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "THANOS_WATCHES_RAFT_PANEL"
     },
     {
       "beat": 36,
@@ -1018,10 +1230,16 @@
         "panel": "CYCLOPS_ON_RAFT_PANEL — Cyclops inside the ship with fists raised, surrounded by Spider-Man, Thor, Thing, and the Richards children",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_29.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_29.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_29.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_29.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "CYCLOPS_ON_RAFT_PANEL"
     },
     {
       "beat": 37,
@@ -1046,10 +1264,16 @@
         "panel": "REED_ORDERS_STRAP_IN_PANEL — Crowded spacecraft with Reed, Thing, Sue, children, Groot, Gamora, and Black Panther; the ship shaking",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_30.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_30.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_30.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_30.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "REED_ORDERS_STRAP_IN_PANEL"
     },
     {
       "beat": 38,
@@ -1074,10 +1298,16 @@
         "panel": "RAFT_HULL_BREACH_PANEL — Ring-shaped craft flying through orange debris and lightning; inset of Black Panther and another figure at a hull breach",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_31.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_31.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_31.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_31.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "RAFT_HULL_BREACH_PANEL"
     },
     {
       "beat": 39,
@@ -1102,10 +1332,16 @@
         "panel": "SUE_FORCE_FIELD_PANEL — Sue and the Human Torch inside a blue force field; Reed pointing toward it beside Black Panther",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_32.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_32.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_32.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_32.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "SUE_FORCE_FIELD_PANEL"
     },
     {
       "beat": 40,
@@ -1130,10 +1366,16 @@
         "panel": "SUE_FIELD_CRACKS_PANEL — Sue screaming as debris and the shield around her and the others begin to break apart",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_33.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_33.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_33.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_33.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "SUE_FIELD_CRACKS_PANEL"
     },
     {
       "beat": 41,
@@ -1158,10 +1400,16 @@
         "panel": "REED_REACHES_PANEL — Reed reaching toward the bursting force field; a blonde woman in a red cape holding him back",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_34.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_34.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_34.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_34.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "REED_REACHES_PANEL"
     },
     {
       "beat": 42,
@@ -1186,10 +1434,17 @@
         "panel": "THIRD_PANEL — The two Earths shattering as they collide",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_35.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_35.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_35.png",
-      "source_beat": "b118"
+      "source_beat": "b118",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_35.png",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "THIRD_PANEL"
     },
     {
       "beat": 43,
@@ -1214,10 +1469,17 @@
         "panel": "FOURTH_PANEL — Fragments of the destroyed worlds drifting through white space",
         "framing": "pan",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_35.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_35.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_35.png",
-      "source_beat": "b119"
+      "source_beat": "b119",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_35.png",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "FOURTH_PANEL"
     },
     {
       "beat": 44,
@@ -1242,10 +1504,16 @@
         "panel": "THREE_WALK_FORWARD_PANEL — Doom walking forward between Molecule Man and Doctor Strange through dark blue haze",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_02.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_02.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_02.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_02.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "THREE_WALK_FORWARD_PANEL"
     },
     {
       "beat": 45,
@@ -1270,10 +1538,16 @@
         "panel": "DOOM_OWEN_MACHINE_PANEL — Doom and Molecule Man beneath a huge circular machine; Doom falling",
         "framing": "panel_crop",
         "asset_path": "../ep01_doom/pages/new-avengers-2013-033/RABUM_ALAL_REVEAL_PANEL_p05.webp",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/RABUM_ALAL_REVEAL_PANEL_p05.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
       "asset_path": "../ep01_doom/pages/new-avengers-2013-033/RABUM_ALAL_REVEAL_PANEL_p05.webp",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/RABUM_ALAL_REVEAL_PANEL_p05.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "DOOM_OWEN_MACHINE_PANEL"
     },
     {
       "beat": 46,
@@ -1288,7 +1562,7 @@
       "page": 6,
       "panel_region": "JOURNEY_TO_BEGINNING_PANEL — Doom and Molecule Man on a flying platform; blue swirl, volcano, prehistoric forest, and space",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_046.mp3",
       "visual": {
         "kind": "comic",
@@ -1297,10 +1571,17 @@
         "region": "JOURNEY_TO_BEGINNING_PANEL — Doom and Molecule Man on a flying platform; blue swirl, volcano, prehistoric forest, and space",
         "panel": "JOURNEY_TO_BEGINNING_PANEL — Doom and Molecule Man on a flying platform; blue swirl, volcano, prehistoric forest, and space",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/JOURNEY_TO_BEGINNING_PANEL_p06.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/JOURNEY_TO_BEGINNING_PANEL_p06.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/JOURNEY_TO_BEGINNING_PANEL_p06.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/JOURNEY_TO_BEGINNING_PANEL_p06.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "JOURNEY_TO_BEGINNING_PANEL"
     },
     {
       "beat": 47,
@@ -1315,7 +1596,7 @@
       "page": 7,
       "panel_region": "OWEN_TELLS_DOOM_PANEL — Doom and Molecule Man talking against a mottled pink background",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_047.mp3",
       "visual": {
         "kind": "comic",
@@ -1324,10 +1605,17 @@
         "region": "OWEN_TELLS_DOOM_PANEL — Doom and Molecule Man talking against a mottled pink background",
         "panel": "OWEN_TELLS_DOOM_PANEL — Doom and Molecule Man talking against a mottled pink background",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/OWEN_TELLS_DOOM_PANEL_p07.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/OWEN_TELLS_DOOM_PANEL_p07.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/OWEN_TELLS_DOOM_PANEL_p07.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/OWEN_TELLS_DOOM_PANEL_p07.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "OWEN_TELLS_DOOM_PANEL"
     },
     {
       "beat": 48,
@@ -1342,7 +1630,7 @@
       "page": 8,
       "panel_region": "OWEN_DEMONSTRATES_PANEL — Molecule Man raising his arms in a dark teal machine room and releasing pink-white energy",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_048.mp3",
       "visual": {
         "kind": "comic",
@@ -1351,10 +1639,17 @@
         "region": "OWEN_DEMONSTRATES_PANEL — Molecule Man raising his arms in a dark teal machine room and releasing pink-white energy",
         "panel": "OWEN_DEMONSTRATES_PANEL — Molecule Man raising his arms in a dark teal machine room and releasing pink-white energy",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/OWEN_DEMONSTRATES_PANEL_p08.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/OWEN_DEMONSTRATES_PANEL_p08.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/OWEN_DEMONSTRATES_PANEL_p08.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/OWEN_DEMONSTRATES_PANEL_p08.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "OWEN_DEMONSTRATES_PANEL"
     },
     {
       "beat": 49,
@@ -1369,7 +1664,7 @@
       "page": 9,
       "panel_region": "ALTERNATE_OWEN_DISPERSES_PANEL — Shirtless bandaged Molecule Man dispersing into pink particles as Doom watches",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_049.mp3",
       "visual": {
         "kind": "comic",
@@ -1378,10 +1673,17 @@
         "region": "ALTERNATE_OWEN_DISPERSES_PANEL — Shirtless bandaged Molecule Man dispersing into pink particles as Doom watches",
         "panel": "ALTERNATE_OWEN_DISPERSES_PANEL — Shirtless bandaged Molecule Man dispersing into pink particles as Doom watches",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/ALTERNATE_OWEN_DISPERSES_PANEL_p09.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/ALTERNATE_OWEN_DISPERSES_PANEL_p09.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/ALTERNATE_OWEN_DISPERSES_PANEL_p09.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/ALTERNATE_OWEN_DISPERSES_PANEL_p09.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "ALTERNATE_OWEN_DISPERSES_PANEL"
     },
     {
       "beat": 50,
@@ -1396,7 +1698,7 @@
       "page": 10,
       "panel_region": "OWEN_SENDS_MESSAGE_PANEL — Molecule Man kneeling beside another version of himself, then holding a red-white glow",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_050.mp3",
       "visual": {
         "kind": "comic",
@@ -1405,10 +1707,17 @@
         "region": "OWEN_SENDS_MESSAGE_PANEL — Molecule Man kneeling beside another version of himself, then holding a red-white glow",
         "panel": "OWEN_SENDS_MESSAGE_PANEL — Molecule Man kneeling beside another version of himself, then holding a red-white glow",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/OWEN_SENDS_MESSAGE_PANEL_p10.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/OWEN_SENDS_MESSAGE_PANEL_p10.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/OWEN_SENDS_MESSAGE_PANEL_p10.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/OWEN_SENDS_MESSAGE_PANEL_p10.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "OWEN_SENDS_MESSAGE_PANEL"
     },
     {
       "beat": 51,
@@ -1423,7 +1732,7 @@
       "page": 11,
       "panel_region": "FOUR_FIGURES_CIRCLE_PANEL — Pink explosion, Molecule Man reaching toward blue-white light, and four figures around a circular floor marking",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_051.mp3",
       "visual": {
         "kind": "comic",
@@ -1432,10 +1741,17 @@
         "region": "FOUR_FIGURES_CIRCLE_PANEL — Pink explosion, Molecule Man reaching toward blue-white light, and four figures around a circular floor marking",
         "panel": "FOUR_FIGURES_CIRCLE_PANEL — Pink explosion, Molecule Man reaching toward blue-white light, and four figures around a circular floor marking",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/FOUR_FIGURES_CIRCLE_PANEL_p11.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/FOUR_FIGURES_CIRCLE_PANEL_p11.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/FOUR_FIGURES_CIRCLE_PANEL_p11.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/FOUR_FIGURES_CIRCLE_PANEL_p11.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "FOUR_FIGURES_CIRCLE_PANEL"
     },
     {
       "beat": 52,
@@ -1450,7 +1766,7 @@
       "page": 12,
       "panel_region": "LIBRARY_DOORWAY_PANEL — Doom and Molecule Man before a red arched doorway; long dark hall; lineup of large armored machines",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_052.mp3",
       "visual": {
         "kind": "comic",
@@ -1459,10 +1775,17 @@
         "region": "LIBRARY_DOORWAY_PANEL — Doom and Molecule Man before a red arched doorway; long dark hall; lineup of large armored machines",
         "panel": "LIBRARY_DOORWAY_PANEL — Doom and Molecule Man before a red arched doorway; long dark hall; lineup of large armored machines",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/LIBRARY_DOORWAY_PANEL_p12.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/LIBRARY_DOORWAY_PANEL_p12.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/LIBRARY_DOORWAY_PANEL_p12.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/LIBRARY_DOORWAY_PANEL_p12.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "LIBRARY_DOORWAY_PANEL"
     },
     {
       "beat": 53,
@@ -1477,7 +1800,7 @@
       "page": 13,
       "panel_region": "MANY_DOOMS_AND_OWENS_PANEL — Four different armored Dooms in separate landscapes; four versions of Molecule Man below",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_053.mp3",
       "visual": {
         "kind": "comic",
@@ -1486,10 +1809,17 @@
         "region": "MANY_DOOMS_AND_OWENS_PANEL — Four different armored Dooms in separate landscapes; four versions of Molecule Man below",
         "panel": "MANY_DOOMS_AND_OWENS_PANEL — Four different armored Dooms in separate landscapes; four versions of Molecule Man below",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/MANY_DOOMS_AND_OWENS_PANEL_p13.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/MANY_DOOMS_AND_OWENS_PANEL_p13.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/MANY_DOOMS_AND_OWENS_PANEL_p13.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/MANY_DOOMS_AND_OWENS_PANEL_p13.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "MANY_DOOMS_AND_OWENS_PANEL"
     },
     {
       "beat": 54,
@@ -1504,7 +1834,7 @@
       "page": 14,
       "panel_region": "OWEN_POINTS_AT_DOOM_PANEL — Doom and Molecule Man walking toward pink light; black silhouettes; Molecule Man pointing at Doom",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_054.mp3",
       "visual": {
         "kind": "comic",
@@ -1513,10 +1843,17 @@
         "region": "OWEN_POINTS_AT_DOOM_PANEL — Doom and Molecule Man walking toward pink light; black silhouettes; Molecule Man pointing at Doom",
         "panel": "OWEN_POINTS_AT_DOOM_PANEL — Doom and Molecule Man walking toward pink light; black silhouettes; Molecule Man pointing at Doom",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/OWEN_POINTS_AT_DOOM_PANEL_p14.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/OWEN_POINTS_AT_DOOM_PANEL_p14.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/OWEN_POINTS_AT_DOOM_PANEL_p14.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/OWEN_POINTS_AT_DOOM_PANEL_p14.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "OWEN_POINTS_AT_DOOM_PANEL"
     },
     {
       "beat": 55,
@@ -1531,7 +1868,7 @@
       "page": 15,
       "panel_region": "DOOM_THE_KNIFE_PANEL — Doom becoming a glowing white silhouette; a white hand holding a large knife; Doom inside orange interlocking rings",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_055.mp3",
       "visual": {
         "kind": "comic",
@@ -1540,10 +1877,17 @@
         "region": "DOOM_THE_KNIFE_PANEL — Doom becoming a glowing white silhouette; a white hand holding a large knife; Doom inside orange interlocking rings",
         "panel": "DOOM_THE_KNIFE_PANEL — Doom becoming a glowing white silhouette; a white hand holding a large knife; Doom inside orange interlocking rings",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/DOOM_THE_KNIFE_PANEL_p15.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/DOOM_THE_KNIFE_PANEL_p15.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/DOOM_THE_KNIFE_PANEL_p15.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/DOOM_THE_KNIFE_PANEL_p15.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "DOOM_THE_KNIFE_PANEL"
     },
     {
       "beat": 56,
@@ -1558,7 +1902,7 @@
       "page": 16,
       "panel_region": "OWEN_STRUGGLE_PANEL — Glowing white figure struggling with Molecule Man amid red energy and on rocky ground",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_056.mp3",
       "visual": {
         "kind": "comic",
@@ -1567,10 +1911,17 @@
         "region": "OWEN_STRUGGLE_PANEL — Glowing white figure struggling with Molecule Man amid red energy and on rocky ground",
         "panel": "OWEN_STRUGGLE_PANEL — Glowing white figure struggling with Molecule Man amid red energy and on rocky ground",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/OWEN_STRUGGLE_PANEL_p16.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/OWEN_STRUGGLE_PANEL_p16.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/OWEN_STRUGGLE_PANEL_p16.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/OWEN_STRUGGLE_PANEL_p16.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "OWEN_STRUGGLE_PANEL"
     },
     {
       "beat": 57,
@@ -1585,7 +1936,7 @@
       "page": 17,
       "panel_region": "EARTH_129061_PANEL — Early humans in a desert with three large carved figures; a huge red planet above them",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_057.mp3",
       "visual": {
         "kind": "comic",
@@ -1594,10 +1945,17 @@
         "region": "EARTH_129061_PANEL — Early humans in a desert with three large carved figures; a huge red planet above them",
         "panel": "EARTH_129061_PANEL — Early humans in a desert with three large carved figures; a huge red planet above them",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/EARTH_129061_PANEL_p17.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/EARTH_129061_PANEL_p17.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/EARTH_129061_PANEL_p17.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/EARTH_129061_PANEL_p17.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "EARTH_129061_PANEL"
     },
     {
       "beat": 58,
@@ -1612,7 +1970,7 @@
       "page": 18,
       "panel_region": "HOODED_FIGURE_CHILD_PANEL — Glowing hooded figure meeting a frightened child in the woods and touching the child's head",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_058.mp3",
       "visual": {
         "kind": "comic",
@@ -1621,10 +1979,17 @@
         "region": "HOODED_FIGURE_CHILD_PANEL — Glowing hooded figure meeting a frightened child in the woods and touching the child's head",
         "panel": "HOODED_FIGURE_CHILD_PANEL — Glowing hooded figure meeting a frightened child in the woods and touching the child's head",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/HOODED_FIGURE_CHILD_PANEL_p18.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/HOODED_FIGURE_CHILD_PANEL_p18.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/HOODED_FIGURE_CHILD_PANEL_p18.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/HOODED_FIGURE_CHILD_PANEL_p18.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "HOODED_FIGURE_CHILD_PANEL"
     },
     {
       "beat": 59,
@@ -1639,7 +2004,7 @@
       "page": 19,
       "panel_region": "BLACK_SWANS_GATHER_PANEL — Women in pale bodysuits, the Black Swans, gathering in a great hall; Doom grappling",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_059.mp3",
       "visual": {
         "kind": "comic",
@@ -1648,10 +2013,17 @@
         "region": "BLACK_SWANS_GATHER_PANEL — Women in pale bodysuits, the Black Swans, gathering in a great hall; Doom grappling",
         "panel": "BLACK_SWANS_GATHER_PANEL — Women in pale bodysuits, the Black Swans, gathering in a great hall; Doom grappling",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/BLACK_SWANS_GATHER_PANEL_p19.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/BLACK_SWANS_GATHER_PANEL_p19.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/BLACK_SWANS_GATHER_PANEL_p19.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/BLACK_SWANS_GATHER_PANEL_p19.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "BLACK_SWANS_GATHER_PANEL"
     },
     {
       "beat": 60,
@@ -1666,7 +2038,7 @@
       "page": 20,
       "panel_region": "DARK_FIGURE_PANEL — Dark armored figure with glowing red eyes; towering dark figure with a spiky headdress above a hooded figure",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_060.mp3",
       "visual": {
         "kind": "comic",
@@ -1675,10 +2047,17 @@
         "region": "DARK_FIGURE_PANEL — Dark armored figure with glowing red eyes; towering dark figure with a spiky headdress above a hooded figure",
         "panel": "DARK_FIGURE_PANEL — Dark armored figure with glowing red eyes; towering dark figure with a spiky headdress above a hooded figure",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/DARK_FIGURE_PANEL_p20.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/DARK_FIGURE_PANEL_p20.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/DARK_FIGURE_PANEL_p20.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/DARK_FIGURE_PANEL_p20.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "DARK_FIGURE_PANEL"
     },
     {
       "beat": 61,
@@ -1693,7 +2072,7 @@
       "page": 21,
       "panel_region": "STRANGE_WAITS_PANEL — Doom, concerned Doctor Strange, and Molecule Man in a dark chamber",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_061.mp3",
       "visual": {
         "kind": "comic",
@@ -1702,10 +2081,17 @@
         "region": "STRANGE_WAITS_PANEL — Doom, concerned Doctor Strange, and Molecule Man in a dark chamber",
         "panel": "STRANGE_WAITS_PANEL — Doom, concerned Doctor Strange, and Molecule Man in a dark chamber",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_WAITS_PANEL_p21.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_WAITS_PANEL_p21.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_WAITS_PANEL_p21.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_WAITS_PANEL_p21.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "STRANGE_WAITS_PANEL"
     },
     {
       "beat": 62,
@@ -1720,7 +2106,7 @@
       "page": 22,
       "panel_region": "DOOM_KEEPS_SECRETS_PANEL — Doom's mask; hunched and wrapped figures among ruins; women facing white light",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_062.mp3",
       "visual": {
         "kind": "comic",
@@ -1729,10 +2115,17 @@
         "region": "DOOM_KEEPS_SECRETS_PANEL — Doom's mask; hunched and wrapped figures among ruins; women facing white light",
         "panel": "DOOM_KEEPS_SECRETS_PANEL — Doom's mask; hunched and wrapped figures among ruins; women facing white light",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/DOOM_KEEPS_SECRETS_PANEL_p22.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/DOOM_KEEPS_SECRETS_PANEL_p22.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/DOOM_KEEPS_SECRETS_PANEL_p22.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/DOOM_KEEPS_SECRETS_PANEL_p22.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "DOOM_KEEPS_SECRETS_PANEL"
     },
     {
       "beat": 63,
@@ -1747,7 +2140,7 @@
       "page": 23,
       "panel_region": "STRANGE_ASKS_WHAT_HAPPENED_PANEL — Monstrous red-eyed figures in a line; white-haired woman lying on red; Strange questioning Doom",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_063.mp3",
       "visual": {
         "kind": "comic",
@@ -1756,10 +2149,17 @@
         "region": "STRANGE_ASKS_WHAT_HAPPENED_PANEL — Monstrous red-eyed figures in a line; white-haired woman lying on red; Strange questioning Doom",
         "panel": "STRANGE_ASKS_WHAT_HAPPENED_PANEL — Monstrous red-eyed figures in a line; white-haired woman lying on red; Strange questioning Doom",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_ASKS_WHAT_HAPPENED_PANEL_p23.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_ASKS_WHAT_HAPPENED_PANEL_p23.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_ASKS_WHAT_HAPPENED_PANEL_p23.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_ASKS_WHAT_HAPPENED_PANEL_p23.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "STRANGE_ASKS_WHAT_HAPPENED_PANEL"
     },
     {
       "beat": 64,
@@ -1774,7 +2174,7 @@
       "page": 24,
       "panel_region": "THREE_LOOK_DOWN_SHAFT_PANEL — Doom facing Strange; Doom and Molecule Man walking through purple smoke; all three looking down a shaft",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_064.mp3",
       "visual": {
         "kind": "comic",
@@ -1783,10 +2183,17 @@
         "region": "THREE_LOOK_DOWN_SHAFT_PANEL — Doom facing Strange; Doom and Molecule Man walking through purple smoke; all three looking down a shaft",
         "panel": "THREE_LOOK_DOWN_SHAFT_PANEL — Doom facing Strange; Doom and Molecule Man walking through purple smoke; all three looking down a shaft",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/THREE_LOOK_DOWN_SHAFT_PANEL_p24.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/THREE_LOOK_DOWN_SHAFT_PANEL_p24.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/THREE_LOOK_DOWN_SHAFT_PANEL_p24.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/THREE_LOOK_DOWN_SHAFT_PANEL_p24.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "THREE_LOOK_DOWN_SHAFT_PANEL"
     },
     {
       "beat": 65,
@@ -1811,10 +2218,16 @@
         "panel": "DOOM_ANSWERS_STRANGE_PANEL — Angry Strange, Doom answering, Molecule Man; all three on a flying platform",
         "framing": "panel_crop",
         "asset_path": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_HEARS_PLAN_PANEL_p25.webp",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_HEARS_PLAN_PANEL_p25.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
       "asset_path": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_HEARS_PLAN_PANEL_p25.webp",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_HEARS_PLAN_PANEL_p25.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "DOOM_ANSWERS_STRANGE_PANEL"
     },
     {
       "beat": 66,
@@ -1829,7 +2242,7 @@
       "page": 26,
       "panel_region": "STRUCTURE_SPLITS_PANEL — Flying platform approaching a dark structure in a pink-purple vortex; structure splitting around white light",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_066.mp3",
       "visual": {
         "kind": "comic",
@@ -1838,10 +2251,17 @@
         "region": "STRUCTURE_SPLITS_PANEL — Flying platform approaching a dark structure in a pink-purple vortex; structure splitting around white light",
         "panel": "STRUCTURE_SPLITS_PANEL — Flying platform approaching a dark structure in a pink-purple vortex; structure splitting around white light",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/STRUCTURE_SPLITS_PANEL_p26.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/STRUCTURE_SPLITS_PANEL_p26.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/STRUCTURE_SPLITS_PANEL_p26.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/STRUCTURE_SPLITS_PANEL_p26.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "STRUCTURE_SPLITS_PANEL"
     },
     {
       "beat": 67,
@@ -1856,7 +2276,7 @@
       "page": 27,
       "panel_region": "STRANGE_FALLS_PANEL — Mjolnir among floating rocks; Strange falling from a pillar beside Molecule Man and Doom; Strange engulfed in light",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_067.mp3",
       "visual": {
         "kind": "comic",
@@ -1865,10 +2285,17 @@
         "region": "STRANGE_FALLS_PANEL — Mjolnir among floating rocks; Strange falling from a pillar beside Molecule Man and Doom; Strange engulfed in light",
         "panel": "STRANGE_FALLS_PANEL — Mjolnir among floating rocks; Strange falling from a pillar beside Molecule Man and Doom; Strange engulfed in light",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_FALLS_PANEL_p27.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_FALLS_PANEL_p27.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_FALLS_PANEL_p27.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/STRANGE_FALLS_PANEL_p27.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "STRANGE_FALLS_PANEL"
     },
     {
       "beat": 68,
@@ -1883,7 +2310,7 @@
       "page": 28,
       "panel_region": "BEYONDERS_LIGHT_PANEL — Tiny red silhouette facing a towering burst of white and blue light; Doom's close-up below",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_068.mp3",
       "visual": {
         "kind": "comic",
@@ -1892,10 +2319,17 @@
         "region": "BEYONDERS_LIGHT_PANEL — Tiny red silhouette facing a towering burst of white and blue light; Doom's close-up below",
         "panel": "BEYONDERS_LIGHT_PANEL — Tiny red silhouette facing a towering burst of white and blue light; Doom's close-up below",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/BEYONDERS_LIGHT_PANEL_p28.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/BEYONDERS_LIGHT_PANEL_p28.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/BEYONDERS_LIGHT_PANEL_p28.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/BEYONDERS_LIGHT_PANEL_p28.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "BEYONDERS_LIGHT_PANEL"
     },
     {
       "beat": 69,
@@ -1908,21 +2342,29 @@
       "word_count": 20,
       "issue": "New Avengers (2013) #33",
       "page": 30,
-      "panel_region": "THREE_BEFORE_VORTEX_PANEL — Strange, Molecule Man, and Doom on a floating platform facing a vortex and a bright white rupture",
-      "framing": "panel_crop",
-      "capture_needed": true,
+      "panel_region": "THREE_BEFORE_VORTEX_PANEL — Full landscape spread: Strange, Molecule Man, and Doom on a floating platform facing a vortex and a bright white rupture",
+      "framing": "full_page",
+      "capture_needed": false,
       "tts_audio": "audio/beat_069.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #33",
         "page": 30,
-        "region": "THREE_BEFORE_VORTEX_PANEL — Strange, Molecule Man, and Doom on a floating platform facing a vortex and a bright white rupture",
-        "panel": "THREE_BEFORE_VORTEX_PANEL — Strange, Molecule Man, and Doom on a floating platform facing a vortex and a bright white rupture",
-        "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "region": "THREE_BEFORE_VORTEX_PANEL — Full landscape spread: Strange, Molecule Man, and Doom on a floating platform facing a vortex and a bright white rupture",
+        "panel": "THREE_BEFORE_VORTEX_PANEL — Full landscape spread: Strange, Molecule Man, and Doom on a floating platform facing a vortex and a bright white rupture",
+        "framing": "full_page",
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/THREE_BEFORE_VORTEX_PANEL_p30.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/THREE_BEFORE_VORTEX_PANEL_p30.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/THREE_BEFORE_VORTEX_PANEL_p30.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/THREE_BEFORE_VORTEX_PANEL_p30.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "THREE_BEFORE_VORTEX_PANEL",
+      "panel_hint": "Full landscape spread: Strange, Molecule Man, and Doom on a floating platform facing a vortex and a bright white rupture"
     },
     {
       "beat": 70,
@@ -1937,7 +2379,7 @@
       "page": 31,
       "panel_region": "DAMN_THE_GODS_PANEL — Purple vortex pushing a rectangular structure into a white burst; three dark figures with glowing eyes",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_070.mp3",
       "visual": {
         "kind": "comic",
@@ -1946,10 +2388,17 @@
         "region": "DAMN_THE_GODS_PANEL — Purple vortex pushing a rectangular structure into a white burst; three dark figures with glowing eyes",
         "panel": "DAMN_THE_GODS_PANEL — Purple vortex pushing a rectangular structure into a white burst; three dark figures with glowing eyes",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/DAMN_THE_GODS_PANEL_p31.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/DAMN_THE_GODS_PANEL_p31.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/DAMN_THE_GODS_PANEL_p31.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/DAMN_THE_GODS_PANEL_p31.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "DAMN_THE_GODS_PANEL"
     },
     {
       "beat": 71,
@@ -1964,7 +2413,7 @@
       "page": 32,
       "panel_region": "FINAL_EXPLOSION_PANEL — Strange, Molecule Man, and Doom leaning forward wide-eyed; huge pink, white, and purple explosion",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_071.mp3",
       "visual": {
         "kind": "comic",
@@ -1973,10 +2422,17 @@
         "region": "FINAL_EXPLOSION_PANEL — Strange, Molecule Man, and Doom leaning forward wide-eyed; huge pink, white, and purple explosion",
         "panel": "FINAL_EXPLOSION_PANEL — Strange, Molecule Man, and Doom leaning forward wide-eyed; huge pink, white, and purple explosion",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/FINAL_EXPLOSION_PANEL_p32.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/FINAL_EXPLOSION_PANEL_p32.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/FINAL_EXPLOSION_PANEL_p32.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/FINAL_EXPLOSION_PANEL_p32.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "FINAL_EXPLOSION_PANEL"
     },
     {
       "beat": 72,
@@ -1991,7 +2447,7 @@
       "page": 33,
       "panel_region": "AFTER_EXPLOSION_WHITE_PANEL — Strange shielding himself from light; Molecule Man staring; Doom's eyes; blank white final panel",
       "framing": "panel_crop",
-      "capture_needed": true,
+      "capture_needed": false,
       "tts_audio": "audio/beat_072.mp3",
       "visual": {
         "kind": "comic",
@@ -2000,10 +2456,17 @@
         "region": "AFTER_EXPLOSION_WHITE_PANEL — Strange shielding himself from light; Molecule Man staring; Doom's eyes; blank white final panel",
         "panel": "AFTER_EXPLOSION_WHITE_PANEL — Strange shielding himself from light; Molecule Man staring; Doom's eyes; blank white final panel",
         "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
+        "asset_path": "../ep01_doom/pages/new-avengers-2013-033/AFTER_EXPLOSION_WHITE_PANEL_p33.webp",
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/new-avengers-2013-033/AFTER_EXPLOSION_WHITE_PANEL_p33.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838"
       },
-      "asset_path": null
+      "asset_path": "../ep01_doom/pages/new-avengers-2013-033/AFTER_EXPLOSION_WHITE_PANEL_p33.webp",
+      "file": "../ep01_doom/pages/new-avengers-2013-033/AFTER_EXPLOSION_WHITE_PANEL_p33.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/11838",
+      "match_confidence": "high",
+      "panel_tag": "AFTER_EXPLOSION_WHITE_PANEL"
     },
     {
       "beat": 73,
@@ -2028,10 +2491,16 @@
         "panel": "WHITE_LIGHT_ENGULFS_PANEL — White light engulfing Doom, Molecule Man, and Doctor Strange; close-up of Doom shielding his face",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_02.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_02.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_02.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_02.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "WHITE_LIGHT_ENGULFS_PANEL"
     },
     {
       "beat": 74,
@@ -2056,10 +2525,16 @@
         "panel": "PLATFORM_UNDER_LIGHT_PANEL — Three small figures on a flying platform beneath a huge dark blue sky with glowing white and purple clouds",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_03.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_03.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_03.png",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_03.png",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "PLATFORM_UNDER_LIGHT_PANEL"
     },
     {
       "beat": 75,
@@ -2084,10 +2559,17 @@
         "panel": "MIDDLE_PANEL — Doom, Doctor Strange, and Molecule Man stepping into the white void before the Beyonders",
         "framing": "pan",
         "asset_path": "../../secret-wars-2015-issue05/pages/page_15.webp",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue05/pages/page_15.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12482"
       },
       "asset_path": "../../secret-wars-2015-issue05/pages/page_15.webp",
-      "source_beat": "b120"
+      "source_beat": "b120",
+      "file": "../../secret-wars-2015-issue05/pages/page_15.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12482",
+      "match_confidence": "high",
+      "panel_tag": "MIDDLE_PANEL"
     },
     {
       "beat": 76,
@@ -2112,10 +2594,17 @@
         "panel": "BOTTOM_PANEL — The Beyonders looming over Doom as Doom answers with his own name",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue05/pages/page_15.webp",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue05/pages/page_15.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12482"
       },
       "asset_path": "../../secret-wars-2015-issue05/pages/page_15.webp",
-      "source_beat": "b121"
+      "source_beat": "b121",
+      "file": "../../secret-wars-2015-issue05/pages/page_15.webp",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12482",
+      "match_confidence": "high",
+      "panel_tag": "BOTTOM_PANEL"
     },
     {
       "beat": 77,
@@ -2140,10 +2629,17 @@
         "panel": "BOTTOM_PANEL — Close-up of Doom's eyes behind his mask as he answers the Beyonders: I. DOOM.",
         "framing": "zoom",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_04.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_04.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_04.png",
-      "source_beat": "b122"
+      "source_beat": "b122",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_04.png",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "BOTTOM_PANEL"
     },
     {
       "beat": 78,
@@ -2168,10 +2664,17 @@
         "panel": "TOP_PANEL — Doom standing at the front with Doctor Strange and Owen Reece before the Beyonders",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_04.png",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_04.png",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474"
       },
       "asset_path": "../../secret-wars-2015-issue01/panels/raw_pages/page_04.png",
-      "source_beat": "b123"
+      "source_beat": "b123",
+      "file": "../../secret-wars-2015-issue01/panels/raw_pages/page_04.png",
+      "capture_status": "CAPTURED_ON_BOX",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/12474",
+      "match_confidence": "high",
+      "panel_tag": "TOP_PANEL"
     },
     {
       "beat": 79,
@@ -2196,10 +2699,16 @@
         "panel": "WANDA_WEDDING_DOOM_PANEL — Upper portion, Doom between two Doombots, announcing himself as Wanda's betrothed",
         "framing": "panel_crop",
         "asset_path": "../ep01_doom/pages/avengers-the-childrens-crusade-2010-03/WANDA_WEDDING_DOOM_PANEL_p23.webp",
-        "capture_needed": false
+        "capture_needed": false,
+        "file": "../ep01_doom/pages/avengers-the-childrens-crusade-2010-03/WANDA_WEDDING_DOOM_PANEL_p23.webp",
+        "viewer_url": "https://www.marvelcomicsapp.com/viewer/15010"
       },
       "asset_path": "../ep01_doom/pages/avengers-the-childrens-crusade-2010-03/WANDA_WEDDING_DOOM_PANEL_p23.webp",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "file": "../ep01_doom/pages/avengers-the-childrens-crusade-2010-03/WANDA_WEDDING_DOOM_PANEL_p23.webp",
+      "viewer_url": "https://www.marvelcomicsapp.com/viewer/15010",
+      "match_confidence": "high",
+      "panel_tag": "WANDA_WEDDING_DOOM_PANEL"
     }
   ]
 }
