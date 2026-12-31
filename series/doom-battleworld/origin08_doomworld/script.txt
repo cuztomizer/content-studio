@@ -166,7 +166,7 @@ Doom sits enthroned at the top of a long staircase while creatures bow below and
 [BEAT 047 | Fantastic Four (1961) #611 | PAGE 11 | OLDER_VALERIA_PANEL — Reed, Sue, Valeria, and Nathaniel Richards stand before a glowing portal in the snowy ruins | FRAMING panel_crop | ON_BOX]
 Reed, Sue, Valeria, and Nathaniel Richards meet at a glowing portal in the snow. Sue wants proof that Doom survived, and Nathaniel says he gave himself up for them and that Valeria understands why. Reed tells the group to move, and they head for the portal.
 
-[BEAT 048 | Fantastic Four (1961) #611 | PAGE 15 | Close-up of Doom's cracked mask and battered armor | FRAMING pan | ON_BOX]
+[BEAT 048 | Fantastic Four (1961) #611 | PAGE 15 | DOOMWORLD_REVOLT_PANEL — Close-up of Doom's cracked mask and battered armor | FRAMING pan | ON_BOX]
 A close view shows Doom's cracked mask and battered armor after his defeat.
 
 [BEAT 049 | Fantastic Four (1961) #611 | PAGE 15 | DOOMWORLD_PRIESTS_PANEL — Close-up of Doom's cracked mask as his captors ask if he will beg | FRAMING panel_crop | ON_BOX]
