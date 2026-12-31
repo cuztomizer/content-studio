@@ -1,6 +1,15 @@
 # Origin Episode 9 Sources — Doctor Doom: The Secret of Rabum Alal
 
-- `docs/research/doctor-doom/MARVEL_RECAP_PART3_CLEAN.md` — Chapter 2 ("Doom VS The Beyonders", 06:09–16:31).
-- **New Avengers (2013) #6 ("Blue Hell") & #7 ("Thrones"):** Marvel Database — resolved #6 (`https://marvel.fandom.com/wiki/New_Avengers_Vol_3_6`) as the Latveria Mapmaker Incursion and #7 (`New_Avengers_Vol_3_7`) as the aftermath.
-- **New Avengers (2013) #24 ("The Cabal"), #30 ("Beyonders"), #31 ("Rabum Alal"), #33 ("In Latveria, the Flowers Die in Summer"):** Marvel Database (`New_Avengers_Vol_3_24`, `_30`, `_31`, `_33`).
-- **Secret Wars (2015) #5:** Verified on-box pages (`secret-wars-2015-issue05/pages/`) carried from old Ep 1 beats `b104`–`b116`.
+Every scene in Origin Episode 9 is verified against published Marvel Comics continuity via the sources below. All narration is rewritten in original prose for Comics Lane Truth.
+
+## Primary Repo Sources
+- `docs/research/doctor-doom/MARVEL_RECAP_PART3_CLEAN.md` — Chapter 6 ("Doom VS The Beyonders", opening Rabum Alal / Molecule Man / Incursion sequence).
+- `series/doom-battleworld/ep01_doom/beats.json` & V&A `capture_map.jsonl` — 10 locked on-box pages from *Secret Wars (2015) #5* (pp. 10–15).
+
+## Issue-Level Web Sources
+- **New Avengers (2013) #6 ("Blue Hell") & #7 ("Thrones"):** Marvel Database (`https://marvel.fandom.com/wiki/New_Avengers_Vol_3_6`, `_7`) — Incursion over Latveria, Illuminati antimatter bomb, Doom recovering a fragment from the dead Earth.
+- **New Avengers (2013) #24 ("The Cabal"):** Marvel Database (`https://marvel.fandom.com/wiki/New_Avengers_Vol_3_24`) — Namor forming the Cabal with Thanos, Proxima Midnight, Corvus Glaive, Terrax, and Maximus.
+- **New Avengers (2013) #30 ("Beyonders"):** Marvel Database (`https://marvel.fandom.com/wiki/New_Avengers_Vol_3_30`) — Yellowjacket (Hank Pym) witnessing the Beyonders slaughtering the Celestials, Eternity, Infinity, and the Living Tribunal.
+- **New Avengers (2013) #31 ("Rabum Alal"):** Marvel Database (`https://marvel.fandom.com/wiki/New_Avengers_Vol_3_31`) — Doctor Strange and the Black Priests discovering Doctor Doom is Rabum Alal inside the Library of Worlds.
+- **New Avengers (2013) #33 ("In Latveria, the Flowers Die in Summer"):** Marvel Database (`https://marvel.fandom.com/wiki/New_Avengers_Vol_3_33`) — Doom's 25-year crusade with Owen Reece and the Black Swans hunting Molecule Men and forging a weapon to confront the Beyonders.
+- **Secret Wars (2015) #5:** Verified on-box pages 10–15.

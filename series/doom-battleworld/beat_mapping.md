@@ -108,19 +108,19 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b101 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | TBD_PAGE_PASS | Origin Episode 8 | b032 | kept unchanged |
 | b102 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | TBD_PAGE_PASS | Origin Episode 8 | b035 | kept unchanged |
 | b103 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | TBD_PAGE_PASS | Origin Episode 8 | b041 | kept unchanged |
-| b104 | Chapter 11: Doomworld and the Incursions | New Avengers (2013) #31 | TBD_PAGE_PASS | Origin Episode 9 | b002 | kept unchanged |
-| b105 | Chapter 11: Doomworld and the Incursions | New Avengers (2013) #31 | TBD_PAGE_PASS | Origin Episode 9 | b012 | kept unchanged |
-| b106 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 10 | Origin Episode 9 | b006 | kept unchanged |
-| b107 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 11 | Origin Episode 9 | b007 | kept unchanged |
-| b108 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 12 | Origin Episode 9 | b008 | kept unchanged |
-| b109 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b009 | kept unchanged |
-| b110 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b010 | kept unchanged |
-| b111 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b011 | kept unchanged |
-| b112 | Chapter 12: Rabum Alal and the Beyonders | New Avengers (2013) #33 | TBD_PAGE_PASS | Origin Episode 9 | b013 | kept unchanged |
-| b113 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 14 | Origin Episode 9 | b015 | kept unchanged |
-| b114 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 14 | Origin Episode 9 | b016 | kept unchanged |
-| b115 | Chapter 12: Rabum Alal and the Beyonders | New Avengers (2013) #33 | TBD_PAGE_PASS | Origin Episode 9 | b020 | kept unchanged |
-| b116 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 15 | Origin Episode 9 | b022 | kept unchanged |
+| b104 | Chapter 11: Doomworld and the Incursions | New Avengers (2013) #31 | TBD_PAGE_PASS | Origin Episode 9 | b003 | kept unchanged |
+| b105 | Chapter 11: Doomworld and the Incursions | New Avengers (2013) #31 | TBD_PAGE_PASS | Origin Episode 9 | b021 | kept unchanged |
+| b106 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 10 | Origin Episode 9 | b011 | kept unchanged |
+| b107 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 11 | Origin Episode 9 | b012 | kept unchanged |
+| b108 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 12 | Origin Episode 9 | b013 | kept unchanged |
+| b109 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b014 | kept unchanged |
+| b110 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b015 | kept unchanged |
+| b111 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b016 | kept unchanged |
+| b112 | Chapter 12: Rabum Alal and the Beyonders | New Avengers (2013) #33 | TBD_PAGE_PASS | Origin Episode 9 | b023 | kept unchanged |
+| b113 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 14 | Origin Episode 9 | b026 | kept unchanged |
+| b114 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 14 | Origin Episode 9 | b027 | kept unchanged |
+| b115 | Chapter 12: Rabum Alal and the Beyonders | New Avengers (2013) #33 | TBD_PAGE_PASS | Origin Episode 9 | b029 | kept unchanged |
+| b116 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 15 | Origin Episode 9 | b031 | kept unchanged |
 | b117 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 11 | Origin Episode 10 (origin finale) | b001 | kept unchanged |
 | b118 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 35 | Origin Episode 10 (origin finale) | b004 | kept unchanged |
 | b119 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 35 | Origin Episode 10 (origin finale) | b005 | kept unchanged |
