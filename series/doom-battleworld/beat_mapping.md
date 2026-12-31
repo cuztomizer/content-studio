@@ -89,7 +89,7 @@ Old source: `ep01_doom/beats.json` (124 beats). **123 of 124** old beats are car
 | b082 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1998) #67 | 23 | Origin Episode 7 | b013 | on-box page locked from V&A capture_map.jsonl (p. 23) |
 | b083 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #500 | 35 | Origin Episode 7 | b024 | on-box page locked from V&A capture_map.jsonl (p. 35) |
 | b084 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #500 | 38 | Origin Episode 7 | b030 | on-box page locked from V&A capture_map.jsonl (p. 38) |
-| b085 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #611 | 21 | Origin Episode 8 | b061 | unavailable original scene; replaced with later Doom and Valeria scene from Fantastic Four (1961) #611 p. 21 (on box) |
+| b085 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #611 | 21 | Origin Episode 8 | b053 | unavailable original scene; replaced with later Doom and Valeria scene from Fantastic Four (1961) #611 p. 21 (on box) |
 | b086 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #2 | 24 | Episode 11 (Side Quest) | b013 | on-box page locked from V&A capture_map.jsonl (p. 24) |
 | b087 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #3 | 23 | Episode 11 (Side Quest) | b018 | on-box page locked from V&A capture_map.jsonl (p. 23) |
 | b088 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #4 | 14 | Episode 11 (Side Quest) | b026 | on-box page locked from V&A capture_map.jsonl (p. 14) |
@@ -104,10 +104,10 @@ Old source: `ep01_doom/beats.json` (124 beats). **123 of 124** old beats are car
 | b097 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #8 | 20 | Episode 11 (Side Quest) | b064 | on-box page locked from V&A capture_map.jsonl (p. 20) |
 | b098 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #600 | 12 | Origin Episode 8 | dropped | removed from Chapter 7 because Fantastic Four (1961) #600 p. 12, Kristoff on the throne at Castle Doom, sat between the dungeon and the rescue; page shows Kristoff, not Doom's damaged mind |
 | b099 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #258 | 12 | Origin Episode 8 | b019 | unavailable original scene; rewritten for Fantastic Four (1961) #258 p. 12 (on box) |
-| b100 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 3 | Origin Episode 8 | b049 | legacy recapture locked to Fantastic Four (1961) #611 p. 3 |
-| b101 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 5 | Origin Episode 8 | b052 | on-box page locked from V&A capture_map.jsonl (p. 5) |
-| b102 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 15 | Origin Episode 8 | b055 | on-box page locked from V&A capture_map.jsonl (p. 15) |
-| b103 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 21 | Origin Episode 8 | b062 | on-box page locked from V&A capture_map.jsonl (p. 21) |
+| b100 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 3 | Origin Episode 8 | b041 | legacy recapture locked to Fantastic Four (1961) #611 p. 3 |
+| b101 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 5 | Origin Episode 8 | b045 | on-box page locked from V&A capture_map.jsonl (p. 5) |
+| b102 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 15 | Origin Episode 8 | b048 | on-box page locked from V&A capture_map.jsonl (p. 15) |
+| b103 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 21 | Origin Episode 8 | b054 | on-box page locked from V&A capture_map.jsonl (p. 21) |
 | b104 | Chapter 11: Doomworld and the Incursions | New Avengers (2013) #6 | 14 | Origin Episode 9 | b003 | unavailable original scene; replaced with earlier Incursion from New Avengers (2013) #6 p. 14 (capture needed) |
 | b105 | Chapter 11: Doomworld and the Incursions | New Avengers (2013) #31 | 22 | Origin Episode 9 | b096 | New Avengers (2013) #31 p. 22 full-page reveal; existing on-box capture retained |
 | b106 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 10 | Origin Episode 9 | b044 | kept unchanged |
