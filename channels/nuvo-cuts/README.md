@@ -13,3 +13,4 @@
 - Style Guide: [STYLE_GUIDE.md](STYLE_GUIDE.md)
 - Runbook: [RUNBOOK.md](RUNBOOK.md)
 - Machine config: [channel.json](channel.json)
+- Research: [MationMan082 channel study](REFERENCE/MATIONMAN082_STUDY.md) — public-data analysis and proposed tests for Nuvo's comedic chibi explainers; existing channel rules still apply.
