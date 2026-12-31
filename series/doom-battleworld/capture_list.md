@@ -330,12 +330,6 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #572
   - **Origin Episode 7, Beat 038** (Handoff to Origin Episode 8) — new: COUNCIL_OF_REEDS_PANEL — Alternate Reed Richards surrounding a fallen Doctor Doom — framing: zoom — page: TBD_PAGE_PASS
 
-## 58. Fantastic Four (1961) #59 (1 beat)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #59
-
-## 60. Fantastic Four (1961) #60 (4 beats)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #60
-
 ## 61. Fantastic Four (1961) #600 (1 beat)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #600
   - **Origin Episode 7, Beat 037** (Chapter 5: The Hammer Falls — Escaping Hell) — new: YOUNG_VALERIA_PANEL — Young Valeria Richards — framing: panel_crop — page: TBD_PAGE_PASS
@@ -447,27 +441,6 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 5, Beat 078** (Chapter 6: The Price of a Free World) — new: DOOM_LETS_PRISM_FALL_PANEL — Doctor Doom standing calmly with folded arms as the Psycho-Prism shatters in blinding light — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 080** (Chapter 6: The Price of a Free World) — new: AVENGERS_DOUBT_PANEL — Captain America and the Avengers staring grimly at news reports of wars and riots resuming across Earth — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 081** (Chapter 6: The Price of a Free World) — new: DOOM_ALONE_PANEL — Doom alone after the fall of his empire — framing: zoom — page: TBD_PAGE_PASS
-
-## 83. Marvel Super Heroes Secret Wars (1984) #1 (3 beats)
-- **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #1
-
-## 84. Marvel Super Heroes Secret Wars (1984) #10 (11 beats)
-- **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #10
-
-## 85. Marvel Super Heroes Secret Wars (1984) #11 (5 beats)
-- **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #11
-
-## 86. Marvel Super Heroes Secret Wars (1984) #12 (4 beats)
-- **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #12
-
-## 87. Marvel Super Heroes Secret Wars (1984) #2 (1 beat)
-- **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #2
-
-## 88. Marvel Super Heroes Secret Wars (1984) #4 (1 beat)
-- **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #4
-
-## 89. Marvel Super Heroes Secret Wars (1984) #7 (1 beat)
-- **Search on marvelcomicsapp.com:** Marvel Super Heroes Secret Wars (1984) #7
 
 ## 90. Mighty Avengers (2007) #10 (4 beats)
 - **Search on marvelcomicsapp.com:** Mighty Avengers (2007) #10

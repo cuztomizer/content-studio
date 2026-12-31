@@ -1,5 +1,5 @@
 # Origin Episode 6 — Doctor Doom: The First Godhood
-# Status: fully narrated | Beats: 51 | Words: 1537 | Est: 10.2 min @ 150 wpm
+# Status: fully narrated | Beats: 51 | Words: 1528 | Est: 10.2 min @ 150 wpm
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -35,7 +35,7 @@ Doom pulled Ben Grimm through the Baxter Building wall and out into the air. Ben
 Doctor Doom stood over the defeated Fantastic Four. He said he had meant to wipe them out, but had chosen a greater revenge: leaving them alive in helplessness, so powerless that they no longer mattered.
 
 [BEAT 009 | Fantastic Four (1961) #58 | PAGE 21 | DOOM_ON_BOARD_PANEL — Doom flies away on the Silver Surfer's board. | FRAMING pan | ON_BOX]
-Doom flew away on the Silver Surfer's board and told the Fantastic Four they were beneath his notice, not worth destroying. Reed said that if they were letting him go, then Doom had been right. Sue answered that they were defeated.
+Doom flew away on the Silver Surfer's board and told the Fantastic Four they were beneath his notice, not worth destroying. Sue realized that letting him go meant Doom had been right and they were beaten. Reed agreed.
 
 [BEAT 010 | Fantastic Four (1961) #59 | PAGE 5 | EARTH_PANIC_PANEL — Military planes encounter Doom's corrosive cloud while Doom boasts that he is master of the world. Partial match: Doom is shown watching from his castle observatory. | FRAMING pan | ON_BOX]
 A corrosive cloud appeared in a clear sky and ate through the metal of the attacking bombers, and the pilots bailed out by parachute. Watching from his castle observatory, Doom called the cloud a perfect defense against air attack and declared himself master of the world.
@@ -68,13 +68,13 @@ In nineteen eighty-four's original Secret Wars, a cosmic entity called the Beyon
 A blazing rift opened above the assembled fighters on Battleworld.
 
 [BEAT 019 | Marvel Super Heroes Secret Wars (1984) #1 | PAGE 11 | DOOM_EYES_BEYONDER_PANEL — Doom looks upward alongside other villains as the Beyonder speaks through the rift. Partial match: Doom shares the panel with others. | FRAMING zoom | ON_BOX]
-Doom stood among the other villains and looked upward through the rift.
+Among the other villains, Doom turned his gaze up toward the rift.
 
 [BEAT 020 | Marvel Super Heroes Secret Wars (1984) #1 | PAGE 19 | VILLAINS_BRAWL_PANEL — Inside the citadel, the villains welcome Doctor Doom and say they have been waiting for him to lead them; lower panels show villains arguing and fighting. | FRAMING pan | ON_BOX]
 Inside the villains' citadel, the gathered villains welcomed Doctor Doom and said they had been waiting for him to lead them. Doom looked over the fortress weaponry while they offered him that leadership.
 
 [BEAT 021 | Marvel Super Heroes Secret Wars (1984) #1 | PAGE 20 | GODS_ARE_INSECTS_PANEL — Doom blasts the villains aside, boards an alien vessel, and leaves while Kang watches him go. | FRAMING panel_crop | ON_BOX]
-Doom blasted the villains aside and called them fools. He said he had to seek out his most hated enemy and take counsel with him, then left in an alien vessel while Kang watched him go.
+Doom drove the bickering villains back with a blast and dismissed them as fools. He declared he would go to his greatest enemy for counsel, then departed in an alien craft as Kang looked on.
 
 [BEAT 022 | Marvel Super Heroes Secret Wars (1984) #1 | PAGE 21 | KANG_SHOOTS_DOOM_PANEL — Kang firing on Doom's jet and blasting it out of the sky | FRAMING zoom | ON_BOX]
 Kang the Conqueror fired on Doom's craft and blasted it out of the sky. He said he would not let Doom betray them, and the ship burst above the mountains of Battleworld.
@@ -116,7 +116,7 @@ The heroes moved to attack, but Doom stopped them and shrank back to human size.
 ## Chapter 5: The First Godhood and Klaw's Whisper
 
 [BEAT 033 | Marvel Super Heroes Secret Wars (1984) #11 | PAGE 2 | Title splash: unmasked Doom holds his mask, shows his restored face, and says he could destroy them all with a thought. | FRAMING zoom | ON_BOX]
-Unmasked, Doctor Doom held his removed mask and showed his restored face. He said the Beyonder was dead and the power was now his, and that he could destroy them all with but a thought.
+His mask in hand, Doom revealed a healed face. The Beyonder was gone, he announced, the power belonged to him, and one thought from him could wipe them all out.
 
 [BEAT 034 | Marvel Super Heroes Secret Wars (1984) #11 | PAGE 6 | Doom removes the Molecule Man's mental block, and the Molecule Man finds he can control organic matter. | FRAMING panel_crop | ON_BOX]
 In a surreal cosmic space, Doom showed the Molecule Man the foundations of reality and removed the mental block that had held him back. The Molecule Man realized he could control organic matter, and Doom flew away.
