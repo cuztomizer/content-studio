@@ -22,3 +22,7 @@ The page logs for Fantastic Four #600 and #611 have not arrived. Existing final-
 
 ## Avoided Overlap
 Valeria's birth and naming remain in Origin Episode 7. Kristoff's adoption and the transfer of Doom's memories into him are already covered by Origin Episode 5 and retained old Episode 8 b016, so FF (2011) #2, page 16 uses only the present-day bottom panel.
+
+## Chapter 7 lock
+- Used page_reads/fantastic_four_1998_600.md and fantastic_four_1998_611.md.
+- Celestial confrontation beats remain unpinned.

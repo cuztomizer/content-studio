@@ -1,13 +1,13 @@
 # Origin Episode 8 Metadata — Doctor Doom & Valeria: Doomworld
 
 - **Series:** Doom & Battleworld: The Complete Saga
-- **Status:** partially narrated — final chapter pending FF #600 and #611
+- **Status:** partially narrated — Chapter 7 celestial scenes still need capture
 - **YouTube Title (EN):** Doctor Doom & Valeria: Doomworld *(32 chars — ≤ 40 lock, zero hashtags)*
 - **YouTube Title (ES — Multiverso):** Doctor Doom y Valeria: Doomworld *(32 chars — ≤ 40 lock, zero hashtags)*
 - **Target Length:** 25–40 min (30 min target)
-- **Current Draft:** 63 beats, 1962 words, ~13.1 min @ 150 wpm
+- **Current Draft:** 63 beats, 2,042 words, ~13.6 min @ 150 wpm
 - **Audio:** Single Narrator Brian (`en-US-BrianMultilingualNeural`), orchestral music bed, zero SFX, zero Doom character voice.
-- **Visuals:** 100% real Marvel Comics panels (12 beats on verified on-box pages; 51 beats queued for Station 2 capture). One page per beat.
+- **Visuals:** 100% real Marvel Comics panels (23 beats on verified on-box pages; 40 beats queued for Station 2 capture). One page per beat.
 - **Model:** Marvel Recap: Doctor Doom, Part 3, chapter Doom VS Valeria Richards (second half: Intelligencia, Council of Reeds, Future Foundation, Mad Celestials, Parliament of Doom, and Doomworld), expanded to full narration.
 - **Next Episode:** Origin Episode 9: Doctor Doom: The Secret of Rabum Alal
 

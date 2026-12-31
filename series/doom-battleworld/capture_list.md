@@ -120,7 +120,7 @@ All 31 capture requests in sections 1–8 are preserved.
 | 05 | Origin Episode 5 | fully narrated | 82 | 12 | 70 |
 | 06 | Origin Episode 6 | fully narrated | 51 | 51 | 0 |
 | 07 | Origin Episode 7 | fully narrated | 38 | 4 | 34 |
-| 08 | Origin Episode 8 | partially narrated | 63 | 12 | 51 |
+| 08 | Origin Episode 8 | partially narrated | 63 | 23 | 40 |
 | 09 | Origin Episode 9 | fully narrated | 98 | 98 | 0 |
 | 10 | Origin Episode 10 (origin finale) | fully narrated | 79 | 79 | 0 |
 | 11 | Episode 11 (Side Quest) | fully narrated | 70 | 13 | 57 |

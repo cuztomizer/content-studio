@@ -1,6 +1,6 @@
 # Origin Episode 8 Capture List — Doctor Doom & Valeria: Doomworld
 
-- **Status:** partially narrated — final chapter pending FF #600 and #611
+- **Status:** partially narrated — Chapter 7 celestial scenes still need capture
 - **Total beats:** 63 (previously 43)
 - **Needs capture:** 51
 - **On box:** 12
@@ -95,3 +95,9 @@
 ## Pending Final Chapter
 
 **Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611** — b041–b062. Do not assign unverified pages. Verify these retained beats against the Fantastic Four #600 and #611 page logs when they arrive.
+
+## Chapter 7 lock from Fantastic Four #600 and #611 logs
+- Chapter 7 beats b045 and b049-b062 are locked to on-box Fantastic Four (1998) #611 pages 3, 5, 8, 11, 15, 19, and 21.
+- Repeated Parliament, creation, and prison lines were rewritten so each beat follows the panel assigned to it.
+- Fantastic Four (1998) #600 page 12 is on the box, but it shows Castle Doom, Kristoff, and Nathaniel Richards, not the Mad Celestials.
+- Still needing capture: b041, b042, b043, b044, b046, b047, and b048. The capture map says those Celestial confrontation and sacrifice scenes are not depicted in Fantastic Four #611 or #600.
