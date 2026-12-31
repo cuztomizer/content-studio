@@ -232,15 +232,15 @@ All 31 capture requests in sections 1–8 are preserved.
 ## 22. Beauty and the Beast (1984) #2 (5 beats)
 - **Search on marvelcomicsapp.com:** Beauty and the Beast (1984) #2
   - **Origin Episode 4, Beat 044** (Chapter 4: The Man Who Claimed to Be Doom's Son) — HEARTBREAK_HOTEL_PANEL — Beast sits with Dazzler at the Heartbreak Hotel. — framing: pan — page: 2 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/HEARTBREAK_HOTEL_PANEL_p02.webp
-  - **Origin Episode 4, Beat 045** (Chapter 4: The Man Who Claimed to Be Doom's Son) — GLADIATOR_ARENA_PANEL — The wealthy audience watches mutants fighting in the underground arena; Beast is not shown watching. — framing: panel_crop — page: 13 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/GLADIATOR_ARENA_PANEL_p13.webp
+  - **Origin Episode 4, Beat 045** (Chapter 4: The Man Who Claimed to Be Doom's Son) — GLADIATOR_ARENA_PANEL — The wealthy audience watches mutants fighting in the underground arena; bottom-right, Beast looks down at the fighters, likening it to a gladiator match. — framing: panel_crop — page: 13 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/GLADIATOR_ARENA_PANEL_p13.webp
   - **Origin Episode 4, Beat 046** (Chapter 4: The Man Who Claimed to Be Doom's Son) — DAZZLER_TRAPPED_PANEL — Dazzler uses her light powers against a red-clad opponent as the arena crowd cheers. — framing: panel_crop — page: 18 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/DAZZLER_TRAPPED_PANEL_p18.webp
   - **Origin Episode 4, Beat 047** (Chapter 4: The Man Who Claimed to Be Doom's Son) — FLYNN_ARMY_PANEL — A group of Flynn’s armed mutant fighters rushes into the arena. — framing: pan — page: 18 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/DAZZLER_TRAPPED_PANEL_p18.webp
-  - **Origin Episode 4, Beat 048** (Chapter 4: The Man Who Claimed to Be Doom's Son) — FLYNN_SPEECH_PANEL — Backstage, Beast speaks with Dazzler among other mutants; Flynn is not identifiable on the page. — framing: panel_crop — page: 23 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/FLYNN_SPEECH_PANEL_p23.webp
+  - **Origin Episode 4, Beat 048** (Chapter 4: The Man Who Claimed to Be Doom's Son) — FLYNN_SPEECH_PANEL — Backstage, Beast asks a hesitant Dazzler why she holds back; her thought bubble notes her glow returning. — framing: panel_crop — page: 23 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-02/FLYNN_SPEECH_PANEL_p23.webp
 
 ## 23. Beauty and the Beast (1984) #3 (2 beats)
 - **Search on marvelcomicsapp.com:** Beauty and the Beast (1984) #3
   - **Origin Episode 4, Beat 049** (Chapter 4: The Man Who Claimed to Be Doom's Son) — BEAST_DAZZLER_BEACH_PANEL — Beast and Dazzler sit together on the beach and talk through their relationship. — framing: pan — page: 2 — ON BOX: ../ep01_doom/pages/beauty-and-the-beast-1984-03/BEAST_DAZZLER_BEACH_PANEL_p02.webp
-  - **Origin Episode 4, Beat 050** (Chapter 4: The Man Who Claimed to Be Doom's Son) — BEAUTY_AND_THE_BEAST_3_P21 — pending capture — framing: panel_crop — page: 21 — NEEDS CAPTURE: 
+  - **Origin Episode 4, Beat 050** (Chapter 4: The Man Who Claimed to Be Doom's Son) — BEAUTY_AND_THE_BEAST_3_P21 — pending capture — framing: panel_crop — page: 21 — NEEDS CAPTURE:
 
 ## 24. Beauty and the Beast (1984) #4 (6 beats)
 - **Search on marvelcomicsapp.com:** Beauty and the Beast (1984) #4
