@@ -20,4 +20,4 @@ Every scene in Origin Episode 1 is verified against published Marvel Comics cont
 - Exact page numbers for the 138 remaining beats marked `TBD_PAGE_PASS`.
 
 ## Resolved Citation
-- **Resolved Cabal citation:** Doom's line "Doom is no man's second choice" is from *New Avengers* (2013) #24, p. 13, where Doom refuses Namor at dinner: "I THINK NOT." and "DOOM IS NO MAN'S SECOND CHOICE." See [../page_reads/new_avengers_2013_24.md](../page_reads/new_avengers_2013_24.md). Origin Episode 1 beats b124–b125 retain their existing visual tags in this narration-only pass; their capture assignment still needs to be updated to the verified page.
+- **Resolved Cabal citation:** Doom's line "Doom is no man's second choice" is from *New Avengers* (2013) #24, p. 13, where Doom refuses Namor at dinner: "I THINK NOT." and "DOOM IS NO MAN'S SECOND CHOICE." See [../page_reads/new_avengers_2013_24.md](../page_reads/new_avengers_2013_24.md). Origin Episode 1 beats b124–b125 now use this page and the existing capture [../ep01_doom/pages/new-avengers-2013-024/DOOM_INSULTED_PANEL_p13.webp](../ep01_doom/pages/new-avengers-2013-024/DOOM_INSULTED_PANEL_p13.webp).

@@ -5,9 +5,9 @@
 - **YouTube Title (EN):** Doctor Doom: The Secret of Rabum Alal *(37 chars — ≤ 40 lock, zero hashtags)*
 - **YouTube Title (ES — Multiverso):** Doctor Doom: El Secreto de Rabum Alal *(37 chars — ≤ 40 lock, zero hashtags)*
 - **Target Length:** 25–40 min (34 min target)
-- **Current Draft:** 66 beats, 1678 words, ~11.2 min @ 150 wpm
+- **Current Draft:** 98 beats, 2376 words, ~15.8 min @ 150 wpm
 - **Audio:** Single Narrator Brian (`en-US-BrianMultilingualNeural`), orchestral music bed, zero SFX, zero Doom character voice.
-- **Visuals:** 100% real Marvel Comics panels (13 beats on verified on-box pages; 53 beats queued for Station 2 capture). One page per beat.
+- **Visuals:** 100% real Marvel Comics panels (12 beats on verified on-box pages; 86 beats queued for Station 2 capture). One page per beat.
 - **Model:** Marvel Recap: Doctor Doom, Part 3, chapter Doom VS The Beyonders (first half: Incursions, Molecule Man bombs, Cabal, Beyonders killing the cosmic gods, and Doom's 25-year crusade as Rabum Alal), expanded to full narration.
 - **Next Episode:** Origin Episode 10: Doctor Doom vs. The Beyonders
 
@@ -24,8 +24,8 @@ As Incursions tear the multiverse apart and the Beyonders slaughter the Celestia
 - `04:46` Chapter 5: Namor's Dinner Proposal *(0.9 min)*
 - `05:42` Chapter 6: Doom's Secret Laboratory *(1.4 min)*
 - `07:06` Chapter 7: The Molecule Man Bombs *(1.7 min)*
-- `08:47` Chapter 8: The Beyonders Kill the Gods *(0.3 min)*
-- `09:08` Chapter 9: Twenty-Five Years as Rabum Alal *(2.0 min)*
-- `11:05` Handoff to Origin Episode 10 *(0.1 min)*
+- `08:47` Chapter 8: Doom's Twenty-Five-Year Campaign *(1.4 min)*
+- `10:08` Chapter 9: The Beyonders Kill the Gods *(2.6 min)*
+- `12:42` Chapter 10: The Secret of Rabum Alal *(3.1 min)*
 
 #DoctorDoom #RabumAlal #NewAvengers #SecretWars #MarvelComics #ComicsLaneTruth

@@ -10,7 +10,7 @@
 - **Length Estimate:** ~27.6 minutes at 150 wpm (4138 words across 175 strict 1-to-1 beats). Target: 20–30 min.
 - **Script Status:** Full narration written.
 - **Format Model:** Marvel Recap: Doctor Doom, Part 1 (storyline, beat order and style; narration rewritten in our own words).
-- **Visuals:** 100% real Marvel Comics panels (32 beats on verified on-box pages; 143 beats queued for Station 2 capture). One page per beat.
+- **Visuals:** 100% real Marvel Comics panels (34 beats on verified on-box pages; 141 beats queued for Station 2 capture). One page per beat.
 - **Release Gate:** Hold until the Secret Wars (2015) issues this episode's framing spoils have aired on Comics Lane Truth. Origin Episode 1 and Origin Episode 5 use the #2 throne and #5 Beyonders flashback, so hold them until after Secret Wars #5. The side quest uses the #2 map at its end; hold it to the same gate.
 - **Review Gate:** Chapter 1 review before producing the rest.
 

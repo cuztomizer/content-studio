@@ -109,18 +109,18 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b102 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 15 | Origin Episode 8 | b035 | on-box page locked from V&A capture_map.jsonl (p. 15) |
 | b103 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | 21 | Origin Episode 8 | b041 | on-box page locked from V&A capture_map.jsonl (p. 21) |
 | b104 | Chapter 11: Doomworld and the Incursions | Secret Wars (2015) #1 | 35 | Origin Episode 9 | b003 | unavailable original scene; rewritten for Secret Wars (2015) #1 p. 35 (on box) |
-| b105 | Chapter 11: Doomworld and the Incursions | New Avengers (2013) #31 | 22 | Origin Episode 9 | b054 | on-box page locked from V&A capture_map.jsonl (p. 22); narration narrowed to the visible reveal |
+| b105 | Chapter 11: Doomworld and the Incursions | New Avengers (2013) #31 | 22 | Origin Episode 9 | b097 | New Avengers (2013) #31 p. 22 full-page reveal; existing on-box capture retained |
 | b106 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 10 | Origin Episode 9 | b045 | kept unchanged |
 | b107 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 11 | Origin Episode 9 | b046 | kept unchanged |
 | b108 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 12 | Origin Episode 9 | b047 | kept unchanged |
 | b109 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b048 | kept unchanged |
 | b110 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b049 | kept unchanged |
 | b111 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 13 | Origin Episode 9 | b050 | kept unchanged |
-| b112 | Chapter 12: Rabum Alal and the Beyonders | New Avengers (2013) #33 | 21 | Origin Episode 9 | b056 | moved to New Avengers (2013) #33 p. 21 to avoid repeating the p. 5 moment; capture shared with Origin Episode 10 |
-| b113 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 14 | Origin Episode 9 | b059 | kept unchanged |
-| b114 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 14 | Origin Episode 9 | b060 | kept unchanged |
-| b115 | Chapter 12: Rabum Alal and the Beyonders | New Avengers (2013) #33 | 25 | Origin Episode 9 | b062 | on-box page locked from V&A capture_map.jsonl (p. 25); narration corrected to match the image |
-| b116 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 15 | Origin Episode 9 | b064 | kept unchanged |
+| b112 | Chapter 12: Rabum Alal and the Beyonders | New Avengers (2013) #33 | 14 | Origin Episode 9 | b052 | moved into Doom's earlier campaign; New Avengers (2013) #33 p. 14 (capture shared with Origin Episode 10) |
+| b113 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 14 | Origin Episode 9 | b056 | kept unchanged |
+| b114 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 14 | Origin Episode 9 | b055 | kept unchanged |
+| b115 | Chapter 12: Rabum Alal and the Beyonders | New Avengers (2013) #33 | 7 | Origin Episode 9 | b058 | moved into Doom's earlier campaign; New Avengers (2013) #33 p. 7 (capture shared with Origin Episode 10) |
+| b116 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 15 | Origin Episode 9 | b060 | kept unchanged |
 | b117 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 11 | Origin Episode 10 (origin finale) | b001 | kept unchanged |
 | b118 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 35 | Origin Episode 10 (origin finale) | b042 | kept unchanged |
 | b119 | Chapter 13: The Final Incursion — Doom Faces the Beyonders | Secret Wars (2015) #1 | 35 | Origin Episode 10 (origin finale) | b043 | kept unchanged |

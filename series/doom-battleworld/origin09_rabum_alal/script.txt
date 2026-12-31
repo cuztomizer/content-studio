@@ -1,5 +1,5 @@
 # Origin Episode 9 — Doctor Doom: The Secret of Rabum Alal
-# Status: fully narrated | Beats: 66 | Words: 1678 | Est: 11.2 min @ 150 wpm (Target: 34 min)
+# Status: fully narrated | Beats: 98 | Words: 2376 | Est: 15.8 min @ 150 wpm (Target: 34 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -171,53 +171,149 @@ The Beyonders planned to detonate every Molecule Man at the same moment, wiping 
 [BEAT 051 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_OWEN_BARGAIN_PANEL — Doctor Doom standing beside a haunted Owen Reece as the timeline stretches backward | FRAMING panel_crop | CAPTURE_NEEDED]
 Doom had traced a signal to Owen Reece. He learned that every Molecule Man in existence was a fuse, and all of them were set to ignite together.
 
-## Chapter 8: The Beyonders Kill the Gods
+## Chapter 8: Doom's Twenty-Five-Year Campaign
 
-[BEAT 052 | New Avengers (2013) #30 | PAGE TBD_PAGE_PASS | YELLOWJACKET_MULTIVERSE_PANEL — Hank Pym as Yellowjacket shrinking down the cosmic ladder to witness the Beyonders' slaughter | FRAMING pan | CAPTURE_NEEDED]
-Meanwhile, in New Avengers issue thirty, Hank Pym, known as Yellowjacket, shrank down through reality to discover the cause of the collapse.
+[BEAT 052 | New Avengers (2013) #33 | PAGE 14 | DOOM_OWEN_CORRIDOR_PANEL — Early panels: Doom and Molecule Man walking side by side down a long corridor toward pink light | FRAMING panel_crop | CAPTURE_NEEDED | OLD b112]
+Doom and Molecule Man began carrying their campaign across the multiverse, walking together toward a distant pink light.
 
-[BEAT 053 | New Avengers (2013) #30 | PAGE TBD_PAGE_PASS | CELESTIALS_SLAUGHTERED_PANEL — Towering ivory Beyonders annihilating the Celestials, Eternity, and Infinity across reality | FRAMING full_page | CAPTURE_NEEDED]
-Pym watched the Beyonders, also called the Ivory Kings, systematically kill the cosmic gods. The Celestials, Lord Chaos, Master Order, Eternity, Infinity, and finally the Living Tribunal all fell.
+[BEAT 053 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_OWEN_TRAVEL_PANEL — Doom and Owen Reece traveling between realities | FRAMING pan | CAPTURE_NEEDED]
+Doom had discovered the Beyonders' purpose. He and his own universe's Owen Reece traveled between realities, killing other Molecule Men to stop them.
 
-## Chapter 9: Twenty-Five Years as Rabum Alal
-
-[BEAT 054 | New Avengers (2013) #31 | PAGE 22 | RABUM_ALAL_PANEL — Rabum Alal is revealed as Doctor Doom, greeting Doctor Strange. | FRAMING panel_crop | ON_BOX | OLD b105]
-At last, Strange and the Black Priests reached the mysterious figure called Rabum Alal. Purple smoke cleared around Victor von Doom, who greeted Stephen by his name.
-
-[BEAT 055 | New Avengers (2013) #31 | PAGE TBD_PAGE_PASS | DOOM_UNMASKED_RABUM_ALAL_PANEL — Victor von Doom rising from his white throne before a stunned Doctor Strange in the Library of Worlds | FRAMING full_page | CAPTURE_NEEDED]
-Strange had found Rabum Alal inside the Library of Worlds: Doom himself, dressed in white and standing with Molecule Man.
-
-[BEAT 056 | New Avengers (2013) #33 | PAGE 21 | STRANGE_DOOM_OWEN_CHAMBER_PANEL — Overhead panel: Doom, Doctor Strange, and Molecule Man in a dark chamber, with Molecule Man's arms extended | FRAMING panel_crop | CAPTURE_NEEDED | OLD b112]
-In a dark chamber, Strange stood with Doom and Molecule Man as Molecule Man spread his arms.
-
-[BEAT 057 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_OWEN_TRAVEL_PANEL — Doom and Owen Reece traveling between realities | FRAMING pan | CAPTURE_NEEDED]
-During his investigations, Doom had discovered the Beyonders' purpose. He and his own universe's Molecule Man crossed from reality to reality, killing other Molecule Men to stop it.
-
-[BEAT 058 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_TWENTY_FIVE_YEARS_PANEL — Doctor Doom and Owen Reece stepping through portal after portal across twenty-five years of the multiverse | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 054 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_TWENTY_FIVE_YEARS_PANEL — Doctor Doom and Owen Reece stepping through portal after portal across twenty-five years of the multiverse | FRAMING pan | CAPTURE_NEEDED]
 Using his time machine, Doom started twenty-five years before the first Incursion. For those twenty-five years, he and Owen tried to prevent the Beyonders' simultaneous detonation by eliminating alternate Molecule Men.
 
-[BEAT 059 | Secret Wars (2015) #5 | PAGE 14 | BOTTOM_PANEL — Owen Reece breaking down as every alternate Molecule Man dies | FRAMING pan | ON_BOX | OLD b113]
-Every alternate Owen who died took another piece of the surviving Owen's sanity with him. Yet the collapse of reality continued.
-
-[BEAT 060 | Secret Wars (2015) #5 | PAGE 14 | TOP_AND_MIDDLE_PANELS — Doom and Owen Reece building the Black Swans religion to hunt Molecule Men | FRAMING pan | ON_BOX | OLD b114]
+[BEAT 055 | Secret Wars (2015) #5 | PAGE 14 | TOP_AND_MIDDLE_PANELS — Doom and Owen Reece building the Black Swans religion to hunt Molecule Men | FRAMING pan | ON_BOX | OLD b114]
 Doom founded the Black Swans, a devoted religion that helped him track Molecule Men. Those premature killings started the Incursions.
 
-[BEAT 061 | Secret Wars (2015) #5 | PAGE TBD_PAGE_PASS | INCURSIONS_SPREAD_PANEL — Universes collapsing as Incursions spread | FRAMING pan | CAPTURE_NEEDED]
+[BEAT 056 | Secret Wars (2015) #5 | PAGE 14 | BOTTOM_PANEL — Owen Reece breaking down as every alternate Molecule Man dies | FRAMING pan | ON_BOX | OLD b113]
+Every alternate Owen who died took another piece of the surviving Owen's sanity with him. Yet the collapse of reality continued.
+
+[BEAT 057 | Secret Wars (2015) #5 | PAGE TBD_PAGE_PASS | INCURSIONS_SPREAD_PANEL — Universes collapsing as Incursions spread | FRAMING pan | CAPTURE_NEEDED]
 Each death erased a universe. As the multiverse shrank, more alternate Earths were forced together.
 
-[BEAT 062 | New Avengers (2013) #33 | PAGE 25 | STRANGE_HEARS_PLAN_PANEL — Doom stands beside Owen Reece and Doctor Strange and explains his plan for the assembled Molecule Men. | FRAMING zoom | ON_BOX | OLD b115]
-Strange demanded to know what Doom had done. With Owen beside them, Doom said he had acted out of necessity, and explained that traveling back in time had made him question whether his enemy was truly omnipotent.
+[BEAT 058 | New Avengers (2013) #33 | PAGE 7 | DOOM_OWEN_DOUBT_PANEL — Stacked panels: Doom looking down while Molecule Man faces forward against a mottled pink background | FRAMING panel_crop | CAPTURE_NEEDED | OLD b115]
+Traveling through time had led Doom to question whether his enemy was truly omnipotent.
 
-[BEAT 063 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_REALIZES_PANEL — Doom realizing the cost of his plan | FRAMING zoom | CAPTURE_NEEDED]
+[BEAT 059 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_REALIZES_PANEL — Doom realizing the cost of his plan | FRAMING zoom | CAPTURE_NEEDED]
 Doom came to understand that his own journey and killings were endangering every remaining universe.
 
-[BEAT 064 | Secret Wars (2015) #5 | PAGE 15 | TOP_PANEL — Doom revealing the mass of collected Molecule Men weaponized as a bomb | FRAMING panel_crop | ON_BOX | OLD b116]
+[BEAT 060 | Secret Wars (2015) #5 | PAGE 15 | TOP_PANEL — Doom revealing the mass of collected Molecule Men weaponized as a bomb | FRAMING panel_crop | ON_BOX | OLD b116]
 Doom and Owen gathered the Molecule Men who remained and made them into a single enormous weapon. They had only until the last two universes met to carry it to the Beyonders.
 
-[BEAT 065 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_STRANGE_PACT_PANEL — Doctor Doom clasping hands with Doctor Strange as the last universes count down toward zero | FRAMING zoom | CAPTURE_NEEDED]
-Fewer than two dozen realities survived out of countless universes. Doom proposed one final move to Strange: take their weapon directly to the Beyonders and destroy the beings ending existence.
+[BEAT 061 | Secret Wars (2015) #5 | PAGE 15 | DOOM_WEAPON_PLAN_PANEL — Top panel: Doom with the collected Molecule Men assembled as a weapon | FRAMING zoom | ON_BOX]
+Doom had built his weapon, but the destruction of the cosmos was still accelerating.
 
-## Handoff to Origin Episode 10
+## Chapter 9: The Beyonders Kill the Gods
 
-[BEAT 066 | Secret Wars (2015) #5 | PAGE 15 | BEYONDERS_VOID_PANEL — Doctor Doom, Doctor Strange, and Molecule Man stepping into the blinding white void | FRAMING zoom | ON_BOX]
-Next, the last Incursion reaches Earth. In the blinding white void, Doom will confront the Beyonders.
+[BEAT 062 | New Avengers (2013) #30 | PAGE 5 | PYM_RETURNS_PANEL — Three panels: Necropolis in Wakanda, Black Widow with T'Challa and Steve Rogers, and Reed kneeling beside Hank Pym | FRAMING panel_crop | CAPTURE_NEEDED]
+In New Avengers issue thirty, Hank Pym appeared slumped before a broken machine in Necropolis, Wakanda. Reed Richards knelt beside him as Pym began to describe what he had seen beyond.
+
+[BEAT 063 | New Avengers (2013) #30 | PAGE 6 | BEYONDERS_PROJECTION_PANEL — Upper projection of three towering pale figures; bottom panel of Hank gesturing toward a cylindrical device | FRAMING panel_crop | CAPTURE_NEEDED]
+Pym showed the gathered heroes a projection of three towering, pale figures. These were the Beyonders.
+
+[BEAT 064 | New Avengers (2013) #30 | PAGE 7 | STEVE_BEGINNING_PANEL — Upper panels of Hank holding a red cylinder and Reed opening a box; final close-up of Steve Rogers | FRAMING panel_crop | CAPTURE_NEEDED]
+Hank held up a red cylinder while Reed opened a small box. Steve Rogers asked Hank to start his account at the beginning.
+
+[BEAT 065 | New Avengers (2013) #30 | PAGE 8 | PYM_WORLDS_PANEL — Four slanted flashback panels: tiny Hank before a dinosaur, armored Hank in ruins, a dark blue landscape, and a masked man | FRAMING panel_crop | CAPTURE_NEEDED]
+In Pym's memory, he passed through one strange world after another, from standing tiny before a dinosaur to moving through burning ruins in armor.
+
+[BEAT 066 | New Avengers (2013) #30 | PAGE 9 | SPIKY_STATION_PANEL — Upper panel of a dark spiky space station surrounded by spacesuited figures; lower panel of one drifting figure | FRAMING panel_crop | CAPTURE_NEEDED]
+After one hundred and sixty-three days of jumping between dying worlds, Pym came upon a dark, spiky space station surrounded by floating figures in spacesuits.
+
+[BEAT 067 | New Avengers (2013) #30 | PAGE 10 | PYM_CONTROL_ROOM_PANEL — Corridor and control room panels: tiny Hank on a silver-armored figure, and alien creatures inside | FRAMING panel_crop | CAPTURE_NEEDED]
+Shrunk to a tiny size, Pym rode on a silver-armored figure into a control room full of aliens.
+
+[BEAT 068 | New Avengers (2013) #30 | PAGE 12 | BEYONDERS_ARRIVE_PANEL — Energy rings around a bald alien and the space station; final panel of three pale figures appearing through glowing openings | FRAMING panel_crop | CAPTURE_NEEDED]
+The aliens opened a connection between realities, surrounding their station with swirling energy. Then three pale figures emerged through glowing openings.
+
+[BEAT 069 | New Avengers (2013) #30 | PAGE 13 | STATION_BATTLE_PANEL — Top battle panel, middle control room panel, and bottom panel of a bald alien inside a circular star map | FRAMING panel_crop | CAPTURE_NEEDED]
+As armored creatures and other aliens fought, the bald alien studied a circular star map and identified where they needed to go.
+
+[BEAT 070 | New Avengers (2013) #30 | PAGE 15 | ORANGE_PORTAL_FALL_PANEL — Eyepatched man, wheel-like machine, orange battlefield, and bottom panel of two figures falling through an orange portal | FRAMING panel_crop | CAPTURE_NEEDED]
+A man with an eyepatch said he had a hint of what Hank meant. Hank's memories continued with armored creatures advancing across an orange battlefield.
+
+[BEAT 071 | New Avengers (2013) #30 | PAGE 16 | BEYONDERS_WHY_PANEL — Top panels of Hank and T'Challa; large bottom panel of orange horned creatures and silver robots before a glowing circular structure | FRAMING panel_crop | CAPTURE_NEEDED]
+The Beyonders were powerful enough to destroy their enemies quickly, yet they had not done so. Hank's explanation was worse than the question itself.
+
+[BEAT 072 | New Avengers (2013) #30 | PAGE 17 | KILLING_GODS_PANEL — Full-page image: huge glowing pale figure with outstretched hand amid red beams striking a metal structure in space | FRAMING full_page | CAPTURE_NEEDED]
+Killing gods took time, because there were endless numbers of them to kill.
+
+[BEAT 073 | New Avengers (2013) #30 | PAGE 18 | COSMIC_BATTLE_PANEL — Three panels: colossal dark figures firing in space, and a caped silver-armored figure amid lightning and orange bursts | FRAMING panel_crop | CAPTURE_NEEDED]
+Colossal beings fought across space with beams and lightning. Their battle began to weaken the boundaries separating one reality from another.
+
+[BEAT 074 | New Avengers (2013) #30 | PAGE 19 | OVERLAPPING_BATTLEFIELDS_PANEL — Three tall vertical battle panels between upper and lower strips of Hank speaking | FRAMING panel_crop | CAPTURE_NEEDED]
+Hank saw overlapping versions of this same battlefield across many realities.
+
+[BEAT 075 | New Avengers (2013) #30 | PAGE 20 | COSMIC_TOLL_PANEL — Large top panel of lifeless creatures and broken robots in space; lower inset and horizontal panels | FRAMING panel_crop | CAPTURE_NEEDED]
+Lifeless creatures and broken robots drifted around a damaged structure in space. Hank struggled to describe the toll, before telling them what he had seen next.
+
+[BEAT 076 | New Avengers (2013) #30 | PAGE 21 | PYM_LOSES_SANITY_PANEL — Full-page image: colossal figures filled with galaxies and stars amid white explosions | FRAMING full_page | CAPTURE_NEEDED]
+He witnessed enormous cosmic bodies, filled with galaxies and stars, erupting in white explosions. That glimpse shattered what remained of Pym's sanity.
+
+[BEAT 077 | New Avengers (2013) #30 | PAGE 22 | WHAT_THEY_SAW_PANEL — Cosmic explosion with three flying figures; inset panels of a yellow-and-black hooded figure and pale beings | FRAMING panel_crop | CAPTURE_NEEDED]
+At the center of another cosmic explosion, Pym saw what the pale beings themselves were seeing.
+
+[BEAT 078 | New Avengers (2013) #30 | PAGE 23 | GOLDEN_MULTIVERSE_PANEL — Large upper panel of a huge golden hooded figure; three lower panels of energy striking it | FRAMING panel_crop | CAPTURE_NEEDED]
+It was a gigantic golden figure, the embodiment of the entire multiverse. Blue energy shone from its eyes until attacks struck it amid black cracks.
+
+[BEAT 079 | New Avengers (2013) #30 | PAGE 24 | GOLDEN_BODY_DEAD_PANEL — Upper continuous view of a motionless giant golden body on rocky ground; bottom overhead view of the heroes | FRAMING panel_crop | CAPTURE_NEEDED]
+Then the golden giant lay motionless on rocky ground. Hank declared that it was over and wondered what hope humanity had left.
+
+## Chapter 10: The Secret of Rabum Alal
+
+[BEAT 080 | New Avengers (2013) #31 | PAGE 5 | LIBRARY_DOOR_PANEL — Upper panels: huge arched door framed by pink trees, three robed figures, and two watching silhouettes | FRAMING panel_crop | CAPTURE_NEEDED]
+In New Avengers issue thirty-one, on another Earth, a huge arched door stood among pink trees. Two hidden watchers spotted the robed figures standing before it.
+
+[BEAT 081 | New Avengers (2013) #31 | PAGE 6 | FLEEING_FIGURE_PANEL — Upper panels of a fleeing cloaked figure; lower panels of a red-eyed leader in a red cloak facing hovering aliens | FRAMING panel_crop | CAPTURE_NEEDED]
+A cloaked figure fled across the cliffs, firing an orange beam and calling for someone to summon a key. The pursuers followed a bearded, red-eyed leader dressed in red.
+
+[BEAT 082 | New Avengers (2013) #31 | PAGE 7 | SEIZE_THE_DOOR_PANEL — Upper panels of a gold alien reporting to the leader; large bottom panel of battle before the huge door | FRAMING panel_crop | CAPTURE_NEEDED]
+A gold-armored alien told the leader, whom it called the Great Eye, that they had found a door to the Library of Worlds. The Great Eye ordered his force, the Black Priests, to seize it.
+
+[BEAT 083 | New Avengers (2013) #31 | PAGE 8 | DOOR_DEFENSE_PANEL — Four panels: fighting amid orange light and fire, and a gold-horned figure pressing against the closing door | FRAMING panel_crop | CAPTURE_NEEDED]
+Flames engulfed a defender in white while another person ran through the opening door. One defender vowed to hold the attackers back as long as possible.
+
+[BEAT 084 | New Avengers (2013) #31 | PAGE 9 | GREAT_EYE_ARMS_PANEL — Upper and lower panels: gold alien examining a scarred hand and the red-eyed leader speaking to it | FRAMING panel_crop | CAPTURE_NEEDED]
+The Great Eye remained with a gold alien whose hand had been scarred. He reminded his follower that their side greatly outnumbered the defenders.
+
+[BEAT 085 | New Avengers (2013) #31 | PAGE 10 | GREEN_STEPS_PANEL — Top panel of figures entering a smoky hall; lower panels of the leader conjuring green magic beside green steps | FRAMING panel_crop | CAPTURE_NEEDED]
+Inside a hall filled with orange smoke, the leader raised green magic around his hand. A doorway to the right revealed steps leading onward.
+
+[BEAT 086 | New Avengers (2013) #31 | PAGE 11 | LIBRARY_INTERIOR_PANEL — Four panels: blue wall of strange objects, floating orbs and geometric structures, maze of staircases, and pale arched corridor | FRAMING panel_crop | CAPTURE_NEEDED]
+Beyond lay a library unlike any other, with a vast blue wall of strange objects, floating lights, and staircases running at impossible angles.
+
+[BEAT 087 | New Avengers (2013) #31 | PAGE 12 | LEADER_CALLS_SHURI_PANEL — Upper panels of the hooded leader and white-haired woman reading; lower panels of the leader recoiling from light | FRAMING panel_crop | CAPTURE_NEEDED]
+When the bearded leader recoiled beneath a burst of light in a domed hall, he cried out the name Shuri. One of his eyes began to change.
+
+[BEAT 088 | New Avengers (2013) #31 | PAGE 13 | STRANGE_UNVEILED_PANEL — Middle panels: bearded man with normal eyes and white-streaked temples opposite the white-haired woman; book page and close-ups | FRAMING panel_crop | CAPTURE_NEEDED]
+Facing a white-haired woman across a book, the bearded man appeared with ordinary eyes and white streaks at his temples. It was Doctor Strange.
+
+[BEAT 089 | New Avengers (2013) #31 | PAGE 14 | STRANGE_ATTACKED_PANEL — Circular hall: Strange stumbling backward as white-robed figures watch; bottom panel of attackers firing blue and orange energy | FRAMING panel_crop | CAPTURE_NEEDED]
+In a circular hall, figures on two balconies looked down at Strange. Others struck him with bursts of blue and orange energy.
+
+[BEAT 090 | New Avengers (2013) #31 | PAGE 15 | STRANGE_MAGIC_PANEL — Large panel of beams striking a spherical barrier; lower panels of Strange casting orange magic | FRAMING panel_crop | CAPTURE_NEEDED]
+Strange fought back with orange magical symbols as white-blue beams struck a spherical barrier around him.
+
+[BEAT 091 | New Avengers (2013) #31 | PAGE 16 | GREAT_EYE_TURNS_PANEL — Five tilted battle panels: Strange under attack and shadowy figures firing from a balcony | FRAMING panel_crop | CAPTURE_NEEDED]
+Amid the crossfire, Stephen declared that he was the Great Eye of the Black Priests, but that he was also the Sorcerer Supreme.
+
+[BEAT 092 | New Avengers (2013) #31 | PAGE 17 | FIRE_DRAGONS_PANEL — Top panel of robed figures making blue flames; middle and bottom panels of Strange surrounded by golden fire dragons | FRAMING panel_crop | CAPTURE_NEEDED]
+Surrounded by blue flames and still under attack, Strange spread his arms and summoned golden dragons made of fire.
+
+[BEAT 093 | New Avengers (2013) #31 | PAGE 18 | STRANGE_FALLS_PANEL — Four slanted dragon battle panels; two lower panels of Strange falling through a bright arched doorway | FRAMING panel_crop | CAPTURE_NEEDED]
+The dragons swept through the battle, but the fighting overwhelmed Strange. He fell through a brightly lit arched doorway.
+
+[BEAT 094 | New Avengers (2013) #31 | PAGE 19 | STRANGE_CAPTURED_PANEL — Upper panels of bruised, restrained Strange beneath a towering pale figure; bottom panel of a black sphere above the group | FRAMING panel_crop | CAPTURE_NEEDED]
+Later, a bruised Strange remained restrained beneath a towering pale figure. The white-haired woman stood before him in a ruined hall, beneath a floating black sphere ringed with pink lightning.
+
+[BEAT 095 | New Avengers (2013) #31 | PAGE 20 | RED_VOID_BRIDGE_PANEL — Bound Strange with gaunt white-haired beings; doorway panel; final overhead view crossing a narrow bridge over red clouds | FRAMING panel_crop | CAPTURE_NEEDED]
+Bound with rope, Strange was led by two gaunt, white-haired beings across a narrow bridge over a red, cloudy void. One warned that no eyes could withstand the blinding light of Rabum Alal.
+
+[BEAT 096 | New Avengers (2013) #31 | PAGE 21 | SHADOWY_THRONE_PANEL — Upper panels at a glowing gateway; lower panels of Strange before a huge shadowy figure on a smoky throne | FRAMING panel_crop | CAPTURE_NEEDED]
+Past a glowing gateway, Strange faced an enormous shadowy figure seated on a throne in the smoke. When he called out, the figure allowed him to enter.
+
+[BEAT 097 | New Avengers (2013) #31 | PAGE 22 | RABUM_ALAL_PANEL — Full-page splash: Doctor Doom in a hooded cloak and dark armor, metallic mask and glowing green eyes, surrounded by pink and purple smoke | FRAMING full_page | ON_BOX | OLD b105]
+The figure towering over him was Doctor Doom, his green eyes glowing behind a metallic mask. Surrounded by pink and purple smoke, he greeted Stephen and remarked that it had been far too long.
+
+[BEAT 098 | New Avengers (2013) #31 | PAGE 23 | RABUM_ALAL_CONFIRMED_PANEL — Top panels of Doctor Doom facing Strange; middle panel of Doom gesturing toward figures behind him; lower panels of Molecule Man | FRAMING panel_crop | CAPTURE_NEEDED]
+Strange asked, "You're Rabum Alal?" Doom replied, "I am."

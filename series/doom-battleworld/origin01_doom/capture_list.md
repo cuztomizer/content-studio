@@ -4,8 +4,8 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 **Rules:** Untouched full-resolution real comic panels from the Marvel Comics App. One page per beat. Face-safe framing.
 
 - **Total beats:** 175
-- **Needs capture:** 143
-- **On box:** 32
+- **Needs capture:** 141
+- **On box:** 34
 
 ## Books of Doom (2005) #6 (8 beats)
   - **Beat 012** (Chapter 1: Who Is Doctor Doom?): LATVERIA_CASTLE_PANEL — Castle Doom above the Latverian capital — framing: pan — page: TBD_PAGE_PASS
@@ -153,10 +153,6 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 122** (Chapter 5: Doom vs Namor): NAMOR_HAILED_PANEL — The revived Atlanteans hailing Namor — framing: pan — page: TBD_PAGE_PASS
   - **Beat 123** (Chapter 5: Doom vs Namor): DOOM_DEPARTS_ATLANTIS_PANEL — Doom leaving Atlantis — framing: zoom — page: TBD_PAGE_PASS
 
-## Dark Reign / Cabal (2009) (issue TBD_PAGE_PASS) (2 beats)
-  - **Beat 124** (Chapter 5: Doom vs Namor): CABAL_PANEL — Doom and Namor among the Cabal — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 125** (Chapter 5: Doom vs Namor): DOOM_INSULTED_PANEL — Doom reacting with cold fury — framing: zoom — page: TBD_PAGE_PASS
-
 ## Astonishing Tales (1970) #6 (14 beats)
   - **Beat 126** (Chapter 6: Doom vs Black Panther): BLACK_PANTHER_INTRO_PANEL — T'Challa as the Black Panther — framing: panel_crop — page: TBD_PAGE_PASS
   - **Beat 127** (Chapter 6: Doom vs Black Panther): TCHALLA_KING_PANEL — T'Challa as king of Wakanda — framing: pan — page: TBD_PAGE_PASS
@@ -242,7 +238,7 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
 - **On-box pages locked from V&A `ep01_doom/capture_map.jsonl`:** 35 beats locked to verified on-box `.webp` captures (pages annotated inline above; original capture entries preserved for V&A continuity).
 - **Canon issue refs resolved in-place:** `Super-Villain Team-Up (1975) #11–12` (shrunken Doom/Cap & Moon duel), `Doomwar (2010) #2, #3, #4, #5`.
 - **Still flagged:** Doom & Black Panther first meeting issue.
-- **Resolved:** The exact source of "Doom is no man's second choice" is New Avengers (2013) #24, p. 13 (../page_reads/new_avengers_2013_24.md). Beats 124–125 have not yet been reassigned.
+- **Resolved:** The exact source of "Doom is no man's second choice" is New Avengers (2013) #24, p. 13 (../page_reads/new_avengers_2013_24.md). Both beats now use the existing capture of that page.
 
 ## Appendix: Legacy Episode 1 Capture Review (Dec 31, 2026)
 
@@ -253,3 +249,10 @@ Series capture list (all episodes, with sections 1–8 preserved): [../capture_l
   - **Beat 039** (Chapter 2: The Romani Boy and Cynthia's Bargain) [old b013]: RECAPTURE NEEDED: SORCERY_STUDY_PANEL — Victor blending occult rituals with early scientific apparatus — framing: panel_crop — page: TBD_PAGE_PASS — note: Astonishing Tales (1970) #8, p. 27 shows adult, armored Doom performing a summoning ritual. Capture a page showing young Victor using inventions to raid the Baron's soldiers or receiving his scholarship to America. — **issue:** Astonishing Tales (1970) #8
   - **Beat 085** (Chapter 4: The Monks, the Iron Mask and the King of Latveria) [old b029]: RECAPTURE NEEDED: DOOMSTADT_CITIZENS_PANEL — Latverian citizens bowing as Doombots patrol the cobblestone streets — framing: zoom — page: TBD_PAGE_PASS — note: Additional low-confidence match: Books of Doom (2005) #6, p. 2 shows Doom leading armed Latverians and robots into war against the Baron. No citizens are bowing. Capture a page showing Latverian citizens bowing while Doombots patrol. — **issue:** Books of Doom (2005) #6
   - **Beat 101** (Chapter 5: Doom vs Namor) [old b035]: RECAPTURE NEEDED: NAMOR_ATTACK_PANEL — Namor attacking the Fantastic Four at the Baxter Building — framing: zoom — page: TBD_PAGE_PASS — note: Fantastic Four (1961) #6, p. 13 shows Namor entering through a Baxter Building window, but not Doom persuading him, an attack by Namor, or Namor sparing Sue. Capture a page showing Namor's attack or his decision to spare Sue; verify the specific page before using it. — **issue:** Fantastic Four (1961) #6
+
+## Appendix: Resolved Cabal Citation
+
+Beats 124 and 125 had no locked capture. Both now use the existing Visuals & Animation capture of New Avengers (2013) #24, page 13.
+
+- **Beat 124** (Chapter 5: Doom vs Namor): New Avengers (2013) #24, page 13 — CABAL_PANEL — Middle panel: seated Doom tells Namor that Namor should have come to him first — framing: panel_crop — ../ep01_doom/pages/new-avengers-2013-024/DOOM_INSULTED_PANEL_p13.webp
+- **Beat 125** (Chapter 5: Doom vs Namor): New Avengers (2013) #24, page 13 — DOOM_INSULTED_PANEL — Final wide panel: Doom stands at the end of the dining table and refuses to be anyone's second choice — framing: zoom — ../ep01_doom/pages/new-avengers-2013-024/DOOM_INSULTED_PANEL_p13.webp

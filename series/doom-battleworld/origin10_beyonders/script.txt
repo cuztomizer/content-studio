@@ -1,5 +1,5 @@
 # Origin Episode 10 — Doctor Doom vs. The Beyonders
-# Status: fully narrated | Beats: 79 | Words: 1771 | Est: 11.8 min @ 150 wpm (Target: 32 min)
+# Status: fully narrated | Beats: 79 | Words: 1783 | Est: 11.9 min @ 150 wpm (Target: 32 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -11,7 +11,7 @@ During the Final Incursion, warships invaded Manhattan on Earth-616. The Avenger
 Above Manhattan in the Ultimate Universe, another Earth loomed across the sky.
 
 [BEAT 003 | Secret Wars (2015) #5 | PAGE 15 | LOWER_PANEL — Doom standing in the white void facing the Beyonders | FRAMING zoom | ON_BOX | OLD b002]
-Before this throne, the beings facing Doom were ending the multiverse.
+Doom had confirmed to Doctor Strange that he was Rabum Alal. Now, in a white void, Doom faced the beings ending the multiverse.
 
 ## Chapter 1: The Ultimate Universe Strikes First
 
