@@ -2,8 +2,8 @@
 
 - **Status:** fully narrated
 - **Total beats:** 43 (previously 32)
-- **Needs capture:** 37
-- **On box:** 6
+- **Needs capture:** 36
+- **On box:** 7
 - **One page per beat:** Every beat below needs one captured page from marvelcomicsapp.com. Existing capture requests preserved; new beats appended.
 
 ## Fantastic Four (1961) #611 (19 beats)
@@ -86,5 +86,8 @@
 ## Appendix: Legacy Episode 1 Capture Review (Dec 31, 2026)
 
 - **Beats locked on box in this pass:** 5 (b003, b016, b032, b035, b041).
-- **Recapture requests:** 1.
-  - **Beat 029** (Chapter 4: Doomworld — The Universe That Rebelled) [old b100]: RECAPTURE NEEDED: INFINITY_GAUNTLETS_PANEL — Doom surviving the Celestials with the Infinity Gauntlets and alternate Dooms given by Valeria — framing: zoom — page: TBD_PAGE_PASS — note: Fantastic Four (1961) #611, p. 4 contradicts the V&A description: it shows Doom wearing glowing Infinity Gauntlets and flying through a bridge to another universe, without Celestials or alternate Dooms. Capture a verified page showing Doom surviving the Celestials with the Infinity Gauntlets and his alternate selves. — **issue:** Fantastic Four (1961) #611
+- **Recapture requests:** 0.
+
+### Resolved Legacy Recapture
+
+  - **Beat 029** (Chapter 4: Doomworld — The Universe That Rebelled) [old b100]: Fantastic Four (1961) #611, page 3 — INFINITY_GAUNTLETS_PANEL — After surviving the Mad Celestials, Doom sits enthroned among alternate Dooms chanting his name; bottom panels show him examining the two Infinity Gauntlets. The Celestials themselves are not shown. — framing: zoom — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/INFINITY_GAUNTLETS_PANEL_p03.webp`

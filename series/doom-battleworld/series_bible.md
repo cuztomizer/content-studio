@@ -93,17 +93,17 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 
 | Ep | Folder | Title (≤40 chars) | Chars | Status | Current Beats | Current Words | Current Min (@150 wpm) | Target Min |
 |---|---|---|---|---|---:|---:|---:|---|
-| **01** | `origin01_doom` | `Doctor Doom: Origin of the King` | 31 | **fully narrated** | 175 | 4,138 | 27.6 min | 25–40 min (27 min) |
+| **01** | `origin01_doom` | `Doctor Doom: Origin of the King` | 31 | **fully narrated** | 175 | 3,854 | 25.7 min | 25–40 min (27 min) |
 | **02** | `origin02_mephisto_torment` | `Doctor Doom vs Mephisto: Torment` | 32 | **fully narrated** | 108 | 4,013 | 26.8 min | 25–40 min (27 min) |
 | **03** | `origin03_iron_man` | `Doctor Doom vs Iron Man: Camelot` | 32 | **fully narrated** | 95 | 3,796 | 25.3 min | 25–40 min (26 min) |
 | **04** | `origin04_xmen` | `Doctor Doom vs the X-Men` | 24 | **fully narrated** | 108 | 3,702 | 24.7 min | 25–40 min (28 min) |
 | **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 82 | 2,667 | 17.8 min | 25–40 min (30 min) |
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 63 | 1,957 | 13.0 min | 25–40 min (30 min) |
 | **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,290 | 8.6 min | 25–40 min (32 min) |
-| **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 43 | 1,243 | 8.3 min | 25–40 min (30 min) |
-| **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 99 | 2,408 | 16.1 min | 25–40 min (34 min) |
+| **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 43 | 1,235 | 8.2 min | 25–40 min (30 min) |
+| **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 98 | 2,394 | 16.0 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 79 | 1,783 | 11.9 min | 25–40 min (32 min) |
-| — | **Origin Series Total (Ep 01–10)** | — | — | **all 10 fully narrated** | **890** | **26,997** | **180.0 min current** | **~296 min (~4h 56m / ~5 hrs)** |
+| — | **Origin Series Total (Ep 01–10)** | — | — | **all 10 fully narrated** | **889** | **26,691** | **177.9 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
 
 ---
@@ -111,10 +111,10 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 01 — `Doctor Doom: Origin of the King` *(31 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin01_doom/` (`script.txt`, `beats.json`, `metadata.md`, `capture_list.md`, `sources.md`)
 - **ES Title:** `Doctor Doom: El Origen del Rey` *(30 chars)*
-- **Runtime:** 175 beats, 4,138 words, **27.6 min** @ 150 wpm (Target: 25–40 min).
+- **Runtime:** 175 beats, 3,854 words, **25.7 min** @ 150 wpm (Target: 25–40 min).
 - **Hook:** God Emperor Doom sits on the throne of creation (*Secret Wars* #2 p. 19 on box), then flashes back to the scarred boy who fought Hell every Midsummer's Eve.
-- **Chapters & Verified Issues:** Cold Open (*Secret Wars* #2, #5; *Books of Doom* #6); Ch 1 Who Is Doctor Doom?; Ch 2 Romani Boy & Cynthia (*Books of Doom* #1–2, *FF Annual* #2, *Astonishing Tales* #8); Ch 3 State University & Reed Richards (*FF Annual* #2, *Books of Doom* #2–3); Ch 4 Monks, Iron Mask & King of Latveria (*FF Annual* #2, *FF* #278, *Books of Doom* #4–6, *FF* #5); Ch 5 Doom vs Namor (*FF* #6, *Sub-Mariner* #20, *Astonishing Tales* #6, *Super-Villain Team-Up* #11–14 [resolved #11–12]); Ch 5 Cabal citation [resolved]: "Doom is no man's second choice" is *New Avengers* (2013) #24, p. 13 ([page read](page_reads/new_avengers_2013_24.md)); Ch 6 Doom vs Black Panther (*Black Panther* 2009 #1); Ch 7 Doomwar (*Doomwar* #1–6 [resolved #2–5]). See `origin01_doom/sources.md`.
-- **Capture:** 34 beats on box (30 locked from V&A `capture_map.jsonl` + 2 SW 2015 pages + 2 New Avengers (2013) #24 beats); 141 beats queued, including 5 recaptures. Old sections 1–8 preserved unchanged.
+- **Chapters & Verified Issues:** Cold Open (*Secret Wars* #2, #5; *Astonishing Tales* #8 p. 31); Ch 1 Who Is Doctor Doom?; Ch 2 Romani Boy & Cynthia (*Books of Doom* #1–2, *FF Annual* #2, *Astonishing Tales* #8); Ch 3 State University & Reed Richards (*FF Annual* #2, *Books of Doom* #2–3); Ch 4 Monks, Iron Mask & King of Latveria (*FF Annual* #2, *FF* #278, *Books of Doom* #4–6, *FF* #5); Ch 5 Doom vs Namor (*FF* #6, *Sub-Mariner* #20, *Astonishing Tales* #6, *Super-Villain Team-Up* #11–14 [resolved #11–12]); Ch 5 Cabal citations [resolved]: Doom and Namor in the Cabal, *Black Panther* (2009) #1, p. 16 (b124); "Doom is no man's second choice" is *New Avengers* (2013) #24, p. 13 ([page read](page_reads/new_avengers_2013_24.md)) (b125); Ch 6 Doom vs Black Panther (*Rise of the Black Panther* 2018 #4 [resolved]: first Doom/T'Challa meeting, b129–b134; *Astonishing Tales* 1970 #6; *Black Panther* 2009 #1); Ch 7 Doomwar (*Doomwar* #1–6 [resolved #2–5]). See `origin01_doom/sources.md`.
+- **Capture:** 175 beats on box, locked from the V&A Origin 1 capture map and legacy recaptures; 0 beats queued, no recaptures. Old sections 1–8 preserved unchanged.
 - **Handoff:** Story handoff to Origin Episode 02 (*Triumph and Torment*).
 
 ### Origin Episode 02 — `Doctor Doom vs Mephisto: Torment` *(32 chars)* · **Status: `fully narrated`**
@@ -170,7 +170,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 08 — `Doctor Doom & Valeria: Doomworld` *(32 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin08_doomworld/`
 - **ES Title:** `Doctor Doom y Valeria: Doomworld` *(32 chars)*
-- **Runtime:** Currently 43 beats, 1,243 words (8.3 min; 6 beats on box). **Target: ~30 min (~4,500 words).**
+- **Runtime:** Currently 43 beats, 1,235 words (8.2 min; 7 beats on box). **Target: ~30 min (~4,500 words).**
 - **Hook:** Armed with two Infinity Gauntlets and a Parliament of alternate selves, Doctor Doom builds an entire universe — and watches it turn on him.
 - **Planned Chapters & Verified Issues:** Ch 1 Intelligencia & The Broken Mind (*Fall of the Hulks: Alpha* #1 [resolved], *Fantastic Four* #570–572 [resolved: Council of Reeds lobotomizing Dooms], Valeria restoring Uncle Doom; carries old `b085`); Ch 2 Future Foundation & The Mad Celestials (*FF* 2011 #1–16, *Fantastic Four* #600–604 — Doom fighting the Mad Celestials; carries old `b098`–`b100`); Ch 3 Parliament of Doom & Doomworld (*Fantastic Four* #611 — two Infinity Gauntlets, Doom's created universe rebelling; carries old `b101`–`b103`). See `origin08_doomworld/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 09 (*The Secret of Rabum Alal*).
@@ -178,10 +178,10 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 09 — `Doctor Doom: The Secret of Rabum Alal` *(37 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin09_rabum_alal/`
 - **ES Title:** `Doctor Doom: El Secreto de Rabum Alal` *(37 chars)*
-- **Runtime:** Currently 99 beats, 2,408 words (16.1 min; 18 beats on box). **Target: ~34 min (~5,100 words).**
+- **Runtime:** Currently 98 beats, 2,394 words (16.0 min; 18 beats on box). **Target: ~34 min (~5,100 words).**
 - **Hook:** A dark blue planet hangs over Doom's castle in Latveria, and bronze-armored soldiers pour over the castle walls (*New Avengers* 2013 #6, pp. 9–10).
-- **Chapters & Verified Issues:** Ch 1–3 Blue Hell over Latveria, the destruction of the other world, and the fallen artifact (*New Avengers* 2013 #6, pp. 5–20, 24); Ch 4 Dinner at Castle Doom (*New Avengers* 2013 #7, pp. 13–16); Ch 5–6 The Fall of Wakanda and Doom's laboratory (*New Avengers* 2013 #24, pp. 21–26, 28, 30–35); Ch 7 The Molecule Man Bombs (*Secret Wars* #5); Ch 8 Doom's Twenty-Five-Year Campaign (*Secret Wars* #5, *New Avengers* 2013 #30); Ch 9 The Beyonders Kill the Gods (*New Avengers* 2013 #30, pp. 5–24); Ch 10 The Secret of Rabum Alal (*New Avengers* 2013 #31, pp. 5–23). See `origin09_rabum_alal/sources.md`.
-- **Handoff:** Story handoff to Origin Episode 10 (*Doctor Doom vs the Beyonders*), ending on *New Avengers* (2013) #31 p. 23, where Doom confirms to Strange that he is Rabum Alal; b099 uses p. 24 as the handoff to Origin Episode 10.
+- **Chapters & Verified Issues:** Ch 1–3 Blue Hell over Latveria, the destruction of the other world, and the fallen artifact (*New Avengers* 2013 #6, pp. 5–20, 24); Ch 4 Dinner at Castle Doom (*New Avengers* 2013 #7, pp. 13–16); Ch 5–6 Doom parts with Namor, the fall of Wakanda and Shuri's stand, and Doom's laboratory (*New Avengers* 2013 #24, pp. 14, 21–26, 28, 30–35); Ch 7 The Molecule Man Bombs (*Secret Wars* #5); Ch 8 Doom's Twenty-Five-Year Campaign (*Secret Wars* #5); Ch 9 The Beyonders Kill the Gods (*New Avengers* 2013 #30, pp. 5–24); Ch 10 The Secret of Rabum Alal (*New Avengers* 2013 #31, pp. 5–23); Handoff to Origin Episode 10 (*New Avengers* 2013 #31, p. 24). See `origin09_rabum_alal/sources.md`.
+- **Handoff:** Story handoff to Origin Episode 10 (*Doctor Doom vs the Beyonders*), ending on *New Avengers* (2013) #31 p. 23, where Doom confirms to Strange that he is Rabum Alal; b098 uses p. 24 as the handoff to Origin Episode 10.
 
 ### Origin Episode 10 (origin finale) — `Doctor Doom vs the Beyonders` *(28 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin10_beyonders/`

@@ -7,9 +7,9 @@
   "title": "Doctor Doom: The Secret of Rabum Alal",
   "status": "fully narrated",
   "narrator_voice": "en-US-BrianMultilingualNeural",
-  "total_beats": 99,
-  "total_words": 2408,
-  "estimated_duration_min": 16.1,
+  "total_beats": 98,
+  "total_words": 2394,
+  "estimated_duration_min": 16.0,
   "sync_qa_verified": false,
   "one_page_per_beat": true,
   "timing_basis": "Estimated at 150 words per minute, the series planning rate. Lock to recorded Brian TTS before release.",
@@ -79,9 +79,9 @@
       "chapter": "Cold Open",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Yellow streaks crossed the sky beside the dark planet above Latveria. Such encounters between worlds were called Incursions.",
-      "spoken": "Yellow streaks crossed the sky beside the dark planet above Latveria. Such encounters between worlds were called Incursions.",
-      "word_count": 18,
+      "text": "Yellow streaks flashed across Latveria's sky, where another world had appeared overhead. Such encounters between worlds were called Incursions.",
+      "spoken": "Yellow streaks flashed across Latveria's sky, where another world had appeared overhead. Such encounters between worlds were called Incursions.",
+      "word_count": 19,
       "issue": "New Avengers (2013) #6",
       "page": 14,
       "panel_region": "YELLOW_STREAKS_PANEL — Middle panel: yellow streaks crossing the sky beside the dark planet",
@@ -228,9 +228,9 @@
       "chapter": "Chapter 1: Blue Hell over Latveria",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Below the huge planet, Black Swan stared upward, her red eyes glowing. Black Panther and Strange stood close behind her.",
-      "spoken": "Below the huge planet, Black Swan stared upward, her red eyes glowing. Black Panther and Strange stood close behind her.",
-      "word_count": 20,
+      "text": "Black Swan's red eyes glowed as she stared upward. Black Panther and Strange stood close behind her.",
+      "spoken": "Black Swan's red eyes glowed as she stared upward. Black Panther and Strange stood close behind her.",
+      "word_count": 17,
       "issue": "New Avengers (2013) #6",
       "page": 9,
       "panel_region": "BLACK_SWAN_LOOKS_UP_PANEL — Bottom panel: Black Swan looking upward with glowing red eyes, with Black Panther and Doctor Strange",
@@ -863,18 +863,47 @@
     {
       "beat": 30,
       "beat_id": "b030",
-      "chapter": "Chapter 5: The Fall of Wakanda",
+      "chapter": "Chapter 5: Doom and the Fall of Wakanda",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "In New Avengers issue twenty-four, Wakanda's fallen city burned beneath a blanket of smoke. Armed soldiers advanced past huge panther statues as blue streaks exploded on the ground.",
-      "spoken": "In New Avengers issue twenty-four, Wakanda's fallen city burned beneath a blanket of smoke. Armed soldiers advanced past huge panther statues as blue streaks exploded on the ground.",
-      "word_count": 28,
+      "text": "New Avengers issue twenty-four jumped eight months ahead, to Latveria. Doom took his leave of Prince Namor, leaving him slumped alone.",
+      "spoken": "New Avengers issue twenty-four jumped eight months ahead, to Latveria. Doom took his leave of Prince Namor, leaving him slumped alone.",
+      "word_count": 21,
+      "issue": "New Avengers (2013) #24",
+      "page": 14,
+      "panel_region": "DOOM_PARTS_WITH_NAMOR_PANEL — Doom pulls open a curtain and takes his leave; final panel of Namor slumped alone behind departing metal boots",
+      "framing": "panel_crop",
+      "capture_needed": true,
+      "tts_audio": "audio/beat_030.mp3",
+      "visual": {
+        "kind": "comic",
+        "issue": "New Avengers (2013) #24",
+        "page": 14,
+        "region": "DOOM_PARTS_WITH_NAMOR_PANEL — Doom pulls open a curtain and takes his leave; final panel of Namor slumped alone behind departing metal boots",
+        "panel": "DOOM_PARTS_WITH_NAMOR_PANEL — Doom pulls open a curtain and takes his leave; final panel of Namor slumped alone behind departing metal boots",
+        "framing": "panel_crop",
+        "asset_path": null,
+        "capture_needed": true
+      },
+      "panel_tag": "DOOM_PARTS_WITH_NAMOR_PANEL",
+      "panel_hint": "Doom pulls open a curtain and takes his leave; final panel of Namor slumped alone behind departing metal boots",
+      "asset_path": null
+    },
+    {
+      "beat": 31,
+      "beat_id": "b031",
+      "chapter": "Chapter 5: Doom and the Fall of Wakanda",
+      "speaker": "NARRATOR",
+      "voice": "en-US-BrianMultilingualNeural",
+      "text": "Meanwhile, Black Panther's city of Wakanda had fallen, with only 1,309 people left. Armed soldiers advanced past huge panther statues as explosions struck the smoking ruins.",
+      "spoken": "Meanwhile, Black Panther's city of Wakanda had fallen, with only 1,309 people left. Armed soldiers advanced past huge panther statues as explosions struck the smoking ruins.",
+      "word_count": 26,
       "issue": "New Avengers (2013) #24",
       "page": 21,
       "panel_region": "FALLEN_WAKANDA_PANEL — Burning ruins beneath smoke, huge panther statues, advancing soldiers, and blue streaks exploding on the ground",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_030.mp3",
+      "tts_audio": "audio/beat_031.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #24",
@@ -890,9 +919,9 @@
       "asset_path": null
     },
     {
-      "beat": 31,
-      "beat_id": "b031",
-      "chapter": "Chapter 5: The Fall of Wakanda",
+      "beat": 32,
+      "beat_id": "b032",
+      "chapter": "Chapter 5: Doom and the Fall of Wakanda",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Drones filled the sky above Wakandan defenders taking cover behind burning wreckage. Black Panther and his armed companions moved toward the towering ruins.",
@@ -903,7 +932,7 @@
       "panel_region": "WAKANDA_DEFENDERS_PANEL — Drones above soldiers sheltering behind wreckage; Black Panther and armed companions approaching towering ruins",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_031.mp3",
+      "tts_audio": "audio/beat_032.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #24",
@@ -919,9 +948,9 @@
       "asset_path": null
     },
     {
-      "beat": 32,
-      "beat_id": "b032",
-      "chapter": "Chapter 5: The Fall of Wakanda",
+      "beat": 33,
+      "beat_id": "b033",
+      "chapter": "Chapter 5: Doom and the Fall of Wakanda",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Inside a tunnel, Black Panther's group entered a room filled with glowing orange cylinders. When a bald man raised a device, Black Panther shouted for him to wait.",
@@ -932,7 +961,7 @@
       "panel_region": "ORANGE_CYLINDERS_PANEL — Room filled with glowing orange cylinders; Black Panther reaches out and shouts for a man holding a device to wait",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_032.mp3",
+      "tts_audio": "audio/beat_033.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #24",
@@ -948,9 +977,9 @@
       "asset_path": null
     },
     {
-      "beat": 33,
-      "beat_id": "b033",
-      "chapter": "Chapter 5: The Fall of Wakanda",
+      "beat": 34,
+      "beat_id": "b034",
+      "chapter": "Chapter 5: Doom and the Fall of Wakanda",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "A blue electrical blast forced Black Panther and his companions back. Maximus appeared beside one of the cylinders, grinning, with a group of figures beyond a glowing field.",
@@ -961,7 +990,7 @@
       "panel_region": "MAXIMUS_APPEARS_PANEL — Blue electrical blast, then Maximus grinning beside a cylinder in front of a glowing field",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_033.mp3",
+      "tts_audio": "audio/beat_034.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #24",
@@ -977,9 +1006,9 @@
       "asset_path": null
     },
     {
-      "beat": 34,
-      "beat_id": "b034",
-      "chapter": "Chapter 5: The Fall of Wakanda",
+      "beat": 35,
+      "beat_id": "b035",
+      "chapter": "Chapter 5: Doom and the Fall of Wakanda",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Proxima Midnight struck with her glowing spear. One of T'Challa's companions shouted for him to run and find another way.",
@@ -990,7 +1019,7 @@
       "panel_region": "PROXIMA_ATTACK_PANEL — Proxima Midnight thrusts her glowing spear while a companion urges T'Challa to escape",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_034.mp3",
+      "tts_audio": "audio/beat_035.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #24",
@@ -1006,9 +1035,9 @@
       "asset_path": null
     },
     {
-      "beat": 35,
-      "beat_id": "b035",
-      "chapter": "Chapter 5: The Fall of Wakanda",
+      "beat": 36,
+      "beat_id": "b036",
+      "chapter": "Chapter 5: Doom and the Fall of Wakanda",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "An explosion tore through the tunnel behind Black Panther and his companion as they fled. Proxima stood amid the flames, ready to pursue them.",
@@ -1019,7 +1048,7 @@
       "panel_region": "WAKANDA_ESCAPE_PANEL — Black Panther and a companion run down a tunnel as an explosion erupts; Proxima stands amid flames",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_035.mp3",
+      "tts_audio": "audio/beat_036.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #24",
@@ -1035,9 +1064,9 @@
       "asset_path": null
     },
     {
-      "beat": 36,
-      "beat_id": "b036",
-      "chapter": "Chapter 6: Doom's Secret Laboratory",
+      "beat": 37,
+      "beat_id": "b037",
+      "chapter": "Chapter 5: Doom and the Fall of Wakanda",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "Amid the smoke and ruins, T'Challa faced his tearful sister, Shuri, who held a spear. He began asking her to swear an oath.",
@@ -1048,7 +1077,7 @@
       "panel_region": "TCHALLA_SHURI_OATH_PANEL — A tearful Shuri holds a spear while an unmasked T'Challa faces her amid smoke and ruins",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_036.mp3",
+      "tts_audio": "audio/beat_037.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #24",
@@ -1064,9 +1093,9 @@
       "asset_path": null
     },
     {
-      "beat": 37,
-      "beat_id": "b037",
-      "chapter": "Chapter 6: Doom's Secret Laboratory",
+      "beat": 38,
+      "beat_id": "b038",
+      "chapter": "Chapter 5: Doom and the Fall of Wakanda",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
       "text": "With black paint across part of her face, Shuri lunged at Proxima Midnight, who wielded a crackling yellow spear. Drones and armored soldiers closed around them.",
@@ -1077,7 +1106,7 @@
       "panel_region": "SHURI_LEAPS_PANEL — Shuri with black paint across part of her face leaps at Proxima Midnight, surrounded by drones and armored soldiers",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_037.mp3",
+      "tts_audio": "audio/beat_038.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #24",
@@ -1093,37 +1122,37 @@
       "asset_path": null
     },
     {
-      "beat": 38,
-      "beat_id": "b038",
+      "beat": 39,
+      "beat_id": "b039",
       "chapter": "Chapter 6: Doom's Secret Laboratory",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "As Namor flew away under the stars, Doom took Kristoff down a spiral staircase. He entered a code into a keypad beside a large door marked with a blue mask, and access was granted.",
-      "spoken": "As Namor flew away under the stars, Doom took Kristoff down a spiral staircase. He entered a code into a keypad beside a large door marked with a blue mask, and access was granted.",
-      "word_count": 34,
+      "text": "Back in Latveria, Namor flew away from Doom's castle under a starry sky. Inside, Doom spoke with Kristoff, then led him down a spiral staircase to a door marked with a blue mask. Doom touched the keypad, and access was granted.",
+      "spoken": "Back in Latveria, Namor flew away from Doom's castle under a starry sky. Inside, Doom spoke with Kristoff, then led him down a spiral staircase to a door marked with a blue mask. Doom touched the keypad, and access was granted.",
+      "word_count": 41,
       "issue": "New Avengers (2013) #24",
       "page": 31,
-      "panel_region": "SECRET_LAB_DOOR_PANEL — Middle and lower panels: Doom and Kristoff descending a spiral staircase to a door with a blue mask emblem",
-      "framing": "panel_crop",
+      "panel_region": "SECRET_LAB_DOOR_PANEL — Opening panel of Namor flying away from the Latverian castle at night; Doom and Kristoff talking, then descending a spiral staircase to a door with a blue mask emblem",
+      "framing": "pan",
       "capture_needed": true,
-      "tts_audio": "audio/beat_038.mp3",
+      "tts_audio": "audio/beat_039.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #24",
         "page": 31,
-        "region": "SECRET_LAB_DOOR_PANEL — Middle and lower panels: Doom and Kristoff descending a spiral staircase to a door with a blue mask emblem",
-        "panel": "SECRET_LAB_DOOR_PANEL — Middle and lower panels: Doom and Kristoff descending a spiral staircase to a door with a blue mask emblem",
-        "framing": "panel_crop",
+        "region": "SECRET_LAB_DOOR_PANEL — Opening panel of Namor flying away from the Latverian castle at night; Doom and Kristoff talking, then descending a spiral staircase to a door with a blue mask emblem",
+        "panel": "SECRET_LAB_DOOR_PANEL — Opening panel of Namor flying away from the Latverian castle at night; Doom and Kristoff talking, then descending a spiral staircase to a door with a blue mask emblem",
+        "framing": "pan",
         "asset_path": null,
         "capture_needed": true
       },
       "panel_tag": "SECRET_LAB_DOOR_PANEL",
-      "panel_hint": "Middle and lower panels: Doom and Kristoff descending a spiral staircase to a door with a blue mask emblem",
+      "panel_hint": "Opening panel of Namor flying away from the Latverian castle at night; Doom and Kristoff talking, then descending a spiral staircase to a door with a blue mask emblem",
       "asset_path": null
     },
     {
-      "beat": 39,
-      "beat_id": "b039",
+      "beat": 40,
+      "beat_id": "b040",
       "chapter": "Chapter 6: Doom's Secret Laboratory",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1135,7 +1164,7 @@
       "panel_region": "DOOM_LABORATORY_PANEL — Large laboratory: scientists in white coats, machinery, and an older scientist addressing Doom and Kristoff",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_039.mp3",
+      "tts_audio": "audio/beat_040.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #24",
@@ -1151,8 +1180,8 @@
       "asset_path": null
     },
     {
-      "beat": 40,
-      "beat_id": "b040",
+      "beat": 41,
+      "beat_id": "b041",
       "chapter": "Chapter 6: Doom's Secret Laboratory",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1164,7 +1193,7 @@
       "panel_region": "LAB_CYLINDER_PANEL — Hooded technicians around a glowing blue panel and small cylinder; red-tinted flashback; scientist pressing a device",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_040.mp3",
+      "tts_audio": "audio/beat_041.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #24",
@@ -1180,8 +1209,8 @@
       "asset_path": null
     },
     {
-      "beat": 41,
-      "beat_id": "b041",
+      "beat": 42,
+      "beat_id": "b042",
       "chapter": "Chapter 6: Doom's Secret Laboratory",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1193,7 +1222,7 @@
       "panel_region": "LAB_NETWORK_PANEL — Upper, middle, and final panels: network display, Kristoff questioning Doom, and both before a structure crackling with pink energy",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_041.mp3",
+      "tts_audio": "audio/beat_042.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #24",
@@ -1209,8 +1238,8 @@
       "asset_path": null
     },
     {
-      "beat": 42,
-      "beat_id": "b042",
+      "beat": 43,
+      "beat_id": "b043",
       "chapter": "Chapter 6: Doom's Secret Laboratory",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1222,7 +1251,7 @@
       "panel_region": "MOLECULE_MAN_SPHERE_PANEL — Full-page image: blond Molecule Man crouching over a purple sphere while Doom and Kristoff watch through an upper window",
       "framing": "full_page",
       "capture_needed": true,
-      "tts_audio": "audio/beat_042.mp3",
+      "tts_audio": "audio/beat_043.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #24",
@@ -1238,8 +1267,8 @@
       "asset_path": null
     },
     {
-      "beat": 43,
-      "beat_id": "b043",
+      "beat": 44,
+      "beat_id": "b044",
       "chapter": "Chapter 7: The Molecule Man Bombs",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1251,7 +1280,7 @@
       "panel_region": "BEYONDERS_CREATE_UNIVERSES_PANEL — Bottom two panels: white light and blue-skinned Beyonders, described as the lords of white light who built whole universes",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_043.mp3",
+      "tts_audio": "audio/beat_044.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1266,8 +1295,8 @@
       "capture_status": "CAPTURED_ON_BOX"
     },
     {
-      "beat": 44,
-      "beat_id": "b044",
+      "beat": 45,
+      "beat_id": "b045",
       "chapter": "Chapter 7: The Molecule Man Bombs",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1279,7 +1308,7 @@
       "panel_region": "OWEN_CREATED_PANEL — Top panels: Owen Reece and Doom explain that the bored Beyonders created Molecule Man as a bomb",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_044.mp3",
+      "tts_audio": "audio/beat_045.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1294,8 +1323,8 @@
       "capture_status": "CAPTURED_ON_BOX"
     },
     {
-      "beat": 45,
-      "beat_id": "b045",
+      "beat": 46,
+      "beat_id": "b046",
       "chapter": "Chapter 7: The Molecule Man Bombs",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1307,7 +1336,7 @@
       "panel_region": "MIDDLE_PANEL — Flashback of Doom reaching toward Owen Reece at the end of the old multiverse",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_045.mp3",
+      "tts_audio": "audio/beat_046.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1322,8 +1351,8 @@
       "source_beat": "b106"
     },
     {
-      "beat": 46,
-      "beat_id": "b046",
+      "beat": 47,
+      "beat_id": "b047",
       "chapter": "Chapter 7: The Molecule Man Bombs",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1335,7 +1364,7 @@
       "panel_region": "TOP_AND_MIDDLE_PANELS — Owen Reece, the Molecule Man, sitting alone in the white chamber",
       "framing": "pan",
       "capture_needed": false,
-      "tts_audio": "audio/beat_046.mp3",
+      "tts_audio": "audio/beat_047.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1350,8 +1379,8 @@
       "source_beat": "b107"
     },
     {
-      "beat": 47,
-      "beat_id": "b047",
+      "beat": 48,
+      "beat_id": "b048",
       "chapter": "Chapter 7: The Molecule Man Bombs",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1363,7 +1392,7 @@
       "panel_region": "MIDDLE_PANEL — The white light of the Beyonders emerging beyond the multiverse",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_047.mp3",
+      "tts_audio": "audio/beat_048.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1378,8 +1407,8 @@
       "source_beat": "b108"
     },
     {
-      "beat": 48,
-      "beat_id": "b048",
+      "beat": 49,
+      "beat_id": "b049",
       "chapter": "Chapter 7: The Molecule Man Bombs",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1391,7 +1420,7 @@
       "panel_region": "TOP_RIGHT_PANEL — Owen Reece calls himself the bomb and tells Doom to watch him explode",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_048.mp3",
+      "tts_audio": "audio/beat_049.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1407,8 +1436,8 @@
       "capture_status": "CAPTURED_ON_BOX"
     },
     {
-      "beat": 49,
-      "beat_id": "b049",
+      "beat": 50,
+      "beat_id": "b050",
       "chapter": "Chapter 7: The Molecule Man Bombs",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1420,7 +1449,7 @@
       "panel_region": "MIDDLE_LEFT_PANEL — Owen Reece explains that the Beyonders made one of him in every universe",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_049.mp3",
+      "tts_audio": "audio/beat_050.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1436,8 +1465,8 @@
       "capture_status": "CAPTURED_ON_BOX"
     },
     {
-      "beat": 50,
-      "beat_id": "b050",
+      "beat": 51,
+      "beat_id": "b051",
       "chapter": "Chapter 7: The Molecule Man Bombs",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1449,7 +1478,7 @@
       "panel_region": "BOTTOM_PANEL — Doom meeting Earth-616's Owen Reece and realizing the Beyonders gave their bomb choices",
       "framing": "zoom",
       "capture_needed": false,
-      "tts_audio": "audio/beat_050.mp3",
+      "tts_audio": "audio/beat_051.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1464,8 +1493,36 @@
       "source_beat": "b111"
     },
     {
-      "beat": 51,
-      "beat_id": "b051",
+      "beat": 52,
+      "beat_id": "b052",
+      "chapter": "Chapter 7: The Molecule Man Bombs",
+      "speaker": "NARRATOR",
+      "voice": "en-US-BrianMultilingualNeural",
+      "text": "Owen asked Victor whether it was Victor who had found him, or he who had found Victor, forwards and backwards in time.",
+      "spoken": "Owen asked Victor whether it was Victor who had found him, or he who had found Victor, forwards and backwards in time.",
+      "word_count": 22,
+      "issue": "Secret Wars (2015) #5",
+      "page": 13,
+      "panel_region": "OWEN_TIME_TRAVEL_PANEL — Bottom-left panel: Owen asks Doom who found whom, forwards and backwards in time",
+      "framing": "panel_crop",
+      "capture_needed": false,
+      "tts_audio": "audio/beat_052.mp3",
+      "visual": {
+        "kind": "comic",
+        "issue": "Secret Wars (2015) #5",
+        "page": 13,
+        "region": "OWEN_TIME_TRAVEL_PANEL — Bottom-left panel: Owen asks Doom who found whom, forwards and backwards in time",
+        "panel": "OWEN_TIME_TRAVEL_PANEL — Bottom-left panel: Owen asks Doom who found whom, forwards and backwards in time",
+        "framing": "panel_crop",
+        "asset_path": "../../secret-wars-2015-issue05/pages/page_13.webp",
+        "capture_needed": false
+      },
+      "asset_path": "../../secret-wars-2015-issue05/pages/page_13.webp",
+      "capture_status": "CAPTURED_ON_BOX"
+    },
+    {
+      "beat": 53,
+      "beat_id": "b053",
       "chapter": "Chapter 7: The Molecule Man Bombs",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1477,7 +1534,7 @@
       "panel_region": "EARLY_DETONATION_PLAN_PANEL — Bottom-right close-up of Doom; Owen explains that all Molecule Men were meant to explode simultaneously",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_051.mp3",
+      "tts_audio": "audio/beat_053.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1492,8 +1549,8 @@
       "capture_status": "CAPTURED_ON_BOX"
     },
     {
-      "beat": 52,
-      "beat_id": "b052",
+      "beat": 54,
+      "beat_id": "b054",
       "chapter": "Chapter 8: Doom's Twenty-Five-Year Campaign",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1505,7 +1562,7 @@
       "panel_region": "OWEN_ALT_KILLINGS_PANEL — Top-left panel: a hooded figure; Owen explains that many versions of him had to be killed",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_052.mp3",
+      "tts_audio": "audio/beat_054.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1523,64 +1580,38 @@
       "capture_status": "CAPTURED_ON_BOX"
     },
     {
-      "beat": 53,
-      "beat_id": "b053",
+      "beat": 55,
+      "beat_id": "b055",
       "chapter": "Chapter 8: Doom's Twenty-Five-Year Campaign",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Doom and Owen traveled forwards and backwards through time. Owen later asked Victor which of them had found the other.",
-      "spoken": "Doom and Owen traveled forwards and backwards through time. Owen later asked Victor which of them had found the other.",
-      "word_count": 20,
-      "issue": "Secret Wars (2015) #5",
-      "page": 13,
-      "panel_region": "OWEN_TIME_TRAVEL_PANEL — Bottom-left panel: Owen asks Doom who found whom, forwards and backwards in time",
-      "framing": "panel_crop",
-      "capture_needed": false,
-      "tts_audio": "audio/beat_053.mp3",
-      "visual": {
-        "kind": "comic",
-        "issue": "Secret Wars (2015) #5",
-        "page": 13,
-        "region": "OWEN_TIME_TRAVEL_PANEL — Bottom-left panel: Owen asks Doom who found whom, forwards and backwards in time",
-        "panel": "OWEN_TIME_TRAVEL_PANEL — Bottom-left panel: Owen asks Doom who found whom, forwards and backwards in time",
-        "framing": "panel_crop",
-        "asset_path": "../../secret-wars-2015-issue05/pages/page_13.webp",
-        "capture_needed": false
-      },
-      "asset_path": "../../secret-wars-2015-issue05/pages/page_13.webp",
-      "capture_status": "CAPTURED_ON_BOX"
-    },
-    {
-      "beat": 54,
-      "beat_id": "b054",
-      "chapter": "Chapter 8: Doom's Twenty-Five-Year Campaign",
-      "speaker": "NARRATOR",
-      "voice": "en-US-BrianMultilingualNeural",
-      "text": "Owen believed that losing his sanity was better than allowing the multiverse to die early. He had accepted that cost willingly.",
-      "spoken": "Owen believed that losing his sanity was better than allowing the multiverse to die early. He had accepted that cost willingly.",
-      "word_count": 21,
+      "text": "Owen said that losing parts of himself had been a price worth paying, but the madness had not. They had failed to prevent the early death of the multiverse.",
+      "spoken": "Owen said that losing parts of himself had been a price worth paying, but the madness had not. They had failed to prevent the early death of the multiverse.",
+      "word_count": 29,
       "issue": "Secret Wars (2015) #5",
       "page": 14,
-      "panel_region": "OWEN_ACCEPTS_COST_PANEL — Middle panel: Owen says that madness was preferable to the early death of the multiverse",
+      "panel_region": "OWEN_ACCEPTS_COST_PANEL — Middle panel: Owen says losing parts of himself was worth the cost, but the resulting madness was not, because they failed",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_054.mp3",
+      "tts_audio": "audio/beat_055.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
         "page": 14,
-        "region": "OWEN_ACCEPTS_COST_PANEL — Middle panel: Owen says that madness was preferable to the early death of the multiverse",
-        "panel": "OWEN_ACCEPTS_COST_PANEL — Middle panel: Owen says that madness was preferable to the early death of the multiverse",
+        "region": "OWEN_ACCEPTS_COST_PANEL — Middle panel: Owen says losing parts of himself was worth the cost, but the resulting madness was not, because they failed",
+        "panel": "OWEN_ACCEPTS_COST_PANEL — Middle panel: Owen says losing parts of himself was worth the cost, but the resulting madness was not, because they failed",
         "framing": "panel_crop",
         "asset_path": "../../secret-wars-2015-issue05/pages/page_14.webp",
         "capture_needed": false
       },
       "asset_path": "../../secret-wars-2015-issue05/pages/page_14.webp",
-      "capture_status": "CAPTURED_ON_BOX"
+      "capture_status": "CAPTURED_ON_BOX",
+      "panel_tag": "OWEN_ACCEPTS_COST_PANEL",
+      "panel_hint": "Middle panel: Owen says losing parts of himself was worth the cost, but the resulting madness was not, because they failed"
     },
     {
-      "beat": 55,
-      "beat_id": "b055",
+      "beat": 56,
+      "beat_id": "b056",
       "chapter": "Chapter 8: Doom's Twenty-Five-Year Campaign",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1592,7 +1623,7 @@
       "panel_region": "TOP_AND_MIDDLE_PANELS — Doom and Owen Reece building the Black Swans religion to hunt Molecule Men",
       "framing": "pan",
       "capture_needed": false,
-      "tts_audio": "audio/beat_055.mp3",
+      "tts_audio": "audio/beat_056.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1607,8 +1638,8 @@
       "source_beat": "b114"
     },
     {
-      "beat": 56,
-      "beat_id": "b056",
+      "beat": 57,
+      "beat_id": "b057",
       "chapter": "Chapter 8: Doom's Twenty-Five-Year Campaign",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1620,7 +1651,7 @@
       "panel_region": "OWEN_LOSES_HIMSELF_PANEL — Middle panel: Owen explains that each death took away part of himself and that the Beyonders had built him too well",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_056.mp3",
+      "tts_audio": "audio/beat_057.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1636,8 +1667,8 @@
       "capture_status": "CAPTURED_ON_BOX"
     },
     {
-      "beat": 57,
-      "beat_id": "b057",
+      "beat": 58,
+      "beat_id": "b058",
       "chapter": "Chapter 8: Doom's Twenty-Five-Year Campaign",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1649,7 +1680,7 @@
       "panel_region": "DOOM_STRANGE_JOINS_PANEL — Bottom panels: figures appear among ruins as Owen recounts changing tactics and Stephen joining them",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_057.mp3",
+      "tts_audio": "audio/beat_058.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1664,65 +1695,8 @@
       "capture_status": "CAPTURED_ON_BOX"
     },
     {
-      "beat": 58,
-      "beat_id": "b058",
-      "chapter": "Chapter 8: Doom's Twenty-Five-Year Campaign",
-      "speaker": "NARRATOR",
-      "voice": "en-US-BrianMultilingualNeural",
-      "text": "Hank Pym would later raise a question about the Beyonders themselves. If they were so powerful, why had they taken so long to finish off their enemies?",
-      "spoken": "Hank Pym would later raise a question about the Beyonders themselves. If they were so powerful, why had they taken so long to finish off their enemies?",
-      "word_count": 27,
-      "issue": "New Avengers (2013) #30",
-      "page": 16,
-      "panel_region": "BEYONDERS_POWER_QUESTION_PANEL — Top row of Hank Pym and T'Challa; bottom panel of orange horned creatures and silver robots in space",
-      "framing": "panel_crop",
-      "capture_needed": true,
-      "tts_audio": "audio/beat_058.mp3",
-      "visual": {
-        "kind": "comic",
-        "issue": "New Avengers (2013) #30",
-        "page": 16,
-        "region": "BEYONDERS_POWER_QUESTION_PANEL — Top row of Hank Pym and T'Challa; bottom panel of orange horned creatures and silver robots in space",
-        "panel": "BEYONDERS_POWER_QUESTION_PANEL — Top row of Hank Pym and T'Challa; bottom panel of orange horned creatures and silver robots in space",
-        "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
-      },
-      "source_beat": "b115",
-      "panel_tag": "BEYONDERS_POWER_QUESTION_PANEL",
-      "panel_hint": "Top row of Hank Pym and T'Challa; bottom panel of orange horned creatures and silver robots in space",
-      "asset_path": null
-    },
-    {
       "beat": 59,
       "beat_id": "b059",
-      "chapter": "Chapter 8: Doom's Twenty-Five-Year Campaign",
-      "speaker": "NARRATOR",
-      "voice": "en-US-BrianMultilingualNeural",
-      "text": "Across the cosmos, colossal beings fought with beams and bursts of energy. Their battles began to weaken the boundaries between realities.",
-      "spoken": "Across the cosmos, colossal beings fought with beams and bursts of energy. Their battles began to weaken the boundaries between realities.",
-      "word_count": 21,
-      "issue": "New Avengers (2013) #30",
-      "page": 18,
-      "panel_region": "REALITY_BOUNDARIES_PANEL — Colossal beings firing beams across space as the boundaries between realities weaken",
-      "framing": "panel_crop",
-      "capture_needed": true,
-      "tts_audio": "audio/beat_059.mp3",
-      "visual": {
-        "kind": "comic",
-        "issue": "New Avengers (2013) #30",
-        "page": 18,
-        "region": "REALITY_BOUNDARIES_PANEL — Colossal beings firing beams across space as the boundaries between realities weaken",
-        "panel": "REALITY_BOUNDARIES_PANEL — Colossal beings firing beams across space as the boundaries between realities weaken",
-        "framing": "panel_crop",
-        "asset_path": null,
-        "capture_needed": true
-      },
-      "asset_path": null
-    },
-    {
-      "beat": 60,
-      "beat_id": "b060",
       "chapter": "Chapter 8: Doom's Twenty-Five-Year Campaign",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1734,7 +1708,7 @@
       "panel_region": "TOP_PANEL — Doom revealing the mass of collected Molecule Men weaponized as a bomb",
       "framing": "panel_crop",
       "capture_needed": false,
-      "tts_audio": "audio/beat_060.mp3",
+      "tts_audio": "audio/beat_059.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1749,8 +1723,8 @@
       "source_beat": "b116"
     },
     {
-      "beat": 61,
-      "beat_id": "b061",
+      "beat": 60,
+      "beat_id": "b060",
       "chapter": "Chapter 8: Doom's Twenty-Five-Year Campaign",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1762,7 +1736,7 @@
       "panel_region": "DOOM_WEAPON_PLAN_PANEL — Top panel: Doom with the collected Molecule Men assembled as a weapon",
       "framing": "zoom",
       "capture_needed": false,
-      "tts_audio": "audio/beat_061.mp3",
+      "tts_audio": "audio/beat_060.mp3",
       "visual": {
         "kind": "comic",
         "issue": "Secret Wars (2015) #5",
@@ -1779,8 +1753,8 @@
       "capture_status": "CAPTURED_ON_BOX"
     },
     {
-      "beat": 62,
-      "beat_id": "b062",
+      "beat": 61,
+      "beat_id": "b061",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1792,7 +1766,7 @@
       "panel_region": "PYM_RETURNS_PANEL — Three panels: Necropolis in Wakanda, Black Widow with T'Challa and Steve Rogers, and Reed kneeling beside Hank Pym",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_062.mp3",
+      "tts_audio": "audio/beat_061.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -1808,8 +1782,8 @@
       "asset_path": null
     },
     {
-      "beat": 63,
-      "beat_id": "b063",
+      "beat": 62,
+      "beat_id": "b062",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1821,7 +1795,7 @@
       "panel_region": "BEYONDERS_PROJECTION_PANEL — Upper projection of three towering pale figures; bottom panel of Hank gesturing toward a cylindrical device",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_063.mp3",
+      "tts_audio": "audio/beat_062.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -1837,8 +1811,8 @@
       "asset_path": null
     },
     {
-      "beat": 64,
-      "beat_id": "b064",
+      "beat": 63,
+      "beat_id": "b063",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1850,7 +1824,7 @@
       "panel_region": "STEVE_BEGINNING_PANEL — Upper panels of Hank holding a red cylinder and Reed opening a box; final close-up of Steve Rogers",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_064.mp3",
+      "tts_audio": "audio/beat_063.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -1866,8 +1840,8 @@
       "asset_path": null
     },
     {
-      "beat": 65,
-      "beat_id": "b065",
+      "beat": 64,
+      "beat_id": "b064",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1879,7 +1853,7 @@
       "panel_region": "PYM_WORLDS_PANEL — Four slanted flashback panels: tiny Hank before a dinosaur, armored Hank in ruins, a dark blue landscape, and a masked man",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_065.mp3",
+      "tts_audio": "audio/beat_064.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -1895,8 +1869,8 @@
       "asset_path": null
     },
     {
-      "beat": 66,
-      "beat_id": "b066",
+      "beat": 65,
+      "beat_id": "b065",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1908,7 +1882,7 @@
       "panel_region": "SPIKY_STATION_PANEL — Upper panel of a dark spiky space station surrounded by spacesuited figures; lower panel of one drifting figure",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_066.mp3",
+      "tts_audio": "audio/beat_065.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -1924,8 +1898,8 @@
       "asset_path": null
     },
     {
-      "beat": 67,
-      "beat_id": "b067",
+      "beat": 66,
+      "beat_id": "b066",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1937,7 +1911,7 @@
       "panel_region": "PYM_CONTROL_ROOM_PANEL — Corridor and control room panels: tiny Hank on a silver-armored figure, and alien creatures inside",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_067.mp3",
+      "tts_audio": "audio/beat_066.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -1953,8 +1927,8 @@
       "asset_path": null
     },
     {
-      "beat": 68,
-      "beat_id": "b068",
+      "beat": 67,
+      "beat_id": "b067",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1966,7 +1940,7 @@
       "panel_region": "BEYONDERS_ARRIVE_PANEL — Energy rings around a bald alien and the space station; final panel of three pale figures appearing through glowing openings",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_068.mp3",
+      "tts_audio": "audio/beat_067.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -1982,8 +1956,8 @@
       "asset_path": null
     },
     {
-      "beat": 69,
-      "beat_id": "b069",
+      "beat": 68,
+      "beat_id": "b068",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -1995,7 +1969,7 @@
       "panel_region": "STATION_BATTLE_PANEL — Top battle panel, middle control room panel, and bottom panel of a bald alien inside a circular star map",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_069.mp3",
+      "tts_audio": "audio/beat_068.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -2011,8 +1985,8 @@
       "asset_path": null
     },
     {
-      "beat": 70,
-      "beat_id": "b070",
+      "beat": 69,
+      "beat_id": "b069",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2024,7 +1998,7 @@
       "panel_region": "ORANGE_PORTAL_FALL_PANEL — Eyepatched man, wheel-like machine, orange battlefield, and bottom panel of two figures falling through an orange portal",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_070.mp3",
+      "tts_audio": "audio/beat_069.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -2040,8 +2014,8 @@
       "asset_path": null
     },
     {
-      "beat": 71,
-      "beat_id": "b071",
+      "beat": 70,
+      "beat_id": "b070",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2053,7 +2027,7 @@
       "panel_region": "BEYONDERS_WHY_PANEL — Top panels of Hank and T'Challa; large bottom panel of orange horned creatures and silver robots before a glowing circular structure",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_071.mp3",
+      "tts_audio": "audio/beat_070.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -2066,11 +2040,12 @@
       },
       "panel_tag": "BEYONDERS_WHY_PANEL",
       "panel_hint": "Top panels of Hank and T'Challa; large bottom panel of orange horned creatures and silver robots before a glowing circular structure",
-      "asset_path": null
+      "asset_path": null,
+      "source_beat": "b115"
     },
     {
-      "beat": 72,
-      "beat_id": "b072",
+      "beat": 71,
+      "beat_id": "b071",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2082,7 +2057,7 @@
       "panel_region": "KILLING_GODS_PANEL — Full-page image: huge glowing pale figure with outstretched hand amid red beams striking a metal structure in space",
       "framing": "full_page",
       "capture_needed": true,
-      "tts_audio": "audio/beat_072.mp3",
+      "tts_audio": "audio/beat_071.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -2098,8 +2073,8 @@
       "asset_path": null
     },
     {
-      "beat": 73,
-      "beat_id": "b073",
+      "beat": 72,
+      "beat_id": "b072",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2111,7 +2086,7 @@
       "panel_region": "COSMIC_BATTLE_PANEL — Three panels: colossal dark figures firing in space, and a caped silver-armored figure amid lightning and orange bursts",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_073.mp3",
+      "tts_audio": "audio/beat_072.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -2127,8 +2102,8 @@
       "asset_path": null
     },
     {
-      "beat": 74,
-      "beat_id": "b074",
+      "beat": 73,
+      "beat_id": "b073",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2140,7 +2115,7 @@
       "panel_region": "OVERLAPPING_BATTLEFIELDS_PANEL — Three tall vertical battle panels between upper and lower strips of Hank speaking",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_074.mp3",
+      "tts_audio": "audio/beat_073.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -2156,8 +2131,8 @@
       "asset_path": null
     },
     {
-      "beat": 75,
-      "beat_id": "b075",
+      "beat": 74,
+      "beat_id": "b074",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2169,7 +2144,7 @@
       "panel_region": "COSMIC_TOLL_PANEL — Large top panel of lifeless creatures and broken robots in space; lower inset and horizontal panels",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_075.mp3",
+      "tts_audio": "audio/beat_074.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -2185,8 +2160,8 @@
       "asset_path": null
     },
     {
-      "beat": 76,
-      "beat_id": "b076",
+      "beat": 75,
+      "beat_id": "b075",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2198,7 +2173,7 @@
       "panel_region": "PYM_LOSES_SANITY_PANEL — Full-page image: colossal figures filled with galaxies and stars amid white explosions",
       "framing": "full_page",
       "capture_needed": true,
-      "tts_audio": "audio/beat_076.mp3",
+      "tts_audio": "audio/beat_075.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -2214,8 +2189,8 @@
       "asset_path": null
     },
     {
-      "beat": 77,
-      "beat_id": "b077",
+      "beat": 76,
+      "beat_id": "b076",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2227,7 +2202,7 @@
       "panel_region": "WHAT_THEY_SAW_PANEL — Cosmic explosion with three flying figures; inset panels of a yellow-and-black hooded figure and pale beings",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_077.mp3",
+      "tts_audio": "audio/beat_076.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -2243,8 +2218,8 @@
       "asset_path": null
     },
     {
-      "beat": 78,
-      "beat_id": "b078",
+      "beat": 77,
+      "beat_id": "b077",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2256,7 +2231,7 @@
       "panel_region": "GOLDEN_MULTIVERSE_PANEL — Large upper panel of a huge golden hooded figure; three lower panels of energy striking it",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_078.mp3",
+      "tts_audio": "audio/beat_077.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -2272,8 +2247,8 @@
       "asset_path": null
     },
     {
-      "beat": 79,
-      "beat_id": "b079",
+      "beat": 78,
+      "beat_id": "b078",
       "chapter": "Chapter 9: The Beyonders Kill the Gods",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2285,7 +2260,7 @@
       "panel_region": "GOLDEN_BODY_DEAD_PANEL — Upper continuous view of a motionless giant golden body on rocky ground; bottom overhead view of the heroes",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_079.mp3",
+      "tts_audio": "audio/beat_078.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #30",
@@ -2301,8 +2276,8 @@
       "asset_path": null
     },
     {
-      "beat": 80,
-      "beat_id": "b080",
+      "beat": 79,
+      "beat_id": "b079",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2314,7 +2289,7 @@
       "panel_region": "LIBRARY_DOOR_PANEL — Upper panels: huge arched door framed by pink trees, three robed figures, and two watching silhouettes",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_080.mp3",
+      "tts_audio": "audio/beat_079.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2330,8 +2305,8 @@
       "asset_path": null
     },
     {
-      "beat": 81,
-      "beat_id": "b081",
+      "beat": 80,
+      "beat_id": "b080",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2343,7 +2318,7 @@
       "panel_region": "FLEEING_FIGURE_PANEL — Upper panels of a fleeing cloaked figure; lower panels of a red-eyed leader in a red cloak facing hovering aliens",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_081.mp3",
+      "tts_audio": "audio/beat_080.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2359,8 +2334,8 @@
       "asset_path": null
     },
     {
-      "beat": 82,
-      "beat_id": "b082",
+      "beat": 81,
+      "beat_id": "b081",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2372,7 +2347,7 @@
       "panel_region": "SEIZE_THE_DOOR_PANEL — Upper panels of a gold alien reporting to the leader; large bottom panel of battle before the huge door",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_082.mp3",
+      "tts_audio": "audio/beat_081.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2388,8 +2363,8 @@
       "asset_path": null
     },
     {
-      "beat": 83,
-      "beat_id": "b083",
+      "beat": 82,
+      "beat_id": "b082",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2401,7 +2376,7 @@
       "panel_region": "DOOR_DEFENSE_PANEL — Four panels: fighting amid orange light and fire, and a gold-horned figure pressing against the closing door",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_083.mp3",
+      "tts_audio": "audio/beat_082.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2417,8 +2392,8 @@
       "asset_path": null
     },
     {
-      "beat": 84,
-      "beat_id": "b084",
+      "beat": 83,
+      "beat_id": "b083",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2430,7 +2405,7 @@
       "panel_region": "GREAT_EYE_ARMS_PANEL — Upper and lower panels: gold alien examining a scarred hand and the red-eyed leader speaking to it",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_084.mp3",
+      "tts_audio": "audio/beat_083.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2446,8 +2421,8 @@
       "asset_path": null
     },
     {
-      "beat": 85,
-      "beat_id": "b085",
+      "beat": 84,
+      "beat_id": "b084",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2459,7 +2434,7 @@
       "panel_region": "GREEN_STEPS_PANEL — Top panel of figures entering a smoky hall; lower panels of the leader conjuring green magic beside green steps",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_085.mp3",
+      "tts_audio": "audio/beat_084.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2475,8 +2450,8 @@
       "asset_path": null
     },
     {
-      "beat": 86,
-      "beat_id": "b086",
+      "beat": 85,
+      "beat_id": "b085",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2488,7 +2463,7 @@
       "panel_region": "LIBRARY_INTERIOR_PANEL — Four panels: blue wall of strange objects, floating orbs and geometric structures, maze of staircases, and pale arched corridor",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_086.mp3",
+      "tts_audio": "audio/beat_085.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2504,8 +2479,8 @@
       "asset_path": null
     },
     {
-      "beat": 87,
-      "beat_id": "b087",
+      "beat": 86,
+      "beat_id": "b086",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2517,7 +2492,7 @@
       "panel_region": "LEADER_CALLS_SHURI_PANEL — Upper panels of the hooded leader and white-haired woman reading; lower panels of the leader recoiling from light",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_087.mp3",
+      "tts_audio": "audio/beat_086.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2533,8 +2508,8 @@
       "asset_path": null
     },
     {
-      "beat": 88,
-      "beat_id": "b088",
+      "beat": 87,
+      "beat_id": "b087",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2546,7 +2521,7 @@
       "panel_region": "STRANGE_UNVEILED_PANEL — Middle panels: bearded man with normal eyes and white-streaked temples opposite the white-haired woman; book page and close-ups",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_088.mp3",
+      "tts_audio": "audio/beat_087.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2562,8 +2537,8 @@
       "asset_path": null
     },
     {
-      "beat": 89,
-      "beat_id": "b089",
+      "beat": 88,
+      "beat_id": "b088",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2575,7 +2550,7 @@
       "panel_region": "STRANGE_ATTACKED_PANEL — Circular hall: Strange stumbling backward as white-robed figures watch; bottom panel of attackers firing blue and orange energy",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_089.mp3",
+      "tts_audio": "audio/beat_088.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2591,8 +2566,8 @@
       "asset_path": null
     },
     {
-      "beat": 90,
-      "beat_id": "b090",
+      "beat": 89,
+      "beat_id": "b089",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2604,7 +2579,7 @@
       "panel_region": "STRANGE_MAGIC_PANEL — Large panel of beams striking a spherical barrier; lower panels of Strange casting orange magic",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_090.mp3",
+      "tts_audio": "audio/beat_089.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2620,8 +2595,8 @@
       "asset_path": null
     },
     {
-      "beat": 91,
-      "beat_id": "b091",
+      "beat": 90,
+      "beat_id": "b090",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2633,7 +2608,7 @@
       "panel_region": "GREAT_EYE_TURNS_PANEL — Five tilted battle panels: Strange under attack and shadowy figures firing from a balcony",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_091.mp3",
+      "tts_audio": "audio/beat_090.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2649,8 +2624,8 @@
       "asset_path": null
     },
     {
-      "beat": 92,
-      "beat_id": "b092",
+      "beat": 91,
+      "beat_id": "b091",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2662,7 +2637,7 @@
       "panel_region": "FIRE_DRAGONS_PANEL — Top panel of robed figures making blue flames; middle and bottom panels of Strange surrounded by golden fire dragons",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_092.mp3",
+      "tts_audio": "audio/beat_091.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2678,8 +2653,8 @@
       "asset_path": null
     },
     {
-      "beat": 93,
-      "beat_id": "b093",
+      "beat": 92,
+      "beat_id": "b092",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2691,7 +2666,7 @@
       "panel_region": "STRANGE_FALLS_PANEL — Four slanted dragon battle panels; two lower panels of Strange falling through a bright arched doorway",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_093.mp3",
+      "tts_audio": "audio/beat_092.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2707,8 +2682,8 @@
       "asset_path": null
     },
     {
-      "beat": 94,
-      "beat_id": "b094",
+      "beat": 93,
+      "beat_id": "b093",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2720,7 +2695,7 @@
       "panel_region": "STRANGE_CAPTURED_PANEL — Upper panels of bruised, restrained Strange beneath a towering pale figure; bottom panel of a black sphere above the group",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_094.mp3",
+      "tts_audio": "audio/beat_093.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2736,8 +2711,8 @@
       "asset_path": null
     },
     {
-      "beat": 95,
-      "beat_id": "b095",
+      "beat": 94,
+      "beat_id": "b094",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2749,7 +2724,7 @@
       "panel_region": "RED_VOID_BRIDGE_PANEL — Bound Strange with gaunt white-haired beings; doorway panel; final overhead view crossing a narrow bridge over red clouds",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_095.mp3",
+      "tts_audio": "audio/beat_094.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2765,8 +2740,8 @@
       "asset_path": null
     },
     {
-      "beat": 96,
-      "beat_id": "b096",
+      "beat": 95,
+      "beat_id": "b095",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2778,7 +2753,7 @@
       "panel_region": "SHADOWY_THRONE_PANEL — Upper panels at a glowing gateway; lower panels of Strange before a huge shadowy figure on a smoky throne",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_096.mp3",
+      "tts_audio": "audio/beat_095.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2794,8 +2769,8 @@
       "asset_path": null
     },
     {
-      "beat": 97,
-      "beat_id": "b097",
+      "beat": 96,
+      "beat_id": "b096",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2807,7 +2782,7 @@
       "panel_region": "RABUM_ALAL_PANEL — Full-page splash: Doctor Doom in a hooded cloak and dark armor, metallic mask and glowing green eyes, surrounded by pink and purple smoke",
       "framing": "full_page",
       "capture_needed": false,
-      "tts_audio": "audio/beat_097.mp3",
+      "tts_audio": "audio/beat_096.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2826,8 +2801,8 @@
       "mapping_note": "New Avengers (2013) #31 p. 22 full-page reveal; existing on-box capture retained"
     },
     {
-      "beat": 98,
-      "beat_id": "b098",
+      "beat": 97,
+      "beat_id": "b097",
       "chapter": "Chapter 10: The Secret of Rabum Alal",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
@@ -2839,7 +2814,7 @@
       "panel_region": "RABUM_ALAL_CONFIRMED_PANEL — Top panels of Doctor Doom facing Strange; middle panel of Doom gesturing toward figures behind him; lower panels of Molecule Man",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_098.mp3",
+      "tts_audio": "audio/beat_097.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
@@ -2855,20 +2830,20 @@
       "asset_path": null
     },
     {
-      "beat": 99,
-      "beat_id": "b099",
+      "beat": 98,
+      "beat_id": "b098",
       "chapter": "Handoff to Origin Episode 10",
       "speaker": "NARRATOR",
       "voice": "en-US-BrianMultilingualNeural",
-      "text": "Two enormous gray beings tower over three terrified men. Next, the Final Incursion reaches Earth, and Doom faces the Beyonders, where killing a god will require a god.",
-      "spoken": "Two enormous gray beings tower over three terrified men. Next, the Final Incursion reaches Earth, and Doom faces the Beyonders, where killing a god will require a god.",
+      "text": "Two enormous gray beings towered over three terrified men. Next, the Final Incursion reached Earth, and Doom faced the Beyonders, where killing a god would require a god.",
+      "spoken": "Two enormous gray beings towered over three terrified men. Next, the Final Incursion reached Earth, and Doom faced the Beyonders, where killing a god would require a god.",
       "word_count": 28,
       "issue": "New Avengers (2013) #31",
       "page": 24,
       "panel_region": "FINAL_PAGE_GODS_PANEL — Three alarmed men look upward; large final panel of two enormous gray beings with glowing orange eyes towering over them",
       "framing": "panel_crop",
       "capture_needed": true,
-      "tts_audio": "audio/beat_099.mp3",
+      "tts_audio": "audio/beat_098.mp3",
       "visual": {
         "kind": "comic",
         "issue": "New Avengers (2013) #31",
