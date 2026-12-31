@@ -10,7 +10,7 @@ All narration is written in original prose for Comics Lane Truth.
 - [../page_reads/ff_2011_03.md](../page_reads/ff_2011_03.md) — FF (2011) #3, pp. 3, 8–13, 15, 17, 19, and 21–22: Doom's warning and villain symposium, Valeria's encounter with the four alternate Reeds, and their plan for war.
 
 ## Retained Legacy Captures
-- Old b085 → b061: *Fantastic Four (1961) #611*, page 21. Valeria kisses Doom on the cheek. Valeria's birth remains in Origin Episode 7.
+- Old b085 → b053: *Fantastic Four (1961) #611*, page 21. Valeria kisses Doom on the cheek. Valeria's birth remains in Origin Episode 7.
 - Old b098 → dropped: *Fantastic Four (1961) #600*, page 12. Kristoff sits on the throne at Castle Doom; Nathaniel Richards, between an alternate Reed and a blue-masked figure, tells Kristoff to throw the doors open because Victor's life depends on it.
 - Old b099 → b019: *Fantastic Four (1961) #258*, page 12. Young Kristoff beside Doom in Doom's library.
 - Old b100 → b041: *Fantastic Four (1961) #611*, page 3. Doom sits enthroned among alternate Dooms and examines two Infinity Gauntlets.

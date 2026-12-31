@@ -23,7 +23,7 @@ Chapter 7 no longer includes the Celestial confrontation and sacrifice beats. Th
   - **Beat 051** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld) [ON BOX]: Fantastic Four (1961) #611, page 19 — DOOM_LEGION_PANEL — A crowd chanting Doom's name swarms the leviathan and saves the escaping group. — framing: pan — ../ep01_doom/pages/fantastic-four-1998-611/DOOM_LEGION_PANEL_p19.webp
   - **Beat 052** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld) [ON BOX]: Fantastic Four (1961) #611, page 21 — VALERIA_THANKS_PANEL — Valeria leans close to Doom and tells him to say thank you. — framing: zoom — ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
   - **Beat 053** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld) [ON BOX]: Fantastic Four (1961) #611, page 21 — MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek — framing: panel_crop — ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
-  - **Beat 054** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld) [ON BOX]: Fantastic Four (1961) #611, page 21 — EVEN_RICHARDS_PANEL — After his rescue, Doom greets Reed Richards while Valeria stands with Reed and kisses Doom on the cheek. — framing: panel_crop — ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
+  - **Beat 054** (Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld) [ON BOX]: Fantastic Four (1961) #611, page 21 — EVEN_RICHARDS_PANEL — Bottom panels: close-up of Doom saying the debt is settled, then Reed smiling and telling Victor it is time to go home. — framing: panel_crop — ../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp
 
 ## FF (2011) #1 (4 beats)
   - **Beat 002** (Cold Open) [ON BOX]: FF (2011) #1, page 25 — SHADOWED_CAPED_FIGURE_PANEL — Valeria smiles beside a huge dark caped figure while Reed and his father face it; the figure's face stays hidden — framing: panel_crop — ../ep01_doom/pages/ff-2011-001/SHADOWED_CAPED_FIGURE_PANEL_p25.webp
@@ -76,3 +76,19 @@ Chapter 7 no longer includes the Celestial confrontation and sacrifice beats. Th
 
 ## New Avengers (2013) #6 (1 beats)
   - **Beat 055** (Handoff to Origin Episode 9) [NEEDS CAPTURE]: New Avengers (2013) #6, page TBD_PAGE_PASS — LATVERIA_BLUE_SKY_PANEL — A dead alternate Earth hanging in a blue sky above Latveria — framing: zoom
+
+## Newly locked Chapter 7 beats
+
+The first Chapter 7 lock newly put 11 beats on the box: old b045, b050, b051, b053, b054, b056, b057, b058, b059, b060, and the handoff b063. After the review, the handoff was reverted to its main version (New Avengers (2013) #6, page TBD_PAGE_PASS, still needing capture) because New Avengers (2013) #6, page 9 overlaps Origin Episode 9. Old b051, a repeated Parliament of Doom panel, was cut. Nine newly locked Chapter 7 beats remain on the box:
+
+- b042 (old b045), Fantastic Four (1998) #611, page 3
+- b043 (old b050), Fantastic Four (1998) #611, page 3
+- b044 (old b053), Fantastic Four (1998) #611, page 5
+- b046 (old b054), Fantastic Four (1998) #611, page 8
+- b047 (old b058), Fantastic Four (1998) #611, page 11
+- b049 (old b056), Fantastic Four (1998) #611, page 15
+- b050 (old b057), Fantastic Four (1998) #611, page 15
+- b051 (old b059), Fantastic Four (1998) #611, page 19
+- b052 (old b060), Fantastic Four (1998) #611, page 21
+
+Already on the box before that lock, and still on the box: b041 (old b049, page 3), b045 (old b052, page 5), b048 (old b055, page 15), b053 (old b061, page 21), and b054 (old b062, page 21).
