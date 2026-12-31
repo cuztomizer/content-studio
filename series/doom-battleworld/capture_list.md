@@ -104,9 +104,9 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
-- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 901
+- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 939
 - **On-box verified / locked pages:** 775 (including 31/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
-- **Total beats still needing Marvel Comics App capture:** 126 (0 in sections 1–8 + 126 across the remaining issue sections below)
+- **Total beats still needing Marvel Comics App capture:** 164 (0 in sections 1–8 + 164 across the remaining issue sections below)
 - **Ep 1 continuity lock:** All 31 requests in sections 1–8 above remain untouched and unrenumbered.
 
 ### Capture Summary by Episode
@@ -115,7 +115,7 @@ All 31 capture requests in sections 1–8 are preserved.
 |---|---|---|---|---|---|
 | 01 | Origin Episode 1 | fully narrated | 175 | 175 | 0 |
 | 02 | Origin Episode 2 | fully narrated | 98 | 98 | 0 |
-| 03 | Origin Episode 3 | fully narrated | 91 | 91 | 0 |
+| 03 | Origin Episode 3 | fully narrated | 129 | 91 | 38 |
 | 04 | Origin Episode 4 | fully narrated | 85 | 84 | 1 |
 | 05 | Origin Episode 5 | fully narrated | 61 | 61 | 0 |
 | 06 | Origin Episode 6 | fully narrated | 51 | 51 | 0 |
@@ -394,6 +394,56 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 4, Beat 076** (Chapter 6: A Matter of Faith & Latveria's Mutants) — REED_SAVES_KITTY_PANEL — Kitty’s disintegration is reversed after Sue and Franklin restore Reed’s confidence. — framing: panel_crop — page: 30 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/REED_BREAKTHROUGH_PANEL_p30.webp
   - **Origin Episode 4, Beat 077** (Chapter 6: A Matter of Faith & Latveria's Mutants) — DOOM_STUNG_BY_SUE_PANEL — Sue stands facing Doom and accuses him of creating the forged diary and trapping Reed. — framing: panel_crop — page: 32 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/DOOM_STUNG_BY_SUE_PANEL_p32.webp
   - **Origin Episode 4, Beat 078** (Chapter 6: A Matter of Faith & Latveria's Mutants) — SUE_CONFRONTS_DOOM_PANEL — Sue confronts Doom about the forgery; Doom dismisses her accusations and asks for proof. — framing: panel_crop — page: 32 — ON BOX: ../ep01_doom/pages/fantastic-four-vs-x-men-1987-04/DOOM_STUNG_BY_SUE_PANEL_p32.webp
+
+## 72. Iron Man (1968) #149 (7 beats)
+- **Search on marvelcomicsapp.com:** Iron Man (1968) #149
+  - **Origin Episode 3, Beat 007** (Chapter 1: Doomquest — The Trap in Latveria) — new: CAGLIOSTRO_PAYMENT_PANEL — Doom pays Cagliostro a chest of treasure for sorcery lessons. — framing: panel_crop — page: 8 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 008** (Chapter 1: Doomquest — The Trap in Latveria) — new: TIME_PORTAL_RETURN_PANEL — Doom returns through a glowing time portal while Cagliostro watches. — framing: panel_crop — page: 9 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 009** (Chapter 1: Doomquest — The Trap in Latveria) — new: HAUPTMANN_REPORT_PANEL — Hauptmann reports the withdrawn Stark electronics to Doom in the laboratory. — framing: panel_crop — page: 10 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 010** (Chapter 1: Doomquest — The Trap in Latveria) — new: DOCKS_AMBUSH_PANEL — An amphibious vehicle with mechanical arms bursts from the water near Iron Man. — framing: panel_crop — page: 11 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 012** (Chapter 1: Doomquest — The Trap in Latveria) — new: GENERAL_KRAIG_PANEL — General Kraig directs Tony Stark toward the castle of Victor von Doom. — framing: panel_crop — page: 16 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 019** (Chapter 1: Doomquest — The Trap in Latveria) — new: BOULDER_TRAP_PANEL — Iron Man throws off the boulders Doom dropped on him, leaving Doom slumped over the balcony. — framing: panel_crop — page: 20 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 021** (Chapter 1: Doomquest — The Trap in Latveria) — new: HAND_TO_HAND_PANEL — Doom and Iron Man fight hand to hand and are engulfed in energy. — framing: panel_crop — page: 22 — NEEDS CAPTURE:
+
+## 73. Iron Man (1968) #150 (12 beats)
+- **Search on marvelcomicsapp.com:** Iron Man (1968) #150
+  - **Origin Episode 3, Beat 030** (Chapter 2: King Arthur's Camelot) — new: TRUCE_WITH_KNIGHTS_PANEL — Iron Man stops Doom, and the two walk with the knights toward Camelot. — framing: panel_crop — page: 6 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 034** (Chapter 2: King Arthur's Camelot) — new: THRONE_DEMONSTRATION_PANEL — Iron Man lifts Arthur's throne with a reverse magnetic field. — framing: panel_crop — page: 8 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 039** (Chapter 2: King Arthur's Camelot) — new: MORGANA_IMPRISONED_PANEL — Arthur recounts Morgana's imprisonment while Iron Man offers to fight Doom. — framing: panel_crop — page: 14 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 040** (Chapter 2: King Arthur's Camelot) — new: DOOM_APPROACHES_CASTLE_PANEL — Doom rides toward Morgana's castle and studies the open drawbridge. — framing: panel_crop — page: 15 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 041** (Chapter 2: King Arthur's Camelot) — new: ILLUSORY_DRAWBRIDGE_PANEL — The object falls through the illusory drawbridge into the steaming moat. — framing: panel_crop — page: 16 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 044** (Chapter 2: King Arthur's Camelot) — new: DOOM_MOTHER_STORY_PANEL — Doom tells Morgan about his mother and his yearly battle with the demons of Hell. — framing: panel_crop — page: 19 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 052** (Chapter 3: Morgan le Fay's Undead War) — new: ARTHUR_ASKS_IRON_MAN_PANEL — Arthur asks Iron Man to fight beside him, and Iron Man confronts Doom above the armies. — framing: panel_crop — page: 23 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 057** (Chapter 3: Morgan le Fay's Undead War) — new: IRON_MAN_PUNCHES_DOOM_PANEL — Iron Man punches Doom and flies away toward Morgan's castle. — framing: panel_crop — page: 26 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 059** (Chapter 3: Morgan le Fay's Undead War) — new: BLACK_LIGHT_PANEL — Iron Man breaks free of black-light tendrils with a burst of white light. — framing: panel_crop — page: 28 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 061** (Chapter 3: Morgan le Fay's Undead War) — new: DOOM_SMASHES_WALL_PANEL — Doom smashes through the castle wall and demands to know where Morgana is. — framing: panel_crop — page: 33 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 062** (Chapter 3: Morgan le Fay's Undead War) — new: DOOM_PROPOSES_ALLIANCE_PANEL — Doom confronts Iron Man, then proposes combining their armor components to return home. — framing: panel_crop — page: 34 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 066** (Chapter 3: Morgan le Fay's Undead War) — new: WARP_DEVICE_PANEL — Iron Man and Doom activate the makeshift warp device as time rips open. — framing: panel_crop — page: 37 — NEEDS CAPTURE:
+
+## 74. Iron Man (1968) #249 (7 beats)
+- **Search on marvelcomicsapp.com:** Iron Man (1968) #249
+  - **Origin Episode 3, Beat 068** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: ARTIFACT_APPEARS_PANEL — A strange object materializes in yellow energy before Doom. — framing: panel_crop — page: 3 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 071** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: GRUNDLING_REPORT_PANEL — Grundling hands Doom a report on the artifact. — framing: panel_crop — page: 10 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 072** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: RENOIR_PANEL — Doom stands before a Renoir painting and speaks with Tony Stark. — framing: panel_crop — page: 14 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 073** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: DOOM_DEMANDS_CYLINDER_PANEL — Doom tells Tony he wants the glowing cylinder and gives him until tomorrow. — framing: panel_crop — page: 15 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 074** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: VAULT_EXPLOSIVES_PANEL — The artifact sits among explosives while Tony gives Rhodey the remote. — framing: panel_crop — page: 17 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 076** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: ROBOT_SELF_DESTRUCT_PANEL — A robot explodes beside Iron Man while Doom walks through the defenses. — framing: panel_crop — page: 20 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 078** (Chapter 4: The Doctor's Passion — The Twin Artifacts) — new: ARTIFACTS_JOINED_PANEL — Doom presses the two artifacts together as dark light gathers. — framing: panel_crop — page: 23 — NEEDS CAPTURE:
+
+## 75. Iron Man (1968) #250 (12 beats)
+- **Search on marvelcomicsapp.com:** Iron Man (1968) #250
+  - **Origin Episode 3, Beat 082** (Chapter 5: Recurring Knightmare — The Year 2093) — new: MERLIN_WELCOMES_PANEL — Merlin appears and welcomes Doom and Iron Man to London in 2093. — framing: panel_crop — page: 4 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 083** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DAISIES_PANEL — Merlin turns Doom's energy blast into daisies. — framing: panel_crop — page: 5 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 086** (Chapter 5: Recurring Knightmare — The Year 2093) — new: ARTHUR_PROOF_PANEL — Young Arthur recalls the flying throne, and Iron Man kneels before him. — framing: panel_crop — page: 8 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 087** (Chapter 5: Recurring Knightmare — The Year 2093) — new: STAR_MASS_PANEL — Arthur explains the Star Mass platforms, and Doom flies away. — framing: panel_crop — page: 9 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 090** (Chapter 5: Recurring Knightmare — The Year 2093) — new: ANDROS_REVEAL_PANEL — Andros Stark identifies himself to Iron Man. — framing: panel_crop — page: 17 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 093** (Chapter 5: Recurring Knightmare — The Year 2093) — new: FUTURE_DOOM_REVEAL_PANEL — The chair turns to reveal an ancient Doctor Doom. — framing: panel_crop — page: 24 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 095** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DOOM_CONFRONTS_MERLIN_PANEL — Doom confronts Merlin, then offers his service to young Arthur. — framing: panel_crop — page: 26 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 099** (Chapter 5: Recurring Knightmare — The Year 2093) — new: ARTHUR_ORDERS_PANEL — Arthur sends Iron Man against the platforms and Doom after the plot. — framing: panel_crop — page: 29 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 101** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DOOM_APPROACHES_FORTRESS_PANEL — Doom flies toward the fortress and is welcomed by his future self. — framing: panel_crop — page: 32 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 102** (Chapter 5: Recurring Knightmare — The Year 2093) — new: TWO_DOOMS_PANEL — Present-day Doom recoils from his machine-kept future self. — framing: panel_crop — page: 33 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 103** (Chapter 5: Recurring Knightmare — The Year 2093) — new: DOOM_BREAKS_RESTRAINTS_PANEL — Doom breaks free of the robot and blasts the control system. — framing: panel_crop — page: 35 — NEEDS CAPTURE:
+  - **Origin Episode 3, Beat 106** (Chapter 5: Recurring Knightmare — The Year 2093) — new: RETURN_SPELL_PANEL — Merlin begins the spell that sends Iron Man and Doom home. — framing: panel_crop — page: 37 — NEEDS CAPTURE:
 
 ## 81. Marvel Graphic Novel #27: Emperor Doom (1987) (14 beats)
 - **Search on marvelcomicsapp.com:** Marvel Graphic Novel #27: Emperor Doom (1987)
