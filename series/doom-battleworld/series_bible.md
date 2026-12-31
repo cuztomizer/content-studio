@@ -100,10 +100,10 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 | **05** | `origin05_avengers` | `Doctor Doom vs the Avengers` | 27 | **fully narrated** | 82 | 2,644 | 17.6 min | 25–40 min (30 min) |
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 63 | 1,949 | 13.0 min | 25–40 min (30 min) |
 | **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,278 | 8.5 min | 25–40 min (32 min) |
-| **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **beat-sheeted** | 32 | 803 | 5.4 min | 25–40 min (30 min) |
+| **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 43 | 1,262 | 8.4 min | 25–40 min (30 min) |
 | **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **beat-sheeted** | 23 | 619 | 4.1 min | 25–40 min (34 min) |
 | **10** | `origin10_beyonders` | `Doctor Doom vs the Beyonders` | 28 | **beat-sheeted** | 11 | 241 | 1.6 min | 25–40 min (32 min) |
-| — | **Origin Series Total (Ep 01–10)** | — | — | **7 full / 3 beat-sheeted** | **735** | **23,102** | **154.1 min current** | **~296 min (~4h 56m / ~5 hrs)** |
+| — | **Origin Series Total (Ep 01–10)** | — | — | **8 full / 2 beat-sheeted** | **746** | **23,561** | **157.1 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
 
 ---
@@ -167,7 +167,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 - **Planned Chapters & Verified Issues:** Ch 1 The Godfather (*Fantastic Four* 1998 #54 — Doom delivers and names Valeria; carries old `b081`); Ch 2 Under Her Skin & Unthinkable (*Fantastic Four* 1998 #67 [resolved], #68–70, #500 — Haazareth Three, sacrificing the original Valeria, torturing the FF, banishing Franklin to Hell, Reed outsmarting Doom with Strange's help; carries old `b082`–`b084`); Ch 3 Authoritative Action & Escaping Hell (*Fantastic Four* #503–508, #536–537 [resolved: escaping Hell via the Asgardian Ragnarok rift behind Mjolnir]). See `origin07_valeria_unthinkable/sources.md`.
 - **Handoff:** Story handoff to Origin Episode 08 (*Valeria: Doomworld*).
 
-### Origin Episode 08 — `Doctor Doom & Valeria: Doomworld` *(32 chars)* · **Status: `beat-sheeted`**
+### Origin Episode 08 — `Doctor Doom & Valeria: Doomworld` *(32 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin08_doomworld/`
 - **ES Title:** `Doctor Doom y Valeria: Doomworld` *(32 chars)*
 - **Runtime:** Currently 32 beats, 803 words (5.4 min beat sheet). **Target: ~30 min (~4,500 words).**
@@ -213,7 +213,7 @@ This PR (`feat/doom-origin-expansion`, stacked on PR #62) implements the ~5-hour
 | **05** | `Doctor Doom vs the Avengers` | 27 | Origin: Avengers, Kristoff Vernard, Emperor Doom | fully narrated | **25–40 min** |
 | **06** | `Doctor Doom: The First Godhood` | 30 | Origin: Silver Surfer Power Cosmic, 1984 Secret Wars | fully narrated | **25–40 min** |
 | **07** | `Doctor Doom: Unthinkable & Valeria` | 34 | Origin: Valeria's birth, Unthinkable, escaping Hell via Mjolnir | fully narrated | **25–40 min** |
-| **08** | `Doctor Doom & Valeria: Doomworld` | 32 | Origin: Council of Reeds, Future Foundation, Mad Celestials, Doomworld | beat-sheeted | **25–40 min** |
+| **08** | `Doctor Doom & Valeria: Doomworld` | 32 | Origin: Council of Reeds, Future Foundation, Mad Celestials, Doomworld | fully narrated | **25–40 min** |
 | **09** | `Doctor Doom: The Secret of Rabum Alal` | 37 | Origin: Latveria Incursion, Black Swans, Rabum Alal, Ivory Kings | beat-sheeted | **25–40 min** |
 | **10** | `Doctor Doom vs the Beyonders` | 28 | Origin finale: Final Incursion, Beyonders cliffhanger + Side Quest bridge | beat-sheeted | **25–40 min** |
 | **11** | `Doom & Wanda: The Wedding` | 25 | Side quest: Children's Crusade #1–9 + Battleworld Map handoff | fully narrated | **8.7 min** |

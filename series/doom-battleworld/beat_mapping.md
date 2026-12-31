@@ -89,7 +89,7 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b082 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1998) #67 | 23 | Origin Episode 7 | b013 | on-box page locked from V&A capture_map.jsonl (p. 23) |
 | b083 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #500 | 35 | Origin Episode 7 | b024 | on-box page locked from V&A capture_map.jsonl (p. 35) |
 | b084 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #500 | 38 | Origin Episode 7 | b030 | on-box page locked from V&A capture_map.jsonl (p. 38) |
-| b085 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #600 | TBD_PAGE_PASS | Origin Episode 8 | b002 | kept unchanged |
+| b085 | Chapter 9: Valeria Richards and Unthinkable | Fantastic Four (1961) #600 | TBD_PAGE_PASS | Origin Episode 8 | b003 | kept unchanged |
 | b086 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #2 | TBD_PAGE_PASS | Episode 11 (Side Quest) | b013 | kept unchanged |
 | b087 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #3 | TBD_PAGE_PASS | Episode 11 (Side Quest) | b018 | kept unchanged |
 | b088 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #4 | TBD_PAGE_PASS | Episode 11 (Side Quest) | b026 | kept unchanged |
@@ -102,12 +102,12 @@ Old source: `ep01_doom/beats.json` (124 beats). All **124 of 124** old beats are
 | b095 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #8 | TBD_PAGE_PASS | Episode 11 (Side Quest) | b061 | kept unchanged |
 | b096 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #8 | TBD_PAGE_PASS | Episode 11 (Side Quest) | b062 | kept unchanged |
 | b097 | Chapter 10: Doom and Scarlet Witch — The Children's Crusade | Avengers: The Children's Crusade (2010) #8 | TBD_PAGE_PASS | Episode 11 (Side Quest) | b064 | kept unchanged |
-| b098 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #600 | TBD_PAGE_PASS | Origin Episode 8 | b004 | kept unchanged |
-| b099 | Chapter 11: Doomworld and the Incursions | FF (2011) #3 | TBD_PAGE_PASS | Origin Episode 8 | b011 | kept unchanged |
-| b100 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | TBD_PAGE_PASS | Origin Episode 8 | b021 | kept unchanged |
-| b101 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | TBD_PAGE_PASS | Origin Episode 8 | b023 | kept unchanged |
-| b102 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | TBD_PAGE_PASS | Origin Episode 8 | b025 | kept unchanged |
-| b103 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | TBD_PAGE_PASS | Origin Episode 8 | b030 | kept unchanged |
+| b098 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #600 | 12 | Origin Episode 8 | b005 | on-box page locked from V&A capture_map.jsonl (p. 12) |
+| b099 | Chapter 11: Doomworld and the Incursions | FF (2011) #3 | TBD_PAGE_PASS | Origin Episode 8 | b016 | kept unchanged |
+| b100 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | TBD_PAGE_PASS | Origin Episode 8 | b029 | kept unchanged |
+| b101 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | TBD_PAGE_PASS | Origin Episode 8 | b032 | kept unchanged |
+| b102 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | TBD_PAGE_PASS | Origin Episode 8 | b035 | kept unchanged |
+| b103 | Chapter 11: Doomworld and the Incursions | Fantastic Four (1961) #611 | TBD_PAGE_PASS | Origin Episode 8 | b041 | kept unchanged |
 | b104 | Chapter 11: Doomworld and the Incursions | New Avengers (2013) #31 | TBD_PAGE_PASS | Origin Episode 9 | b002 | kept unchanged |
 | b105 | Chapter 11: Doomworld and the Incursions | New Avengers (2013) #31 | TBD_PAGE_PASS | Origin Episode 9 | b012 | kept unchanged |
 | b106 | Chapter 12: Rabum Alal and the Beyonders | Secret Wars (2015) #5 | 10 | Origin Episode 9 | b006 | kept unchanged |
