@@ -1,5 +1,5 @@
 # Origin Episode 3 — Doctor Doom vs Iron Man: Camelot
-# Status: fully narrated | Beats: 91 | Words: 2324 | Est: 15.5 min @ 150 wpm (Target: 25–40 min)
+# Status: fully narrated | Beats: 91 | Words: 2171 | Est: 14.5 min @ 150 wpm (Target: 25–40 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -37,7 +37,7 @@ The portal into Castle Doom stood wide open. Iron Man's sensors showed the light
 Inside the corridor, robot guards sprang at Iron Man. He struck them down and stood over the broken machines, deciding Doom's favorite toy was a whole army of robots.
 
 [BEAT 011 | Iron Man (1968) #149 | PAGE 19 | STARK_COMPONENTS_PANEL — Previously saved on-box page designated for this beat in the capture list. | FRAMING panel_crop | ON_BOX]
-Years before Doom ever partnered with Doctor Strange, he searched history for a way to free his mother. In Iron Man issue one hundred forty-nine, Doom's agents stole components from Stark International, bringing Iron Man straight into his hidden castle.
+On the balcony, Doom looked down the corridor as Iron Man arrived. Iron Man said the components belonged to him, and Doom refused to return them.
 
 [BEAT 012 | Iron Man (1968) #149 | PAGE 19 | DOOM_MONOLOGUE_PANEL — Doom confronts Iron Man inside his fortress. | FRAMING zoom | ON_BOX]
 Doom confronted Iron Man inside his fortress. The two armored men faced each other in the castle.
@@ -66,7 +66,7 @@ Hauptmann laughed over the wreckage and said they were trapped in the past, gone
 ## Chapter 2: King Arthur's Camelot
 
 [BEAT 020 | Iron Man (1968) #150 | PAGE 3 | CAMELOT_APPROACH_PANEL — Camelot rises across green hills. | FRAMING pan | ON_BOX]
-Riding beside the stunned knights, Stark and Doom crested a ridge and beheld the banners of Camelot snapping in the wind. Even beneath his faceplate, Tony Stark felt the surreal weight of stepping straight into legend.
+After the fight in the woods, Doom and Iron Man stood before the castle. They looked toward it, and both recognized Camelot.
 
 [BEAT 021 | Iron Man (1968) #150 | PAGE 4 | KNIGHTS_AMBUSH_PANEL — Knights confront Iron Man and Doom outdoors; the scene is not a misty forest. | FRAMING pan | ON_BOX]
 In Iron Man issue one hundred fifty, knights confronted Iron Man and Doom outdoors. The armored strangers faced the mounted patrol, and the meeting turned into a skirmish.
@@ -84,7 +84,7 @@ Doom stood before Arthur's court, his green cloak and iron mask set against the 
 In Arthur's throne room, the court bowed and hailed King Arthur. Sir Gareth accused the two armored strangers of magic, and Arthur told him to answer those accusations.
 
 [BEAT 026 | Iron Man (1968) #150 | PAGE 9 | ARTHUR_COURT_PANEL — King Arthur studies the two armored strangers. | FRAMING pan | ON_BOX]
-King Arthur welcomed Iron Man as a noble champion clad in strange red-and-gold mail, while watching the green-cloaked monarch beside him with quiet suspicion. Stark tried to focus on finding enough metal and power to rebuild a time circuit.
+Arthur said he was most impressed with Iron Man. Doom refused to lower himself to perform parlor tricks and said he was already a king, and Arthur withdrew his judgment and said the time-lost warriors could remain.
 
 [BEAT 027 | Iron Man (1968) #150 | PAGE 11 | DOOM_LODGINGS_PANEL — In Camelot's lodgings, Doom questions a woman about Morgan le Fay's castle. | FRAMING panel_crop | ON_BOX]
 In the stone-walled lodgings at Camelot, Doom sat beside a burning brazier. He questioned a woman and demanded to know where Morgan le Fay's castle lay.
@@ -134,7 +134,7 @@ The skeletal riders closed around the knights, and the fight continued on the fi
 Iron Man and Doctor Doom fought above the battle, trading blows among the undead. Arthur's knights and the skeletal warriors clashed on the ground below.
 
 [BEAT 042 | Iron Man (1968) #150 | PAGE 25 | DOOM_VS_STARK_CAMELOT_PANEL — Previously saved on-box page designated for this beat in the capture list. | FRAMING panel_crop | ON_BOX]
-For Stark, Camelot was a battle to save King Arthur. For Doom, every blast Iron Man fired was one more hero standing between a son and his mother's soul.
+King Arthur shouted for the devil to die before the holy might of Excalibur. Iron Man and Doctor Doom fought above the fallen warriors, and Doom said a repulsor blast could not hit him.
 
 [BEAT 043 | Iron Man (1968) #150 | PAGE 27 | STARK_DIVE_PANEL — Iron Man flies through Morgan's magical projectiles. | FRAMING pan | ON_BOX]
 Iron Man flew through Morgan's magical projectiles. The blasts crossed the air around him as he drove forward.
@@ -157,7 +157,7 @@ Back in the present, Doom told Iron Man the adventure was finished and that he w
 ## Chapter 4: Recurring Knightmare — The Year 2093
 
 [BEAT 049 | Iron Man (1968) #249 | PAGE 4 | DOOM_ARTIFACT_EXAM_PANEL — Doom holds the glowing relic inside his castle. | FRAMING zoom | ON_BOX]
-Inside Castle Doom, every scanner Victor aimed at the mysterious relic returned readings that defied modern science. Sensing the unmistakable signature of ancient Arthurian magic, Doom wasted zero time on diplomacy and marched straight after Stark's matching piece.
+In Castle Doom, guards reported an intruder in the castle. Doom held the glowing relic and said its power must be his.
 
 [BEAT 050 | Iron Man (1968) #249 | PAGE 8 | STARK_ARTIFACT_SCAN_PANEL — Iron Man analyzes the artifact with a laboratory scanner, not a holographic display. | FRAMING panel_crop | ON_BOX]
 Iron Man analyzed the artifact with a laboratory scanner. The relic sat under the machine as Stark studied the readings.
@@ -169,7 +169,7 @@ Iron Man fought Doom's robots at Stark Enterprises. The machines closed around h
 In Iron Man issue two hundred forty-nine, identical ancient relics appeared simultaneously in Latveria and at Stark Enterprises. Obsessed with unlocking their combined power, Doom launched an immediate assault to tear Stark's facility apart and claim both halves.
 
 [BEAT 053 | Iron Man (1968) #249 | PAGE 24 | MYSTIC_ARTIFACTS_PANEL — Previously saved on-box page designated for this beat in the capture list. | FRAMING panel_crop | ON_BOX]
-That rivalry wasn't finished. In Iron Man issues two hundred forty-nine and two hundred fifty, matching mystical artifacts pulled Doom and Iron Man forward in time to the year twenty ninety-three.
+The artifacts brought Doom and Iron Man together. Iron Man was pulled through the joined relics and into the darkness.
 
 [BEAT 054 | Iron Man (1968) #249 | PAGE 24 | ARTIFACTS_FUSE_PANEL — The joined artifacts erupt in dark light rather than emerald and gold. | FRAMING zoom | ON_BOX]
 The joined artifacts erupted in dark light. Doom and Iron Man were caught in the burst and carried away.
@@ -190,7 +190,7 @@ Doom was out in the futuristic city after leaving Merlin. He moved through the s
 An orbital beam struck the city. The blast came down on New Camelot from above.
 
 [BEAT 060 | Iron Man (1968) #250 | PAGE 21 | ANDROS_STARK_ATTACK_PANEL — Andros Stark attacks Tony Stark. | FRAMING panel_crop | ON_BOX]
-Across the city, Andros Stark closed in on the boy king in heavily weaponized twenty-ninety-three armor, mocking his ancestor Tony as a relic from a softer century. Only one weapon on Earth could pierce Andros's future plating.
+Andros Stark struck Iron Man and sent him falling back toward Earth. Stark said his systems were shutting down.
 
 [BEAT 061 | Iron Man (1968) #250 | PAGE 23 | FAILED_TIME_MACHINE_PANEL — Merlin causes Doom's time device to fail; Doom does not smash a circuit. | FRAMING panel_crop | ON_BOX]
 Merlin caused Doom's time device to fail. The machine Doom had built did not carry him home.
@@ -202,7 +202,7 @@ The man behind the orbital attacks was Andros Stark, Tony Stark's ruthless futur
 Merlin revealed the lake beneath the parking lot while Doom watched. The sacred water lay under the concrete, and Excalibur waited there.
 
 [BEAT 064 | Iron Man (1968) #250 | PAGE 28 | DOOM_UNWORTHY_PANEL — Doom struggles and fails to pull Excalibur free. | FRAMING zoom | ON_BOX]
-Doom seized the grip with full hydraulic strength and poured mystic fire into the stone, convinced that his sovereign will made him worthy of any crown. The sword did not move a millimeter — an insult that burned Victor deeper than any repulsor blast.
+Doom struggled and failed to pull Excalibur free. The sword stayed in the stone.
 
 [BEAT 065 | Iron Man (1968) #250 | PAGE 28 | PARKING_LOT_EXCALIBUR_PANEL — Previously saved on-box page designated for this beat in the capture list. | FRAMING zoom | ON_BOX]
 Iron Man drew Excalibur from the stone. He said the sword had chosen him, and Doom answered that this was not the way to get on his good side.
@@ -217,7 +217,7 @@ Present-day Doom confronted his aged future self. The two Dooms faced each other
 Present-day Doom faced his future self. He struck the aged Doom down and said the future was fluid, and by changing it he could not become that man.
 
 [BEAT 069 | Iron Man (1968) #250 | PAGE 39 | MEMORY_WIPE_PANEL — Doom and Stark return to the present without remembering the future. | FRAMING pan | ON_BOX]
-Back in the present day, neither Victor von Doom nor Tony Stark remembered a single second of New Camelot. Yet Merlin's memory wipe missed one tiny detail buried inside the hardware of Tony's old armor.
+Back in the present, Doom and Iron Man did not remember what had happened after the artifact. Stark said the artifact was gone, and neither of them could say how they had returned.
 
 ## Chapter 5: Legacy of Doom — The Forgotten Circuit
 
@@ -231,16 +231,16 @@ Stark played back helmet footage showing Doom. The recording showed the forgotte
 A flashback showed Iron Man and Doom battling at Camelot. The recovered memory showed the two armored rivals in that fight.
 
 [BEAT 073 | Iron Man: Legacy of Doom (2008) #1 | PAGE 6 | DOOM_FLASHBACK_PANEL — Flashback of Iron Man and Doom clashing at Camelot. | FRAMING panel_crop | ON_BOX]
-Worse still, the logs revealed a lost clash with Doom tied directly to the Arthurian relics. Tony sealed his modern armor and began hunting for any trace of Latverian activity around Britain's ancient sites.
+The flashback showed Iron Man and Doom fighting, then working together, and finally parting.
 
 [BEAT 074 | Iron Man: Legacy of Doom (2008) #1 | PAGE 6 | DOOM_FLASHBACK_PANEL — Flashback of Iron Man and Doom battling at Camelot. | FRAMING panel_crop | ON_BOX]
 The flashback showed Iron Man and Doctor Doom clashing at Camelot. Doom and Stark fought in that remembered battle.
 
 [BEAT 075 | Iron Man: Legacy of Doom (2008) #2 | PAGE 4 | MORGAN_DEFIANT_PANEL — Morgan angrily defies Doom from inside his mystic cage. | FRAMING panel_crop | ON_BOX]
-When Doom descended into Morgan le Fay's prison, the ancient sorceress mocked him for returning like a beggar after their failure at Camelot. Doom reminded her coldly that a debt to Victor von Doom never expires — and left her no choice but to channel her Pendragon blood into the metal.
+Morgan defied Doom from inside the mystic cage he had designed. She said the bargain they made was in her spell-guarded exile, and that she had agreed to aid an attack on her brother, King Arthur.
 
 [BEAT 076 | Iron Man: Legacy of Doom (2008) #2 | PAGE 6 | MORGAN_PRISON_PANEL — Doom confronts imprisoned Morgan with the Excalibur shard. | FRAMING zoom | ON_BOX]
-In Legacy of Doom issue two, Doom had already made his move. Tracking down the imprisoned Morgan le Fay, he reminded her of the ancient debt she still owed him from Camelot and produced a recovered shard of Excalibur.
+Morgan told Doom she had a better offer, now that he had Iron Man. She offered to help cast a spell that only one with Pendragon blood could accomplish, and Doom said that if she refused he would return her to Mephisto.
 
 [BEAT 077 | Iron Man: Legacy of Doom (2008) #2 | PAGE 16 | PENDRAGON_RITUAL_PANEL — Morgan channels purple magic into the shard, fusing it with Doom's armor. | FRAMING panel_crop | ON_BOX]
 Morgan channeled purple magic into the shard, fusing it with Doom's armor. The reforged power settled into the metal.
@@ -257,7 +257,7 @@ Doom still held Excalibur. The sword remained in his grasp.
 ## Chapter 6: Legacy of Doom — Excalibur and Mephisto's Trap
 
 [BEAT 081 | Iron Man: Legacy of Doom (2008) #3 | PAGE 4 | EXCALIBUR_DOOM_VS_STARK_PANEL — Doom uses Excalibur to deflect Iron Man's repulsor beam and attacks him. | FRAMING panel_crop | ON_BOX]
-In Legacy of Doom issue three, Iron Man intercepted Doom and immediately learned how helpless modern science was against Arthurian sorcery. Wielding Excalibur, Doom tore through Stark's armor plating and forced Tony to retreat just to survive.
+Iron Man fired at Doom. Doom blocked the blast with Excalibur, and the strike burst against the blade.
 
 [BEAT 082 | Iron Man: Legacy of Doom (2008) #3 | PAGE 23 | SCABBARD_FUSION_PANEL — The soul of the scabbard charges through Iron Man's armor. | FRAMING zoom | ON_BOX]
 Iron Man stood filled with energy as the scabbard coursed through his armor. The mystical charge surrounded the suit.
