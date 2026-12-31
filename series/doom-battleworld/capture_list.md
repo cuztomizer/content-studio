@@ -104,9 +104,9 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## Capture Requests Beyond Sections 1–8 (by issue)
 
-- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 959
-- **On-box verified / locked pages:** 165 (including 27/31 beats from sections 1–8 locked via V&A `ep01_doom/capture_map.jsonl`, plus locked captures and verified Secret Wars 2015 pages)
-- **Total beats still needing Marvel Comics App capture:** 794 (4 in sections 1–8 + 790 across 102 issues below)
+- **Total beats across Origin Episodes 01–10 + Episode 11 (Side Quest):** 960
+- **On-box verified / locked pages:** 172 (including 27/31 beats from sections 1–8 locked via V&A capture maps, plus locked captures and verified Secret Wars 2015 pages)
+- **Total beats still needing Marvel Comics App capture:** 788 (4 in sections 1–8 + 784 across 100 issue sections below)
 - **Ep 1 continuity lock:** All 31 requests in sections 1–8 above remain untouched and unrenumbered.
 
 ### Capture Summary by Episode
@@ -121,7 +121,7 @@ All 31 capture requests in sections 1–8 are preserved.
 | 06 | Origin Episode 6 | fully narrated | 63 | 15 | 48 |
 | 07 | Origin Episode 7 | fully narrated | 38 | 4 | 34 |
 | 08 | Origin Episode 8 | fully narrated | 43 | 6 | 37 |
-| 09 | Origin Episode 9 | fully narrated | 98 | 11 | 87 |
+| 09 | Origin Episode 9 | fully narrated | 99 | 18 | 81 |
 | 10 | Origin Episode 10 (origin finale) | fully narrated | 79 | 53 | 26 |
 | 11 | Episode 11 (Side Quest) | fully narrated | 70 | 13 | 57 |
 
@@ -435,10 +435,6 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #17
   - **Origin Episode 5, Beat 006** (Chapter 1: Major Bowman and the First Avengers Trap) — new: FLYING_FORTRESS_PANEL — Doom's flying fortress — framing: pan — page: TBD_PAGE_PASS
   - **Origin Episode 5, Beat 007** (Chapter 1: Major Bowman and the First Avengers Trap) — new: FLYING_FORTRESS_PANEL — Doom's abandoned airborne fortress hovering in United States military custody — framing: pan — page: TBD_PAGE_PASS
-
-## 43. Fantastic Four (1961) #20 (1 beat)
-- **Search on marvelcomicsapp.com:** Fantastic Four (1961) #20
-  - **Origin Episode 9, Beat 043** (Chapter 7: The Molecule Man Bombs) — new: MOLECULE_MAN_ORIGIN_PANEL — The accident that created the Molecule Man — framing: panel_crop — page: TBD_PAGE_PASS
 
 ## 44. Fantastic Four (1961) #200 (9 beats)
 - **Search on marvelcomicsapp.com:** Fantastic Four (1961) #200
@@ -968,22 +964,24 @@ All 31 capture requests in sections 1–8 are preserved.
 
 ## 94. New Avengers (2013) #24 (13 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #24
-  - **Origin Episode 9, Beat 030** (Chapter 5: Namor's Dinner Proposal) — new: NAMOR_KRISTOFF_DINNER_PANEL — Dining panels by the fireplace: Namor and Kristoff, then Namor close-up — framing: panel_crop — page: 6
-  - **Origin Episode 9, Beat 031** (Chapter 5: Namor's Dinner Proposal) — new: DOOM_NAMOR_CANDLE_PANEL — Overhead dining room and close-ups of Doom and Namor beside a candle — framing: panel_crop — page: 8
-  - **Origin Episode 9, Beat 032** (Chapter 5: Namor's Dinner Proposal) — new: DOOM_WINE_PANEL — Middle panels: Doom raising a wine glass and wine being poured; final panels of Namor — framing: panel_crop — page: 9
-  - **Origin Episode 9, Beat 033** (Chapter 5: Namor's Dinner Proposal) — new: CABAL_WASHINGTON_PANEL — Red-tinted flashback panels: Thanos and the Cabal attacking people in Washington — framing: panel_crop — page: 10
-  - **Origin Episode 9, Beat 034** (Chapter 5: Namor's Dinner Proposal) — new: CABAL_OTHER_PLANET_PANEL — Red-tinted panels: Cabal around a large device beneath a second Earth, then facing a cracked planet — framing: panel_crop — page: 11
-  - **Origin Episode 9, Beat 035** (Chapter 5: Namor's Dinner Proposal) — new: NAMOR_ASKS_DOOM_PANEL — Alternating close-ups of Namor and Doom at dinner, ending on Doom's shadowed mask — framing: panel_crop — page: 12
-  - **Origin Episode 9, Beat 036** (Chapter 6: Doom's Secret Laboratory) — new: DOOM_REFUSES_NAMOR_PANEL — Upper panels: Doom refusing Namor; bottom-wide panel: Doom standing at the end of the table — framing: panel_crop — page: 13
-  - **Origin Episode 9, Beat 037** (Chapter 6: Doom's Secret Laboratory) — new: KRISTOFF_NAMOR_DEPART_PANEL — Bottom panels: Kristoff leaning toward Namor with Doom behind him; Namor alone behind departing metal boots — framing: panel_crop — page: 14
+  - **Origin Episode 9, Beat 030** (Chapter 5: The Fall of Wakanda) — new: FALLEN_WAKANDA_PANEL — Burning ruins beneath smoke, huge panther statues, advancing soldiers, and blue streaks exploding on the ground — framing: panel_crop — page: 21
+  - **Origin Episode 9, Beat 031** (Chapter 5: The Fall of Wakanda) — new: WAKANDA_DEFENDERS_PANEL — Drones above soldiers sheltering behind wreckage; Black Panther and armed companions approaching towering ruins — framing: panel_crop — page: 22
+  - **Origin Episode 9, Beat 032** (Chapter 5: The Fall of Wakanda) — new: ORANGE_CYLINDERS_PANEL — Room filled with glowing orange cylinders; Black Panther reaches out and shouts for a man holding a device to wait — framing: panel_crop — page: 23
+  - **Origin Episode 9, Beat 033** (Chapter 5: The Fall of Wakanda) — new: MAXIMUS_APPEARS_PANEL — Blue electrical blast, then Maximus grinning beside a cylinder in front of a glowing field — framing: panel_crop — page: 24
+  - **Origin Episode 9, Beat 034** (Chapter 5: The Fall of Wakanda) — new: PROXIMA_ATTACK_PANEL — Proxima Midnight thrusts her glowing spear while a companion urges T'Challa to escape — framing: panel_crop — page: 25
+  - **Origin Episode 9, Beat 035** (Chapter 5: The Fall of Wakanda) — new: WAKANDA_ESCAPE_PANEL — Black Panther and a companion run down a tunnel as an explosion erupts; Proxima stands amid flames — framing: panel_crop — page: 26
+  - **Origin Episode 9, Beat 036** (Chapter 6: Doom's Secret Laboratory) — new: TCHALLA_SHURI_OATH_PANEL — A tearful Shuri holds a spear while an unmasked T'Challa faces her amid smoke and ruins — framing: panel_crop — page: 28
+  - **Origin Episode 9, Beat 037** (Chapter 6: Doom's Secret Laboratory) — new: SHURI_LEAPS_PANEL — Shuri with black paint across part of her face leaps at Proxima Midnight, surrounded by drones and armored soldiers — framing: panel_crop — page: 30
   - **Origin Episode 9, Beat 038** (Chapter 6: Doom's Secret Laboratory) — new: SECRET_LAB_DOOR_PANEL — Middle and lower panels: Doom and Kristoff descending a spiral staircase to a door with a blue mask emblem — framing: panel_crop — page: 31
   - **Origin Episode 9, Beat 039** (Chapter 6: Doom's Secret Laboratory) — new: DOOM_LABORATORY_PANEL — Large laboratory: scientists in white coats, machinery, and an older scientist addressing Doom and Kristoff — framing: panel_crop — page: 32
   - **Origin Episode 9, Beat 040** (Chapter 6: Doom's Secret Laboratory) — new: LAB_CYLINDER_PANEL — Hooded technicians around a glowing blue panel and small cylinder; red-tinted flashback; scientist pressing a device — framing: panel_crop — page: 33
   - **Origin Episode 9, Beat 041** (Chapter 6: Doom's Secret Laboratory) — new: LAB_NETWORK_PANEL — Upper, middle, and final panels: network display, Kristoff questioning Doom, and both before a structure crackling with pink energy — framing: panel_crop — page: 34
   - **Origin Episode 9, Beat 042** (Chapter 6: Doom's Secret Laboratory) — new: MOLECULE_MAN_SPHERE_PANEL — Full-page image: blond Molecule Man crouching over a purple sphere while Doom and Kristoff watch through an upper window — framing: full_page — page: 35
 
-## 95. New Avengers (2013) #30 (18 beats)
+## 95. New Avengers (2013) #30 (20 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #30
+  - **Origin Episode 9, Beat 058** (Chapter 8: Doom's Twenty-Five-Year Campaign) — old b115: BEYONDERS_POWER_QUESTION_PANEL — Top row of Hank Pym and T'Challa; bottom panel of orange horned creatures and silver robots in space — framing: panel_crop — page: 16
+  - **Origin Episode 9, Beat 059** (Chapter 8: Doom's Twenty-Five-Year Campaign) — new: REALITY_BOUNDARIES_PANEL — Colossal beings firing beams across space as the boundaries between realities weaken — framing: panel_crop — page: 18
   - **Origin Episode 9, Beat 062** (Chapter 9: The Beyonders Kill the Gods) — new: PYM_RETURNS_PANEL — Three panels: Necropolis in Wakanda, Black Widow with T'Challa and Steve Rogers, and Reed kneeling beside Hank Pym — framing: panel_crop — page: 5
   - **Origin Episode 9, Beat 063** (Chapter 9: The Beyonders Kill the Gods) — new: BEYONDERS_PROJECTION_PANEL — Upper projection of three towering pale figures; bottom panel of Hank gesturing toward a cylindrical device — framing: panel_crop — page: 6
   - **Origin Episode 9, Beat 064** (Chapter 9: The Beyonders Kill the Gods) — new: STEVE_BEGINNING_PANEL — Upper panels of Hank holding a red cylinder and Reed opening a box; final close-up of Steve Rogers — framing: panel_crop — page: 7
@@ -1003,7 +1001,7 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 9, Beat 078** (Chapter 9: The Beyonders Kill the Gods) — new: GOLDEN_MULTIVERSE_PANEL — Large upper panel of a huge golden hooded figure; three lower panels of energy striking it — framing: panel_crop — page: 23
   - **Origin Episode 9, Beat 079** (Chapter 9: The Beyonders Kill the Gods) — new: GOLDEN_BODY_DEAD_PANEL — Upper continuous view of a motionless giant golden body on rocky ground; bottom overhead view of the heroes — framing: panel_crop — page: 24
 
-## 96. New Avengers (2013) #31 (18 beats)
+## 96. New Avengers (2013) #31 (19 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #31
   - **Origin Episode 9, Beat 080** (Chapter 10: The Secret of Rabum Alal) — new: LIBRARY_DOOR_PANEL — Upper panels: huge arched door framed by pink trees, three robed figures, and two watching silhouettes — framing: panel_crop — page: 5
   - **Origin Episode 9, Beat 081** (Chapter 10: The Secret of Rabum Alal) — new: FLEEING_FIGURE_PANEL — Upper panels of a fleeing cloaked figure; lower panels of a red-eyed leader in a red cloak facing hovering aliens — framing: panel_crop — page: 6
@@ -1023,15 +1021,10 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 9, Beat 095** (Chapter 10: The Secret of Rabum Alal) — new: RED_VOID_BRIDGE_PANEL — Bound Strange with gaunt white-haired beings; doorway panel; final overhead view crossing a narrow bridge over red clouds — framing: panel_crop — page: 20
   - **Origin Episode 9, Beat 096** (Chapter 10: The Secret of Rabum Alal) — new: SHADOWY_THRONE_PANEL — Upper panels at a glowing gateway; lower panels of Strange before a huge shadowy figure on a smoky throne — framing: panel_crop — page: 21
   - **Origin Episode 9, Beat 098** (Chapter 10: The Secret of Rabum Alal) — new: RABUM_ALAL_CONFIRMED_PANEL — Top panels of Doctor Doom facing Strange; middle panel of Doom gesturing toward figures behind him; lower panels of Molecule Man — framing: panel_crop — page: 23
+  - **Origin Episode 9, Beat 099** (Handoff to Origin Episode 10) — new: FINAL_PAGE_GODS_PANEL — Three alarmed men look upward; large final panel of two enormous gray beings with glowing orange eyes towering over them — framing: panel_crop — page: 24
 
-## 97. New Avengers (2013) #33 (32 beats)
+## 97. New Avengers (2013) #33 (26 beats)
 - **Search on marvelcomicsapp.com:** New Avengers (2013) #33
-  - **Origin Episode 9, Beat 051** (Chapter 7: The Molecule Man Bombs) — new: DOOM_OWEN_BARGAIN_PANEL — Doctor Doom standing beside a haunted Owen Reece as the timeline stretches backward — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Origin Episode 9, Beat 052** (Chapter 8: Doom's Twenty-Five-Year Campaign) — old b112: DOOM_OWEN_CORRIDOR_PANEL — Early panels: Doom and Molecule Man walking side by side down a long corridor toward pink light — framing: panel_crop — page: 14
-  - **Origin Episode 9, Beat 053** (Chapter 8: Doom's Twenty-Five-Year Campaign) — new: DOOM_OWEN_TRAVEL_PANEL — Doom and Owen Reece traveling between realities — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 9, Beat 054** (Chapter 8: Doom's Twenty-Five-Year Campaign) — new: DOOM_TWENTY_FIVE_YEARS_PANEL — Doctor Doom and Owen Reece stepping through portal after portal across twenty-five years of the multiverse — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 9, Beat 058** (Chapter 8: Doom's Twenty-Five-Year Campaign) — old b115: DOOM_OWEN_DOUBT_PANEL — Stacked panels: Doom looking down while Molecule Man faces forward against a mottled pink background — framing: panel_crop — page: 7
-  - **Origin Episode 9, Beat 059** (Chapter 8: Doom's Twenty-Five-Year Campaign) — new: DOOM_REALIZES_PANEL — Doom realizing the cost of his plan — framing: zoom — page: TBD_PAGE_PASS
   - **Origin Episode 10 (origin finale), Beat 046** (Chapter 5: Molecule Man's Story) — new: JOURNEY_TO_BEGINNING_PANEL — Doom and Molecule Man on a flying platform; blue swirl, volcano, prehistoric forest, and space — framing: panel_crop — page: 6
   - **Origin Episode 10 (origin finale), Beat 047** (Chapter 5: Molecule Man's Story) — new: OWEN_TELLS_DOOM_PANEL — Doom and Molecule Man talking against a mottled pink background — framing: panel_crop — page: 7
   - **Origin Episode 10 (origin finale), Beat 048** (Chapter 5: Molecule Man's Story) — new: OWEN_DEMONSTRATES_PANEL — Molecule Man raising his arms in a dark teal machine room and releasing pink-white energy — framing: panel_crop — page: 8
@@ -1094,11 +1087,6 @@ All 31 capture requests in sections 1–8 are preserved.
   - **Origin Episode 9, Beat 027** (Chapter 4: Dinner at Castle Doom) — new: STRANGE_DENIES_PANEL — Alternating close-ups of Strange, Doom, and Kristoff, ending with Doom striking the table — framing: panel_crop — page: 15
   - **Origin Episode 9, Beat 028** (Chapter 4: Dinner at Castle Doom) — new: DOOM_INSISTS_PANEL — Upper panels: Doom leaning angrily over the table and demanding answers — framing: panel_crop — page: 16
   - **Origin Episode 9, Beat 029** (Chapter 4: Dinner at Castle Doom) — new: STRANGE_RED_GLOW_PANEL — Final panels: Doom silhouetted at the table, Doctor Strange glowing bright red, then Doom's masked face — framing: panel_crop — page: 16
-
-## 100. Secret Wars (2015) #5 (2 beats)
-- **Search on marvelcomicsapp.com:** Secret Wars (2015) #5
-  - **Origin Episode 9, Beat 044** (Chapter 7: The Molecule Man Bombs) — new: MOLECULE_MEN_PANEL — Molecule Men across realities — framing: pan — page: TBD_PAGE_PASS
-  - **Origin Episode 9, Beat 057** (Chapter 8: Doom's Twenty-Five-Year Campaign) — new: INCURSIONS_SPREAD_PANEL — Universes collapsing as Incursions spread — framing: pan — page: TBD_PAGE_PASS
 
 ## 101. Sub-Mariner (1968) #20 (5 beats)
 - **Search on marvelcomicsapp.com:** Sub-Mariner (1968) #20
@@ -1230,14 +1218,16 @@ All 31 capture requests in sections 1–8 are preserved.
 - **Origin Episode 1, Beat 101** (old b035) — Fantastic Four (1961) #6: NAMOR_ATTACK_PANEL — Namor attacking the Fantastic Four at the Baxter Building — Fantastic Four (1961) #6, p. 13 shows Namor entering through a Baxter Building window, but not Doom persuading him, an attack by Namor, or Namor sparing Sue. Capture a page showing Namor's attack or his decision to spare Sue; verify the specific page before using it.
 - **Origin Episode 8, Beat 029** (old b100) — Fantastic Four (1961) #611: INFINITY_GAUNTLETS_PANEL — Doom surviving the Celestials with the Infinity Gauntlets and alternate Dooms given by Valeria — Fantastic Four (1961) #611, p. 4 contradicts the V&A description: it shows Doom wearing glowing Infinity Gauntlets and flying through a bridge to another universe, without Celestials or alternate Dooms. Capture a verified page showing Doom surviving the Celestials with the Infinity Gauntlets and his alternate selves.
 
+## Replacement Pages Needing Capture
+
+- **Origin Episode 9, Beat 003** (old b104) — New Avengers (2013) #6, page 14 — YELLOW_STREAKS_PANEL — Middle panel: yellow streaks crossing the sky beside the dark planet — framing: panel_crop — CAPTURE NEEDED
+
 ## Replacement Pages Already on Box
 
 - **Origin Episode 6, Beat 018** (old b042) — Fantastic Four (1961) #60, page 21 — BOTTOM_MIDDLE_AND_BOTTOM_RIGHT_PANELS — Middle-right panel shows the Thing falling free; bottom panels show the Fantastic Four watching the empty surfboard return toward the castle — ON BOX: `../ep01_doom/pages/fantastic-four-1961-060/BARRIER_PANEL_p21.webp` (relative to `origin06_first_godhood/`)
 - **Origin Episode 6, Beat 027** (old b061) — Marvel Super Heroes Secret Wars (1984) #1, page 21 — MIDDLE_PANEL — Captain America leads the heroes as they react to the downed ship and set off to inspect the debris — ON BOX: `../ep01_doom/pages/marvel-super-heroes-secret-wars-1984-01/KANG_SHOOTS_DOOM_PANEL_p21.webp` (relative to `origin06_first_godhood/`)
 - **Origin Episode 8, Beat 003** (old b085) — Fantastic Four (1961) #611, page 21 — MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek — ON BOX: `../ep01_doom/pages/fantastic-four-1998-611/EVEN_RICHARDS_PANEL_p21.webp` (relative to `origin08_doomworld/`)
 - **Origin Episode 8, Beat 016** (old b099) — Fantastic Four (1961) #258, page 12 — BOTTOM_LEFT_PANEL — Young Kristoff in a red robe stands beside seated Doom in Doom's library — ON BOX: `../ep01_doom/pages/fantastic-four-1961-258/KRISTOFF_WARD_PANEL_p12.webp` (relative to `origin08_doomworld/`)
-- **Origin Episode 9, Beat 003** (old b104) — New Avengers (2013) #6, page 14 — YELLOW_STREAKS_PANEL — Middle panel: yellow streaks crossing the sky beside the dark planet — ON BOX: `None` (relative to `origin09_rabum_alal/`)
-
 
 ## Appendix: Trimmed Fallback for Origin Episode 10
 

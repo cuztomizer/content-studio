@@ -101,9 +101,9 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | **06** | `origin06_first_godhood` | `Doctor Doom: The First Godhood` | 30 | **fully narrated** | 63 | 1,957 | 13.0 min | 25–40 min (30 min) |
 | **07** | `origin07_valeria_unthinkable` | `Doctor Doom: Unthinkable & Valeria` | 34 | **fully narrated** | 38 | 1,290 | 8.6 min | 25–40 min (32 min) |
 | **08** | `origin08_doomworld` | `Doctor Doom & Valeria: Doomworld` | 32 | **fully narrated** | 43 | 1,243 | 8.3 min | 25–40 min (30 min) |
-| **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 98 | 2,379 | 15.9 min | 25–40 min (34 min) |
+| **09** | `origin09_rabum_alal` | `Doctor Doom: The Secret of Rabum Alal` | 37 | **fully narrated** | 37 | **fully narrated** | 99 | 2,408 | 16.1 min |
 | **10** | `origin10_beyonders` | `Doctor Doom vs. The Beyonders` | 29 | **fully narrated** | 79 | 1,783 | 11.9 min | 25–40 min (32 min) |
-| — | **Origin Series Total (Ep 01–10)** | — | — | **all 10 fully narrated** | **889** | **26,968** | **179.8 min current** | **~296 min (~4h 56m / ~5 hrs)** |
+| — | **Origin Series Total (Ep 01–10)** | — | — | **all 10 fully narrated** | **890** | **26,997** | **180.0 min current** | **~296 min (~4h 56m / ~5 hrs)** |
 | **11** | `sidequest_doom_wanda` | `Doom & Wanda: The Wedding` | 25 | **fully narrated** | 70 | 1,303 | 8.7 min | 8–12 min |
 
 ---
@@ -178,10 +178,10 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 ### Origin Episode 09 — `Doctor Doom: The Secret of Rabum Alal` *(37 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin09_rabum_alal/`
 - **ES Title:** `Doctor Doom: El Secreto de Rabum Alal` *(37 chars)*
-- **Runtime:** Currently 98 beats, 2,379 words (15.9 min; 11 beats on box). **Target: ~34 min (~5,100 words).**
+- **Runtime:** Currently 99 beats, 2,408 words (16.1 min; 18 beats on box). **Target: ~34 min (~5,100 words).**
 - **Hook:** A dark blue planet hangs over Doom's castle in Latveria, and bronze-armored soldiers pour over the castle walls (*New Avengers* 2013 #6, pp. 9–10).
-- **Chapters & Verified Issues:** Ch 1–3 Blue Hell over Latveria, the destruction of the other world, and the fallen artifact (*New Avengers* 2013 #6, pp. 5–20, 24); Ch 4 Dinner at Castle Doom (*New Avengers* 2013 #7, pp. 13–16); Ch 5–6 Namor's proposal and Doom's laboratory, with the resolved refusal on p. 13: "I THINK NOT." / "DOOM IS NO MAN'S SECOND CHOICE." (*New Avengers* 2013 #24 [resolved], pp. 6–14, 31–35); Ch 7 The Molecule Man Bombs (*Fantastic Four* #20, *Secret Wars* #5, *New Avengers* 2013 #33); Ch 8 Doom's Twenty-Five-Year Campaign (*New Avengers* 2013 #33; *Secret Wars* #5); Ch 9 The Beyonders Kill the Gods (*New Avengers* 2013 #30, pp. 5–24); Ch 10 The Secret of Rabum Alal (*New Avengers* 2013 #31, pp. 5–23). See `origin09_rabum_alal/sources.md`.
-- **Handoff:** Story handoff to Origin Episode 10 (*Doctor Doom vs the Beyonders*), ending on *New Avengers* (2013) #31 p. 23, where Doom confirms to Strange that he is Rabum Alal.
+- **Chapters & Verified Issues:** Ch 1–3 Blue Hell over Latveria, the destruction of the other world, and the fallen artifact (*New Avengers* 2013 #6, pp. 5–20, 24); Ch 4 Dinner at Castle Doom (*New Avengers* 2013 #7, pp. 13–16); Ch 5–6 The Fall of Wakanda and Doom's laboratory (*New Avengers* 2013 #24, pp. 21–26, 28, 30–35); Ch 7 The Molecule Man Bombs (*Secret Wars* #5); Ch 8 Doom's Twenty-Five-Year Campaign (*Secret Wars* #5, *New Avengers* 2013 #30); Ch 9 The Beyonders Kill the Gods (*New Avengers* 2013 #30, pp. 5–24); Ch 10 The Secret of Rabum Alal (*New Avengers* 2013 #31, pp. 5–23). See `origin09_rabum_alal/sources.md`.
+- **Handoff:** Story handoff to Origin Episode 10 (*Doctor Doom vs the Beyonders*), ending on *New Avengers* (2013) #31 p. 23, where Doom confirms to Strange that he is Rabum Alal; b099 uses p. 24 as the handoff to Origin Episode 10.
 
 ### Origin Episode 10 (origin finale) — `Doctor Doom vs the Beyonders` *(28 chars)* · **Status: `fully narrated`**
 - **Folder:** `series/doom-battleworld/origin10_beyonders/`
@@ -215,7 +215,7 @@ This series plan implements the ~5-hour, 25–40 min/episode architecture. **Sty
 | **07** | `Doctor Doom: Unthinkable & Valeria` | 34 | Origin: Valeria's birth, Unthinkable, escaping Hell via Mjolnir | fully narrated | **25–40 min** |
 | **08** | `Doctor Doom & Valeria: Doomworld` | 32 | Origin: Council of Reeds, Future Foundation, Mad Celestials, Doomworld | fully narrated | **25–40 min** |
 | **09** | `Doctor Doom: The Secret of Rabum Alal` | 37 | Origin: Latveria Incursion, Black Swans, Rabum Alal, Ivory Kings | fully narrated | **25–40 min** |
-| **10** | `Doctor Doom vs the Beyonders` | 28 | Origin finale: Final Incursion, Beyonders cliffhanger + Side Quest bridge | beat-sheeted | **25–40 min** |
+| **10** | `Doctor Doom vs the Beyonders` | 28 | Origin finale: Final Incursion, Beyonders cliffhanger + Side Quest bridge | fully narrated | **25–40 min** |
 | **11** | `Doom & Wanda: The Wedding` | 25 | Side quest: Children's Crusade #1–9 + Battleworld Map handoff | fully narrated | **8.7 min** |
 | **12** | `Battleworld: How Doom Built It` | 30 | Core Saga: Creation of Battleworld (*Secret Wars* #2–6, *Thors* #1) | planned | **18–22 min** |
 | **13** | `The Wastelands: Old Man Logan` | 29 | Wastelands (Domain #31) | planned | **15–18 min** |

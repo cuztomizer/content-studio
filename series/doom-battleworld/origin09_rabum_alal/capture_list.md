@@ -1,9 +1,9 @@
 # Origin Episode 9 Capture List — Doctor Doom: The Secret of Rabum Alal
 
 - **Status:** fully narrated
-- **Total beats:** 98
-- **Needs capture:** 87
-- **On box:** 11
+- **Total beats:** 99
+- **Needs capture:** 81
+- **On box:** 18
 - **One page per beat:** Capture untouched full-resolution real comic pages from marvelcomicsapp.com. Several beats may use different regions of the same captured page.
 
 ## New Avengers (2013) #6 (24 beats)
@@ -40,36 +40,23 @@
   - **Beat 029** (Chapter 4: Dinner at Castle Doom): STRANGE_RED_GLOW_PANEL — Final panels: Doom silhouetted at the table, Doctor Strange glowing bright red, then Doom's masked face — framing: panel_crop — page: 16
 
 ## New Avengers (2013) #24 (13 beats)
-  - **Beat 030** (Chapter 5: Namor's Dinner Proposal): NAMOR_KRISTOFF_DINNER_PANEL — Dining panels by the fireplace: Namor and Kristoff, then Namor close-up — framing: panel_crop — page: 6
-  - **Beat 031** (Chapter 5: Namor's Dinner Proposal): DOOM_NAMOR_CANDLE_PANEL — Overhead dining room and close-ups of Doom and Namor beside a candle — framing: panel_crop — page: 8
-  - **Beat 032** (Chapter 5: Namor's Dinner Proposal): DOOM_WINE_PANEL — Middle panels: Doom raising a wine glass and wine being poured; final panels of Namor — framing: panel_crop — page: 9
-  - **Beat 033** (Chapter 5: Namor's Dinner Proposal): CABAL_WASHINGTON_PANEL — Red-tinted flashback panels: Thanos and the Cabal attacking people in Washington — framing: panel_crop — page: 10
-  - **Beat 034** (Chapter 5: Namor's Dinner Proposal): CABAL_OTHER_PLANET_PANEL — Red-tinted panels: Cabal around a large device beneath a second Earth, then facing a cracked planet — framing: panel_crop — page: 11
-  - **Beat 035** (Chapter 5: Namor's Dinner Proposal): NAMOR_ASKS_DOOM_PANEL — Alternating close-ups of Namor and Doom at dinner, ending on Doom's shadowed mask — framing: panel_crop — page: 12
-  - **Beat 036** (Chapter 6: Doom's Secret Laboratory): DOOM_REFUSES_NAMOR_PANEL — Upper panels: Doom refusing Namor; bottom-wide panel: Doom standing at the end of the table — framing: panel_crop — page: 13
-  - **Beat 037** (Chapter 6: Doom's Secret Laboratory): KRISTOFF_NAMOR_DEPART_PANEL — Bottom panels: Kristoff leaning toward Namor with Doom behind him; Namor alone behind departing metal boots — framing: panel_crop — page: 14
+  - **Beat 030** (Chapter 5: The Fall of Wakanda): FALLEN_WAKANDA_PANEL — Burning ruins beneath smoke, huge panther statues, advancing soldiers, and blue streaks exploding on the ground — framing: panel_crop — page: 21
+  - **Beat 031** (Chapter 5: The Fall of Wakanda): WAKANDA_DEFENDERS_PANEL — Drones above soldiers sheltering behind wreckage; Black Panther and armed companions approaching towering ruins — framing: panel_crop — page: 22
+  - **Beat 032** (Chapter 5: The Fall of Wakanda): ORANGE_CYLINDERS_PANEL — Room filled with glowing orange cylinders; Black Panther reaches out and shouts for a man holding a device to wait — framing: panel_crop — page: 23
+  - **Beat 033** (Chapter 5: The Fall of Wakanda): MAXIMUS_APPEARS_PANEL — Blue electrical blast, then Maximus grinning beside a cylinder in front of a glowing field — framing: panel_crop — page: 24
+  - **Beat 034** (Chapter 5: The Fall of Wakanda): PROXIMA_ATTACK_PANEL — Proxima Midnight thrusts her glowing spear while a companion urges T'Challa to escape — framing: panel_crop — page: 25
+  - **Beat 035** (Chapter 5: The Fall of Wakanda): WAKANDA_ESCAPE_PANEL — Black Panther and a companion run down a tunnel as an explosion erupts; Proxima stands amid flames — framing: panel_crop — page: 26
+  - **Beat 036** (Chapter 6: Doom's Secret Laboratory): TCHALLA_SHURI_OATH_PANEL — A tearful Shuri holds a spear while an unmasked T'Challa faces her amid smoke and ruins — framing: panel_crop — page: 28
+  - **Beat 037** (Chapter 6: Doom's Secret Laboratory): SHURI_LEAPS_PANEL — Shuri with black paint across part of her face leaps at Proxima Midnight, surrounded by drones and armored soldiers — framing: panel_crop — page: 30
   - **Beat 038** (Chapter 6: Doom's Secret Laboratory): SECRET_LAB_DOOR_PANEL — Middle and lower panels: Doom and Kristoff descending a spiral staircase to a door with a blue mask emblem — framing: panel_crop — page: 31
   - **Beat 039** (Chapter 6: Doom's Secret Laboratory): DOOM_LABORATORY_PANEL — Large laboratory: scientists in white coats, machinery, and an older scientist addressing Doom and Kristoff — framing: panel_crop — page: 32
   - **Beat 040** (Chapter 6: Doom's Secret Laboratory): LAB_CYLINDER_PANEL — Hooded technicians around a glowing blue panel and small cylinder; red-tinted flashback; scientist pressing a device — framing: panel_crop — page: 33
   - **Beat 041** (Chapter 6: Doom's Secret Laboratory): LAB_NETWORK_PANEL — Upper, middle, and final panels: network display, Kristoff questioning Doom, and both before a structure crackling with pink energy — framing: panel_crop — page: 34
   - **Beat 042** (Chapter 6: Doom's Secret Laboratory): MOLECULE_MAN_SPHERE_PANEL — Full-page image: blond Molecule Man crouching over a purple sphere while Doom and Kristoff watch through an upper window — framing: full_page — page: 35
 
-## Fantastic Four (1961) #20 (1 beat)
-  - **Beat 043** (Chapter 7: The Molecule Man Bombs): MOLECULE_MAN_ORIGIN_PANEL — The accident that created the Molecule Man — framing: panel_crop — page: TBD_PAGE_PASS
-
-## Secret Wars (2015) #5 (2 beats)
-  - **Beat 044** (Chapter 7: The Molecule Man Bombs): MOLECULE_MEN_PANEL — Molecule Men across realities — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 057** (Chapter 8: Doom's Twenty-Five-Year Campaign): INCURSIONS_SPREAD_PANEL — Universes collapsing as Incursions spread — framing: pan — page: TBD_PAGE_PASS
-
-## New Avengers (2013) #33 (6 beats)
-  - **Beat 051** (Chapter 7: The Molecule Man Bombs): DOOM_OWEN_BARGAIN_PANEL — Doctor Doom standing beside a haunted Owen Reece as the timeline stretches backward — framing: panel_crop — page: TBD_PAGE_PASS
-  - **Beat 052** (Chapter 8: Doom's Twenty-Five-Year Campaign) [old b112]: DOOM_OWEN_CORRIDOR_PANEL — Early panels: Doom and Molecule Man walking side by side down a long corridor toward pink light — framing: panel_crop — page: 14
-  - **Beat 053** (Chapter 8: Doom's Twenty-Five-Year Campaign): DOOM_OWEN_TRAVEL_PANEL — Doom and Owen Reece traveling between realities — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 054** (Chapter 8: Doom's Twenty-Five-Year Campaign): DOOM_TWENTY_FIVE_YEARS_PANEL — Doctor Doom and Owen Reece stepping through portal after portal across twenty-five years of the multiverse — framing: pan — page: TBD_PAGE_PASS
-  - **Beat 058** (Chapter 8: Doom's Twenty-Five-Year Campaign) [old b115]: DOOM_OWEN_DOUBT_PANEL — Stacked panels: Doom looking down while Molecule Man faces forward against a mottled pink background — framing: panel_crop — page: 7
-  - **Beat 059** (Chapter 8: Doom's Twenty-Five-Year Campaign): DOOM_REALIZES_PANEL — Doom realizing the cost of his plan — framing: zoom — page: TBD_PAGE_PASS
-
-## New Avengers (2013) #30 (18 beats)
+## New Avengers (2013) #30 (20 beats)
+  - **Beat 058** (Chapter 8: Doom's Twenty-Five-Year Campaign) [old b115]: BEYONDERS_POWER_QUESTION_PANEL — Top row of Hank Pym and T'Challa; bottom panel of orange horned creatures and silver robots in space — framing: panel_crop — page: 16
+  - **Beat 059** (Chapter 8: Doom's Twenty-Five-Year Campaign): REALITY_BOUNDARIES_PANEL — Colossal beings firing beams across space as the boundaries between realities weaken — framing: panel_crop — page: 18
   - **Beat 062** (Chapter 9: The Beyonders Kill the Gods): PYM_RETURNS_PANEL — Three panels: Necropolis in Wakanda, Black Widow with T'Challa and Steve Rogers, and Reed kneeling beside Hank Pym — framing: panel_crop — page: 5
   - **Beat 063** (Chapter 9: The Beyonders Kill the Gods): BEYONDERS_PROJECTION_PANEL — Upper projection of three towering pale figures; bottom panel of Hank gesturing toward a cylindrical device — framing: panel_crop — page: 6
   - **Beat 064** (Chapter 9: The Beyonders Kill the Gods): STEVE_BEGINNING_PANEL — Upper panels of Hank holding a red cylinder and Reed opening a box; final close-up of Steve Rogers — framing: panel_crop — page: 7
@@ -89,7 +76,7 @@
   - **Beat 078** (Chapter 9: The Beyonders Kill the Gods): GOLDEN_MULTIVERSE_PANEL — Large upper panel of a huge golden hooded figure; three lower panels of energy striking it — framing: panel_crop — page: 23
   - **Beat 079** (Chapter 9: The Beyonders Kill the Gods): GOLDEN_BODY_DEAD_PANEL — Upper continuous view of a motionless giant golden body on rocky ground; bottom overhead view of the heroes — framing: panel_crop — page: 24
 
-## New Avengers (2013) #31 (18 beats)
+## New Avengers (2013) #31 (19 beats)
   - **Beat 080** (Chapter 10: The Secret of Rabum Alal): LIBRARY_DOOR_PANEL — Upper panels: huge arched door framed by pink trees, three robed figures, and two watching silhouettes — framing: panel_crop — page: 5
   - **Beat 081** (Chapter 10: The Secret of Rabum Alal): FLEEING_FIGURE_PANEL — Upper panels of a fleeing cloaked figure; lower panels of a red-eyed leader in a red cloak facing hovering aliens — framing: panel_crop — page: 6
   - **Beat 082** (Chapter 10: The Secret of Rabum Alal): SEIZE_THE_DOOR_PANEL — Upper panels of a gold alien reporting to the leader; large bottom panel of battle before the huge door — framing: panel_crop — page: 7
@@ -108,31 +95,36 @@
   - **Beat 095** (Chapter 10: The Secret of Rabum Alal): RED_VOID_BRIDGE_PANEL — Bound Strange with gaunt white-haired beings; doorway panel; final overhead view crossing a narrow bridge over red clouds — framing: panel_crop — page: 20
   - **Beat 096** (Chapter 10: The Secret of Rabum Alal): SHADOWY_THRONE_PANEL — Upper panels at a glowing gateway; lower panels of Strange before a huge shadowy figure on a smoky throne — framing: panel_crop — page: 21
   - **Beat 098** (Chapter 10: The Secret of Rabum Alal): RABUM_ALAL_CONFIRMED_PANEL — Top panels of Doctor Doom facing Strange; middle panel of Doom gesturing toward figures behind him; lower panels of Molecule Man — framing: panel_crop — page: 23
+  - **Beat 099** (Handoff to Origin Episode 10): FINAL_PAGE_GODS_PANEL — Three alarmed men look upward; large final panel of two enormous gray beings with glowing orange eyes towering over them — framing: panel_crop — page: 24
 
 ## Reused / Locked On-Box Pages
-- **Beat 045** (Chapter 7: The Molecule Man Bombs) [old b106]: Secret Wars (2015) #5, page 10 — MIDDLE_PANEL — Flashback of Doom reaching toward Owen Reece at the end of the old multiverse — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_10.webp
-- **Beat 046** (Chapter 7: The Molecule Man Bombs) [old b107]: Secret Wars (2015) #5, page 11 — TOP_AND_MIDDLE_PANELS — Owen Reece, the Molecule Man, sitting alone in the white chamber — framing: pan — ../../secret-wars-2015-issue05/pages/page_11.webp
-- **Beat 047** (Chapter 7: The Molecule Man Bombs) [old b108]: Secret Wars (2015) #5, page 12 — MIDDLE_PANEL — The white light of the Beyonders emerging beyond the multiverse — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_12.webp
-- **Beat 048** (Chapter 7: The Molecule Man Bombs) [old b109]: Secret Wars (2015) #5, page 13 — TOP_PANEL — The Beyonders creating Owen Reece, the Molecule Man, across every universe — framing: pan — ../../secret-wars-2015-issue05/pages/page_13.webp
-- **Beat 049** (Chapter 7: The Molecule Man Bombs) [old b110]: Secret Wars (2015) #5, page 13 — MIDDLE_PANEL — Identical Molecule Men standing as living bombs inside countless realities — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_13.webp
-- **Beat 050** (Chapter 7: The Molecule Man Bombs) [old b111]: Secret Wars (2015) #5, page 13 — BOTTOM_PANEL — Doom meeting Earth-616's Owen Reece and realizing the Beyonders gave their bomb choices — framing: zoom — ../../secret-wars-2015-issue05/pages/page_13.webp
-- **Beat 055** (Chapter 8: Doom's Twenty-Five-Year Campaign) [old b114]: Secret Wars (2015) #5, page 14 — TOP_AND_MIDDLE_PANELS — Doom and Owen Reece building the Black Swans religion to hunt Molecule Men — framing: pan — ../../secret-wars-2015-issue05/pages/page_14.webp
-- **Beat 056** (Chapter 8: Doom's Twenty-Five-Year Campaign) [old b113]: Secret Wars (2015) #5, page 14 — BOTTOM_PANEL — Owen Reece breaking down as every alternate Molecule Man dies — framing: pan — ../../secret-wars-2015-issue05/pages/page_14.webp
-- **Beat 060** (Chapter 8: Doom's Twenty-Five-Year Campaign) [old b116]: Secret Wars (2015) #5, page 15 — TOP_PANEL — Doom revealing the mass of collected Molecule Men weaponized as a bomb — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_15.webp
-- **Beat 061** (Chapter 8: Doom's Twenty-Five-Year Campaign): Secret Wars (2015) #5, page 15 — DOOM_WEAPON_PLAN_PANEL — Top panel: Doom with the collected Molecule Men assembled as a weapon — framing: zoom — ../../secret-wars-2015-issue05/pages/page_15.webp
-- **Beat 097** (Chapter 10: The Secret of Rabum Alal) [old b105]: New Avengers (2013) #31, page 22 — RABUM_ALAL_PANEL — Full-page splash: Doctor Doom in a hooded cloak and dark armor, metallic mask and glowing green eyes, surrounded by pink and purple smoke — framing: full_page — ../ep01_doom/pages/new-avengers-2013-031/RABUM_ALAL_PANEL_p22.webp
+  - **Beat 043** (Chapter 7: The Molecule Man Bombs): Secret Wars (2015) #5, page 12 — BEYONDERS_CREATE_UNIVERSES_PANEL — Bottom two panels: white light and blue-skinned Beyonders, described as the lords of white light who built whole universes — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_12.webp
+  - **Beat 044** (Chapter 7: The Molecule Man Bombs): Secret Wars (2015) #5, page 13 — OWEN_CREATED_PANEL — Top panels: Owen Reece and Doom explain that the bored Beyonders created Molecule Man as a bomb — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_13.webp
+  - **Beat 045** (Chapter 7: The Molecule Man Bombs) [old b106]: Secret Wars (2015) #5, page 10 — MIDDLE_PANEL — Flashback of Doom reaching toward Owen Reece at the end of the old multiverse — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_10.webp
+  - **Beat 046** (Chapter 7: The Molecule Man Bombs) [old b107]: Secret Wars (2015) #5, page 11 — TOP_AND_MIDDLE_PANELS — Owen Reece, the Molecule Man, sitting alone in the white chamber — framing: pan — ../../secret-wars-2015-issue05/pages/page_11.webp
+  - **Beat 047** (Chapter 7: The Molecule Man Bombs) [old b108]: Secret Wars (2015) #5, page 12 — MIDDLE_PANEL — The white light of the Beyonders emerging beyond the multiverse — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_12.webp
+  - **Beat 048** (Chapter 7: The Molecule Man Bombs) [old b109]: Secret Wars (2015) #5, page 13 — TOP_RIGHT_PANEL — Owen Reece calls himself the bomb and tells Doom to watch him explode — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_13.webp
+  - **Beat 049** (Chapter 7: The Molecule Man Bombs) [old b110]: Secret Wars (2015) #5, page 13 — MIDDLE_LEFT_PANEL — Owen Reece explains that the Beyonders made one of him in every universe — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_13.webp
+  - **Beat 050** (Chapter 7: The Molecule Man Bombs) [old b111]: Secret Wars (2015) #5, page 13 — BOTTOM_PANEL — Doom meeting Earth-616's Owen Reece and realizing the Beyonders gave their bomb choices — framing: zoom — ../../secret-wars-2015-issue05/pages/page_13.webp
+  - **Beat 051** (Chapter 7: The Molecule Man Bombs): Secret Wars (2015) #5, page 13 — EARLY_DETONATION_PLAN_PANEL — Bottom-right close-up of Doom; Owen explains that all Molecule Men were meant to explode simultaneously — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_13.webp
+  - **Beat 052** (Chapter 8: Doom's Twenty-Five-Year Campaign) [old b112]: Secret Wars (2015) #5, page 14 — OWEN_ALT_KILLINGS_PANEL — Top-left panel: a hooded figure; Owen explains that many versions of him had to be killed — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_14.webp
+  - **Beat 053** (Chapter 8: Doom's Twenty-Five-Year Campaign): Secret Wars (2015) #5, page 13 — OWEN_TIME_TRAVEL_PANEL — Bottom-left panel: Owen asks Doom who found whom, forwards and backwards in time — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_13.webp
+  - **Beat 054** (Chapter 8: Doom's Twenty-Five-Year Campaign): Secret Wars (2015) #5, page 14 — OWEN_ACCEPTS_COST_PANEL — Middle panel: Owen says that madness was preferable to the early death of the multiverse — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_14.webp
+  - **Beat 055** (Chapter 8: Doom's Twenty-Five-Year Campaign) [old b114]: Secret Wars (2015) #5, page 14 — TOP_AND_MIDDLE_PANELS — Doom and Owen Reece building the Black Swans religion to hunt Molecule Men — framing: pan — ../../secret-wars-2015-issue05/pages/page_14.webp
+  - **Beat 056** (Chapter 8: Doom's Twenty-Five-Year Campaign) [old b113]: Secret Wars (2015) #5, page 14 — OWEN_LOSES_HIMSELF_PANEL — Middle panel: Owen explains that each death took away part of himself and that the Beyonders had built him too well — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_14.webp
+  - **Beat 057** (Chapter 8: Doom's Twenty-Five-Year Campaign): Secret Wars (2015) #5, page 14 — DOOM_STRANGE_JOINS_PANEL — Bottom panels: figures appear among ruins as Owen recounts changing tactics and Stephen joining them — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_14.webp
+  - **Beat 060** (Chapter 8: Doom's Twenty-Five-Year Campaign) [old b116]: Secret Wars (2015) #5, page 15 — TOP_PANEL — Doom revealing the mass of collected Molecule Men weaponized as a bomb — framing: panel_crop — ../../secret-wars-2015-issue05/pages/page_15.webp
+  - **Beat 061** (Chapter 8: Doom's Twenty-Five-Year Campaign): Secret Wars (2015) #5, page 15 — DOOM_WEAPON_PLAN_PANEL — Top panel: Doom with the collected Molecule Men assembled as a weapon — framing: zoom — ../../secret-wars-2015-issue05/pages/page_15.webp
+  - **Beat 097** (Chapter 10: The Secret of Rabum Alal) [old b105]: New Avengers (2013) #31, page 22 — RABUM_ALAL_PANEL — Full-page splash: Doctor Doom in a hooded cloak and dark armor, metallic mask and glowing green eyes, surrounded by pink and purple smoke — framing: full_page — ../ep01_doom/pages/new-avengers-2013-031/RABUM_ALAL_PANEL_p22.webp
 
----
-
-## Appendix: Episode 9 Expansion (Dec 31, 2026)
+## Appendix: Episode 9 Capture Summary (Dec 31, 2026)
 
 - **Distinct verified pages awaiting capture:**
   - New Avengers (2013) #6: p. 5, p. 6, p. 7, p. 8, p. 9, p. 10, p. 11, p. 12, p. 13, p. 14, p. 15, p. 16, p. 17, p. 18, p. 19, p. 20, p. 24 (17 pages)
   - New Avengers (2013) #7: p. 13, p. 14, p. 15, p. 16 (4 pages)
-  - New Avengers (2013) #24: p. 6, p. 8, p. 9, p. 10, p. 11, p. 12, p. 13, p. 14, p. 31, p. 32, p. 33, p. 34, p. 35 (13 pages)
-  - New Avengers (2013) #33: p. 7, p. 14 (2 pages)
+  - New Avengers (2013) #24: p. 21, p. 22, p. 23, p. 24, p. 25, p. 26, p. 28, p. 30, p. 31, p. 32, p. 33, p. 34, p. 35 (13 pages)
   - New Avengers (2013) #30: p. 5, p. 6, p. 7, p. 8, p. 9, p. 10, p. 12, p. 13, p. 15, p. 16, p. 17, p. 18, p. 19, p. 20, p. 21, p. 22, p. 23, p. 24 (18 pages)
-  - New Avengers (2013) #31: p. 5, p. 6, p. 7, p. 8, p. 9, p. 10, p. 11, p. 12, p. 13, p. 14, p. 15, p. 16, p. 17, p. 18, p. 19, p. 20, p. 21, p. 23 (18 pages)
+  - New Avengers (2013) #31: p. 5, p. 6, p. 7, p. 8, p. 9, p. 10, p. 11, p. 12, p. 13, p. 14, p. 15, p. 16, p. 17, p. 18, p. 19, p. 20, p. 21, p. 23, p. 24 (19 pages)
 
-- **New capture pages in this pass:** New Avengers (2013) #30, pp. 5–10, 12–13, 15–24 (18 pages); New Avengers (2013) #31, pp. 5–21, 23 (18 pages).
-- New Avengers (2013) #31, p. 22 is already on box. Additional #33 pages are shared with Origin Episode 10.
+- New Avengers (2013) #31, p. 22 and Secret Wars (2015) #5, pp. 10–15 are already on box.
+- Episode 9 no longer uses New Avengers (2013) #33 pages reserved for the detailed recap in Origin Episode 10.

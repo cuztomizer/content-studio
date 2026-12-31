@@ -1,5 +1,5 @@
 # Origin Episode 9 — Doctor Doom: The Secret of Rabum Alal
-# Status: fully narrated | Beats: 98 | Words: 2379 | Est: 15.9 min @ 150 wpm (Target: 34 min)
+# Status: fully narrated | Beats: 99 | Words: 2408 | Est: 16.1 min @ 150 wpm (Target: 34 min)
 # Narrator: Brian (en-US-BrianMultilingualNeural) | 100% real Marvel Comics panels | One page per beat
 
 ## Cold Open
@@ -99,33 +99,33 @@ Doom leaned across the table, insisting that he had seen it himself and demandin
 [BEAT 029 | New Avengers (2013) #7 | PAGE 16 | STRANGE_RED_GLOW_PANEL — Final panels: Doom silhouetted at the table, Doctor Strange glowing bright red, then Doom's masked face | FRAMING panel_crop | CAPTURE_NEEDED]
 Strange suddenly glowed bright red and thanked Victor for dinner. Doom was left without the answers he had asked for.
 
-## Chapter 5: Namor's Dinner Proposal
+## Chapter 5: The Fall of Wakanda
 
-[BEAT 030 | New Avengers (2013) #24 | PAGE 6 | NAMOR_KRISTOFF_DINNER_PANEL — Dining panels by the fireplace: Namor and Kristoff, then Namor close-up | FRAMING panel_crop | CAPTURE_NEEDED]
-In New Avengers issue twenty-four, Namor came to Latveria for dinner. Kristoff pointed out that the prince had barely touched his food.
+[BEAT 030 | New Avengers (2013) #24 | PAGE 21 | FALLEN_WAKANDA_PANEL — Burning ruins beneath smoke, huge panther statues, advancing soldiers, and blue streaks exploding on the ground | FRAMING panel_crop | CAPTURE_NEEDED]
+In New Avengers issue twenty-four, Wakanda's fallen city burned beneath a blanket of smoke. Armed soldiers advanced past huge panther statues as blue streaks exploded on the ground.
 
-[BEAT 031 | New Avengers (2013) #24 | PAGE 8 | DOOM_NAMOR_CANDLE_PANEL — Overhead dining room and close-ups of Doom and Namor beside a candle | FRAMING panel_crop | CAPTURE_NEEDED]
-Beside the candlelight, Doom told Namor that the two of them had been born better than others.
+[BEAT 031 | New Avengers (2013) #24 | PAGE 22 | WAKANDA_DEFENDERS_PANEL — Drones above soldiers sheltering behind wreckage; Black Panther and armed companions approaching towering ruins | FRAMING panel_crop | CAPTURE_NEEDED]
+Drones filled the sky above Wakandan defenders taking cover behind burning wreckage. Black Panther and his armed companions moved toward the towering ruins.
 
-[BEAT 032 | New Avengers (2013) #24 | PAGE 9 | DOOM_WINE_PANEL — Middle panels: Doom raising a wine glass and wine being poured; final panels of Namor | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom raised his wine and declared that he ate first and ate the very best. Namor then admitted why his own position had weakened: the Cabal, his alliance, had become unmanageable.
+[BEAT 032 | New Avengers (2013) #24 | PAGE 23 | ORANGE_CYLINDERS_PANEL — Room filled with glowing orange cylinders; Black Panther reaches out and shouts for a man holding a device to wait | FRAMING panel_crop | CAPTURE_NEEDED]
+Inside a tunnel, Black Panther's group entered a room filled with glowing orange cylinders. When a bald man raised a device, Black Panther shouted for him to wait.
 
-[BEAT 033 | New Avengers (2013) #24 | PAGE 10 | CABAL_WASHINGTON_PANEL — Red-tinted flashback panels: Thanos and the Cabal attacking people in Washington | FRAMING panel_crop | CAPTURE_NEEDED]
-A flashback showed Thanos and the Cabal attacking people before the United States Capitol. Namor likened his allies to a wild beast hunting prey.
+[BEAT 033 | New Avengers (2013) #24 | PAGE 24 | MAXIMUS_APPEARS_PANEL — Blue electrical blast, then Maximus grinning beside a cylinder in front of a glowing field | FRAMING panel_crop | CAPTURE_NEEDED]
+A blue electrical blast forced Black Panther and his companions back. Maximus appeared beside one of the cylinders, grinning, with a group of figures beyond a glowing field.
 
-[BEAT 034 | New Avengers (2013) #24 | PAGE 11 | CABAL_OTHER_PLANET_PANEL — Red-tinted panels: Cabal around a large device beneath a second Earth, then facing a cracked planet | FRAMING panel_crop | CAPTURE_NEEDED]
-Those memories also showed the Cabal gathered around a huge device beneath another Earth in the sky. People fled as Thanos and his allies faced a cracked planet covered in energy.
+[BEAT 034 | New Avengers (2013) #24 | PAGE 25 | PROXIMA_ATTACK_PANEL — Proxima Midnight thrusts her glowing spear while a companion urges T'Challa to escape | FRAMING panel_crop | CAPTURE_NEEDED]
+Proxima Midnight struck with her glowing spear. One of T'Challa's companions shouted for him to run and find another way.
 
-[BEAT 035 | New Avengers (2013) #24 | PAGE 12 | NAMOR_ASKS_DOOM_PANEL — Alternating close-ups of Namor and Doom at dinner, ending on Doom's shadowed mask | FRAMING panel_crop | CAPTURE_NEEDED]
-Back at the dinner table, Namor made his request plainly. He needed Doom.
+[BEAT 035 | New Avengers (2013) #24 | PAGE 26 | WAKANDA_ESCAPE_PANEL — Black Panther and a companion run down a tunnel as an explosion erupts; Proxima stands amid flames | FRAMING panel_crop | CAPTURE_NEEDED]
+An explosion tore through the tunnel behind Black Panther and his companion as they fled. Proxima stood amid the flames, ready to pursue them.
 
 ## Chapter 6: Doom's Secret Laboratory
 
-[BEAT 036 | New Avengers (2013) #24 | PAGE 13 | DOOM_REFUSES_NAMOR_PANEL — Upper panels: Doom refusing Namor; bottom-wide panel: Doom standing at the end of the table | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom refused immediately. Even when Namor pleaded, Doom stood at the end of the table and declared that he was nobody's second choice.
+[BEAT 036 | New Avengers (2013) #24 | PAGE 28 | TCHALLA_SHURI_OATH_PANEL — A tearful Shuri holds a spear while an unmasked T'Challa faces her amid smoke and ruins | FRAMING panel_crop | CAPTURE_NEEDED]
+Amid the smoke and ruins, T'Challa faced his tearful sister, Shuri, who held a spear. He began asking her to swear an oath.
 
-[BEAT 037 | New Avengers (2013) #24 | PAGE 14 | KRISTOFF_NAMOR_DEPART_PANEL — Bottom panels: Kristoff leaning toward Namor with Doom behind him; Namor alone behind departing metal boots | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom pulled open a curtain to leave. Kristoff sarcastically wished Namor luck with his genocide, and Namor remained slumped alone as metal boots walked away.
+[BEAT 037 | New Avengers (2013) #24 | PAGE 30 | SHURI_LEAPS_PANEL — Shuri with black paint across part of her face leaps at Proxima Midnight, surrounded by drones and armored soldiers | FRAMING panel_crop | CAPTURE_NEEDED]
+With black paint across part of her face, Shuri lunged at Proxima Midnight, who wielded a crackling yellow spear. Drones and armored soldiers closed around them.
 
 [BEAT 038 | New Avengers (2013) #24 | PAGE 31 | SECRET_LAB_DOOR_PANEL — Middle and lower panels: Doom and Kristoff descending a spiral staircase to a door with a blue mask emblem | FRAMING panel_crop | CAPTURE_NEEDED]
 As Namor flew away under the stars, Doom took Kristoff down a spiral staircase. He entered a code into a keypad beside a large door marked with a blue mask, and access was granted.
@@ -144,11 +144,11 @@ Through a window above, Doom and Kristoff watched a blond man crouch over a glow
 
 ## Chapter 7: The Molecule Man Bombs
 
-[BEAT 043 | Fantastic Four (1961) #20 | PAGE TBD_PAGE_PASS | MOLECULE_MAN_ORIGIN_PANEL — The accident that created the Molecule Man | FRAMING panel_crop | CAPTURE_NEEDED]
-Flash back to Fantastic Four issue twenty, from nineteen sixty-three: the Beyonders had arranged the accident that gave Owen Reece control over matter and made him Molecule Man.
+[BEAT 043 | Secret Wars (2015) #5 | PAGE 12 | BEYONDERS_CREATE_UNIVERSES_PANEL — Bottom two panels: white light and blue-skinned Beyonders, described as the lords of white light who built whole universes | FRAMING panel_crop | ON_BOX]
+The Beyonders were known as the lords of white light. All-powerful and curious, they had built whole universes from random ideas.
 
-[BEAT 044 | Secret Wars (2015) #5 | PAGE TBD_PAGE_PASS | MOLECULE_MEN_PANEL — Molecule Men across realities | FRAMING pan | CAPTURE_NEEDED]
-The same accident occurred again and again across other universes. Each reality was tied to one Molecule Man, whose death meant that reality's destruction.
+[BEAT 044 | Secret Wars (2015) #5 | PAGE 13 | OWEN_CREATED_PANEL — Top panels: Owen Reece and Doom explain that the bored Beyonders created Molecule Man as a bomb | FRAMING panel_crop | ON_BOX]
+Eventually, the Beyonders grew bored with life. They created Owen Reece, Molecule Man, as a bomb built to destroy a universe.
 
 [BEAT 045 | Secret Wars (2015) #5 | PAGE 10 | MIDDLE_PANEL — Flashback of Doom reaching toward Owen Reece at the end of the old multiverse | FRAMING panel_crop | ON_BOX | OLD b106]
 At the end of the old multiverse, Doom reached toward the one man who stood at the center of the crisis.
@@ -159,43 +159,43 @@ The man was Owen Reece. Doom had freed Owen's mind in nineteen eighty-four, but 
 [BEAT 047 | Secret Wars (2015) #5 | PAGE 12 | MIDDLE_PANEL — The white light of the Beyonders emerging beyond the multiverse | FRAMING panel_crop | ON_BOX | OLD b108]
 Reed Richards and the Illuminati had no idea why reality was collapsing. Only Victor von Doom traced the crisis back to its true architects: the ivory lords of white light known as the Beyonders.
 
-[BEAT 048 | Secret Wars (2015) #5 | PAGE 13 | TOP_PANEL — The Beyonders creating Owen Reece, the Molecule Man, across every universe | FRAMING pan | ON_BOX | OLD b109]
-The Beyonders were omnipotent and bored. They had built an experiment to see what would happen if every single universe in the multiverse died at the exact same instant.
+[BEAT 048 | Secret Wars (2015) #5 | PAGE 13 | TOP_RIGHT_PANEL — Owen Reece calls himself the bomb and tells Doom to watch him explode | FRAMING panel_crop | ON_BOX | OLD b109]
+Owen described himself as more than an ordinary bomb. He was the bomb itself, and he invited Doom to watch him explode.
 
-[BEAT 049 | Secret Wars (2015) #5 | PAGE 13 | MIDDLE_PANEL — Identical Molecule Men standing as living bombs inside countless realities | FRAMING panel_crop | ON_BOX | OLD b110]
-Their weapon was Owen Reece, the Molecule Man. They placed an identical Molecule Man inside every single universe as a living bomb: kill one Molecule Man, and his entire universe dies with him.
+[BEAT 049 | Secret Wars (2015) #5 | PAGE 13 | MIDDLE_LEFT_PANEL — Owen Reece explains that the Beyonders made one of him in every universe | FRAMING panel_crop | ON_BOX | OLD b110]
+The Beyonders created a version of Owen in every universe, spreading the same person across the entire multiverse.
 
 [BEAT 050 | Secret Wars (2015) #5 | PAGE 13 | BOTTOM_PANEL — Doom meeting Earth-616's Owen Reece and realizing the Beyonders gave their bomb choices | FRAMING zoom | ON_BOX | OLD b111]
 The Beyonders planned to detonate every Molecule Man at the same moment, wiping out all existence in one flash. But Owen Reece could make choices of his own — and he chose Doom.
 
-[BEAT 051 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_OWEN_BARGAIN_PANEL — Doctor Doom standing beside a haunted Owen Reece as the timeline stretches backward | FRAMING panel_crop | CAPTURE_NEEDED]
-Doom had traced a signal to Owen Reece. He learned that every Molecule Man in existence was a fuse, and all of them were set to ignite together.
+[BEAT 051 | Secret Wars (2015) #5 | PAGE 13 | EARLY_DETONATION_PLAN_PANEL — Bottom-right close-up of Doom; Owen explains that all Molecule Men were meant to explode simultaneously | FRAMING panel_crop | ON_BOX]
+All the Molecule Men were meant to explode at the same instant. Doom and Owen decided to trigger some of them early, hoping to weaken the final blast.
 
 ## Chapter 8: Doom's Twenty-Five-Year Campaign
 
-[BEAT 052 | New Avengers (2013) #33 | PAGE 14 | DOOM_OWEN_CORRIDOR_PANEL — Early panels: Doom and Molecule Man walking side by side down a long corridor toward pink light | FRAMING panel_crop | CAPTURE_NEEDED | OLD b112]
-Doom and Molecule Man began carrying their campaign across the multiverse, walking together toward a distant pink light.
+[BEAT 052 | Secret Wars (2015) #5 | PAGE 14 | OWEN_ALT_KILLINGS_PANEL — Top-left panel: a hooded figure; Owen explains that many versions of him had to be killed | FRAMING panel_crop | ON_BOX | OLD b112]
+Their plan required killing many other versions of Owen. Owen said that, at first, he had been willing to pay that price.
 
-[BEAT 053 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_OWEN_TRAVEL_PANEL — Doom and Owen Reece traveling between realities | FRAMING pan | CAPTURE_NEEDED]
-Doom had discovered the Beyonders' purpose. He and his own universe's Owen Reece traveled between realities, killing other Molecule Men to stop them.
+[BEAT 053 | Secret Wars (2015) #5 | PAGE 13 | OWEN_TIME_TRAVEL_PANEL — Bottom-left panel: Owen asks Doom who found whom, forwards and backwards in time | FRAMING panel_crop | ON_BOX]
+Doom and Owen traveled forwards and backwards through time. Owen later asked Victor which of them had found the other.
 
-[BEAT 054 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_TWENTY_FIVE_YEARS_PANEL — Doctor Doom and Owen Reece stepping through portal after portal across twenty-five years of the multiverse | FRAMING pan | CAPTURE_NEEDED]
-Using his time machine, Doom started twenty-five years before the first Incursion. For those twenty-five years, he and Owen tried to prevent the Beyonders' simultaneous detonation by eliminating alternate Molecule Men.
+[BEAT 054 | Secret Wars (2015) #5 | PAGE 14 | OWEN_ACCEPTS_COST_PANEL — Middle panel: Owen says that madness was preferable to the early death of the multiverse | FRAMING panel_crop | ON_BOX]
+Owen believed that losing his sanity was better than allowing the multiverse to die early. He had accepted that cost willingly.
 
 [BEAT 055 | Secret Wars (2015) #5 | PAGE 14 | TOP_AND_MIDDLE_PANELS — Doom and Owen Reece building the Black Swans religion to hunt Molecule Men | FRAMING pan | ON_BOX | OLD b114]
 Doom founded the Black Swans, a devoted religion that helped him track Molecule Men. Those premature killings started the Incursions.
 
-[BEAT 056 | Secret Wars (2015) #5 | PAGE 14 | BOTTOM_PANEL — Owen Reece breaking down as every alternate Molecule Man dies | FRAMING pan | ON_BOX | OLD b113]
-Every alternate Owen who died took another piece of the surviving Owen's sanity with him. Yet the collapse of reality continued.
+[BEAT 056 | Secret Wars (2015) #5 | PAGE 14 | OWEN_LOSES_HIMSELF_PANEL — Middle panel: Owen explains that each death took away part of himself and that the Beyonders had built him too well | FRAMING panel_crop | ON_BOX | OLD b113]
+With each death, Owen lost another piece of himself. Still, the Beyonders had built him too well, and the early destruction of the multiverse could not be stopped.
 
-[BEAT 057 | Secret Wars (2015) #5 | PAGE TBD_PAGE_PASS | INCURSIONS_SPREAD_PANEL — Universes collapsing as Incursions spread | FRAMING pan | CAPTURE_NEEDED]
-Each death erased a universe. As the multiverse shrank, more alternate Earths were forced together.
+[BEAT 057 | Secret Wars (2015) #5 | PAGE 14 | DOOM_STRANGE_JOINS_PANEL — Bottom panels: figures appear among ruins as Owen recounts changing tactics and Stephen joining them | FRAMING panel_crop | ON_BOX]
+Doom and Owen turned to a more cunning plan. Shortly before the end, Stephen Strange joined them.
 
-[BEAT 058 | New Avengers (2013) #33 | PAGE 7 | DOOM_OWEN_DOUBT_PANEL — Stacked panels: Doom looking down while Molecule Man faces forward against a mottled pink background | FRAMING panel_crop | CAPTURE_NEEDED | OLD b115]
-Traveling through time had led Doom to question whether his enemy was truly omnipotent.
+[BEAT 058 | New Avengers (2013) #30 | PAGE 16 | BEYONDERS_POWER_QUESTION_PANEL — Top row of Hank Pym and T'Challa; bottom panel of orange horned creatures and silver robots in space | FRAMING panel_crop | CAPTURE_NEEDED | OLD b115]
+Hank Pym would later raise a question about the Beyonders themselves. If they were so powerful, why had they taken so long to finish off their enemies?
 
-[BEAT 059 | New Avengers (2013) #33 | PAGE TBD_PAGE_PASS | DOOM_REALIZES_PANEL — Doom realizing the cost of his plan | FRAMING zoom | CAPTURE_NEEDED]
-Doom came to understand that his own journey and killings were endangering every remaining universe.
+[BEAT 059 | New Avengers (2013) #30 | PAGE 18 | REALITY_BOUNDARIES_PANEL — Colossal beings firing beams across space as the boundaries between realities weaken | FRAMING panel_crop | CAPTURE_NEEDED]
+Across the cosmos, colossal beings fought with beams and bursts of energy. Their battles began to weaken the boundaries between realities.
 
 [BEAT 060 | Secret Wars (2015) #5 | PAGE 15 | TOP_PANEL — Doom revealing the mass of collected Molecule Men weaponized as a bomb | FRAMING panel_crop | ON_BOX | OLD b116]
 Doom and Owen gathered the Molecule Men who remained and made them into a single enormous weapon. They had only until the last two universes met to carry it to the Beyonders.
@@ -317,3 +317,8 @@ The figure towering over him was Doctor Doom, his green eyes glowing behind a me
 
 [BEAT 098 | New Avengers (2013) #31 | PAGE 23 | RABUM_ALAL_CONFIRMED_PANEL — Top panels of Doctor Doom facing Strange; middle panel of Doom gesturing toward figures behind him; lower panels of Molecule Man | FRAMING panel_crop | CAPTURE_NEEDED]
 Strange asked, "You're Rabum Alal?" Doom replied, "I am."
+
+## Handoff to Origin Episode 10
+
+[BEAT 099 | New Avengers (2013) #31 | PAGE 24 | FINAL_PAGE_GODS_PANEL — Three alarmed men look upward; large final panel of two enormous gray beings with glowing orange eyes towering over them | FRAMING panel_crop | CAPTURE_NEEDED]
+Two enormous gray beings tower over three terrified men. Next, the Final Incursion reaches Earth, and Doom faces the Beyonders, where killing a god will require a god.
