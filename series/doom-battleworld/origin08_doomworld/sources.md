@@ -1,16 +1,24 @@
 # Origin Episode 8 Sources — Doctor Doom & Valeria: Doomworld
 
-Every scene in Origin Episode 8 is verified against published Marvel Comics continuity via the sources below. All narration is rewritten in original prose for Comics Lane Truth.
+All narration is written in original prose for Comics Lane Truth.
 
-## Primary Repo Sources
-- `docs/research/doctor-doom/MARVEL_RECAP_PART3_CLEAN.md` — Chapter 1 ("Doom VS Valeria Richards", 00:00–06:09).
+## Verified Page-by-Page Marvel Comics App Reads
+- [../page_reads/fantastic_four_1998_571.md](../page_reads/fantastic_four_1998_571.md) — Fantastic Four (1998) #571, pp. 13–14: the Council's captive Doom and the Dooms held in the Hole.
+- [../page_reads/fantastic_four_1998_572.md](../page_reads/fantastic_four_1998_572.md) — Fantastic Four (1998) #572: reviewed; not used for narration. The issue centers on the Council, the Celestials, and Reed choosing his family. Valeria appears only briefly in pp. 11–14, without material needed for Doom's story.
+- [../page_reads/ff_2011_01.md](../page_reads/ff_2011_01.md) — FF (2011) #1, pp. 24–26: Valeria brings Uncle Doom into the Future Foundation.
+- [../page_reads/ff_2011_02.md](../page_reads/ff_2011_02.md) — FF (2011) #2, pp. 3–11 and 14–22: Doom at the Baxter Building, Kristoff as the backup, the transfer in Latveria, Doom's restoration, and his deal with Valeria.
+- [../page_reads/ff_2011_03.md](../page_reads/ff_2011_03.md) — FF (2011) #3, pp. 3, 8–13, 15, 17, 19, and 21–22: Doom's warning and villain symposium, Valeria's encounter with the four alternate Reeds, and their plan for war.
 
-## Issue-Level Web Sources
-- **Fall of the Hulks: Alpha (2009) #1:** Marvel Database (`https://marvel.fandom.com/wiki/Fall_of_the_Hulks:_Alpha_Vol_1_1`) — Intelligencia formation (Leader, Wizard, Mad Thinker, Red Ghost, Egghead) and Bruce Banner outsmarting Doom's mind-absorption scheme.
-- **Fantastic Four (1961) #571–572 ("Solve Everything"):** Marvel Database (`https://marvel.fandom.com/wiki/Fantastic_Four_Vol_1_571`, `_572`) — Interdimensional Council of Reeds, lobotomized alternate Dooms, Mad Celestials of Earth-4280 invading the Council.
-- **FF (2011) #1, #3 & Fantastic Four (1961) #600, #611 ("Foundation"):** Marvel Database (`https://marvel.fandom.com/wiki/Fantastic_Four_Vol_1_611`) — Valeria recruiting Uncle Doom into the Future Foundation, rebuilding Doom's mind from Kristoff, Doom holding off the Mad Celestials, Parliament of Doom, two Infinity Gauntlets, Doomworld rebelling against Doom, older Valeria & Reed rescuing him.
+## Retained Legacy Captures
+- Old b085 → b062: *Fantastic Four (1961) #611*, page 21. Valeria kisses Doom on the cheek. Valeria's birth remains in Origin Episode 7.
+- Old b098 → b006: *Fantastic Four (1961) #600*, page 12. Doom with his damaged mind after the Intelligencia used him.
+- Old b099 → b020: *Fantastic Four (1961) #258*, page 12. Young Kristoff beside Doom in Doom's library.
+- Old b100 → b050: *Fantastic Four (1961) #611*, page 3. Doom sits enthroned among alternate Dooms and examines two Infinity Gauntlets.
 
-## Legacy Capture Replacements
-- Old b085 → b003: original scene unavailable. Rewritten for *Fantastic Four (1961) #611*, page 21: MIDDLE_LEFT_PANEL — Valeria Richards leans in to kiss the masked Doctor Doom on the cheek. Image checked on box. Valeria's birth remains in Origin Episode 7.
-- Old b099 → b016: original scene unavailable. Rewritten for *Fantastic Four (1961) #258*, page 12: BOTTOM_LEFT_PANEL — Young Kristoff in a red robe stands beside seated Doom in Doom's library. Image checked on box.
-- Old b100 → b029: locked to *Fantastic Four (1961) #611*, page 3. Doom sits enthroned among alternate Dooms and examines two Infinity Gauntlets. The narration is limited to these visible details; the Celestials are not pictured.
+## PENDING Final Chapter
+**Chapter 7: Mad Celestials, Infinity Gauntlets, and Doomworld — PENDING FF #600 and #611** — b042–b063, followed by the handoff to Origin Episode 9 at b064.
+
+The page logs for Fantastic Four #600 and #611 have not arrived. Existing final-chapter beats are retained until those logs are available. The earlier draft's background source was `docs/research/doctor-doom/MARVEL_RECAP_PART3_CLEAN.md`, Chapter 1 ("Doom VS Valeria Richards").
+
+## Avoided Overlap
+Valeria's birth and naming remain in Origin Episode 7. Kristoff's adoption and the transfer of Doom's memories into him are already covered by Origin Episode 5 and retained old Episode 8 b016, so FF (2011) #2, page 16 uses only the present-day bottom panel.
