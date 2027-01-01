@@ -1,5 +1,5 @@
 {
- "updated_at_et": "2026-12-31T18:48:10.673594-05:00",
+ "updated_at_et": "2026-12-31T21:29:04.121634-05:00",
  "source": "Daily snapshots of public channel metrics from observability refreshes.",
  "snapshots": [
   {
@@ -896,48 +896,48 @@
   },
   {
    "date": "2026-12-31",
-   "refreshed_iso": "2026-12-31T18:48:10.673594-05:00",
-   "combined_subscribers": 1074,
+   "refreshed_iso": "2026-12-31T21:29:04.121634-05:00",
+   "combined_subscribers": 1080,
    "combined_views": 494290,
    "live_videos": 120,
    "channels": {
     "multiverse-what-ifs": {
-     "subscribers": 949,
+     "subscribers": 952,
      "views": 409823,
      "videos": 43,
-     "shorts_views": 419733,
-     "long_form_views": 992,
-     "watch_hours": 38.7
+     "shorts_views": 421851,
+     "long_form_views": 997,
+     "watch_hours": 38.6
     },
     "crossover-clash": {
      "subscribers": 4,
      "views": 530,
      "videos": 7,
      "shorts_views": 484,
-     "long_form_views": 48,
+     "long_form_views": 49,
      "watch_hours": 1.2
     },
     "multiverso-que-pasaria-si": {
-     "subscribers": 82,
+     "subscribers": 84,
      "views": 56003,
      "videos": 20,
-     "shorts_views": 57477,
-     "long_form_views": 398,
+     "shorts_views": 57804,
+     "long_form_views": 401,
      "watch_hours": 4.6
     },
     "comics-lane-truth": {
-     "subscribers": 20,
+     "subscribers": 21,
      "views": 16569,
      "videos": 18,
-     "shorts_views": 16158,
-     "long_form_views": 727,
-     "watch_hours": 7.4
+     "shorts_views": 16273,
+     "long_form_views": 772,
+     "watch_hours": 7.0
     },
     "nuvo-cuts": {
      "subscribers": 10,
      "views": 10641,
      "videos": 5,
-     "shorts_views": 10655,
+     "shorts_views": 10660,
      "long_form_views": 0,
      "watch_hours": 0.0
     },
