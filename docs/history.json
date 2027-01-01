@@ -1,5 +1,5 @@
 {
- "updated_at_et": "2027-01-01T13:25:34.719291-05:00",
+ "updated_at_et": "2027-01-01T18:49:03.298717-05:00",
  "source": "Daily snapshots of public channel metrics from observability refreshes.",
  "snapshots": [
   {
@@ -993,18 +993,18 @@
   },
   {
    "date": "2027-01-01",
-   "refreshed_iso": "2027-01-01T13:25:34.719291-05:00",
-   "combined_subscribers": 1121,
-   "combined_views": 518385,
+   "refreshed_iso": "2027-01-01T18:49:03.298717-05:00",
+   "combined_subscribers": 1141,
+   "combined_views": 518942,
    "live_videos": 120,
    "channels": {
     "multiverse-what-ifs": {
-     "subscribers": 982,
+     "subscribers": 995,
      "views": 429851,
      "videos": 43,
-     "shorts_views": 432382,
-     "long_form_views": 1002,
-     "watch_hours": 38.6
+     "shorts_views": 438300,
+     "long_form_views": 1003,
+     "watch_hours": 38.8
     },
     "crossover-clash": {
      "subscribers": 4,
@@ -1012,29 +1012,29 @@
      "videos": 7,
      "shorts_views": 484,
      "long_form_views": 50,
-     "watch_hours": 1.2
+     "watch_hours": 2.2
     },
     "multiverso-que-pasaria-si": {
-     "subscribers": 91,
+     "subscribers": 98,
      "views": 59641,
      "videos": 20,
-     "shorts_views": 59930,
-     "long_form_views": 411,
-     "watch_hours": 4.6
+     "shorts_views": 60965,
+     "long_form_views": 418,
+     "watch_hours": 6.2
     },
     "comics-lane-truth": {
      "subscribers": 25,
-     "views": 16933,
+     "views": 17490,
      "videos": 18,
-     "shorts_views": 16757,
-     "long_form_views": 843,
-     "watch_hours": 7.0
+     "shorts_views": 16896,
+     "long_form_views": 885,
+     "watch_hours": 7.3
     },
     "nuvo-cuts": {
      "subscribers": 10,
      "views": 10692,
      "videos": 5,
-     "shorts_views": 10735,
+     "shorts_views": 10751,
      "long_form_views": 0,
      "watch_hours": 0.0
     },
@@ -1051,7 +1051,7 @@
      "views": 445,
      "videos": 16,
      "shorts_views": 38,
-     "long_form_views": 407,
+     "long_form_views": 408,
      "watch_hours": null
     },
     "flipped-classics": {
@@ -1067,7 +1067,7 @@
      "views": 43,
      "videos": 2,
      "shorts_views": 0,
-     "long_form_views": 51,
+     "long_form_views": 54,
      "watch_hours": null
     },
     "serene-serenity-sounds": {
