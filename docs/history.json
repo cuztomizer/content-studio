@@ -1,5 +1,5 @@
 {
- "updated_at_et": "2026-12-31T16:49:39.129208-05:00",
+ "updated_at_et": "2026-12-31T18:48:10.673594-05:00",
  "source": "Daily snapshots of public channel metrics from observability refreshes.",
  "snapshots": [
   {
@@ -896,17 +896,17 @@
   },
   {
    "date": "2026-12-31",
-   "refreshed_iso": "2026-12-31T16:49:39.129208-05:00",
-   "combined_subscribers": 1063,
+   "refreshed_iso": "2026-12-31T18:48:10.673594-05:00",
+   "combined_subscribers": 1074,
    "combined_views": 494290,
    "live_videos": 120,
    "channels": {
     "multiverse-what-ifs": {
-     "subscribers": 940,
+     "subscribers": 949,
      "views": 409823,
      "videos": 43,
-     "shorts_views": 416160,
-     "long_form_views": 990,
+     "shorts_views": 419733,
+     "long_form_views": 992,
      "watch_hours": 38.7
     },
     "crossover-clash": {
@@ -914,30 +914,30 @@
      "views": 530,
      "videos": 7,
      "shorts_views": 484,
-     "long_form_views": 47,
+     "long_form_views": 48,
      "watch_hours": 1.2
     },
     "multiverso-que-pasaria-si": {
-     "subscribers": 80,
+     "subscribers": 82,
      "views": 56003,
      "videos": 20,
-     "shorts_views": 56774,
-     "long_form_views": 386,
+     "shorts_views": 57477,
+     "long_form_views": 398,
      "watch_hours": 4.6
     },
     "comics-lane-truth": {
      "subscribers": 20,
      "views": 16569,
      "videos": 18,
-     "shorts_views": 16093,
-     "long_form_views": 713,
+     "shorts_views": 16158,
+     "long_form_views": 727,
      "watch_hours": 7.4
     },
     "nuvo-cuts": {
      "subscribers": 10,
      "views": 10641,
      "videos": 5,
-     "shorts_views": 10643,
+     "shorts_views": 10655,
      "long_form_views": 0,
      "watch_hours": 0.0
     },
@@ -954,7 +954,7 @@
      "views": 441,
      "videos": 16,
      "shorts_views": 38,
-     "long_form_views": 403,
+     "long_form_views": 405,
      "watch_hours": null
     },
     "flipped-classics": {
@@ -970,7 +970,7 @@
      "views": 37,
      "videos": 2,
      "shorts_views": 0,
-     "long_form_views": 39,
+     "long_form_views": 41,
      "watch_hours": null
     },
     "serene-serenity-sounds": {
