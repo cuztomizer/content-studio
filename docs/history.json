@@ -1,5 +1,5 @@
 {
- "updated_at_et": "2027-01-01T05:07:32.612799-05:00",
+ "updated_at_et": "2027-01-01T13:25:34.719291-05:00",
  "source": "Daily snapshots of public channel metrics from observability refreshes.",
  "snapshots": [
   {
@@ -993,48 +993,48 @@
   },
   {
    "date": "2027-01-01",
-   "refreshed_iso": "2027-01-01T05:07:32.612799-05:00",
-   "combined_subscribers": 1095,
-   "combined_views": 506680,
+   "refreshed_iso": "2027-01-01T13:25:34.719291-05:00",
+   "combined_subscribers": 1121,
+   "combined_views": 518385,
    "live_videos": 120,
    "channels": {
     "multiverse-what-ifs": {
-     "subscribers": 960,
-     "views": 420169,
+     "subscribers": 982,
+     "views": 429851,
      "videos": 43,
-     "shorts_views": 427784,
-     "long_form_views": 1001,
+     "shorts_views": 432382,
+     "long_form_views": 1002,
      "watch_hours": 38.6
     },
     "crossover-clash": {
      "subscribers": 4,
-     "views": 531,
+     "views": 534,
      "videos": 7,
      "shorts_views": 484,
      "long_form_views": 50,
      "watch_hours": 1.2
     },
     "multiverso-que-pasaria-si": {
-     "subscribers": 88,
-     "views": 57663,
+     "subscribers": 91,
+     "views": 59641,
      "videos": 20,
-     "shorts_views": 59012,
-     "long_form_views": 407,
+     "shorts_views": 59930,
+     "long_form_views": 411,
      "watch_hours": 4.6
     },
     "comics-lane-truth": {
-     "subscribers": 24,
+     "subscribers": 25,
      "views": 16933,
      "videos": 18,
-     "shorts_views": 16544,
-     "long_form_views": 799,
+     "shorts_views": 16757,
+     "long_form_views": 843,
      "watch_hours": 7.0
     },
     "nuvo-cuts": {
      "subscribers": 10,
-     "views": 10655,
+     "views": 10692,
      "videos": 5,
-     "shorts_views": 10687,
+     "shorts_views": 10735,
      "long_form_views": 0,
      "watch_hours": 0.0
     },
@@ -1048,7 +1048,7 @@
     },
     "stillwater-after-dark": {
      "subscribers": 6,
-     "views": 443,
+     "views": 445,
      "videos": 16,
      "shorts_views": 38,
      "long_form_views": 407,
@@ -1064,10 +1064,10 @@
     },
     "melodic": {
      "subscribers": null,
-     "views": 40,
+     "views": 43,
      "videos": 2,
      "shorts_views": 0,
-     "long_form_views": 43,
+     "long_form_views": 51,
      "watch_hours": null
     },
     "serene-serenity-sounds": {
