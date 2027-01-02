@@ -1,5 +1,5 @@
 {
- "updated_at_et": "2027-01-01T18:58:05.941949-05:00",
+ "updated_at_et": "2027-01-02T00:50:03.603880-05:00",
  "source": "Daily snapshots of public channel metrics from observability refreshes.",
  "snapshots": [
   {
@@ -1068,6 +1068,103 @@
      "videos": 2,
      "shorts_views": 0,
      "long_form_views": 54,
+     "watch_hours": null
+    },
+    "serene-serenity-sounds": {
+     "subscribers": null,
+     "views": 28,
+     "videos": 1,
+     "shorts_views": 0,
+     "long_form_views": 27,
+     "watch_hours": null
+    },
+    "mythic-sanctums": {
+     "subscribers": null,
+     "views": 0,
+     "videos": 0,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": 0
+    }
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "refreshed_iso": "2027-01-02T00:50:03.603880-05:00",
+   "combined_subscribers": 1149,
+   "combined_views": 530112,
+   "live_videos": 120,
+   "channels": {
+    "multiverse-what-ifs": {
+     "subscribers": 1000,
+     "views": 439226,
+     "videos": 43,
+     "shorts_views": 444001,
+     "long_form_views": 1008,
+     "watch_hours": 38.8
+    },
+    "crossover-clash": {
+     "subscribers": 4,
+     "views": 534,
+     "videos": 7,
+     "shorts_views": 484,
+     "long_form_views": 51,
+     "watch_hours": 2.2
+    },
+    "multiverso-que-pasaria-si": {
+     "subscribers": 101,
+     "views": 61365,
+     "videos": 20,
+     "shorts_views": 61610,
+     "long_form_views": 428,
+     "watch_hours": 6.2
+    },
+    "comics-lane-truth": {
+     "subscribers": 25,
+     "views": 17490,
+     "videos": 18,
+     "shorts_views": 16926,
+     "long_form_views": 900,
+     "watch_hours": 7.3
+    },
+    "nuvo-cuts": {
+     "subscribers": 10,
+     "views": 10751,
+     "videos": 5,
+     "shorts_views": 10763,
+     "long_form_views": 0,
+     "watch_hours": 0.0
+    },
+    "history-after-dark": {
+     "subscribers": 3,
+     "views": 218,
+     "videos": 8,
+     "shorts_views": 218,
+     "long_form_views": 0,
+     "watch_hours": 0
+    },
+    "stillwater-after-dark": {
+     "subscribers": 6,
+     "views": 446,
+     "videos": 16,
+     "shorts_views": 38,
+     "long_form_views": 408,
+     "watch_hours": null
+    },
+    "flipped-classics": {
+     "subscribers": null,
+     "views": null,
+     "videos": null,
+     "shorts_views": 0,
+     "long_form_views": 0,
+     "watch_hours": null
+    },
+    "melodic": {
+     "subscribers": null,
+     "views": 54,
+     "videos": 2,
+     "shorts_views": 0,
+     "long_form_views": 56,
      "watch_hours": null
     },
     "serene-serenity-sounds": {
