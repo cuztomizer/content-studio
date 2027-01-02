@@ -1,5 +1,5 @@
 {
- "updated_at_et": "2027-01-01T18:49:03.298717-05:00",
+ "updated_at_et": "2027-01-01T18:58:05.941949-05:00",
  "source": "Daily snapshots of public channel metrics from observability refreshes.",
  "snapshots": [
   {
@@ -993,16 +993,16 @@
   },
   {
    "date": "2027-01-01",
-   "refreshed_iso": "2027-01-01T18:49:03.298717-05:00",
-   "combined_subscribers": 1141,
+   "refreshed_iso": "2027-01-01T18:58:05.941949-05:00",
+   "combined_subscribers": 1142,
    "combined_views": 518942,
    "live_videos": 120,
    "channels": {
     "multiverse-what-ifs": {
-     "subscribers": 995,
+     "subscribers": 996,
      "views": 429851,
      "videos": 43,
-     "shorts_views": 438300,
+     "shorts_views": 438451,
      "long_form_views": 1003,
      "watch_hours": 38.8
     },
@@ -1018,23 +1018,23 @@
      "subscribers": 98,
      "views": 59641,
      "videos": 20,
-     "shorts_views": 60965,
-     "long_form_views": 418,
+     "shorts_views": 61001,
+     "long_form_views": 419,
      "watch_hours": 6.2
     },
     "comics-lane-truth": {
      "subscribers": 25,
      "views": 17490,
      "videos": 18,
-     "shorts_views": 16896,
-     "long_form_views": 885,
+     "shorts_views": 16872,
+     "long_form_views": 884,
      "watch_hours": 7.3
     },
     "nuvo-cuts": {
      "subscribers": 10,
      "views": 10692,
      "videos": 5,
-     "shorts_views": 10751,
+     "shorts_views": 10746,
      "long_form_views": 0,
      "watch_hours": 0.0
     },
